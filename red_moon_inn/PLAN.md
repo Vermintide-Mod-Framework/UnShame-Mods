@@ -28,7 +28,8 @@ Custom code. Vermintide 2 still has Vermintide 1's `RoomHandler`, `RoomManagerSe
 
 ## 3. Keep interactables
 
-The keep's `menu_interaction_camera` units aren't needed: nothing in the game uses them anymore.
+The keep's text-only interactables and paintings move the camera to the `menu_interaction_camera` with the same
+`camera_interaction_name`. They work without one, and the camera then stays where it is.
 
 1. - [x] The map: `inn_map_01` (`map_access`).
 2. - [x] Inventory: the armory box opens equipment (`prop_inventory_chest`).
@@ -43,13 +44,18 @@ The keep's `menu_interaction_camera` units aren't needed: nothing in the game us
    - [x] Hero selection: `gameplay_prestige_skull_01` (`characters_access`).
 6. - [x] The Bridge of Shadows: `end_zone_01_inn` and `end_zone_02_inn`, with the portal's marker (`objective_unit_waystone`),
      outside the front door, without the pylon.
-7. - [x] Lohner: `chr_inkeeper`, his dialogue trigger (`interactable_dialogue_trigger`) and the store.
+7. - [x] Lohner: `chr_inkeeper`, his dialogue trigger (`interactable_dialogue_trigger`) and the store. The level's flow
+     hides his hammer and makes the trigger have him talk, as in the keep.
    - [ ] Vermintide 1's animations.
+   - [ ] The keep's other lines for him: his first-time greetings and the lines he says now and then.
 8. - [x] Olesya's tally (`keep_vom_leaderboard`), the weave select book (`keep_vom_level_select`), the athanor
      (`keep_vom_magic_forge`), and the weave portal (`end_zone_03_inn`, with `objective_unit_waystone_weave`).
    - [ ] Olesya herself (`chr_npc_ferry_lady_upgraded`), with the keep's flow that moves her and plays her lines.
-9. - [ ] The dwarf lodestone: `lodestone_difficulty_interactable` (`difficulty_selection_access`). Where it goes is still to be
-     decided.
+9. - [x] The lodestone (`lodestone_difficulty_interactable`, `difficulty_selection_access`) sets the difficulty of Back to
+     Ubersreik's hidden level, and the rune device beside it (`luckstone_rune_device_01`, `luckstone_access`) starts it. The
+     keep's flow for both is in the level: the lodestone's five `networked_boolean_lodestone_difficulty` units give every
+     player its difficulty, and the rune device reads the three rune achievements.
+   - [ ] The keep's rune effects (particle effects) on the lodestone.
 10. - [x] Talents: the keep's table in the courtyard (`talents_interactable`, `talents_access`, which opens the talents in the
       hero menu) in place of the inn's table on the far side.
 11. - [x] Cosmetics: `interactive_cosmetic` (`cosmetics_access`).
@@ -76,8 +82,8 @@ own copy of a door unit, with the interaction and an outline:
 
 ## Also needed
 
-- [ ] Spawn points: the inn has 4, all for the default case. The keep also has 4 each for coming back from weaves, the Chaos
-  Wastes and Versus (`from_game_mode` of `"weave"`, `"deus"` and `"versus"`).
+- [ ] Spawn points: the inn has 4 for the default case and 4 each for coming back from the Chaos Wastes and Versus
+  (`from_game_mode` of `"deus"` and `"versus"`). Still to add: 4 for coming back from weaves (`"weave"`).
 - [ ] The names of places on the HUD (`location_keep_*`), which come from volumes.
 - [ ] The keep's flow: its `networked_boolean` units and its music events.
 - [ ] Sound: ambience, music and reverb. Vermintide 1's inn music isn't in Vermintide 2.
