@@ -1,3 +1,4 @@
+
 editor_metadata = {
 	Flow = {
 		Connections = [
@@ -83,6 +84,15 @@ editor_metadata = {
 				ToNode = "5b43546a-18d7-4022-bfea-39202d5b3018"
 			}
 			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "6e7615e2-f342-4f42-b781-5decfa7d09e7"
+				Id = "cba22a0d-ce71-4338-9835-2b099c241df1"
+				Priority = 0
+				ToItem = "on_level_loaded"
+				ToNode = "cce55412-9468-46f4-a692-3d975a0862b6"
+			}
+			{
 				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "Value"
 				FromNode = "47f197cc-9349-4c7c-a20a-bb30793f5b2d"
@@ -135,582 +145,6 @@ editor_metadata = {
 				Priority = 0
 				ToItem = "dialogue_ended"
 				ToNode = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out3"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "35f438b6-91fa-4e4a-8c7e-8c1a0483067c"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				Id = "79143be9-53e5-451f-b306-d36899652e0c"
-				Priority = 0
-				ToItem = "Create"
-				ToNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Unit"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "5093fc48-5caf-46e9-b4e4-6f2e21404447"
-				ToItem = "Unit"
-				ToNode = "49b56e10-f2d0-487e-90e9-917eddd11a85"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Value"
-				FromNode = "a2270df6-5bee-44bf-8089-9f2e3ce5db44"
-				Id = "5322c8a0-5f05-40dc-8881-31d74cecc9f3"
-				ToItem = "A"
-				ToNode = "8047d95c-5a2a-4b68-b123-012600fb1be7"
-				Type = "Float"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Changed to True"
-				FromNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-				Id = "21d7f0be-164b-4468-a1e2-a26bea918026"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "ee6b76c1-ae91-46cd-8985-c2481c7e2b29"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Value"
-				FromNode = "220e5cb1-c3de-49e8-959d-0c77e9691b40"
-				Id = "54fbd92b-abbe-49ad-94bc-6b5e628f6cf3"
-				ToItem = "holly_forest_ambush_rune"
-				ToNode = "9e0ab349-ebab-4750-8b38-617d2f4a0ee3"
-				Type = "Bool"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Unit"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "0e092c7a-cf29-4e0a-969b-26dc2160e2f4"
-				ToItem = "Unit"
-				ToNode = "69eb2013-19e4-4fbf-9de2-21e085050d41"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "18a7256d-9cfc-4a35-8a3e-cfb700b0bb49"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Changed to True"
-				FromNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-				Id = "7b6fb613-4e2f-4fc4-a41a-05a480c001d8"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "00a05d14-38cf-4c1c-ba24-f477fea61d7c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out3"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "630312f0-ebc2-4caa-9640-036d94ae76ef"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out3"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "0a401640-49f7-4337-81f2-993f6b17c73e"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "9f92590f-4f54-4e45-865a-ce4f8026dbe3"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out5"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "b9c59e0b-1723-49ba-94bd-12832b1e5930"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "76ad3037-6232-4d0d-b0ec-3070137fa58c"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Value"
-				FromNode = "8047d95c-5a2a-4b68-b123-012600fb1be7"
-				Id = "c30a9010-4633-4667-9dff-06f7c6310673"
-				ToItem = "Case"
-				ToNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Type = "Float"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "54995b9c-3963-4030-9217-a948080d5179"
-				Priority = 0
-				ToItem = "Set True"
-				ToNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "1078706b-e07d-4e7a-b318-2d1044f4a297"
-				Priority = 0
-				ToItem = "Set True"
-				ToNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Value"
-				FromNode = "66f21656-500d-4118-b51b-0b128c65f5e7"
-				Id = "1c64e0a2-bf62-4468-b1c4-55589d3918b0"
-				ToItem = "holly_cemetery_rune"
-				ToNode = "9e0ab349-ebab-4750-8b38-617d2f4a0ee3"
-				Type = "Bool"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Value"
-				FromNode = "3db05e60-d319-416e-9890-380e7e3530f6"
-				Id = "13378a55-38e1-4ca6-8e6e-40596e633d6b"
-				ToItem = "holly_magnus_rune"
-				ToNode = "9e0ab349-ebab-4750-8b38-617d2f4a0ee3"
-				Type = "Bool"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Changed to True"
-				FromNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-				Id = "122934d5-47b1-4583-a8fc-6c0d9d891e1c"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "9ebb2eaa-75d3-4d2e-a314-1428453aca18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "807d0cb5-ba52-429b-a811-b40b14c5430f"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out4"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "40c4734e-1d39-428a-97fe-ea011d91b90b"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Changed to True"
-				FromNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-				Id = "0389733a-ee39-4ceb-a123-e9652e1d29f4"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b6d25b64-4d8a-4f2e-a671-ca6d21b0d378"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Unit"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "3d69c359-f08e-49ed-aad9-479a3ac63c47"
-				ToItem = "Unit"
-				ToNode = "d7dfd482-c5dc-48ca-a8f0-ebb2021964fe"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "interact_success"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "68bcef5e-a522-4b80-a9fc-12d96cebcbde"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "49b56e10-f2d0-487e-90e9-917eddd11a85"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Created/Hotjoin True"
-				FromNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-				Id = "872785f6-8578-4889-933e-e2141ab41cf2"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b6d25b64-4d8a-4f2e-a671-ca6d21b0d378"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out4"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "53e49a14-3b91-4464-b1ba-9f2b7abcdbb7"
-				Priority = 0
-				ToItem = "Set True"
-				ToNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out5"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "f5514dcc-fb3b-43fa-af81-09b38546fffb"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "ee6b76c1-ae91-46cd-8985-c2481c7e2b29"
-				Id = "04cd7566-037b-40d7-a433-3cbceaf47953"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "009cec00-0960-4232-be7f-1e56605a0d7c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Created/Hotjoin True"
-				FromNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-				Id = "d55d6814-b791-4a81-8402-5e50ac4532e2"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "9ebb2eaa-75d3-4d2e-a314-1428453aca18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out3"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "8b2181b8-5c7e-46ab-8aab-4e111fc4a07e"
-				Priority = 0
-				ToItem = "Set True"
-				ToNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Unit"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "0477fac9-8886-4976-b831-af77aa4146f7"
-				ToItem = "Unit"
-				ToNode = "d7ae1079-5f25-4d61-b661-467acaa7a7c1"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				Id = "16ff8918-6b26-402f-a078-b7af9bfd9153"
-				Priority = 0
-				ToItem = "Create"
-				ToNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Created/Hotjoin True"
-				FromNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-				Id = "d43a3319-7b0b-44c9-bbf6-f62a4a574aeb"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "dc618f70-6010-4f60-9d08-fbf818bfd2b6"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Changed to True"
-				FromNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-				Id = "2d1fa7e1-3ca5-47f4-baf9-176cfc8909ce"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "dc618f70-6010-4f60-9d08-fbf818bfd2b6"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out4"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "cbb9417b-d87e-489e-96b7-f8c47ff6ee13"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "update_difficulty"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "6cb52cfc-8d84-46fc-a6c1-5d4a4d79f8d8"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "53092acc-ae13-458b-a005-b83394690f20"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				Id = "634e5bc5-4c69-47e2-ad40-dd49fcff4b83"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "99c15bd3-12c6-433a-bc5c-ccec8acfaac4"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "76af0583-b356-4ecc-9d7e-09943e3a1346"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Created/Hotjoin True"
-				FromNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-				Id = "78133310-a107-4e3a-8c15-923d3bcd035a"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "ee6b76c1-ae91-46cd-8985-c2481c7e2b29"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "9ebb2eaa-75d3-4d2e-a314-1428453aca18"
-				Id = "be34caec-f28a-439d-8e4f-6aec3fe5638e"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "d7dfd482-c5dc-48ca-a8f0-ebb2021964fe"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out5"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "86894678-e6c3-4d22-8218-c85053a1acf3"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Unit"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "b79f7397-6020-4059-8eb2-6936eb3b4a9d"
-				ToItem = "Unit"
-				ToNode = "be8ffe87-440b-4eac-b9d4-6ffc090fbd7c"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				Id = "3e6a443b-ea84-482d-ac6b-3020a0408a7a"
-				Priority = 0
-				ToItem = "Create"
-				ToNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				Id = "9aef2b3b-3c2f-4754-a4fd-22712a3e5172"
-				Priority = 0
-				ToItem = "Create"
-				ToNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "ea5c4784-38b5-482a-90cd-bcd3df551340"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "dc618f70-6010-4f60-9d08-fbf818bfd2b6"
-				Id = "b1ed82b5-739f-40a7-9c7c-88cb90b84164"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "be8ffe87-440b-4eac-b9d4-6ffc090fbd7c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "yes"
-				FromNode = "53092acc-ae13-458b-a005-b83394690f20"
-				Id = "6590bd2c-e500-49c4-8337-61d2aaf147c3"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "ecdfa24a-4b10-40eb-8e0d-3d7e5f39c373"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "35795b77-21ae-491c-b82d-73f73f1877ad"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out4"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "903382d2-d74e-408a-8493-ccd21a360358"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "b6d25b64-4d8a-4f2e-a671-ca6d21b0d378"
-				Id = "72063fb9-e79f-439c-b229-18d5ac13a2a6"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "d7ae1079-5f25-4d61-b661-467acaa7a7c1"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "411e2682-38ed-4f0d-8cf0-82b7457548a2"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out4"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "0e5da1d4-bd03-4402-adef-7fd8e7f02ed2"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				Id = "8cb497d3-3fd9-43b1-80bf-f69ea9c9c024"
-				Priority = 0
-				ToItem = "Create"
-				ToNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out5"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "9eeaa136-4e00-45b3-b547-bdb0aa03c1e7"
-				Priority = 0
-				ToItem = "Set True"
-				ToNode = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Created/Hotjoin True"
-				FromNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-				Id = "79f74043-e802-4202-8a39-9d8fe429470c"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "00a05d14-38cf-4c1c-ba24-f477fea61d7c"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "Unit"
-				FromNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-				Id = "62739b7b-e2c0-444b-bbd4-c2fa491f1c86"
-				ToItem = "Unit"
-				ToNode = "009cec00-0960-4232-be7f-1e56605a0d7c"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "00a05d14-38cf-4c1c-ba24-f477fea61d7c"
-				Id = "65848bf7-09bd-4ce1-a02d-5aeb616c4c29"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "69eb2013-19e4-4fbf-9de2-21e085050d41"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out3"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "56de333e-5d9c-466b-ac39-28a3d3b115a8"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out5"
-				FromNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				Id = "c66ee263-5b6c-4630-8b09-74f474b080d0"
-				Priority = 0
-				ToItem = "Set False"
-				ToNode = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "6e7615e2-f342-4f42-b781-5decfa7d09e7"
-				Id = "dcfc93b8-9dd4-437b-937f-5d53bee4cb24"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "yes"
-				FromNode = "99c15bd3-12c6-433a-bc5c-ccec8acfaac4"
-				Id = "7f5f86a1-9954-4d97-abaf-e60c4299fb01"
-				Priority = 0
-				ToItem = "on_level_loaded"
-				ToNode = "cce55412-9468-46f4-a692-3d975a0862b6"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "yes"
-				FromNode = "99c15bd3-12c6-433a-bc5c-ccec8acfaac4"
-				Id = "98dd9f09-8e5b-4ff0-9c76-b873882e4a4f"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "yes"
-				FromNode = "99c15bd3-12c6-433a-bc5c-ccec8acfaac4"
-				Id = "2eaa70fe-d70c-4221-8d94-d2c771eb4754"
-				Priority = 0
-				ToItem = "level_spawn"
-				ToNode = "9e0ab349-ebab-4750-8b38-617d2f4a0ee3"
 			}
 		]
 		Groups = [
@@ -1470,1217 +904,6 @@ editor_metadata = {
 				Out = {
 				}
 				Width = 220
-			}
-			{
-				Class = "Stingray.Flow.Sequence"
-				Id = "761437ce-ea02-43c6-80ee-53f8372d0b6d"
-				In = {
-				}
-				NodeLocation = {
-					X = 3140
-					Y = -360
-				}
-				Out1 = {
-				}
-				Out2 = {
-				}
-				Out3 = {
-				}
-				Out4 = {
-				}
-				Out5 = {
-				}
-				Out6 = {
-				}
-				Out7 = {
-				}
-				Out8 = {
-				}
-				Width = 160
-			}
-			{
-				Arguments = [
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Network"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "99c15bd3-12c6-433a-bc5c-ccec8acfaac4"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Is Leader"
-				NodeLocation = {
-					X = 3560
-					Y = -280
-				}
-				OutEvents = [
-					"no"
-					"yes"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Arguments = [
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Network"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "53092acc-ae13-458b-a005-b83394690f20"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Is Leader"
-				NodeLocation = {
-					X = 6080
-					Y = 1700
-				}
-				OutEvents = [
-					"no"
-					"yes"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Case"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-						}
-					}
-					{
-						Name = "Match8"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 0
-						}
-					}
-					{
-						Name = "Match3"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 3
-						}
-					}
-					{
-						Name = "Match2"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 2
-						}
-					}
-					{
-						Name = "Match1"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 1
-						}
-					}
-					{
-						Name = "Match7"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-						}
-					}
-					{
-						Name = "Match6"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-						}
-					}
-					{
-						Name = "Match5"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 5
-						}
-					}
-					{
-						Name = "Match4"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 4
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Flow Control"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "5a145476-3a00-4f95-b4ef-33354046c5f3"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Switch Number"
-				NodeLocation = {
-					X = 6280
-					Y = 1480
-				}
-				OutEvents = [
-					"Out3"
-					"Out5"
-					"Out8"
-					"Out2"
-					"Out1"
-					"Out7"
-					"Out4"
-					"Out6"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				A = {
-				}
-				B = {
-					Value = 1
-				}
-				Class = "Stingray.Flow.Max"
-				Id = "8047d95c-5a2a-4b68-b123-012600fb1be7"
-				NodeLocation = {
-					X = 6040
-					Y = 1320
-				}
-				Value = {
-				}
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "StatName"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "holly_difficulty_selection_plaza"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Bulldozer/Progression"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "a2270df6-5bee-44bf-8089-9f2e3ce5db44"
-				InEvents = [
-				]
-				IsQuery = true
-				Name = "Leader Get Persistant Stat"
-				NodeLocation = {
-					X = 5640
-					Y = 1300
-				}
-				OutEvents = [
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "Value"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableFloat"
-						}
-					}
-				]
-				Width = 300
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "35795b77-21ae-491c-b82d-73f73f1877ad"
-				InEvents = [
-					"Create"
-					"hide_helper_mesh"
-					"lua_changed"
-					"lua_hotjoin"
-					"Set False"
-					"Set To \"In Value\""
-					"Set True"
-				]
-				InVariableNames = [
-					"state"
-					"State Name"
-					"wait for manual create"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = false
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = true
-					}
-				]
-				NodeLocation = {
-					X = 6760
-					Y = 1140
-				}
-				OutEvents = [
-					"Changed"
-					"Changed to False"
-					"Changed to True"
-					"Created/Hotjoin"
-					"Created/Hotjoin False"
-					"Created/Hotjoin True"
-				]
-				OutVariableNames = [
-					"Out Value"
-				]
-				OutVariables = [
-					{
-						Class = "Stingray.Flow.OutVariableBoolean"
-					}
-				]
-				SetUnit = {
-					Id = "1e3c7b8a-1707-4367-aa46-e22b7dfb049b"
-				}
-				Type = "units/hub_elements/networked_boolean"
-				Unit = {
-				}
-				Width = 320
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "d7114c6a-b08e-44ee-9dcb-7622121a09fd"
-				InEvents = [
-					"Create"
-					"hide_helper_mesh"
-					"lua_changed"
-					"lua_hotjoin"
-					"Set False"
-					"Set To \"In Value\""
-					"Set True"
-				]
-				InVariableNames = [
-					"state"
-					"State Name"
-					"wait for manual create"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = false
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = true
-					}
-				]
-				NodeLocation = {
-					X = 6760
-					Y = 1580
-				}
-				OutEvents = [
-					"Changed"
-					"Changed to False"
-					"Changed to True"
-					"Created/Hotjoin"
-					"Created/Hotjoin False"
-					"Created/Hotjoin True"
-				]
-				OutVariableNames = [
-					"Out Value"
-				]
-				OutVariables = [
-					{
-						Class = "Stingray.Flow.OutVariableBoolean"
-					}
-				]
-				SetUnit = {
-					Id = "c76fa373-d200-4fad-b11e-bf043b19ca12"
-				}
-				Type = "units/hub_elements/networked_boolean"
-				Unit = {
-				}
-				Width = 320
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "05783e05-f9bd-4e59-be31-e74eb1a2172c"
-				InEvents = [
-					"Create"
-					"hide_helper_mesh"
-					"lua_changed"
-					"lua_hotjoin"
-					"Set False"
-					"Set To \"In Value\""
-					"Set True"
-				]
-				InVariableNames = [
-					"state"
-					"State Name"
-					"wait for manual create"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = false
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = true
-					}
-				]
-				NodeLocation = {
-					X = 6760
-					Y = 2020
-				}
-				OutEvents = [
-					"Changed"
-					"Changed to False"
-					"Changed to True"
-					"Created/Hotjoin"
-					"Created/Hotjoin False"
-					"Created/Hotjoin True"
-				]
-				OutVariableNames = [
-					"Out Value"
-				]
-				OutVariables = [
-					{
-						Class = "Stingray.Flow.OutVariableBoolean"
-					}
-				]
-				SetUnit = {
-					Id = "7e9325ea-f830-4c9c-b4df-341d3a699fc6"
-				}
-				Type = "units/hub_elements/networked_boolean"
-				Unit = {
-				}
-				Width = 320
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "a9a8b42c-13f4-498c-98b7-6a53bab81b18"
-				InEvents = [
-					"Create"
-					"hide_helper_mesh"
-					"lua_changed"
-					"lua_hotjoin"
-					"Set False"
-					"Set To \"In Value\""
-					"Set True"
-				]
-				InVariableNames = [
-					"state"
-					"State Name"
-					"wait for manual create"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = false
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = true
-					}
-				]
-				NodeLocation = {
-					X = 6760
-					Y = 2460
-				}
-				OutEvents = [
-					"Changed"
-					"Changed to False"
-					"Changed to True"
-					"Created/Hotjoin"
-					"Created/Hotjoin False"
-					"Created/Hotjoin True"
-				]
-				OutVariableNames = [
-					"Out Value"
-				]
-				OutVariables = [
-					{
-						Class = "Stingray.Flow.OutVariableBoolean"
-					}
-				]
-				SetUnit = {
-					Id = "a8a23bb4-caed-4ff8-8e32-cf55b5001269"
-				}
-				Type = "units/hub_elements/networked_boolean"
-				Unit = {
-				}
-				Width = 320
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "c35d413a-aade-4720-ad7b-f97f62a0e957"
-				InEvents = [
-					"Create"
-					"hide_helper_mesh"
-					"lua_changed"
-					"lua_hotjoin"
-					"Set False"
-					"Set To \"In Value\""
-					"Set True"
-				]
-				InVariableNames = [
-					"state"
-					"State Name"
-					"wait for manual create"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = false
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-						Value = true
-					}
-				]
-				NodeLocation = {
-					X = 6760
-					Y = 2900
-				}
-				OutEvents = [
-					"Changed"
-					"Changed to False"
-					"Changed to True"
-					"Created/Hotjoin"
-					"Created/Hotjoin False"
-					"Created/Hotjoin True"
-				]
-				OutVariableNames = [
-					"Out Value"
-				]
-				OutVariables = [
-					{
-						Class = "Stingray.Flow.OutVariableBoolean"
-					}
-				]
-				SetUnit = {
-					Id = "b793ad56-ea3b-4314-81b8-e0240e54f714"
-				}
-				Type = "units/hub_elements/networked_boolean"
-				Unit = {
-				}
-				Width = 320
-			}
-			{
-				Class = "Stingray.Flow.Relay"
-				Disable = {
-				}
-				Enable = {
-				}
-				Enabled = {
-				}
-				Id = "b6d25b64-4d8a-4f2e-a671-ca6d21b0d378"
-				In = {
-				}
-				NodeLocation = {
-					X = 7560
-					Y = 1080
-				}
-				Out = {
-				}
-				StartEnabled = {
-					Value = true
-				}
-				Toggle = {
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Relay"
-				Disable = {
-				}
-				Enable = {
-				}
-				Enabled = {
-				}
-				Id = "dc618f70-6010-4f60-9d08-fbf818bfd2b6"
-				In = {
-				}
-				NodeLocation = {
-					X = 7560
-					Y = 1540
-				}
-				Out = {
-				}
-				StartEnabled = {
-					Value = true
-				}
-				Toggle = {
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Relay"
-				Disable = {
-				}
-				Enable = {
-				}
-				Enabled = {
-				}
-				Id = "9ebb2eaa-75d3-4d2e-a314-1428453aca18"
-				In = {
-				}
-				NodeLocation = {
-					X = 7560
-					Y = 1980
-				}
-				Out = {
-				}
-				StartEnabled = {
-					Value = true
-				}
-				Toggle = {
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Relay"
-				Disable = {
-				}
-				Enable = {
-				}
-				Enabled = {
-				}
-				Id = "00a05d14-38cf-4c1c-ba24-f477fea61d7c"
-				In = {
-				}
-				NodeLocation = {
-					X = 7560
-					Y = 2420
-				}
-				Out = {
-				}
-				StartEnabled = {
-					Value = true
-				}
-				Toggle = {
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Relay"
-				Disable = {
-				}
-				Enable = {
-				}
-				Enabled = {
-				}
-				Id = "ee6b76c1-ae91-46cd-8985-c2481c7e2b29"
-				In = {
-				}
-				NodeLocation = {
-					X = 7560
-					Y = 2820
-				}
-				Out = {
-				}
-				StartEnabled = {
-					Value = true
-				}
-				Toggle = {
-				}
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Unit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "Scriptdata"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "current_difficulty"
-						}
-					}
-					{
-						Name = "Table"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Value"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 1
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Foundation/Script Data"
-				EnumArguments = [
-				]
-				FlowNodesResource = "script_flow_nodes/foundation/script_data_set_float"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "d7ae1079-5f25-4d61-b661-467acaa7a7c1"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Set Script Data - Float"
-				NodeLocation = {
-					X = 8240
-					Y = 1180
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Unit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "Scriptdata"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "current_difficulty"
-						}
-					}
-					{
-						Name = "Table"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Value"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 2
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Foundation/Script Data"
-				EnumArguments = [
-				]
-				FlowNodesResource = "script_flow_nodes/foundation/script_data_set_float"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "be8ffe87-440b-4eac-b9d4-6ffc090fbd7c"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Set Script Data - Float"
-				NodeLocation = {
-					X = 8240
-					Y = 1580
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Unit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "Scriptdata"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "current_difficulty"
-						}
-					}
-					{
-						Name = "Table"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Value"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 3
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Foundation/Script Data"
-				EnumArguments = [
-				]
-				FlowNodesResource = "script_flow_nodes/foundation/script_data_set_float"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "d7dfd482-c5dc-48ca-a8f0-ebb2021964fe"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Set Script Data - Float"
-				NodeLocation = {
-					X = 8240
-					Y = 1980
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Unit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "Scriptdata"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "current_difficulty"
-						}
-					}
-					{
-						Name = "Table"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Value"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 4
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Foundation/Script Data"
-				EnumArguments = [
-				]
-				FlowNodesResource = "script_flow_nodes/foundation/script_data_set_float"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "69eb2013-19e4-4fbf-9de2-21e085050d41"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Set Script Data - Float"
-				NodeLocation = {
-					X = 8240
-					Y = 2380
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Unit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "Scriptdata"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "current_difficulty"
-						}
-					}
-					{
-						Name = "Table"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Value"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-							Value = 5
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Foundation/Script Data"
-				EnumArguments = [
-				]
-				FlowNodesResource = "script_flow_nodes/foundation/script_data_set_float"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "009cec00-0960-4232-be7f-1e56605a0d7c"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Set Script Data - Float"
-				NodeLocation = {
-					X = 8220
-					Y = 2840
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "9e0ab349-ebab-4750-8b38-617d2f4a0ee3"
-				InEvents = [
-					"disable"
-					"level_spawn"
-					"lua_client_change_holly_cemetery"
-					"lua_client_hot_join_holly_forest"
-					"lua_client_hot_join_holly_magnus"
-					"lua_client_state_change_forest"
-					"lua_client_state_changed_magnus"
-					"lua_hot_join_holly_cemetery"
-					"lua_state_change"
-					"lua_state_hot_join"
-					"unit_registered"
-				]
-				InVariableNames = [
-					"holly_cemetery_rune"
-					"holly_forest_ambush_rune"
-					"holly_magnus_rune"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-				]
-				NodeLocation = {
-					X = 6960
-					Y = 100
-				}
-				OutEvents = [
-					"interact_success"
-				]
-				OutVariableNames = [
-				]
-				OutVariables = [
-				]
-				SetUnit = {
-					Id = "c93bf944-8963-4000-bbe3-1e2419d2069d"
-				}
-				Type = "units/gameplay/luckstone/luckstone_rune_device_01"
-				Unit = {
-				}
-				Width = 440
-			}
-			{
-				Arguments = [
-					{
-						Name = "AchievementName"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "holly_forest_ambush_rune"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Bulldozer/Progression"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "220e5cb1-c3de-49e8-959d-0c77e9691b40"
-				InEvents = [
-				]
-				IsQuery = true
-				Name = "Leader Achievement Completed"
-				NodeLocation = {
-					X = 6380
-					Y = -200
-				}
-				OutEvents = [
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "Value"
-						Type = "bool"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableBoolean"
-						}
-					}
-				]
-				Width = 320
-			}
-			{
-				Arguments = [
-					{
-						Name = "AchievementName"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "holly_cemetery_rune"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Bulldozer/Progression"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "66f21656-500d-4118-b51b-0b128c65f5e7"
-				InEvents = [
-				]
-				IsQuery = true
-				Name = "Leader Achievement Completed"
-				NodeLocation = {
-					X = 6380
-					Y = -300
-				}
-				OutEvents = [
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "Value"
-						Type = "bool"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableBoolean"
-						}
-					}
-				]
-				Width = 320
-			}
-			{
-				Arguments = [
-					{
-						Name = "AchievementName"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "holly_magnus_rune"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Bulldozer/Progression"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "3db05e60-d319-416e-9890-380e7e3530f6"
-				InEvents = [
-				]
-				IsQuery = true
-				Name = "Leader Achievement Completed"
-				NodeLocation = {
-					X = 6380
-					Y = -100
-				}
-				OutEvents = [
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "Value"
-						Type = "bool"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableBoolean"
-						}
-					}
-				]
-				Width = 320
-			}
-			{
-				Arguments = [
-					{
-						Name = "UseOcclusion"
-						Type = "bool"
-						Variable = {
-							Class = "Stingray.Flow.InVariableBoolean"
-						}
-					}
-					{
-						Name = "Unit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "UnitNode"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Position"
-						Type = "vector3"
-						Variable = {
-							Class = "Stingray.Flow.InVariableVector3"
-						}
-					}
-					{
-						Name = "ExistingSourceId"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-						}
-					}
-					{
-						Name = "Name"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "emitter_rune_interact_keep"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Audio/Wwise"
-				EnumArguments = [
-				]
-				FlowNodesResource = "core/wwise/wwise"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "49b56e10-f2d0-487e-90e9-917eddd11a85"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Wwise Trigger Event"
-				NodeLocation = {
-					X = 6240
-					Y = 1920
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "PlayingId"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableFloat"
-						}
-					}
-					{
-						Name = "SourceId"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableFloat"
-						}
-					}
-				]
-				Width = 160
 			}
 		]
 	}
@@ -5138,7 +3361,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 10
-				Y = 3e-06
+				Y = 3E-06
 				Z = 3.43492
 			}
 			Rot = {
@@ -5542,7 +3765,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -5582,7 +3805,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -5622,7 +3845,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -5662,7 +3885,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -5702,7 +3925,7 @@ editor_metadata = {
 				Z = 5.81918
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -5742,7 +3965,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -19423,7 +17646,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.996312
-				X = -7.5e-05
+				X = -7.5E-05
 				Y = 0.000875
 				Z = 0.085797
 			}
@@ -19542,7 +17765,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -19582,7 +17805,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -23905,7 +22128,7 @@ editor_metadata = {
 				W = -0.707107
 				X = 0.51466
 				Y = -0.484897
-				Z = 3.8e-05
+				Z = 3.8E-05
 			}
 			Scl = {
 				X = 0.484414
@@ -31225,7 +29448,7 @@ editor_metadata = {
 				W = -1
 				X = 0
 				Y = 0
-				Z = -1e-06
+				Z = -1E-06
 			}
 			Scl = {
 				X = 1
@@ -32064,7 +30287,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.720745
 				X = -0.001566
-				Y = 8.3e-05
+				Y = 8.3E-05
 				Z = 0.693198
 			}
 			Scl = {
@@ -36760,7 +34983,7 @@ editor_metadata = {
 				Z = 5.88327
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.707107
 				Z = 0.707107
@@ -38711,7 +36934,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.707107
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -39030,7 +37253,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -1e-06
+				X = -1E-06
 				Y = 0
 				Z = 0
 			}
@@ -49985,7 +48208,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2e-06
+				X = -2E-06
 				Y = 0
 				Z = 0
 			}
@@ -50055,8 +48278,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2e-06
-				Y = -2e-06
+				X = 2E-06
+				Y = -2E-06
 				Z = 1
 			}
 			Scl = {
@@ -50304,8 +48527,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2e-06
-				Y = -2e-06
+				X = 2E-06
+				Y = -2E-06
 				Z = 1
 			}
 			Scl = {
@@ -50373,8 +48596,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2e-06
-				Y = -2e-06
+				X = 2E-06
+				Y = -2E-06
 				Z = 1
 			}
 			Scl = {
@@ -50582,8 +48805,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1e-06
-				Y = -1e-06
+				X = -1E-06
+				Y = -1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -50652,8 +48875,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1e-06
-				Y = -1e-06
+				X = -1E-06
+				Y = -1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -50924,7 +49147,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2e-06
+				X = -2E-06
 				Y = 0
 				Z = 0
 			}
@@ -51574,8 +49797,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707106
-				X = -1e-06
-				Y = 1e-06
+				X = -1E-06
+				Y = 1E-06
 				Z = 0.707108
 			}
 			Scl = {
@@ -53583,8 +51806,8 @@ editor_metadata = {
 				Z = 5.69608688354492
 			}
 			Rot = {
-				W = 9.99999997475243e-07
-				X = -9.99999997475243e-07
+				W = 9.99999997475243E-07
+				X = -9.99999997475243E-07
 				Y = 0
 				Z = 1
 			}
@@ -53997,11 +52220,11 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
+				default_material = "units/materials/d/default_material"
+				fine_wood = "units/materials/f/fine_wood"
 				Generic_Wood = "units/materials/g/generic_wood_trims_02"
 				Metal = "units/materials/m/metal_trim_steel"
 				Wood = "units/materials/g/generic_wood_beams_01"
-				default_material = "units/materials/d/default_material"
-				fine_wood = "units/materials/f/fine_wood"
 			}
 			Name = "interactive_cosmetic_1"
 			OverridePoses = {
@@ -54533,8 +52756,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1e-06
-				Y = -1e-06
+				X = -1E-06
+				Y = -1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -55273,7 +53496,7 @@ editor_metadata = {
 			Rot = {
 				W = 0.453786
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.891111
 			}
 			Scl = {
@@ -55353,7 +53576,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -55393,7 +53616,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -57331,7 +55554,7 @@ editor_metadata = {
 			Path = "units/gameplay/lodestone_difficulty_interactable"
 			Pivot = {
 				X = 0.268744
-				Y = -2e-06
+				Y = -2E-06
 				Z = -0.178005
 			}
 			Pos = {
@@ -61740,7 +59963,7 @@ units = [
 		name = "inn_floor_wood_4x4m_01_23"
 		pos = [
 			10
-			3e-06
+			3E-06
 			3.43492
 		]
 		rot = [
@@ -62047,7 +60270,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -62077,7 +60300,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -62107,7 +60330,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -62137,7 +60360,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -62167,7 +60390,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -62197,7 +60420,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -72454,7 +70677,7 @@ units = [
 			0.641384
 		]
 		rot = [
-			-7.5e-05
+			-7.5E-05
 			0.000875
 			0.085797
 			-0.996312
@@ -72547,7 +70770,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -72577,7 +70800,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -75816,7 +74039,7 @@ units = [
 		rot = [
 			0.51466
 			-0.484897
-			3.8e-05
+			3.8E-05
 			-0.707107
 		]
 		scl = [
@@ -81306,7 +79529,7 @@ units = [
 		rot = [
 			0
 			0
-			-1e-06
+			-1E-06
 			-1
 		]
 		scl = [
@@ -81935,7 +80158,7 @@ units = [
 		]
 		rot = [
 			-0.001566
-			8.3e-05
+			8.3E-05
 			0.693198
 			-0.720745
 		]
@@ -85471,7 +83694,7 @@ units = [
 			0
 			0.707107
 			0.707107
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -86936,7 +85159,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.707107
 			-0.707107
 		]
@@ -87175,7 +85398,7 @@ units = [
 			3.76244
 		]
 		rot = [
-			-1e-06
+			-1E-06
 			0
 			0
 			-1
@@ -95803,7 +94026,7 @@ units = [
 			4.48498
 		]
 		rot = [
-			-2e-06
+			-2E-06
 			0
 			0
 			-1
@@ -95860,8 +94083,8 @@ units = [
 			2.12696
 		]
 		rot = [
-			2e-06
-			-2e-06
+			2E-06
+			-2E-06
 			1
 			0
 		]
@@ -96063,8 +94286,8 @@ units = [
 			2.06178
 		]
 		rot = [
-			2e-06
-			-2e-06
+			2E-06
+			-2E-06
 			1
 			0
 		]
@@ -96120,8 +94343,8 @@ units = [
 			2.07534
 		]
 		rot = [
-			2e-06
-			-2e-06
+			2E-06
+			-2E-06
 			1
 			0
 		]
@@ -96294,8 +94517,8 @@ units = [
 			2.40859
 		]
 		rot = [
-			-1e-06
-			-1e-06
+			-1E-06
+			-1E-06
 			0.707107
 			-0.707107
 		]
@@ -96352,8 +94575,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1e-06
-			-1e-06
+			-1E-06
+			-1E-06
 			0.707107
 			-0.707107
 		]
@@ -96562,7 +94785,7 @@ units = [
 			1.74383
 		]
 		rot = [
-			-2e-06
+			-2E-06
 			0
 			0
 			-1
@@ -97051,8 +95274,8 @@ units = [
 			5.88232
 		]
 		rot = [
-			-1e-06
-			1e-06
+			-1E-06
+			1E-06
 			0.707108
 			-0.707106
 		]
@@ -98575,10 +96798,10 @@ units = [
 			5.69608688354492
 		]
 		rot = [
-			-9.99999997475243e-07
+			-9.99999997475243E-07
 			0
 			1
-			9.99999997475243e-07
+			9.99999997475243E-07
 		]
 		scl = [
 			1
@@ -98897,11 +97120,11 @@ units = [
 		}
 		material = ""
 		materials = {
+			default_material = "units/materials/d/default_material"
+			fine_wood = "units/materials/f/fine_wood"
 			Generic_Wood = "units/materials/g/generic_wood_trims_02"
 			Metal = "units/materials/m/metal_trim_steel"
 			Wood = "units/materials/g/generic_wood_beams_01"
-			default_material = "units/materials/d/default_material"
-			fine_wood = "units/materials/f/fine_wood"
 		}
 		name = "interactive_cosmetic_1"
 		pos = [
@@ -99311,8 +97534,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1e-06
-			-1e-06
+			-1E-06
+			-1E-06
 			0.707107
 			-0.707107
 		]
@@ -99876,7 +98099,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.891111
 			0.453786
 		]
@@ -99936,7 +98159,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.808072
 			-0.589083
 		]
@@ -99966,7 +98189,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.808072
 			-0.589083
 		]
