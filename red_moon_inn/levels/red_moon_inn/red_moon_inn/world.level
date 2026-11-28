@@ -1789,7 +1789,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 0.474182
+			InterestPointDistance = 14.180094
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -1798,19 +1798,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -4.833497
-				Y = -1.811704
-				Z = 2.523449
+				X = 3.82299
+				Y = 10.5165
+				Z = 1.879717
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.996014
-				X = 0.075197
-				Y = 0.003615
-				Z = -0.047837
+				W = -0.651174
+				X = -0.079282
+				Y = 0.09123
+				Z = 0.749242
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.1314
+			TranslationSpeed = 0.1313
 		}
 	}
 	Triggers = [
@@ -51777,10 +51777,10 @@ editor_metadata = {
 				Z = 1.433999
 			}
 			Rot = {
-				W = -0.707106781186548
+				W = -0.564989
 				X = 0
 				Y = 0
-				Z = 0.707106781186547
+				Z = 0.825098
 			}
 			Scl = {
 				X = 1
@@ -54454,8 +54454,8 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.67
-				Y = 9.479999
-				Z = 2.965999
+				Y = 9.419997
+				Z = 3.025999
 			}
 			Rot = {
 				W = -0.707107
@@ -54464,9 +54464,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Scl = {
-				X = 0.583225
+				X = 0.638769
 				Y = 1
-				Z = 0.583225
+				Z = 0.579015
 			}
 			ScriptData = {
 			}
@@ -56463,6 +56463,432 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/gameplay/luckstone/luckstone_rune_device_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2160a45e-0c69-4460-88dc-ca881f42ef7e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 6.371444
+				Y = 10.83687
+				Z = 0.309
+			}
+			Rot = {
+				W = -0.561489
+				X = 0
+				Y = 0
+				Z = -0.827484
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "versus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e4fe3212-037b-4c90-9189-97911d478f49"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_005"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 6.350076
+				Y = 9.744994
+				Z = 0.309
+			}
+			Rot = {
+				W = -0.743467
+				X = 0
+				Y = 0
+				Z = -0.668772
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "versus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "642ec84c-493c-4e8f-82b5-684f78ae092d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_006"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 6.264632
+				Y = 8.939513
+				Z = 0.309
+			}
+			Rot = {
+				W = -0.897117
+				X = 0
+				Y = 0
+				Z = -0.441793
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "versus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e8fb27c4-299f-4022-bc81-cbadeca753f0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_007"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 6.892103
+				Y = 8.065853
+				Z = 0.309
+			}
+			Rot = {
+				W = -0.964353
+				X = 0
+				Y = 0
+				Z = -0.26462
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "versus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4f5ae392-4b3a-490a-b5de-b1a0d9fdb0d6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_008"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 4.615926
+				Y = 9.503275
+				Z = -4.024
+			}
+			Rot = {
+				W = -0.866769
+				X = 0
+				Y = 0
+				Z = -0.498709
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "deus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0f182c25-65c4-4c96-979b-23de14c6d4b1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_009"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.097325
+				Y = 11.009289
+				Z = -4.791
+			}
+			Rot = {
+				W = -0.592382
+				X = 0
+				Y = 0
+				Z = -0.805657
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "deus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "47616550-9be8-4ea5-911e-c9b41bcde815"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_010"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 4.534986
+				Y = 10.766932
+				Z = -3.531
+			}
+			Rot = {
+				W = -0.592382
+				X = 0
+				Y = 0
+				Z = -0.805657
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "deus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0cc6b581-40c2-44dd-bc16-d7bf63dcddc6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_011"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.500001
+				Y = 9.74
+				Z = -4.791
+			}
+			Rot = {
+				W = -0.790003
+				X = 0
+				Y = 0
+				Z = -0.613103
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				from_game_mode = "deus"
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "62e68462-2f55-408c-a74e-2e49704c615a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "black_fog_plane_01_001"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 7.67
+				Y = 9.469998
+				Z = 3.065999
+			}
+			Rot = {
+				W = -0.707107
+				X = -0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.638769
+				Y = 1
+				Z = 0.673606
+			}
+			ScriptData = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e22f5830-fe03-496c-859d-8f77c3e07613"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "black_fog_plane_01_002"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 7.67
+				Y = 9.469998
+				Z = 3.045999
+			}
+			Rot = {
+				W = -0.707107
+				X = -0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.638769
+				Y = 1
+				Z = 0.651756
+			}
+			ScriptData = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "21f8f6c8-102b-4a02-90ab-7af09feac50e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "black_fog_plane_01_003"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 7.67
+				Y = 9.389997
+				Z = 3.085999
+			}
+			Rot = {
+				W = -0.707107
+				X = -0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.638769
+				Y = 1
+				Z = 0.574656
+			}
+			ScriptData = {
+			}
+			Type = "units/fog/black_fog_plane_01"
 		}
 	]
 	Volumes = [
@@ -96021,8 +96447,8 @@ units = [
 		rot = [
 			0
 			0
-			0.707106781186547
-			-0.707106781186548
+			0.825098
+			-0.564989
 		]
 		scl = [
 			1
@@ -98044,8 +98470,8 @@ units = [
 		name = "black_fog_plane_01"
 		pos = [
 			7.67
-			9.479999
-			2.965999
+			9.419997
+			3.025999
 		]
 		rot = [
 			-0.707107
@@ -98054,9 +98480,9 @@ units = [
 			-0.707107
 		]
 		scl = [
-			0.583225
+			0.638769
 			1
-			0.583225
+			0.579015
 		]
 		type = "units/fog/black_fog_plane_01"
 	}
@@ -99565,6 +99991,344 @@ units = [
 			1
 		]
 		type = "units/gameplay/luckstone/luckstone_rune_device_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "versus"
+		}
+		id = "2160a45e-0c69-4460-88dc-ca881f42ef7e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint"
+		pos = [
+			6.371444
+			10.83687
+			0.309
+		]
+		rot = [
+			0
+			0
+			-0.827484
+			-0.561489
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "versus"
+		}
+		id = "e4fe3212-037b-4c90-9189-97911d478f49"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_005"
+		pos = [
+			6.350076
+			9.744994
+			0.309
+		]
+		rot = [
+			0
+			0
+			-0.668772
+			-0.743467
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "versus"
+		}
+		id = "642ec84c-493c-4e8f-82b5-684f78ae092d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_006"
+		pos = [
+			6.264632
+			8.939513
+			0.309
+		]
+		rot = [
+			0
+			0
+			-0.441793
+			-0.897117
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "versus"
+		}
+		id = "e8fb27c4-299f-4022-bc81-cbadeca753f0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_007"
+		pos = [
+			6.892103
+			8.065853
+			0.309
+		]
+		rot = [
+			0
+			0
+			-0.26462
+			-0.964353
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "deus"
+		}
+		id = "4f5ae392-4b3a-490a-b5de-b1a0d9fdb0d6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_008"
+		pos = [
+			4.615926
+			9.503275
+			-4.024
+		]
+		rot = [
+			0
+			0
+			-0.498709
+			-0.866769
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "deus"
+		}
+		id = "0f182c25-65c4-4c96-979b-23de14c6d4b1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_009"
+		pos = [
+			3.097325
+			11.009289
+			-4.791
+		]
+		rot = [
+			0
+			0
+			-0.805657
+			-0.592382
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "deus"
+		}
+		id = "47616550-9be8-4ea5-911e-c9b41bcde815"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_010"
+		pos = [
+			4.534986
+			10.766932
+			-3.531
+		]
+		rot = [
+			0
+			0
+			-0.805657
+			-0.592382
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			from_game_mode = "deus"
+		}
+		id = "0cc6b581-40c2-44dd-bc16-d7bf63dcddc6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_011"
+		pos = [
+			3.500001
+			9.74
+			-4.791
+		]
+		rot = [
+			0
+			0
+			-0.613103
+			-0.790003
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "62e68462-2f55-408c-a74e-2e49704c615a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "black_fog_plane_01_001"
+		pos = [
+			7.67
+			9.469998
+			3.065999
+		]
+		rot = [
+			-0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			0.638769
+			1
+			0.673606
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e22f5830-fe03-496c-859d-8f77c3e07613"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "black_fog_plane_01_002"
+		pos = [
+			7.67
+			9.469998
+			3.045999
+		]
+		rot = [
+			-0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			0.638769
+			1
+			0.651756
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "21f8f6c8-102b-4a02-90ab-7af09feac50e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "black_fog_plane_01_003"
+		pos = [
+			7.67
+			9.389997
+			3.085999
+		]
+		rot = [
+			-0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			0.638769
+			1
+			0.574656
+		]
+		type = "units/fog/black_fog_plane_01"
 	}
 	{
 		cameras = {
