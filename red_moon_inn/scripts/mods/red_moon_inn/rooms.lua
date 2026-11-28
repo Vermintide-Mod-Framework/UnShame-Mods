@@ -52,11 +52,27 @@ local function wanted_rooms()
 	return wanted
 end
 
+-- A player in a room that goes would fall through it. As in Vermintide 1, the players in the room's volume are moved out first:
+-- here to the room's anchor, in front of its door. Each machine moves the players it controls, and the server its bots.
+local function move_out(room, anchor)
+	local is_server = Managers.player.is_server
+
+	for _, player in pairs(Managers.player:players()) do
+		local unit = player.player_unit
+
+		if (player.local_player or player.bot_player and is_server) and Unit.alive(unit)
+				and Level.is_point_inside_volume(room.level, "room_volume", POSITION_LOOKUP[unit]) then
+			ScriptUnit.extension(unit, "locomotion_system"):teleport_to(anchor.position:unbox())
+		end
+	end
+end
+
 local function update_rooms(world)
 	local wanted = wanted_rooms()
 
 	for room_id, room in pairs(rooms) do
 		if wanted[room_id] ~= room.level_name then
+			move_out(room, anchors[room_id])
 			World.destroy_level(world, room.level)
 
 			rooms[room_id] = nil
