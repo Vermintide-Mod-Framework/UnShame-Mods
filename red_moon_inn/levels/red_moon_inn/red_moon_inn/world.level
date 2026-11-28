@@ -1789,7 +1789,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 20.382751
+			InterestPointDistance = 19.106329
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -1798,19 +1798,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -6.941149
-				Y = -6.764628
-				Z = 2.444118
+				X = -4.070415
+				Y = 0.414004
+				Z = 2.630784
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.954763
-				X = -0.052705
-				Y = 0.016135
-				Z = 0.292215
+				W = -0.965547
+				X = 0.195581
+				Y = -0.034075
+				Z = 0.168241
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.05843
+			TranslationSpeed = 0.131467
 		}
 	}
 	Triggers = [
@@ -16739,46 +16739,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "eb9582ad-e351-5124-b413-a21eb67926be"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_prop_chest_vt1_389"
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_prop_chest"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -5.74112
-				Y = -10.939
-				Z = 0.898
-			}
-			Rot = {
-				W = -0.382684
-				X = 0
-				Y = 0
-				Z = 0.923879
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_prop_chest"
-		}
-		{
-			Cameras = {
-			}
 			Id = "7d1a33d6-f6c0-5ddd-9faa-9135e48ba597"
 			Layer = "Default"
 			Lights = {
@@ -21855,46 +21815,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "05936586-eb19-5d73-886a-b389e7b10c8c"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_prop_wood_drawer_01_1"
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_prop_wood_drawer_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -5.30359
-				Y = -9.69209
-				Z = 0.926
-			}
-			Rot = {
-				W = 0.34202
-				X = 0
-				Y = 0
-				Z = 0.939693
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_prop_wood_drawer_01"
 		}
 		{
 			Cameras = {
@@ -69145,36 +69065,6 @@ units = [
 		}
 		data = {
 		}
-		id = "eb9582ad-e351-5124-b413-a21eb67926be"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_prop_chest_vt1_389"
-		pos = [
-			-5.74112
-			-10.939
-			0.898
-		]
-		rot = [
-			0
-			0
-			0.923879
-			-0.382684
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/generic/generic_prop_chest"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "7d1a33d6-f6c0-5ddd-9faa-9135e48ba597"
 		lights = {
 		}
@@ -72979,36 +72869,6 @@ units = [
 			0.35423
 		]
 		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "05936586-eb19-5d73-886a-b389e7b10c8c"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_prop_wood_drawer_01_1"
-		pos = [
-			-5.30359
-			-9.69209
-			0.926
-		]
-		rot = [
-			0
-			0
-			0.939693
-			0.34202
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/generic/generic_prop_wood_drawer_01"
 	}
 	{
 		cameras = {
