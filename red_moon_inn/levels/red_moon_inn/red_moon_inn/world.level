@@ -1466,6 +1466,296 @@ editor_metadata = {
 			}
 			Spawn = false
 		}
+		{
+			Effect = "fx/gameplay_difficulty_cataclysm_eye_01"
+			Id = "e1153d9d-5199-45ba-8034-0b632c4cd50b"
+			Layer = "Default"
+			Name = "gameplay_difficulty_cataclysm_eye_02"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.081064
+				Y = -10.317867
+				Z = 1.472565
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_legend_eye_01"
+			Id = "f0edca3a-7261-463b-91d0-9853468667aa"
+			Layer = "fx"
+			Name = "gameplay_difficulty_legend_eye_01_002"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.051181
+				Y = -10.108198
+				Z = 1.467614
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_veteran_eye_01"
+			Id = "c09f3ca6-9764-45bd-a108-93ac454d28c9"
+			Layer = "fx"
+			Name = "gameplay_difficulty_veteran_eye_01_002"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.981658
+				Y = -9.690173
+				Z = 1.450512
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_recruit_eye_01"
+			Id = "88ed5ebd-6731-45a6-94b5-815f3f21c8d6"
+			Layer = "fx"
+			Name = "gameplay_difficulty_recruit_eye_01_002"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.949985
+				Y = -9.481441
+				Z = 1.44352
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_champion_eye_01"
+			Id = "5db994fb-ddfd-4ebb-8217-0361e065b266"
+			Layer = "fx"
+			Name = "gameplay_difficulty_champion_eye_01"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.007756
+				Y = -9.833539
+				Z = 1.455595
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_legend_eye_01"
+			Id = "92b0992e-69bd-451d-8ca6-23d50b28df46"
+			Layer = "fx"
+			Name = "gameplay_difficulty_legend_eye_01"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.041954
+				Y = -10.04372
+				Z = 1.466088
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_veteran_eye_01"
+			Id = "851c4fcc-0d0a-4b57-be8b-f9a0bacd6afd"
+			Layer = "fx"
+			Name = "gameplay_difficulty_veteran_eye_01"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.972432
+				Y = -9.625698
+				Z = 1.448996
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_recruit_eye_01"
+			Id = "f0054ece-5efb-4a55-a6e7-0632a2471b26"
+			Layer = "fx"
+			Name = "gameplay_difficulty_recruit_eye_01"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.940764
+				Y = -9.416958
+				Z = 1.442004
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_champion_eye_01"
+			Id = "60d51e1f-5a93-4c90-ba86-7c60c982ac08"
+			Layer = "fx"
+			Name = "gameplay_difficulty_champion_eye_01_002"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.016978
+				Y = -9.898026
+				Z = 1.457113
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
+		{
+			Effect = "fx/gameplay_difficulty_cataclysm_eye_01"
+			Id = "14cb1e86-7bf3-4c50-8f2b-e3e18af40132"
+			Layer = "Default"
+			Name = "gameplay_difficulty_cataclysm_eye_01"
+			Path = "particleeffect"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.071926
+				Y = -10.25344
+				Z = 1.471039
+			}
+			Rot = {
+				W = -0.737325
+				X = -0.164184
+				Y = -0.157479
+				Z = -0.636079
+			}
+			Scl = {
+				X = 0.1
+				Y = 0.1
+				Z = 0.1
+			}
+			Spawn = true
+		}
 	]
 	PositionMarkers = [
 	]
@@ -1499,7 +1789,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 24.505404
+			InterestPointDistance = 20.382751
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -1508,19 +1798,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -3.220236
-				Y = -0.249494
-				Z = 2.868046
+				X = -6.941149
+				Y = -6.764628
+				Z = 2.444118
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.993649
-				X = -0.096842
-				Y = -0.005556
-				Z = -0.057025
+				W = -0.954763
+				X = -0.052705
+				Y = 0.016135
+				Z = 0.292215
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.087644
+			TranslationSpeed = 0.05843
 		}
 	}
 	Triggers = [
@@ -54141,7 +54431,7 @@ editor_metadata = {
 			Pos = {
 				X = -9.63731
 				Y = -10.464603
-				Z = 0.963
+				Z = 0.903
 			}
 			Rot = {
 				W = -1
@@ -54152,7 +54442,7 @@ editor_metadata = {
 			Scl = {
 				X = 0.990584
 				Y = 0.990584
-				Z = 0.990584
+				Z = 1.285416
 			}
 			ScriptData = {
 				always_activated = true
@@ -54161,50 +54451,6 @@ editor_metadata = {
 				game_start_time = 4
 			}
 			Type = "units/gameplay/end_zone/end_zone_03_inn"
-		}
-		{
-			Cameras = {
-			}
-			Id = "6ff937c6-6c53-49fb-9e2d-fc6c2280ce7e"
-			Layer = "fog"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "fog_volume_1"
-			OverridePoses = {
-			}
-			Path = "core/volumetrics/units/fog_volume"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -7.65
-				Y = -8.929999
-				Z = 1.475999
-			}
-			Rot = {
-				W = 0.370115
-				X = 0
-				Y = 0
-				Z = 0.928986
-			}
-			Scl = {
-				X = 1
-				Y = 1.6867
-				Z = 1.95278
-			}
-			ScriptData = {
-				"FogProperties.albedo[0]" = 1.2
-				"FogProperties.albedo[1]" = 1
-				"FogProperties.albedo[2]" = 1
-				"FogProperties.falloff[0]" = 0.1
-				"FogProperties.falloff[1]" = 0.1
-				"FogProperties.falloff[2]" = 0.1
-			}
-			Type = "core/volumetrics/units/fog_volume"
 		}
 		{
 			Cameras = {
@@ -54435,6 +54681,1708 @@ editor_metadata = {
 			ScriptData = {
 			}
 			Type = "units/props/inn/props_generic_stein_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e1c941b1-3bb7-4d8f-92bb-ac485a1950b0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_031"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.955359
+				Y = -9.51364
+				Z = 1.188824
+			}
+			Rot = {
+				W = 0.015332
+				X = -0.65157
+				Y = 0.757098
+				Z = -0.044986
+			}
+			Scl = {
+				X = 0.710991
+				Y = 0.710991
+				Z = 0.710991
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "348394dc-f144-43ef-ac53-56ae7f36bd18"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_skull_01_005"
+			OverridePoses = {
+			}
+			Path = "units/props/skulls/prop_skull_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.94698
+				Y = -10.692065
+				Z = 1.01973
+			}
+			Rot = {
+				W = 0.314518
+				X = -0.020151
+				Y = 0.014517
+				Z = 0.948927
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/skulls/prop_skull_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "33303241-3108-4add-baa9-575ec9f7115c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_019"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.077985
+				Y = -9.965883
+				Z = 1.019898
+			}
+			Rot = {
+				W = -0.70974
+				X = -0.685035
+				Y = 0.127991
+				Z = 0.103027
+			}
+			Scl = {
+				X = 0.757771
+				Y = 1.0689
+				Z = 1.0689
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5e6f2c19-17dd-4bfa-8b15-9c3e0252ac44"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_036"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.851868
+				Y = -9.830467
+				Z = 1.177988
+			}
+			Rot = {
+				W = 0.020667
+				X = 0.99553
+				Y = -0.081616
+				Z = 0.042795
+			}
+			Scl = {
+				X = 0.933649
+				Y = 0.692487
+				Z = 0.933649
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3c027b50-2cc1-4bed-b679-332b1bb4eac2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_library_book_07_002"
+			OverridePoses = {
+			}
+			Path = "units/props/library/prop_library_book_07"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.698247
+				Y = -10.383414
+				Z = 1.017752
+			}
+			Rot = {
+				W = 0.335424
+				X = 0.610683
+				Y = -0.319754
+				Z = 0.642117
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/library/prop_library_book_07"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a1c80631-2ec4-46fa-82aa-087673851ccb"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_009"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.417506
+				Y = -10.689651
+				Z = 1.196256
+			}
+			Rot = {
+				W = -0.543589
+				X = -0.435838
+				Y = 0.541142
+				Z = -0.470874
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d64f8bb6-814a-4d78-b7f7-6c2ec45f424f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_023"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.654648
+				Y = -10.533195
+				Z = 1.481602
+			}
+			Rot = {
+				W = -0.768814
+				X = -0.000546
+				Y = 0.066648
+				Z = -0.63599
+			}
+			Scl = {
+				X = 0.875314
+				Y = 0.875314
+				Z = 0.875314
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5e2530e8-547c-476f-8379-7f33f53661a5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_027"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.181399
+				Y = -10.224663
+				Z = 1.028567
+			}
+			Rot = {
+				W = -0.569068
+				X = -0.506906
+				Y = -0.472164
+				Z = -0.443023
+			}
+			Scl = {
+				X = 0.757771
+				Y = 1.0689
+				Z = 1.0689
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5c7a3ddc-581e-4ba6-9bee-d82566672381"
+			Layer = "Default"
+			Lights = {
+				light = {
+					BoxMax = {
+						X = 10
+						Y = 10
+						Z = 10
+					}
+					BoxMin = {
+						X = -10
+						Y = 0
+						Z = -10
+					}
+					CastShadows = true
+					Color = {
+						A = 255
+						B = 28
+						G = 100
+						R = 255
+					}
+					FalloffEnd = 2
+					FalloffExponent = 0
+					FalloffStart = 0
+					Intensity = 0.05
+					Material = ""
+					MaterialResource = ""
+					SpotAngleEnd = 0
+					SpotAngleStart = 0
+					Type = "omni"
+					VolumetricIntensity = 1
+				}
+			}
+			MaterialSlots = {
+			}
+			Name = "flickering_light_fire_small_intense"
+			OverridePoses = {
+			}
+			Path = "units/lights/flickering_light_fire_small_intense"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.309228
+				Y = -9.321767
+				Z = 1.21815
+			}
+			Rot = {
+				W = -0.959537
+				X = 0.023396
+				Y = 0.008331
+				Z = -0.280485
+			}
+			Scl = {
+				X = 0.092643
+				Y = 0.092643
+				Z = 0.092643
+			}
+			ScriptData = {
+			}
+			Type = "units/lights/flickering_light_fire_small_intense"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b0a09085-d226-4aae-9636-79f562c8a5f8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_016"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.784583
+				Y = -9.900975
+				Z = 1.732956
+			}
+			Rot = {
+				W = -0.773251
+				X = 0.024791
+				Y = -0.001488
+				Z = -0.633613
+			}
+			Scl = {
+				X = 0.433769
+				Y = 0.621325
+				Z = 0.621325
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ec9e9905-b474-48f5-9779-a39a3c08af25"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_032"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.955666
+				Y = -10.065223
+				Z = 1.215847
+			}
+			Rot = {
+				W = 0.042845
+				X = 0.083989
+				Y = 0.995333
+				Z = -0.020566
+			}
+			Scl = {
+				X = 0.851127
+				Y = 0.851127
+				Z = 0.549938
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3cb29ff5-dc10-41d4-8d97-c169f2bfd5f4"
+			Layer = "Default"
+			Lights = {
+				light = {
+					BoxMax = {
+						X = 10
+						Y = 10
+						Z = 10
+					}
+					BoxMin = {
+						X = -10
+						Y = 0
+						Z = -10
+					}
+					CastShadows = true
+					Color = {
+						A = 255
+						B = 28
+						G = 100
+						R = 255
+					}
+					FalloffEnd = 2
+					FalloffExponent = 0
+					FalloffStart = 0
+					Intensity = 0.05
+					Material = ""
+					MaterialResource = ""
+					SpotAngleEnd = 0
+					SpotAngleStart = 0
+					Type = "omni"
+					VolumetricIntensity = 1
+				}
+			}
+			MaterialSlots = {
+			}
+			Name = "flickering_light_fire_small_intense_002"
+			OverridePoses = {
+			}
+			Path = "units/lights/flickering_light_fire_small_intense"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.428533
+				Y = -10.484868
+				Z = 1.300853
+			}
+			Rot = {
+				W = -0.959537
+				X = 0.023396
+				Y = 0.008331
+				Z = -0.280485
+			}
+			Scl = {
+				X = 0.092643
+				Y = 0.092643
+				Z = 0.092643
+			}
+			ScriptData = {
+			}
+			Type = "units/lights/flickering_light_fire_small_intense"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7953d49c-2a48-41df-9903-62d08a58832f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_candle_01_069"
+			OverridePoses = {
+			}
+			Path = "units/props/candles/prop_candle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.427568
+				Y = -10.488454
+				Z = 1.061665
+			}
+			Rot = {
+				W = -0.999689
+				X = 0.020088
+				Y = 0.014604
+				Z = 0.002075
+			}
+			Scl = {
+				X = 0.667951
+				Y = 0.667951
+				Z = 0.667951
+			}
+			ScriptData = {
+			}
+			Type = "units/props/candles/prop_candle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "30b77eb5-7bb5-4940-9959-fb63a59355d3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "lodestone_difficulty_interactable"
+			OverridePoses = {
+			}
+			Path = "units/gameplay/lodestone_difficulty_interactable"
+			Pivot = {
+				X = 0.268744
+				Y = -2E-06
+				Z = -0.178005
+			}
+			Pos = {
+				X = -5.944618
+				Y = -10.437731
+				Z = 1.685175
+			}
+			Rot = {
+				W = -0.74303
+				X = -0.162758
+				Y = -0.158951
+				Z = -0.629406
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				"interaction_data.interaction_type" = "difficulty_selection_access"
+				interaction_enabled = false
+			}
+			Type = "units/gameplay/lodestone_difficulty_interactable"
+		}
+		{
+			Cameras = {
+			}
+			Id = "49ea29d2-750f-4065-9161-cbf93ac865f5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_030"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.699585
+				Y = -9.478573
+				Z = 1.718425
+			}
+			Rot = {
+				W = -0.773251
+				X = 0.024791
+				Y = -0.001488
+				Z = -0.633613
+			}
+			Scl = {
+				X = 0.433769
+				Y = 0.621325
+				Z = 0.621325
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "12d71fd3-4e77-4f74-94ad-51e3186ef3d9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_033"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.020277
+				Y = -10.299287
+				Z = 1.221477
+			}
+			Rot = {
+				W = 0.042663
+				X = 0.075237
+				Y = 0.996032
+				Z = -0.020944
+			}
+			Scl = {
+				X = 0.724786
+				Y = 0.724786
+				Z = 0.724786
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2f98fd3c-ebbf-4099-b3b1-1343cbcc5adc"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_038"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.770874
+				Y = -10.487489
+				Z = 1.168341
+			}
+			Rot = {
+				W = -0.63004
+				X = -0.539365
+				Y = 0.438034
+				Z = -0.346788
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b214081e-0ba0-4d2d-b635-2a680c557f7c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_022"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.668586
+				Y = -10.67117
+				Z = 1.191809
+			}
+			Rot = {
+				W = -0.640241
+				X = -0.336992
+				Y = 0.485524
+				Z = -0.490708
+			}
+			Scl = {
+				X = 0.763295
+				Y = 0.763295
+				Z = 0.763295
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "544e3f3d-4e00-45ca-b3d8-63d548c3b9e4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "wizard_prop_scroll_11"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_prop_scroll_11"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.322959
+				Y = -9.626632
+				Z = 1.110591
+			}
+			Rot = {
+				W = -0.98771
+				X = 0.022125
+				Y = 0.011283
+				Z = -0.154313
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_prop_scroll_11"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7e9325ea-f830-4c9c-b4df-341d3a699fc6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "networked_boolean_lodestone_difficulty_03"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/networked_boolean"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.103601
+				Y = -9.834556
+				Z = 1.73421
+			}
+			Rot = {
+				W = -0.641139
+				X = 0.001731
+				Y = 0.024774
+				Z = 0.767023
+			}
+			Scl = {
+				X = 0.325058
+				Y = 0.325058
+				Z = 0.325058
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/networked_boolean"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6c4183b6-ee05-4dbe-ae1c-4f341b753c57"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "brush_wizard_paper_08"
+			OverridePoses = {
+			}
+			Path = "units/brushes/wizard/brush_wizard_paper_08"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.650672
+				Y = -9.374388
+				Z = 1.812332
+			}
+			Rot = {
+				W = -0.416787
+				X = -0.004847
+				Y = 0.024358
+				Z = 0.908665
+			}
+			Scl = {
+				X = 0.451173
+				Y = 0.451173
+				Z = 0.451173
+			}
+			ScriptData = {
+			}
+			Type = "units/brushes/wizard/brush_wizard_paper_08"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c76fa373-d200-4fad-b11e-bf043b19ca12"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "networked_boolean_lodestone_difficulty_02"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/networked_boolean"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.066645
+				Y = -9.630186
+				Z = 1.727006
+			}
+			Rot = {
+				W = -0.641139
+				X = 0.001731
+				Y = 0.024774
+				Z = 0.767023
+			}
+			Scl = {
+				X = 0.325058
+				Y = 0.325058
+				Z = 0.325058
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/networked_boolean"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3e1ebf24-08c8-464f-9fc7-d63cb7d029eb"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_010"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.084119
+				Y = -10.497394
+				Z = 1.186374
+			}
+			Rot = {
+				W = -0.63004
+				X = -0.539365
+				Y = 0.438034
+				Z = -0.346788
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "339086c7-1a5b-4680-8687-2aa628887a94"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_034"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.227377
+				Y = -10.188119
+				Z = 1.014289
+			}
+			Rot = {
+				W = -0.996596
+				X = 0.01891
+				Y = 0.0161
+				Z = 0.078608
+			}
+			Scl = {
+				X = 0.855786
+				Y = 0.855786
+				Z = 0.855786
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1e3c7b8a-1707-4367-aa46-e22b7dfb049b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "networked_boolean_lodestone_difficulty_01"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/networked_boolean"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.028602
+				Y = -9.419907
+				Z = 1.719655
+			}
+			Rot = {
+				W = -0.641139
+				X = 0.001731
+				Y = 0.024774
+				Z = 0.767023
+			}
+			Scl = {
+				X = 0.325058
+				Y = 0.325058
+				Z = 0.325058
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/networked_boolean"
+		}
+		{
+			Cameras = {
+			}
+			Id = "00f7f468-6876-464c-b750-5a6ee65d8cd0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_candle_02_079"
+			OverridePoses = {
+			}
+			Path = "units/props/candles/prop_candle_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.365464
+				Y = -10.606791
+				Z = 1.068238
+			}
+			Rot = {
+				W = -0.851497
+				X = 0.024765
+				Y = 0.001863
+				Z = -0.523771
+			}
+			Scl = {
+				X = 0.600902
+				Y = 0.600902
+				Z = 0.600902
+			}
+			ScriptData = {
+			}
+			Type = "units/props/candles/prop_candle_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a4e19ce3-c15c-4f00-b2f1-4f7935dfb2db"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_029"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.74831
+				Y = -9.678615
+				Z = 1.720937
+			}
+			Rot = {
+				W = 0.086774
+				X = -0.016254
+				Y = 0.018778
+				Z = 0.995918
+			}
+			Scl = {
+				X = 0.440473
+				Y = 0.621325
+				Z = 0.621325
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "916f2701-80f1-4589-a732-186a2c25d7f3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_021"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.326113
+				Y = -9.650901
+				Z = 0.981607
+			}
+			Rot = {
+				W = -0.812849
+				X = 0.024836
+				Y = 0.000128
+				Z = -0.581944
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9c18df68-b2fa-41e3-aa17-d9263ce8bc25"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_018"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.033972
+				Y = -9.594484
+				Z = 1.006224
+			}
+			Rot = {
+				W = -0.52924
+				X = 0.564303
+				Y = 0.446979
+				Z = -0.449084
+			}
+			Scl = {
+				X = 1.0689
+				Y = 1.0689
+				Z = 1.0689
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "feff8083-95ee-4e89-88b5-b670e7fe588d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_013"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.89298
+				Y = -9.26333
+				Z = 1.12301
+			}
+			Rot = {
+				W = -0.627563
+				X = -0.536244
+				Y = 0.44185
+				Z = -0.351249
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4955f7f7-7801-45bb-bb95-0c85b0a0877b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_012"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.739517
+				Y = -9.277292
+				Z = 1.516905
+			}
+			Rot = {
+				W = -0.627563
+				X = -0.536244
+				Y = 0.44185
+				Z = -0.351249
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "456a8210-f722-458e-b470-0ebfb2872c9d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "interactable_text_only_lodestone"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/interactable_text_only"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.517314
+				Y = -9.96956
+				Z = 1.756399
+			}
+			Rot = {
+				W = 0.109061
+				X = -0.016671
+				Y = 0.01841
+				Z = 0.993725
+			}
+			Scl = {
+				X = 0.26273
+				Y = 0.26273
+				Z = 0.259795
+			}
+			ScriptData = {
+				"interaction_data.camera_interaction_name" = "interactable_text_only_lodestone_camera"
+				"interaction_data.hide_character" = true
+				"interaction_data.hud_description" = "interaction_lodestone"
+				"interaction_data.hud_text_line_1" = "interaction_lodestone"
+				"interaction_data.hud_text_line_2" = "keep_lodestone_rune_01"
+			}
+			Type = "units/gamemode/interactable_text_only"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a3d787bc-e016-42eb-a75b-65517e1ebec0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_014"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.157682
+				Y = -9.352919
+				Z = 1.561356
+			}
+			Rot = {
+				W = -0.543589
+				X = -0.435838
+				Y = 0.541142
+				Z = -0.470874
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "619ad726-1880-433f-99de-9e07b6eca482"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_008"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.221039
+				Y = -9.191375
+				Z = -0.509925
+			}
+			Rot = {
+				W = -0.711631
+				X = 0.696119
+				Y = -0.014347
+				Z = 0.093779
+			}
+			Scl = {
+				X = 0.575621
+				Y = 0.575621
+				Z = 0.575621
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b20cf16d-f732-45ce-99d8-339fb6791ee3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_015"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.145368
+				Y = -9.369932
+				Z = 1.138915
+			}
+			Rot = {
+				W = -0.543589
+				X = -0.435838
+				Y = 0.541142
+				Z = -0.470874
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a167ced5-0690-48ae-985a-1e11eb21445c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_candle_01_070"
+			OverridePoses = {
+			}
+			Path = "units/props/candles/prop_candle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.299974
+				Y = -9.339784
+				Z = 0.942013
+			}
+			Rot = {
+				W = 0.034336
+				X = -0.015246
+				Y = 0.019607
+				Z = 0.999102
+			}
+			Scl = {
+				X = 0.618874
+				Y = 0.618874
+				Z = 0.735186
+			}
+			ScriptData = {
+			}
+			Type = "units/props/candles/prop_candle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e188f946-d99a-44b7-ae80-4586e2d54cf2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_candle_01_068"
+			OverridePoses = {
+			}
+			Path = "units/props/candles/prop_candle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.242939
+				Y = -9.278052
+				Z = 0.941192
+			}
+			Rot = {
+				W = -0.959537
+				X = 0.023396
+				Y = 0.008331
+				Z = -0.280485
+			}
+			Scl = {
+				X = 0.618874
+				Y = 0.618874
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/candles/prop_candle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b793ad56-ea3b-4314-81b8-e0240e54f714"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "networked_boolean_lodestone_difficulty_05"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/networked_boolean"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.183445
+				Y = -10.274109
+				Z = 1.747775
+			}
+			Rot = {
+				W = -0.641139
+				X = 0.001731
+				Y = 0.024774
+				Z = 0.767023
+			}
+			Scl = {
+				X = 0.325058
+				Y = 0.325058
+				Z = 0.325058
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/networked_boolean"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a8a23bb4-caed-4ff8-8e32-cf55b5001269"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "networked_boolean_lodestone_difficulty_04"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/networked_boolean"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.145363
+				Y = -10.065758
+				Z = 1.742304
+			}
+			Rot = {
+				W = -0.641139
+				X = 0.001731
+				Y = 0.024774
+				Z = 0.767023
+			}
+			Scl = {
+				X = 0.325058
+				Y = 0.325058
+				Z = 0.325058
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/networked_boolean"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6af8b7c6-1a40-44a5-9fcd-92e08130686c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_01_011"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.92097
+				Y = -10.512813
+				Z = 1.588448
+			}
+			Rot = {
+				W = -0.63004
+				X = -0.539365
+				Y = 0.438034
+				Z = -0.346788
+			}
+			Scl = {
+				X = 0.865615
+				Y = 0.865615
+				Z = 0.865615
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ab45c5cd-034c-4d32-8f47-dc134649047b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "hub_pillar_1x4m_01_002"
+			OverridePoses = {
+			}
+			Path = "units/architecture/hub/hub_pillar_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.182406
+				Y = -10.107433
+				Z = -1.069892
+			}
+			Rot = {
+				W = -0.994804
+				X = 0.018582
+				Y = 0.016476
+				Z = 0.098737
+			}
+			Scl = {
+				X = 1.12648
+				Y = 1.12648
+				Z = 0.72924
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/hub/hub_pillar_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "61394057-3b3b-42ea-98d9-251b68a4696f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "helmgart_brick_wall_brick_04"
+			OverridePoses = {
+			}
+			Path = "units/architecture/helmgart/helmgart_brick_wall_brick_04"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.571215
+				Y = -9.329545
+				Z = 1.148925
+			}
+			Rot = {
+				W = -0.627563
+				X = -0.536244
+				Y = 0.44185
+				Z = -0.351249
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_04"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c93bf944-8963-4000-bbe3-1e2419d2069d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "luckstone_rune_device_01"
+			OverridePoses = {
+			}
+			Path = "units/gameplay/luckstone/luckstone_rune_device_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -5.475199
+				Y = -9.897917
+				Z = 1.84965
+			}
+			Rot = {
+				W = -0.939302
+				X = 0.013919
+				Y = 0.020567
+				Z = 0.34219
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				"interaction_data.interaction_length" = 1
+				"interaction_data.interaction_type" = "luckstone_access"
+				interaction_enabled = false
+			}
+			Type = "units/gameplay/luckstone/luckstone_rune_device_01"
 		}
 	]
 	Volumes = [
@@ -55777,6 +57725,216 @@ particle_effects = [
 			1
 		]
 		spawn = false
+	}
+	{
+		effect = "fx/gameplay_difficulty_cataclysm_eye_01"
+		id = "e1153d9d-5199-45ba-8034-0b632c4cd50b"
+		pos = [
+			-6.081064
+			-10.317867
+			1.472565
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_legend_eye_01"
+		id = "f0edca3a-7261-463b-91d0-9853468667aa"
+		pos = [
+			-6.051181
+			-10.108198
+			1.467614
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_veteran_eye_01"
+		id = "c09f3ca6-9764-45bd-a108-93ac454d28c9"
+		pos = [
+			-5.981658
+			-9.690173
+			1.450512
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_recruit_eye_01"
+		id = "88ed5ebd-6731-45a6-94b5-815f3f21c8d6"
+		pos = [
+			-5.949985
+			-9.481441
+			1.44352
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_champion_eye_01"
+		id = "5db994fb-ddfd-4ebb-8217-0361e065b266"
+		pos = [
+			-6.007756
+			-9.833539
+			1.455595
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_legend_eye_01"
+		id = "92b0992e-69bd-451d-8ca6-23d50b28df46"
+		pos = [
+			-6.041954
+			-10.04372
+			1.466088
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_veteran_eye_01"
+		id = "851c4fcc-0d0a-4b57-be8b-f9a0bacd6afd"
+		pos = [
+			-5.972432
+			-9.625698
+			1.448996
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_recruit_eye_01"
+		id = "f0054ece-5efb-4a55-a6e7-0632a2471b26"
+		pos = [
+			-5.940764
+			-9.416958
+			1.442004
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_champion_eye_01"
+		id = "60d51e1f-5a93-4c90-ba86-7c60c982ac08"
+		pos = [
+			-6.016978
+			-9.898026
+			1.457113
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
+	}
+	{
+		effect = "fx/gameplay_difficulty_cataclysm_eye_01"
+		id = "14cb1e86-7bf3-4c50-8f2b-e3e18af40132"
+		pos = [
+			-6.071926
+			-10.25344
+			1.471039
+		]
+		rot = [
+			-0.164184
+			-0.157479
+			-0.636079
+			-0.737325
+		]
+		scl = [
+			0.1
+			0.1
+			0.1
+		]
+		spawn = true
 	}
 ]
 prototypes = [
@@ -95867,7 +98025,7 @@ units = [
 		pos = [
 			-9.63731
 			-10.464603
-			0.963
+			0.903
 		]
 		rot = [
 			0
@@ -95878,45 +98036,9 @@ units = [
 		scl = [
 			0.990584
 			0.990584
-			0.990584
+			1.285416
 		]
 		type = "units/gameplay/end_zone/end_zone_03_inn"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"FogProperties.albedo[0]" = 1.2
-			"FogProperties.albedo[1]" = 1
-			"FogProperties.albedo[2]" = 1
-			"FogProperties.falloff[0]" = 0.1
-			"FogProperties.falloff[1]" = 0.1
-			"FogProperties.falloff[2]" = 0.1
-		}
-		id = "6ff937c6-6c53-49fb-9e2d-fc6c2280ce7e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "fog_volume_1"
-		pos = [
-			-7.65
-			-8.929999
-			1.475999
-		]
-		rot = [
-			0
-			0
-			0.928986
-			0.370115
-		]
-		scl = [
-			1
-			1.6867
-			1.95278
-		]
-		type = "core/volumetrics/units/fog_volume"
 	}
 	{
 		cameras = {
@@ -96099,6 +98221,1360 @@ units = [
 			1
 		]
 		type = "units/props/inn/props_generic_stein_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e1c941b1-3bb7-4d8f-92bb-ac485a1950b0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_031"
+		pos = [
+			-5.955359
+			-9.51364
+			1.188824
+		]
+		rot = [
+			-0.65157
+			0.757098
+			-0.044986
+			0.015332
+		]
+		scl = [
+			0.710991
+			0.710991
+			0.710991
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "348394dc-f144-43ef-ac53-56ae7f36bd18"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_skull_01_005"
+		pos = [
+			-5.94698
+			-10.692065
+			1.01973
+		]
+		rot = [
+			-0.020151
+			0.014517
+			0.948927
+			0.314518
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/skulls/prop_skull_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "33303241-3108-4add-baa9-575ec9f7115c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_019"
+		pos = [
+			-6.077985
+			-9.965883
+			1.019898
+		]
+		rot = [
+			-0.685035
+			0.127991
+			0.103027
+			-0.70974
+		]
+		scl = [
+			0.757771
+			1.0689
+			1.0689
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5e6f2c19-17dd-4bfa-8b15-9c3e0252ac44"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_036"
+		pos = [
+			-5.851868
+			-9.830467
+			1.177988
+		]
+		rot = [
+			0.99553
+			-0.081616
+			0.042795
+			0.020667
+		]
+		scl = [
+			0.933649
+			0.692487
+			0.933649
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3c027b50-2cc1-4bed-b679-332b1bb4eac2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_library_book_07_002"
+		pos = [
+			-6.698247
+			-10.383414
+			1.017752
+		]
+		rot = [
+			0.610683
+			-0.319754
+			0.642117
+			0.335424
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/library/prop_library_book_07"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a1c80631-2ec4-46fa-82aa-087673851ccb"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_009"
+		pos = [
+			-5.417506
+			-10.689651
+			1.196256
+		]
+		rot = [
+			-0.435838
+			0.541142
+			-0.470874
+			-0.543589
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d64f8bb6-814a-4d78-b7f7-6c2ec45f424f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_023"
+		pos = [
+			-5.654648
+			-10.533195
+			1.481602
+		]
+		rot = [
+			-0.000546
+			0.066648
+			-0.63599
+			-0.768814
+		]
+		scl = [
+			0.875314
+			0.875314
+			0.875314
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5e2530e8-547c-476f-8379-7f33f53661a5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_027"
+		pos = [
+			-6.181399
+			-10.224663
+			1.028567
+		]
+		rot = [
+			-0.506906
+			-0.472164
+			-0.443023
+			-0.569068
+		]
+		scl = [
+			0.757771
+			1.0689
+			1.0689
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5c7a3ddc-581e-4ba6-9bee-d82566672381"
+		lights = {
+			light = {
+				box_max = [
+					10
+					10
+					10
+				]
+				box_min = [
+					-10
+					0
+					-10
+				]
+				cast_shadows = true
+				color = [
+					1
+					0.392156862745098
+					0.109803921568627
+				]
+				falloff_end = 2
+				falloff_exponent = 0
+				falloff_start = 0
+				intensity = 0.05
+				material = ""
+				spot_angle_end = 0
+				spot_angle_start = 0
+				type = "omni"
+				volumetric_intensity = 1
+			}
+		}
+		material = ""
+		materials = {
+		}
+		name = "flickering_light_fire_small_intense"
+		pos = [
+			-6.309228
+			-9.321767
+			1.21815
+		]
+		rot = [
+			0.023396
+			0.008331
+			-0.280485
+			-0.959537
+		]
+		scl = [
+			0.092643
+			0.092643
+			0.092643
+		]
+		type = "units/lights/flickering_light_fire_small_intense"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b0a09085-d226-4aae-9636-79f562c8a5f8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_016"
+		pos = [
+			-5.784583
+			-9.900975
+			1.732956
+		]
+		rot = [
+			0.024791
+			-0.001488
+			-0.633613
+			-0.773251
+		]
+		scl = [
+			0.433769
+			0.621325
+			0.621325
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ec9e9905-b474-48f5-9779-a39a3c08af25"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_032"
+		pos = [
+			-5.955666
+			-10.065223
+			1.215847
+		]
+		rot = [
+			0.083989
+			0.995333
+			-0.020566
+			0.042845
+		]
+		scl = [
+			0.851127
+			0.851127
+			0.549938
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3cb29ff5-dc10-41d4-8d97-c169f2bfd5f4"
+		lights = {
+			light = {
+				box_max = [
+					10
+					10
+					10
+				]
+				box_min = [
+					-10
+					0
+					-10
+				]
+				cast_shadows = true
+				color = [
+					1
+					0.392156862745098
+					0.109803921568627
+				]
+				falloff_end = 2
+				falloff_exponent = 0
+				falloff_start = 0
+				intensity = 0.05
+				material = ""
+				spot_angle_end = 0
+				spot_angle_start = 0
+				type = "omni"
+				volumetric_intensity = 1
+			}
+		}
+		material = ""
+		materials = {
+		}
+		name = "flickering_light_fire_small_intense_002"
+		pos = [
+			-6.428533
+			-10.484868
+			1.300853
+		]
+		rot = [
+			0.023396
+			0.008331
+			-0.280485
+			-0.959537
+		]
+		scl = [
+			0.092643
+			0.092643
+			0.092643
+		]
+		type = "units/lights/flickering_light_fire_small_intense"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7953d49c-2a48-41df-9903-62d08a58832f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_candle_01_069"
+		pos = [
+			-6.427568
+			-10.488454
+			1.061665
+		]
+		rot = [
+			0.020088
+			0.014604
+			0.002075
+			-0.999689
+		]
+		scl = [
+			0.667951
+			0.667951
+			0.667951
+		]
+		type = "units/props/candles/prop_candle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			"interaction_data.interaction_type" = "difficulty_selection_access"
+			interaction_enabled = false
+		}
+		id = "30b77eb5-7bb5-4940-9959-fb63a59355d3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "lodestone_difficulty_interactable"
+		pos = [
+			-5.944618
+			-10.437731
+			1.685175
+		]
+		rot = [
+			-0.162758
+			-0.158951
+			-0.629406
+			-0.74303
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gameplay/lodestone_difficulty_interactable"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "49ea29d2-750f-4065-9161-cbf93ac865f5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_030"
+		pos = [
+			-5.699585
+			-9.478573
+			1.718425
+		]
+		rot = [
+			0.024791
+			-0.001488
+			-0.633613
+			-0.773251
+		]
+		scl = [
+			0.433769
+			0.621325
+			0.621325
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "12d71fd3-4e77-4f74-94ad-51e3186ef3d9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_033"
+		pos = [
+			-6.020277
+			-10.299287
+			1.221477
+		]
+		rot = [
+			0.075237
+			0.996032
+			-0.020944
+			0.042663
+		]
+		scl = [
+			0.724786
+			0.724786
+			0.724786
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "2f98fd3c-ebbf-4099-b3b1-1343cbcc5adc"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_038"
+		pos = [
+			-5.770874
+			-10.487489
+			1.168341
+		]
+		rot = [
+			-0.539365
+			0.438034
+			-0.346788
+			-0.63004
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b214081e-0ba0-4d2d-b635-2a680c557f7c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_022"
+		pos = [
+			-5.668586
+			-10.67117
+			1.191809
+		]
+		rot = [
+			-0.336992
+			0.485524
+			-0.490708
+			-0.640241
+		]
+		scl = [
+			0.763295
+			0.763295
+			0.763295
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "544e3f3d-4e00-45ca-b3d8-63d548c3b9e4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "wizard_prop_scroll_11"
+		pos = [
+			-6.322959
+			-9.626632
+			1.110591
+		]
+		rot = [
+			0.022125
+			0.011283
+			-0.154313
+			-0.98771
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_prop_scroll_11"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7e9325ea-f830-4c9c-b4df-341d3a699fc6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "networked_boolean_lodestone_difficulty_03"
+		pos = [
+			-6.103601
+			-9.834556
+			1.73421
+		]
+		rot = [
+			0.001731
+			0.024774
+			0.767023
+			-0.641139
+		]
+		scl = [
+			0.325058
+			0.325058
+			0.325058
+		]
+		type = "units/hub_elements/networked_boolean"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "6c4183b6-ee05-4dbe-ae1c-4f341b753c57"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "brush_wizard_paper_08"
+		pos = [
+			-5.650672
+			-9.374388
+			1.812332
+		]
+		rot = [
+			-0.004847
+			0.024358
+			0.908665
+			-0.416787
+		]
+		scl = [
+			0.451173
+			0.451173
+			0.451173
+		]
+		type = "units/brushes/wizard/brush_wizard_paper_08"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c76fa373-d200-4fad-b11e-bf043b19ca12"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "networked_boolean_lodestone_difficulty_02"
+		pos = [
+			-6.066645
+			-9.630186
+			1.727006
+		]
+		rot = [
+			0.001731
+			0.024774
+			0.767023
+			-0.641139
+		]
+		scl = [
+			0.325058
+			0.325058
+			0.325058
+		]
+		type = "units/hub_elements/networked_boolean"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3e1ebf24-08c8-464f-9fc7-d63cb7d029eb"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_010"
+		pos = [
+			-6.084119
+			-10.497394
+			1.186374
+		]
+		rot = [
+			-0.539365
+			0.438034
+			-0.346788
+			-0.63004
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "339086c7-1a5b-4680-8687-2aa628887a94"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_034"
+		pos = [
+			-6.227377
+			-10.188119
+			1.014289
+		]
+		rot = [
+			0.01891
+			0.0161
+			0.078608
+			-0.996596
+		]
+		scl = [
+			0.855786
+			0.855786
+			0.855786
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1e3c7b8a-1707-4367-aa46-e22b7dfb049b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "networked_boolean_lodestone_difficulty_01"
+		pos = [
+			-6.028602
+			-9.419907
+			1.719655
+		]
+		rot = [
+			0.001731
+			0.024774
+			0.767023
+			-0.641139
+		]
+		scl = [
+			0.325058
+			0.325058
+			0.325058
+		]
+		type = "units/hub_elements/networked_boolean"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "00f7f468-6876-464c-b750-5a6ee65d8cd0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_candle_02_079"
+		pos = [
+			-6.365464
+			-10.606791
+			1.068238
+		]
+		rot = [
+			0.024765
+			0.001863
+			-0.523771
+			-0.851497
+		]
+		scl = [
+			0.600902
+			0.600902
+			0.600902
+		]
+		type = "units/props/candles/prop_candle_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a4e19ce3-c15c-4f00-b2f1-4f7935dfb2db"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_029"
+		pos = [
+			-5.74831
+			-9.678615
+			1.720937
+		]
+		rot = [
+			-0.016254
+			0.018778
+			0.995918
+			0.086774
+		]
+		scl = [
+			0.440473
+			0.621325
+			0.621325
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "916f2701-80f1-4589-a732-186a2c25d7f3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_021"
+		pos = [
+			-6.326113
+			-9.650901
+			0.981607
+		]
+		rot = [
+			0.024836
+			0.000128
+			-0.581944
+			-0.812849
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9c18df68-b2fa-41e3-aa17-d9263ce8bc25"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_018"
+		pos = [
+			-6.033972
+			-9.594484
+			1.006224
+		]
+		rot = [
+			0.564303
+			0.446979
+			-0.449084
+			-0.52924
+		]
+		scl = [
+			1.0689
+			1.0689
+			1.0689
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "feff8083-95ee-4e89-88b5-b670e7fe588d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_013"
+		pos = [
+			-5.89298
+			-9.26333
+			1.12301
+		]
+		rot = [
+			-0.536244
+			0.44185
+			-0.351249
+			-0.627563
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4955f7f7-7801-45bb-bb95-0c85b0a0877b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_012"
+		pos = [
+			-5.739517
+			-9.277292
+			1.516905
+		]
+		rot = [
+			-0.536244
+			0.44185
+			-0.351249
+			-0.627563
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			"interaction_data.camera_interaction_name" = "interactable_text_only_lodestone_camera"
+			"interaction_data.hide_character" = true
+			"interaction_data.hud_description" = "interaction_lodestone"
+			"interaction_data.hud_text_line_1" = "interaction_lodestone"
+			"interaction_data.hud_text_line_2" = "keep_lodestone_rune_01"
+		}
+		id = "456a8210-f722-458e-b470-0ebfb2872c9d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "interactable_text_only_lodestone"
+		pos = [
+			-5.517314
+			-9.96956
+			1.756399
+		]
+		rot = [
+			-0.016671
+			0.01841
+			0.993725
+			0.109061
+		]
+		scl = [
+			0.26273
+			0.26273
+			0.259795
+		]
+		type = "units/gamemode/interactable_text_only"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a3d787bc-e016-42eb-a75b-65517e1ebec0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_014"
+		pos = [
+			-5.157682
+			-9.352919
+			1.561356
+		]
+		rot = [
+			-0.435838
+			0.541142
+			-0.470874
+			-0.543589
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "619ad726-1880-433f-99de-9e07b6eca482"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_008"
+		pos = [
+			-5.221039
+			-9.191375
+			-0.509925
+		]
+		rot = [
+			0.696119
+			-0.014347
+			0.093779
+			-0.711631
+		]
+		scl = [
+			0.575621
+			0.575621
+			0.575621
+		]
+		type = "units/architecture/generic/generic_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b20cf16d-f732-45ce-99d8-339fb6791ee3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_015"
+		pos = [
+			-5.145368
+			-9.369932
+			1.138915
+		]
+		rot = [
+			-0.435838
+			0.541142
+			-0.470874
+			-0.543589
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a167ced5-0690-48ae-985a-1e11eb21445c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_candle_01_070"
+		pos = [
+			-6.299974
+			-9.339784
+			0.942013
+		]
+		rot = [
+			-0.015246
+			0.019607
+			0.999102
+			0.034336
+		]
+		scl = [
+			0.618874
+			0.618874
+			0.735186
+		]
+		type = "units/props/candles/prop_candle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e188f946-d99a-44b7-ae80-4586e2d54cf2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_candle_01_068"
+		pos = [
+			-6.242939
+			-9.278052
+			0.941192
+		]
+		rot = [
+			0.023396
+			0.008331
+			-0.280485
+			-0.959537
+		]
+		scl = [
+			0.618874
+			0.618874
+			1
+		]
+		type = "units/props/candles/prop_candle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b793ad56-ea3b-4314-81b8-e0240e54f714"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "networked_boolean_lodestone_difficulty_05"
+		pos = [
+			-6.183445
+			-10.274109
+			1.747775
+		]
+		rot = [
+			0.001731
+			0.024774
+			0.767023
+			-0.641139
+		]
+		scl = [
+			0.325058
+			0.325058
+			0.325058
+		]
+		type = "units/hub_elements/networked_boolean"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a8a23bb4-caed-4ff8-8e32-cf55b5001269"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "networked_boolean_lodestone_difficulty_04"
+		pos = [
+			-6.145363
+			-10.065758
+			1.742304
+		]
+		rot = [
+			0.001731
+			0.024774
+			0.767023
+			-0.641139
+		]
+		scl = [
+			0.325058
+			0.325058
+			0.325058
+		]
+		type = "units/hub_elements/networked_boolean"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "6af8b7c6-1a40-44a5-9fcd-92e08130686c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_01_011"
+		pos = [
+			-5.92097
+			-10.512813
+			1.588448
+		]
+		rot = [
+			-0.539365
+			0.438034
+			-0.346788
+			-0.63004
+		]
+		scl = [
+			0.865615
+			0.865615
+			0.865615
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ab45c5cd-034c-4d32-8f47-dc134649047b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "hub_pillar_1x4m_01_002"
+		pos = [
+			-5.182406
+			-10.107433
+			-1.069892
+		]
+		rot = [
+			0.018582
+			0.016476
+			0.098737
+			-0.994804
+		]
+		scl = [
+			1.12648
+			1.12648
+			0.72924
+		]
+		type = "units/architecture/hub/hub_pillar_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "61394057-3b3b-42ea-98d9-251b68a4696f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "helmgart_brick_wall_brick_04"
+		pos = [
+			-5.571215
+			-9.329545
+			1.148925
+		]
+		rot = [
+			-0.536244
+			0.44185
+			-0.351249
+			-0.627563
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/helmgart/helmgart_brick_wall_brick_04"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			"interaction_data.interaction_length" = 1
+			"interaction_data.interaction_type" = "luckstone_access"
+			interaction_enabled = false
+		}
+		id = "c93bf944-8963-4000-bbe3-1e2419d2069d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "luckstone_rune_device_01"
+		pos = [
+			-5.475199
+			-9.897917
+			1.84965
+		]
+		rot = [
+			0.013919
+			0.020567
+			0.34219
+			-0.939302
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gameplay/luckstone/luckstone_rune_device_01"
 	}
 	{
 		cameras = {
