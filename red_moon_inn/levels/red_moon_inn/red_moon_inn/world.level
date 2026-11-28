@@ -758,6 +758,15 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "9c605487-c6b8-4e31-acaa-266454a73795"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "f7024cfe-01df-4589-aede-dbee6f806435"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7"
+			}
 		]
 		Groups = [
 		]
@@ -3016,6 +3025,92 @@ editor_metadata = {
 				]
 				Width = 220
 			}
+			{
+				Arguments = [
+					{
+						Name = "UseOcclusion"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.InVariableBoolean"
+						}
+					}
+					{
+						Name = "Unit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "UnitNode"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Position"
+						Type = "vector3"
+						Variable = {
+							Class = "Stingray.Flow.InVariableVector3"
+						}
+					}
+					{
+						Name = "ExistingSourceId"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+					{
+						Name = "Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "Play_red_moon_inn_saracena"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Audio/Wwise"
+				EnumArguments = [
+				]
+				FlowNodesResource = "core/wwise/wwise"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Wwise Trigger Event"
+				NodeLocation = {
+					X = 480
+					Y = -300
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "PlayingId"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+					{
+						Name = "SourceId"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 260
+			}
 		]
 	}
 	Groups = [
@@ -3052,9 +3147,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.121455
-				Y = 6.583555
-				Z = 1.658738
+				X = 7.109994
+				Y = 6.589987
+				Z = 1.619004
 			}
 			Rot = {
 				W = -0.707107
@@ -59670,6 +59765,11 @@ flow = {
 						id = "8b5e09b8-7a08-41bd-8489-610574debee0:0"
 						node = "8b5e09b8-7a08-41bd-8489-610574debee0"
 					}
+					{
+						event = 0
+						id = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7:0"
+						node = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -61515,6 +61615,79 @@ flow = {
 				{
 					name = "enabled"
 					type = "bool"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "core/wwise/wwise"
+			id = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7"
+			in_variables = {
+				existing_source_id = {
+					type = "float"
+				}
+				name = {
+					type = "string"
+				}
+				position = {
+					type = "vector3"
+				}
+				unit = {
+					type = "unit"
+				}
+				unit_node = {
+					type = "string"
+				}
+				use_occlusion = {
+					type = "bool"
+				}
+			}
+			name = "Wwise Trigger Event"
+			query = false
+			return_values = [
+				{
+					name = "playing_id"
+					type = "float"
+				}
+				{
+					name = "source_id"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				existing_source_id = null
+				name = "Play_red_moon_inn_saracena"
+				playing_id = null
+				position = null
+				source_id = null
+				unit = null
+				unit_node = null
+				use_occlusion = null
+			}
+			variables = [
+				{
+					name = "use_occlusion"
+					type = "bool"
+				}
+				{
+					name = "unit"
+					type = "unit"
+				}
+				{
+					name = "unit_node"
+					type = "string"
+				}
+				{
+					name = "position"
+					type = "vector3"
+				}
+				{
+					name = "existing_source_id"
+					type = "float"
+				}
+				{
+					name = "name"
+					type = "string"
 				}
 			]
 		}
