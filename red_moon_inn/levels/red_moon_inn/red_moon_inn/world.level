@@ -43745,7 +43745,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 71
@@ -46058,7 +46058,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -46127,7 +46127,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 24
@@ -47144,7 +47144,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -47213,7 +47213,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 53
@@ -47282,7 +47282,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -48041,7 +48041,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 71
@@ -48346,7 +48346,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 0
@@ -48484,7 +48484,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -48553,7 +48553,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -48622,7 +48622,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -48691,7 +48691,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -50358,7 +50358,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 45
@@ -50816,7 +50816,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -50886,7 +50886,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -54767,7 +54767,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 44
@@ -57346,7 +57346,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 28
@@ -57495,7 +57495,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 28
@@ -92642,7 +92642,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.968627450980392
 					0.607843137254902
@@ -94479,7 +94479,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -94536,7 +94536,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.525490196078431
@@ -95367,7 +95367,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -95424,7 +95424,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.513725490196078
@@ -95481,7 +95481,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -96108,7 +96108,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.968627450980392
 					0.607843137254902
@@ -96363,7 +96363,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.431372549019608
@@ -96477,7 +96477,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -96534,7 +96534,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -96591,7 +96591,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -96648,7 +96648,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -97984,7 +97984,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.494117647058824
@@ -98360,7 +98360,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -98418,7 +98418,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -101377,7 +101377,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					0.984313725490196
 					0.466666666666667
@@ -103329,7 +103329,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.392156862745098
@@ -103446,7 +103446,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.392156862745098
