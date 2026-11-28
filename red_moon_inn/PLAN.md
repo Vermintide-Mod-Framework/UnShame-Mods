@@ -33,8 +33,7 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
 
 1. - [x] The map: `inn_map_01` (`map_access`).
 2. - [x] Inventory: the armory box opens equipment (`prop_inventory_chest`).
-3. - [ ] Ammo and potions, no bombs: the keep's `pickup_spawner` units. The inn's one spawner gives ammo only: its potions are
-     turned off.
+3. - [x] Ammo: the inn's one `pickup_spawner` gives ammo only.
 4. - [x] The forge: `forge_anvil_01_tier_03`, which has the forge's interaction (`forge_access`).
 5. - [x] The Emporium of Wonders: `interactable_store_trigger` (`store_access`).
    - [x] Okri's challenges: `achievment_interactable` (`achievement_access`).
@@ -46,21 +45,27 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
      outside the front door, without the pylon.
 7. - [x] Lohner: `chr_inkeeper`, his dialogue trigger (`interactable_dialogue_trigger`) and the store. The level's flow
      hides his hammer and makes the trigger have him talk, as in the keep.
-   - [ ] Vermintide 1's animations.
+   - [x] Vermintide 1's animations: the inn's Lohner is the same unit as the keep's, and his default state cycles Vermintide 1's
+     idles behind the bar (`idle` to `idle_6`, with `talk_1` to `talk_3`). His unit also has the keep's poses, which flow can
+     switch to with an animation event: `idle_shop`, `idle_sitting`, `idle_table_map` and `construction_idle`.
    - [ ] The keep's other lines for him: his first-time greetings and the lines he says now and then.
 8. - [x] Olesya's tally (`keep_vom_leaderboard`), the weave select book (`keep_vom_level_select`), the athanor
      (`keep_vom_magic_forge`), and the weave portal (`end_zone_03_inn`, with `objective_unit_waystone_weave`).
-   - [ ] Olesya herself (`chr_npc_ferry_lady_upgraded`), with the keep's flow that moves her and plays her lines.
 9. - [x] The lodestone (`lodestone_difficulty_interactable`, `difficulty_selection_access`) sets the difficulty of Back to
      Ubersreik's hidden level, and the rune device beside it (`luckstone_rune_device_01`, `luckstone_access`) starts it. The
      keep's flow for both is in the level: the lodestone's five `networked_boolean_lodestone_difficulty` units give every
      player its difficulty, and the rune device reads the three rune achievements.
-   - [ ] The keep's rune effects (particle effects) on the lodestone.
 10. - [x] Talents: the keep's table in the courtyard (`talents_interactable`, `talents_access`, which opens the talents in the
       hero menu) in place of the inn's table on the far side.
 11. - [x] Cosmetics: `interactive_cosmetic` (`cosmetics_access`).
 
-Left out: the training dummies, which the menu opens.
+Left out:
+
+- the training dummies, which the menu opens;
+- potions and bombs;
+- Olesya herself (`chr_npc_ferry_lady_upgraded`), and the keep's flow that moves her and plays her lines;
+- the keep's rune effects on the lodestone;
+- spawn points for coming back from weaves (`from_game_mode = "weave"`): players come back at the default ones.
 
 ## 4. Chaos Wastes and Versus in the cellar
 
@@ -82,12 +87,16 @@ own copy of a door unit, with the interaction and an outline:
 
 ## Also needed
 
-- [ ] Spawn points: the inn has 4 for the default case and 4 each for coming back from the Chaos Wastes and Versus
-  (`from_game_mode` of `"deus"` and `"versus"`). Still to add: 4 for coming back from weaves (`"weave"`).
+- [x] Spawn points: the inn has 4 for the default case and 4 each for coming back from the Chaos Wastes and Versus
+  (`from_game_mode` of `"deus"` and `"versus"`).
 - [ ] The names of places on the HUD (`location_keep_*`), which come from volumes.
 - [ ] The keep's flow: its `networked_boolean` units and its music events.
-- [ ] Sound: ambience, music and reverb. Vermintide 1's inn music isn't in Vermintide 2.
-- [ ] Vermintide 1's flow that wasn't converted: 9 triggers and 8 stories.
+- [ ] Sound: ambience, music and reverb. Vermintide 1's inn music isn't in Vermintide 2. Vermintide 1's inn registered its
+  sound and environment volumes from its flow, which wasn't converted.
+- [ ] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
+  compiled, and only the names of the game functions it calls can be read: the inn's progression by act and the completion
+  banners, the pub brawl, Lohner's lines, tutorial messages, sound and environment volumes, and camera shakes. The keep's
+  systems do most of these in Vermintide 2.
 - [x] Building the mod: `vmb resolve-sources` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order
