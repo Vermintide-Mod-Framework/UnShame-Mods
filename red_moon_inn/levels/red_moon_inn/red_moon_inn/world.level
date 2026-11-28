@@ -574,9 +574,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.109992
-				Y = 6.589994
-				Z = 1.618999
+				X = 7.109994
+				Y = 6.589987
+				Z = 1.619004
 			}
 			Rot = {
 				W = -0.707107
@@ -612,9 +612,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 5.639992
-				Y = 7.669994
-				Z = 1.449
+				X = 5.639995
+				Y = 7.669995
+				Z = 1.449002
 			}
 			Rot = {
 				W = -1
@@ -643,8 +643,8 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 8.322529
-				Y = 9.629586
+				X = 8.32253
+				Y = 9.629588
 				Z = 3.391612
 			}
 			Rot = {
@@ -1789,7 +1789,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 19.106329
+			InterestPointDistance = 0.474182
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -1798,19 +1798,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -4.070415
-				Y = 0.414004
-				Z = 2.630784
+				X = -4.833497
+				Y = -1.811704
+				Z = 2.523449
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.965547
-				X = 0.195581
-				Y = -0.034075
-				Z = 0.168241
+				W = -0.996014
+				X = 0.075197
+				Y = 0.003615
+				Z = -0.047837
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.131467
+			TranslationSpeed = 0.1314
 		}
 	}
 	Triggers = [
@@ -38404,46 +38404,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "d5286b88-2527-53ab-80c8-bf4c590be886"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_candle_01_vt1_965"
-			OverridePoses = {
-			}
-			Path = "units/props/candles/prop_candle_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 0.206508
-				Y = 1.28916
-				Z = 1.75762
-			}
-			Rot = {
-				W = -0.103772
-				X = 0
-				Y = 0
-				Z = 0.994601
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/candles/prop_candle_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "4d365136-36c6-505b-ab3d-bf20ffa57eb0"
 			Layer = "Default"
 			Lights = {
@@ -52373,6 +52333,8 @@ editor_metadata = {
 			ScriptData = {
 				"LevelEditor.is_gizmo_unit" = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/lights/light"
 		}
 		{
@@ -52441,6 +52403,8 @@ editor_metadata = {
 			ScriptData = {
 				"LevelEditor.is_gizmo_unit" = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/lights/light"
 		}
 		{
@@ -52478,6 +52442,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/candles/prop_candle_01"
 		}
@@ -52517,6 +52483,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/candles/prop_candle_01"
 		}
 		{
@@ -52554,6 +52522,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/candles/prop_candle_01"
 		}
@@ -52593,6 +52563,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/skulls/prop_hanging_skulls_02"
 		}
 		{
@@ -52630,6 +52602,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/inn/wom/keep_vom_magic_forge"
 		}
@@ -52669,6 +52643,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/helmgart_props/helmgart_prop_table_02"
 		}
 		{
@@ -52706,6 +52682,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/brushes/wizard/brush_wizard_paper_08"
 		}
@@ -52745,6 +52723,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/library/prop_library_book_05"
 		}
 		{
@@ -52782,6 +52762,8 @@ editor_metadata = {
 				Z = 0.651215
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/chaos_prop_wooden_crate_04"
 		}
@@ -52821,6 +52803,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/library/prop_library_book_08"
 		}
 		{
@@ -52858,6 +52842,8 @@ editor_metadata = {
 				Z = 0.758777
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/library/prop_library_book_09"
 		}
@@ -52926,6 +52912,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/merchant/prop_candles_02"
 		}
 		{
@@ -52964,6 +52952,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/brushes/wizard/brush_wizard_paper_07"
 		}
 		{
@@ -53001,6 +52991,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/inn/wom/keep_vom_leaderboard"
 		}
@@ -53069,6 +53061,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/merchant/prop_candles_02"
 		}
 		{
@@ -53106,6 +53100,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_prop_scroll_04"
 		}
@@ -53145,6 +53141,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_prop_scroll_01"
 		}
 		{
@@ -53182,6 +53180,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/inn/props_generic_bottle_08"
 		}
@@ -53221,6 +53221,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/inn/props_generic_bottle_07"
 		}
 		{
@@ -53258,6 +53260,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/inn/props_generic_bottle_05"
 		}
@@ -53297,6 +53301,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/inn/props_generic_bottle_04"
 		}
 		{
@@ -53334,6 +53340,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/inn/props_generic_bottle_08"
 		}
@@ -53373,6 +53381,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
 		{
@@ -53410,6 +53420,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/library/prop_library_book_06"
 		}
@@ -53449,6 +53461,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/inn/keep_dagger_01"
 		}
 		{
@@ -53486,6 +53500,8 @@ editor_metadata = {
 				Z = 0.847695
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
@@ -53525,6 +53541,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
 		{
@@ -53562,6 +53580,8 @@ editor_metadata = {
 				Z = 0.847695
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
@@ -53601,6 +53621,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
 		{
@@ -53638,6 +53660,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/beings/player/generic_trophies/trophy_duellist_seal_01"
 		}
@@ -53677,6 +53701,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/beings/player/generic_trophies/trophy_duellist_seal_01"
 		}
 		{
@@ -53715,6 +53741,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
 		{
@@ -53752,6 +53780,8 @@ editor_metadata = {
 				Z = 0.847695
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/skulls/prop_util_skull_01"
 		}
@@ -53792,6 +53822,8 @@ editor_metadata = {
 			ScriptData = {
 				"interaction_data.interaction_type" = "weave_level_select_access"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/inn/wom/keep_vom_level_select"
 		}
 		{
@@ -53829,6 +53861,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -53868,6 +53902,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
 		}
 		{
@@ -53905,6 +53941,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_01"
 		}
@@ -53944,6 +53982,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_stone_pillar_02"
 		}
 		{
@@ -53981,6 +54021,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -54020,6 +54062,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
@@ -54057,6 +54101,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -54096,6 +54142,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -54134,6 +54182,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/generic/generic_prop_crate_02"
 		}
 		{
@@ -54145,7 +54195,7 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "generic_prop_crate_02_002"
+			Name = "generic_prop_crate_02_005"
 			OverridePoses = {
 			}
 			Path = "units/props/generic/generic_prop_crate_02"
@@ -54171,6 +54221,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_prop_crate_02"
 		}
@@ -54210,6 +54262,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/spawners/spawner_floor_town_chimney_01"
 		}
 		{
@@ -54248,6 +54302,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/spawners/spawner_floor_town_chimney_01"
 		}
 		{
@@ -54285,6 +54341,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_prop_wood_bench_02"
 		}
@@ -54328,6 +54386,8 @@ editor_metadata = {
 				objective_id = "waystone_weave"
 				tutorial_text_id = "objective_keep_waystone_weave"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/objective_unit"
 		}
 		{
@@ -54370,6 +54430,8 @@ editor_metadata = {
 				disable_complete_level = true
 				game_start_time = 4
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gameplay/end_zone/end_zone_03_inn"
 		}
 		{
@@ -54407,6 +54469,8 @@ editor_metadata = {
 				Z = 0.583225
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/fog/black_fog_plane_01"
 		}
@@ -54448,6 +54512,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards"
 		}
 		{
@@ -54485,6 +54551,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_prop_crate_open_01"
 		}
@@ -54524,6 +54592,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/candles/prop_candle_01"
 		}
 		{
@@ -54561,6 +54631,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/candles/prop_candle_01"
 		}
@@ -54600,6 +54672,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/inn/props_generic_stein_01"
 		}
 		{
@@ -54637,6 +54711,8 @@ editor_metadata = {
 				Z = 0.710991
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -54676,6 +54752,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/skulls/prop_skull_01"
 		}
 		{
@@ -54713,6 +54791,8 @@ editor_metadata = {
 				Z = 1.0689
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -54752,6 +54832,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -54789,6 +54871,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/library/prop_library_book_07"
 		}
@@ -54828,6 +54912,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -54866,6 +54952,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -54903,6 +54991,8 @@ editor_metadata = {
 				Z = 1.0689
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -54971,6 +55061,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/lights/flickering_light_fire_small_intense"
 		}
 		{
@@ -55009,6 +55101,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -55046,6 +55140,8 @@ editor_metadata = {
 				Z = 0.549938
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55114,6 +55210,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/lights/flickering_light_fire_small_intense"
 		}
 		{
@@ -55151,6 +55249,8 @@ editor_metadata = {
 				Z = 0.667951
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/candles/prop_candle_01"
 		}
@@ -55192,6 +55292,8 @@ editor_metadata = {
 				"interaction_data.interaction_type" = "difficulty_selection_access"
 				interaction_enabled = false
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gameplay/lodestone_difficulty_interactable"
 		}
 		{
@@ -55229,6 +55331,8 @@ editor_metadata = {
 				Z = 0.621325
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55268,6 +55372,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -55305,6 +55411,8 @@ editor_metadata = {
 				Z = 0.865615
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55344,6 +55452,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -55381,6 +55491,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_prop_scroll_11"
 		}
@@ -55420,6 +55532,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/networked_boolean"
 		}
 		{
@@ -55457,6 +55571,8 @@ editor_metadata = {
 				Z = 0.451173
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/brushes/wizard/brush_wizard_paper_08"
 		}
@@ -55496,6 +55612,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/networked_boolean"
 		}
 		{
@@ -55533,6 +55651,8 @@ editor_metadata = {
 				Z = 0.865615
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55572,6 +55692,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -55609,6 +55731,8 @@ editor_metadata = {
 				Z = 0.325058
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/networked_boolean"
 		}
@@ -55648,6 +55772,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/candles/prop_candle_02"
 		}
 		{
@@ -55685,6 +55811,8 @@ editor_metadata = {
 				Z = 0.621325
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55724,6 +55852,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -55761,6 +55891,8 @@ editor_metadata = {
 				Z = 1.0689
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55800,6 +55932,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -55837,6 +55971,8 @@ editor_metadata = {
 				Z = 0.865615
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55881,6 +56017,8 @@ editor_metadata = {
 				"interaction_data.hud_text_line_1" = "interaction_lodestone"
 				"interaction_data.hud_text_line_2" = "keep_lodestone_rune_01"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gamemode/interactable_text_only"
 		}
 		{
@@ -55918,6 +56056,8 @@ editor_metadata = {
 				Z = 0.865615
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -55957,6 +56097,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/generic/generic_wood_beam_4m_01"
 		}
 		{
@@ -55994,6 +56136,8 @@ editor_metadata = {
 				Z = 0.865615
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
@@ -56033,6 +56177,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/candles/prop_candle_01"
 		}
 		{
@@ -56070,6 +56216,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/candles/prop_candle_01"
 		}
@@ -56109,6 +56257,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/networked_boolean"
 		}
 		{
@@ -56146,6 +56296,8 @@ editor_metadata = {
 				Z = 0.325058
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/networked_boolean"
 		}
@@ -56185,6 +56337,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_01"
 		}
 		{
@@ -56223,6 +56377,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/hub/hub_pillar_1x4m_01"
 		}
 		{
@@ -56260,6 +56416,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/helmgart/helmgart_brick_wall_brick_04"
 		}
@@ -56301,6 +56459,8 @@ editor_metadata = {
 				"interaction_data.interaction_length" = 1
 				"interaction_data.interaction_type" = "luckstone_access"
 				interaction_enabled = false
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/gameplay/luckstone/luckstone_rune_device_01"
 		}
@@ -85356,36 +85516,6 @@ units = [
 		}
 		data = {
 		}
-		id = "d5286b88-2527-53ab-80c8-bf4c590be886"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_candle_01_vt1_965"
-		pos = [
-			0.206508
-			1.28916
-			1.75762
-		]
-		rot = [
-			0
-			0
-			0.994601
-			-0.103772
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/candles/prop_candle_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "4d365136-36c6-505b-ab3d-bf20ffa57eb0"
 		lights = {
 		}
@@ -97723,7 +97853,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "generic_prop_crate_02_002"
+		name = "generic_prop_crate_02_005"
 		pos = [
 			8.03
 			7.87
