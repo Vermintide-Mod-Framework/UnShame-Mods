@@ -785,6 +785,24 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "cb59d360-018c-4082-a6a6-6d42ef591376"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "2c74feb5-eead-4973-a4e3-5e964e027245"
+				Id = "91fc72f6-b38b-434a-8725-1b78c85c79b2"
+				ToItem = "Unit"
+				ToNode = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
+				Type = "Unit"
+			}
 		]
 		Groups = [
 		]
@@ -3215,6 +3233,76 @@ editor_metadata = {
 				]
 				ReturnValues = [
 				]
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "Unit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "CameraName"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Camera"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Idle Camera Dummy Spawned"
+				NodeLocation = {
+					X = 480
+					Y = -800
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "2c74feb5-eead-4973-a4e3-5e964e027245"
+				InEvents = [
+				]
+				InVariableNames = [
+				]
+				InVariables = [
+				]
+				NodeLocation = {
+					X = 230
+					Y = -750
+				}
+				OutEvents = [
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "531b8bac-19e5-502c-a2ce-c51ceefef113"
+				}
+				Type = "core/units/camera_mesh"
+				Unit = {
+				}
 				Width = 160
 			}
 		]
@@ -60250,6 +60338,11 @@ flow = {
 						id = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac:0"
 						node = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac"
 					}
+					{
+						event = 0
+						id = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26:0"
+						node = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -62232,6 +62325,58 @@ flow = {
 					type = "string"
 				}
 			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
+			in_variables = {
+				camera_name = {
+					type = "string"
+				}
+				unit = {
+					node = "2c74feb5-eead-4973-a4e3-5e964e027245"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Idle Camera Dummy Spawned"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				camera_name = null
+				unit = null
+			}
+			variables = [
+				{
+					name = "unit"
+					type = "unit"
+				}
+				{
+					name = "camera_name"
+					type = "string"
+				}
+			]
+		}
+		{
+			id = "2c74feb5-eead-4973-a4e3-5e964e027245"
+			in_event_index = [
+			]
+			out_event_index = [
+			]
+			out_variables = {
+				unit = {
+					type = "unit"
+				}
+			}
+			type = "level_unit"
+			variable_values = {
+				set_unit = {
+					id = "531b8bac-19e5-502c-a2ce-c51ceefef113"
+				}
+				unit = null
+			}
 		}
 	]
 }
