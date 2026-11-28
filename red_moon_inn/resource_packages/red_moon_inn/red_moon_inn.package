@@ -16,7 +16,3 @@ lua = [
 level = [
 	"levels/red_moon_inn/red_moon_inn/world"
 ]
-
-wwise_dep = [
-	"wwise/level_inn_v1"
-]
