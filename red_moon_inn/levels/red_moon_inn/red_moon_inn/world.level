@@ -3052,9 +3052,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.109994
-				Y = 6.589987
-				Z = 1.619004
+				X = 7.121455
+				Y = 6.583555
+				Z = 1.658738
 			}
 			Rot = {
 				W = -0.707107
@@ -3925,8 +3925,8 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -15.7
-				Y = -18.6
+				X = -17.700027
+				Y = -6.559992
 				Z = 2.105
 			}
 			Rot = {
@@ -4265,7 +4265,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 14.180094
+			InterestPointDistance = 14.217217
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -4274,16 +4274,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 7.992929
-				Y = -0.082592
-				Z = 2.394447
+				X = -6.114357
+				Y = -3.467619
+				Z = 2.456016
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.484124
-				X = 0.04606
-				Y = -0.082744
-				Z = 0.86986
+				W = 0.393091
+				X = -0.010154
+				Y = -0.023766
+				Z = 0.919136
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.1969
@@ -58996,6 +58996,51 @@ editor_metadata = {
 			}
 			Type = "units/architecture/generic/ash/ash_wooden_bucket_broken_02"
 		}
+		{
+			Cameras = {
+			}
+			Id = "b0610dfd-874b-481f-9988-cfbce895b0d1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "wwise_source_18"
+			OverridePoses = {
+			}
+			Path = "core/units/wwise_source"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.15
+				Y = 0.25
+				Z = 2.5
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				"Wwise.box_extents[0]" = 13
+				"Wwise.box_extents[1]" = 14
+				"Wwise.box_extents[2]" = 7
+				"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
+				"Wwise.shape" = "box"
+			}
+			StoryOverridePoses = {
+			}
+			Type = "core/units/wwise_source"
+		}
 	]
 	Volumes = [
 		{
@@ -62075,8 +62120,8 @@ particle_effects = [
 		effect = "fx/environment_rain_01"
 		id = "a3155018-d0ae-4d73-a469-6c15780f2f68"
 		pos = [
-			-15.7
-			-18.6
+			-17.700027
+			-6.559992
 			2.105
 		]
 		rot = [
@@ -103887,6 +103932,41 @@ units = [
 			1
 		]
 		type = "units/architecture/generic/ash/ash_wooden_bucket_broken_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			"Wwise.box_extents[0]" = 13
+			"Wwise.box_extents[1]" = 14
+			"Wwise.box_extents[2]" = 7
+			"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
+			"Wwise.shape" = "box"
+		}
+		id = "b0610dfd-874b-481f-9988-cfbce895b0d1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "wwise_source_18"
+		pos = [
+			2.15
+			0.25
+			2.5
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "core/units/wwise_source"
 	}
 	{
 		cameras = {
