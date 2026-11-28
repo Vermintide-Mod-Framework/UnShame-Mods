@@ -146,8 +146,8 @@ end)
 
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 
-mod.update = function ()
-	rooms.update(INN_KEY)
+mod.update = function (dt)
+	rooms.update(INN_KEY, dt)
 end
 
 mod.on_game_state_changed = function (status, state_name)

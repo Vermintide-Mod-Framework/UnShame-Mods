@@ -364,6 +364,7 @@ levels/red_moon_inn/units/props_generic_chandelier_inn_01.flow_editor
 levels/red_moon_inn/units/props_generic_chandelier_inn_01.physics
 levels/red_moon_inn/units/props_generic_chandelier_inn_01.physx
 levels/red_moon_inn/units/props_generic_chandelier_inn_01.unit
+levels/red_moon_inn/units/room_anchor.flow
 levels/red_moon_inn/units/room_anchor.unit
 script_flow_nodes/foundation/data_convert_event_to_bool.script_flow_nodes
 script_flow_nodes/foundation/debug_print.script_flow_nodes

@@ -9,17 +9,116 @@ local rooms = {}
 -- RoomHandler places it.
 local anchors = nil
 
+-- A room's door is the inn's door nearest its anchor. It opens when the room comes and closes when it goes, as Vermintide 1's
+-- stories swing it. The door's pivot is on its hinge, so it swings by turning about its pivot.
+local DOOR = "units/architecture/generic/doors/generic_wood_door_01"
+-- How far from its anchor a room's door can be, in meters
+local DOOR_DISTANCE = 1.5
+local DOOR_OPEN_SOUND = "Play_props_generic_wooden_door_open"
+local DOOR_CLOSE_SOUND = "Play_props_generic_wooden_door_close"
+
+-- Vermintide 1's stories for each room's door, by room id: the door's turn from its place in the level, in radians, from the
+-- start to the end of the story, the curve's tangents at its start and end, and the story's length in seconds
+local DOOR_SWINGS = {
+	{
+		open = { 0, -2.1740, 0, -1.1148, 1 },
+		close = { -2.1641, -0.0119, 0, 2.2604, 0.9975 },
+	},
+	{
+		open = { 0, 1.4915, 0, 4.6429, 1 },
+		close = { 1.4915, -0.0414, 0, -0.9474, 1 },
+	},
+	{
+		open = { 0, -1.7660, 0, -1.5708, 1 },
+		close = { -1.7660, -0.0570, 0, 1.7091, 1 },
+	},
+	{
+		open = { 0, 1.4776, 0, 0, 1 },
+		close = { 1.4776, 0, 0, 0, 1 },
+	},
+}
+
+local function find_door(units, anchor)
+	local position = anchor.position:unbox()
+	local nearest, nearest_distance = nil, DOOR_DISTANCE
+
+	for _, unit in ipairs(units) do
+		if Unit.is_a(unit, DOOR) then
+			local distance = Vector3.distance(Unit.world_position(unit, 0), position)
+
+			if distance < nearest_distance then
+				nearest, nearest_distance = unit, distance
+			end
+		end
+	end
+
+	if not nearest then
+		return nil
+	end
+
+	return {
+		unit = nearest,
+		closed = QuaternionBox(Unit.local_rotation(nearest, 0)),
+		open = false,
+	}
+end
+
 local function find_anchors(level)
 	anchors = {}
 
-	for _, unit in ipairs(Level.units(level)) do
+	local units = Level.units(level)
+
+	for _, unit in ipairs(units) do
 		if Unit.has_data(unit, "room_id") then
 			local rotation = Unit.world_rotation(unit, 0)
-
-			anchors[Unit.get_data(unit, "room_id")] = {
+			local anchor = {
 				position = Vector3Box(Unit.world_position(unit, 0)),
 				rotation = QuaternionBox(Quaternion.look(-Quaternion.forward(rotation))),
 			}
+
+			anchor.door = find_door(units, anchor)
+			anchors[Unit.get_data(unit, "room_id")] = anchor
+		end
+	end
+end
+
+-- A cubic Hermite curve from a to b with tangents ta and tb, at t from 0 to 1
+local function hermite(a, b, ta, tb, t)
+	local t2, t3 = t * t, t * t * t
+
+	return (2 * t3 - 3 * t2 + 1) * a + (t3 - 2 * t2 + t) * ta + (-2 * t3 + 3 * t2) * b + (t3 - t2) * tb
+end
+
+-- A door starts its story when its room comes or goes, with the sound of a wooden door opening or closing
+local function swing_doors(world, dt)
+	for room_id, anchor in pairs(anchors) do
+		local door = anchor.door
+		local swings = DOOR_SWINGS[room_id]
+
+		if door and swings then
+			local open = rooms[room_id] ~= nil
+
+			if open ~= door.open then
+				door.open = open
+				door.swing = open and swings.open or swings.close
+				door.time = 0
+
+				WwiseWorld.trigger_event(Wwise.wwise_world(world), open and DOOR_OPEN_SOUND or DOOR_CLOSE_SOUND, door.unit)
+			end
+
+			local swing = door.swing
+
+			if swing then
+				door.time = math.min(door.time + dt, swing[5])
+
+				local turn = hermite(swing[1], swing[2], swing[3], swing[4], door.time / swing[5])
+
+				Unit.set_local_rotation(door.unit, 0, Quaternion.multiply(door.closed:unbox(), Quaternion.axis_angle(Vector3.up(), turn)))
+
+				if door.time >= swing[5] then
+					door.swing = nil
+				end
+			end
 		end
 	end
 end
@@ -74,6 +173,8 @@ local function update_rooms(world)
 		if wanted[room_id] ~= room.level_name then
 			move_out(room, anchors[room_id])
 			World.destroy_level(world, room.level)
+			-- (the inn's flow can follow the rooms, as with the game's RoomHandler)
+			LevelHelper:flow_event(world, "room_" .. tostring(room_id) .. "_destroyed")
 
 			rooms[room_id] = nil
 		end
@@ -86,6 +187,7 @@ local function update_rooms(world)
 
 			Level.spawn_background(level)
 			Level.trigger_level_loaded(level)
+			LevelHelper:flow_event(world, "room_" .. tostring(room_id) .. "_spawned")
 
 			rooms[room_id] = {
 				level = level,
@@ -98,7 +200,7 @@ end
 local Rooms = {}
 
 -- Every frame in the inn: rooms come and go with the players and the heroes they play
-Rooms.update = function (inn_key)
+Rooms.update = function (inn_key, dt)
 	local handler = Managers.level_transition_handler
 
 	if not Managers.state.game_mode or not handler or handler:get_current_level_key() ~= inn_key then
@@ -112,6 +214,7 @@ Rooms.update = function (inn_key)
 	end
 
 	update_rooms(world)
+	swing_doors(world, dt)
 end
 
 -- The rooms go with the inn's world when the game leaves it
