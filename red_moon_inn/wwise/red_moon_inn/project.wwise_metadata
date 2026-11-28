@@ -8,7 +8,7 @@ banks = {
 	}
 	red_moon_inn_music = {
 		events = [
-			"Play_red_moon_inn_saracena"
+			"Play_red_moon_inn_music"
 		]
 	}
 }
@@ -19,7 +19,7 @@ buses = [
 	"music_ingame"
 ]
 events = {
-	Play_red_moon_inn_saracena = {
+	Play_red_moon_inn_music = {
 		attenuation_max = 0
 		duration_max = 0
 		duration_min = 0

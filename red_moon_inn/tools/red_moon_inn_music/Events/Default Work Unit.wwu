@@ -3,7 +3,7 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="Play_red_moon_inn_saracena" ID="{E7C4984F-5CAE-495D-9653-CB12A676CE4D}">
+				<Event Name="Play_red_moon_inn_music" ID="{E7C4984F-5CAE-495D-9653-CB12A676CE4D}">
 					<ChildrenList>
 						<Action Name="" ID="{555E7708-3D35-4374-BEE1-A50FCC44EFD1}" ShortID="402816839">
 							<PropertyList>
@@ -11,7 +11,7 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="red_moon_inn_saracena" ID="{987466E3-55DE-42C6-8A27-B6180329CC45}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+									<ObjectRef Name="red_moon_inn_music" ID="{3E5AA3E2-DD76-4A3D-914B-0EA6FFC4FB1A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

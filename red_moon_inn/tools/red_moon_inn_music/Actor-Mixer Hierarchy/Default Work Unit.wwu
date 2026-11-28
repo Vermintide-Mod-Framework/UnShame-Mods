@@ -3,9 +3,10 @@
 	<AudioObjects>
 		<WorkUnit Name="Default Work Unit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" PersistMode="Standalone">
 			<ChildrenList>
-				<Sound Name="red_moon_inn_saracena" ID="{987466E3-55DE-42C6-8A27-B6180329CC45}" ShortID="1522721933">
+				<RandomSequenceContainer Name="red_moon_inn_music" ID="{3E5AA3E2-DD76-4A3D-914B-0EA6FFC4FB1A}" ShortID="2102055897">
 					<PropertyList>
-						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
@@ -16,15 +17,74 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="red_moon_inn_saracena" ID="{F0A1B2BC-EA82-489E-BA5B-3C56F4528986}" ShortID="1661651264">
-							<Language>SFX</Language>
-							<AudioFile>red_moon_inn_saracena.wav</AudioFile>
-						</AudioFileSource>
+						<Sound Name="red_moon_inn_1" ID="{9E4E1C33-7EB2-4389-9C85-B943C4AD6EA4}" ShortID="585537702">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_1" ID="{33C7F4A0-8FB2-47CD-9CAD-A7CB448B6AB1}" ShortID="958724075">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_1.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_1" ID="{33C7F4A0-8FB2-47CD-9CAD-A7CB448B6AB1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_2" ID="{2F625FEC-6545-4873-B989-66F9FB70ABF1}" ShortID="1284034700">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_2" ID="{8AFE3F75-D419-4354-A0EC-6D1A8E2F0771}" ShortID="291127721">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_2.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_2" ID="{8AFE3F75-D419-4354-A0EC-6D1A8E2F0771}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_3" ID="{FCEE2A72-70E7-496D-BD92-F3184F1CFB36}" ShortID="1649802797">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_3" ID="{EBC81972-364D-4AB8-A312-54BC01D76260}" ShortID="830018712">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_3.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_3" ID="{EBC81972-364D-4AB8-A312-54BC01D76260}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_4" ID="{A067FB4A-8FAD-4A14-A5DB-4DC8AC6CCA3D}" ShortID="1515948239">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_4" ID="{4AFD7428-4E58-435B-86BF-7098F8C91187}" ShortID="1159507542">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_4.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_4" ID="{4AFD7428-4E58-435B-86BF-7098F8C91187}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_5" ID="{9D219AAE-8198-42BD-BCE8-A8A84830F728}" ShortID="710427871">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_5" ID="{97CEAB98-B6F3-45A0-BAE0-E6CED6F9E6F6}" ShortID="1925138799">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_5.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_5" ID="{97CEAB98-B6F3-45A0-BAE0-E6CED6F9E6F6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="elegy_2" ID="{8C000EB8-7F1C-4C86-AF8D-39C97CB45106}" ShortID="1002474024">
+							<ChildrenList>
+								<AudioFileSource Name="elegy_2" ID="{7B621CA0-C7D4-4C5D-A28C-57B0E3EF1177}" ShortID="1521783536">
+									<Language>SFX</Language>
+									<AudioFile>elegy_2.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="elegy_2" ID="{7B621CA0-C7D4-4C5D-A28C-57B0E3EF1177}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
-					<ActiveSourceList>
-						<ActiveSource Name="red_moon_inn_saracena" ID="{F0A1B2BC-EA82-489E-BA5B-3C56F4528986}" Platform="Linked"/>
-					</ActiveSourceList>
-				</Sound>
+				</RandomSequenceContainer>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>

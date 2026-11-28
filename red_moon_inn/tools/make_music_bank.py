@@ -1,16 +1,32 @@
-"""Makes the inn's music bank, wwise/red_moon_inn/red_moon_inn_music, from a recording of the track.
+"""Makes the inn's music bank, wwise/red_moon_inn/red_moon_inn_music, from Vermintide 1's soundtrack.
+
+Vermintide 1's inn plays its music from a playlist that picks a track at random each time one ends, never the same one twice
+in a row. Which tracks depends on the act. Once the game is finished, they are all eleven of its inn tracks. Six of them are
+on the soundtrack. The bank's event plays those six the same way, from a random container.
 
 The bank is made in Wwise 2018.1, the version of the game's sound engine, from the Wwise project in red_moon_inn_music. Its
-sound loops and plays on the game's exploration_music bus, which the keep's music plays on and the music volume setting turns
-up and down. The SDK's wwise_exporter turns the bank into the game's resources, and the bank's header then gets the version
-number of the game's own banks, which the game's sound engine checks.
+music plays on the game's exploration_music bus, which the keep's music plays on and the music volume setting turns up and
+down. The SDK's wwise_exporter turns the bank into the game's resources, and the bank's header then gets the version number
+of the game's own banks, which the game's sound engine checks.
 """
 import argparse, os, struct, subprocess, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.dirname(HERE)
 PROJECT = os.path.join(HERE, 'red_moon_inn_music', 'red_moon_inn_music.wproj')
-SOURCE = os.path.join(HERE, 'red_moon_inn_music', 'Originals', 'SFX', 'red_moon_inn_saracena.wav')
+ORIGINALS = os.path.join(HERE, 'red_moon_inn_music', 'Originals', 'SFX')
+
+# The soundtrack's files, in its folder, and the sounds of the project that play them. They are the tracks of the game whose
+# length is the same to a hundredth of a second, and Elegy 2, which is 0.05 seconds longer.
+TRACKS = [
+    ('4. Bonus Music/4.03 Red Moon Inn 1.wav', 'red_moon_inn_1'),
+    ('4. Bonus Music/4.04 Red Moon Inn 2.wav', 'red_moon_inn_2'),
+    ('4. Bonus Music/4.05 Red Moon Inn 3.wav', 'red_moon_inn_3'),
+    ('4. Bonus Music/4.06 Red Moon Inn 4.wav', 'red_moon_inn_4'),
+    ('4. Bonus Music/4.07 Red Moon Inn 5.wav', 'red_moon_inn_5'),
+    ('4. Bonus Music/4.09 Elegy 2.mp3', 'elegy_2'),
+]
+
 GENERATED = os.path.join(HERE, 'red_moon_inn_music', 'GeneratedSoundBanks', 'Windows')
 BANK = 'red_moon_inn_music'
 # Where the bank's resources go in the mod
@@ -29,15 +45,18 @@ def run(*command):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Makes the inn\'s music bank from a recording of the track.')
-    parser.add_argument('track', help='the recording, in any format ffmpeg reads')
+    parser = argparse.ArgumentParser(description='Makes the inn\'s music bank from Vermintide 1\'s soundtrack.')
+    parser.add_argument('soundtrack', help='the soundtrack\'s folder, the Collector\'s Edition\'s "Vermintide Soundtrack"')
     parser.add_argument('wwise', help='Wwise 2018.1\'s folder (the one with Authoring)')
     parser.add_argument('sdk', help='the Vermintide 2 SDK\'s folder')
     args = parser.parse_args()
 
-    # Wwise imports wav only
-    os.makedirs(os.path.dirname(SOURCE), exist_ok=True)
-    run('ffmpeg', '-y', '-loglevel', 'error', '-i', args.track, '-c:a', 'pcm_s16le', SOURCE)
+    # Wwise imports wav only, of 16 bits
+    os.makedirs(ORIGINALS, exist_ok=True)
+
+    for track, sound in TRACKS:
+        run('ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(args.soundtrack, track), '-c:a', 'pcm_s16le',
+            os.path.join(ORIGINALS, sound + '.wav'))
 
     cli = os.path.join(args.wwise, 'Authoring', 'x64', 'Release', 'bin', 'WwiseCLI.exe')
     run(cli, PROJECT, '-GenerateSoundBanks', '-Bank', BANK, '-Platform', 'Windows')
