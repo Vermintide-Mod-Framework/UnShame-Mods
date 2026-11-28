@@ -37,8 +37,8 @@ The keep's `menu_interaction_camera` units aren't needed: nothing in the game us
 4. - [x] The forge: `forge_anvil_01_tier_03`, which has the forge's interaction (`forge_access`).
 5. - [x] The Emporium of Wonders: `interactable_store_trigger` (`store_access`).
    - [x] Okri's challenges: `achievment_interactable` (`achievement_access`).
-   - [ ] Rewards: `interactive_loot_piedestal` (`loot_access`). The inn has the keep's loot chest, `gameplay_loot_chest_keep_01`,
-     which is only a prop.
+   - [x] Rewards: the keep's loot chest, as the mod's own copy `gameplay_loot_chest_keep_01_rewards`, with the rewards base's
+     `loot_access`.
    - [x] The handbook: `interactive_tutorial` (`handbook_access`).
    - [x] Hero selection: `gameplay_prestige_skull_01` (`characters_access`).
 6. - [x] The Bridge of Shadows: `end_zone_01_inn` and `end_zone_02_inn`, with the portal's marker (`objective_unit_waystone`),

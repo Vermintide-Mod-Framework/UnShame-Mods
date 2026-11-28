@@ -345,6 +345,10 @@ levels/red_moon_inn/fx/environment_inn_fireplace.particles
 levels/red_moon_inn/red_moon_inn/world.ClientInput
 levels/red_moon_inn/red_moon_inn/world.NavData
 levels/red_moon_inn/red_moon_inn/world.level
+levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.flow
+levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.flow_editor
+levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.physics
+levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.unit
 levels/red_moon_inn/units/generic_door_01_chaos_wastes.physics
 levels/red_moon_inn/units/generic_door_01_chaos_wastes.unit
 levels/red_moon_inn/units/generic_wood_door_01_versus.physics
