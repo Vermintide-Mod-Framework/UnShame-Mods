@@ -96,6 +96,14 @@ local function swap_keep()
 	end
 end
 
+-- In the modded realm the game's backend is read only, and the forge and the rewards can't be used. They can here, to
+-- open their menus. The menus keep their own checks, so crafting and opening chests stay off in the modded realm.
+for _, interaction_type in ipairs({ "forge_access", "loot_access" }) do
+	mod:hook(InteractionDefinitions[interaction_type].client, "can_interact", function ()
+		return true
+	end)
+end
+
 mod.on_enabled = function (initial_call)
 	if not initial_call then
 		swap_keep()
