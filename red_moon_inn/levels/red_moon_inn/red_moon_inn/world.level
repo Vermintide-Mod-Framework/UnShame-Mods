@@ -803,6 +803,87 @@ editor_metadata = {
 				ToNode = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
 				Type = "Unit"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "6988baf8-a3ee-46db-a0a6-d16cd3d5d9bd"
+				Priority = 0
+				ToItem = "Start"
+				ToNode = "15f07203-5e7d-4a75-98ec-13fdc1ac3ab0"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "15f07203-5e7d-4a75-98ec-13fdc1ac3ab0"
+				Id = "27b9268a-c66f-4799-a73f-3ad6b1ebe593"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "daac5458-a455-4504-9a68-5adc4edd825a"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+				Id = "f83d298c-c0c0-4930-a84f-5e7d453ded1b"
+				ToItem = "Source"
+				ToNode = "daac5458-a455-4504-9a68-5adc4edd825a"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "1b66ddd5-04eb-4f65-9b26-770d28ebcf58"
+				Priority = 0
+				ToItem = "Start"
+				ToNode = "95b2833f-f596-4c32-83c1-a522d2b7a28a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "95b2833f-f596-4c32-83c1-a522d2b7a28a"
+				Id = "b5501a7b-67ad-46bc-a119-1f969b8f867d"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "8d3cae6b-8d8b-4d53-80f5-1e23b160ab0e"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+				Id = "4d99fbb4-c9e8-4e63-adba-8b51dd0a05c9"
+				ToItem = "Source"
+				ToNode = "8d3cae6b-8d8b-4d53-80f5-1e23b160ab0e"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "79a763bc-8281-4e39-8ddc-579f1c478f49"
+				Priority = 0
+				ToItem = "Start"
+				ToNode = "6b12a1cd-c06e-4283-873e-340b075e927f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "6b12a1cd-c06e-4283-873e-340b075e927f"
+				Id = "00b6ef27-e49b-4f20-a8c4-315392dac476"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "123a486f-eac7-49d0-856b-75fe96728966"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+				Id = "52c86fae-eeca-4790-a415-5b3ce13514b7"
+				ToItem = "Source"
+				ToNode = "123a486f-eac7-49d0-856b-75fe96728966"
+				Type = "Unit"
+			}
 		]
 		Groups = [
 		]
@@ -3304,6 +3385,423 @@ editor_metadata = {
 				Unit = {
 				}
 				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.FlowSubroutine"
+				Disable = {
+				}
+				Enable = {
+				}
+				Flow = {
+					Value = "subflow/random_loop_timer"
+				}
+				Id = "15f07203-5e7d-4a75-98ec-13fdc1ac3ab0"
+				InEvents = [
+					"Start"
+					"Stop"
+				]
+				InVariableNames = [
+					"Max Time"
+					"Min Time"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 180
+					}
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 60
+					}
+				]
+				NodeLocation = {
+					X = 480
+					Y = 900
+				}
+				OutEvents = [
+					"Out"
+				]
+				OutVariableNames = [
+					"Loop Count"
+				]
+				OutVariables = [
+					{
+						Class = "Stingray.Flow.OutVariableFloat"
+					}
+				]
+				Width = 280
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "nik_keep_idle_pool"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "daac5458-a455-4504-9a68-5adc4edd825a"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 830
+					Y = 900
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 380
+			}
+			{
+				Class = "Stingray.Flow.FlowSubroutine"
+				Disable = {
+				}
+				Enable = {
+				}
+				Flow = {
+					Value = "subflow/random_loop_timer"
+				}
+				Id = "95b2833f-f596-4c32-83c1-a522d2b7a28a"
+				InEvents = [
+					"Start"
+					"Stop"
+				]
+				InVariableNames = [
+					"Max Time"
+					"Min Time"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 180
+					}
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 60
+					}
+				]
+				NodeLocation = {
+					X = 480
+					Y = 1150
+				}
+				OutEvents = [
+					"Out"
+				]
+				OutVariableNames = [
+					"Loop Count"
+				]
+				OutVariables = [
+					{
+						Class = "Stingray.Flow.OutVariableFloat"
+					}
+				]
+				Width = 280
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "nik_keep_idle_shop"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "8d3cae6b-8d8b-4d53-80f5-1e23b160ab0e"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 830
+					Y = 1150
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 380
+			}
+			{
+				Class = "Stingray.Flow.FlowSubroutine"
+				Disable = {
+				}
+				Enable = {
+				}
+				Flow = {
+					Value = "subflow/random_loop_timer"
+				}
+				Id = "6b12a1cd-c06e-4283-873e-340b075e927f"
+				InEvents = [
+					"Start"
+					"Stop"
+				]
+				InVariableNames = [
+					"Max Time"
+					"Min Time"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 180
+					}
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 60
+					}
+				]
+				NodeLocation = {
+					X = 480
+					Y = 1400
+				}
+				OutEvents = [
+					"Out"
+				]
+				OutVariableNames = [
+					"Loop Count"
+				]
+				OutVariables = [
+					{
+						Class = "Stingray.Flow.OutVariableFloat"
+					}
+				]
+				Width = 280
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "nik_hub_lohner_conversations_general"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "123a486f-eac7-49d0-856b-75fe96728966"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 830
+					Y = 1400
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 380
 			}
 		]
 	}
@@ -46868,7 +47366,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 0
@@ -47006,7 +47504,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 0
@@ -47075,7 +47573,7 @@ editor_metadata = {
 						Y = 0
 						Z = -10
 					}
-					CastShadows = true
+					CastShadows = false
 					Color = {
 						A = 255
 						B = 0
@@ -60343,6 +60841,21 @@ flow = {
 						id = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26:0"
 						node = "d1c38f2b-85e9-4b00-acfd-2df82db9ac26"
 					}
+					{
+						event = 0
+						id = "15f07203-5e7d-4a75-98ec-13fdc1ac3ab0:0"
+						node = "15f07203-5e7d-4a75-98ec-13fdc1ac3ab0"
+					}
+					{
+						event = 0
+						id = "95b2833f-f596-4c32-83c1-a522d2b7a28a:0"
+						node = "95b2833f-f596-4c32-83c1-a522d2b7a28a"
+					}
+					{
+						event = 0
+						id = "6b12a1cd-c06e-4283-873e-340b075e927f:0"
+						node = "6b12a1cd-c06e-4283-873e-340b075e927f"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -62377,6 +62890,375 @@ flow = {
 				}
 				unit = null
 			}
+		}
+		{
+			id = "15f07203-5e7d-4a75-98ec-13fdc1ac3ab0"
+			in_event_index = [
+				"Start"
+				"Stop"
+			]
+			in_variables = {
+				max_time = {
+					type = "float"
+				}
+				min_time = {
+					type = "float"
+				}
+			}
+			out_event_index = [
+				"Out"
+			]
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "daac5458-a455-4504-9a68-5adc4edd825a:0"
+						node = "daac5458-a455-4504-9a68-5adc4edd825a"
+					}
+				]
+			}
+			type = "flow_subroutine"
+			variable_values = {
+				flow = "subflow/random_loop_timer"
+				loop_count = null
+				max_time = 180
+				min_time = 60
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "daac5458-a455-4504-9a68-5adc4edd825a"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = null
+				argument1_name = null
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "nik_keep_idle_pool"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+			]
+		}
+		{
+			id = "95b2833f-f596-4c32-83c1-a522d2b7a28a"
+			in_event_index = [
+				"Start"
+				"Stop"
+			]
+			in_variables = {
+				max_time = {
+					type = "float"
+				}
+				min_time = {
+					type = "float"
+				}
+			}
+			out_event_index = [
+				"Out"
+			]
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "8d3cae6b-8d8b-4d53-80f5-1e23b160ab0e:0"
+						node = "8d3cae6b-8d8b-4d53-80f5-1e23b160ab0e"
+					}
+				]
+			}
+			type = "flow_subroutine"
+			variable_values = {
+				flow = "subflow/random_loop_timer"
+				loop_count = null
+				max_time = 180
+				min_time = 60
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "8d3cae6b-8d8b-4d53-80f5-1e23b160ab0e"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = null
+				argument1_name = null
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "nik_keep_idle_shop"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+			]
+		}
+		{
+			id = "6b12a1cd-c06e-4283-873e-340b075e927f"
+			in_event_index = [
+				"Start"
+				"Stop"
+			]
+			in_variables = {
+				max_time = {
+					type = "float"
+				}
+				min_time = {
+					type = "float"
+				}
+			}
+			out_event_index = [
+				"Out"
+			]
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "123a486f-eac7-49d0-856b-75fe96728966:0"
+						node = "123a486f-eac7-49d0-856b-75fe96728966"
+					}
+				]
+			}
+			type = "flow_subroutine"
+			variable_values = {
+				flow = "subflow/random_loop_timer"
+				loop_count = null
+				max_time = 180
+				min_time = 60
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "123a486f-eac7-49d0-856b-75fe96728966"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = null
+				argument1_name = null
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "nik_hub_lohner_conversations_general"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+			]
 		}
 	]
 }
@@ -95139,7 +96021,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.23921568627451
@@ -95253,7 +96135,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.23921568627451
@@ -95310,7 +96192,7 @@ units = [
 					0
 					-10
 				]
-				cast_shadows = true
+				cast_shadows = false
 				color = [
 					1
 					0.23921568627451

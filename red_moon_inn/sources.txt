@@ -503,6 +503,8 @@ subflow/networked_boolean.flow
 subflow/networked_boolean.flow_editor
 subflow/networked_number.flow
 subflow/networked_number.flow_editor
+subflow/random_loop_timer.flow
+subflow/random_loop_timer.flow_editor
 subflow/sign_push.flow
 subflow/sign_push.flow_editor
 subflow/staff_fireball_3p.flow
