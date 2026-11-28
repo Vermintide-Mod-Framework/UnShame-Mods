@@ -48,7 +48,8 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
    - [x] Vermintide 1's animations: the inn's Lohner is the same unit as the keep's, and his default state cycles Vermintide 1's
      idles behind the bar (`idle` to `idle_6`, with `talk_1` to `talk_3`). His unit also has the keep's poses, which flow can
      switch to with an animation event: `idle_shop`, `idle_sitting`, `idle_table_map` and `construction_idle`.
-   - [ ] The keep's other lines for him: his first-time greetings and the lines he says now and then.
+   - [x] The lines he says now and then: the keep's three random timers for his idle lines, started when the inn loads.
+   - [ ] His greetings (`nik_greeting`, `nik_greeting_level`), which the keep plays when a player first comes near him.
 8. - [x] Olesya's tally (`keep_vom_leaderboard`), the weave select book (`keep_vom_level_select`), the athanor
      (`keep_vom_magic_forge`), and the weave portal (`end_zone_03_inn`, with `objective_unit_waystone_weave`).
 9. - [x] The lodestone (`lodestone_difficulty_interactable`, `difficulty_selection_access`) sets the difficulty of Back to
