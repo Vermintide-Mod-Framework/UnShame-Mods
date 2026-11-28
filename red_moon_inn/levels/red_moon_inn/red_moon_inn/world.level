@@ -1,3 +1,4 @@
+
 editor_metadata = {
 	Flow = {
 		Connections = [
@@ -940,9 +941,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.109994
-				Y = 6.589987
-				Z = 1.619004
+				X = 7.121455
+				Y = 6.583555
+				Z = 1.658738
 			}
 			Rot = {
 				W = -0.707107
@@ -979,7 +980,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 5.639995
-				Y = 7.669995
+				Y = 7.614151
 				Z = 1.449002
 			}
 			Rot = {
@@ -1274,8 +1275,6 @@ editor_metadata = {
 				"4a0cb651-573a-5d3c-9817-de6674c38454"
 				"3d64b40e-cffe-5779-a723-d06143c0fc8b"
 				"81f26922-75b0-507d-8ca6-331e10a582b9"
-				"e2c68502-ea44-4922-b6e7-1868be3c94d5"
-				"a14e2b23-b519-4b86-9477-9edc44a8db31"
 			]
 			flow_act_03 = [
 				"e54e5e99-0014-59a6-aad7-e2cc8de9a98a"
@@ -2164,19 +2163,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 3.82299
-				Y = 10.5165
-				Z = 1.879717
+				X = -5.426569
+				Y = -0.918433
+				Z = 2.593695
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.651174
-				X = -0.079282
-				Y = 0.09123
-				Z = 0.749242
+				W = -0.693227
+				X = -0.022643
+				Y = 0.023526
+				Z = 0.719979
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.1313
+			TranslationSpeed = 0.19695
 		}
 	}
 	Triggers = [
@@ -3362,7 +3361,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 10
-				Y = 3e-06
+				Y = 3E-06
 				Z = 3.43492
 			}
 			Rot = {
@@ -3766,7 +3765,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -3806,7 +3805,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -3846,7 +3845,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -3886,7 +3885,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -3926,7 +3925,7 @@ editor_metadata = {
 				Z = 5.81918
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -3966,7 +3965,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -17647,7 +17646,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.996312
-				X = -7.5e-05
+				X = -7.5E-05
 				Y = 0.000875
 				Z = 0.085797
 			}
@@ -17766,7 +17765,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -17806,7 +17805,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -22129,7 +22128,7 @@ editor_metadata = {
 				W = -0.707107
 				X = 0.51466
 				Y = -0.484897
-				Z = 3.8e-05
+				Z = 3.8E-05
 			}
 			Scl = {
 				X = 0.484414
@@ -29449,7 +29448,7 @@ editor_metadata = {
 				W = -1
 				X = 0
 				Y = 0
-				Z = -1e-06
+				Z = -1E-06
 			}
 			Scl = {
 				X = 1
@@ -30288,7 +30287,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.720745
 				X = -0.001566
-				Y = 8.3e-05
+				Y = 8.3E-05
 				Z = 0.693198
 			}
 			Scl = {
@@ -34984,7 +34983,7 @@ editor_metadata = {
 				Z = 5.88327
 			}
 			Rot = {
-				W = -1e-06
+				W = -1E-06
 				X = 0
 				Y = 0.707107
 				Z = 0.707107
@@ -36935,7 +36934,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.707107
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -37254,7 +37253,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -1e-06
+				X = -1E-06
 				Y = 0
 				Z = 0
 			}
@@ -48209,7 +48208,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2e-06
+				X = -2E-06
 				Y = 0
 				Z = 0
 			}
@@ -48279,8 +48278,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2e-06
-				Y = -2e-06
+				X = 2E-06
+				Y = -2E-06
 				Z = 1
 			}
 			Scl = {
@@ -48528,8 +48527,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2e-06
-				Y = -2e-06
+				X = 2E-06
+				Y = -2E-06
 				Z = 1
 			}
 			Scl = {
@@ -48597,8 +48596,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2e-06
-				Y = -2e-06
+				X = 2E-06
+				Y = -2E-06
 				Z = 1
 			}
 			Scl = {
@@ -48806,8 +48805,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1e-06
-				Y = -1e-06
+				X = -1E-06
+				Y = -1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -48876,8 +48875,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1e-06
-				Y = -1e-06
+				X = -1E-06
+				Y = -1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -49148,7 +49147,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2e-06
+				X = -2E-06
 				Y = 0
 				Z = 0
 			}
@@ -49798,8 +49797,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707106
-				X = -1e-06
-				Y = 1e-06
+				X = -1E-06
+				Y = 1E-06
 				Z = 0.707108
 			}
 			Scl = {
@@ -51807,8 +51806,8 @@ editor_metadata = {
 				Z = 5.69608688354492
 			}
 			Rot = {
-				W = 9.99999997475243e-07
-				X = -9.99999997475243e-07
+				W = 9.99999997475243E-07
+				X = -9.99999997475243E-07
 				Y = 0
 				Z = 1
 			}
@@ -52221,11 +52220,11 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
+				default_material = "units/materials/d/default_material"
+				fine_wood = "units/materials/f/fine_wood"
 				Generic_Wood = "units/materials/g/generic_wood_trims_02"
 				Metal = "units/materials/m/metal_trim_steel"
 				Wood = "units/materials/g/generic_wood_beams_01"
-				default_material = "units/materials/d/default_material"
-				fine_wood = "units/materials/f/fine_wood"
 			}
 			Name = "interactive_cosmetic_1"
 			OverridePoses = {
@@ -52757,8 +52756,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1e-06
-				Y = -1e-06
+				X = -1E-06
+				Y = -1E-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -53497,7 +53496,7 @@ editor_metadata = {
 			Rot = {
 				W = 0.453786
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.891111
 			}
 			Scl = {
@@ -53577,7 +53576,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -53617,7 +53616,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1e-06
+				Y = 1E-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -54511,86 +54510,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "e2c68502-ea44-4922-b6e7-1868be3c94d5"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_prop_crate_02_002"
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_prop_crate_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 8.08924
-				Y = 7.813413
-				Z = 0.812
-			}
-			Rot = {
-				W = -0.829586
-				X = 0
-				Y = 0
-				Z = -0.558378
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_prop_crate_02"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a14e2b23-b519-4b86-9477-9edc44a8db31"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_prop_crate_02_005"
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_prop_crate_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 8.03
-				Y = 7.87
-				Z = 0.309
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_prop_crate_02"
 		}
 		{
 			Cameras = {
@@ -55635,7 +55554,7 @@ editor_metadata = {
 			Path = "units/gameplay/lodestone_difficulty_interactable"
 			Pivot = {
 				X = 0.268744
-				Y = -2e-06
+				Y = -2E-06
 				Z = -0.178005
 			}
 			Pos = {
@@ -56867,6 +56786,8 @@ editor_metadata = {
 			ScriptData = {
 				from_game_mode = "versus"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -56905,6 +56826,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				from_game_mode = "versus"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
@@ -56945,6 +56868,8 @@ editor_metadata = {
 			ScriptData = {
 				from_game_mode = "versus"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -56983,6 +56908,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				from_game_mode = "versus"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
@@ -57023,6 +56950,8 @@ editor_metadata = {
 			ScriptData = {
 				from_game_mode = "deus"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -57061,6 +56990,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				from_game_mode = "deus"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
@@ -57101,6 +57032,8 @@ editor_metadata = {
 			ScriptData = {
 				from_game_mode = "deus"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -57140,6 +57073,8 @@ editor_metadata = {
 			ScriptData = {
 				from_game_mode = "deus"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -57177,6 +57112,8 @@ editor_metadata = {
 				Z = 0.673606
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/fog/black_fog_plane_01"
 		}
@@ -57216,6 +57153,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/fog/black_fog_plane_01"
 		}
 		{
@@ -57254,7 +57193,47 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "480411dd-5e1a-47b7-b414-66ff43be3ff2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "ash_wooden_bucket_broken_02"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/ash/ash_wooden_bucket_broken_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 8.011738
+				Y = 7.535123
+				Z = 0.309
+			}
+			Rot = {
+				W = -0.625206
+				X = 0
+				Y = 0
+				Z = 0.78046
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/generic/ash/ash_wooden_bucket_broken_02"
 		}
 	]
 	Volumes = [
@@ -57977,6 +57956,286 @@ flow = {
 				}
 			]
 		}
+		{
+			id = "6e7615e2-f342-4f42-b781-5decfa7d09e7"
+			out_events = {
+				out = [
+					{
+						event = 9
+						id = "cce55412-9468-46f4-a692-3d975a0862b6:9"
+						node = "cce55412-9468-46f4-a692-3d975a0862b6"
+					}
+					{
+						event = 0
+						id = "eae388d3-df9c-4e57-9e50-7f34a52cb669:0"
+						node = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+					}
+				]
+			}
+			type = "level_loaded"
+		}
+		{
+			id = "cce55412-9468-46f4-a692-3d975a0862b6"
+			in_event_index = [
+				"disable_interaction"
+				"enable_interaction"
+				"lua_client_hot_join_loadstone_difficulty_interactable"
+				"lua_client_state_change_loadstone_difficulty_interactable"
+				"lua_interaction_started_smartobject"
+				"lua_interaction_stopped_difficulty_selection_access_SUCCESS"
+				"lua_state_change"
+				"lua_state_hot_join"
+				"lua_update_difficulty_on_success"
+				"on_level_loaded"
+				"unit_registered"
+			]
+			in_variables = {
+				is_interactable = {
+					node = "47f197cc-9349-4c7c-a20a-bb30793f5b2d"
+					type = "bool"
+					variable = "value"
+				}
+			}
+			out_event_index = [
+				"interact_success"
+				"update_difficulty"
+			]
+			type = "level_unit"
+			variable_values = {
+				is_interactable = null
+				set_unit = {
+					id = "30b77eb5-7bb5-4940-9959-fb63a59355d3"
+				}
+				unit = null
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "47f197cc-9349-4c7c-a20a-bb30793f5b2d"
+			in_variables = {
+				achievement_name = {
+					type = "string"
+				}
+			}
+			name = "Leader Achievement Completed"
+			out_variables = {
+				value = {
+					type = "bool"
+				}
+			}
+			query = true
+			return_values = [
+				{
+					name = "value"
+					type = "bool"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				achievement_name = "holly_find_all_runes"
+				value = null
+			}
+			variables = [
+				{
+					name = "achievement_name"
+					type = "string"
+				}
+			]
+		}
+		{
+			id = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+			in_event_index = [
+				"hide_hammer"
+				"sfx_drop_hammer"
+				"sfx_foley"
+				"sfx_grab_hammer"
+				"sfx_hammer_hit"
+				"sfx_nik_idle_sounds"
+				"sfx_scuff"
+				"sfx_walk"
+				"show_hammer"
+			]
+			out_event_index = [
+			]
+			out_variables = {
+				unit = {
+					type = "unit"
+				}
+			}
+			type = "level_unit"
+			variable_values = {
+				set_unit = {
+					id = "6d8b56af-a499-540b-9de5-f30486dc210f"
+				}
+				unit = null
+			}
+		}
+		{
+			id = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
+			in_event_index = [
+				"dialogue_ended"
+				"disable_interaction"
+				"enable_interaction"
+				"lua_interaction_started_smartobject"
+				"lua_interaction_stopped_smartobject_SUCCESS"
+				"lua_state_change"
+				"lua_state_hot_join"
+				"pull_lever"
+				"unit_registered"
+			]
+			in_variables = {
+				dialogue_01 = {
+					type = "string"
+				}
+				dialogue_02 = {
+					type = "string"
+				}
+				dialogue_03 = {
+					type = "string"
+				}
+				dialogue_04 = {
+					type = "string"
+				}
+				dialogue_identifier = {
+					type = "string"
+				}
+				dialogue_unit = {
+					node = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			out_event_index = [
+				"Out"
+			]
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "f7b22a8e-f43f-4bb0-9364-25ab307cd193:0"
+						node = "f7b22a8e-f43f-4bb0-9364-25ab307cd193"
+					}
+				]
+			}
+			type = "level_unit"
+			variable_values = {
+				dialogue_01 = null
+				dialogue_02 = null
+				dialogue_03 = null
+				dialogue_04 = null
+				dialogue_identifier = null
+				dialogue_unit = null
+				set_unit = {
+					id = "6113c423-fee0-4ede-b218-b16ad12e111a"
+				}
+				unit = null
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "f7b22a8e-f43f-4bb0-9364-25ab307cd193"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = "nik_backstory_interacting"
+				argument1_name = "item_tag"
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "seen_item"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+			]
+		}
+		{
+			id = "f1f14231-3509-4b41-a072-0d2abee4159d"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "d6452d06-899c-4e08-9664-bbb9a4e6e66b:0"
+						node = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
+					}
+				]
+			}
+			type = "external_event"
+			variable_values = {
+				event_name = "dialogue_ended"
+			}
+		}
 	]
 }
 level_references = [
@@ -58154,7 +58413,6 @@ object_sets = {
 		"9eb915f4-dda2-5557-a98d-cfb1380d0624"
 		"9f152f08-e4ad-5509-bc21-87e87bcb6cc9"
 		"a073cdf1-5364-5237-a43f-e32ddacd1946"
-		"a14e2b23-b519-4b86-9477-9edc44a8db31"
 		"a172806d-d8c4-56e2-a02c-72fd2d0d2c43"
 		"a2671dd1-61a8-55a2-8c9b-8b14c186bf6d"
 		"a3387539-4a46-5a98-a611-563416848a8b"
@@ -58190,7 +58448,6 @@ object_sets = {
 		"dcbdc088-ca30-50f9-a746-d2ae8edadf80"
 		"df5728eb-bbde-5532-a436-7249ed13b67a"
 		"e0e92a33-3645-5aad-a66e-57b1807fb002"
-		"e2c68502-ea44-4922-b6e7-1868be3c94d5"
 		"e4b6b7f5-e71a-5fab-91de-805c592cbe89"
 		"e4de4c6b-914a-560e-8287-cf12148706df"
 		"e69b7262-e367-51c3-8aa3-e536ff3dc9b5"
@@ -59706,7 +59963,7 @@ units = [
 		name = "inn_floor_wood_4x4m_01_23"
 		pos = [
 			10
-			3e-06
+			3E-06
 			3.43492
 		]
 		rot = [
@@ -60013,7 +60270,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -60043,7 +60300,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -60073,7 +60330,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -60103,7 +60360,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -60133,7 +60390,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -60163,7 +60420,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -70420,7 +70677,7 @@ units = [
 			0.641384
 		]
 		rot = [
-			-7.5e-05
+			-7.5E-05
 			0.000875
 			0.085797
 			-0.996312
@@ -70513,7 +70770,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -70543,7 +70800,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -73782,7 +74039,7 @@ units = [
 		rot = [
 			0.51466
 			-0.484897
-			3.8e-05
+			3.8E-05
 			-0.707107
 		]
 		scl = [
@@ -79272,7 +79529,7 @@ units = [
 		rot = [
 			0
 			0
-			-1e-06
+			-1E-06
 			-1
 		]
 		scl = [
@@ -79901,7 +80158,7 @@ units = [
 		]
 		rot = [
 			-0.001566
-			8.3e-05
+			8.3E-05
 			0.693198
 			-0.720745
 		]
@@ -83437,7 +83694,7 @@ units = [
 			0
 			0.707107
 			0.707107
-			-1e-06
+			-1E-06
 		]
 		scl = [
 			1
@@ -84902,7 +85159,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.707107
 			-0.707107
 		]
@@ -85141,7 +85398,7 @@ units = [
 			3.76244
 		]
 		rot = [
-			-1e-06
+			-1E-06
 			0
 			0
 			-1
@@ -93769,7 +94026,7 @@ units = [
 			4.48498
 		]
 		rot = [
-			-2e-06
+			-2E-06
 			0
 			0
 			-1
@@ -93826,8 +94083,8 @@ units = [
 			2.12696
 		]
 		rot = [
-			2e-06
-			-2e-06
+			2E-06
+			-2E-06
 			1
 			0
 		]
@@ -94029,8 +94286,8 @@ units = [
 			2.06178
 		]
 		rot = [
-			2e-06
-			-2e-06
+			2E-06
+			-2E-06
 			1
 			0
 		]
@@ -94086,8 +94343,8 @@ units = [
 			2.07534
 		]
 		rot = [
-			2e-06
-			-2e-06
+			2E-06
+			-2E-06
 			1
 			0
 		]
@@ -94260,8 +94517,8 @@ units = [
 			2.40859
 		]
 		rot = [
-			-1e-06
-			-1e-06
+			-1E-06
+			-1E-06
 			0.707107
 			-0.707107
 		]
@@ -94318,8 +94575,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1e-06
-			-1e-06
+			-1E-06
+			-1E-06
 			0.707107
 			-0.707107
 		]
@@ -94528,7 +94785,7 @@ units = [
 			1.74383
 		]
 		rot = [
-			-2e-06
+			-2E-06
 			0
 			0
 			-1
@@ -95017,8 +95274,8 @@ units = [
 			5.88232
 		]
 		rot = [
-			-1e-06
-			1e-06
+			-1E-06
+			1E-06
 			0.707108
 			-0.707106
 		]
@@ -96541,10 +96798,10 @@ units = [
 			5.69608688354492
 		]
 		rot = [
-			-9.99999997475243e-07
+			-9.99999997475243E-07
 			0
 			1
-			9.99999997475243e-07
+			9.99999997475243E-07
 		]
 		scl = [
 			1
@@ -96863,11 +97120,11 @@ units = [
 		}
 		material = ""
 		materials = {
+			default_material = "units/materials/d/default_material"
+			fine_wood = "units/materials/f/fine_wood"
 			Generic_Wood = "units/materials/g/generic_wood_trims_02"
 			Metal = "units/materials/m/metal_trim_steel"
 			Wood = "units/materials/g/generic_wood_beams_01"
-			default_material = "units/materials/d/default_material"
-			fine_wood = "units/materials/f/fine_wood"
 		}
 		name = "interactive_cosmetic_1"
 		pos = [
@@ -97277,8 +97534,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1e-06
-			-1e-06
+			-1E-06
+			-1E-06
 			0.707107
 			-0.707107
 		]
@@ -97842,7 +98099,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.891111
 			0.453786
 		]
@@ -97902,7 +98159,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.808072
 			-0.589083
 		]
@@ -97932,7 +98189,7 @@ units = [
 		]
 		rot = [
 			0
-			1e-06
+			1E-06
 			0.808072
 			-0.589083
 		]
@@ -98603,66 +98860,6 @@ units = [
 			1
 		]
 		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "e2c68502-ea44-4922-b6e7-1868be3c94d5"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_prop_crate_02_002"
-		pos = [
-			8.08924
-			7.813413
-			0.812
-		]
-		rot = [
-			0
-			0
-			-0.558378
-			-0.829586
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/generic/generic_prop_crate_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "a14e2b23-b519-4b86-9477-9edc44a8db31"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_prop_crate_02_005"
-		pos = [
-			8.03
-			7.87
-			0.309
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/generic/generic_prop_crate_02"
 	}
 	{
 		cameras = {
@@ -100695,6 +100892,36 @@ units = [
 			0.574656
 		]
 		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "480411dd-5e1a-47b7-b414-66ff43be3ff2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "ash_wooden_bucket_broken_02"
+		pos = [
+			8.011738
+			7.535123
+			0.309
+		]
+		rot = [
+			0
+			0
+			0.78046
+			-0.625206
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/generic/ash/ash_wooden_bucket_broken_02"
 	}
 	{
 		cameras = {

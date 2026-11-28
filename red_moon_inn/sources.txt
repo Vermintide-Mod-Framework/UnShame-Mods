@@ -424,6 +424,7 @@ shaders/env_standard_no_detail_skinned.material
 shaders/env_standard_opacity.material
 shaders/env_standard_parallax_metallic.material
 shaders/env_standard_skinned.material
+shaders/env_vc_r_blend.material
 shaders/env_vc_r_blend_parallax.material
 shaders/env_veg_foliage_grass.material
 shaders/env_veg_foliage_sway.material
@@ -549,6 +550,9 @@ units/architecture/docks/docks_stairs_01.unit
 units/architecture/docks/docks_wood_scaffold_plank_01.bsi
 units/architecture/docks/docks_wood_scaffold_plank_01.physics
 units/architecture/docks/docks_wood_scaffold_plank_01.unit
+units/architecture/generic/ash/ash_wooden_bucket_broken_02.bsi
+units/architecture/generic/ash/ash_wooden_bucket_broken_02.physics
+units/architecture/generic/ash/ash_wooden_bucket_broken_02.unit
 units/architecture/generic/doors/generic_door_01.bsi
 units/architecture/generic/doors/generic_door_01.physics
 units/architecture/generic/doors/generic_door_01.unit
@@ -1203,6 +1207,8 @@ units/lights/light.flow_editor
 units/lights/light.unit
 units/lights/light_mesh.material
 units/material_preview/material_preview_gold_50.material
+units/material_preview/textures/detail_rock_01_nm.png
+units/material_preview/textures/detail_rock_01_nm.texture
 units/material_preview/textures/generic_metal_rust_df.png
 units/material_preview/textures/generic_metal_rust_df.texture
 units/material_preview/textures/generic_metal_rust_ma.png
@@ -1316,6 +1322,7 @@ units/materials/m/metal_brass_01.material
 units/materials/m/metal_steel_01.material
 units/materials/m/metal_trim_nurgle.material
 units/materials/m/metal_trim_steel.material
+units/materials/m/metal_trim_steel_to_ash_03.material
 units/materials/p/prop_generic_bottles_01.material
 units/materials/p/prop_generic_bottles_01_label.material
 units/materials/p/prop_generic_inn_book.material
@@ -1358,6 +1365,7 @@ units/materials/w/wizard_scrolls_01.material
 units/materials/w/wizard_stonewall_01.material
 units/materials/w/wood_trim_01.material
 units/materials/w/wood_trim_04.material
+units/materials/w/wood_trim_04_to_wood_beam_ash_01.material
 units/materials/w/worn_wood_beams_01.material
 units/materials/w/wpn_rope_3p.material
 units/props/banners/prop_empire_banner_wall_hanger_vertical_01.bsi
@@ -2074,6 +2082,10 @@ units/textures/a/ash_02_df.png
 units/textures/a/ash_02_df.texture
 units/textures/a/ash_02_nm.png
 units/textures/a/ash_02_nm.texture
+units/textures/a/ash_03_df.png
+units/textures/a/ash_03_df.texture
+units/textures/a/ash_03_nm.png
+units/textures/a/ash_03_nm.texture
 units/textures/b/backdrop_house_01_df.png
 units/textures/b/backdrop_house_01_df.texture
 units/textures/b/backdrop_house_01_nm.png
@@ -2422,6 +2434,8 @@ units/textures/p/props_skulls_01_nm.png
 units/textures/p/props_skulls_01_nm.texture
 units/textures/r/rock_flat_01_df.png
 units/textures/r/rock_flat_01_df.texture
+units/textures/r/rock_flat_01_hm.png
+units/textures/r/rock_flat_01_hm.texture
 units/textures/r/rock_flat_01_nm.png
 units/textures/r/rock_flat_01_nm.texture
 units/textures/r/rock_flat_cracked_01_df.png
@@ -2546,6 +2560,10 @@ units/textures/w/wizard_stonewall_01_hm.png
 units/textures/w/wizard_stonewall_01_hm.texture
 units/textures/w/wizard_stonewall_01_nm.png
 units/textures/w/wizard_stonewall_01_nm.texture
+units/textures/w/wood_beams_ash_01_df.png
+units/textures/w/wood_beams_ash_01_df.texture
+units/textures/w/wood_beams_ash_01_nm.png
+units/textures/w/wood_beams_ash_01_nm.texture
 units/textures/w/wood_beams_worn_01_df.png
 units/textures/w/wood_beams_worn_01_df.texture
 units/textures/w/wood_beams_worn_01_nm.png
