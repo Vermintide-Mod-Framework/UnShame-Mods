@@ -3052,9 +3052,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.109994
-				Y = 6.589987
-				Z = 1.619004
+				X = 7.121455
+				Y = 6.583555
+				Z = 1.658738
 			}
 			Rot = {
 				W = -0.707107
@@ -3914,7 +3914,7 @@ editor_metadata = {
 			Spawn = true
 		}
 		{
-			Effect = "fx/environment_rain_01"
+			Effect = "fx/environment_rain_local_01"
 			Id = "a3155018-d0ae-4d73-a469-6c15780f2f68"
 			Layer = "fx"
 			Name = "particle_effect_23"
@@ -62072,7 +62072,7 @@ particle_effects = [
 		spawn = true
 	}
 	{
-		effect = "fx/environment_rain_01"
+		effect = "fx/environment_rain_local_01"
 		id = "a3155018-d0ae-4d73-a469-6c15780f2f68"
 		pos = [
 			-9.57

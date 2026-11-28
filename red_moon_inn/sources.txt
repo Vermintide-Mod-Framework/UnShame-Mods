@@ -104,6 +104,8 @@ fx/environment_inn_flies/fliesccw.material
 fx/environment_rain_01.particle_editor
 fx/environment_rain_01.particles
 fx/environment_rain_01/rain.material
+fx/environment_rain_local_01.particle_editor
+fx/environment_rain_local_01.particles
 fx/environment_soot_smoke_dense_01/soot_flakes.material
 fx/environment_soot_smoke_dense_02.particle_editor
 fx/environment_soot_smoke_dense_02.particles
