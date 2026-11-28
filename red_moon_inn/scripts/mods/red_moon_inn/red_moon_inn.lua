@@ -104,6 +104,21 @@ for _, interaction_type in ipairs({ "forge_access", "loot_access" }) do
 	end)
 end
 
+-- Reloading mods unloads the mod's package, which has the inn's level: in the inn, the game would unload the level it is
+-- in and crash. The reload is skipped there.
+mod:hook(ModManager, "_reload_mods", function (func, self, ...)
+	local handler = Managers.level_transition_handler
+
+	if handler and handler:get_current_level_key() == INN_KEY then
+		self._reload_requested = false
+		mod:echo(mod:localize("reload_blocked"))
+
+		return
+	end
+
+	return func(self, ...)
+end)
+
 mod.on_enabled = function (initial_call)
 	if not initial_call then
 		swap_keep()
