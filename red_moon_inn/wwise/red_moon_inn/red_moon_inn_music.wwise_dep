@@ -1,0 +1,9 @@
+
+win32 = {
+	banks = [
+		"wwise/red_moon_inn/red_moon_inn_music"
+	]
+	metadata = "wwise/red_moon_inn/project"
+	streams = [
+	]
+}

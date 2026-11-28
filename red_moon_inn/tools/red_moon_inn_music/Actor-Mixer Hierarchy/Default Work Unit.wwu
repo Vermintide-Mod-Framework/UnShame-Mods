@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" SchemaVersion="89">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="red_moon_inn_saracena" ID="{987466E3-55DE-42C6-8A27-B6180329CC45}" ShortID="1522721933">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="exploration_music" ID="{6ADF52F2-53E5-4657-87F1-1289E849CDD4}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="red_moon_inn_saracena" ID="{F0A1B2BC-EA82-489E-BA5B-3C56F4528986}" ShortID="1661651264">
+							<Language>SFX</Language>
+							<AudioFile>red_moon_inn_saracena.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="red_moon_inn_saracena" ID="{F0A1B2BC-EA82-489E-BA5B-3C56F4528986}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

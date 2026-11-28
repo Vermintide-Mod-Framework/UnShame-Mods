@@ -13,6 +13,12 @@ Generator.GenIO
 # The strings of Vermintide 1's bundles, made by red_moon_inn/tools/vt1_strings.py
 red_moon_inn/tools/vt1_strings.txt
 red_moon_inn/tools/vt1_strings.txt.batches/
+# What Wwise makes from the inn's music project: the track, its encoding and the bank (make_music_bank.py makes them again)
+red_moon_inn/tools/red_moon_inn_music/Originals/
+red_moon_inn/tools/red_moon_inn_music/.cache/
+red_moon_inn/tools/red_moon_inn_music/GeneratedSoundBanks/
+red_moon_inn/tools/red_moon_inn_music/*.validationcache
+red_moon_inn/tools/red_moon_inn_music/IncrementalSoundBankData.xml
 # The editor's Lua language server settings
 /.emmyrc.json
 # JetBrains project settings
