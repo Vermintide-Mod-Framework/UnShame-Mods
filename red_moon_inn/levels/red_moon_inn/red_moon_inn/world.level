@@ -767,6 +767,24 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "df1cf355-b55f-403a-a110-1e53a0687f0a"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b6cd6f86-145d-42fe-b910-5e2bf26570e7"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "9ddb5787-d78c-4125-adf6-aad295932325"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac"
+			}
 		]
 		Groups = [
 		]
@@ -3111,6 +3129,94 @@ editor_metadata = {
 				]
 				Width = 260
 			}
+			{
+				Arguments = [
+					{
+						Name = "Value"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+							Value = 9
+						}
+					}
+					{
+						Name = "ParameterName"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "hub_environment"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Audio/Wwise/Game Syncs"
+				EnumArguments = [
+				]
+				FlowNodesResource = "core/wwise/wwise"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "b6cd6f86-145d-42fe-b910-5e2bf26570e7"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Wwise Set Global Parameter"
+				NodeLocation = {
+					X = 480
+					Y = -500
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "Value"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+							Value = 1
+						}
+					}
+					{
+						Name = "ParameterName"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "switch_rain"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Audio/Wwise/Game Syncs"
+				EnumArguments = [
+				]
+				FlowNodesResource = "core/wwise/wwise"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Wwise Set Global Parameter"
+				NodeLocation = {
+					X = 480
+					Y = -650
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 160
+			}
 		]
 	}
 	Groups = [
@@ -3147,9 +3253,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.109994
-				Y = 6.589987
-				Z = 1.619004
+				X = 7.121455
+				Y = 6.583555
+				Z = 1.658738
 			}
 			Rot = {
 				W = -0.707107
@@ -59770,6 +59876,16 @@ flow = {
 						id = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7:0"
 						node = "e3803e2b-0dcc-4b8c-9f91-5ae9b33f27b7"
 					}
+					{
+						event = 0
+						id = "b6cd6f86-145d-42fe-b910-5e2bf26570e7:0"
+						node = "b6cd6f86-145d-42fe-b910-5e2bf26570e7"
+					}
+					{
+						event = 0
+						id = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac:0"
+						node = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -61687,6 +61803,68 @@ flow = {
 				}
 				{
 					name = "name"
+					type = "string"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "core/wwise/wwise"
+			id = "b6cd6f86-145d-42fe-b910-5e2bf26570e7"
+			in_variables = {
+				parameter_name = {
+					type = "string"
+				}
+				value = {
+					type = "float"
+				}
+			}
+			name = "Wwise Set Global Parameter"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				parameter_name = "hub_environment"
+				value = 9
+			}
+			variables = [
+				{
+					name = "value"
+					type = "float"
+				}
+				{
+					name = "parameter_name"
+					type = "string"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "core/wwise/wwise"
+			id = "3ae9ec9b-441c-4ca2-bc6e-dc2489a0a1ac"
+			in_variables = {
+				parameter_name = {
+					type = "string"
+				}
+				value = {
+					type = "float"
+				}
+			}
+			name = "Wwise Set Global Parameter"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				parameter_name = "switch_rain"
+				value = 1
+			}
+			variables = [
+				{
+					name = "value"
+					type = "float"
+				}
+				{
+					name = "parameter_name"
 					type = "string"
 				}
 			]
