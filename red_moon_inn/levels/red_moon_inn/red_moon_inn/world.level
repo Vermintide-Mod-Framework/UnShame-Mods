@@ -968,6 +968,7 @@ editor_metadata = {
 				"7549b7a6-2ac0-5a6a-9f42-31f357bd3fd7"
 				"14cd8b10-80dd-57aa-a64e-c2c5be86e69e"
 				"faafe776-cdd9-55a4-ad85-81b777a98ee5"
+				"f17d5dc5-5946-42d3-a503-e78fbce3f603"
 			]
 		}
 		VisibleSetNames = [
@@ -1507,19 +1508,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -3.165484
-				Y = 1.703479
-				Z = 1.444767
+				X = -3.220236
+				Y = -0.249494
+				Z = 2.868046
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.050381
-				X = -0.002403
-				Y = 0.047583
-				Z = 0.997593
+				W = -0.993649
+				X = -0.096842
+				Y = -0.005556
+				Z = -0.057025
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2958
+			TranslationSpeed = 0.087644
 		}
 	}
 	Triggers = [
@@ -2385,7 +2386,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -2.99876
-				Y = 4.93139
+				Y = 4.381385
 				Z = -1.01751
 			}
 			Rot = {
@@ -2395,7 +2396,7 @@ editor_metadata = {
 				Z = -0.707107
 			}
 			Scl = {
-				X = 1
+				X = 1.095924
 				Y = 1
 				Z = 1
 			}
@@ -12288,46 +12289,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "4c952d19-7ccd-5846-80b7-b7b2ad29c1fe"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_prop_basket_wicker_vt1_281"
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_prop_basket_wicker"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -2.30528
-				Y = 4.06221
-				Z = 0.897117
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_prop_basket_wicker"
-		}
-		{
-			Cameras = {
-			}
 			Id = "dd96e886-4ef1-504e-88f1-692c0d3036b8"
 			Layer = "Default"
 			Lights = {
@@ -13145,7 +13106,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -2.5
-				Y = 5.25
+				Y = 5.600006
 				Z = 0.898
 			}
 			Rot = {
@@ -54283,6 +54244,198 @@ editor_metadata = {
 			}
 			Type = "units/fog/black_fog_plane_01"
 		}
+		{
+			Cameras = {
+			}
+			Id = "c04150e9-eed7-4eaf-8642-634681d16143"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+				m_chest_d4 = "units/gameplay/loot_chests/gameplay_loot_chests_d4"
+				m_gold = "units/textures/l/m_lootbox_gold"
+			}
+			Name = "gameplay_loot_chest_keep_01_1"
+			OverridePoses = {
+			}
+			Path = "units/gameplay/loot_chests/gameplay_loot_chest_keep_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.699757
+				Y = 4.242718
+				Z = -0.714999
+			}
+			Rot = {
+				W = -0.098713
+				X = 0
+				Y = 0
+				Z = 0.995116
+			}
+			Scl = {
+				X = 1.3
+				Y = 1.3
+				Z = 1.3
+			}
+			ScriptData = {
+			}
+			Type = "units/gameplay/loot_chests/gameplay_loot_chest_keep_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "fbd29321-23bd-4f38-ba7a-154a0c8cfa62"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_prop_crate_open_01_004"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_open_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.658437
+				Y = 4.656664
+				Z = 0.898
+			}
+			Rot = {
+				W = 0.087889
+				X = 0
+				Y = 0
+				Z = 0.99613
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/generic/generic_prop_crate_open_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f228e819-ae2a-48fa-8c56-3a750c856102"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_candle_01_006"
+			OverridePoses = {
+			}
+			Path = "units/props/candles/prop_candle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.365419
+				Y = 4.373712
+				Z = 1.900469
+			}
+			Rot = {
+				W = 0.423138
+				X = 0.007597
+				Y = 0.006599
+				Z = 0.906009
+			}
+			Scl = {
+				X = 0.653672
+				Y = 0.653672
+				Z = 0.629768
+			}
+			ScriptData = {
+			}
+			Type = "units/props/candles/prop_candle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "028e9e33-3d1a-4353-9a84-284231b20cd0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_candle_01_007"
+			OverridePoses = {
+			}
+			Path = "units/props/candles/prop_candle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.329143
+				Y = 4.296396
+				Z = 1.898
+			}
+			Rot = {
+				W = 0.087889
+				X = 0
+				Y = 0
+				Z = 0.99613
+			}
+			Scl = {
+				X = 0.663036
+				Y = 0.663036
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/candles/prop_candle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f17d5dc5-5946-42d3-a503-e78fbce3f603"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "props_generic_stein_01_011"
+			OverridePoses = {
+			}
+			Path = "units/props/inn/props_generic_stein_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -3.01682
+				Y = 4.619429
+				Z = 1.898
+			}
+			Rot = {
+				W = 0.087889
+				X = 0
+				Y = 0
+				Z = 0.99613
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/inn/props_generic_stein_01"
+		}
 	]
 	Volumes = [
 		{
@@ -55282,6 +55435,7 @@ object_sets = {
 	flow_stromdorf = [
 		"14cd8b10-80dd-57aa-a64e-c2c5be86e69e"
 		"7549b7a6-2ac0-5a6a-9f42-31f357bd3fd7"
+		"f17d5dc5-5946-42d3-a503-e78fbce3f603"
 		"faafe776-cdd9-55a4-ad85-81b777a98ee5"
 	]
 }
@@ -56282,7 +56436,7 @@ units = [
 		name = "inn_wall_stone_4x2m_01_9"
 		pos = [
 			-2.99876
-			4.93139
+			4.381385
 			-1.01751
 		]
 		rot = [
@@ -56292,7 +56446,7 @@ units = [
 			-0.707107
 		]
 		scl = [
-			1
+			1.095924
 			1
 			1
 		]
@@ -63713,36 +63867,6 @@ units = [
 		}
 		data = {
 		}
-		id = "4c952d19-7ccd-5846-80b7-b7b2ad29c1fe"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_prop_basket_wicker_vt1_281"
-		pos = [
-			-2.30528
-			4.06221
-			0.897117
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/generic/generic_prop_basket_wicker"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "dd96e886-4ef1-504e-88f1-692c0d3036b8"
 		lights = {
 		}
@@ -64352,7 +64476,7 @@ units = [
 		name = "generic_prop_crate_02_4"
 		pos = [
 			-2.5
-			5.25
+			5.600006
 			0.898
 		]
 		rot = [
@@ -95823,6 +95947,158 @@ units = [
 			0.583225
 		]
 		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c04150e9-eed7-4eaf-8642-634681d16143"
+		lights = {
+		}
+		material = ""
+		materials = {
+			m_chest_d4 = "units/gameplay/loot_chests/gameplay_loot_chests_d4"
+			m_gold = "units/textures/l/m_lootbox_gold"
+		}
+		name = "gameplay_loot_chest_keep_01_1"
+		pos = [
+			-2.699757
+			4.242718
+			-0.714999
+		]
+		rot = [
+			0
+			0
+			0.995116
+			-0.098713
+		]
+		scl = [
+			1.3
+			1.3
+			1.3
+		]
+		type = "units/gameplay/loot_chests/gameplay_loot_chest_keep_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "fbd29321-23bd-4f38-ba7a-154a0c8cfa62"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_prop_crate_open_01_004"
+		pos = [
+			-2.658437
+			4.656664
+			0.898
+		]
+		rot = [
+			0
+			0
+			0.99613
+			0.087889
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_open_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f228e819-ae2a-48fa-8c56-3a750c856102"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_candle_01_006"
+		pos = [
+			-2.365419
+			4.373712
+			1.900469
+		]
+		rot = [
+			0.007597
+			0.006599
+			0.906009
+			0.423138
+		]
+		scl = [
+			0.653672
+			0.653672
+			0.629768
+		]
+		type = "units/props/candles/prop_candle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "028e9e33-3d1a-4353-9a84-284231b20cd0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_candle_01_007"
+		pos = [
+			-2.329143
+			4.296396
+			1.898
+		]
+		rot = [
+			0
+			0
+			0.99613
+			0.087889
+		]
+		scl = [
+			0.663036
+			0.663036
+			1
+		]
+		type = "units/props/candles/prop_candle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f17d5dc5-5946-42d3-a503-e78fbce3f603"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "props_generic_stein_01_011"
+		pos = [
+			-3.01682
+			4.619429
+			1.898
+		]
+		rot = [
+			0
+			0
+			0.99613
+			0.087889
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/inn/props_generic_stein_01"
 	}
 	{
 		cameras = {

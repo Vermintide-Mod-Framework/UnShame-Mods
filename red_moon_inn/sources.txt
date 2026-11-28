@@ -337,6 +337,7 @@ script_flow_nodes/foundation/material_set_property_vector3.script_flow_nodes
 script_flow_nodes/foundation/material_set_property_vector3_all.script_flow_nodes
 script_flow_nodes/foundation/math_axis_angle_quaternion.script_flow_nodes
 script_flow_nodes/foundation/physics_destroy_actor.script_flow_nodes
+script_flow_nodes/foundation/physics_set_actor_enabled.script_flow_nodes
 script_flow_nodes/foundation/physics_set_actor_kinematic.script_flow_nodes
 script_flow_nodes/foundation/physics_set_initial_velocity.script_flow_nodes
 script_flow_nodes/foundation/physics_spawn_actor.script_flow_nodes
@@ -380,6 +381,7 @@ shaders/env_standard.material
 shaders/env_standard_double_detail.material
 shaders/env_standard_metallic.material
 shaders/env_standard_metallic_detail.material
+shaders/env_standard_metallic_emissive.material
 shaders/env_standard_metallic_op.material
 shaders/env_standard_metallic_tint.material
 shaders/env_standard_no_detail.material
@@ -1059,6 +1061,12 @@ units/gameplay/keep_event_interaction.flow
 units/gameplay/keep_event_interaction.flow_editor
 units/gameplay/keep_event_interaction.physics
 units/gameplay/keep_event_interaction.unit
+units/gameplay/loot_chests/gameplay_loot_chest_keep_01.bsi
+units/gameplay/loot_chests/gameplay_loot_chest_keep_01.flow
+units/gameplay/loot_chests/gameplay_loot_chest_keep_01.flow_editor
+units/gameplay/loot_chests/gameplay_loot_chest_keep_01.physics
+units/gameplay/loot_chests/gameplay_loot_chest_keep_01.unit
+units/gameplay/loot_chests/gameplay_loot_chests_d4.material
 units/gameplay/prestige/gameplay_prestige_skull_01.bsi
 units/gameplay/prestige/gameplay_prestige_skull_01.physics
 units/gameplay/prestige/gameplay_prestige_skull_01.unit
@@ -2243,6 +2251,13 @@ units/textures/k/keep_wom_skulls_01_df.png
 units/textures/k/keep_wom_skulls_01_df.texture
 units/textures/k/keep_wom_skulls_01_nm.png
 units/textures/k/keep_wom_skulls_01_nm.texture
+units/textures/l/gameplay_loot_chests_d4_df.png
+units/textures/l/gameplay_loot_chests_d4_df.texture
+units/textures/l/gameplay_loot_chests_d4_ma.png
+units/textures/l/gameplay_loot_chests_d4_ma.texture
+units/textures/l/gameplay_loot_chests_d4_nm.png
+units/textures/l/gameplay_loot_chests_d4_nm.texture
+units/textures/l/m_lootbox_gold.material
 units/textures/m/merchant_interior_proxy_01_df.png
 units/textures/m/merchant_interior_proxy_01_df.texture
 units/textures/m/merchant_interior_proxy_01_nm.png
@@ -2403,6 +2418,12 @@ units/textures/w/wizard_carpet_01_hm.png
 units/textures/w/wizard_carpet_01_hm.texture
 units/textures/w/wizard_carpet_01_nm.png
 units/textures/w/wizard_carpet_01_nm.texture
+units/textures/w/wizard_gold_tile_01_df.png
+units/textures/w/wizard_gold_tile_01_df.texture
+units/textures/w/wizard_gold_tile_01_ma.png
+units/textures/w/wizard_gold_tile_01_ma.texture
+units/textures/w/wizard_gold_tile_01_nm.png
+units/textures/w/wizard_gold_tile_01_nm.texture
 units/textures/w/wizard_scrolls_01_dfa.png
 units/textures/w/wizard_scrolls_01_dfa.texture
 units/textures/w/wizard_scrolls_01_ma.png
