@@ -13,7 +13,8 @@ import argparse, os, struct
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.dirname(HERE)
-WWISE_PATH = 'wwise/red_moon_inn'
+# A folder of its own: the SDK's wwise_exporter removes what it didn't make from the folder of the music bank
+WWISE_PATH = 'wwise/red_moon_inn_rain'
 BANK = 'red_moon_inn_rain'
 EVENT = 'Play_red_moon_inn_rain_on_roof'
 
@@ -128,6 +129,7 @@ def main():
     bank = b'BKHD' + struct.pack('<I', len(header)) + header + b'HIRC' + struct.pack('<I', len(data)) + data
 
     out = os.path.join(MOD, *WWISE_PATH.split('/'))
+    os.makedirs(out, exist_ok=True)
     name = WWISE_PATH + '/' + BANK
 
     # The source the SDK compiles into the wwise_bank resource: a version, then a record for each platform (its name in 32
