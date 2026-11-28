@@ -1,4 +1,3 @@
-
 editor_metadata = {
 	Flow = {
 		Connections = [
@@ -82,6 +81,69 @@ editor_metadata = {
 				Priority = 0
 				ToItem = "In"
 				ToNode = "5b43546a-18d7-4022-bfea-39202d5b3018"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "6e7615e2-f342-4f42-b781-5decfa7d09e7"
+				Id = "cba22a0d-ce71-4338-9835-2b099c241df1"
+				Priority = 0
+				ToItem = "on_level_loaded"
+				ToNode = "cce55412-9468-46f4-a692-3d975a0862b6"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Value"
+				FromNode = "47f197cc-9349-4c7c-a20a-bb30793f5b2d"
+				Id = "3ca729f4-a3a4-485e-9577-63feb92dbf79"
+				ToItem = "is_interactable"
+				ToNode = "cce55412-9468-46f4-a692-3d975a0862b6"
+				Type = "Bool"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "6e7615e2-f342-4f42-b781-5decfa7d09e7"
+				Id = "8bd2c176-4e8d-4617-a16a-5e834b7c4cdd"
+				Priority = 0
+				ToItem = "hide_hammer"
+				ToNode = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+				Id = "20c558e6-1723-43c2-9a38-9c42a3669343"
+				ToItem = "dialogue_unit"
+				ToNode = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+				Id = "9d4a3e69-ccfe-4690-bf56-f728665682d4"
+				ToItem = "Source"
+				ToNode = "f7b22a8e-f43f-4bb0-9364-25ab307cd193"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
+				Id = "b4cd63bf-eda5-4734-a0e2-e7c2c4cfbec7"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "f7b22a8e-f43f-4bb0-9364-25ab307cd193"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "f1f14231-3509-4b41-a072-0d2abee4159d"
+				Id = "89fce0c1-05b0-409e-be39-1b272043701f"
+				Priority = 0
+				ToItem = "dialogue_ended"
+				ToNode = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
 			}
 		]
 		Groups = [
@@ -537,6 +599,310 @@ editor_metadata = {
 				ReturnValues = [
 				]
 				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.LevelLoaded"
+				Id = "6e7615e2-f342-4f42-b781-5decfa7d09e7"
+				NodeLocation = {
+					X = 1240
+					Y = -360
+				}
+				Out = {
+				}
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "cce55412-9468-46f4-a692-3d975a0862b6"
+				InEvents = [
+					"disable_interaction"
+					"enable_interaction"
+					"lua_client_hot_join_loadstone_difficulty_interactable"
+					"lua_client_state_change_loadstone_difficulty_interactable"
+					"lua_interaction_started_smartobject"
+					"lua_interaction_stopped_difficulty_selection_access_SUCCESS"
+					"lua_state_change"
+					"lua_state_hot_join"
+					"lua_update_difficulty_on_success"
+					"on_level_loaded"
+					"unit_registered"
+				]
+				InVariableNames = [
+					"is_interactable"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableBoolean"
+					}
+				]
+				NodeLocation = {
+					X = 1840
+					Y = -360
+				}
+				OutEvents = [
+					"interact_success"
+					"update_difficulty"
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "30b77eb5-7bb5-4940-9959-fb63a59355d3"
+				}
+				Type = "units/gameplay/lodestone_difficulty_interactable"
+				Unit = {
+				}
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "AchievementName"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "holly_find_all_runes"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer/Progression"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "47f197cc-9349-4c7c-a20a-bb30793f5b2d"
+				InEvents = [
+				]
+				IsQuery = true
+				Name = "Leader Achievement Completed"
+				NodeLocation = {
+					X = 1540
+					Y = -160
+				}
+				OutEvents = [
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "Value"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableBoolean"
+						}
+					}
+				]
+				Width = 200
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "eae388d3-df9c-4e57-9e50-7f34a52cb669"
+				InEvents = [
+					"hide_hammer"
+					"sfx_drop_hammer"
+					"sfx_foley"
+					"sfx_grab_hammer"
+					"sfx_hammer_hit"
+					"sfx_nik_idle_sounds"
+					"sfx_scuff"
+					"sfx_walk"
+					"show_hammer"
+				]
+				InVariableNames = [
+				]
+				InVariables = [
+				]
+				NodeLocation = {
+					X = 1840
+					Y = 40
+				}
+				OutEvents = [
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "6d8b56af-a499-540b-9de5-f30486dc210f"
+				}
+				Type = "units/beings/npcs/inkeeper/chr_inkeeper"
+				Unit = {
+				}
+				Width = 240
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "d6452d06-899c-4e08-9664-bbb9a4e6e66b"
+				InEvents = [
+					"dialogue_ended"
+					"disable_interaction"
+					"enable_interaction"
+					"lua_interaction_started_smartobject"
+					"lua_interaction_stopped_smartobject_SUCCESS"
+					"lua_state_change"
+					"lua_state_hot_join"
+					"pull_lever"
+					"unit_registered"
+				]
+				InVariableNames = [
+					"dialogue_01"
+					"dialogue_02"
+					"dialogue_03"
+					"dialogue_04"
+					"dialogue_identifier"
+					"dialogue_unit"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableString"
+					}
+					{
+						Class = "Stingray.Flow.InVariableString"
+					}
+					{
+						Class = "Stingray.Flow.InVariableString"
+					}
+					{
+						Class = "Stingray.Flow.InVariableString"
+					}
+					{
+						Class = "Stingray.Flow.InVariableString"
+					}
+					{
+						Class = "Stingray.Flow.InVariableUnit"
+						UseMyUnit = false
+					}
+				]
+				NodeLocation = {
+					X = 1840
+					Y = 340
+				}
+				OutEvents = [
+					"Out"
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "6113c423-fee0-4ede-b218-b16ad12e111a"
+				}
+				Type = "units/gameplay/interactable_dialogue_trigger"
+				Unit = {
+				}
+				Width = 320
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "item_tag"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "seen_item"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "nik_backstory_interacting"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "f7b22a8e-f43f-4bb0-9364-25ab307cd193"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 2340
+					Y = 340
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 320
+			}
+			{
+				Class = "Stingray.Flow.ExternalEvent"
+				EventName = {
+					Value = "dialogue_ended"
+				}
+				Id = "f1f14231-3509-4b41-a072-0d2abee4159d"
+				NodeLocation = {
+					X = 1440
+					Y = 440
+				}
+				Out = {
+				}
+				Width = 220
 			}
 		]
 	}
@@ -2996,7 +3362,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 10
-				Y = 3E-06
+				Y = 3e-06
 				Z = 3.43492
 			}
 			Rot = {
@@ -3400,7 +3766,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -3440,7 +3806,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -3480,7 +3846,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -3520,7 +3886,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -3560,7 +3926,7 @@ editor_metadata = {
 				Z = 5.81918
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -3600,7 +3966,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -17281,7 +17647,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.996312
-				X = -7.5E-05
+				X = -7.5e-05
 				Y = 0.000875
 				Z = 0.085797
 			}
@@ -17400,7 +17766,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -17440,7 +17806,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -21763,7 +22129,7 @@ editor_metadata = {
 				W = -0.707107
 				X = 0.51466
 				Y = -0.484897
-				Z = 3.8E-05
+				Z = 3.8e-05
 			}
 			Scl = {
 				X = 0.484414
@@ -29083,7 +29449,7 @@ editor_metadata = {
 				W = -1
 				X = 0
 				Y = 0
-				Z = -1E-06
+				Z = -1e-06
 			}
 			Scl = {
 				X = 1
@@ -29922,7 +30288,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.720745
 				X = -0.001566
-				Y = 8.3E-05
+				Y = 8.3e-05
 				Z = 0.693198
 			}
 			Scl = {
@@ -34618,7 +34984,7 @@ editor_metadata = {
 				Z = 5.88327
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.707107
 				Z = 0.707107
@@ -36569,7 +36935,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.707107
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -36888,7 +37254,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -1E-06
+				X = -1e-06
 				Y = 0
 				Z = 0
 			}
@@ -47843,7 +48209,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2E-06
+				X = -2e-06
 				Y = 0
 				Z = 0
 			}
@@ -47913,8 +48279,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2E-06
-				Y = -2E-06
+				X = 2e-06
+				Y = -2e-06
 				Z = 1
 			}
 			Scl = {
@@ -48162,8 +48528,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2E-06
-				Y = -2E-06
+				X = 2e-06
+				Y = -2e-06
 				Z = 1
 			}
 			Scl = {
@@ -48231,8 +48597,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2E-06
-				Y = -2E-06
+				X = 2e-06
+				Y = -2e-06
 				Z = 1
 			}
 			Scl = {
@@ -48440,8 +48806,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1E-06
-				Y = -1E-06
+				X = -1e-06
+				Y = -1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -48510,8 +48876,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1E-06
-				Y = -1E-06
+				X = -1e-06
+				Y = -1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -48782,7 +49148,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2E-06
+				X = -2e-06
 				Y = 0
 				Z = 0
 			}
@@ -49432,8 +49798,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707106
-				X = -1E-06
-				Y = 1E-06
+				X = -1e-06
+				Y = 1e-06
 				Z = 0.707108
 			}
 			Scl = {
@@ -51441,8 +51807,8 @@ editor_metadata = {
 				Z = 5.69608688354492
 			}
 			Rot = {
-				W = 9.99999997475243E-07
-				X = -9.99999997475243E-07
+				W = 9.99999997475243e-07
+				X = -9.99999997475243e-07
 				Y = 0
 				Z = 1
 			}
@@ -51855,11 +52221,11 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
-				default_material = "units/materials/d/default_material"
-				fine_wood = "units/materials/f/fine_wood"
 				Generic_Wood = "units/materials/g/generic_wood_trims_02"
 				Metal = "units/materials/m/metal_trim_steel"
 				Wood = "units/materials/g/generic_wood_beams_01"
+				default_material = "units/materials/d/default_material"
+				fine_wood = "units/materials/f/fine_wood"
 			}
 			Name = "interactive_cosmetic_1"
 			OverridePoses = {
@@ -52391,8 +52757,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1E-06
-				Y = -1E-06
+				X = -1e-06
+				Y = -1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -53131,7 +53497,7 @@ editor_metadata = {
 			Rot = {
 				W = 0.453786
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.891111
 			}
 			Scl = {
@@ -53211,7 +53577,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -53251,7 +53617,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -55269,7 +55635,7 @@ editor_metadata = {
 			Path = "units/gameplay/lodestone_difficulty_interactable"
 			Pivot = {
 				X = 0.268744
-				Y = -2E-06
+				Y = -2e-06
 				Z = -0.178005
 			}
 			Pos = {
@@ -59340,7 +59706,7 @@ units = [
 		name = "inn_floor_wood_4x4m_01_23"
 		pos = [
 			10
-			3E-06
+			3e-06
 			3.43492
 		]
 		rot = [
@@ -59647,7 +60013,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -59677,7 +60043,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -59707,7 +60073,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -59737,7 +60103,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -59767,7 +60133,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -59797,7 +60163,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -70054,7 +70420,7 @@ units = [
 			0.641384
 		]
 		rot = [
-			-7.5E-05
+			-7.5e-05
 			0.000875
 			0.085797
 			-0.996312
@@ -70147,7 +70513,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -70177,7 +70543,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -73416,7 +73782,7 @@ units = [
 		rot = [
 			0.51466
 			-0.484897
-			3.8E-05
+			3.8e-05
 			-0.707107
 		]
 		scl = [
@@ -78906,7 +79272,7 @@ units = [
 		rot = [
 			0
 			0
-			-1E-06
+			-1e-06
 			-1
 		]
 		scl = [
@@ -79535,7 +79901,7 @@ units = [
 		]
 		rot = [
 			-0.001566
-			8.3E-05
+			8.3e-05
 			0.693198
 			-0.720745
 		]
@@ -83071,7 +83437,7 @@ units = [
 			0
 			0.707107
 			0.707107
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -84536,7 +84902,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.707107
 			-0.707107
 		]
@@ -84775,7 +85141,7 @@ units = [
 			3.76244
 		]
 		rot = [
-			-1E-06
+			-1e-06
 			0
 			0
 			-1
@@ -93403,7 +93769,7 @@ units = [
 			4.48498
 		]
 		rot = [
-			-2E-06
+			-2e-06
 			0
 			0
 			-1
@@ -93460,8 +93826,8 @@ units = [
 			2.12696
 		]
 		rot = [
-			2E-06
-			-2E-06
+			2e-06
+			-2e-06
 			1
 			0
 		]
@@ -93663,8 +94029,8 @@ units = [
 			2.06178
 		]
 		rot = [
-			2E-06
-			-2E-06
+			2e-06
+			-2e-06
 			1
 			0
 		]
@@ -93720,8 +94086,8 @@ units = [
 			2.07534
 		]
 		rot = [
-			2E-06
-			-2E-06
+			2e-06
+			-2e-06
 			1
 			0
 		]
@@ -93894,8 +94260,8 @@ units = [
 			2.40859
 		]
 		rot = [
-			-1E-06
-			-1E-06
+			-1e-06
+			-1e-06
 			0.707107
 			-0.707107
 		]
@@ -93952,8 +94318,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1E-06
-			-1E-06
+			-1e-06
+			-1e-06
 			0.707107
 			-0.707107
 		]
@@ -94162,7 +94528,7 @@ units = [
 			1.74383
 		]
 		rot = [
-			-2E-06
+			-2e-06
 			0
 			0
 			-1
@@ -94651,8 +95017,8 @@ units = [
 			5.88232
 		]
 		rot = [
-			-1E-06
-			1E-06
+			-1e-06
+			1e-06
 			0.707108
 			-0.707106
 		]
@@ -96175,10 +96541,10 @@ units = [
 			5.69608688354492
 		]
 		rot = [
-			-9.99999997475243E-07
+			-9.99999997475243e-07
 			0
 			1
-			9.99999997475243E-07
+			9.99999997475243e-07
 		]
 		scl = [
 			1
@@ -96497,11 +96863,11 @@ units = [
 		}
 		material = ""
 		materials = {
-			default_material = "units/materials/d/default_material"
-			fine_wood = "units/materials/f/fine_wood"
 			Generic_Wood = "units/materials/g/generic_wood_trims_02"
 			Metal = "units/materials/m/metal_trim_steel"
 			Wood = "units/materials/g/generic_wood_beams_01"
+			default_material = "units/materials/d/default_material"
+			fine_wood = "units/materials/f/fine_wood"
 		}
 		name = "interactive_cosmetic_1"
 		pos = [
@@ -96911,8 +97277,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1E-06
-			-1E-06
+			-1e-06
+			-1e-06
 			0.707107
 			-0.707107
 		]
@@ -97476,7 +97842,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.891111
 			0.453786
 		]
@@ -97536,7 +97902,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.808072
 			-0.589083
 		]
@@ -97566,7 +97932,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.808072
 			-0.589083
 		]
