@@ -84,6 +84,18 @@ mod:hook("AdventureMechanism", "get_starting_level", function (func, ...)
 	return redirect(func(...))
 end)
 
+-- During live events the backend sends flow events to the keep, such as the ones that show the event noticeboard.
+-- It sends them by level key, so the inn gets the ones for the keep it replaces.
+mod:hook("StateIngame", "_gather_backend_flow_events", function (func, self, ...)
+	if self.level_key ~= INN_KEY then
+		return func(self, ...)
+	end
+
+	self.level_key = Managers.backend:get_level_variation_data().hub_level or "inn_level"
+	func(self, ...)
+	self.level_key = INN_KEY
+end)
+
 -- Turning the mod on or off in the keep loads the other one. Only the host can. With no level given, the game loads
 -- the keep it starts in, which the hook above makes the inn while the mod is on.
 local function swap_keep()

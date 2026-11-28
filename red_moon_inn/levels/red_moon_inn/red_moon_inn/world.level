@@ -722,6 +722,42 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "8b5e09b8-7a08-41bd-8489-610574debee0"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "a49d646a-2123-4a7b-8695-4d34218496a4"
+				Id = "06ab922f-ab9b-440a-bd70-3dffe1ef3779"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d912c551-f25b-495e-90ba-0d4f479026d3"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "8d2279dc-304e-45ff-bb22-13e69e2715d0"
+				Id = "e9d42b56-e2e4-4b78-8057-08e54fdff4d0"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "a49d646a-2123-4a7b-8695-4d34218496a4"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "9c605487-c6b8-4e31-acaa-266454a73795"
+				Id = "b3ab57c4-203a-4bf5-8ae0-ea162a952ff4"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "02b8c2ea-48fd-4913-9a45-adb0eed1f5e3"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "6f0cf4a9-5e13-4c8b-b259-432c4bfdbb07"
+				Id = "b44be4be-be74-4cde-b340-bd62aea982bf"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "9c605487-c6b8-4e31-acaa-266454a73795"
+			}
 		]
 		Groups = [
 		]
@@ -2776,6 +2812,210 @@ editor_metadata = {
 				]
 				Width = 160
 			}
+			{
+				Class = "Stingray.Flow.ExternalEvent"
+				EventName = {
+					Value = "event_interaction_enabled"
+				}
+				Id = "8d2279dc-304e-45ff-bb22-13e69e2715d0"
+				NodeLocation = {
+					X = 80
+					Y = 3200
+				}
+				Out = {
+				}
+				Width = 280
+			}
+			{
+				Arguments = [
+					{
+						Name = "Set"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "event_interaction"
+						}
+					}
+					{
+						Name = "Enabled"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.InVariableBoolean"
+							Value = true
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode/Object Set"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "a49d646a-2123-4a7b-8695-4d34218496a4"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Flow Object Set Enabled"
+				NodeLocation = {
+					X = 430
+					Y = 3200
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 220
+			}
+			{
+				Arguments = [
+					{
+						Name = "Set"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "event_interaction"
+						}
+					}
+					{
+						Name = "Enabled"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.InVariableBoolean"
+							Value = true
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode/Object Set"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "d912c551-f25b-495e-90ba-0d4f479026d3"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Flow Object Set Particles Enabled"
+				NodeLocation = {
+					X = 780
+					Y = 3200
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 220
+			}
+			{
+				Class = "Stingray.Flow.ExternalEvent"
+				EventName = {
+					Value = "event_interaction_disabled"
+				}
+				Id = "6f0cf4a9-5e13-4c8b-b259-432c4bfdbb07"
+				NodeLocation = {
+					X = 80
+					Y = 3400
+				}
+				Out = {
+				}
+				Width = 280
+			}
+			{
+				Arguments = [
+					{
+						Name = "Set"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "event_interaction"
+						}
+					}
+					{
+						Name = "Enabled"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.InVariableBoolean"
+							Value = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode/Object Set"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "9c605487-c6b8-4e31-acaa-266454a73795"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Flow Object Set Enabled"
+				NodeLocation = {
+					X = 430
+					Y = 3400
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 220
+			}
+			{
+				Arguments = [
+					{
+						Name = "Set"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "event_interaction"
+						}
+					}
+					{
+						Name = "Enabled"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.InVariableBoolean"
+							Value = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode/Object Set"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "02b8c2ea-48fd-4913-9a45-adb0eed1f5e3"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Flow Object Set Particles Enabled"
+				NodeLocation = {
+					X = 780
+					Y = 3400
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 220
+			}
 		]
 	}
 	Groups = [
@@ -2812,9 +3052,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.121455
-				Y = 6.583555
-				Z = 1.658738
+				X = 7.109994
+				Y = 6.589987
+				Z = 1.619004
 			}
 			Rot = {
 				W = -0.707107
@@ -43202,178 +43442,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "2c49ebaa-4475-55d7-938b-def6b874b7a0"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_3"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 8.30836
-				Y = 1.49282
-				Z = 1.58757
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.event_name" = "Play_emitter_generic_flies"
-				"Wwise.sphere_radius" = 0.5
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
-			Id = "dfc8614b-c518-5038-8454-c6190e86841e"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_4"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -0.57382
-				Y = -4.4465
-				Z = 2.67533
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.box_extents[0]" = 2
-				"Wwise.box_extents[1]" = 0.5
-				"Wwise.box_extents[2]" = 1
-				"Wwise.event_name" = "Play_emitter_generic_flies"
-				"Wwise.shape" = "box"
-				"Wwise.sphere_radius" = 0.5
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
-			Id = "bb406e80-32cc-54f8-9c63-8cb7485c3911"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_5"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -7.08746
-				Y = -4.60722
-				Z = 1.58757
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.event_name" = "Play_emitter_generic_flies"
-				"Wwise.sphere_radius" = 0.5
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
-			Id = "277e6769-1782-5494-8a56-ef4c7f29965f"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_6"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -2.93801
-				Y = -5.74868
-				Z = 2.09615
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.event_name" = "Play_emitter_generic_flies"
-				"Wwise.sphere_radius" = 0.5
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
 			Id = "fefc7193-edc4-5cfd-bd5d-bb2815cbc945"
 			Layer = "Default"
 			Lights = {
@@ -44580,96 +44648,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "4487321b-a82b-58be-ab95-01aff0783422"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_7"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -8.90614
-				Y = -4.48279
-				Z = 3.57989
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.box_extents[0]" = 0.5
-				"Wwise.box_extents[1]" = 2
-				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
-				"Wwise.shape" = "box"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
-			Id = "7ca0a0bc-2d41-5b45-ae01-420c2da659b9"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_8"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -9.25615
-				Y = -7.76267
-				Z = 2.18217
-			}
-			Rot = {
-				W = -0.948185
-				X = 0
-				Y = 0
-				Z = 0.317717
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.box_extents[0]" = 0.5
-				"Wwise.box_extents[1]" = 1
-				"Wwise.box_extents[2]" = 1
-				"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
-				"Wwise.shape" = "box"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
 			Id = "b9c07fe9-608c-5336-ad5c-ea4b07afb4e6"
 			Layer = "Default"
 			Lights = {
@@ -44937,51 +44915,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "7d016027-6287-5849-8753-4ab6d98b1e20"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_13"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -0.262989
-				Y = 2.1197
-				Z = 5.08033
-			}
-			Rot = {
-				W = -0.999974
-				X = 0
-				Y = 0
-				Z = 0.007182
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.box_extents[0]" = 8
-				"Wwise.box_extents[1]" = 8
-				"Wwise.box_extents[2]" = 8
-				"Wwise.event_name" = "Play_exterior_ambience_roof"
-				"Wwise.shape" = "box"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
 			Id = "2c09bf81-7869-5ee3-8044-0d4c6fa6c2c7"
 			Layer = "Default"
 			Lights = {
@@ -45218,51 +45151,6 @@ editor_metadata = {
 			ScriptData = {
 				"Wwise.event_name" = "Play_emitter_small_fire"
 				"Wwise.sphere_radius" = 0.5
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
-			Id = "b47ff522-bae0-55b1-a4a6-0e38bb44debb"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_16"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -0.262989
-				Y = 1.4058
-				Z = 5.59873
-			}
-			Rot = {
-				W = -0.999974
-				X = 0
-				Y = 0
-				Z = 0.007182
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.box_extents[0]" = 20
-				"Wwise.box_extents[1]" = 20
-				"Wwise.box_extents[2]" = 20
-				"Wwise.event_name" = "Play_amb_hub_exterior"
-				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
 			}
@@ -61408,6 +61296,180 @@ flow = {
 				{
 					name = "environment_state"
 					type = "string"
+				}
+			]
+		}
+		{
+			id = "8d2279dc-304e-45ff-bb22-13e69e2715d0"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "a49d646a-2123-4a7b-8695-4d34218496a4:0"
+						node = "a49d646a-2123-4a7b-8695-4d34218496a4"
+					}
+				]
+			}
+			type = "external_event"
+			variable_values = {
+				event_name = "event_interaction_enabled"
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "a49d646a-2123-4a7b-8695-4d34218496a4"
+			in_variables = {
+				enabled = {
+					type = "bool"
+				}
+				set = {
+					type = "string"
+				}
+			}
+			name = "Set Flow Object Set Enabled"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "d912c551-f25b-495e-90ba-0d4f479026d3:0"
+						node = "d912c551-f25b-495e-90ba-0d4f479026d3"
+					}
+				]
+			}
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				enabled = true
+				set = "event_interaction"
+			}
+			variables = [
+				{
+					name = "set"
+					type = "string"
+				}
+				{
+					name = "enabled"
+					type = "bool"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "d912c551-f25b-495e-90ba-0d4f479026d3"
+			in_variables = {
+				enabled = {
+					type = "bool"
+				}
+				set = {
+					type = "string"
+				}
+			}
+			name = "Set Flow Object Set Particles Enabled"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				enabled = true
+				set = "event_interaction"
+			}
+			variables = [
+				{
+					name = "set"
+					type = "string"
+				}
+				{
+					name = "enabled"
+					type = "bool"
+				}
+			]
+		}
+		{
+			id = "6f0cf4a9-5e13-4c8b-b259-432c4bfdbb07"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "9c605487-c6b8-4e31-acaa-266454a73795:0"
+						node = "9c605487-c6b8-4e31-acaa-266454a73795"
+					}
+				]
+			}
+			type = "external_event"
+			variable_values = {
+				event_name = "event_interaction_disabled"
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "9c605487-c6b8-4e31-acaa-266454a73795"
+			in_variables = {
+				enabled = {
+					type = "bool"
+				}
+				set = {
+					type = "string"
+				}
+			}
+			name = "Set Flow Object Set Enabled"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "02b8c2ea-48fd-4913-9a45-adb0eed1f5e3:0"
+						node = "02b8c2ea-48fd-4913-9a45-adb0eed1f5e3"
+					}
+				]
+			}
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				enabled = false
+				set = "event_interaction"
+			}
+			variables = [
+				{
+					name = "set"
+					type = "string"
+				}
+				{
+					name = "enabled"
+					type = "bool"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "02b8c2ea-48fd-4913-9a45-adb0eed1f5e3"
+			in_variables = {
+				enabled = {
+					type = "bool"
+				}
+				set = {
+					type = "string"
+				}
+			}
+			name = "Set Flow Object Set Particles Enabled"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				enabled = false
+				set = "event_interaction"
+			}
+			variables = [
+				{
+					name = "set"
+					type = "string"
+				}
+				{
+					name = "enabled"
+					type = "bool"
 				}
 			]
 		}
@@ -91661,138 +91723,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			"Wwise.event_name" = "Play_emitter_generic_flies"
-			"Wwise.sphere_radius" = 0.5
-		}
-		id = "2c49ebaa-4475-55d7-938b-def6b874b7a0"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_3"
-		pos = [
-			8.30836
-			1.49282
-			1.58757
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"Wwise.box_extents[0]" = 2
-			"Wwise.box_extents[1]" = 0.5
-			"Wwise.box_extents[2]" = 1
-			"Wwise.event_name" = "Play_emitter_generic_flies"
-			"Wwise.shape" = "box"
-			"Wwise.sphere_radius" = 0.5
-		}
-		id = "dfc8614b-c518-5038-8454-c6190e86841e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_4"
-		pos = [
-			-0.57382
-			-4.4465
-			2.67533
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"Wwise.event_name" = "Play_emitter_generic_flies"
-			"Wwise.sphere_radius" = 0.5
-		}
-		id = "bb406e80-32cc-54f8-9c63-8cb7485c3911"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_5"
-		pos = [
-			-7.08746
-			-4.60722
-			1.58757
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"Wwise.event_name" = "Play_emitter_generic_flies"
-			"Wwise.sphere_radius" = 0.5
-		}
-		id = "277e6769-1782-5494-8a56-ef4c7f29965f"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_6"
-		pos = [
-			-2.93801
-			-5.74868
-			2.09615
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
 		}
 		id = "fefc7193-edc4-5cfd-bd5d-bb2815cbc945"
 		lights = {
@@ -92771,76 +92701,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			"Wwise.box_extents[0]" = 0.5
-			"Wwise.box_extents[1]" = 2
-			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
-			"Wwise.shape" = "box"
-		}
-		id = "4487321b-a82b-58be-ab95-01aff0783422"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_7"
-		pos = [
-			-8.90614
-			-4.48279
-			3.57989
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"Wwise.box_extents[0]" = 0.5
-			"Wwise.box_extents[1]" = 1
-			"Wwise.box_extents[2]" = 1
-			"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
-			"Wwise.shape" = "box"
-		}
-		id = "7ca0a0bc-2d41-5b45-ae01-420c2da659b9"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_8"
-		pos = [
-			-9.25615
-			-7.76267
-			2.18217
-		]
-		rot = [
-			0
-			0
-			0.317717
-			-0.948185
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			"Wwise.event_name" = "Play_amb_hub_thundercrack"
 			"Wwise.shape" = "box"
 		}
@@ -93048,41 +92908,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			"Wwise.box_extents[0]" = 8
-			"Wwise.box_extents[1]" = 8
-			"Wwise.box_extents[2]" = 8
-			"Wwise.event_name" = "Play_exterior_ambience_roof"
-			"Wwise.shape" = "box"
-		}
-		id = "7d016027-6287-5849-8753-4ab6d98b1e20"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_13"
-		pos = [
-			-0.262989
-			2.1197
-			5.08033
-		]
-		rot = [
-			0
-			0
-			0.007182
-			-0.999974
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			objective_server_only = true
 			tutorial_text_id = "tutorial_map"
 		}
@@ -93255,41 +93080,6 @@ units = [
 			0
 			0
 			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"Wwise.box_extents[0]" = 20
-			"Wwise.box_extents[1]" = 20
-			"Wwise.box_extents[2]" = 20
-			"Wwise.event_name" = "Play_amb_hub_exterior"
-			"Wwise.shape" = "box"
-		}
-		id = "b47ff522-bae0-55b1-a4a6-0e38bb44debb"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_16"
-		pos = [
-			-0.262989
-			1.4058
-			5.59873
-		]
-		rot = [
-			0
-			0
-			0.007182
-			-0.999974
 		]
 		scl = [
 			1
