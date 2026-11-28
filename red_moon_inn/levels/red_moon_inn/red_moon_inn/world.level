@@ -3253,9 +3253,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.121455
-				Y = 6.583555
-				Z = 1.658738
+				X = 7.109994
+				Y = 6.589987
+				Z = 1.619004
 			}
 			Rot = {
 				W = -0.707107
@@ -59235,52 +59235,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 13
 				"Wwise.box_extents[1]" = 14
 				"Wwise.box_extents[2]" = 7
-				"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
-				"Wwise.shape" = "box"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/units/wwise_source"
-		}
-		{
-			Cameras = {
-			}
-			Id = "684b6fde-deb2-4cd7-a5b4-38c1f31be10a"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "wwise_source_19"
-			OverridePoses = {
-			}
-			Path = "core/units/wwise_source"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 2.15
-				Y = 0.25
-				Z = 2.5
-			}
-			Rot = {
-				W = 1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"Wwise.box_extents[0]" = 13
-				"Wwise.box_extents[1]" = 14
-				"Wwise.box_extents[2]" = 7
-				"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
+				"Wwise.event_name" = "Play_red_moon_inn_rain_on_roof"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -104336,7 +104291,7 @@ units = [
 			"Wwise.box_extents[0]" = 13
 			"Wwise.box_extents[1]" = 14
 			"Wwise.box_extents[2]" = 7
-			"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
+			"Wwise.event_name" = "Play_red_moon_inn_rain_on_roof"
 			"Wwise.shape" = "box"
 		}
 		id = "b0610dfd-874b-481f-9988-cfbce895b0d1"
@@ -104346,41 +104301,6 @@ units = [
 		materials = {
 		}
 		name = "wwise_source_18"
-		pos = [
-			2.15
-			0.25
-			2.5
-		]
-		rot = [
-			0
-			0
-			0
-			1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/units/wwise_source"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			"Wwise.box_extents[0]" = 13
-			"Wwise.box_extents[1]" = 14
-			"Wwise.box_extents[2]" = 7
-			"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
-			"Wwise.shape" = "box"
-		}
-		id = "684b6fde-deb2-4cd7-a5b4-38c1f31be10a"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "wwise_source_19"
 		pos = [
 			2.15
 			0.25
