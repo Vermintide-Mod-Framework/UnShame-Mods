@@ -345,6 +345,11 @@ levels/red_moon_inn/fx/environment_inn_fireplace.particles
 levels/red_moon_inn/red_moon_inn/world.ClientInput
 levels/red_moon_inn/red_moon_inn/world.NavData
 levels/red_moon_inn/red_moon_inn/world.level
+levels/red_moon_inn/rooms/bright_wizard/world.level
+levels/red_moon_inn/rooms/dwarf_ranger/world.level
+levels/red_moon_inn/rooms/empire_soldier/world.level
+levels/red_moon_inn/rooms/witch_hunter/world.level
+levels/red_moon_inn/rooms/wood_elf/world.level
 levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.flow
 levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.flow_editor
 levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.physics

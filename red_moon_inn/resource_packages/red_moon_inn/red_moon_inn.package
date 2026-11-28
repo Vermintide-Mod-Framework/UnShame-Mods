@@ -15,6 +15,11 @@ lua = [
 
 level = [
 	"levels/red_moon_inn/red_moon_inn/world"
+	"levels/red_moon_inn/rooms/bright_wizard/world"
+	"levels/red_moon_inn/rooms/dwarf_ranger/world"
+	"levels/red_moon_inn/rooms/empire_soldier/world"
+	"levels/red_moon_inn/rooms/witch_hunter/world"
+	"levels/red_moon_inn/rooms/wood_elf/world"
 ]
 
 wwise_dep = [

@@ -144,6 +144,18 @@ mod:command("rmi_noticeboard", mod:localize("noticeboard_command"), function (st
 	mod:echo(event)
 end)
 
+local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
+
+mod.update = function ()
+	rooms.update(INN_KEY)
+end
+
+mod.on_game_state_changed = function (status, state_name)
+	if state_name == "StateIngame" and status == "exit" then
+		rooms.forget()
+	end
+end
+
 mod.on_enabled = function (initial_call)
 	if not initial_call then
 		swap_keep()

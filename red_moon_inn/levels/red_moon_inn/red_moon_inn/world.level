@@ -1,4 +1,3 @@
-
 editor_metadata = {
 	Flow = {
 		Connections = [
@@ -5673,7 +5672,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 10
-				Y = 3E-06
+				Y = 3e-06
 				Z = 3.43492
 			}
 			Rot = {
@@ -6077,7 +6076,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -6117,7 +6116,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -6157,7 +6156,7 @@ editor_metadata = {
 				Z = 5.92622
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.721793
 				Z = 0.692109
@@ -6197,7 +6196,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -6237,7 +6236,7 @@ editor_metadata = {
 				Z = 5.81918
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -6277,7 +6276,7 @@ editor_metadata = {
 				Z = 5.8
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.02099
 				Z = 0.99978
@@ -19958,7 +19957,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.996312
-				X = -7.5E-05
+				X = -7.5e-05
 				Y = 0.000875
 				Z = 0.085797
 			}
@@ -20077,7 +20076,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -20117,7 +20116,7 @@ editor_metadata = {
 				Z = 0.848153
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = -0.000878
 				Y = 0
 				Z = 1
@@ -24440,7 +24439,7 @@ editor_metadata = {
 				W = -0.707107
 				X = 0.51466
 				Y = -0.484897
-				Z = 3.8E-05
+				Z = 3.8e-05
 			}
 			Scl = {
 				X = 0.484414
@@ -31760,7 +31759,7 @@ editor_metadata = {
 				W = -1
 				X = 0
 				Y = 0
-				Z = -1E-06
+				Z = -1e-06
 			}
 			Scl = {
 				X = 1
@@ -32599,7 +32598,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.720745
 				X = -0.001566
-				Y = 8.3E-05
+				Y = 8.3e-05
 				Z = 0.693198
 			}
 			Scl = {
@@ -37295,7 +37294,7 @@ editor_metadata = {
 				Z = 5.88327
 			}
 			Rot = {
-				W = -1E-06
+				W = -1e-06
 				X = 0
 				Y = 0.707107
 				Z = 0.707107
@@ -39246,7 +39245,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.707107
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -39565,7 +39564,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -1E-06
+				X = -1e-06
 				Y = 0
 				Z = 0
 			}
@@ -50168,7 +50167,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2E-06
+				X = -2e-06
 				Y = 0
 				Z = 0
 			}
@@ -50238,8 +50237,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2E-06
-				Y = -2E-06
+				X = 2e-06
+				Y = -2e-06
 				Z = 1
 			}
 			Scl = {
@@ -50487,8 +50486,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2E-06
-				Y = -2E-06
+				X = 2e-06
+				Y = -2e-06
 				Z = 1
 			}
 			Scl = {
@@ -50556,8 +50555,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = 0
-				X = 2E-06
-				Y = -2E-06
+				X = 2e-06
+				Y = -2e-06
 				Z = 1
 			}
 			Scl = {
@@ -50765,8 +50764,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1E-06
-				Y = -1E-06
+				X = -1e-06
+				Y = -1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -50835,8 +50834,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1E-06
-				Y = -1E-06
+				X = -1e-06
+				Y = -1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -51107,7 +51106,7 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -1
-				X = -2E-06
+				X = -2e-06
 				Y = 0
 				Z = 0
 			}
@@ -51757,8 +51756,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707106
-				X = -1E-06
-				Y = 1E-06
+				X = -1e-06
+				Y = 1e-06
 				Z = 0.707108
 			}
 			Scl = {
@@ -53766,8 +53765,8 @@ editor_metadata = {
 				Z = 5.69608688354492
 			}
 			Rot = {
-				W = 9.99999997475243E-07
-				X = -9.99999997475243E-07
+				W = 9.99999997475243e-07
+				X = -9.99999997475243e-07
 				Y = 0
 				Z = 1
 			}
@@ -54180,11 +54179,11 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
-				default_material = "units/materials/d/default_material"
-				fine_wood = "units/materials/f/fine_wood"
 				Generic_Wood = "units/materials/g/generic_wood_trims_02"
 				Metal = "units/materials/m/metal_trim_steel"
 				Wood = "units/materials/g/generic_wood_beams_01"
+				default_material = "units/materials/d/default_material"
+				fine_wood = "units/materials/f/fine_wood"
 			}
 			Name = "interactive_cosmetic_1"
 			OverridePoses = {
@@ -54716,8 +54715,8 @@ editor_metadata = {
 			}
 			Rot = {
 				W = -0.707107
-				X = -1E-06
-				Y = -1E-06
+				X = -1e-06
+				Y = -1e-06
 				Z = 0.707107
 			}
 			Scl = {
@@ -55456,7 +55455,7 @@ editor_metadata = {
 			Rot = {
 				W = 0.453786
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.891111
 			}
 			Scl = {
@@ -55536,7 +55535,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -55576,7 +55575,7 @@ editor_metadata = {
 			Rot = {
 				W = -0.589083
 				X = 0
-				Y = 1E-06
+				Y = 1e-06
 				Z = 0.808072
 			}
 			Scl = {
@@ -57514,7 +57513,7 @@ editor_metadata = {
 			Path = "units/gameplay/lodestone_difficulty_interactable"
 			Pivot = {
 				X = 0.268744
-				Y = -2E-06
+				Y = -2e-06
 				Z = -0.178005
 			}
 			Pos = {
@@ -59241,6 +59240,206 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "core/units/wwise_source"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c6db7838-e31d-4e0c-976b-2cf22b4654ec"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_2_floor"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.65
+				Y = 16.92
+				Z = 3.6
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1.5
+				Y = 2
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0874d34c-0cd9-478b-bcf4-4f52026a7b16"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_2_ceiling"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.65
+				Y = 8.92
+				Z = 6.6
+			}
+			Rot = {
+				W = 0
+				X = 1
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1.5
+				Y = 2
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4d804e1a-7157-4698-a060-020f9ea5354e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_2_back_wall"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_plaster_wall_4x3m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.65
+				Y = 16.92
+				Z = 3.6
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1.5
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_plaster_wall_4x3m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6bfcee50-4937-455f-b43c-6a30cfe34065"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_2_left_wall"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_plaster_wall_4x3m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.65
+				Y = 8.92
+				Z = 3.6
+			}
+			Rot = {
+				W = 0.7071068
+				X = 0
+				Y = 0
+				Z = 0.7071068
+			}
+			Scl = {
+				X = 2
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_plaster_wall_4x3m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5705e7d0-d4a1-4f57-b376-89fb4eba0440"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_2_right_wall"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_plaster_wall_4x3m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.35
+				Y = 16.92
+				Z = 3.6
+			}
+			Rot = {
+				W = 0.7071068
+				X = 0
+				Y = 0
+				Z = -0.7071068
+			}
+			Scl = {
+				X = 2
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_plaster_wall_4x3m_01"
 		}
 	]
 	Volumes = [
@@ -63596,7 +63795,7 @@ units = [
 		name = "inn_floor_wood_4x4m_01_23"
 		pos = [
 			10
-			3E-06
+			3e-06
 			3.43492
 		]
 		rot = [
@@ -63903,7 +64102,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -63933,7 +64132,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -63963,7 +64162,7 @@ units = [
 			0
 			0.721793
 			0.692109
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -63993,7 +64192,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -64023,7 +64222,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -64053,7 +64252,7 @@ units = [
 			0
 			0.02099
 			0.99978
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -74310,7 +74509,7 @@ units = [
 			0.641384
 		]
 		rot = [
-			-7.5E-05
+			-7.5e-05
 			0.000875
 			0.085797
 			-0.996312
@@ -74403,7 +74602,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -74433,7 +74632,7 @@ units = [
 			-0.000878
 			0
 			1
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -77672,7 +77871,7 @@ units = [
 		rot = [
 			0.51466
 			-0.484897
-			3.8E-05
+			3.8e-05
 			-0.707107
 		]
 		scl = [
@@ -83162,7 +83361,7 @@ units = [
 		rot = [
 			0
 			0
-			-1E-06
+			-1e-06
 			-1
 		]
 		scl = [
@@ -83791,7 +83990,7 @@ units = [
 		]
 		rot = [
 			-0.001566
-			8.3E-05
+			8.3e-05
 			0.693198
 			-0.720745
 		]
@@ -87327,7 +87526,7 @@ units = [
 			0
 			0.707107
 			0.707107
-			-1E-06
+			-1e-06
 		]
 		scl = [
 			1
@@ -88792,7 +88991,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.707107
 			-0.707107
 		]
@@ -89031,7 +89230,7 @@ units = [
 			3.76244
 		]
 		rot = [
-			-1E-06
+			-1e-06
 			0
 			0
 			-1
@@ -97387,7 +97586,7 @@ units = [
 			4.48498
 		]
 		rot = [
-			-2E-06
+			-2e-06
 			0
 			0
 			-1
@@ -97444,8 +97643,8 @@ units = [
 			2.12696
 		]
 		rot = [
-			2E-06
-			-2E-06
+			2e-06
+			-2e-06
 			1
 			0
 		]
@@ -97647,8 +97846,8 @@ units = [
 			2.06178
 		]
 		rot = [
-			2E-06
-			-2E-06
+			2e-06
+			-2e-06
 			1
 			0
 		]
@@ -97704,8 +97903,8 @@ units = [
 			2.07534
 		]
 		rot = [
-			2E-06
-			-2E-06
+			2e-06
+			-2e-06
 			1
 			0
 		]
@@ -97878,8 +98077,8 @@ units = [
 			2.40859
 		]
 		rot = [
-			-1E-06
-			-1E-06
+			-1e-06
+			-1e-06
 			0.707107
 			-0.707107
 		]
@@ -97936,8 +98135,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1E-06
-			-1E-06
+			-1e-06
+			-1e-06
 			0.707107
 			-0.707107
 		]
@@ -98146,7 +98345,7 @@ units = [
 			1.74383
 		]
 		rot = [
-			-2E-06
+			-2e-06
 			0
 			0
 			-1
@@ -98635,8 +98834,8 @@ units = [
 			5.88232
 		]
 		rot = [
-			-1E-06
-			1E-06
+			-1e-06
+			1e-06
 			0.707108
 			-0.707106
 		]
@@ -100159,10 +100358,10 @@ units = [
 			5.69608688354492
 		]
 		rot = [
-			-9.99999997475243E-07
+			-9.99999997475243e-07
 			0
 			1
-			9.99999997475243E-07
+			9.99999997475243e-07
 		]
 		scl = [
 			1
@@ -100481,11 +100680,11 @@ units = [
 		}
 		material = ""
 		materials = {
-			default_material = "units/materials/d/default_material"
-			fine_wood = "units/materials/f/fine_wood"
 			Generic_Wood = "units/materials/g/generic_wood_trims_02"
 			Metal = "units/materials/m/metal_trim_steel"
 			Wood = "units/materials/g/generic_wood_beams_01"
+			default_material = "units/materials/d/default_material"
+			fine_wood = "units/materials/f/fine_wood"
 		}
 		name = "interactive_cosmetic_1"
 		pos = [
@@ -100895,8 +101094,8 @@ units = [
 			2.45484
 		]
 		rot = [
-			-1E-06
-			-1E-06
+			-1e-06
+			-1e-06
 			0.707107
 			-0.707107
 		]
@@ -101460,7 +101659,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.891111
 			0.453786
 		]
@@ -101520,7 +101719,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.808072
 			-0.589083
 		]
@@ -101550,7 +101749,7 @@ units = [
 		]
 		rot = [
 			0
-			1E-06
+			1e-06
 			0.808072
 			-0.589083
 		]
