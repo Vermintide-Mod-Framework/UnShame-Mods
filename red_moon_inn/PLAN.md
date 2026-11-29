@@ -30,7 +30,7 @@ Custom code. Vermintide 2 still has Vermintide 1's `RoomHandler`, `RoomManagerSe
   mod's own.
 - [x] A room changes when its player changes hero, and goes when they leave. Players in a room that goes, or in its doorway,
   are moved out in front of its door first, and its candle flames and other effects are turned off.
-- [x] A room's door opens when the room comes and closes when it goes, as Vermintide 1's stories swing it, with its sound.
+- [x] A room's door opens when the room comes and closes when it goes, to Vermintide 1's open angles, with its sound.
   While the room is gone, a blocker stops players in the doorway and black fog hides it.
 - [x] Players spawn in their room, at the spawn point in its level, which Vermintide 1 has there. A player without a room, such
   as a fifth one, spawns at the inn's spawn points.
