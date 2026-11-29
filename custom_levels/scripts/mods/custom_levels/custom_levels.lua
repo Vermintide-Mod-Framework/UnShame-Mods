@@ -15,6 +15,9 @@ local mod = get_mod("custom_levels")
 --
 -- The text ids are looked up in the level mod's localization file. The levels are collected once all mods have
 -- loaded, so the load order of the mods doesn't matter.
+--
+-- The game knows the level by the mod's Workshop id and the declared key, for example "3846702734_my_level". A level
+-- mod gets that key with get_mod("custom_levels").level_key(mod, "my_level").
 
 mod:dofile("scripts/mods/custom_levels/texts")
 

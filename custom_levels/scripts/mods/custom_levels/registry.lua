@@ -109,15 +109,16 @@ mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
 	end
 end)
 
--- Adds a level that a mod declared, unless its key is taken or a required field is missing.
-local function register(owner, level_key, declared)
-	local owner_name = owner:get_name()
+-- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod declared. Level mods call
+-- this to get the key of their own level.
+mod.level_key = function (owner, declared_key)
+	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
+end
 
-	if mod.levels[level_key] then
-		mod:error("Mod '%s' declares level '%s', which mod '%s' already added.", owner_name, level_key,
-			mod.levels[level_key].owner:get_name())
-		return
-	end
+-- Adds a level that a mod declared, unless its key is taken or a required field is missing.
+local function register(owner, declared_key, declared)
+	local owner_name = owner:get_name()
+	local level_key = mod.level_key(owner, declared_key)
 
 	if rawget(LevelSettings, level_key) and not added_keys[level_key] then
 		mod:error("Mod '%s' declares level '%s', which the game or another mod already has.", owner_name, level_key)
@@ -126,7 +127,7 @@ local function register(owner, level_key, declared)
 
 	for _, field in ipairs(REQUIRED_FIELDS) do
 		if declared[field] == nil then
-			mod:error("Mod '%s' declares level '%s' without '%s'.", owner_name, level_key, field)
+			mod:error("Mod '%s' declares level '%s' without '%s'.", owner_name, declared_key, field)
 			return
 		end
 	end
@@ -170,8 +171,8 @@ local function register_all()
 	table.sort(mod_names)
 
 	for _, mod_name in ipairs(mod_names) do
-		for level_key, declared in pairs(mods[mod_name].custom_levels) do
-			register(mods[mod_name], level_key, declared)
+		for declared_key, declared in pairs(mods[mod_name].custom_levels) do
+			register(mods[mod_name], declared_key, declared)
 		end
 	end
 

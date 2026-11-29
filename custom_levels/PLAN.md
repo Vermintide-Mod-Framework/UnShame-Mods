@@ -31,6 +31,19 @@ mod.custom_levels = {
 This mod collects these tables from `vmf.mods` in `on_all_mods_loaded`, so the load order of the mods doesn't matter.
 Nothing in the game needs a level before that point.
 
+### Level keys
+
+The game knows each level by its key: in `LevelSettings`, the network lookups, the lobby data, the statistics and the
+saved progress. A custom level's key is its mod's Workshop id and the key the mod declared, joined by an underscore:
+`3846702734_test_level`. The Workshop id is unique, so modders don't have to make sure their keys don't collide with
+other mods', and saved progress stays with the mission when its mod is renamed.
+
+The mod manager reads the Workshop id from Steam and VMF keeps it as the mod's `workshop_id`. A level mod gets the full
+key of one of its levels with `get_mod("custom_levels").level_key(mod, "my_level")`, for example for a chat command
+that starts the level.
+
+### Fields
+
 The fields are `LevelSettings` fields, plus a few that only this mod reads:
 
 - `display_name` (required): the mission's name.
@@ -192,6 +205,7 @@ the mod; there is no way to make a texture from downloaded bytes.
 Done:
 
 - Registering levels, the lobby hash and the level indices. `test_level` uses this mod.
+- Level keys from Workshop ids.
 - The area tile and the mission screen with its rows and pager.
 - The mission panel's completed difficulty and "Completed With", the end screen, and recording what the player beat,
   with the statistics for careers and the mission streak. What the player beat is lost when the game closes until
@@ -203,14 +217,6 @@ Next, in this order:
 2. Players missing a level.
 3. The Workshop page.
 4. Move Red Moon Inn onto this mod.
-
-To decide:
-
-- Level keys from Workshop ids. Today a level's key is the one its mod declares, and two mods could pick the same one.
-  This mod could make the key from the mod's Workshop id and the declared key, for example `3846702734_test_level`.
-  The Workshop id is unique, so keys can't collide, and saved progress stays with the mission when its mod is
-  renamed. The level mod's own code would then ask this mod for the full key where it uses it, for example in a chat
-  command that starts the level.
 
 To check in the game:
 
