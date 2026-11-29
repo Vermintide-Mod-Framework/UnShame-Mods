@@ -54,6 +54,9 @@ settings.level_name = INN_LEVEL
 settings.level_id = INN_KEY
 settings.packages = without_tomes(LevelSettings.inn_level.packages)
 settings.display_name = "level_name_red_moon_inn"
+-- The keep's decorations: when the players change, the keep shows the other players' paintings in its three frames for
+-- them. The inn has none of those frames, and the game would crash looking for them.
+settings.use_keep_decorations = false
 LevelSettings[INN_KEY] = settings
 
 -- The level's image, which the lobby browser shows for a lobby in the inn: the inn's sign, in the shape of the keep's.
