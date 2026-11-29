@@ -188,9 +188,11 @@ mod:command("rmi_rooms", "Spawn and open all rooms, or go back to the players' r
 	mod:echo(rooms.toggle_all() and "All rooms on" or "Players' rooms only")
 end)
 
-mod.update = function (dt)
+-- The rooms update with the game's state, not in the mod's update. The mod's update runs first in the frame, before the
+-- game refreshes the players' positions, and moving a player then fails on last frame's positions.
+mod:hook_safe("StateIngame", "update", function (self, dt)
 	rooms.update(INN_KEY, dt)
-end
+end)
 
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
