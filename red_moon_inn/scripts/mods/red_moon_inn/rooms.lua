@@ -107,8 +107,10 @@ local function set_blocked(anchor, blocked)
 	end
 end
 
--- How close to the blocker a player can stand before it would catch them when it comes back, in meters
-local BLOCKER_MARGIN = 0.4
+-- A hero's mover is a capsule with this radius (chr_third_person_base.physics), so a player this close to the blocker is
+-- caught in it when it comes back, and can walk through it
+local MOVER_RADIUS = 0.6
+local BLOCKER_MARGIN = MOVER_RADIUS
 
 local function in_doorway(anchor, position)
 	local blocker = anchor.blocker
@@ -218,8 +220,9 @@ local function wanted_rooms()
 	return wanted
 end
 
--- How far in front of a room's anchor players are moved out to, in meters
-local MOVE_OUT_DISTANCE = 0.5
+-- How far in front of a room's anchor players are moved out to, in meters: past the door frame, which reaches about 0.6 m out,
+-- by a mover's radius
+local MOVE_OUT_DISTANCE = 0.6 + MOVER_RADIUS
 
 -- A player in a room that goes would fall through it. As in Vermintide 1, the players in the room's volume are moved out first:
 -- here to just in front of the room's anchor, away from its door. So are players in the doorway, who the blocker would catch.
