@@ -5,8 +5,11 @@ local mod = get_mod("test_level")
 mod.custom_levels = {
 	test_level = {
 		display_name = "level_test_level",
-		description_text = "mod_description",
+		description_text = "level_test_level_description",
 		level_name = "levels/test_level/world",
+		-- Its texture is registered in test_level_data.lua
+		level_image = "level_image_test_level",
+		group = "level_group_test",
 		no_terror_events = true,
 	},
 }

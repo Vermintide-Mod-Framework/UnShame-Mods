@@ -5,16 +5,10 @@ return {
 	level_test_level = {
 		en = "Test Level",
 	},
---[[
-	some_other_text_id = {
-		en = "Translation",        -- English
-		fr = "Translation",        -- French
-		de = "Translation",        -- German
-		es = "Translation",        -- Spanish
-		ru = "Translation",        -- Russian
-		it = "Translation",        -- Italian
-		pl = "Translation",        -- Polish
-		["br-pt"] = "Translation", -- Portuguese-Brazil
+	level_test_level_description = {
+		en = "A test level built with the new modding tools.",
 	},
---]]
+	level_group_test = {
+		en = "Tests",
+	},
 }

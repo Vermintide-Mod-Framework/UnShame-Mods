@@ -1,0 +1,12 @@
+
+level_image_test_level = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "gui/1080p/single_textures/level_images/level_image_test_level"
+	}
+	variables = {
+	}
+}

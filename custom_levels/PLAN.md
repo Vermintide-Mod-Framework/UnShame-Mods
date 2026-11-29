@@ -206,6 +206,8 @@ Done:
 
 - Registering levels, the lobby hash and the level indices. `test_level` uses this mod.
 - Level keys from Workshop ids.
+- `test_level` declares every field: its picture (made from its Workshop preview, cut to the map's octagon), a
+  description and a group.
 - The area tile and the mission screen with its rows and pager.
 - The mission panel's completed difficulty and "Completed With", the end screen, and recording what the player beat,
   with the statistics for careers and the mission streak. What the player beat is lost when the game closes until
