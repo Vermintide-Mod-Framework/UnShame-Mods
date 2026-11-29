@@ -960,10 +960,37 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
-				Id = "1f67dbbe-42e4-4c2f-b70f-fcc46d97f6a9"
+				Id = "0281526d-55ab-44bd-92b1-b6cde06c9d48"
 				Priority = 0
 				ToItem = "In"
-				ToNode = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+				ToNode = "01f10071-9b63-4778-8827-f5e0d0704cee"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "1"
+				FromNode = "01f10071-9b63-4778-8827-f5e0d0704cee"
+				Id = "0092a7ca-3c78-4e49-bff8-b21b9a6d48df"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "7db3b268-7387-47f9-b59b-8e0b5cdc87c4"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "2"
+				FromNode = "01f10071-9b63-4778-8827-f5e0d0704cee"
+				Id = "c71adc93-9444-4911-874f-1a400e8632f8"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "933cecda-78da-42f2-9b3d-5517ce29ccb3"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "3"
+				FromNode = "01f10071-9b63-4778-8827-f5e0d0704cee"
+				Id = "837a02cb-be0a-46af-84c5-d08fb783ef92"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "58580d9f-0ee4-4d7b-a591-db749d89453f"
 			}
 		]
 		Groups = [
@@ -4152,6 +4179,57 @@ editor_metadata = {
 			{
 				Arguments = [
 					{
+						Name = "Max"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+							Value = 3
+						}
+					}
+					{
+						Name = "DebugName"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "randomize_inn_weather_for_dialogue"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Flow Control"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "01f10071-9b63-4778-8827-f5e0d0704cee"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Server Seeded Randomize"
+				NodeLocation = {
+					X = 480
+					Y = -1000
+				}
+				OutEvents = [
+					"1"
+					"6"
+					"7"
+					"4"
+					"5"
+					"8"
+					"2"
+					"3"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 280
+			}
+			{
+				Arguments = [
+					{
 						Name = "Key"
 						Type = "string"
 						Variable = {
@@ -4174,15 +4252,103 @@ editor_metadata = {
 				]
 				FlowNodesResource = "global"
 				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+				Id = "7db3b268-7387-47f9-b59b-8e0b5cdc87c4"
 				InEvents = [
 					"In"
 				]
 				IsQuery = false
 				Name = "Set Global Context String"
 				NodeLocation = {
-					X = 480
+					X = 830
 					Y = -1000
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 180
+			}
+			{
+				Arguments = [
+					{
+						Name = "Key"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "hub_environment"
+						}
+					}
+					{
+						Name = "Value"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "evening"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Audio/Dialogue"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "933cecda-78da-42f2-9b3d-5517ce29ccb3"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Global Context String"
+				NodeLocation = {
+					X = 830
+					Y = -850
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 180
+			}
+			{
+				Arguments = [
+					{
+						Name = "Key"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "hub_environment"
+						}
+					}
+					{
+						Name = "Value"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "night"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Audio/Dialogue"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "58580d9f-0ee4-4d7b-a591-db749d89453f"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Global Context String"
+				NodeLocation = {
+					X = 830
+					Y = -700
 				}
 				OutEvents = [
 					"Out"
@@ -61283,8 +61449,8 @@ flow = {
 					}
 					{
 						event = 0
-						id = "7c2763d5-5beb-4c96-937f-40c7297dea78:0"
-						node = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+						id = "01f10071-9b63-4778-8827-f5e0d0704cee:0"
+						node = "01f10071-9b63-4778-8827-f5e0d0704cee"
 					}
 				]
 			}
@@ -63974,7 +64140,61 @@ flow = {
 		}
 		{
 			flow_nodes_resource = "global"
-			id = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+			id = "01f10071-9b63-4778-8827-f5e0d0704cee"
+			in_variables = {
+				debug_name = {
+					type = "string"
+				}
+				max = {
+					type = "float"
+				}
+			}
+			name = "Server Seeded Randomize"
+			out_events = {
+				1 = [
+					{
+						event = 0
+						id = "7db3b268-7387-47f9-b59b-8e0b5cdc87c4:0"
+						node = "7db3b268-7387-47f9-b59b-8e0b5cdc87c4"
+					}
+				]
+				2 = [
+					{
+						event = 0
+						id = "933cecda-78da-42f2-9b3d-5517ce29ccb3:0"
+						node = "933cecda-78da-42f2-9b3d-5517ce29ccb3"
+					}
+				]
+				3 = [
+					{
+						event = 0
+						id = "58580d9f-0ee4-4d7b-a591-db749d89453f:0"
+						node = "58580d9f-0ee4-4d7b-a591-db749d89453f"
+					}
+				]
+			}
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				debug_name = "randomize_inn_weather_for_dialogue"
+				max = 3
+			}
+			variables = [
+				{
+					name = "max"
+					type = "float"
+				}
+				{
+					name = "debug_name"
+					type = "string"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "7db3b268-7387-47f9-b59b-8e0b5cdc87c4"
 			in_variables = {
 				key = {
 					type = "string"
@@ -63991,6 +64211,68 @@ flow = {
 			variable_values = {
 				key = "hub_environment"
 				value = "rainy"
+			}
+			variables = [
+				{
+					name = "key"
+					type = "string"
+				}
+				{
+					name = "value"
+					type = "string"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "933cecda-78da-42f2-9b3d-5517ce29ccb3"
+			in_variables = {
+				key = {
+					type = "string"
+				}
+				value = {
+					type = "string"
+				}
+			}
+			name = "Set Global Context String"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				key = "hub_environment"
+				value = "evening"
+			}
+			variables = [
+				{
+					name = "key"
+					type = "string"
+				}
+				{
+					name = "value"
+					type = "string"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "58580d9f-0ee4-4d7b-a591-db749d89453f"
+			in_variables = {
+				key = {
+					type = "string"
+				}
+				value = {
+					type = "string"
+				}
+			}
+			name = "Set Global Context String"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				key = "hub_environment"
+				value = "night"
 			}
 			variables = [
 				{
