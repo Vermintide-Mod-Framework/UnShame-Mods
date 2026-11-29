@@ -222,6 +222,7 @@ Next, in this order:
 
 To check in the game:
 
-- The area tile's position, and the pager's position under the bottom row. The pager only shows with more than 16
-  missions.
+- The area tile's position, and the pager's position under the bottom row. `test_level` declares 20 test missions in
+  five groups for this: part rows, a hidden mission, a long group name, a group of three rows that continues on the
+  second page, missions without a picture or a description, and a group sorted by `group_order`.
 - The tile uses the game's `level_image_any` until it has a picture of its own.
