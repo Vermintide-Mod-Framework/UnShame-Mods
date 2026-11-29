@@ -92,8 +92,7 @@ mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_k
 end)
 
 -- The dialogue system picks its files by level name, so the inn is given the keep's files. Some lines check whether the
--- current level is the keep, so the dialogue system is told that it is. This is done when the dialogue system starts,
--- because its settings aren't loaded before then.
+-- current level is the keep, so the dialogue system is told that it is.
 mod:hook("DialogueSystem", "init", function (func, self, ...)
 	DialogueSettings.level_specific_load_files[INN_KEY] = DialogueSettings.level_specific_load_files.inn_level
 	DialogueSettings.blocked_auto_load_files[INN_KEY] = true

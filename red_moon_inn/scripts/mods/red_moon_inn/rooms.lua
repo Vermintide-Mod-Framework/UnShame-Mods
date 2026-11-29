@@ -5,7 +5,6 @@ local mod = get_mod("red_moon_inn")
 -- every machine spawns the same rooms by itself, without any network messages.
 local rooms = {}
 
--- A room is spawned facing away from its anchor, as the game's RoomHandler does it
 local anchors = nil
 
 -- The door's pivot is on its hinge, so rotating the door swings it
@@ -69,6 +68,7 @@ local function find_anchors(level)
 	for _, unit in ipairs(units) do
 		if Unit.has_data(unit, "room_id") then
 			local rotation = Unit.world_rotation(unit, 0)
+			-- A room faces away from its anchor, as the game's RoomHandler spawns it
 			local anchor = {
 				position = Vector3Box(Unit.world_position(unit, 0)),
 				rotation = QuaternionBox(Quaternion.look(-Quaternion.forward(rotation))),
@@ -120,7 +120,6 @@ end
 -- A hero's collision is a capsule with this radius, set in chr_third_person_base.physics. A player this close to the
 -- blocker when it turns on ends up inside it, and can then walk through it.
 local MOVER_RADIUS = 0.6
-local BLOCKER_MARGIN = MOVER_RADIUS
 
 local function in_doorway(anchor, position)
 	local blocker = anchor.blocker
@@ -133,9 +132,9 @@ local function in_doorway(anchor, position)
 	local rotation = Unit.world_rotation(blocker, 0)
 	local half_size = Unit.local_scale(blocker, 0) * 0.5
 
-	return math.abs(Vector3.dot(offset, Quaternion.right(rotation))) < half_size.x + BLOCKER_MARGIN
-		and math.abs(Vector3.dot(offset, Quaternion.forward(rotation))) < half_size.y + BLOCKER_MARGIN
-		and math.abs(Vector3.dot(offset, Quaternion.up(rotation))) < half_size.z + BLOCKER_MARGIN
+	return math.abs(Vector3.dot(offset, Quaternion.right(rotation))) < half_size.x + MOVER_RADIUS
+		and math.abs(Vector3.dot(offset, Quaternion.forward(rotation))) < half_size.y + MOVER_RADIUS
+		and math.abs(Vector3.dot(offset, Quaternion.up(rotation))) < half_size.z + MOVER_RADIUS
 end
 
 local function hermite(a, b, ta, tb, t)
@@ -227,8 +226,7 @@ local function wanted_rooms()
 	return wanted
 end
 
--- How far in front of a room's anchor players are moved, in meters. The door frame reaches about 0.6 m out, and a player
--- needs their collision radius of space beyond it.
+-- 0.6 m is an estimate of how far the door frame reaches out, from the positions of the beams around it
 local MOVE_OUT_DISTANCE = 0.6 + MOVER_RADIUS
 
 -- Players inside a room would fall when it goes, so they are moved out first, as in Vermintide 1. They are moved to just
@@ -342,8 +340,8 @@ Rooms.update = function (inn_key, dt)
 	end
 end
 
--- A player's slot and hero can arrive in the same frame as their spawn, so the room may not exist yet. The rooms are
--- updated first to make sure it does. Clients do the same before spawning their player.
+-- The game spawns players during StateIngame.update, and the rooms update after it, so a room can be missing for the
+-- rest of that frame. The rooms are updated first. Clients do the same when the spawn message arrives.
 Rooms.spawn_point = function (inn_key, slot_id)
 	local world = inn_world(inn_key)
 

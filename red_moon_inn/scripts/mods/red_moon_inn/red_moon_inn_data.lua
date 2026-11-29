@@ -13,14 +13,12 @@ return {
 			},
 		},
 	},
-	-- VMF names a UI after the script that created it. It's unclear which of these names the in-game UI gets, so the
-	-- material is added to both.
+	-- "ingame_ui" is the name VMF's own options menu uses for the in-game UI, which also draws the lobby browser
 	custom_gui_textures = {
 		textures = {
 			"level_image_red_moon_inn",
 		},
 		ui_renderer_injections = {
-			{ "ingame_ui_settings", "materials/ui/level_images/red_moon_inn" },
 			{ "ingame_ui", "materials/ui/level_images/red_moon_inn" },
 		},
 	},
