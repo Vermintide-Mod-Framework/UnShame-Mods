@@ -156,7 +156,7 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
     textures, words, strings = read_names(content_dir, sdk_dir, strings_path)
     words.update({name_hash32(n): n for n in template})
 
-    report = ['The Red Moon Inn environment: what the conversion left out', '',
+    report = ['Red Moon Inn environment: what the conversion left out', '',
               'From %s, %s in %s.' % (ENVIRONMENT, os.path.basename(source), INN_PACKAGE), '']
     left_out, missing_textures = set(), set()
     ported = {}
