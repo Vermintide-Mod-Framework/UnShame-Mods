@@ -247,6 +247,33 @@ mod:hook_safe("StateIngame", "update", function (self, dt)
 	rooms.update(INN_KEY, dt)
 end)
 
+-- Players spawn in their room. Bots have no room and spawn at the inn's spawn points.
+mod:hook("AdventureSpawning", "_find_spawn_point", function (func, self, status)
+	local position, rotation = rooms.spawn_point(INN_KEY, status.slot_id)
+
+	if position then
+		return position, rotation
+	end
+
+	return func(self, status)
+end)
+
+mod:hook("PlayerManager", "rpc_to_client_spawn_player", function (func, ...)
+	rooms.bring_up_to_date(INN_KEY)
+
+	return func(...)
+end)
+
+-- Each room's spawn point would also add itself to the inn's own, and stay there after its room goes. Only the inn's
+-- own spawn points are added.
+mod:hook("GameModeInn", "flow_callback_add_spawn_point", function (func, self, unit, ...)
+	if rooms.has_unit(unit) then
+		return
+	end
+
+	return func(self, unit, ...)
+end)
+
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
 		rooms.forget()

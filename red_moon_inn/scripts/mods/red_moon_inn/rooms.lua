@@ -245,6 +245,23 @@ local function move_out(room, anchor)
 	end
 end
 
+-- Each room's level has Vermintide 1's spawn point for its player
+local SPAWN_POINT = "units/hub_elements/coop_spawnpoint"
+
+-- Whether a room's level is being spawned, for its units' flow that runs while it is
+local spawning_room = false
+
+local function find_spawn_point(level)
+	for _, unit in ipairs(Level.units(level)) do
+		if Unit.is_a(unit, SPAWN_POINT) then
+			return {
+				position = Vector3Box(Unit.world_position(unit, 0)),
+				rotation = QuaternionBox(Unit.world_rotation(unit, 0)),
+			}
+		end
+	end
+end
+
 local function update_rooms(world)
 	local wanted = wanted_rooms()
 
@@ -263,30 +280,34 @@ local function update_rooms(world)
 	for room_id, level_name in pairs(wanted) do
 		if not rooms[room_id] then
 			local anchor = anchors[room_id]
+
+			spawning_room = true
+
 			local level = World.spawn_level(world, level_name, anchor.position:unbox(), anchor.rotation:unbox())
 
 			set_blocked(anchor, false)
 
 			Level.spawn_background(level)
 			Level.trigger_level_loaded(level)
+
+			spawning_room = false
 			LevelHelper:flow_event(world, "room_" .. tostring(room_id) .. "_spawned")
 
 			rooms[room_id] = {
 				level = level,
 				level_name = level_name,
+				spawn_point = find_spawn_point(level),
 			}
 		end
 	end
 end
 
-local Rooms = {}
-
--- Every frame in the inn: rooms come and go with the players and the heroes they play
-Rooms.update = function (inn_key, dt)
+-- The inn's world, with the anchors found, while the game is in the inn
+local function inn_world(inn_key)
 	local handler = Managers.level_transition_handler
 
 	if not Managers.state.game_mode or not handler or handler:get_current_level_key() ~= inn_key then
-		return
+		return nil
 	end
 
 	local world = Managers.world:world("level_world")
@@ -295,8 +316,62 @@ Rooms.update = function (inn_key, dt)
 		find_anchors(LevelHelper:current_level(world))
 	end
 
+	return world
+end
+
+local Rooms = {}
+
+-- Every frame in the inn: rooms come and go with the players and the heroes they play
+Rooms.update = function (inn_key, dt)
+	local world = inn_world(inn_key)
+
+	if world then
+		update_rooms(world)
+		swing_doors(world, dt)
+	end
+end
+
+-- A player spawns in their room, at its spawn point. The room may not be there yet, as the player's slot and hero can
+-- come in the same frame as their spawn, so the rooms are brought up to date first. The server picks the spawn point,
+-- and each client brings its rooms up to date before it spawns its player there.
+Rooms.spawn_point = function (inn_key, slot_id)
+	local world = inn_world(inn_key)
+
+	if not world then
+		return nil
+	end
+
 	update_rooms(world)
-	swing_doors(world, dt)
+
+	local room = rooms[slot_id]
+	local spawn_point = room and room.spawn_point
+
+	if spawn_point then
+		return spawn_point.position:unbox(), spawn_point.rotation:unbox()
+	end
+end
+
+-- Whether a unit is one of the rooms'. Its flow may run while its room is spawned, or later.
+Rooms.has_unit = function (unit)
+	if spawning_room then
+		return true
+	end
+
+	for _, room in pairs(rooms) do
+		if Level.unit_index(room.level, unit) then
+			return true
+		end
+	end
+
+	return false
+end
+
+Rooms.bring_up_to_date = function (inn_key)
+	local world = inn_world(inn_key)
+
+	if world then
+		update_rooms(world)
+	end
 end
 
 -- The rooms go with the inn's world when the game leaves it

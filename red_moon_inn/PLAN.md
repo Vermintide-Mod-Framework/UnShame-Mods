@@ -30,7 +30,8 @@ Custom code. Vermintide 2 still has Vermintide 1's `RoomHandler`, `RoomManagerSe
 - [x] A room changes when its player changes hero, and goes when they leave. Players in a room that goes are moved out to its
   anchor first.
 - [x] A room's door opens when the room comes and closes when it goes, as Vermintide 1's stories swing it, with its sound.
-- [ ] Players spawn in their room.
+- [x] Players spawn in their room, at the spawn point in its level, which Vermintide 1 has there. Bots have no room and spawn
+  at the inn's spawn points.
 - [ ] Each room's shell (Vermintide 1's unit `cdbe953451525322`) isn't in Vermintide 2. Room 2 has a stand-in made of the
   inn's floor and plaster wall pieces, to be replaced with shells built in the editor.
 
