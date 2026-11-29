@@ -27,13 +27,14 @@ Custom code. Vermintide 2 still has Vermintide 1's `RoomHandler`, `RoomManagerSe
 - [x] Which hero is in which room: a player's room is the anchor with the number of their slot in the party, and its level is
   their hero's. The game syncs the slots and the heroes, so every machine spawns the same rooms, with no messages of the
   mod's own.
-- [x] A room changes when its player changes hero, and goes when they leave. Players in a room that goes are moved out to its
-  anchor first.
+- [x] A room changes when its player changes hero, and goes when they leave. Players in a room that goes, or in its doorway,
+  are moved out in front of its door first, and its candle flames and other effects are turned off.
 - [x] A room's door opens when the room comes and closes when it goes, as Vermintide 1's stories swing it, with its sound.
+  While the room is gone, a blocker stops players in the doorway and black fog hides it.
 - [x] Players spawn in their room, at the spawn point in its level, which Vermintide 1 has there. Bots have no room and spawn
   at the inn's spawn points.
-- [ ] Each room's shell (Vermintide 1's unit `cdbe953451525322`) isn't in Vermintide 2. Room 2 has a stand-in made of the
-  inn's floor and plaster wall pieces, to be replaced with shells built in the editor.
+- [x] Each room's shell: Vermintide 1's unit `cdbe953451525322` isn't in Vermintide 2, so each hero's room level has one built
+  in the editor, as Vermintide 1 has it in each.
 
 ## 3. Keep interactables
 
@@ -72,7 +73,7 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
 
 Left out:
 
-- the training dummies, which the menu opens;
+- the training dummies, which the menu opens, but one: a dummy in the cellar;
 - potions and bombs;
 - Olesya herself (`chr_npc_ferry_lady_upgraded`), and the keep's flow that moves her and plays her lines;
 - the keep's rune effects on the lodestone;
