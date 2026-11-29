@@ -17,6 +17,9 @@ for i = 1, 5 do
 	}
 end
 
+-- A name too long for one line, for checking how the map splits row labels into lines
+localization.level_group_campaign_3.en = "Campaign 3 with a long name that does not fit on one line"
+
 for i = 1, 20 do
 	localization[string.format("level_test_mission_%02d", i)] = {
 		en = string.format("Test Mission %d", i),
