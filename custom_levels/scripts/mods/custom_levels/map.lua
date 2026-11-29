@@ -1,6 +1,6 @@
 local mod = get_mod("custom_levels")
 
--- Shows the custom levels on the map. The area screen gets a Workshop Levels tile to the right of the area grid, like
+-- Shows the custom levels on the map. The area screen gets a Workshop Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
 
 local AREA_NAME = "workshop_levels"
@@ -16,15 +16,16 @@ local AREA_STEP = 180
 local LEVELS_PER_ROW = 4
 local ROWS_PER_PAGE = 4
 
--- The mission window places levels this far apart, in both directions.
+-- The mission window places levels this far apart, in both directions. A level picture is 180 wide, and a row's first
+-- level is placed 50 left of where its label ends.
 local LEVEL_SPACING = 190
+local LEVEL_SIZE = 180
+local LABEL_OVERLAP = 50
 
--- Row labels longer than this are cut short, so that every row starts at the same place.
-local LABEL_MAX_WIDTH = 140
-local FIRST_LEVEL_X = LABEL_MAX_WIDTH - 50
+-- The space kept between the last level in a row and the mission panel.
+local PANEL_GAP = 20
 
--- The pager sits under the bottom row, centered under the four columns.
-local PAGER_X = FIRST_LEVEL_X + LEVEL_SPACING * (LEVELS_PER_ROW - 1) / 2
+-- The pager sits under the bottom row.
 local PAGER_Y = -320
 
 local AREA_SETTINGS = {
@@ -215,6 +216,44 @@ local function find_page(pages, level_key)
 	end
 end
 
+-- Returns the widest a row label can be with four levels still fitting left of the mission panel.
+local function max_label_width()
+	local definitions = local_require(MISSION_DEFINITIONS)
+	local scenegraph = definitions.scenegraph_definition
+	local info_window = scenegraph.info_window
+	local panel_left = definitions.large_window_size[1] - info_window.size[1] + info_window.position[1]
+	local rows_left = scenegraph.level_root_node.position[1]
+
+	return panel_left - PANEL_GAP - rows_left - (LEVELS_PER_ROW - 1) * LEVEL_SPACING - LEVEL_SIZE / 2 + LABEL_OVERLAP
+end
+
+-- Sets the rows' label texts, and where their levels start: right after the widest label, so that the columns line
+-- up on every page. Labels too wide for four levels to fit after them are cut short.
+local function layout_labels(window)
+	local ui_renderer = window._ui_renderer
+	local style = window._act_widgets[1].style.text
+	local max_width = max_label_width()
+	local widest = 0
+
+	for _, page in ipairs(window._custom_pages) do
+		for _, row in ipairs(page) do
+			local text = row.label
+			local width = UIUtils.get_text_width(ui_renderer, style, text)
+
+			-- The label is drawn in capitals, so it is cut short in capitals.
+			if width > max_width then
+				text = UIRenderer.crop_text_width(ui_renderer, TextToUpper(text), max_width, style)
+				width = max_width
+			end
+
+			row.text = text
+			widest = math.max(widest, width)
+		end
+	end
+
+	window._custom_first_level_x = widest - LABEL_OVERLAP
+end
+
 local function first_level_on_page(window)
 	return window._custom_pages[window._custom_page][1].level_keys[1]
 end
@@ -228,6 +267,13 @@ local function update_pager(window)
 	widgets.page_text_right.content.text = tostring(num_pages)
 	widgets.page_button_previous.content.hotspot.disable_button = page_index == 1
 	widgets.page_button_next.content.hotspot.disable_button = page_index == num_pages
+
+	-- The pager is centered under the columns.
+	local pager_x = window._custom_first_level_x + LEVEL_SPACING * (LEVELS_PER_ROW - 1) / 2
+
+	for _, widget in pairs(widgets) do
+		widget.offset[1] = pager_x
+	end
 end
 
 -- Places the levels of the current page, the same way the window places the levels of an act.
@@ -239,15 +285,14 @@ local function present_page(window)
 	local assigned_widgets = {}
 	local act_widgets = {}
 	local navigation_grid = {}
+	local first_level_x = window._custom_first_level_x
 
 	for row_index, row in ipairs(page) do
 		local row_y = (ROWS_PER_PAGE - 1 - row_index) * LEVEL_SPACING
 		local act_widget = window._act_widgets[row_index]
-		local label = UIRenderer.crop_text_width(window._ui_renderer, Utf8.upper(row.label), LABEL_MAX_WIDTH,
-			act_widget.style.text)
 
 		act_widget.offset[2] = row_y
-		act_widget.content.text = label
+		act_widget.content.text = row.text
 		act_widgets[#act_widgets + 1] = act_widget
 		navigation_grid[row_index] = {}
 
@@ -267,7 +312,7 @@ local function present_page(window)
 			content.level_data = level_settings
 			content.boss_level = level_settings.boss_level
 
-			widget.offset[1] = FIRST_LEVEL_X + (column - 1) * LEVEL_SPACING
+			widget.offset[1] = first_level_x + (column - 1) * LEVEL_SPACING
 			widget.offset[2] = row_y
 			assigned_widgets[#assigned_widgets + 1] = widget
 			navigation_grid[row_index][column] = level_key
@@ -361,7 +406,7 @@ local function add_pager_scenegraph(scenegraph_definition)
 		horizontal_alignment = "center",
 		vertical_alignment = "center",
 		size = { 334, 60 },
-		position = { PAGER_X, PAGER_Y, 1 },
+		position = { 0, PAGER_Y, 1 },
 	}
 	scenegraph_definition.custom_levels_page_previous = {
 		parent = "custom_levels_pager",
@@ -444,6 +489,8 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", functi
 
 	self._is_dlc = false
 	self._custom_pages = build_pages()
+
+	layout_labels(self)
 	self._custom_page = find_page(self._custom_pages, self._parent:get_selected_level_id()) or 1
 
 	present_page(self)

@@ -141,6 +141,10 @@ The area's mission screen is the game's mission window with a different way of f
 
 - Missions are grouped by their `group` field. Each group starts a new row with the group's name as the row label,
   where the game shows the act. Rows hold up to four missions.
+- The game starts each act's levels right after the act's label. This mod starts every row's missions right after
+  the widest label, so the columns line up on every page. The widest a label can be is the room left of four
+  missions before the mission panel, about 200 pixels; longer labels are cut short. The pager is centered under the
+  columns.
 - The window has room for four rows, so the rows are split into pages. A pager under the rows, like the one in the
   cosmetics inventory, turns them: its arrows, or the gamepad triggers.
 - The custom levels are not added to `UnlockableLevels` or `GameActs`, so the game's progression code doesn't see them.
