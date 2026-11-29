@@ -1,0 +1,153 @@
+local mod = get_mod("custom_levels")
+
+-- Adds declared levels to LevelSettings and creates the statistics the game keeps for every level.
+
+-- These defaults suit a level whose resources are in its mod's own package. The mod manager loads that package with
+-- the mod, so the level has no packages for the level transition to load.
+local DEFAULT_SETTINGS = {
+	packages = {},
+	level_particle_effects = {},
+	level_screen_effects = {},
+	knocked_down_setting = "knocked_down",
+	player_aux_bus_name = "environment_reverb_outside",
+	source_aux_bus_name = "environment_reverb_outside_source",
+	environment_state = "exterior",
+	ambient_sound_event = "silent_default_world_sound",
+	locations = {},
+	level_image = "level_image_any",
+	loading_ui_package_name = "loading_screen_1",
+}
+
+local REQUIRED_FIELDS = { "level_name", "display_name" }
+
+-- These fields are only read by this mod, so they are kept out of LevelSettings.
+local OWN_FIELDS = {
+	hidden = true,
+}
+
+local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
+
+-- The keys of the levels this mod has added to LevelSettings. It is kept through mod reloads, when LevelSettings
+-- still has them.
+local added_keys = mod:persistent_table("added_keys")
+
+-- The statistics created for each level, as { group, name }.
+local statistics = {}
+
+-- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
+mod.levels = {}
+
+-- Adds the statistics the game reads for a level (UnlockableLevels in statistics_definitions.lua). They have no
+-- database_name, so the game never sends them to the backend.
+local function add_statistics(level_key)
+	local player = StatisticsDefinitions.player
+
+	local function add(group, name)
+		player[group][name] = { value = 0, persistent_value = 0, persistent_value_mirror = 0, name = name }
+		statistics[#statistics + 1] = { group, name }
+	end
+
+	add("completed_levels", level_key)
+	add("played_levels_quickplay", level_key)
+	add("played_levels_weekly_event", level_key)
+	add("collected_grimoires", level_key)
+	add("collected_tomes", level_key)
+	add("collected_dice", level_key)
+	add("collected_painting_scraps", level_key)
+
+	for _, hero in ipairs(HEROES) do
+		add("completed_levels_" .. hero, level_key)
+	end
+
+	local difficulty_name = level_key .. "_difficulty_completed"
+	LevelDifficultyDBNames[level_key] = difficulty_name
+	add("completed_levels_difficulty", difficulty_name)
+end
+
+-- Creates the level statistics for a player. The game only gives a saved value to statistics that have a
+-- database_name, and it reads the saved value when a level ends, so they are created here with a saved value of 0.
+local function create_statistics(statistics_db, stats_id)
+	for _, path in ipairs(statistics) do
+		statistics_db:_get_or_create_stat(stats_id, 0, path[1], path[2])
+	end
+end
+
+mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
+	if category == "player" then
+		create_statistics(self, id)
+	end
+end)
+
+-- Adds a level that a mod declared, unless its key is taken or a required field is missing.
+local function register(owner, level_key, declared)
+	local owner_name = owner:get_name()
+
+	if mod.levels[level_key] then
+		mod:error("Mod '%s' declares level '%s', which mod '%s' already added.", owner_name, level_key,
+			mod.levels[level_key].owner:get_name())
+		return
+	end
+
+	if rawget(LevelSettings, level_key) and not added_keys[level_key] then
+		mod:error("Mod '%s' declares level '%s', which the game or another mod already has.", owner_name, level_key)
+		return
+	end
+
+	for _, field in ipairs(REQUIRED_FIELDS) do
+		if declared[field] == nil then
+			mod:error("Mod '%s' declares level '%s' without '%s'.", owner_name, level_key, field)
+			return
+		end
+	end
+
+	local settings = table.clone(DEFAULT_SETTINGS)
+	local entry = { owner = owner }
+
+	for field, value in pairs(declared) do
+		if OWN_FIELDS[field] then
+			entry[field] = value
+		else
+			settings[field] = value
+		end
+	end
+
+	settings.level_id = level_key
+
+	LevelSettings[level_key] = settings
+	added_keys[level_key] = true
+	mod.levels[level_key] = entry
+	add_statistics(level_key)
+end
+
+-- Adds the levels from the custom_levels table of every mod.
+local function register_all()
+	local mods = get_mod("VMF").mods
+	local mod_names = {}
+
+	for mod_name, other_mod in pairs(mods) do
+		if type(other_mod.custom_levels) == "table" then
+			mod_names[#mod_names + 1] = mod_name
+		end
+	end
+
+	table.sort(mod_names)
+
+	for _, mod_name in ipairs(mod_names) do
+		for level_key, declared in pairs(mods[mod_name].custom_levels) do
+			register(mods[mod_name], level_key, declared)
+		end
+	end
+
+	-- Players registered before the levels were added
+	local statistics_db = Managers.player and Managers.player:statistics_db()
+
+	if statistics_db then
+		for stats_id in pairs(statistics_db.statistics) do
+			create_statistics(statistics_db, stats_id)
+		end
+	end
+end
+
+return {
+	register_all = register_all,
+}
