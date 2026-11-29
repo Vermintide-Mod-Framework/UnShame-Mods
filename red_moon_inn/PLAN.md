@@ -105,13 +105,11 @@ own copy of a door unit, with the interaction and an outline:
   emitters play the keep's sounds, and the level sets the keep's rainy weather for them. Vermintide 1's inn music isn't in
   Vermintide 2: the mod's own bank plays the six of its tracks that are on the soundtrack, in random order as Vermintide 1
   does, and a louder copy of the keep's rooftop rain.
-- [ ] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
+- [x] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
   compiled, and only the names of the game functions it calls can be read. What it did, and where it stands:
-  - [ ] The completion banners (see Cosmetics).
   - [x] Lohner's lines, now the keep's.
   - [x] The sound and environment volumes.
   - [x] The room doors' stories.
-  - [ ] The pub brawl, tutorial messages and camera shakes.
 - [x] Building the mod: `vmb resolve-sources` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order
