@@ -956,6 +956,15 @@ editor_metadata = {
 				ToNode = "96fad14a-afb2-4e3e-98ed-5cd5dfd89af1"
 				Type = "Unit"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "1f67dbbe-42e4-4c2f-b70f-fcc46d97f6a9"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+			}
 		]
 		Groups = [
 		]
@@ -4139,6 +4148,50 @@ editor_metadata = {
 				ReturnValues = [
 				]
 				Width = 260
+			}
+			{
+				Arguments = [
+					{
+						Name = "Key"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "hub_environment"
+						}
+					}
+					{
+						Name = "Value"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "rainy"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Audio/Dialogue"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Global Context String"
+				NodeLocation = {
+					X = 480
+					Y = -1000
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 180
 			}
 		]
 	}
@@ -61228,6 +61281,11 @@ flow = {
 						id = "6b12a1cd-c06e-4283-873e-340b075e927f:0"
 						node = "6b12a1cd-c06e-4283-873e-340b075e927f"
 					}
+					{
+						event = 0
+						id = "7c2763d5-5beb-4c96-937f-40c7297dea78:0"
+						node = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -63910,6 +63968,37 @@ flow = {
 				}
 				{
 					name = "identifier"
+					type = "string"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "7c2763d5-5beb-4c96-937f-40c7297dea78"
+			in_variables = {
+				key = {
+					type = "string"
+				}
+				value = {
+					type = "string"
+				}
+			}
+			name = "Set Global Context String"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				key = "hub_environment"
+				value = "rainy"
+			}
+			variables = [
+				{
+					name = "key"
+					type = "string"
+				}
+				{
+					name = "value"
 					type = "string"
 				}
 			]
