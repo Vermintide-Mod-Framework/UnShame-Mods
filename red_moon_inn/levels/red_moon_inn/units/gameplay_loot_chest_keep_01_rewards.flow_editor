@@ -1,4 +1,3 @@
-
 Connections = [
 	{
 		Class = "Stingray.Flow.EventConnection"
@@ -757,24 +756,6 @@ Connections = [
 		ToNode = "cd287090-3f98-4046-90b6-69b8c0f20773"
 	}
 	{
-		Class = "Stingray.Flow.VariableConnection"
-		FromItem = "SourceId"
-		FromNode = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33"
-		Id = "70396842-a71e-4496-9f32-169aee59d442"
-		ToItem = "ExistingSourceId"
-		ToNode = "890aec3d-5354-45d3-8b2c-2f82754e3db9"
-		Type = "Float"
-	}
-	{
-		Class = "Stingray.Flow.EventConnection"
-		FromItem = "Out"
-		FromNode = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
-		Id = "76a863e9-b7cf-4937-9993-6fc3a4916355"
-		Priority = 0
-		ToItem = "In"
-		ToNode = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33"
-	}
-	{
 		Class = "Stingray.Flow.EventConnection"
 		FromItem = "Out"
 		FromNode = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
@@ -791,15 +772,6 @@ Connections = [
 		Priority = 0
 		ToItem = "In"
 		ToNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
-	}
-	{
-		Class = "Stingray.Flow.EventConnection"
-		FromItem = "Out"
-		FromNode = "866b5b65-d33f-4fed-9eeb-6b4c634979f9"
-		Id = "ffc428fd-40fc-4c10-9a68-1afa268e4269"
-		Priority = 0
-		ToItem = "In"
-		ToNode = "890aec3d-5354-45d3-8b2c-2f82754e3db9"
 	}
 	{
 		Class = "Stingray.Flow.EventConnection"
@@ -869,92 +841,6 @@ Nodes = [
 		Width = 300
 	}
 	{
-		Arguments = [
-			{
-				Name = "UseOcclusion"
-				Type = "bool"
-				Variable = {
-					Class = "Stingray.Flow.InVariableBoolean"
-				}
-			}
-			{
-				Name = "Unit"
-				Type = "unit"
-				Variable = {
-					Class = "Stingray.Flow.InVariableUnit"
-					UseMyUnit = true
-				}
-			}
-			{
-				Name = "UnitNode"
-				Type = "string"
-				Variable = {
-					Class = "Stingray.Flow.InVariableString"
-				}
-			}
-			{
-				Name = "Position"
-				Type = "vector3"
-				Variable = {
-					Class = "Stingray.Flow.InVariableVector3"
-				}
-			}
-			{
-				Name = "ExistingSourceId"
-				Type = "float"
-				Variable = {
-					Class = "Stingray.Flow.InVariableFloat"
-				}
-			}
-			{
-				Name = "Name"
-				Type = "string"
-				Variable = {
-					Class = "Stingray.Flow.InVariableString"
-					Value = "Play_prop_lootbox_glow_loop"
-				}
-			}
-		]
-		Class = "Stingray.Flow.CustomScriptNode"
-		CustomCategory = "Audio/Wwise"
-		EnumArguments = [
-		]
-		FlowNodesResource = "core/wwise/wwise"
-		FlowNodesResourceKey = "flow_nodes_resource"
-		Id = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33"
-		InEvents = [
-			"In"
-		]
-		IsQuery = false
-		Name = "Wwise Trigger Event"
-		NodeLocation = {
-			X = -2300
-			Y = -1340
-		}
-		OutEvents = [
-			"Out"
-		]
-		Resources = [
-		]
-		ReturnValues = [
-			{
-				Name = "PlayingId"
-				Type = "float"
-				Variable = {
-					Class = "Stingray.Flow.OutVariableFloat"
-				}
-			}
-			{
-				Name = "SourceId"
-				Type = "float"
-				Variable = {
-					Class = "Stingray.Flow.OutVariableFloat"
-				}
-			}
-		]
-		Width = 160
-	}
-	{
 		Class = "Stingray.Flow.ExternalEvent"
 		EventName = {
 			Value = "hide"
@@ -967,92 +853,6 @@ Nodes = [
 		Out = {
 		}
 		Width = 300
-	}
-	{
-		Arguments = [
-			{
-				Name = "UseOcclusion"
-				Type = "bool"
-				Variable = {
-					Class = "Stingray.Flow.InVariableBoolean"
-				}
-			}
-			{
-				Name = "Unit"
-				Type = "unit"
-				Variable = {
-					Class = "Stingray.Flow.InVariableUnit"
-					UseMyUnit = true
-				}
-			}
-			{
-				Name = "UnitNode"
-				Type = "string"
-				Variable = {
-					Class = "Stingray.Flow.InVariableString"
-				}
-			}
-			{
-				Name = "Position"
-				Type = "vector3"
-				Variable = {
-					Class = "Stingray.Flow.InVariableVector3"
-				}
-			}
-			{
-				Name = "ExistingSourceId"
-				Type = "float"
-				Variable = {
-					Class = "Stingray.Flow.InVariableFloat"
-				}
-			}
-			{
-				Name = "Name"
-				Type = "string"
-				Variable = {
-					Class = "Stingray.Flow.InVariableString"
-					Value = "Stop_prop_lootbox_glow_loop"
-				}
-			}
-		]
-		Class = "Stingray.Flow.CustomScriptNode"
-		CustomCategory = "Audio/Wwise"
-		EnumArguments = [
-		]
-		FlowNodesResource = "core/wwise/wwise"
-		FlowNodesResourceKey = "flow_nodes_resource"
-		Id = "890aec3d-5354-45d3-8b2c-2f82754e3db9"
-		InEvents = [
-			"In"
-		]
-		IsQuery = false
-		Name = "Wwise Trigger Event"
-		NodeLocation = {
-			X = -2300
-			Y = -1120
-		}
-		OutEvents = [
-			"Out"
-		]
-		Resources = [
-		]
-		ReturnValues = [
-			{
-				Name = "PlayingId"
-				Type = "float"
-				Variable = {
-					Class = "Stingray.Flow.OutVariableFloat"
-				}
-			}
-			{
-				Name = "SourceId"
-				Type = "float"
-				Variable = {
-					Class = "Stingray.Flow.OutVariableFloat"
-				}
-			}
-		]
-		Width = 160
 	}
 	{
 		Class = "Stingray.Flow.SetUnitVisibility"

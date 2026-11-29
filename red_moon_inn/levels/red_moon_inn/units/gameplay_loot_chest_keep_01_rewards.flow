@@ -1,14 +1,8 @@
-
 nodes = [
 	{
 		id = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
 		out_events = {
 			out = [
-				{
-					event = 0
-					id = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33:0"
-					node = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33"
-				}
 				{
 					event = 0
 					id = "ec8ed1fd-a460-4349-beee-f44aa1d5a771:0"
@@ -22,79 +16,6 @@ nodes = [
 		}
 	}
 	{
-		flow_nodes_resource = "core/wwise/wwise"
-		id = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33"
-		in_variables = {
-			existing_source_id = {
-				type = "float"
-			}
-			name = {
-				type = "string"
-			}
-			position = {
-				type = "vector3"
-			}
-			unit = {
-				node = "11111111-2222-3333-4444-555555555555"
-				type = "unit"
-				variable = "unit"
-			}
-			unit_node = {
-				type = "string"
-			}
-			use_occlusion = {
-				type = "bool"
-			}
-		}
-		name = "Wwise Trigger Event"
-		out_variables = {
-			source_id = {
-				type = "float"
-			}
-		}
-		query = false
-		return_values = [
-			{
-				name = "playing_id"
-				type = "float"
-			}
-			{
-				name = "source_id"
-				type = "float"
-			}
-		]
-		type = "custom_script_node"
-		variable_values = {
-			name = "Play_prop_lootbox_glow_loop"
-		}
-		variables = [
-			{
-				name = "use_occlusion"
-				type = "bool"
-			}
-			{
-				name = "unit"
-				type = "unit"
-			}
-			{
-				name = "unit_node"
-				type = "string"
-			}
-			{
-				name = "position"
-				type = "vector3"
-			}
-			{
-				name = "existing_source_id"
-				type = "float"
-			}
-			{
-				name = "name"
-				type = "string"
-			}
-		]
-	}
-	{
 		id = "866b5b65-d33f-4fed-9eeb-6b4c634979f9"
 		out_events = {
 			out = [
@@ -103,87 +24,12 @@ nodes = [
 					id = "c6da9642-9e8c-48ea-9212-f651df2a23f0:0"
 					node = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
 				}
-				{
-					event = 0
-					id = "890aec3d-5354-45d3-8b2c-2f82754e3db9:0"
-					node = "890aec3d-5354-45d3-8b2c-2f82754e3db9"
-				}
 			]
 		}
 		type = "external_event"
 		variable_values = {
 			event_name = "hide"
 		}
-	}
-	{
-		flow_nodes_resource = "core/wwise/wwise"
-		id = "890aec3d-5354-45d3-8b2c-2f82754e3db9"
-		in_variables = {
-			existing_source_id = {
-				node = "3ba0f76e-dd5d-4678-8977-849e9e2e2a33"
-				type = "float"
-				variable = "source_id"
-			}
-			name = {
-				type = "string"
-			}
-			position = {
-				type = "vector3"
-			}
-			unit = {
-				node = "11111111-2222-3333-4444-555555555555"
-				type = "unit"
-				variable = "unit"
-			}
-			unit_node = {
-				type = "string"
-			}
-			use_occlusion = {
-				type = "bool"
-			}
-		}
-		name = "Wwise Trigger Event"
-		query = false
-		return_values = [
-			{
-				name = "playing_id"
-				type = "float"
-			}
-			{
-				name = "source_id"
-				type = "float"
-			}
-		]
-		type = "custom_script_node"
-		variable_values = {
-			name = "Stop_prop_lootbox_glow_loop"
-		}
-		variables = [
-			{
-				name = "use_occlusion"
-				type = "bool"
-			}
-			{
-				name = "unit"
-				type = "unit"
-			}
-			{
-				name = "unit_node"
-				type = "string"
-			}
-			{
-				name = "position"
-				type = "vector3"
-			}
-			{
-				name = "existing_source_id"
-				type = "float"
-			}
-			{
-				name = "name"
-				type = "string"
-			}
-		]
 	}
 	{
 		id = "c6da9642-9e8c-48ea-9212-f651df2a23f0"

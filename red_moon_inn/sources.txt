@@ -2837,6 +2837,12 @@ units/weapons/player/wpn_we_quiver_t1/wpn_we_arrow_t1_feathers_3p.material
 units/weapons/player/wpn_we_quiver_t1/wpn_we_quiver_t1.bsi
 units/weapons/player/wpn_we_quiver_t1/wpn_we_quiver_t1.material
 units/weapons/player/wpn_we_quiver_t1/wpn_we_quiver_t1.unit
+units/whitebox/whitebox_cube_1x1_invis_mover_blocker.bsi
+units/whitebox/whitebox_cube_1x1_invis_mover_blocker.flow
+units/whitebox/whitebox_cube_1x1_invis_mover_blocker.flow_editor
+units/whitebox/whitebox_cube_1x1_invis_mover_blocker.physics
+units/whitebox/whitebox_cube_1x1_invis_mover_blocker.unit
+units/whitebox/whitebox_cube_1x1_mover_blocker.material
 wwise/1006901361.wwise_stream
 wwise/1007453793.wwise_stream
 wwise/1008192324.wwise_stream

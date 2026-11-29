@@ -80,6 +80,50 @@ local function find_anchors(level)
 			anchors[Unit.get_data(unit, "room_id")] = anchor
 		end
 	end
+
+	-- Each doorway has a blocker that stops players, which starts on
+	for _, unit in ipairs(units) do
+		local anchor = Unit.has_data(unit, "door_blocker_room_id") and anchors[Unit.get_data(unit, "door_blocker_room_id")]
+
+		if anchor then
+			anchor.blocker = unit
+			anchor.blocked = true
+		end
+	end
+end
+
+-- The doorway is blocked while the room is gone, so no one walks in while the door closes
+local BLOCKER_ACTOR = "mover_blocker"
+
+local function set_blocked(anchor, blocked)
+	if anchor.blocker and anchor.blocked ~= blocked then
+		anchor.blocked = blocked
+
+		if blocked then
+			Unit.create_actor(anchor.blocker, BLOCKER_ACTOR)
+		else
+			Unit.destroy_actor(anchor.blocker, BLOCKER_ACTOR)
+		end
+	end
+end
+
+-- How close to the blocker a player can stand before it would catch them when it comes back, in meters
+local BLOCKER_MARGIN = 0.4
+
+local function in_doorway(anchor, position)
+	local blocker = anchor.blocker
+
+	if not blocker then
+		return false
+	end
+
+	local offset = position - Unit.world_position(blocker, 0)
+	local rotation = Unit.world_rotation(blocker, 0)
+	local half_size = Unit.local_scale(blocker, 0) * 0.5
+
+	return math.abs(Vector3.dot(offset, Quaternion.right(rotation))) < half_size.x + BLOCKER_MARGIN
+		and math.abs(Vector3.dot(offset, Quaternion.forward(rotation))) < half_size.y + BLOCKER_MARGIN
+		and math.abs(Vector3.dot(offset, Quaternion.up(rotation))) < half_size.z + BLOCKER_MARGIN
 end
 
 -- A cubic Hermite curve from a to b with tangents ta and tb, at t from 0 to 1
@@ -178,7 +222,8 @@ end
 local MOVE_OUT_DISTANCE = 0.5
 
 -- A player in a room that goes would fall through it. As in Vermintide 1, the players in the room's volume are moved out first:
--- here to just in front of the room's anchor, away from its door. Each machine moves the players it controls, and the server its bots.
+-- here to just in front of the room's anchor, away from its door. So are players in the doorway, who the blocker would catch.
+-- Each machine moves the players it controls, and the server its bots.
 local function move_out(room, anchor)
 	local is_server = Managers.player.is_server
 	-- (a room faces away from its anchor)
@@ -187,9 +232,12 @@ local function move_out(room, anchor)
 	for _, player in pairs(Managers.player:players()) do
 		local unit = player.player_unit
 
-		if (player.local_player or player.bot_player and is_server) and Unit.alive(unit)
-				and Level.is_point_inside_volume(room.level, "room_volume", Unit.world_position(unit, 0)) then
-			ScriptUnit.extension(unit, "locomotion_system"):teleport_to(position)
+		if (player.local_player or player.bot_player and is_server) and Unit.alive(unit) then
+			local unit_position = Unit.world_position(unit, 0)
+
+			if Level.is_point_inside_volume(room.level, "room_volume", unit_position) or in_doorway(anchor, unit_position) then
+				ScriptUnit.extension(unit, "locomotion_system"):teleport_to(position)
+			end
 		end
 	end
 end
@@ -200,6 +248,7 @@ local function update_rooms(world)
 	for room_id, room in pairs(rooms) do
 		if wanted[room_id] ~= room.level_name then
 			move_out(room, anchors[room_id])
+			set_blocked(anchors[room_id], true)
 			World.destroy_level(world, room.level)
 			-- (the inn's flow can follow the rooms, as with the game's RoomHandler)
 			LevelHelper:flow_event(world, "room_" .. tostring(room_id) .. "_destroyed")
@@ -212,6 +261,8 @@ local function update_rooms(world)
 		if not rooms[room_id] then
 			local anchor = anchors[room_id]
 			local level = World.spawn_level(world, level_name, anchor.position:unbox(), anchor.rotation:unbox())
+
+			set_blocked(anchor, false)
 
 			Level.spawn_background(level)
 			Level.trigger_level_loaded(level)
