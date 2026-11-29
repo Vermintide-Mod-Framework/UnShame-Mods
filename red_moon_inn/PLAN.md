@@ -86,16 +86,6 @@ own copy of a door unit, with the interaction and an outline:
 - [x] Versus: `generic_wood_door_01_versus`, with the keep lever's `carousel_door_transition`.
 - [x] A ladder goes up to the door that can't be reached (`generic_ladder_6m`).
 
-## 5. Cosmetics
-
-1. - [ ] Completion banners: Vermintide 2's banners (`difficulty_banner_vt2_tier_*`, `difficulty_banner_vt1_remaster_tier_*`)
-     where Vermintide 1's were. The inn has five `difficulty_banner_05`, which don't change with completion. The keep shows
-     the leader's highest completed difficulty with its flow, which gives it to every player through `networked_boolean`
-     units (`networked_boolean_difficulty_*`), as with the lodestone.
-2. - [ ] Trophy displays on the walls, where the pieces Vermintide 2 doesn't have were (see `missing.txt`). Placed so far: two
-     duellist seals, the Grey Seer trophy and a dagger. The keep shows its trophies by achievement the same way
-     (`networked_boolean_trophy_*`).
-
 ## Also needed
 
 - [x] Spawn points: the inn has 4 for the default case and 4 each for coming back from the Chaos Wastes and Versus
@@ -120,6 +110,5 @@ own copy of a door unit, with the interaction and an outline:
 1. The inn in place of the keep, with everyone needing the mod.
 2. The keep's interactables.
 3. The level's name, image and loading screen.
-4. Cosmetics.
-5. Chaos Wastes and Versus.
-6. Hero rooms.
+4. Chaos Wastes and Versus.
+5. Hero rooms.
