@@ -8534,16 +8534,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 5.269006
-				Y = 9.956619
-				Z = 1.828835
+				X = 1.961303
+				Y = 13.878782
+				Z = 7.67551
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.430183
-				X = 0.049275
-				Y = -0.102563
-				Z = 0.895542
+				W = 0.151839
+				X = -0.033318
+				Y = -0.211755
+				Z = 0.964881
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.2531
@@ -11058,7 +11058,7 @@ editor_metadata = {
 			Scl = {
 				X = 1
 				Y = 1.20363
-				Z = 1
+				Z = 1.20921
 			}
 			ScriptData = {
 			}
@@ -37777,7 +37777,7 @@ editor_metadata = {
 			}
 			Scl = {
 				X = 1
-				Y = 1
+				Y = 0.833775
 				Z = 1
 			}
 			ScriptData = {
@@ -37818,7 +37818,7 @@ editor_metadata = {
 			Scl = {
 				X = 1
 				Y = 1
-				Z = 1
+				Z = 1.236877
 			}
 			ScriptData = {
 			}
@@ -47615,7 +47615,7 @@ editor_metadata = {
 			}
 			Scl = {
 				X = 1
-				Y = 1
+				Y = 0.843686
 				Z = 1
 			}
 			ScriptData = {
@@ -62305,8 +62305,8 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -6.833861
-				Y = 7.366529
+				X = -6.809829
+				Y = 7.333134
 				Z = 3.581402
 			}
 			Rot = {
@@ -62387,8 +62387,8 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 2.500728
-				Y = 7.954923
+				X = 2.481226
+				Y = 7.924308
 				Z = 3.93214
 			}
 			Rot = {
@@ -62742,6 +62742,44 @@ editor_metadata = {
 			ScriptData = {
 			}
 			Type = "units/props/helmgart_props/helmgart_prop_table_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "25ad8991-c8b2-421c-b735-5c47465734a8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_004"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.629335
+				Y = -3.984982
+				Z = 3.544
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1.202946
+				Y = 1
+				Z = 2.729171
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 	]
 	Volumes = [
@@ -71203,7 +71241,7 @@ units = [
 		scl = [
 			1
 			1.20363
-			1
+			1.20921
 		]
 		type = "units/architecture/generic/generic_wood_beam_2m_03"
 	}
@@ -91242,7 +91280,7 @@ units = [
 		]
 		scl = [
 			1
-			1
+			0.833775
 			1
 		]
 		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x3m_02"
@@ -91273,7 +91311,7 @@ units = [
 		scl = [
 			1
 			1
-			1
+			1.236877
 		]
 		type = "units/architecture/generic/generic_wood_beam_2m_03"
 	}
@@ -98658,7 +98696,7 @@ units = [
 		]
 		scl = [
 			1
-			1
+			0.843686
 			1
 		]
 		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x3m_02"
@@ -110129,8 +110167,8 @@ units = [
 		}
 		name = "room_anchor_1"
 		pos = [
-			-6.833861
-			7.366529
+			-6.809829
+			7.333134
 			3.581402
 		]
 		rot = [
@@ -110191,8 +110229,8 @@ units = [
 		}
 		name = "room_anchor_3"
 		pos = [
-			2.500728
-			7.954923
+			2.481226
+			7.924308
 			3.93214
 		]
 		rot = [
@@ -110475,6 +110513,36 @@ units = [
 			1
 		]
 		type = "units/props/helmgart_props/helmgart_prop_table_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "25ad8991-c8b2-421c-b735-5c47465734a8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_004"
+		pos = [
+			3.629335
+			-3.984982
+			3.544
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1.202946
+			1
+			2.729171
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
