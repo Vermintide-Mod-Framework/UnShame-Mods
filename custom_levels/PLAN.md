@@ -118,9 +118,30 @@ The lobby browser hides lobbies on levels the player doesn't have. A player can 
 to one: through an invite, or when the host picks the level after the player joined. The host's vote would then send an
 index the client can't load.
 
-- The players tell each other which custom levels they have, through `mod:network_register`.
-- The host can't start a vote for a level that one of the players doesn't have.
-- A client who ends up in a level they don't have leaves the game.
+Since the lobby hash no longer counts custom levels, players without this mod at all can join a host who has it, so
+they are covered too: a player who never says which custom levels they have has none.
+
+**Which levels each player has.** VMF pings each player when they are added to the game and fires `on_user_joined`
+on both sides once the other side, with this mod, answers. There each player sends the other the keys of their
+custom levels, with `mod:network_send`. `on_user_left` forgets them.
+
+**Votes.** Every mission vote goes through the host's `VoteManager.can_start_vote`, with the mission in the vote's
+data (`mission_id`, or `level_key` for the vote for the next level). For a custom mission that one of the human
+players doesn't have, the host refuses the vote the way the game's vote templates do
+(`_trigger_can_vote_fail_reply`): the player who started it gets a popup naming the players without the mission.
+
+**Joining.** The lobby browser and matchmaking already hide lobbies on missions the player doesn't have
+(`LobbyAux.verify_lobby_data`). Invites and joins through the friends list don't. Every join goes through
+`MatchmakingStateRequestJoinGame`, which checks the lobby's network hash once the player is in the Steam lobby. Right
+after that check, this mod checks the lobby's `mission_id` and `selected_mission_id` the same way the lobby browser
+does, and fails the join if the player doesn't have them, with a popup for invites and friend joins and a chat
+message.
+
+**A client in a level it doesn't have.** If the host still loads one, for example with a chat command, the client
+would load it and crash: `LevelTransitionHandler.load_current_level` asserts that the level is in `LevelSettings`.
+`StateIngame` starts the load before it looks at a `leave_game` transition, so on a client
+`LevelTransitionHandler.needs_level_load` says no for a level it doesn't have, and `GameModeManager.wanted_transition`
+returns `leave_game`. The chat says why, with the Workshop id from the level's key, so the player can find the mod.
 
 ## 3. The map
 
@@ -249,12 +270,13 @@ Done:
 - The mission panel's completed difficulty and "Completed With", the end screen, and recording what the player beat,
   with the statistics for careers and the mission streak.
 - Keeping and saving what the player beat.
+- Players missing a level: sharing which missions each player has, refusing votes, failing joins, and leaving a
+  level the player doesn't have.
 
 Next, in this order:
 
-1. Players missing a level.
-2. The Workshop page.
-3. Move Red Moon Inn onto this mod.
+1. The Workshop page.
+2. Move Red Moon Inn onto this mod.
 
 To check in the game:
 
@@ -267,3 +289,11 @@ To check in the game:
 - The win is still there after restarting the game, from the `custom_missions` file. Whether the file is in AppData
   or Steam Cloud tells whether `Cloud.enabled()` is true.
 - The tile uses the game's `level_image_any` until it has a picture of its own.
+- With two players, one of them without Test Level:
+  - the one without it sees the host's lobby in the keep, and not while the host is on a test mission;
+  - a vote for a test mission is refused with a popup naming that player;
+  - joining a host on a test mission through the friends list fails with a popup;
+  - with a host who starts a test mission with `/test_level`, that player leaves with a chat message naming the
+    Workshop item.
+- With two players who both have Test Level, and one of them has another level mod the other doesn't: the indices
+  match and a test mission can be played together.
