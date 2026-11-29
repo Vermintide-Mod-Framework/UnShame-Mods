@@ -48,7 +48,7 @@ for _, test_group in ipairs(TEST_GROUPS) do
 		end
 
 		if mission_number % 3 ~= 0 then
-			settings.description_text = "level_test_mission_description"
+			settings.description_text = string.format("level_test_mission_%02d_description", mission_number)
 		end
 
 		if test_group.reverse_order then
