@@ -215,31 +215,11 @@ mod:hook(ModManager, "_reload_mods", function (func, self, ...)
 	return func(self, ...)
 end)
 
--- For testing the noticeboard without a live event: sends the level the flow event the backend sends during one
-mod:command("rmi_noticeboard", mod:localize("noticeboard_command"), function (state)
-	local handler = Managers.level_transition_handler
-	if not handler or handler:get_current_level_key() ~= INN_KEY then
-		mod:echo(mod:localize("noticeboard_not_in_inn"))
-		return
-	end
-
-	local event = state == "off" and "event_interaction_disabled" or "event_interaction_enabled"
-	LevelHelper:flow_event(Managers.world:world("level_world"), event)
-	mod:echo(event)
-end)
-
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 
--- Temporary, for testing: spawns every room, each with a different hero's, which opens their doors
-mod:command("rmi_rooms", "Spawn and open all rooms, or go back to the players' rooms", function ()
-	local handler = Managers.level_transition_handler
-	if not handler or handler:get_current_level_key() ~= INN_KEY then
-		mod:echo("The rooms are in the Red Moon Inn.")
-		return
-	end
-
-	mod:echo(rooms.toggle_all() and "All rooms on" or "Players' rooms only")
-end)
+-- For the extras mod's commands
+mod.INN_KEY = INN_KEY
+mod.rooms = rooms
 
 -- The rooms update with the game's state, not in the mod's update. The mod's update runs first in the frame, before the
 -- game refreshes the players' positions, and moving a player then fails on last frame's positions.

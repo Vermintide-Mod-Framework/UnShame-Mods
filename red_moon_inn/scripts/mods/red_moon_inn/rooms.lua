@@ -191,7 +191,7 @@ local function room_level_name(profile_index)
 	end
 end
 
--- Temporary, for testing: when on, every anchor has a room, each with a different hero's
+-- For testing, with the extras mod's /rmi_rooms: when on, every anchor has a room, each with a different hero's
 local show_all = false
 
 local function all_rooms()
@@ -400,7 +400,7 @@ Rooms.forget = function ()
 	show_all = false
 end
 
--- Temporary, for testing: turns every anchor's room on or off
+-- For testing, with the extras mod's /rmi_rooms: turns every anchor's room on or off
 Rooms.toggle_all = function ()
 	show_all = not show_all
 
