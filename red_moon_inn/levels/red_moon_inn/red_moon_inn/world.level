@@ -7643,6 +7643,42 @@ editor_metadata = {
 		]
 	}
 	Groups = [
+		{
+			Children = [
+				"958d1c84-afe2-49a0-a7a0-5a570dc96a07"
+				"62e68462-2f55-408c-a74e-2e49704c615a"
+				"e22f5830-fe03-496c-859d-8f77c3e07613"
+				"21f8f6c8-102b-4a02-90ab-7af09feac50e"
+				"16ee34de-6248-4805-a121-eee6b4b662ba"
+				"884e2769-f3c7-49cc-aed7-6c9f57fea02e"
+				"91ef8f4d-0cd4-4d23-9ba8-65f6cdc1b0fc"
+			]
+			Id = "87a8b58c-a764-4071-a572-d6bec168c1ef"
+			Layer = "Default"
+			Name = "group"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 8.32253
+				Y = 9.378653
+				Z = 1.80755
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1.12446
+				Y = 1.12446
+				Z = 1
+			}
+		}
 	]
 	GwNavGenSettings = {
 		altitudeTolerance = 0.5
@@ -8525,7 +8561,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 7.019375
+			InterestPointDistance = 13.176987
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -8534,16 +8570,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 1.961303
-				Y = 13.878782
-				Z = 7.67551
+				X = 4.537747
+				Y = 10.822431
+				Z = 1.443232
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.151839
-				X = -0.033318
-				Y = -0.211755
-				Z = 0.964881
+				W = -0.642679
+				X = 0.001959
+				Y = -0.00233
+				Z = 0.76613
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.2531
@@ -39807,46 +39843,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "80e5c115-30ee-52ee-adc4-4134ed745630"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "inn_stone_pillar_02_3"
-			OverridePoses = {
-			}
-			Path = "units/architecture/inn/modular_assets/inn_stone_pillar_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 8.75081
-				Y = 10.6128
-				Z = 8.03606
-			}
-			Rot = {
-				W = 0
-				X = 0
-				Y = 0.998849
-				Z = 0.047958
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/inn/modular_assets/inn_stone_pillar_02"
-		}
-		{
-			Cameras = {
-			}
 			Id = "9734b2ec-633c-5f2e-a565-8d69f9bc788a"
 			Layer = "Default"
 			Lights = {
@@ -58145,7 +58141,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 9.941752
-				Y = 9.603432
+				Y = 9.352496
 				Z = 0.061892
 			}
 			Rot = {
@@ -59575,7 +59571,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.549982
-				Y = 9.510005
+				Y = 9.259069
 				Z = 3.255999
 			}
 			Rot = {
@@ -59615,7 +59611,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.769985
-				Y = 9.550006
+				Y = 9.299071
 				Z = -3.133997
 			}
 			Rot = {
@@ -62101,7 +62097,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.67
-				Y = 9.469998
+				Y = 9.219064
 				Z = 3.065999
 			}
 			Rot = {
@@ -62141,7 +62137,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.67
-				Y = 9.469998
+				Y = 9.219064
 				Z = 3.045999
 			}
 			Rot = {
@@ -62181,7 +62177,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.67
-				Y = 9.389997
+				Y = 9.139062
 				Z = 3.085999
 			}
 			Rot = {
@@ -62582,7 +62578,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.67
-				Y = 9.419997
+				Y = 9.169063
 				Z = 3.025999
 			}
 			Rot = {
@@ -62597,6 +62593,8 @@ editor_metadata = {
 				Z = 0.579015
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/fog/black_fog_plane_01"
 		}
@@ -62665,6 +62663,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/merchant/prop_candles_02"
 		}
 		{
@@ -62702,6 +62702,8 @@ editor_metadata = {
 				Z = 0.758777
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/library/prop_library_book_09"
 		}
@@ -62741,6 +62743,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/helmgart_props/helmgart_prop_table_02"
 		}
 		{
@@ -62778,6 +62782,8 @@ editor_metadata = {
 				Z = 2.729171
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -92814,36 +92820,6 @@ units = [
 		}
 		data = {
 		}
-		id = "80e5c115-30ee-52ee-adc4-4134ed745630"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "inn_stone_pillar_02_3"
-		pos = [
-			8.75081
-			10.6128
-			8.03606
-		]
-		rot = [
-			0
-			0.998849
-			0.047958
-			0
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/inn/modular_assets/inn_stone_pillar_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "9734b2ec-633c-5f2e-a565-8d69f9bc788a"
 		lights = {
 		}
@@ -107022,7 +106998,7 @@ units = [
 		name = "keep_vom_magic_forge"
 		pos = [
 			9.941752
-			9.603432
+			9.352496
 			0.061892
 		]
 		rot = [
@@ -108100,7 +108076,7 @@ units = [
 		name = "spawner_floor_town_chimney_01"
 		pos = [
 			7.549982
-			9.510005
+			9.259069
 			3.255999
 		]
 		rot = [
@@ -108130,7 +108106,7 @@ units = [
 		name = "spawner_floor_town_chimney_01_001"
 		pos = [
 			7.769985
-			9.550006
+			9.299071
 			-3.133997
 		]
 		rot = [
@@ -110012,7 +109988,7 @@ units = [
 		name = "black_fog_plane_01_001"
 		pos = [
 			7.67
-			9.469998
+			9.219064
 			3.065999
 		]
 		rot = [
@@ -110042,7 +110018,7 @@ units = [
 		name = "black_fog_plane_01_002"
 		pos = [
 			7.67
-			9.469998
+			9.219064
 			3.045999
 		]
 		rot = [
@@ -110072,7 +110048,7 @@ units = [
 		name = "black_fog_plane_01_003"
 		pos = [
 			7.67
-			9.389997
+			9.139062
 			3.085999
 		]
 		rot = [
@@ -110381,7 +110357,7 @@ units = [
 		name = "black_fog_plane_01"
 		pos = [
 			7.67
-			9.419997
+			9.169063
 			3.025999
 		]
 		rot = [

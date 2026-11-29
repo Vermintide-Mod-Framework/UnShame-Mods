@@ -355,8 +355,8 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -0.474779
-				Y = 5.226377
+				X = 0.525221
+				Y = 4.226377
 				Z = 0.047
 			}
 			Rot = {
@@ -386,9 +386,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -0.306478
-				Y = 7.01944
-				Z = 1.113722
+				X = -0.041313
+				Y = 6.754276
+				Z = 1.113723
 			}
 			Rot = {
 				W = 0.270598
@@ -422,8 +422,8 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -1.787621
-				Y = 4.25
-				Z = 0.25
+				Y = 3.25
+				Z = 1.25
 			}
 			Rot = {
 				W = 0
@@ -452,7 +452,7 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 0.195135
+				X = 0.695136
 				Y = 2.404152
 				Z = 2.984437
 			}
@@ -483,9 +483,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 2.665655
-				Y = 7.035751
-				Z = 1.119273
+				X = 2.400491
+				Y = 6.770586
+				Z = 1.119275
 			}
 			Rot = {
 				W = -0.653281
@@ -514,7 +514,7 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 0.195134
+				X = 0.695134
 				Y = 4.392718
 				Z = 2.984437
 			}
@@ -772,7 +772,6 @@ editor_metadata = {
 				"cda6336a-eb89-50d6-a11e-9eaba7a9ebaf"
 				"af860be6-bbd1-5a5b-b7f4-5a1edb6f4592"
 				"154074c1-2c88-5322-906d-c8383c52d730"
-				"4268e865-5314-5b56-8ecc-caa15c6e70e2"
 			]
 			flow_room_sienna_02 = [
 				"47f61e23-3cf5-4343-b024-685e13e5559a"
@@ -859,35 +858,6 @@ editor_metadata = {
 			Spawn = true
 		}
 		{
-			Effect = "fx/environment_fire_1dm"
-			Id = "4268e865-5314-5b56-8ecc-caa15c6e70e2"
-			Layer = "fx"
-			Name = "particle_effect_3"
-			Path = "particleeffect"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -0.998254001140594
-				Y = 0.493977010250092
-				Z = 0.0555749982595444
-			}
-			Rot = {
-				W = -0.999047994613647
-				X = 0.0436189956963062
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			Spawn = true
-		}
-		{
 			Effect = "fx/environment_soot_smoke_dense_02"
 			Id = "6e4c4d4a-a110-5f7f-849f-3142200c5fc7"
 			Layer = "fx"
@@ -963,8 +933,12 @@ editor_metadata = {
 		HiddenLayers = [
 		]
 		HiddenObjects = [
+			"ddbaf96a-1576-5ec6-85b7-2cbb6ed104ef"
 		]
 		LastHiddenObjects = [
+			[
+				"ddbaf96a-1576-5ec6-85b7-2cbb6ed104ef"
+			]
 		]
 		ShadingEnvironment = "environment/honduras_keep_02"
 		SkydomeUnit = "units/skydome/skydome_hdr"
@@ -978,7 +952,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 10.61078
+			InterestPointDistance = 11.661297
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -987,19 +961,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0.626074
-				Y = 3.311086
-				Z = 1.836891
+				X = -0.044768
+				Y = -0.67406
+				Z = 2.047199
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.989335
-				X = 0.11506
-				Y = 0.010313
-				Z = -0.088716
+				W = -0.985422
+				X = 0.168936
+				Y = 0.003394
+				Z = -0.019822
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.087791
+			TranslationSpeed = 0.0877
 		}
 	}
 	Triggers = [
@@ -7015,6 +6989,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7052,6 +7028,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -7091,6 +7069,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7128,6 +7108,8 @@ editor_metadata = {
 				Z = 0.75
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -7167,6 +7149,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7204,6 +7188,8 @@ editor_metadata = {
 				Z = 0.162708
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
 		}
@@ -7243,6 +7229,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
 		}
 		{
@@ -7280,6 +7268,8 @@ editor_metadata = {
 				Z = 0.75
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -7319,6 +7309,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7356,6 +7348,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -7395,6 +7389,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7432,6 +7428,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -7471,6 +7469,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -7508,6 +7508,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -7547,6 +7549,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -7584,6 +7588,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -7623,6 +7629,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -7660,6 +7668,8 @@ editor_metadata = {
 				Z = 0.382946
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
 		}
@@ -7699,6 +7709,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7736,6 +7748,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -7775,6 +7789,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7812,6 +7828,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -7851,6 +7869,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7888,6 +7908,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -7927,6 +7949,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -7964,6 +7988,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -8003,6 +8029,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -8040,6 +8068,8 @@ editor_metadata = {
 				Z = 0.162708
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
 		}
@@ -8079,6 +8109,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
 		}
 		{
@@ -8116,6 +8148,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -8155,6 +8189,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -8192,6 +8228,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -8231,6 +8269,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -8268,6 +8308,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -8307,6 +8349,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -8344,6 +8388,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -8383,6 +8429,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -8420,6 +8468,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -8459,6 +8509,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -8496,6 +8548,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -8535,6 +8589,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -8572,6 +8628,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -8611,6 +8669,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -8648,6 +8708,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -8687,6 +8749,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -8724,6 +8788,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -8763,6 +8829,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -8800,6 +8868,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -8839,6 +8909,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -8876,6 +8948,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -8915,6 +8989,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -8952,6 +9028,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -8991,6 +9069,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9028,6 +9108,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -9067,6 +9149,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9104,6 +9188,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -9143,6 +9229,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9180,6 +9268,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -9219,6 +9309,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9256,6 +9348,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -9295,6 +9389,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9332,6 +9428,8 @@ editor_metadata = {
 				Z = 0.162708
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
 		}
@@ -9371,6 +9469,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
 		}
 		{
@@ -9408,6 +9508,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -9447,6 +9549,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9484,6 +9588,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -9523,6 +9629,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -9560,6 +9668,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -9599,6 +9709,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -9636,6 +9748,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -9675,6 +9789,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -9712,6 +9828,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -9751,6 +9869,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -9788,6 +9908,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -9827,6 +9949,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -9864,6 +9988,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -9903,6 +10029,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -9940,6 +10068,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -9979,6 +10109,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -10016,6 +10148,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -10055,6 +10189,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -10092,6 +10228,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -10131,6 +10269,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -10168,6 +10308,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
@@ -10207,6 +10349,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
 		}
 		{
@@ -10244,6 +10388,8 @@ editor_metadata = {
 				Z = 0.75
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10283,6 +10429,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -10320,6 +10468,8 @@ editor_metadata = {
 				Z = 0.75
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10359,6 +10509,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -10396,6 +10548,8 @@ editor_metadata = {
 				Z = 0.5
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
@@ -10435,6 +10589,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -10472,6 +10628,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10511,6 +10669,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -10548,6 +10708,8 @@ editor_metadata = {
 				Z = 1.25
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10587,6 +10749,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -10624,6 +10788,8 @@ editor_metadata = {
 				Z = 1.25
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10663,6 +10829,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -10700,6 +10868,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10739,6 +10909,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -10776,6 +10948,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10815,6 +10989,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
 		}
 		{
@@ -10852,6 +11028,8 @@ editor_metadata = {
 				Z = 1.25
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -10891,6 +11069,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -10928,6 +11108,8 @@ editor_metadata = {
 				Z = 0.382946
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
 		}
@@ -10967,6 +11149,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -11004,6 +11188,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
@@ -11043,6 +11229,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
 		}
 		{
@@ -11081,6 +11269,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
@@ -11118,6 +11308,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/prop_metal_bed_01"
 		}
@@ -11158,6 +11350,8 @@ editor_metadata = {
 			ScriptData = {
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/beds/prop_pillow_01"
 		}
 		{
@@ -11197,7 +11391,47 @@ editor_metadata = {
 			ScriptData = {
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/decals/decal_burn_mark_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "367daeb5-4eee-4c59-8ee1-c733f465e52f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_prop_crate_02_10"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.239013
+				Y = 0.160353
+				Z = 0.155198
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
 		}
 	]
 	Volumes = [
@@ -11576,7 +11810,6 @@ object_sets = {
 		"3f62ab20-ebdd-5cef-ad6b-77a0e2aee243"
 		"414351fd-aed0-5b62-8e5e-23062b03f95c"
 		"41b08099-1362-5ffe-937a-78fdb360bc86"
-		"4268e865-5314-5b56-8ecc-caa15c6e70e2"
 		"42dfb54d-fc5e-559a-b0ca-e2ae41e6d9db"
 		"463f63d0-ad8c-5225-abb0-0533e9f87a30"
 		"48496746-d60f-5fd6-9c10-d6ca8fdf3a32"
@@ -11703,27 +11936,6 @@ particle_effects = [
 			0
 			0.885235965251923
 			-0.465142995119095
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		spawn = true
-	}
-	{
-		effect = "fx/environment_fire_1dm"
-		id = "4268e865-5314-5b56-8ecc-caa15c6e70e2"
-		pos = [
-			-0.998254001140594
-			0.493977010250092
-			0.0555749982595444
-		]
-		rot = [
-			0.0436189956963062
-			0
-			0
-			-0.999047994613647
 		]
 		scl = [
 			1
@@ -19631,6 +19843,36 @@ units = [
 			1.49896
 		]
 		type = "units/decals/decal_burn_mark_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "367daeb5-4eee-4c59-8ee1-c733f465e52f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_prop_crate_02_10"
+		pos = [
+			-2.239013
+			0.160353
+			0.155198
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
 	}
 	{
 		cameras = {
