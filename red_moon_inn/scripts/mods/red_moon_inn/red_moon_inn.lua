@@ -257,7 +257,7 @@ mod.on_game_state_changed = function (status, state_name)
 		rooms.forget()
 	end
 
-	-- Show the message once the player is back in their own hub, because the chat is cleared while loading
+	-- Show the message once the player is back in their own hub, where they can see it
 	if state_name == "StateIngame" and status == "enter" and left_inn then
 		left_inn = false
 		mod:echo(mod:localize("left_inn"))
