@@ -101,7 +101,7 @@ own copy of a door unit, with the interaction and an outline:
   own from its flow.
 - [x] Shadows: the game gives shadows to only one or two lights at a time, so only the chandelier and the fireplace's lights
   cast them.
-- [x] Sound: ambience, music and reverb. The inn's sound environment has an interior reverb and the keep's room tone, its
+- [x] Sound: ambience, music and reverb. The inn's sound environment has Vermintide 1's small room reverb and the keep's room tone, its
   emitters play the keep's sounds, and the level sets the keep's rainy weather for them. Vermintide 1's inn music isn't in
   Vermintide 2: the mod's own bank plays the six of its tracks that are on the soundtrack, in random order as Vermintide 1
   does, and a louder copy of the keep's rooftop rain.
