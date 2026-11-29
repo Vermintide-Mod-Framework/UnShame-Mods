@@ -58,10 +58,17 @@ LevelSettings[INN_KEY] = settings
 add_to_lookup(NetworkLookup.level_keys, INN_KEY)
 add_to_lookup(NetworkLookup.mission_ids, INN_KEY)
 
--- The game looks up the level's name by its key; the mod has it
+-- Texts the game looks up by key, which the mod has: the level's name, and the portal's objective (the inn has no waystone)
+local TEXTS = {
+	[settings.display_name] = "level_name",
+	objective_red_moon_inn_portal = "objective_portal",
+}
+
 mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	if text_id == settings.display_name then
-		return mod:localize("level_name")
+	local text = TEXTS[text_id]
+
+	if text then
+		return mod:localize(text)
 	end
 
 	return func(self, text_id, ...)

@@ -5,6 +5,9 @@ return {
 	level_name = {
 		en = "Red Moon Inn",
 	},
+	objective_portal = {
+		en = "Portal",
+	},
 	noticeboard_command = {
 		en = "Show the event noticeboard, as during a live event. Add \"off\" to hide it.",
 	},

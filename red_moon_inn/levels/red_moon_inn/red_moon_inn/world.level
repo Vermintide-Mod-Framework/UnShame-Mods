@@ -911,6 +911,24 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "58580d9f-0ee4-4d7b-a591-db749d89453f"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end_zone_opened"
+				FromNode = "5d54cfde-bfbf-4037-8e13-5bb182799850"
+				Id = "728a36b7-ec33-4e40-8017-a99a8e3a13f6"
+				Priority = 0
+				ToItem = "Start Mission"
+				ToNode = "2c5b247e-8d6f-46ed-985d-2765a6b22e63"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end_zone_closed"
+				FromNode = "5d54cfde-bfbf-4037-8e13-5bb182799850"
+				Id = "5da52855-bfb0-4862-9669-0298d39f9294"
+				Priority = 0
+				ToItem = "End Mission"
+				ToNode = "2c5b247e-8d6f-46ed-985d-2765a6b22e63"
+			}
 		]
 		Groups = [
 		]
@@ -3838,6 +3856,93 @@ editor_metadata = {
 				]
 				Width = 180
 			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "5d54cfde-bfbf-4037-8e13-5bb182799850"
+				InEvents = [
+					"activate"
+					"closing_end_zone"
+					"deactivate"
+					"opening_end_zone"
+				]
+				InVariableNames = [
+				]
+				InVariables = [
+				]
+				NodeLocation = {
+					X = 80
+					Y = 2300
+				}
+				OutEvents = [
+					"end_zone_closed"
+					"end_zone_opened"
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "c836166d-98db-426d-b50c-402f6f597726"
+				}
+				Type = "units/gameplay/end_zone/end_zone_01_inn"
+				Unit = {
+				}
+				Width = 240
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "2c5b247e-8d6f-46ed-985d-2765a6b22e63"
+				InEvents = [
+					"End Mission"
+					"lua_mission_complete"
+					"lua_mission_failed"
+					"lua_mission_started"
+					"lua_reset_mission"
+					"Start Mission"
+					"Update Mission"
+				]
+				InVariableNames = [
+					"Client May Start"
+					"Mission Name"
+					"Only Once"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableBoolean"
+					}
+					{
+						Class = "Stingray.Flow.InVariableString"
+						Value = "keep_enter_portal"
+					}
+					{
+						Class = "Stingray.Flow.InVariableBoolean"
+					}
+				]
+				NodeLocation = {
+					X = 480
+					Y = 2300
+				}
+				OutEvents = [
+					"Mission Complete"
+					"Mission Failed"
+					"Mission Started"
+				]
+				OutVariableNames = [
+					"Mission Is Started"
+				]
+				OutVariables = [
+					{
+						Class = "Stingray.Flow.OutVariableBoolean"
+					}
+				]
+				SetUnit = {
+					Id = "28191d9e-27e5-4def-ae62-1011b7bb9d55"
+				}
+				Type = "units/hub_elements/mission_unit"
+				Unit = {
+				}
+				Width = 280
+			}
 		]
 	}
 	Groups = [
@@ -3874,9 +3979,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.121455
-				Y = 6.583555
-				Z = 1.658738
+				X = 7.109994
+				Y = 6.549338
+				Z = 1.619004
 			}
 			Rot = {
 				W = -0.707107
@@ -4821,16 +4926,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -7.530338
-				Y = -9.886687
-				Z = 2.808808
+				X = -7.113069
+				Y = -7.731603
+				Z = 2.168939
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.73425
-				X = -0.06379
-				Y = -0.058484
-				Z = -0.67334
+				W = 0.176249
+				X = -0.012764
+				Y = -0.071151
+				Z = 0.981688
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.1968
@@ -53706,7 +53811,7 @@ editor_metadata = {
 			ScriptData = {
 				network_synced = false
 				objective_id = "waystone"
-				tutorial_text_id = "objective_keep_waystone"
+				tutorial_text_id = "objective_red_moon_inn_portal"
 			}
 			StoryOverridePoses = {
 			}
@@ -62430,6 +62535,81 @@ flow = {
 					type = "string"
 				}
 			]
+		}
+		{
+			id = "5d54cfde-bfbf-4037-8e13-5bb182799850"
+			in_event_index = [
+				"activate"
+				"closing_end_zone"
+				"deactivate"
+				"opening_end_zone"
+			]
+			out_event_index = [
+				"end_zone_closed"
+				"end_zone_opened"
+			]
+			out_events = {
+				end_zone_closed = [
+					{
+						event = 0
+						id = "2c5b247e-8d6f-46ed-985d-2765a6b22e63:0"
+						node = "2c5b247e-8d6f-46ed-985d-2765a6b22e63"
+					}
+				]
+				end_zone_opened = [
+					{
+						event = 5
+						id = "2c5b247e-8d6f-46ed-985d-2765a6b22e63:5"
+						node = "2c5b247e-8d6f-46ed-985d-2765a6b22e63"
+					}
+				]
+			}
+			type = "level_unit"
+			variable_values = {
+				set_unit = {
+					id = "c836166d-98db-426d-b50c-402f6f597726"
+				}
+				unit = null
+			}
+		}
+		{
+			id = "2c5b247e-8d6f-46ed-985d-2765a6b22e63"
+			in_event_index = [
+				"End Mission"
+				"lua_mission_complete"
+				"lua_mission_failed"
+				"lua_mission_started"
+				"lua_reset_mission"
+				"Start Mission"
+				"Update Mission"
+			]
+			in_variables = {
+				client_may_start = {
+					type = "bool"
+				}
+				mission_name = {
+					type = "string"
+				}
+				only_once = {
+					type = "bool"
+				}
+			}
+			out_event_index = [
+				"Mission Complete"
+				"Mission Failed"
+				"Mission Started"
+			]
+			type = "level_unit"
+			variable_values = {
+				client_may_start = null
+				mission_is_started = null
+				mission_name = "keep_enter_portal"
+				only_once = null
+				set_unit = {
+					id = "28191d9e-27e5-4def-ae62-1011b7bb9d55"
+				}
+				unit = null
+			}
 		}
 	]
 }
@@ -100083,7 +100263,7 @@ units = [
 		data = {
 			network_synced = false
 			objective_id = "waystone"
-			tutorial_text_id = "objective_keep_waystone"
+			tutorial_text_id = "objective_red_moon_inn_portal"
 		}
 		id = "cb66e41c-ffa5-485c-8219-742a6bd7ef62"
 		lights = {

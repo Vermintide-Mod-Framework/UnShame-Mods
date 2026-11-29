@@ -1525,11 +1525,11 @@ settings = {
 			ao_enabled = 1
 			ao_quality = 2
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 9
+			bloom_lens_dirt_amount = 0
 			bloom_threshold_offset_falloff = [
-				5
+				0.22
+				0.961
 				1
-				0.3
 			]
 			bloom_tint = [
 				1
@@ -1537,14 +1537,14 @@ settings = {
 				1
 			]
 			color_grading_enabled = 0
-			color_grading_map = "environment/textures/color_grading_coaching_inn"
-			dof_enabled = 1
-			dof_focal_distance = 0
+			color_grading_map = "environment/textures/color_grading_waystone_warp"
+			dof_enabled = 0
+			dof_focal_distance = 0.25
 			dof_focal_far_scale = 1
 			dof_focal_near_scale = 1
-			dof_focal_region = 10
-			dof_focal_region_end = 22
-			dof_focal_region_start = 0.01
+			dof_focal_region = 0.1
+			dof_focal_region_end = 0.2
+			dof_focal_region_start = 0.2
 			emissive_particle_intensity = 1
 			exposure = 0.2645
 			eye_adaptation_enabled = 1
@@ -1561,7 +1561,7 @@ settings = {
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/red_moon_inn/environment/textures/global_diffuse_map_0e19b28f"
-			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_lens_dirt_map = ""
 			global_roughness_multiplier = 1
 			global_specular_map = "levels/red_moon_inn/environment/textures/global_specular_map_e4bfd231"
 			heatmap_world_extents = [
@@ -1574,9 +1574,9 @@ settings = {
 			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
-				0
-				0
-				0
+				-0.446
+				0.59
+				0.463
 			]
 			light_shafts_enabled = 0
 			light_shafts_settings = [
@@ -1700,9 +1700,9 @@ settings = {
 			]
 			vignette_enabled = 1
 			vignette_scale_falloff_opacity = [
-				5
-				5
-				0.25
+				3
+				2.5
+				0
 			]
 			volumetric_extinction = 0.04100041
 			wind_amount = [

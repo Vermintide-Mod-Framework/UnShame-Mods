@@ -1,4 +1,4 @@
-import argparse, os, struct
+import argparse, copy, os, struct
 
 import sjson
 import vt1_bundles
@@ -66,6 +66,14 @@ PROBE_TEXTURE = '''common = {
 # Settings Vermintide 2's game looks for that Vermintide 1's inn doesn't have, and the inn's setting that is copied for them.
 # An end zone blends the level's environment to waystone_environment_01 when it opens.
 ADDED_SETTINGS = {'waystone_environment_01': 'default'}
+
+# The look of being inside the Bridge of Shadows: the variables the keep's waystone_environment_01 changes from its default,
+# but for the keep's own light, sky and fog. The inn's waystone_environment_01 takes the keep's values for them.
+KEEP_ENVIRONMENT = 'environment/honduras_keep_02.shading_environment'
+WAYSTONE_EFFECTS = ['bloom_lens_dirt_amount', 'bloom_threshold_offset_falloff', 'color_grading_map', 'dof_enabled',
+                    'dof_focal_distance', 'dof_focal_far_scale', 'dof_focal_region', 'dof_focal_region_end',
+                    'dof_focal_region_start', 'global_lens_dirt_map', 'lens_quality_properties', 'motion_blur_amount',
+                    'vignette_scale_falloff_opacity']
 
 # The editor's own settings of each setting, which the compiled environment doesn't keep: those of Vermintide 2's keep
 EDITOR_VARIABLES = {
@@ -215,8 +223,16 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
 
     for added, copied in ADDED_SETTINGS.items():
         if added not in settings:
-            settings[added] = settings[copied]
+            settings[added] = copy.deepcopy(settings[copied])
             report.append('Setting %s, which Vermintide 2 looks for, is a copy of %s.' % (added, copied))
+
+    keep = sjson.loads(open(os.path.join(content_dir, KEEP_ENVIRONMENT), encoding='utf8').read())
+    keep_waystone = keep['settings']['waystone_environment_01']['variables']
+
+    for name in WAYSTONE_EFFECTS:
+        settings['waystone_environment_01']['variables'][name] = keep_waystone[name]
+
+    report.append('Setting waystone_environment_01 has the keep\'s look of the Bridge of Shadows: %s.' % ', '.join(WAYSTONE_EFFECTS))
 
     for old, new in sorted(RENAMED.items()):
         report.append('%s is %s in Vermintide 2.' % (old, new))
