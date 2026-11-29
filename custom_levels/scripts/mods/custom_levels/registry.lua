@@ -16,14 +16,22 @@ local DEFAULT_SETTINGS = {
 	locations = {},
 	level_image = "level_image_any",
 	loading_ui_package_name = "loading_screen_1",
+	description_text = "custom_levels_no_description",
 }
 
 local REQUIRED_FIELDS = { "level_name", "display_name" }
 
--- These fields are only read by this mod, so they are kept out of LevelSettings.
+-- These fields are only read by this mod, so they are kept out of LevelSettings:
+-- hidden keeps the level off the map, group names the row the map shows it in, and group_order sorts the levels in
+-- a group.
 local OWN_FIELDS = {
 	hidden = true,
+	group = true,
+	group_order = true,
 }
+
+-- These fields are text ids that the level's mod has in its localization file.
+local TEXT_FIELDS = { "display_name", "description_text", "group" }
 
 local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
 
@@ -112,6 +120,12 @@ local function register(owner, level_key, declared)
 	end
 
 	settings.level_id = level_key
+
+	for _, field in ipairs(TEXT_FIELDS) do
+		if declared[field] then
+			mod.add_text(declared[field], owner)
+		end
+	end
 
 	LevelSettings[level_key] = settings
 	added_keys[level_key] = true

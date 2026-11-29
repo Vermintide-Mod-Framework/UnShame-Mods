@@ -1,0 +1,464 @@
+local mod = get_mod("custom_levels")
+
+-- Shows the custom levels on the map. The area screen gets a Workshop Levels tile to the right of the area grid, like
+-- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
+
+local AREA_NAME = "workshop_levels"
+
+local AREA_DEFINITIONS = "scripts/ui/views/start_game_view/windows/definitions/start_game_window_area_selection_console_v2_definitions"
+local MISSION_DEFINITIONS = "scripts/ui/views/start_game_view/windows/definitions/start_game_window_mission_selection_console_definitions"
+
+-- The area window places areas with these distances: the grid starts this far right of the Campaign tile, and each
+-- area is 150 wide with 30 between them.
+local AREA_GRID_GAP = 280
+local AREA_STEP = 180
+
+local LEVELS_PER_ROW = 4
+local ROWS_PER_PAGE = 4
+
+-- The mission window places levels this far apart, in both directions.
+local LEVEL_SPACING = 190
+
+-- Row labels longer than this are cut short, so that every row starts at the same place.
+local LABEL_MAX_WIDTH = 140
+local FIRST_LEVEL_X = LABEL_MAX_WIDTH - 50
+
+-- The pager sits under the bottom row, centered under the four columns.
+local PAGER_X = FIRST_LEVEL_X + LEVEL_SPACING * (LEVELS_PER_ROW - 1) / 2
+local PAGER_Y = -320
+
+local AREA_SETTINGS = {
+	name = AREA_NAME,
+	display_name = "custom_levels_area_name",
+	description_text = "custom_levels_area_description",
+	long_description_text = "custom_levels_area_description",
+	area_type = "custom_levels_area_type",
+	level_image = "level_image_any",
+	-- The area screen plays this when the area is picked. It stops the music of the area picked before.
+	menu_sound_event = "Stop_hud_menu_area_music",
+	sort_order = 1000,
+	acts = {},
+	-- The area screen's grid leaves this area out, because this mod adds its own tile for it.
+	exclude_from_area_selection = true,
+}
+
+for _, text_id in ipairs({ "custom_levels_area_name", "custom_levels_area_description", "custom_levels_area_type",
+	"custom_levels_no_description" }) do
+	mod.add_text(text_id, mod)
+end
+
+-- Returns the keys of the levels shown on the map.
+local function visible_levels()
+	local level_keys = {}
+
+	for level_key, entry in pairs(mod.levels) do
+		if not entry.hidden then
+			level_keys[#level_keys + 1] = level_key
+		end
+	end
+
+	return level_keys
+end
+
+-- Adds the area when there are levels to show in it.
+local function setup()
+	AreaSettings[AREA_NAME] = #visible_levels() > 0 and AREA_SETTINGS or nil
+end
+
+-- Returns the lowest difficulty that every level was beaten on. The area tile's frame shows it, as the other areas'
+-- frames do.
+local function lowest_completed_difficulty(statistics_db, stats_id)
+	local lowest = math.huge
+
+	for _, level_key in ipairs(visible_levels()) do
+		lowest = math.min(lowest, LevelUnlockUtils.completed_level_difficulty_index(statistics_db, stats_id, level_key))
+	end
+
+	return lowest
+end
+
+-- Area screen
+
+mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_setup_area_widgets", function (self)
+	if not AreaSettings[AREA_NAME] then
+		return
+	end
+
+	local definitions = local_require(AREA_DEFINITIONS)
+	local campaign_widget = self._area_widgets_by_name.main_campaign
+	local widget = UIWidget.init(definitions.main_campaign_widget)
+	local content = widget.content
+
+	content.icon = AREA_SETTINGS.level_image
+	content.locked = false
+	content.area_name = AREA_NAME
+	content.area_desc = AREA_SETTINGS.long_description_text
+	content.frame = UIWidgetUtils.get_level_frame_by_difficulty_index(lowest_completed_difficulty(self.statistics_db,
+		self._stats_id))
+
+	local num_columns = definitions.grid_settings[1]
+
+	widget.offset[1] = campaign_widget.offset[1] + AREA_GRID_GAP * 2 + AREA_STEP * (num_columns - 1)
+	widget.offset[2] = campaign_widget.offset[2]
+
+	local label = UIWidget.init(UIWidgets.create_simple_text(Localize(AREA_SETTINGS.display_name),
+		"area_root_main_campaign", nil, nil, {
+			font_size = 32,
+			font_type = "hell_shark_header",
+			horizontal_alignment = "center",
+			vertical_alignment = "top",
+			upper_case = true,
+			use_shadow = true,
+			text_color = Colors.get_color_table_with_alpha("font_title", 255),
+			offset = { 0, 0, 2 },
+		}))
+
+	label.offset[1] = widget.offset[1]
+	label.offset[2] = widget.offset[2] - 265
+
+	local active_area_widgets = self._active_area_widgets
+
+	active_area_widgets[#active_area_widgets + 1] = widget
+	self._widgets[#self._widgets + 1] = label
+	self._selection_grid[#self._selection_grid + 1] = { widget }
+end)
+
+-- The area has no video, so the video of the area picked before is removed.
+mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_set_area_presentation_info", function (self, area_name)
+	if area_name == AREA_NAME then
+		self:_destroy_video_widget()
+	end
+end)
+
+-- Mission screen
+
+local function is_custom_area(window)
+	return window._parent:get_selected_area_name() == AREA_NAME
+end
+
+-- Returns the name of a level's group: the text the level names, or the name of the level's mod.
+local function group_name(entry)
+	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
+end
+
+-- Returns the pages of the mission screen. A page is a list of rows, and a row has a label and up to four level keys.
+-- Each group starts a new row. A group's label is shown on its first row and again where it continues on a new page.
+local function build_pages()
+	local groups = {}
+	local group_names = {}
+
+	for _, level_key in ipairs(visible_levels()) do
+		local name = group_name(mod.levels[level_key])
+
+		if not groups[name] then
+			groups[name] = {}
+			group_names[#group_names + 1] = name
+		end
+
+		local group = groups[name]
+		group[#group + 1] = level_key
+	end
+
+	table.sort(group_names)
+
+	local function sort_levels(a, b)
+		local order_a = mod.levels[a].group_order or 0
+		local order_b = mod.levels[b].group_order or 0
+
+		if order_a ~= order_b then
+			return order_a < order_b
+		end
+
+		return a < b
+	end
+
+	local pages = {}
+	local page
+
+	for _, name in ipairs(group_names) do
+		local level_keys = groups[name]
+
+		table.sort(level_keys, sort_levels)
+
+		for first = 1, #level_keys, LEVELS_PER_ROW do
+			local starts_page = not page or #page == ROWS_PER_PAGE
+
+			if starts_page then
+				page = {}
+				pages[#pages + 1] = page
+			end
+
+			local row = {
+				label = (first == 1 or starts_page) and name or "",
+				level_keys = {},
+			}
+
+			for i = first, math.min(first + LEVELS_PER_ROW - 1, #level_keys) do
+				row.level_keys[#row.level_keys + 1] = level_keys[i]
+			end
+
+			page[#page + 1] = row
+		end
+	end
+
+	return pages
+end
+
+-- Returns the number of the page that shows a level, or nil.
+local function find_page(pages, level_key)
+	for page_index, page in ipairs(pages) do
+		for _, row in ipairs(page) do
+			if table.find(row.level_keys, level_key) then
+				return page_index
+			end
+		end
+	end
+end
+
+local function first_level_on_page(window)
+	return window._custom_pages[window._custom_page][1].level_keys[1]
+end
+
+local function update_pager(window)
+	local widgets = window._custom_pager_widgets
+	local page_index = window._custom_page
+	local num_pages = #window._custom_pages
+
+	widgets.page_text_left.content.text = tostring(page_index)
+	widgets.page_text_right.content.text = tostring(num_pages)
+	widgets.page_button_previous.content.hotspot.disable_button = page_index == 1
+	widgets.page_button_next.content.hotspot.disable_button = page_index == num_pages
+end
+
+-- Places the levels of the current page, the same way the window places the levels of an act.
+local function present_page(window)
+	local page = window._custom_pages[window._custom_page]
+	local statistics_db = window._statistics_db
+	local stats_id = window._stats_id
+	local node_widgets = window._node_widgets
+	local assigned_widgets = {}
+	local act_widgets = {}
+	local navigation_grid = {}
+
+	for row_index, row in ipairs(page) do
+		local row_y = (ROWS_PER_PAGE - 1 - row_index) * LEVEL_SPACING
+		local act_widget = window._act_widgets[row_index]
+		local label = UIRenderer.crop_text_width(window._ui_renderer, Utf8.upper(row.label), LABEL_MAX_WIDTH,
+			act_widget.style.text)
+
+		act_widget.offset[2] = row_y
+		act_widget.content.text = label
+		act_widgets[#act_widgets + 1] = act_widget
+		navigation_grid[row_index] = {}
+
+		for column, level_key in ipairs(row.level_keys) do
+			local level_settings = LevelSettings[level_key]
+			local widget = node_widgets[#assigned_widgets + 1]
+			local content = widget.content
+			local completed_difficulty_index = LevelUnlockUtils.completed_level_difficulty_index(statistics_db, stats_id,
+				level_key)
+
+			content.text = Localize(level_settings.display_name)
+			content.frame = UIWidgetUtils.get_level_frame_by_difficulty_index(completed_difficulty_index)
+			content.locked = not LevelUnlockUtils.level_unlocked(statistics_db, stats_id, level_key)
+			content.act_key = nil
+			content.level_key = level_key
+			content.icon = level_settings.level_image or "icons_placeholder"
+			content.level_data = level_settings
+			content.boss_level = level_settings.boss_level
+
+			widget.offset[1] = FIRST_LEVEL_X + (column - 1) * LEVEL_SPACING
+			widget.offset[2] = row_y
+			assigned_widgets[#assigned_widgets + 1] = widget
+			navigation_grid[row_index][column] = level_key
+		end
+	end
+
+	window._active_node_widgets = assigned_widgets
+	window._active_act_widgets = act_widgets
+	window._navigation_grid = navigation_grid
+
+	update_pager(window)
+end
+
+local function change_page(window, page_index)
+	window._custom_page = page_index
+
+	present_page(window)
+	window:_select_level(first_level_on_page(window))
+
+	window._current_row = 1
+	window._current_column = 1
+
+	window:_play_sound("play_gui_equipment_inventory_next_click")
+end
+
+-- Adds the pager's places to the window's layout before the window builds it.
+local function add_pager_scenegraph(scenegraph_definition)
+	scenegraph_definition.custom_levels_pager = {
+		parent = "level_root_node",
+		horizontal_alignment = "center",
+		vertical_alignment = "center",
+		size = { 334, 60 },
+		position = { PAGER_X, PAGER_Y, 1 },
+	}
+	scenegraph_definition.custom_levels_page_previous = {
+		parent = "custom_levels_pager",
+		horizontal_alignment = "center",
+		vertical_alignment = "center",
+		size = { 0, 0 },
+		position = { -80, 0, 1 },
+	}
+	scenegraph_definition.custom_levels_page_next = {
+		parent = "custom_levels_pager",
+		horizontal_alignment = "center",
+		vertical_alignment = "center",
+		size = { 0, 0 },
+		position = { 80, 0, 1 },
+	}
+end
+
+-- The pager looks like the one in the cosmetics inventory: the page number, the number of pages and two arrows.
+local function page_number_style(horizontal_alignment, offset_x)
+	return {
+		font_size = 26,
+		font_type = "hell_shark",
+		horizontal_alignment = horizontal_alignment,
+		vertical_alignment = "center",
+		localize = false,
+		use_shadow = true,
+		word_wrap = true,
+		text_color = Colors.get_color_table_with_alpha("font_default", 255),
+		offset = { offset_x, 4, 2 },
+	}
+end
+
+local function create_pager_widgets()
+	local definitions = {
+		page_text_area = UIWidgets.create_simple_texture("tab_menu_bg_03", "custom_levels_pager"),
+		page_text_left = UIWidgets.create_simple_text("1", "custom_levels_pager", nil, nil,
+			page_number_style("right", -172)),
+		page_text_center = UIWidgets.create_simple_text("/", "custom_levels_pager", nil, nil,
+			page_number_style("center", 0)),
+		page_text_right = UIWidgets.create_simple_text("1", "custom_levels_pager", nil, nil,
+			page_number_style("left", 171)),
+		page_button_previous = UIWidgets.create_arrow_button("custom_levels_page_previous"),
+		page_button_next = UIWidgets.create_arrow_button("custom_levels_page_next", math.pi),
+	}
+	local widgets = {}
+
+	for name, definition in pairs(definitions) do
+		widgets[name] = UIWidget.init(definition)
+	end
+
+	return widgets
+end
+
+local function is_pressed(widget)
+	local hotspot = widget.content.hotspot
+
+	if hotspot.on_release then
+		hotspot.on_release = false
+
+		return true
+	end
+end
+
+local function shows_pager(window)
+	return is_custom_area(window) and window._custom_pages and #window._custom_pages > 1
+end
+
+mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
+	add_pager_scenegraph(local_require(MISSION_DEFINITIONS).scenegraph_definition)
+
+	func(self, ...)
+
+	self._custom_pager_widgets = create_pager_widgets()
+end)
+
+mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
+	if area_name ~= AREA_NAME then
+		return func(self, area_name, ...)
+	end
+
+	self._is_dlc = false
+	self._custom_pages = build_pages()
+	self._custom_page = find_page(self._custom_pages, self._parent:get_selected_level_id()) or 1
+
+	present_page(self)
+	self:_update_level_option()
+end)
+
+-- The navigation grid was made with the page.
+mod:hook(StartGameWindowMissionSelectionConsole, "_setup_grid_navigation", function (func, self, ...)
+	if not is_custom_area(self) then
+		return func(self, ...)
+	end
+
+	self._current_row, self._current_column = self:_find_level_location_in_grid(self._selected_level_id)
+end)
+
+mod:hook(StartGameWindowMissionSelectionConsole, "_get_first_level_id", function (func, self, ...)
+	if not is_custom_area(self) then
+		return func(self, ...)
+	end
+
+	return first_level_on_page(self)
+end)
+
+mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
+	if shows_pager(self) then
+		local widgets = self._custom_pager_widgets
+		local input_service = self._parent:window_input_service()
+		local page_index = self._custom_page
+		local num_pages = #self._custom_pages
+
+		if UIUtils.is_button_hover_enter(widgets.page_button_next) or
+			UIUtils.is_button_hover_enter(widgets.page_button_previous) then
+			self:_play_sound("play_gui_inventory_next_hover")
+		end
+
+		local next_pressed = is_pressed(widgets.page_button_next) or input_service:get("trigger_cycle_next")
+		local previous_pressed = is_pressed(widgets.page_button_previous) or input_service:get("trigger_cycle_previous")
+
+		if next_pressed and page_index < num_pages then
+			change_page(self, page_index + 1)
+
+			return
+		elseif previous_pressed and page_index > 1 then
+			change_page(self, page_index - 1)
+
+			return
+		end
+	end
+
+	return func(self, dt, t, ...)
+end)
+
+mod:hook_safe(StartGameWindowMissionSelectionConsole, "_update_animations", function (self, dt)
+	if shows_pager(self) then
+		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_next, dt)
+		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_previous, dt)
+	end
+end)
+
+mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
+	if not shows_pager(self) then
+		return
+	end
+
+	local ui_top_renderer = self._ui_top_renderer
+	local input_service = self._parent:window_input_service()
+
+	UIRenderer.begin_pass(ui_top_renderer, self._ui_scenegraph, input_service, dt, nil, self._render_settings)
+
+	for _, widget in pairs(self._custom_pager_widgets) do
+		UIRenderer.draw_widget(ui_top_renderer, widget)
+	end
+
+	UIRenderer.end_pass(ui_top_renderer)
+end)
+
+return {
+	setup = setup,
+}

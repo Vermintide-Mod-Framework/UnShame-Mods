@@ -90,11 +90,19 @@ is only used with the "PC menu layout" option, so this mod works with the defaul
 - The mission window takes the levels in `UnlockableLevels` whose `act` is one of the area's `acts`. It only shows acts
   that are in `MapPresentationActs`, as rows placed by the act's `sorting` in `ActSettings`, and has 20 level slots.
 
-A "Custom levels" area with its own acts would reuse the game's mission window, difficulty window, play button and
-vote. What else reads `UnlockableLevels` still has to be checked before adding levels to it.
+This mod adds a Workshop Levels area. Its tile sits to the right of the area grid, the same size as the Campaign tile
+on the left. The area screen's grid leaves the area out (`exclude_from_area_selection`), and this mod adds the tile and
+its label itself.
 
-**Needs custom code:** the window fits up to 20 levels in a few rows. More levels than that would need a level list of
-this mod's own.
+The area's mission screen is the game's mission window with a different way of filling it:
+
+- Levels are grouped by their `group` field, which defaults to the name of the level's mod. Each group starts a new
+  row with the group's name as the row label, where the game shows the act. Rows hold up to four levels.
+- The window has room for four rows, so the rows are split into pages. A pager under the rows, like the one in the
+  cosmetics inventory, turns them: its arrows, or the gamepad triggers.
+- The custom levels are not added to `UnlockableLevels` or `GameActs`, so the game's progression code doesn't see them.
+
+The difficulty window, play button and vote are the game's own.
 
 ## 4. Saving what the player beat
 
@@ -122,6 +130,6 @@ the mod; there is no way to make a texture from downloaded bytes.
 1. Registering levels, the lobby hash and the level indices. Move `test_level` onto this mod.
 2. Players missing a level.
 3. Saving what the player beat.
-4. The map. Its custom level list needs a go-ahead first.
+4. The map.
 5. The Workshop page.
 6. Move Red Moon Inn onto this mod.
