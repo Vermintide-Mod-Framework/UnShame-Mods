@@ -3874,9 +3874,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.109994
-				Y = 6.549338
-				Z = 1.619004
+				X = 7.121455
+				Y = 6.583555
+				Z = 1.658738
 			}
 			Rot = {
 				W = -0.707107
@@ -4429,7 +4429,7 @@ editor_metadata = {
 				Y = 1
 				Z = 1
 			}
-			Spawn = false
+			Spawn = true
 		}
 		{
 			Effect = "fx/environment_inn_flies"
@@ -62739,7 +62739,7 @@ particle_effects = [
 			1
 			1
 		]
-		spawn = false
+		spawn = true
 	}
 	{
 		effect = "fx/environment_inn_flies"
