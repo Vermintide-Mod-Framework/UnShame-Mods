@@ -1199,6 +1199,10 @@ units/hub_elements/pickup_spawner.bsi
 units/hub_elements/pickup_spawner.flow
 units/hub_elements/pickup_spawner.flow_editor
 units/hub_elements/pickup_spawner.unit
+units/hub_elements/training_dummy_spawner.bsi
+units/hub_elements/training_dummy_spawner.flow
+units/hub_elements/training_dummy_spawner.flow_editor
+units/hub_elements/training_dummy_spawner.unit
 units/ladders/generic_ladder_6m.bsi
 units/ladders/generic_ladder_6m.flow
 units/ladders/generic_ladder_6m.flow_editor
