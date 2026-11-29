@@ -24,6 +24,7 @@ level = [
 
 material = [
 	"materials/ui/loading_screens/red_moon_inn"
+	"materials/ui/level_images/red_moon_inn"
 ]
 
 wwise_dep = [

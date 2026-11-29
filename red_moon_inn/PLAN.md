@@ -17,7 +17,8 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
 - [x] With the mod off, a player stays out of the inn: the lobby browser hides lobbies in it, and a client that gets there
   (a friend join, an invite, the host loading it, or turning the mod off there) leaves.
 - [x] The level's name and loading screen: its settings name it `level_name_red_moon_inn`, which the mod looks up, and the
-  loading view shows the mod's picture of the inn. The level's image (`level_icon_inn_level`) is still the keep's.
+  loading view shows the mod's picture of the inn. The level's image, which the lobby browser shows, is the inn's sign, in the
+  shape of the keep's (`level_icon_inn_level`).
 
 ## 2. Hero rooms
 
