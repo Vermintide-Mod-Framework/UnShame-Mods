@@ -29,4 +29,5 @@ material = [
 
 wwise_dep = [
 	"wwise/red_moon_inn/red_moon_inn_music"
+	"wwise/red_moon_inn_rain/red_moon_inn_rain"
 ]

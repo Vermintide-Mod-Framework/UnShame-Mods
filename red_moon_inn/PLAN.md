@@ -99,7 +99,7 @@ own copy of a door unit, with the interaction and an outline:
 - [x] Sound: ambience, music and reverb. The inn's sound environment has Vermintide 1's small room reverb and the keep's room tone, its
   emitters play the keep's sounds, and the level sets the keep's rainy weather for them. Vermintide 1's inn music isn't in
   Vermintide 2: the mod's own bank plays the six of its tracks that are on the soundtrack, in random order as Vermintide 1
-  does.
+  does, and a louder copy of the keep's rooftop rain.
 - [x] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
   compiled, and only the names of the game functions it calls can be read. What it did, and where it stands:
   - [x] Lohner's lines, now the keep's.

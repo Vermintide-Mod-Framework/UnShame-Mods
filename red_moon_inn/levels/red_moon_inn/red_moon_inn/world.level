@@ -61862,7 +61862,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 13
 				"Wwise.box_extents[1]" = 14
 				"Wwise.box_extents[2]" = 7
-				"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
+				"Wwise.event_name" = "Play_red_moon_inn_rain_on_roof"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -110126,7 +110126,7 @@ units = [
 			"Wwise.box_extents[0]" = 13
 			"Wwise.box_extents[1]" = 14
 			"Wwise.box_extents[2]" = 7
-			"Wwise.event_name" = "Play_emitter_rain_on_roof_hub"
+			"Wwise.event_name" = "Play_red_moon_inn_rain_on_roof"
 			"Wwise.shape" = "box"
 		}
 		id = "b0610dfd-874b-481f-9988-cfbce895b0d1"
