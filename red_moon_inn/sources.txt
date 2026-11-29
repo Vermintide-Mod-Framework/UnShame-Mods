@@ -397,6 +397,7 @@ shader_nodes/dual_scrolling_masks.shader_node
 shader_nodes/dual_scrolling_masks_masked.shader_node
 shader_nodes/linearstep.shader_node
 shader_nodes/pulsate.shader_node
+shader_nodes/sway.shader_node
 shader_nodes/world_scale.shader_node
 shaders/base/m_physics.material
 shaders/basic_albedo.material
@@ -477,6 +478,7 @@ shaders/hub_element_unlit.material
 shaders/hub_element_unlit_op.material
 shaders/physics.material
 shaders/props/candle.material
+shaders/props/cloth_banner.material
 shaders/props/props_tint_ds.material
 shaders/props/torch.material
 shaders/props/torch_simple.material
@@ -1285,6 +1287,7 @@ units/materials/g/generic_brick_rough_01.material
 units/materials/g/generic_cloth_bed_01.material
 units/materials/g/generic_cloth_bed_blanket_01.material
 units/materials/g/generic_cloth_dirty_static.material
+units/materials/g/generic_cloth_still_03.material
 units/materials/g/generic_fence_wood_01.material
 units/materials/g/generic_floor_wood_planks_01.material
 units/materials/g/generic_floor_wood_planks_02.material
@@ -1337,8 +1340,10 @@ units/materials/l/luckstone_runes_01.material
 units/materials/m/m_food.material
 units/materials/m/merchant_interior_01_proxy.material
 units/materials/m/metal_brass_01.material
+units/materials/m/metal_rust_01.material
 units/materials/m/metal_steel_01.material
 units/materials/m/metal_trim_nurgle.material
+units/materials/m/metal_trim_rust.material
 units/materials/m/metal_trim_steel.material
 units/materials/m/metal_trim_steel_to_ash_03.material
 units/materials/p/prop_generic_bottles_01.material
@@ -1574,6 +1579,9 @@ units/props/generic/generic_prop_woodpile_01.unit
 units/props/generic/generic_prop_woodpile_02.bsi
 units/props/generic/generic_prop_woodpile_02.physics
 units/props/generic/generic_prop_woodpile_02.unit
+units/props/generic/prop_metal_bed_01.bsi
+units/props/generic/prop_metal_bed_01.physics
+units/props/generic/prop_metal_bed_01.unit
 units/props/hangers/hanger_emp_04.bsi
 units/props/hangers/hanger_emp_04.physics
 units/props/hangers/hanger_emp_04.unit
@@ -2403,6 +2411,12 @@ units/textures/m/metal_iron_01_df.png
 units/textures/m/metal_iron_01_df.texture
 units/textures/m/metal_iron_01_ma.png
 units/textures/m/metal_iron_01_ma.texture
+units/textures/m/metal_nurgle_01_ma.png
+units/textures/m/metal_nurgle_01_ma.texture
+units/textures/m/metal_nurgle_01_nm.png
+units/textures/m/metal_nurgle_01_nm.texture
+units/textures/m/metal_rust_01_df.png
+units/textures/m/metal_rust_01_df.texture
 units/textures/m/metal_steel_01_df.png
 units/textures/m/metal_steel_01_df.texture
 units/textures/m/metal_steel_01_ma.png
@@ -2415,6 +2429,8 @@ units/textures/m/metal_trim_nurgle_ma.png
 units/textures/m/metal_trim_nurgle_ma.texture
 units/textures/m/metal_trim_nurgle_nm.png
 units/textures/m/metal_trim_nurgle_nm.texture
+units/textures/m/metal_trim_rust_01_df.png
+units/textures/m/metal_trim_rust_01_df.texture
 units/textures/m/metal_trim_steel_df.png
 units/textures/m/metal_trim_steel_df.texture
 units/textures/m/metal_trim_steel_ma.png

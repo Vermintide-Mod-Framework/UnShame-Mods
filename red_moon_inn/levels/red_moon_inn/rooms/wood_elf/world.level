@@ -9,6 +9,623 @@ editor_metadata = {
 		]
 	}
 	Groups = [
+		{
+			Children = [
+				"7f9f90df-430e-4383-9dec-08072c1c6fc3"
+				"7f7e9f13-1bd2-4872-bab7-2375ab6f9343"
+				"41dc98a7-e4c4-4555-ba7b-ac8bbd723123"
+			]
+			Id = "b04d08a3-ffaa-4961-a706-9d7850ec2bdb"
+			Layer = "Default"
+			Name = "group"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 2.226378
+				Z = 3.047
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"f1dce7b1-39b1-4e13-b2a7-43d5548e9aa5"
+				"dd9ae203-848e-4d81-9708-47346643b2fd"
+				"89343e17-bb2b-4864-83fd-f2ff532e145d"
+			]
+			Id = "d42e8396-1625-4c81-8037-0e3bf12f1d5a"
+			Layer = "Default"
+			Name = "group_001"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 4.226377
+				Z = 3.047
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"3885837e-f1a6-4a21-8406-c5769be7ac02"
+				"5b075d2c-a203-4a61-a262-154e14412976"
+				"ba5e1086-5103-4af2-8a0a-b4b7f49522c9"
+			]
+			Id = "0b1b5479-53d5-451d-8364-95c8f42fcba2"
+			Layer = "Default"
+			Name = "group_002"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 6.226377
+				Z = 3.047
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"bb1d080d-b837-4e90-a312-912f62eed25a"
+				"70b053f3-2d09-4ae9-b7a1-30fb51d4c720"
+				"c142c917-28f4-4d93-9b35-56ed947dd415"
+			]
+			Id = "6a1a542f-2210-4de7-99b8-9e85d3c2a79c"
+			Layer = "Default"
+			Name = "group_003"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 8.226378
+				Z = 3.047
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"6a1a542f-2210-4de7-99b8-9e85d3c2a79c"
+				"0b1b5479-53d5-451d-8364-95c8f42fcba2"
+				"d42e8396-1625-4c81-8037-0e3bf12f1d5a"
+				"b04d08a3-ffaa-4961-a706-9d7850ec2bdb"
+			]
+			Id = "1f9d9718-5338-4759-b3a0-ee1393d93211"
+			Layer = "Default"
+			Name = "group_004"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 5.226379
+				Z = 3.047
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"43b5712e-0269-44c8-83c5-c57eb71eb218"
+				"abd70fb9-c712-4bde-84bd-991bf0aef7e4"
+				"9162dd14-6cb5-483f-9aa9-541bac7fd900"
+				"0f37866c-c988-4fcc-9223-4c6f024bfa43"
+				"14a5ee0a-ac50-4eda-9ff4-e9ad6156d1cd"
+				"b020c3a5-133b-4035-9933-8d0b7f60ec70"
+			]
+			Id = "a74c92aa-b9c8-4f4d-9c75-35c29355db39"
+			Layer = "Default"
+			Name = "group_007"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.102204
+				Y = 2.25
+				Z = 0.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+		}
+		{
+			Children = [
+				"d37fa10d-0d20-4525-a072-e97bfe51cc54"
+				"c98fb5a6-e3d9-45e0-bf6c-328ac106df2c"
+			]
+			Id = "c470e048-77d8-4696-8a9a-0fda1dc699df"
+			Layer = "Default"
+			Name = "group_011"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.507634
+				Y = 3.38981
+				Z = 3.832005
+			}
+			Rot = {
+				W = -0.653281
+				X = 0.653282
+				Y = 0.270598
+				Z = 0.270598
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.25
+				Z = 0.5
+			}
+		}
+		{
+			Children = [
+				"14d6cc5e-b57d-4dc1-b9b3-4933d687cf98"
+				"f27d03a0-0222-4da3-8c4a-231c19ecd984"
+			]
+			Id = "f2029ed6-173f-4a31-bdcd-318c9eb9126d"
+			Layer = "Default"
+			Name = "group_012"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.360237
+				Y = 3.385252
+				Z = 3.726429
+			}
+			Rot = {
+				W = -0.270598
+				X = -0.270598
+				Y = 0.653281
+				Z = -0.653281
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.25
+				Z = 0.5
+			}
+		}
+		{
+			Children = [
+				"0148abf8-c38b-4fa9-94f1-f0b6a423e8f9"
+				"07655ba3-4c8a-4d69-b185-3b62116f0b33"
+			]
+			Id = "744d3ada-71ef-4ca1-bb0b-9377dcf7ce6b"
+			Layer = "Default"
+			Name = "group_015"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.19764
+				Y = 6.869564
+				Z = 1.12329
+			}
+			Rot = {
+				W = 0.5
+				X = -0.5
+				Y = 0.500001
+				Z = -0.5
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.159294
+			}
+		}
+		{
+			Children = [
+				"70cacf86-9d7d-4200-a0a2-62531549559a"
+				"11959b1a-94ba-4ccc-8245-48fd6321fbfc"
+				"92df80bd-d7ce-48e8-9311-c3cbccb92ec6"
+			]
+			Id = "4fb858db-3b8b-4df9-b8cb-79e25da678ac"
+			Layer = "Default"
+			Name = "group_018"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.705747
+				Y = 3.898065
+				Z = 1.793246
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"0190e053-02f9-4222-8d8b-16592dbf419b"
+				"1a7fcb20-6e64-438e-b0e9-d9c13330d9d6"
+				"c911f40c-7a9b-4a03-a2e3-e2771cf2e041"
+				"b2166e11-c85a-4b3c-9cde-45e2950f009f"
+				"399eeb17-7825-4e04-8ef5-2a77ac97b786"
+				"831c8315-71d7-4f42-8712-794db0e699d5"
+				"5937cc3c-52c1-430c-a530-43d02e8d5e92"
+				"1f9b23a1-a53b-4aef-bee5-71067a8953aa"
+				"cb42f63a-d955-41d5-9498-c658b0f1d465"
+				"a4d3cdd3-9d0a-4c4d-8f59-80f6cdffcd81"
+				"8a4e26aa-a943-44b6-a360-5700abfe0997"
+				"ae0daac0-2365-4cc0-9610-18dba7236e21"
+			]
+			Id = "eb1c393a-f592-4d83-a52b-62f3fe4f0425"
+			Layer = "Default"
+			Name = "group_005"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.474779
+				Y = 5.226377
+				Z = 0.047
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+		}
+		{
+			Children = [
+				"5207d2a1-51d2-41be-95d8-8be4de6dfaa1"
+				"07747f01-7abf-4244-9573-535f6bd6b6e6"
+			]
+			Id = "5f717c45-0b27-4522-beb3-809948db240d"
+			Layer = "Default"
+			Name = "group_013"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.306478
+				Y = 7.01944
+				Z = 1.113722
+			}
+			Rot = {
+				W = 0.270598
+				X = 0.270598
+				Y = 0.653282
+				Z = 0.653282
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.159294
+			}
+		}
+		{
+			Children = [
+				"a5f408e8-5637-42a9-be33-95738360120b"
+				"1ae7aaeb-a9c5-4ee4-b62a-b9a96f4ff570"
+				"3344bf59-49a7-4154-9997-6a0e9b433dbe"
+				"483bb123-60d4-43ea-a9b2-37071acdb7bd"
+				"ae5f0771-2ef5-4a20-bfc5-7d29c9e4a5db"
+				"9ce098f2-c4ba-4256-bc6a-415938360561"
+			]
+			Id = "7f9cbc62-5499-4938-8fe7-d5db2db5f5ad"
+			Layer = "Default"
+			Name = "group_006"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.787621
+				Y = 4.25
+				Z = 0.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+		}
+		{
+			Children = [
+				"a5d411bc-3cb2-4514-b1d8-171982a04bed"
+				"beef19de-cf65-491e-92a0-658339388f2f"
+			]
+			Id = "5a026fad-fea1-4652-86b0-b1119d531669"
+			Layer = "Default"
+			Name = "group_008"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.195135
+				Y = 2.404152
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+		}
+		{
+			Children = [
+				"7a58590d-1601-49be-9a5f-531030f58f22"
+				"01410e00-4781-49cf-aa3c-0ad8f98fdea5"
+			]
+			Id = "c9985084-51eb-45d5-a1b4-fde2931c8750"
+			Layer = "Default"
+			Name = "group_014"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.665655
+				Y = 7.035751
+				Z = 1.119273
+			}
+			Rot = {
+				W = -0.653281
+				X = -0.653282
+				Y = -0.270598
+				Z = -0.270598
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.159294
+			}
+		}
+		{
+			Children = [
+				"90b03c58-326f-4f57-b76e-6e0196bc8c88"
+				"046e4425-3c0c-49f3-8c58-563b00e3dffc"
+			]
+			Id = "21441c9f-11e0-4fb4-96d7-5ff42bb737fe"
+			Layer = "Default"
+			Name = "group_009"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.195134
+				Y = 4.392718
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+		}
+		{
+			Children = [
+				"5872bb58-d50e-4ef5-8169-d164c8f09fc3"
+				"f8961e12-2f4b-4148-be30-65cf8672dc5d"
+				"1e59bd9b-521f-47b9-83e3-9137acaeede2"
+				"21441c9f-11e0-4fb4-96d7-5ff42bb737fe"
+				"c9985084-51eb-45d5-a1b4-fde2931c8750"
+				"5a026fad-fea1-4652-86b0-b1119d531669"
+				"226fda00-aae6-4e80-a287-b311ee8d77b6"
+				"9dab8eda-0a97-4eff-84d8-a8874c9fdff2"
+				"7f9cbc62-5499-4938-8fe7-d5db2db5f5ad"
+				"c83b064b-16a3-45d5-888e-4b737796d9a2"
+				"4cd9ddf7-4a8d-4949-a739-d28f2d15bf6b"
+				"ea5c80d1-ba49-4db5-8df0-ebb0c16622ab"
+				"64a5b8cc-0e8d-489b-90d4-6acf3f2f8766"
+				"dcef5122-9aab-493d-8193-36d11a52b227"
+				"9cf495eb-7e42-4746-bf8b-81248050181a"
+				"3ea75802-427b-4aa2-8864-8f8aa1a536b1"
+				"03d5dfe3-0933-4aa5-b91f-219284ed6c77"
+				"0dc0feab-5e86-43d1-9e78-9c059b54a426"
+				"e4c4e946-260d-4c3c-82d6-0ac8c589f0ee"
+				"5f717c45-0b27-4522-beb3-809948db240d"
+				"a9ff8a93-b1dd-458c-bf84-bf60aba862f2"
+				"b4299560-f8aa-4505-8e79-d52a2645208e"
+				"3c0ccd03-35a7-41a4-a02d-19d7c2339e02"
+				"a527b51e-ba53-4a5e-a2bc-41431a375a36"
+				"1e804367-5d49-419f-9158-af8361778caa"
+				"e4be3cbe-f086-4b01-a837-b23529cf0221"
+				"e0757e37-a33b-48c4-b3cd-b84deb4be993"
+				"c735741b-cbc1-48c7-a594-84b66f7a2f78"
+				"fc851b2c-b31f-4669-a86e-03bd980b878e"
+				"eb1c393a-f592-4d83-a52b-62f3fe4f0425"
+				"a3a64b27-8fe1-4343-b768-d54cb8492d15"
+				"39e5feaf-ffd2-41b8-8d25-23f9edff05f3"
+				"b223af58-0ea6-4326-925f-afcee6c6aefb"
+				"791223d0-b2d3-44f8-99a2-76314d046121"
+				"b5b6f5ae-169f-4b49-aadc-b18a7b642382"
+				"4b786af6-b036-4e5e-8131-6dff059def45"
+				"ab25a544-d736-45bc-9207-5ee9a8d74420"
+				"8a3a13f5-54e4-4f70-be65-2387c4cf0ddb"
+				"4fb858db-3b8b-4df9-b8cb-79e25da678ac"
+				"744d3ada-71ef-4ca1-bb0b-9377dcf7ce6b"
+				"f2029ed6-173f-4a31-bdcd-318c9eb9126d"
+				"c470e048-77d8-4696-8a9a-0fda1dc699df"
+				"a74c92aa-b9c8-4f4d-9c75-35c29355db39"
+				"1f9d9718-5338-4759-b3a0-ee1393d93211"
+				"edab007d-3651-4e8e-905b-80964f0c96e3"
+				"493987d1-4a60-433f-80de-1386a5b29aac"
+				"92b11081-a3ef-43c6-84b4-3a278efe1993"
+				"184be7ad-6b08-4add-a930-2dcc67dfe4e1"
+				"3591fb4a-8984-4c0d-92b2-1fede9da7ca0"
+				"f30a084f-aa6d-4916-8374-f197704cc9d4"
+				"071ffa19-e2de-47a5-822f-7a0ca7adc765"
+				"35b4f0b8-0909-4731-9c99-3c0881dd051f"
+				"c3cf038e-dbdb-4493-87e4-ada7c0e72755"
+				"9e9aa017-54af-46a0-aaf6-362ed49fc203"
+				"7db6f551-30f5-4660-9258-5113b2e77c10"
+				"0954c1b8-886d-4e89-8a7c-8fbaf9be55f4"
+				"ece94d48-acfe-4dd6-8442-5df2870baf09"
+				"54dab5f3-b23f-4fe7-90ce-c6695c88c42b"
+				"5d53839b-ee50-4f83-8c2a-3e185cb4fe9a"
+				"0f9ff71c-636b-405f-8840-fd91a1814677"
+				"4711293b-abac-4d49-999d-6f4a2800cbdc"
+				"fb416fb5-e6de-438a-ae6b-d3d2dba8c791"
+				"fe503de1-d7cf-48ad-ba9e-17f0d19f9ea4"
+				"a269a5ef-1418-41f7-a2a9-d2bb506a162e"
+				"174bf85a-604c-49da-8dec-c683fd4b6182"
+				"3d7ba4ac-f401-4dec-b502-e61b469c9e7b"
+				"7548a436-1769-4a98-b97a-dd6cc2fb0d0f"
+			]
+			Id = "3407f5eb-f60f-4e75-8ea2-bfe1361af811"
+			Layer = "Default"
+			Name = "group_010"
+			Path = "group"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.42353
+				Y = 4.238189
+				Z = 1.220808
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+		}
 	]
 	GwNavGenSettings = {
 		altitudeTolerance = 0.5
@@ -216,19 +833,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 1.759793
-				Y = 1.466738
-				Z = 2.363543
+				X = 1.042563
+				Y = 1.696331
+				Z = 2.219441
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.982806
-				X = 0.020904
-				Y = 0.003901
-				Z = -0.183414
+				W = -0.994335
+				X = 0.103551
+				Y = 0.002486
+				Z = -0.023871
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.087791
+			TranslationSpeed = 0.0877
 		}
 	}
 	Triggers = [
@@ -6263,6 +6880,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/vegetation/jungle/veg_jungle_undergrowth_plant_02_single"
 		}
 		{
@@ -6301,7 +6920,4113 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/vegetation/jungle/veg_jungle_undergrowth_plant_02_single"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5872bb58-d50e-4ef5-8169-d164c8f09fc3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_024"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.251475
+				Y = 8.074574
+				Z = 2.960305
+			}
+			Rot = {
+				W = -0.653281
+				X = -0.270598
+				Y = 0.653282
+				Z = -0.270598
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f8961e12-2f4b-4148-be30-65cf8672dc5d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_047"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.481739
+				Y = 7.329285
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1e59bd9b-521f-47b9-83e3-9137acaeede2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_011"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.885775
+				Y = 0.238673
+				Z = 0.053246
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "90b03c58-326f-4f57-b76e-6e0196bc8c88"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_038"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.69531
+				Y = 4.392718
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "046e4425-3c0c-49f3-8c58-563b00e3dffc"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_039"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.694959
+				Y = 4.392718
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7a58590d-1601-49be-9a5f-531030f58f22"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_1x4m_01_003"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.766039
+				Y = 6.228261
+				Z = 1.125585
+			}
+			Rot = {
+				W = -0.653281
+				X = 0.653281
+				Y = 0.270598
+				Z = -0.270598
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.162708
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "01410e00-4781-49cf-aa3c-0ad8f98fdea5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_1x4m_01_004"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.858166
+				Y = 7.136133
+				Z = 1.112966
+			}
+			Rot = {
+				W = -0.653281
+				X = -0.653282
+				Y = -0.270598
+				Z = -0.270598
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.159294
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a5d411bc-3cb2-4514-b1d8-171982a04bed"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_037"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.695311
+				Y = 2.404152
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "beef19de-cf65-491e-92a0-658339388f2f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_036"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.69496
+				Y = 2.404152
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "226fda00-aae6-4e80-a287-b311ee8d77b6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_034"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.70207
+				Y = 4.383381
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9dab8eda-0a97-4eff-84d8-a8874c9fdff2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_022"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.123527
+				Y = 7.37122
+				Z = 2.960307
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a5f408e8-5637-42a9-be33-95738360120b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_008"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.970145
+				Y = 4.25
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1ae7aaeb-a9c5-4ee4-b62a-b9a96f4ff570"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_010"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.970145
+				Y = 4.25
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3344bf59-49a7-4154-9997-6a0e9b433dbe"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_001"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.970145
+				Y = 2.25
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "483bb123-60d4-43ea-a9b2-37071acdb7bd"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_002"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.970145
+				Y = 2.25
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ae5f0771-2ef5-4a20-bfc5-7d29c9e4a5db"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_003"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.970145
+				Y = 0.25
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9ce098f2-c4ba-4256-bc6a-415938360561"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_009"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.970145
+				Y = 0.25
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c83b064b-16a3-45d5-888e-4b737796d9a2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_4x4m_01"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.603294
+				Y = 7.246137
+				Z = 1.150928
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.307382
+				Y = 0.25
+				Z = 0.382946
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4cd9ddf7-4a8d-4949-a739-d28f2d15bf6b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_048"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.912313
+				Y = 7.329285
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ea5c80d1-ba49-4db5-8df0-ebb0c16622ab"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_016"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.550023
+				Y = 6.232447
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 1
+				Z = 0
+			}
+			Scl = {
+				X = 0.333
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "64a5b8cc-0e8d-489b-90d4-6acf3f2f8766"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_045"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.028318
+				Y = 6.334564
+				Z = 0.049087
+			}
+			Rot = {
+				W = -0.88118
+				X = 0.472782
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "dcef5122-9aab-493d-8193-36d11a52b227"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_013"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.03194
+				Y = 0.399942
+				Z = 2.960314
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9cf495eb-7e42-4746-bf8b-81248050181a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_032"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.578149
+				Y = 6.341146
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3ea75802-427b-4aa2-8864-8f8aa1a536b1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_031"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.988121
+				Y = 6.22715
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "03d5dfe3-0933-4aa5-b91f-219284ed6c77"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_004"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.940181
+				Y = 0.349189
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.25
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0dc0feab-5e86-43d1-9e78-9c059b54a426"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_015"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.709429
+				Y = 3.39619
+				Z = 2.960307
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e4c4e946-260d-4c3c-82d6-0ac8c589f0ee"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_029"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.988121
+				Y = 2.411265
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5207d2a1-51d2-41be-95d8-8be4de6dfaa1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_1x4m_01_002"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.501011
+				Y = 7.119824
+				Z = 1.120032
+			}
+			Rot = {
+				W = -0.270598
+				X = 0.270598
+				Y = 0.653282
+				Z = -0.653282
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.162708
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "07747f01-7abf-4244-9573-535f6bd6b6e6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_1x4m_01_001"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.406861
+				Y = 6.211951
+				Z = 1.107413
+			}
+			Rot = {
+				W = 0.270598
+				X = 0.270598
+				Y = 0.653282
+				Z = 0.653282
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.159294
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a9ff8a93-b1dd-458c-bf84-bf60aba862f2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_012"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.885775
+				Y = 0.09535
+				Z = 2.916871
+			}
+			Rot = {
+				W = 0
+				X = 0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b4299560-f8aa-4505-8e79-d52a2645208e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_017"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.732719
+				Y = 0.183719
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 1
+				Z = 0
+			}
+			Scl = {
+				X = 0.333136
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3c0ccd03-35a7-41a4-a02d-19d7c2339e02"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_020"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.031944
+				Y = 3.39619
+				Z = 0.124902
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a527b51e-ba53-4a5e-a2bc-41431a375a36"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_010"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.885775
+				Y = 0.238673
+				Z = 2.945653
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1e804367-5d49-419f-9158-af8361778caa"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_028"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.562916
+				Y = 6.345854
+				Z = 0.123583
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.381274
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e4be3cbe-f086-4b01-a837-b23529cf0221"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_014"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.969637
+				Y = 0.126625
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 1
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e0757e37-a33b-48c4-b3cd-b84deb4be993"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_024"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.718097
+				Y = 7.73402
+				Z = 3.107008
+			}
+			Rot = {
+				W = 0
+				X = 0.923879
+				Y = -0.382684
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c735741b-cbc1-48c7-a594-84b66f7a2f78"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_021"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.60687
+				Y = 6.345854
+				Z = 2.960307
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.330332
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "fc851b2c-b31f-4669-a86e-03bd980b878e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_009"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.830838
+				Y = 0.285978
+				Z = 0.121331
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.358327
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0190e053-02f9-4222-8d8b-16592dbf419b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_002"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.474779
+				Y = 0.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1a7fcb20-6e64-438e-b0e9-d9c13330d9d6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_001"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.525221
+				Y = 0.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c911f40c-7a9b-4a03-a2e3-e2771cf2e041"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.525221
+				Y = 0.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b2166e11-c85a-4b3c-9cde-45e2950f009f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_005"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.474779
+				Y = 2.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "399eeb17-7825-4e04-8ef5-2a77ac97b786"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_003"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.525221
+				Y = 2.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "831c8315-71d7-4f42-8712-794db0e699d5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_004"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.525221
+				Y = 2.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5937cc3c-52c1-430c-a530-43d02e8d5e92"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_008"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.474779
+				Y = 4.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1f9b23a1-a53b-4aef-bee5-71067a8953aa"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_006"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.525221
+				Y = 4.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "cb42f63a-d955-41d5-9498-c658b0f1d465"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_007"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.525221
+				Y = 4.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a4d3cdd3-9d0a-4c4d-8f59-80f6cdffcd81"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_010"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.525221
+				Y = 6.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8a4e26aa-a943-44b6-a360-5700abfe0997"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_009"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.525221
+				Y = 6.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ae0daac0-2365-4cc0-9610-18dba7236e21"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_011"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.474779
+				Y = 6.226377
+				Z = 0.072
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a3a64b27-8fe1-4343-b768-d54cb8492d15"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_042"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.712072
+				Y = 2.558077
+				Z = -0.169418
+			}
+			Rot = {
+				W = -0.88118
+				X = 0.472782
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "39e5feaf-ffd2-41b8-8d25-23f9edff05f3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_030"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.988121
+				Y = 4.383381
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b223af58-0ea6-4326-925f-afcee6c6aefb"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_006"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.489182
+				Y = 0.27694
+				Z = 2.960315
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.677497
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "791223d0-b2d3-44f8-99a2-76314d046121"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_020"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.890208
+				Y = 7.700946
+				Z = 1.107008
+			}
+			Rot = {
+				W = 0
+				X = -0.382683
+				Y = 0.92388
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b5b6f5ae-169f-4b49-aadc-b18a7b642382"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_027"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.507707
+				Y = 8.465914
+				Z = 0.123582
+			}
+			Rot = {
+				W = -0.653281
+				X = 0.270598
+				Y = 0.653282
+				Z = 0.270598
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4b786af6-b036-4e5e-8131-6dff059def45"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_016"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.709429
+				Y = 0.399942
+				Z = 2.960307
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ab25a544-d736-45bc-9207-5ee9a8d74420"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_019"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.031944
+				Y = 0.399942
+				Z = 0.124902
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8a3a13f5-54e4-4f70-be65-2387c4cf0ddb"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_015"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.550023
+				Y = 6.232447
+				Z = 3.245009
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 1
+				Z = 0
+			}
+			Scl = {
+				X = 0.333
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "70cacf86-9d7d-4200-a0a2-62531549559a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_035"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.70207
+				Y = 2.411265
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "11959b1a-94ba-4ccc-8245-48fd6321fbfc"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_018"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.709425
+				Y = 0.399942
+				Z = 0.124895
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "92df80bd-d7ce-48e8-9311-c3cbccb92ec6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_017"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.709425
+				Y = 3.39619
+				Z = 0.124895
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0148abf8-c38b-4fa9-94f1-f0b6a423e8f9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_1x4m_01_005"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.839604
+				Y = 7.369563
+				Z = 1.11698
+			}
+			Rot = {
+				W = -0.5
+				X = -0.5
+				Y = 0.5
+				Z = 0.500001
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.162708
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "07655ba3-4c8a-4d69-b185-3b62116f0b33"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_1x4m_01_006"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.555678
+				Y = 7.369564
+				Z = 1.129601
+			}
+			Rot = {
+				W = 0.5
+				X = -0.5
+				Y = 0.500001
+				Z = -0.5
+			}
+			Scl = {
+				X = 0.25
+				Y = 0.25
+				Z = 0.159294
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "14d6cc5e-b57d-4dc1-b9b3-4933d687cf98"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_051"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.774451
+				Y = 4.385513
+				Z = 2.312217
+			}
+			Rot = {
+				W = -0.270598
+				X = -0.270598
+				Y = 0.653281
+				Z = -0.653281
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.25
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f27d03a0-0222-4da3-8c4a-231c19ecd984"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_052"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.774451
+				Y = 2.384991
+				Z = 2.312217
+			}
+			Rot = {
+				W = -0.270598
+				X = -0.270598
+				Y = 0.653281
+				Z = -0.653281
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.25
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d37fa10d-0d20-4525-a072-e97bfe51cc54"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_050"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.921847
+				Y = 2.389546
+				Z = 2.417792
+			}
+			Rot = {
+				W = -0.653281
+				X = 0.653282
+				Y = 0.270598
+				Z = 0.270598
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.25
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c98fb5a6-e3d9-45e0-bf6c-328ac106df2c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_049"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.921848
+				Y = 4.390069
+				Z = 2.41779
+			}
+			Rot = {
+				W = -0.653281
+				X = 0.653282
+				Y = 0.270598
+				Z = 0.270598
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.25
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "43b5712e-0269-44c8-83c5-c57eb71eb218"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_004"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.284728
+				Y = 2.25
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "abd70fb9-c712-4bde-84bd-991bf0aef7e4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_005"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.284728
+				Y = 2.25
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9162dd14-6cb5-483f-9aa9-541bac7fd900"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_006"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.284728
+				Y = 4.25
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0f37866c-c988-4fcc-9223-4c6f024bfa43"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_007"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.284728
+				Y = 4.25
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "14a5ee0a-ac50-4eda-9ff4-e9ad6156d1cd"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_011"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.284728
+				Y = 6.25
+				Z = 1.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b020c3a5-133b-4035-9933-8d0b7f60ec70"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_012"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.284728
+				Y = 6.25
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = -0.707107
+				Y = 0.707107
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 1
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "bb1d080d-b837-4e90-a312-912f62eed25a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_021"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.322103
+				Y = 6.226378
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "70b053f3-2d09-4ae9-b7a1-30fb51d4c720"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_022"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.322103
+				Y = 6.226378
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c142c917-28f4-4d93-9b35-56ed947dd415"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_023"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 6.226378
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3885837e-f1a6-4a21-8406-c5769be7ac02"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_018"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.322103
+				Y = 4.226377
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5b075d2c-a203-4a61-a262-154e14412976"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_019"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.322103
+				Y = 4.226377
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ba5e1086-5103-4af2-8a0a-b4b7f49522c9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_020"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 4.226377
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f1dce7b1-39b1-4e13-b2a7-43d5548e9aa5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_015"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.322103
+				Y = 2.226377
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "dd9ae203-848e-4d81-9708-47346643b2fd"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_016"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.322103
+				Y = 2.226377
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "89343e17-bb2b-4864-83fd-f2ff532e145d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_017"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 2.226377
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7f9f90df-430e-4383-9dec-08072c1c6fc3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_012"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.322103
+				Y = 0.226378
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7f7e9f13-1bd2-4872-bab7-2375ab6f9343"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_013"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.322103
+				Y = 0.226378
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "41dc98a7-e4c4-4555-ba7b-ac8bbd723123"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_floor_wood_4x4m_01_014"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.677897
+				Y = 0.226378
+				Z = 3.072
+			}
+			Rot = {
+				W = -0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "edab007d-3651-4e8e-905b-80964f0c96e3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_041"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.398241
+				Y = 6.338603
+				Z = 2.984437
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 0.75
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "493987d1-4a60-433f-80de-1386a5b29aac"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_023"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.718097
+				Y = 7.73402
+				Z = 1.107008
+			}
+			Rot = {
+				W = 0
+				X = 0.923879
+				Y = -0.382684
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "92b11081-a3ef-43c6-84b4-3a278efe1993"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_040"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.398591
+				Y = 6.338603
+				Z = 2.984438
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.664556
+				Z = 0.75
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "184be7ad-6b08-4add-a930-2dcc67dfe4e1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_014"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.03194
+				Y = 3.39619
+				Z = 2.960314
+			}
+			Rot = {
+				W = 0
+				X = 0.707106
+				Y = 0
+				Z = 0.707107
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3591fb4a-8984-4c0d-92b2-1fede9da7ca0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_022"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.050011
+				Y = 7.443552
+				Z = 3.107008
+			}
+			Rot = {
+				W = 0
+				X = 1
+				Y = -1E-06
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f30a084f-aa6d-4916-8374-f197704cc9d4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_019"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.890208
+				Y = 7.700946
+				Z = 3.107008
+			}
+			Rot = {
+				W = 0
+				X = -0.382683
+				Y = 0.92388
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "071ffa19-e2de-47a5-822f-7a0ca7adc765"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_044"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.040426
+				Y = 2.505152
+				Z = 0.028581
+			}
+			Rot = {
+				W = -0.486711
+				X = 0.873563
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "35b4f0b8-0909-4731-9c99-3c0881dd051f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_025"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.125939
+				Y = 8.200109
+				Z = 0.123581
+			}
+			Rot = {
+				W = -0.653281
+				X = -0.270598
+				Y = 0.653282
+				Z = -0.270598
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c3cf038e-dbdb-4493-87e4-ada7c0e72755"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_003"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.886243
+				Y = 0.26738
+				Z = 0.098
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.25
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9e9aa017-54af-46a0-aaf6-362ed49fc203"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_018"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.732719
+				Y = 0.183719
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 1
+				Z = 0
+			}
+			Scl = {
+				X = 0.333
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7db6f551-30f5-4660-9258-5113b2e77c10"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_002"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.834082
+				Y = 0.26738
+				Z = 0.098
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.25
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0954c1b8-886d-4e89-8a7c-8fbaf9be55f4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_008"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.197269
+				Y = 0.233608
+				Z = 0.121331
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.595434
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ece94d48-acfe-4dd6-8442-5df2870baf09"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_026"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.123527
+				Y = 7.37122
+				Z = 0.123583
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "54dab5f3-b23f-4fe7-90ce-c6695c88c42b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_043"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.712072
+				Y = 6.361644
+				Z = 0.024529
+			}
+			Rot = {
+				W = -0.88118
+				X = 0.472782
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5d53839b-ee50-4f83-8c2a-3e185cb4fe9a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_007"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.830838
+				Y = 0.285978
+				Z = 2.960315
+			}
+			Rot = {
+				W = -0.5
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.365159
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0f9ff71c-636b-405f-8840-fd91a1814677"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_4x4m_01_002"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.978247
+				Y = 7.199716
+				Z = 1.150928
+			}
+			Rot = {
+				W = -0.923879
+				X = 0
+				Y = 0
+				Z = 0.382684
+			}
+			Scl = {
+				X = 0.307382
+				Y = 0.25
+				Z = 0.382946
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4711293b-abac-4d49-999d-6f4a2800cbdc"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_046"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.036676
+				Y = 0.186199
+				Z = -0.181007
+			}
+			Rot = {
+				W = -0.677336
+				X = 0.677336
+				Y = 0.203019
+				Z = 0.203019
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.25
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "fb416fb5-e6de-438a-ae6b-d3d2dba8c791"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_013"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.969637
+				Y = 0.126625
+				Z = 3.25
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 1
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "fe503de1-d7cf-48ad-ba9e-17f0d19f9ea4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_wood_4x4m_01_001"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.464219
+				Y = 6.288771
+				Z = 1.150928
+			}
+			Rot = {
+				W = -0.92388
+				X = 0
+				Y = 0
+				Z = -0.382683
+			}
+			Scl = {
+				X = 0.307382
+				Y = 0.25
+				Z = 0.382946
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a269a5ef-1418-41f7-a2a9-d2bb506a162e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_005"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.65211
+				Y = 0.343578
+				Z = -0.062974
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.25
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "174bf85a-604c-49da-8dec-c683fd4b6182"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_023"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.507707
+				Y = 8.465914
+				Z = 2.960306
+			}
+			Rot = {
+				W = -0.653281
+				X = 0.270598
+				Y = 0.653282
+				Z = 0.270598
+			}
+			Scl = {
+				X = 0.75
+				Y = 0.75
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3d7ba4ac-f401-4dec-b502-e61b469c9e7b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "inn_wall_stone_4x4m_02_021"
+			OverridePoses = {
+			}
+			Path = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.050011
+				Y = 7.443552
+				Z = 1.107008
+			}
+			Rot = {
+				W = 0
+				X = 1
+				Y = -1E-06
+				Z = 0
+			}
+			Scl = {
+				X = 0.5
+				Y = 0.5
+				Z = 0.5
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7548a436-1769-4a98-b97a-dd6cc2fb0d0f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_beam_4m_01_033"
+			OverridePoses = {
+			}
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.70207
+				Y = 6.22715
+				Z = -0.206754
+			}
+			Rot = {
+				W = -0.707107
+				X = 0.707107
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 	]
 	Volumes = [
@@ -11369,6 +16094,3246 @@ units = [
 			3
 		]
 		type = "units/vegetation/jungle/veg_jungle_undergrowth_plant_02_single"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5872bb58-d50e-4ef5-8169-d164c8f09fc3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_024"
+		pos = [
+			1.251475
+			8.074574
+			2.960305
+		]
+		rot = [
+			-0.270598
+			0.653282
+			-0.270598
+			-0.653281
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f8961e12-2f4b-4148-be30-65cf8672dc5d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_047"
+		pos = [
+			0.481739
+			7.329285
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			0.5
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1e59bd9b-521f-47b9-83e3-9137acaeede2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_011"
+		pos = [
+			0.885775
+			0.238673
+			0.053246
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.5
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "90b03c58-326f-4f57-b76e-6e0196bc8c88"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_038"
+		pos = [
+			0.69531
+			4.392718
+			2.984437
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			0.75
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "046e4425-3c0c-49f3-8c58-563b00e3dffc"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_039"
+		pos = [
+			3.694959
+			4.392718
+			2.984437
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			0.75
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7a58590d-1601-49be-9a5f-531030f58f22"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_1x4m_01_003"
+		pos = [
+			2.766039
+			6.228261
+			1.125585
+		]
+		rot = [
+			0.653281
+			0.270598
+			-0.270598
+			-0.653281
+		]
+		scl = [
+			0.25
+			0.25
+			0.162708
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "01410e00-4781-49cf-aa3c-0ad8f98fdea5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_1x4m_01_004"
+		pos = [
+			1.858166
+			7.136133
+			1.112966
+		]
+		rot = [
+			-0.653282
+			-0.270598
+			-0.270598
+			-0.653281
+		]
+		scl = [
+			0.25
+			0.25
+			0.159294
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a5d411bc-3cb2-4514-b1d8-171982a04bed"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_037"
+		pos = [
+			0.695311
+			2.404152
+			2.984437
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			0.75
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "beef19de-cf65-491e-92a0-658339388f2f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_036"
+		pos = [
+			3.69496
+			2.404152
+			2.984437
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			0.75
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "226fda00-aae6-4e80-a287-b311ee8d77b6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_034"
+		pos = [
+			-1.70207
+			4.383381
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9dab8eda-0a97-4eff-84d8-a8874c9fdff2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_022"
+		pos = [
+			2.123527
+			7.37122
+			2.960307
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a5f408e8-5637-42a9-be33-95738360120b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_008"
+		pos = [
+			-1.970145
+			4.25
+			1.25
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1ae7aaeb-a9c5-4ee4-b62a-b9a96f4ff570"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_010"
+		pos = [
+			-1.970145
+			4.25
+			3.25
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3344bf59-49a7-4154-9997-6a0e9b433dbe"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_001"
+		pos = [
+			-1.970145
+			2.25
+			3.25
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "483bb123-60d4-43ea-a9b2-37071acdb7bd"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_002"
+		pos = [
+			-1.970145
+			2.25
+			1.25
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ae5f0771-2ef5-4a20-bfc5-7d29c9e4a5db"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_003"
+		pos = [
+			-1.970145
+			0.25
+			1.25
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9ce098f2-c4ba-4256-bc6a-415938360561"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_009"
+		pos = [
+			-1.970145
+			0.25
+			3.25
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c83b064b-16a3-45d5-888e-4b737796d9a2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_4x4m_01"
+		pos = [
+			0.603294
+			7.246137
+			1.150928
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			0.307382
+			0.25
+			0.382946
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4cd9ddf7-4a8d-4949-a739-d28f2d15bf6b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_048"
+		pos = [
+			1.912313
+			7.329285
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			0.5
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ea5c80d1-ba49-4db5-8df0-ebb0c16622ab"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_016"
+		pos = [
+			-0.550023
+			6.232447
+			1.25
+		]
+		rot = [
+			0
+			1
+			0
+			0
+		]
+		scl = [
+			0.333
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "64a5b8cc-0e8d-489b-90d4-6acf3f2f8766"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_045"
+		pos = [
+			3.028318
+			6.334564
+			0.049087
+		]
+		rot = [
+			0.472782
+			0
+			0
+			-0.88118
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "dcef5122-9aab-493d-8193-36d11a52b227"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_013"
+		pos = [
+			3.03194
+			0.399942
+			2.960314
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9cf495eb-7e42-4746-bf8b-81248050181a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_032"
+		pos = [
+			-0.578149
+			6.341146
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			0.5
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3ea75802-427b-4aa2-8864-8f8aa1a536b1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_031"
+		pos = [
+			2.988121
+			6.22715
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "03d5dfe3-0933-4aa5-b91f-219284ed6c77"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_004"
+		pos = [
+			2.940181
+			0.349189
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1.25
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "0dc0feab-5e86-43d1-9e78-9c059b54a426"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_015"
+		pos = [
+			-1.709429
+			3.39619
+			2.960307
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e4c4e946-260d-4c3c-82d6-0ac8c589f0ee"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_029"
+		pos = [
+			2.988121
+			2.411265
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5207d2a1-51d2-41be-95d8-8be4de6dfaa1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_1x4m_01_002"
+		pos = [
+			0.501011
+			7.119824
+			1.120032
+		]
+		rot = [
+			0.270598
+			0.653282
+			-0.653282
+			-0.270598
+		]
+		scl = [
+			0.25
+			0.25
+			0.162708
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "07747f01-7abf-4244-9573-535f6bd6b6e6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_1x4m_01_001"
+		pos = [
+			-0.406861
+			6.211951
+			1.107413
+		]
+		rot = [
+			0.270598
+			0.653282
+			0.653282
+			0.270598
+		]
+		scl = [
+			0.25
+			0.25
+			0.159294
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a9ff8a93-b1dd-458c-bf84-bf60aba862f2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_012"
+		pos = [
+			0.885775
+			0.09535
+			2.916871
+		]
+		rot = [
+			0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.75
+			0.5
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b4299560-f8aa-4505-8e79-d52a2645208e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_017"
+		pos = [
+			-0.732719
+			0.183719
+			1.25
+		]
+		rot = [
+			0
+			1
+			0
+			0
+		]
+		scl = [
+			0.333136
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3c0ccd03-35a7-41a4-a02d-19d7c2339e02"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_020"
+		pos = [
+			3.031944
+			3.39619
+			0.124902
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a527b51e-ba53-4a5e-a2bc-41431a375a36"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_010"
+		pos = [
+			0.885775
+			0.238673
+			2.945653
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.5
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1e804367-5d49-419f-9158-af8361778caa"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_028"
+		pos = [
+			-0.562916
+			6.345854
+			0.123583
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.381274
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e4be3cbe-f086-4b01-a837-b23529cf0221"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_014"
+		pos = [
+			2.969637
+			0.126625
+			1.25
+		]
+		rot = [
+			0
+			1
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e0757e37-a33b-48c4-b3cd-b84deb4be993"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_024"
+		pos = [
+			1.718097
+			7.73402
+			3.107008
+		]
+		rot = [
+			0.923879
+			-0.382684
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c735741b-cbc1-48c7-a594-84b66f7a2f78"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_021"
+		pos = [
+			-0.60687
+			6.345854
+			2.960307
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.330332
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "fc851b2c-b31f-4669-a86e-03bd980b878e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_009"
+		pos = [
+			-0.830838
+			0.285978
+			0.121331
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.358327
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "0190e053-02f9-4222-8d8b-16592dbf419b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_002"
+		pos = [
+			-0.474779
+			0.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1a7fcb20-6e64-438e-b0e9-d9c13330d9d6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_001"
+		pos = [
+			1.525221
+			0.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c911f40c-7a9b-4a03-a2e3-e2771cf2e041"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01"
+		pos = [
+			3.525221
+			0.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b2166e11-c85a-4b3c-9cde-45e2950f009f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_005"
+		pos = [
+			-0.474779
+			2.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "399eeb17-7825-4e04-8ef5-2a77ac97b786"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_003"
+		pos = [
+			1.525221
+			2.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "831c8315-71d7-4f42-8712-794db0e699d5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_004"
+		pos = [
+			3.525221
+			2.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5937cc3c-52c1-430c-a530-43d02e8d5e92"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_008"
+		pos = [
+			-0.474779
+			4.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1f9b23a1-a53b-4aef-bee5-71067a8953aa"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_006"
+		pos = [
+			1.525221
+			4.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "cb42f63a-d955-41d5-9498-c658b0f1d465"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_007"
+		pos = [
+			3.525221
+			4.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a4d3cdd3-9d0a-4c4d-8f59-80f6cdffcd81"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_010"
+		pos = [
+			3.525221
+			6.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "8a4e26aa-a943-44b6-a360-5700abfe0997"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_009"
+		pos = [
+			1.525221
+			6.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ae0daac0-2365-4cc0-9610-18dba7236e21"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_011"
+		pos = [
+			-0.474779
+			6.226377
+			0.072
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a3a64b27-8fe1-4343-b768-d54cb8492d15"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_042"
+		pos = [
+			-1.712072
+			2.558077
+			-0.169418
+		]
+		rot = [
+			0.472782
+			0
+			0
+			-0.88118
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "39e5feaf-ffd2-41b8-8d25-23f9edff05f3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_030"
+		pos = [
+			2.988121
+			4.383381
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b223af58-0ea6-4326-925f-afcee6c6aefb"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_006"
+		pos = [
+			3.489182
+			0.27694
+			2.960315
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.677497
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "791223d0-b2d3-44f8-99a2-76314d046121"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_020"
+		pos = [
+			0.890208
+			7.700946
+			1.107008
+		]
+		rot = [
+			-0.382683
+			0.92388
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b5b6f5ae-169f-4b49-aadc-b18a7b642382"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_027"
+		pos = [
+			1.507707
+			8.465914
+			0.123582
+		]
+		rot = [
+			0.270598
+			0.653282
+			0.270598
+			-0.653281
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4b786af6-b036-4e5e-8131-6dff059def45"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_016"
+		pos = [
+			-1.709429
+			0.399942
+			2.960307
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ab25a544-d736-45bc-9207-5ee9a8d74420"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_019"
+		pos = [
+			3.031944
+			0.399942
+			0.124902
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "8a3a13f5-54e4-4f70-be65-2387c4cf0ddb"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_015"
+		pos = [
+			-0.550023
+			6.232447
+			3.245009
+		]
+		rot = [
+			0
+			1
+			0
+			0
+		]
+		scl = [
+			0.333
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "70cacf86-9d7d-4200-a0a2-62531549559a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_035"
+		pos = [
+			-1.70207
+			2.411265
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "11959b1a-94ba-4ccc-8245-48fd6321fbfc"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_018"
+		pos = [
+			-1.709425
+			0.399942
+			0.124895
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "92df80bd-d7ce-48e8-9311-c3cbccb92ec6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_017"
+		pos = [
+			-1.709425
+			3.39619
+			0.124895
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "0148abf8-c38b-4fa9-94f1-f0b6a423e8f9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_1x4m_01_005"
+		pos = [
+			1.839604
+			7.369563
+			1.11698
+		]
+		rot = [
+			-0.5
+			0.5
+			0.500001
+			-0.5
+		]
+		scl = [
+			0.25
+			0.25
+			0.162708
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "07655ba3-4c8a-4d69-b185-3b62116f0b33"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_1x4m_01_006"
+		pos = [
+			0.555678
+			7.369564
+			1.129601
+		]
+		rot = [
+			-0.5
+			0.500001
+			-0.5
+			0.5
+		]
+		scl = [
+			0.25
+			0.25
+			0.159294
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_1x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "14d6cc5e-b57d-4dc1-b9b3-4933d687cf98"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_051"
+		pos = [
+			-1.774451
+			4.385513
+			2.312217
+		]
+		rot = [
+			-0.270598
+			0.653281
+			-0.653281
+			-0.270598
+		]
+		scl = [
+			0.5
+			0.25
+			0.5
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f27d03a0-0222-4da3-8c4a-231c19ecd984"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_052"
+		pos = [
+			-1.774451
+			2.384991
+			2.312217
+		]
+		rot = [
+			-0.270598
+			0.653281
+			-0.653281
+			-0.270598
+		]
+		scl = [
+			0.5
+			0.25
+			0.5
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d37fa10d-0d20-4525-a072-e97bfe51cc54"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_050"
+		pos = [
+			2.921847
+			2.389546
+			2.417792
+		]
+		rot = [
+			0.653282
+			0.270598
+			0.270598
+			-0.653281
+		]
+		scl = [
+			0.5
+			0.25
+			0.5
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c98fb5a6-e3d9-45e0-bf6c-328ac106df2c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_049"
+		pos = [
+			2.921848
+			4.390069
+			2.41779
+		]
+		rot = [
+			0.653282
+			0.270598
+			0.270598
+			-0.653281
+		]
+		scl = [
+			0.5
+			0.25
+			0.5
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "43b5712e-0269-44c8-83c5-c57eb71eb218"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_004"
+		pos = [
+			3.284728
+			2.25
+			1.25
+		]
+		rot = [
+			-0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "abd70fb9-c712-4bde-84bd-991bf0aef7e4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_005"
+		pos = [
+			3.284728
+			2.25
+			3.25
+		]
+		rot = [
+			-0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9162dd14-6cb5-483f-9aa9-541bac7fd900"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_006"
+		pos = [
+			3.284728
+			4.25
+			3.25
+		]
+		rot = [
+			-0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "0f37866c-c988-4fcc-9223-4c6f024bfa43"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_007"
+		pos = [
+			3.284728
+			4.25
+			1.25
+		]
+		rot = [
+			-0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "14a5ee0a-ac50-4eda-9ff4-e9ad6156d1cd"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_011"
+		pos = [
+			3.284728
+			6.25
+			1.25
+		]
+		rot = [
+			-0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b020c3a5-133b-4035-9933-8d0b7f60ec70"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_012"
+		pos = [
+			3.284728
+			6.25
+			3.25
+		]
+		rot = [
+			-0.707107
+			0.707107
+			0
+			0
+		]
+		scl = [
+			0.5
+			1
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "bb1d080d-b837-4e90-a312-912f62eed25a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_021"
+		pos = [
+			-2.322103
+			6.226378
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "70b053f3-2d09-4ae9-b7a1-30fb51d4c720"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_022"
+		pos = [
+			-0.322103
+			6.226378
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c142c917-28f4-4d93-9b35-56ed947dd415"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_023"
+		pos = [
+			1.677897
+			6.226378
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3885837e-f1a6-4a21-8406-c5769be7ac02"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_018"
+		pos = [
+			-2.322103
+			4.226377
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5b075d2c-a203-4a61-a262-154e14412976"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_019"
+		pos = [
+			-0.322103
+			4.226377
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ba5e1086-5103-4af2-8a0a-b4b7f49522c9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_020"
+		pos = [
+			1.677897
+			4.226377
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f1dce7b1-39b1-4e13-b2a7-43d5548e9aa5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_015"
+		pos = [
+			-2.322103
+			2.226377
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "dd9ae203-848e-4d81-9708-47346643b2fd"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_016"
+		pos = [
+			-0.322103
+			2.226377
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "89343e17-bb2b-4864-83fd-f2ff532e145d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_017"
+		pos = [
+			1.677897
+			2.226377
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7f9f90df-430e-4383-9dec-08072c1c6fc3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_012"
+		pos = [
+			-2.322103
+			0.226378
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7f7e9f13-1bd2-4872-bab7-2375ab6f9343"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_013"
+		pos = [
+			-0.322103
+			0.226378
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "41dc98a7-e4c4-4555-ba7b-ac8bbd723123"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_floor_wood_4x4m_01_014"
+		pos = [
+			1.677897
+			0.226378
+			3.072
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			-0.707107
+		]
+		scl = [
+			0.5
+			0.5
+			1
+		]
+		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "edab007d-3651-4e8e-905b-80964f0c96e3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_041"
+		pos = [
+			3.398241
+			6.338603
+			2.984437
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			0.75
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "493987d1-4a60-433f-80de-1386a5b29aac"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_023"
+		pos = [
+			1.718097
+			7.73402
+			1.107008
+		]
+		rot = [
+			0.923879
+			-0.382684
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "92b11081-a3ef-43c6-84b4-3a278efe1993"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_040"
+		pos = [
+			0.398591
+			6.338603
+			2.984438
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.664556
+			0.75
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "184be7ad-6b08-4add-a930-2dcc67dfe4e1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_014"
+		pos = [
+			3.03194
+			3.39619
+			2.960314
+		]
+		rot = [
+			0.707106
+			0
+			0.707107
+			0
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3591fb4a-8984-4c0d-92b2-1fede9da7ca0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_022"
+		pos = [
+			0.050011
+			7.443552
+			3.107008
+		]
+		rot = [
+			1
+			-1E-06
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f30a084f-aa6d-4916-8374-f197704cc9d4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_019"
+		pos = [
+			0.890208
+			7.700946
+			3.107008
+		]
+		rot = [
+			-0.382683
+			0.92388
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "071ffa19-e2de-47a5-822f-7a0ca7adc765"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_044"
+		pos = [
+			3.040426
+			2.505152
+			0.028581
+		]
+		rot = [
+			0.873563
+			0
+			0
+			-0.486711
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "35b4f0b8-0909-4731-9c99-3c0881dd051f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_025"
+		pos = [
+			1.125939
+			8.200109
+			0.123581
+		]
+		rot = [
+			-0.270598
+			0.653282
+			-0.270598
+			-0.653281
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c3cf038e-dbdb-4493-87e4-ada7c0e72755"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_003"
+		pos = [
+			0.886243
+			0.26738
+			0.098
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1.25
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9e9aa017-54af-46a0-aaf6-362ed49fc203"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_018"
+		pos = [
+			-0.732719
+			0.183719
+			3.25
+		]
+		rot = [
+			0
+			1
+			0
+			0
+		]
+		scl = [
+			0.333
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7db6f551-30f5-4660-9258-5113b2e77c10"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_002"
+		pos = [
+			-0.834082
+			0.26738
+			0.098
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1.25
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "0954c1b8-886d-4e89-8a7c-8fbaf9be55f4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_008"
+		pos = [
+			3.197269
+			0.233608
+			0.121331
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.595434
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ece94d48-acfe-4dd6-8442-5df2870baf09"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_026"
+		pos = [
+			2.123527
+			7.37122
+			0.123583
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "54dab5f3-b23f-4fe7-90ce-c6695c88c42b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_043"
+		pos = [
+			-1.712072
+			6.361644
+			0.024529
+		]
+		rot = [
+			0.472782
+			0
+			0
+			-0.88118
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5d53839b-ee50-4f83-8c2a-3e185cb4fe9a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_007"
+		pos = [
+			-0.830838
+			0.285978
+			2.960315
+		]
+		rot = [
+			0.5
+			0.5
+			0.5
+			-0.5
+		]
+		scl = [
+			0.75
+			0.365159
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "0f9ff71c-636b-405f-8840-fd91a1814677"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_4x4m_01_002"
+		pos = [
+			1.978247
+			7.199716
+			1.150928
+		]
+		rot = [
+			0
+			0
+			0.382684
+			-0.923879
+		]
+		scl = [
+			0.307382
+			0.25
+			0.382946
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4711293b-abac-4d49-999d-6f4a2800cbdc"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_046"
+		pos = [
+			3.036676
+			0.186199
+			-0.181007
+		]
+		rot = [
+			0.677336
+			0.203019
+			0.203019
+			-0.677336
+		]
+		scl = [
+			1
+			1
+			1.25
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "fb416fb5-e6de-438a-ae6b-d3d2dba8c791"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_013"
+		pos = [
+			2.969637
+			0.126625
+			3.25
+		]
+		rot = [
+			0
+			1
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "fe503de1-d7cf-48ad-ba9e-17f0d19f9ea4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_wood_4x4m_01_001"
+		pos = [
+			-0.464219
+			6.288771
+			1.150928
+		]
+		rot = [
+			0
+			0
+			-0.382683
+			-0.92388
+		]
+		scl = [
+			0.307382
+			0.25
+			0.382946
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_wood_4x4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a269a5ef-1418-41f7-a2a9-d2bb506a162e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_005"
+		pos = [
+			-1.65211
+			0.343578
+			-0.062974
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1.25
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "174bf85a-604c-49da-8dec-c683fd4b6182"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_023"
+		pos = [
+			1.507707
+			8.465914
+			2.960306
+		]
+		rot = [
+			0.270598
+			0.653282
+			0.270598
+			-0.653281
+		]
+		scl = [
+			0.75
+			0.75
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3d7ba4ac-f401-4dec-b502-e61b469c9e7b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "inn_wall_stone_4x4m_02_021"
+		pos = [
+			0.050011
+			7.443552
+			1.107008
+		]
+		rot = [
+			1
+			-1E-06
+			0
+			0
+		]
+		scl = [
+			0.5
+			0.5
+			0.5
+		]
+		type = "units/architecture/inn/modular_assets/inn_wall_stone_4x4m_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7548a436-1769-4a98-b97a-dd6cc2fb0d0f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_beam_4m_01_033"
+		pos = [
+			-1.70207
+			6.22715
+			-0.206754
+		]
+		rot = [
+			0.707107
+			0
+			0
+			-0.707107
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
