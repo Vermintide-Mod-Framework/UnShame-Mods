@@ -32,8 +32,8 @@ Custom code. Vermintide 2 still has Vermintide 1's `RoomHandler`, `RoomManagerSe
   are moved out in front of its door first, and its candle flames and other effects are turned off.
 - [x] A room's door opens when the room comes and closes when it goes, as Vermintide 1's stories swing it, with its sound.
   While the room is gone, a blocker stops players in the doorway and black fog hides it.
-- [x] Players spawn in their room, at the spawn point in its level, which Vermintide 1 has there. Bots have no room and spawn
-  at the inn's spawn points.
+- [x] Players spawn in their room, at the spawn point in its level, which Vermintide 1 has there. A player without a room, such
+  as a fifth one, spawns at the inn's spawn points.
 - [x] Each room's shell: Vermintide 1's unit `cdbe953451525322` isn't in Vermintide 2, so each hero's room level has one built
   in the editor, as Vermintide 1 has it in each.
 
@@ -78,7 +78,6 @@ Left out:
 - potions and bombs;
 - Olesya herself (`chr_npc_ferry_lady_upgraded`), and the keep's flow that moves her and plays her lines;
 - the keep's rune effects on the lodestone;
-- spawn points for coming back from weaves (`from_game_mode = "weave"`): players come back at the default ones.
 
 ## 4. Chaos Wastes and Versus in the cellar
 
@@ -91,8 +90,8 @@ own copy of a door unit, with the interaction and an outline:
 
 ## Also needed
 
-- [x] Spawn points: the inn has 4 for the default case and 4 each for coming back from the Chaos Wastes and Versus
-  (`from_game_mode` of `"deus"` and `"versus"`).
+- [x] Spawn points: the inn has 4, which the game gives each slot before its room comes. Players coming back from the Chaos
+  Wastes, Versus or weaves spawn in their rooms like everyone else.
 - [x] The idle camera, which shows while a player has no hero (when swapping heroes): the inn's camera, as the keep sets its
   own from its flow.
 - [x] Shadows: the game gives shadows to only one or two lights at a time, so only the chandelier and the fireplace's lights
@@ -100,7 +99,7 @@ own copy of a door unit, with the interaction and an outline:
 - [x] Sound: ambience, music and reverb. The inn's sound environment has Vermintide 1's small room reverb and the keep's room tone, its
   emitters play the keep's sounds, and the level sets the keep's rainy weather for them. Vermintide 1's inn music isn't in
   Vermintide 2: the mod's own bank plays the six of its tracks that are on the soundtrack, in random order as Vermintide 1
-  does, and a louder copy of the keep's rooftop rain.
+  does.
 - [x] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
   compiled, and only the names of the game functions it calls can be read. What it did, and where it stands:
   - [x] Lohner's lines, now the keep's.
