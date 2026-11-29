@@ -101,16 +101,20 @@ own copy of a door unit, with the interaction and an outline:
   own from its flow.
 - [x] Shadows: the game gives shadows to only one or two lights at a time, so only the chandelier and the fireplace's lights
   cast them.
-- [ ] The names of places on the HUD (`location_keep_*`), which come from volumes.
-- [ ] The keep's flow: its `networked_boolean` units and its music events.
 - [x] Sound: ambience, music and reverb. The inn's sound environment has an interior reverb and the keep's room tone, its
   emitters play the keep's sounds, and the level sets the keep's rainy weather for them. Vermintide 1's inn music isn't in
   Vermintide 2: the mod's own bank plays the six of its tracks that are on the soundtrack, in random order as Vermintide 1
   does, and a louder copy of the keep's rooftop rain.
 - [ ] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
-  compiled, and only the names of the game functions it calls can be read: the inn's progression by act and the completion
-  banners, the pub brawl, Lohner's lines, tutorial messages, sound and environment volumes, and camera shakes. The keep's
-  systems do most of these in Vermintide 2.
+  compiled, and only the names of the game functions it calls can be read. What it did, and where it stands:
+  - [ ] The inn's acts: Vermintide 1 shows and hides the inn's `flow_` object sets as the story goes on (`flow_act_01`,
+    `flow_act_02`, `flow_act_03`, `flow_act_clear`, `flow_prologue`, `flow_last_stand`, and the DLC ones). Vermintide 2
+    hides every `flow_` set when a level starts, until the level's flow shows it, so their 249 units are hidden in game.
+  - [ ] The completion banners (see Cosmetics).
+  - [x] Lohner's lines, now the keep's.
+  - [x] The sound and environment volumes.
+  - [x] The room doors' stories.
+  - [ ] The pub brawl, tutorial messages and camera shakes.
 - [x] Building the mod: `vmb resolve-sources` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order
