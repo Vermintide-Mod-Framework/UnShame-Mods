@@ -1,3 +1,28 @@
-events = {
-	Play_red_moon_inn_rain_on_roof = { attenuation_max = 15 duration_type = "Infinite" duration_min = 0 duration_max = 0 positioning = "3D" }
+aux_buses = [
+]
+banks = {
+	red_moon_inn_rain = {
+		events = [
+			"Play_red_moon_inn_rain_on_roof"
+		]
+	}
 }
+buses = [
+]
+events = {
+	Play_red_moon_inn_rain_on_roof = {
+		attenuation_max = 15
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Infinite"
+		positioning = "3D"
+	}
+}
+parameters = [
+]
+state_groups = {
+}
+switch_groups = {
+}
+triggers = [
+]

@@ -137,10 +137,16 @@ def main():
     with open(os.path.join(out, BANK + '.wwise_bank'), 'wb') as f:
         f.write(struct.pack('<I', 1) + b'win32'.ljust(32, b'\0') + struct.pack('<Q', len(bank)) + bank)
 
-    # What the engine knows of the event: the original's reach, and it loops until it is stopped
+    # What the engine knows of the event: the original's reach, and it loops until it is stopped. The editor looks events
+    # up in the list of each bank's events. Written in the same layout as the SDK's exporter.
     with open(os.path.join(out, BANK + '.wwise_metadata'), 'w', newline='\n') as f:
-        f.write('events = {\n\t%s = { attenuation_max = 15 duration_type = "Infinite" duration_min = 0 duration_max = 0 '
-                'positioning = "3D" }\n}\n' % EVENT)
+        f.write('aux_buses = [\n]\nbanks = {\n\t%s = {\n\t\tevents = [\n\t\t\t"%s"\n\t\t]\n\t}\n}\nbuses = [\n]\n'
+                'events = {\n\t%s = {\n\t\tattenuation_max = 15\n\t\tduration_max = 0\n\t\tduration_min = 0\n'
+                '\t\tduration_type = "Infinite"\n\t\tpositioning = "3D"\n\t}\n}\nparameters = [\n]\nstate_groups = {\n}\n'
+                'switch_groups = {\n}\ntriggers = [\n]\n' % (BANK, EVENT, EVENT))
+
+    with open(os.path.join(out, BANK + '.wwise_bank_metadata'), 'w', newline='\n') as f:
+        f.write('events = [\n\t"%s"\n]' % EVENT)
 
     with open(os.path.join(out, BANK + '.wwise_dep'), 'w', newline='\n') as f:
         f.write('win32 = {\n\tbanks = [\n\t\t"%s"\n\t]\n\tstreams = [\n\t]\n\tmetadata = "%s"\n}\n' % (name, name))
