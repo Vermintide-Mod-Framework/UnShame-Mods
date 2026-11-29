@@ -439,6 +439,7 @@ shaders/env_vc_r_blend.material
 shaders/env_vc_r_blend_parallax.material
 shaders/env_veg_foliage_grass.material
 shaders/env_veg_foliage_sway.material
+shaders/env_veg_undergrowth_02_sway.material
 shaders/env_window_solid.material
 shaders/env_window_solid_02.material
 shaders/env_world_space_proj_ground.material
@@ -1372,6 +1373,7 @@ units/materials/v/veg_tree_bark_birch_02.material
 units/materials/v/veg_tree_end_01.material
 units/materials/v/veg_undergrowth_01.material
 units/materials/v/veg_undergrowth_01_grass.material
+units/materials/v/veg_undergrowth_clovers_01.material
 units/materials/w/waterpuddles_01_noop.material
 units/materials/w/weapon_keep_02.material
 units/materials/w/weapon_keep_03.material
@@ -2517,6 +2519,10 @@ units/textures/v/veg_undergrowth_01_df.png
 units/textures/v/veg_undergrowth_01_df.texture
 units/textures/v/veg_undergrowth_01_nm.png
 units/textures/v/veg_undergrowth_01_nm.texture
+units/textures/v/veg_undergrowth_clovers_01_df.png
+units/textures/v/veg_undergrowth_clovers_01_df.texture
+units/textures/v/veg_undergrowth_clovers_01_nm.png
+units/textures/v/veg_undergrowth_clovers_01_nm.texture
 units/textures/v/veg_wind_wave_01_nm.png
 units/textures/v/veg_wind_wave_01_nm.texture
 units/textures/w/fine_wood_df.png
@@ -2600,6 +2606,9 @@ units/textures/w/wpn_snare_nm.texture
 units/trophies/grey_seer_trophy.bsi
 units/trophies/grey_seer_trophy.physics
 units/trophies/grey_seer_trophy.unit
+units/vegetation/jungle/veg_jungle_undergrowth_plant_02_single.bsi
+units/vegetation/jungle/veg_jungle_undergrowth_plant_02_single.physics
+units/vegetation/jungle/veg_jungle_undergrowth_plant_02_single.unit
 units/vegetation/veg_dead_twigs/veg_dead_twigs_02.bsi
 units/vegetation/veg_dead_twigs/veg_dead_twigs_02.unit
 units/weapons/player/wpn_brw_skullstaff/textures/wpn_brw_3rdp_skullstaff_df.png

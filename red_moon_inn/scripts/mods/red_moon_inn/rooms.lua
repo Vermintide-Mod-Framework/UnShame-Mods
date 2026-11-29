@@ -133,8 +133,31 @@ local function room_level_name(profile_index)
 	end
 end
 
+-- Temporary, for testing: when on, every anchor has a room, each with a different hero's
+local show_all = false
+
+local function all_rooms()
+	local wanted = {}
+	local room_id = 1
+
+	for profile_index = 1, #SPProfiles do
+		local level_name = room_level_name(profile_index)
+
+		if level_name and anchors[room_id] then
+			wanted[room_id] = level_name
+			room_id = room_id + 1
+		end
+	end
+
+	return wanted
+end
+
 -- The room each slot should have: the level of the hero of the player in it
 local function wanted_rooms()
+	if show_all then
+		return all_rooms()
+	end
+
 	local wanted = {}
 	local party_manager = Managers.party
 
@@ -221,6 +244,14 @@ end
 Rooms.forget = function ()
 	rooms = {}
 	anchors = nil
+	show_all = false
+end
+
+-- Temporary, for testing: turns every anchor's room on or off
+Rooms.toggle_all = function ()
+	show_all = not show_all
+
+	return show_all
 end
 
 return Rooms

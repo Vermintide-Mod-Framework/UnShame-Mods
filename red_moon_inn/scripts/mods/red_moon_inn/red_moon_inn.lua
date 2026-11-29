@@ -177,6 +177,17 @@ end)
 
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 
+-- Temporary, for testing: spawns every room, each with a different hero's, which opens their doors
+mod:command("rmi_rooms", "Spawn and open all rooms, or go back to the players' rooms", function ()
+	local handler = Managers.level_transition_handler
+	if not handler or handler:get_current_level_key() ~= INN_KEY then
+		mod:echo("The rooms are in the Red Moon Inn.")
+		return
+	end
+
+	mod:echo(rooms.toggle_all() and "All rooms on" or "Players' rooms only")
+end)
+
 mod.update = function (dt)
 	rooms.update(INN_KEY, dt)
 end
