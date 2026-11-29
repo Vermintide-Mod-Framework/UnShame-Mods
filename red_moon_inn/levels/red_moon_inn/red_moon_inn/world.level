@@ -1838,6 +1838,42 @@ editor_metadata = {
 				ToItem = "Stop"
 				ToNode = "6b12a1cd-c06e-4283-873e-340b075e927f"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "20194fc6-6d85-489a-bbac-d149d2382d06"
+				Priority = 0
+				ToItem = "disable"
+				ToNode = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "db0bcdad-d3bf-49fa-b735-31825f49cc60"
+				Priority = 0
+				ToItem = "Start"
+				ToNode = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+				Id = "0bbf9114-5f52-47d4-9c6f-a89969069c09"
+				Priority = 0
+				ToItem = "enable"
+				ToNode = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+				Id = "861d6266-6373-48d4-bfdd-2753a7766194"
+				Priority = 0
+				ToItem = "Stop"
+				ToNode = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+			}
 		]
 		Groups = [
 		]
@@ -7473,6 +7509,80 @@ editor_metadata = {
 				ReturnValues = [
 				]
 				Width = 220
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+				InEvents = [
+					"disable"
+					"enable"
+				]
+				InVariableNames = [
+				]
+				InVariables = [
+				]
+				NodeLocation = {
+					X = 880
+					Y = -1000
+				}
+				OutEvents = [
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "b9c07fe9-608c-5336-ad5c-ea4b07afb4e6"
+				}
+				Type = "core/units/wwise_source"
+				Unit = {
+				}
+				Width = 280
+			}
+			{
+				Class = "Stingray.Flow.FlowSubroutine"
+				Disable = {
+				}
+				Enable = {
+				}
+				Flow = {
+					Value = "subflow/random_loop_timer"
+				}
+				Id = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+				InEvents = [
+					"Start"
+					"Stop"
+				]
+				InVariableNames = [
+					"Max Time"
+					"Min Time"
+				]
+				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 40
+					}
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+						Value = 5
+					}
+				]
+				NodeLocation = {
+					X = 480
+					Y = -1000
+				}
+				OutEvents = [
+					"Out"
+				]
+				OutVariableNames = [
+					"Loop Count"
+				]
+				OutVariables = [
+					{
+						Class = "Stingray.Flow.OutVariableFloat"
+					}
+				]
+				Width = 280
 			}
 		]
 	}
@@ -63098,6 +63208,16 @@ flow = {
 						id = "f864380a-977e-4b0a-8d05-9cf450bf5f8c:0"
 						node = "f864380a-977e-4b0a-8d05-9cf450bf5f8c"
 					}
+					{
+						event = 0
+						id = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c:0"
+						node = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+					}
+					{
+						event = 0
+						id = "94116cd3-dac7-476d-a8f9-292f9001c51d:0"
+						node = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -68558,6 +68678,61 @@ flow = {
 					type = "string"
 				}
 			]
+		}
+		{
+			id = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+			in_event_index = [
+				"disable"
+				"enable"
+			]
+			out_event_index = [
+			]
+			type = "level_unit"
+			variable_values = {
+				set_unit = {
+					id = "b9c07fe9-608c-5336-ad5c-ea4b07afb4e6"
+				}
+				unit = null
+			}
+		}
+		{
+			id = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+			in_event_index = [
+				"Start"
+				"Stop"
+			]
+			in_variables = {
+				max_time = {
+					type = "float"
+				}
+				min_time = {
+					type = "float"
+				}
+			}
+			out_event_index = [
+				"Out"
+			]
+			out_events = {
+				out = [
+					{
+						event = 1
+						id = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c:1"
+						node = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+					}
+					{
+						event = 1
+						id = "94116cd3-dac7-476d-a8f9-292f9001c51d:1"
+						node = "94116cd3-dac7-476d-a8f9-292f9001c51d"
+					}
+				]
+			}
+			type = "flow_subroutine"
+			variable_values = {
+				flow = "subflow/random_loop_timer"
+				loop_count = null
+				max_time = 40
+				min_time = 5
+			}
 		}
 	]
 }
