@@ -1,7 +1,5 @@
 local mod = get_mod("red_moon_inn_extras")
 
--- Chat commands for testing The Red Moon Inn mod (red_moon_inn). They use that mod's code, which they reach through
--- get_mod("red_moon_inn").
 local inn = get_mod("red_moon_inn")
 
 local function in_inn()
@@ -16,7 +14,7 @@ local function in_inn()
 	return true
 end
 
--- Shows the event noticeboard without a live event: sends the level the flow event the backend sends during one
+-- Sends the flow event the backend sends during a live event
 mod:command("rmi_noticeboard", mod:localize("noticeboard_command"), function (state)
 	if not in_inn() then
 		return
@@ -28,7 +26,6 @@ mod:command("rmi_noticeboard", mod:localize("noticeboard_command"), function (st
 	mod:echo(event)
 end)
 
--- Spawns every room, each with a different hero's, which opens their doors
 mod:command("rmi_rooms", mod:localize("rooms_command"), function ()
 	if not in_inn() then
 		return

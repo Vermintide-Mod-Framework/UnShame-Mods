@@ -1,24 +1,22 @@
 local mod = get_mod("red_moon_inn")
 
--- The heroes' rooms, as in Vermintide 1: each player's hero has a room, a level of its own that is spawned at one of the inn's
--- room anchors. A player's room is the anchor with the number of their slot in the party. The game syncs the slots and each
--- player's hero, so every machine spawns the same rooms by itself.
+-- The heroes' rooms, as in Vermintide 1. Each hero's room is a separate level, spawned at one of the inn's room anchors.
+-- A player's room uses the anchor with the same number as their party slot. The game already syncs slots and heroes, so
+-- every machine spawns the same rooms by itself, without any network messages.
 local rooms = {}
 
--- The anchors by room id: the inn's units with room_id script data. A room faces away from its anchor, as the game's
--- RoomHandler places it.
+-- A room is spawned facing away from its anchor, as the game's RoomHandler does it
 local anchors = nil
 
--- A room's door is the inn's door nearest its anchor. It opens when the room comes and closes when it goes, as Vermintide 1's
--- stories swing it. The door's pivot is on its hinge, so it swings by turning about its pivot.
+-- The door's pivot is on its hinge, so rotating the door swings it
 local DOOR = "units/architecture/generic/doors/generic_wood_door_01"
--- How far from its anchor a room's door can be, in meters
 local DOOR_DISTANCE = 1.5
 local DOOR_OPEN_SOUND = "Play_props_generic_wooden_door_open"
 local DOOR_CLOSE_SOUND = "Play_props_generic_wooden_door_close"
 
--- Vermintide 1's stories for each room's door, by room id: the door's turn from its place in the level, in radians, from the
--- start to the end of the story, the curve's tangents at its start and end, and the story's length in seconds
+-- How each room's door swings, by room id, taken from Vermintide 1's animations. Each entry is: the door's angle at the
+-- start and at the end in radians, relative to its closed position, the curve's tangent at the start and at the end, and
+-- how long the swing takes in seconds.
 local DOOR_SWINGS = {
 	{
 		open = { 0, -2.1740, 0, -1.1148, 1 },
@@ -81,7 +79,7 @@ local function find_anchors(level)
 		end
 	end
 
-	-- Each doorway has a blocker that stops players, and black fog planes behind the door, which start on
+	-- The blockers and fog planes are on when the level loads
 	for _, unit in ipairs(units) do
 		local anchor = Unit.has_data(unit, "door_blocker_room_id") and anchors[Unit.get_data(unit, "door_blocker_room_id")]
 
@@ -99,8 +97,8 @@ local function find_anchors(level)
 	end
 end
 
--- The doorway is blocked while the room is gone, so no one walks in while the door closes, and black fog hides that
--- the room isn't there
+-- While a room is gone, its doorway is blocked so nobody walks in while the door is closing, and black fog hides the
+-- empty space behind it.
 local BLOCKER_ACTOR = "mover_blocker"
 
 local function set_blocked(anchor, blocked)
@@ -119,8 +117,8 @@ local function set_blocked(anchor, blocked)
 	end
 end
 
--- A hero's mover is a capsule with this radius (chr_third_person_base.physics), so a player this close to the blocker is
--- caught in it when it comes back, and can walk through it
+-- A hero's collision is a capsule with this radius, set in chr_third_person_base.physics. A player this close to the
+-- blocker when it turns on ends up inside it, and can then walk through it.
 local MOVER_RADIUS = 0.6
 local BLOCKER_MARGIN = MOVER_RADIUS
 
@@ -140,14 +138,12 @@ local function in_doorway(anchor, position)
 		and math.abs(Vector3.dot(offset, Quaternion.up(rotation))) < half_size.z + BLOCKER_MARGIN
 end
 
--- A cubic Hermite curve from a to b with tangents ta and tb, at t from 0 to 1
 local function hermite(a, b, ta, tb, t)
 	local t2, t3 = t * t, t * t * t
 
 	return (2 * t3 - 3 * t2 + 1) * a + (t3 - 2 * t2 + t) * ta + (-2 * t3 + 3 * t2) * b + (t3 - t2) * tb
 end
 
--- A door starts its story when its room comes or goes, with the sound of a wooden door opening or closing
 local function swing_doors(world, dt)
 	for room_id, anchor in pairs(anchors) do
 		local door = anchor.door
@@ -181,7 +177,7 @@ local function swing_doors(world, dt)
 	end
 end
 
--- Each hero's room profile names Vermintide 1's level, which the mod has under its own folder
+-- The game's room profiles still name each hero's room level from Vermintide 1. The mod has those levels in its own folder.
 local function room_level_name(profile_index)
 	local profile = SPProfiles[profile_index]
 	local room_profile = profile and profile.room_profile
@@ -191,7 +187,7 @@ local function room_level_name(profile_index)
 	end
 end
 
--- For testing, with the extras mod's /rmi_rooms: when on, every anchor has a room, each with a different hero's
+-- For testing with the extras mod's /rmi_rooms. When on, every anchor gets a room, each for a different hero.
 local show_all = false
 
 local function all_rooms()
@@ -210,7 +206,6 @@ local function all_rooms()
 	return wanted
 end
 
--- The room each slot should have: the level of the hero of the player in it
 local function wanted_rooms()
 	if show_all then
 		return all_rooms()
@@ -232,16 +227,16 @@ local function wanted_rooms()
 	return wanted
 end
 
--- How far in front of a room's anchor players are moved out to, in meters: past the door frame, which reaches about 0.6 m out,
--- by a mover's radius
+-- How far in front of a room's anchor players are moved, in meters. The door frame reaches about 0.6 m out, and a player
+-- needs their collision radius of space beyond it.
 local MOVE_OUT_DISTANCE = 0.6 + MOVER_RADIUS
 
--- A player in a room that goes would fall through it. As in Vermintide 1, the players in the room's volume are moved out first:
--- here to just in front of the room's anchor, away from its door. So are players in the doorway, who the blocker would catch.
--- Each machine moves the players it controls, and the server its bots.
+-- Players inside a room would fall when it goes, so they are moved out first, as in Vermintide 1. They are moved to just
+-- outside the room's door. Players standing in the doorway are moved too, so the blocker doesn't trap them. Each machine
+-- moves only the players it controls.
 local function move_out(room, anchor)
 	local is_server = Managers.player.is_server
-	-- (a room faces away from its anchor)
+	-- The room faces away from its anchor, so "out" is backwards from the room's rotation
 	local position = anchor.position:unbox() - Quaternion.forward(anchor.rotation:unbox()) * MOVE_OUT_DISTANCE
 
 	for _, player in pairs(Managers.player:players()) do
@@ -257,10 +252,9 @@ local function move_out(room, anchor)
 	end
 end
 
--- Each room's level has Vermintide 1's spawn point for its player
 local SPAWN_POINT = "units/hub_elements/coop_spawnpoint"
 
--- Whether a room's level is being spawned, for its units' flow that runs while it is
+-- A room's units' flow can run while its level is being spawned
 local spawning_room = false
 
 local function find_spawn_point(level)
@@ -282,14 +276,14 @@ local function update_rooms(world)
 			move_out(room, anchors[room_id])
 			set_blocked(anchors[room_id], true)
 
-			-- Effects such as the candles' flames stay in the world when their unit goes. The units turn them off, as when
-			-- the game hides them in an object set.
+			-- Effects like candle flames stay in the world when their unit is destroyed. This event makes the units turn
+			-- them off. The game sends the same event when it hides units.
 			for _, unit in ipairs(Level.units(room.level)) do
 				Unit.flow_event(unit, "unit_object_set_disabled")
 			end
 
 			World.destroy_level(world, room.level)
-			-- (the inn's flow can follow the rooms, as with the game's RoomHandler)
+			-- Lets the inn's level flow react to rooms, as the game's RoomHandler does
 			LevelHelper:flow_event(world, "room_" .. tostring(room_id) .. "_destroyed")
 
 			rooms[room_id] = nil
@@ -321,7 +315,6 @@ local function update_rooms(world)
 	end
 end
 
--- The inn's world, with the anchors found, while the game is in the inn
 local function inn_world(inn_key)
 	local handler = Managers.level_transition_handler
 
@@ -340,7 +333,6 @@ end
 
 local Rooms = {}
 
--- Every frame in the inn: rooms come and go with the players and the heroes they play
 Rooms.update = function (inn_key, dt)
 	local world = inn_world(inn_key)
 
@@ -350,9 +342,8 @@ Rooms.update = function (inn_key, dt)
 	end
 end
 
--- A player spawns in their room, at its spawn point. The room may not be there yet, as the player's slot and hero can
--- come in the same frame as their spawn, so the rooms are brought up to date first. The server picks the spawn point,
--- and each client brings its rooms up to date before it spawns its player there.
+-- A player's slot and hero can arrive in the same frame as their spawn, so the room may not exist yet. The rooms are
+-- updated first to make sure it does. Clients do the same before spawning their player.
 Rooms.spawn_point = function (inn_key, slot_id)
 	local world = inn_world(inn_key)
 
@@ -370,7 +361,7 @@ Rooms.spawn_point = function (inn_key, slot_id)
 	end
 end
 
--- Whether a unit is one of the rooms'. Its flow may run while its room is spawned, or later.
+-- A unit's flow may run while its room is being spawned or later, so both cases are checked
 Rooms.has_unit = function (unit)
 	if spawning_room then
 		return true
@@ -393,14 +384,14 @@ Rooms.bring_up_to_date = function (inn_key)
 	end
 end
 
--- The rooms go with the inn's world when the game leaves it
+-- The rooms are destroyed with the inn's world
 Rooms.forget = function ()
 	rooms = {}
 	anchors = nil
 	show_all = false
 end
 
--- For testing, with the extras mod's /rmi_rooms: turns every anchor's room on or off
+-- For the extras mod's /rmi_rooms
 Rooms.toggle_all = function ()
 	show_all = not show_all
 

@@ -13,8 +13,8 @@ return {
 			},
 		},
 	},
-	-- The level's image, a texture of its own (red_moon_inn.lua), in a material given to the in-game UI. The framework
-	-- names a UI by the script that made it, which may be either of these.
+	-- VMF names a UI after the script that created it. It's unclear which of these names the in-game UI gets, so the
+	-- material is added to both.
 	custom_gui_textures = {
 		textures = {
 			"level_image_red_moon_inn",
