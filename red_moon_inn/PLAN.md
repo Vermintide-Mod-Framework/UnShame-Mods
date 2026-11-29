@@ -20,11 +20,16 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
 
 Custom code. Vermintide 2 still has Vermintide 1's `RoomHandler`, `RoomManagerServer` and `RoomManagerClient`, unused.
 
-- [ ] The four room anchors, as units with `room_id` script data.
-- [ ] Which hero is in which room, sent to the other players with VMF's network messages.
-- [ ] A room changes when its player changes hero in the keep.
+- [x] The four room anchors: the mod's `room_anchor` unit, an editor gizmo with a room id, at Vermintide 1's places.
+- [x] Which hero is in which room: a player's room is the anchor with the number of their slot in the party, and its level is
+  their hero's. The game syncs the slots and the heroes, so every machine spawns the same rooms, with no messages of the
+  mod's own.
+- [x] A room changes when its player changes hero, and goes when they leave. Players in a room that goes are moved out to its
+  anchor first.
+- [x] A room's door opens when the room comes and closes when it goes, as Vermintide 1's stories swing it, with its sound.
 - [ ] Players spawn in their room.
-- [ ] Each room's shell (Vermintide 1's unit `cdbe953451525322`) isn't in Vermintide 2, so the rooms have no walls yet.
+- [ ] Each room's shell (Vermintide 1's unit `cdbe953451525322`) isn't in Vermintide 2. Room 2 has a stand-in made of the
+  inn's floor and plaster wall pieces, to be replaced with shells built in the editor.
 
 ## 3. Keep interactables
 
@@ -50,6 +55,7 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
      switch to with an animation event: `idle_shop`, `idle_sitting`, `idle_table_map` and `construction_idle`.
    - [x] The lines he says now and then: the keep's three random timers for his idle lines, started when the inn loads.
    - [x] His greetings (`nik_greeting`, `nik_greeting_level`), from the keep's flow, when a player first comes into the bar room.
+     The dialogue system is told the weather is rainy, evening or night at random, which his greetings depend on.
 8. - [x] Olesya's tally (`keep_vom_leaderboard`), the weave select book (`keep_vom_level_select`), the athanor
      (`keep_vom_magic_forge`), and the weave portal (`end_zone_03_inn`, with `objective_unit_waystone_weave`).
 9. - [x] The lodestone (`lodestone_difficulty_interactable`, `difficulty_selection_access`) sets the difficulty of Back to
@@ -90,6 +96,10 @@ own copy of a door unit, with the interaction and an outline:
 
 - [x] Spawn points: the inn has 4 for the default case and 4 each for coming back from the Chaos Wastes and Versus
   (`from_game_mode` of `"deus"` and `"versus"`).
+- [x] The idle camera, which shows while a player has no hero (when swapping heroes): the inn's camera, as the keep sets its
+  own from its flow.
+- [x] Shadows: the game gives shadows to only one or two lights at a time, so only the chandelier and the fireplace's lights
+  cast them.
 - [ ] The names of places on the HUD (`location_keep_*`), which come from volumes.
 - [ ] The keep's flow: its `networked_boolean` units and its music events.
 - [x] Sound: ambience, music and reverb. The inn's sound environment has an interior reverb and the keep's room tone, its
