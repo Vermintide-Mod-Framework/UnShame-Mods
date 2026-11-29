@@ -7,6 +7,7 @@ local LEVEL_KEY = "test_level"
 mod.custom_levels = {
 	[LEVEL_KEY] = {
 		display_name = "level_test_level",
+		description_text = "mod_description",
 		level_name = "levels/test_level/world",
 		no_terror_events = true,
 	},
@@ -14,7 +15,7 @@ mod.custom_levels = {
 
 mod.on_all_mods_loaded = function ()
 	if not get_mod("custom_levels") then
-		mod:error("The Test Level needs the Custom Levels mod.")
+		mod:error("The Test Level needs the Custom Missions mod.")
 	end
 end
 

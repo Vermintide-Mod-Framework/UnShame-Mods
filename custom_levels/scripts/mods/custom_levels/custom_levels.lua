@@ -22,6 +22,8 @@ local registry = mod:dofile("scripts/mods/custom_levels/registry")
 local lookups = mod:dofile("scripts/mods/custom_levels/lookups")
 local map = mod:dofile("scripts/mods/custom_levels/map")
 
+mod:dofile("scripts/mods/custom_levels/progress")
+
 mod.on_all_mods_loaded = function ()
 	lookups.save_base_lengths()
 	registry.register_all()

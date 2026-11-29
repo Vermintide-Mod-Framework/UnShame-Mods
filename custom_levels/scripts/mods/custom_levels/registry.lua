@@ -16,7 +16,7 @@ local DEFAULT_SETTINGS = {
 	locations = {},
 	level_image = "level_image_any",
 	loading_ui_package_name = "loading_screen_1",
-	description_text = "custom_levels_no_description",
+	description_text = "custom_levels_empty",
 }
 
 local REQUIRED_FIELDS = { "level_name", "display_name" }
@@ -39,44 +39,67 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- still has them.
 local added_keys = mod:persistent_table("added_keys")
 
--- The statistics created for each level, as { group, name }.
+-- The paths in StatisticsDefinitions.player of the statistics created for each level.
 local statistics = {}
 
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
 mod.levels = {}
 
--- Adds the statistics the game reads for a level (UnlockableLevels in statistics_definitions.lua). They have no
--- database_name, so the game never sends them to the backend.
+-- Adds a statistic definition at a path in StatisticsDefinitions.player. It has no database_name, so the game never
+-- sends it to the backend.
+local function add_statistic(...)
+	local path = { ... }
+	local parent = StatisticsDefinitions.player
+
+	for i = 1, #path - 1 do
+		parent = parent[path[i]]
+	end
+
+	local name = path[#path]
+
+	parent[name] = { value = 0, persistent_value = 0, persistent_value_mirror = 0, name = name }
+	statistics[#statistics + 1] = path
+end
+
+-- Adds the statistics the game keeps for each level in UnlockableLevels (statistics_definitions*.lua).
 local function add_statistics(level_key)
 	local player = StatisticsDefinitions.player
 
-	local function add(group, name)
-		player[group][name] = { value = 0, persistent_value = 0, persistent_value_mirror = 0, name = name }
-		statistics[#statistics + 1] = { group, name }
-	end
-
-	add("completed_levels", level_key)
-	add("played_levels_quickplay", level_key)
-	add("played_levels_weekly_event", level_key)
-	add("collected_grimoires", level_key)
-	add("collected_tomes", level_key)
-	add("collected_dice", level_key)
-	add("collected_painting_scraps", level_key)
+	add_statistic("completed_levels", level_key)
+	add_statistic("played_levels_quickplay", level_key)
+	add_statistic("played_levels_weekly_event", level_key)
+	add_statistic("collected_grimoires", level_key)
+	add_statistic("collected_tomes", level_key)
+	add_statistic("collected_dice", level_key)
+	add_statistic("collected_painting_scraps", level_key)
 
 	for _, hero in ipairs(HEROES) do
-		add("completed_levels_" .. hero, level_key)
+		add_statistic("completed_levels_" .. hero, level_key)
 	end
 
 	local difficulty_name = level_key .. "_difficulty_completed"
 	LevelDifficultyDBNames[level_key] = difficulty_name
-	add("completed_levels_difficulty", difficulty_name)
+	add_statistic("completed_levels_difficulty", difficulty_name)
+
+	for career in pairs(player.completed_career_levels) do
+		player.completed_career_levels[career][level_key] = {}
+
+		for difficulty in pairs(DifficultySettings) do
+			add_statistic("completed_career_levels", career, level_key, difficulty)
+		end
+	end
+
+	-- Only some careers have a mission streak.
+	for career in pairs(player.mission_streak) do
+		add_statistic("mission_streak", career, level_key)
+	end
 end
 
 -- Creates the level statistics for a player. The game only gives a saved value to statistics that have a
 -- database_name, and it reads the saved value when a level ends, so they are created here with a saved value of 0.
 local function create_statistics(statistics_db, stats_id)
 	for _, path in ipairs(statistics) do
-		statistics_db:_get_or_create_stat(stats_id, 0, path[1], path[2])
+		statistics_db:_get_or_create_stat(stats_id, 0, unpack(path))
 	end
 end
 

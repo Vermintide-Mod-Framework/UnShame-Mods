@@ -32,7 +32,8 @@ local AREA_SETTINGS = {
 	display_name = "custom_levels_area_name",
 	description_text = "custom_levels_area_description",
 	long_description_text = "custom_levels_area_description",
-	area_type = "custom_levels_area_type",
+	-- The line above the area's name, which says "Campaign" or "Side Quest" for the game's areas, is left empty.
+	area_type = "custom_levels_empty",
 	level_image = "level_image_any",
 	-- The area screen plays this when the area is picked. It stops the music of the area picked before.
 	menu_sound_event = "Stop_hud_menu_area_music",
@@ -42,8 +43,7 @@ local AREA_SETTINGS = {
 	exclude_from_area_selection = true,
 }
 
-for _, text_id in ipairs({ "custom_levels_area_name", "custom_levels_area_description", "custom_levels_area_type",
-	"custom_levels_no_description" }) do
+for _, text_id in ipairs({ "custom_levels_area_name", "custom_levels_area_description", "custom_levels_empty" }) do
 	mod.add_text(text_id, mod)
 end
 
@@ -292,6 +292,67 @@ local function change_page(window, page_index)
 
 	window:_play_sound("play_gui_equipment_inventory_next_click")
 end
+
+-- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
+-- objectives. Custom missions show them without the loot counters.
+mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
+	if not mod.levels[level_settings.level_id] or level_settings.loot_objectives then
+		return func(self, level_settings, ...)
+	end
+
+	local widgets_by_name = self._widgets_by_name
+
+	widgets_by_name.hero_tabs.content.visible = true
+	widgets_by_name.heros_completed_text.content.visible = true
+	table.clear(self._loot_object_widgets)
+
+	-- The width of a loot counter in the game's window, which the difficulty is placed by.
+	local entry_width = 175
+
+	self:_sync_completed_difficulty(0, entry_width, level_settings)
+	self:_sync_hero_completion(level_settings)
+end)
+
+-- End screen
+
+-- The victory screen shows the mission's picture and name, with its act's name above. For a level that isn't in an
+-- act, the game skips this but still draws the screen with its placeholder texts. Custom missions are shown with
+-- their group's name where the act's name goes. The rest is the game's start function.
+-- The class is hooked by name, because the game only loads it with the end screens.
+mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous_completed_difficulty_index, ...)
+	local entry = mod.levels[level_key]
+
+	if not entry then
+		return func(self, level_key, previous_completed_difficulty_index, ...)
+	end
+
+	local level_settings = LevelSettings[level_key]
+	local widgets_by_name = self._widgets_by_name
+
+	self._presentation_aborted = nil
+
+	widgets_by_name.level.content.icon = level_settings.level_image
+	widgets_by_name.act_title.content.text = group_name(entry)
+	widgets_by_name.level_title.content.text = Localize(level_settings.display_name)
+
+	local first_time_completed, difficulty_index_completed = self:_setup_level(nil, level_key,
+		previous_completed_difficulty_index)
+	local animation_params = {
+		wwise_world = self.wwise_world,
+		level_key = level_key,
+		widget = widgets_by_name.level,
+		first_time = first_time_completed,
+		previous_difficulty_index = previous_completed_difficulty_index,
+		difficulty_index = difficulty_index_completed,
+		render_settings = self.render_settings,
+	}
+
+	self.animation_params = animation_params
+
+	self:start_presentation_animation(first_time_completed and "enter_first_time" or "enter", animation_params)
+
+	self.active = true
+end)
 
 -- Adds the pager's places to the window's layout before the window builds it.
 local function add_pager_scenegraph(scenegraph_definition)

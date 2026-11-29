@@ -8,20 +8,42 @@ Paths to game code are relative to the game's `scripts` folder.
 
 ## 1. Registering levels
 
-A level mod declares its levels in a table on its mod object:
+A level mod declares its levels in a table on its mod object. One mod can declare any number of levels:
 
 ```lua
 mod.custom_levels = {
 	my_level = {
-		display_name = "level_name_my_level",
+		display_name = "my_level_name",
+		description_text = "my_level_description",
 		level_name = "levels/my_level/world",
-		hidden = true,
+		level_image = "my_level_image",
+		group = "my_group_name",
+	},
+	my_other_level = {
+		display_name = "my_other_level_name",
+		level_name = "levels/my_other_level/world",
+		group = "my_group_name",
+		group_order = 2,
 	},
 }
 ```
 
 This mod collects these tables from `vmf.mods` in `on_all_mods_loaded`, so the load order of the mods doesn't matter.
 Nothing in the game needs a level before that point.
+
+The fields are `LevelSettings` fields, plus a few that only this mod reads:
+
+- `display_name` (required): the mission's name.
+- `level_name` (required): the level's resource path.
+- `description_text`: the text in the mission panel. Without it the panel shows no description.
+- `level_image`: the mission's picture on the map and the end screen. It is a GUI texture the level mod adds, for
+  example with VMF's `custom_gui_textures`. Without it the game's generic mission picture is shown.
+- `group`: the name of the map row the mission is in. Without it, the name of the level's mod.
+- `group_order`: sorts the missions in a group. Missions without it come first, then they are sorted by key.
+- `hidden`: keeps the mission off the map, which is what hub levels like the inn need.
+
+`display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
+the game's `Localize` look them up there.
 
 A `_data.lua` field would be nicer, but VMF doesn't keep the data table after it reads it, so a separate mod can't see
 the data of mods that loaded before it. That option comes back if this moves into VMF.
@@ -31,10 +53,11 @@ For each level, this mod:
 - fills in the `LevelSettings` fields the level leaves out, with defaults that suit a level whose resources are in its
   mod's own package, and sets `level_id` to the key, like the game does for its own levels;
 - adds the level to `NetworkLookup.level_keys` and `NetworkLookup.mission_ids`;
-- creates the statistics the game reads for every level, so the level-end and completion code works.
+- creates the statistics the game keeps for every level in `UnlockableLevels` (`managers/backend/statistics_definitions*.lua`):
+  completions per hero, per career and difficulty (`completed_career_levels`), the highest difficulty beaten, the
+  collectibles, and the mission streak of the careers that have one.
 
-`hidden` keeps the level off the map, which is what hub levels like the inn need. Fields that only this mod reads
-are removed before the settings go into `LevelSettings`.
+Fields that only this mod reads are removed before the settings go into `LevelSettings`.
 
 Levels added by mods that don't use this mod stay where they are in the lookups. Players then need the same mods in
 the same order for those levels, as before.
@@ -90,21 +113,60 @@ is only used with the "PC menu layout" option, so this mod works with the defaul
 - The mission window takes the levels in `UnlockableLevels` whose `act` is one of the area's `acts`. It only shows acts
   that are in `MapPresentationActs`, as rows placed by the act's `sorting` in `ActSettings`, and has 20 level slots.
 
-This mod adds a Workshop Levels area. Its tile sits to the right of the area grid, the same size as the Campaign tile
-on the left. The area screen's grid leaves the area out (`exclude_from_area_selection`), and this mod adds the tile and
-its label itself.
+Players see the levels as missions, like the game's own, so every text players see says "missions".
+
+### The area tile
+
+This mod adds a Workshop Missions area. Its tile sits to the right of the area grid, the same size as the Campaign
+tile on the left, with its name under it. The area screen's grid leaves the area out (`exclude_from_area_selection`),
+and this mod adds the tile and its label itself. The tile's frame shows the lowest difficulty that every mission was
+beaten on, like the other areas' frames.
+
+### The mission screen
 
 The area's mission screen is the game's mission window with a different way of filling it:
 
-- Levels are grouped by their `group` field, which defaults to the name of the level's mod. Each group starts a new
-  row with the group's name as the row label, where the game shows the act. Rows hold up to four levels.
+- Missions are grouped by their `group` field. Each group starts a new row with the group's name as the row label,
+  where the game shows the act. Rows hold up to four missions.
 - The window has room for four rows, so the rows are split into pages. A pager under the rows, like the one in the
   cosmetics inventory, turns them: its arrows, or the gamepad triggers.
 - The custom levels are not added to `UnlockableLevels` or `GameActs`, so the game's progression code doesn't see them.
 
+### The mission panel
+
+The panel on the right shows, for the mission under the cursor:
+
+- the name and the description;
+- the completed difficulty, as for the game's missions;
+- "Completed With": the careers the player beat the mission with, and on which difficulty.
+
+The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
+missions have none. For custom missions this mod shows them without the loot counters.
+
 The difficulty window, play button and vote are the game's own.
 
-## 4. Saving what the player beat
+### The end screen
+
+When a mission is won, the victory screen shows the mission's picture, name and act, and the frame for the difficulty
+it was beaten on (`ui/act_presentation/act_presentation_ui.lua`). For a level that isn't in an act, the screen skips
+its setup but still draws, so it shows the placeholder texts "Catacombs" and "ACT IV". For custom missions this mod
+fills it in with the mission and its group's name in the act's place.
+
+## 4. What the player beat
+
+### Recording it
+
+When a mission is won, `StatisticsUtil.register_complete_level` (`managers/backend/statistics_util.lua`) records it:
+the completion per hero, the collectibles, the highest difficulty, the completion per career and difficulty, and the
+mission streak. It returns early for levels that aren't in `UnlockableLevels`, so nothing is recorded for custom
+missions.
+
+This mod puts the custom mission into `UnlockableLevels` while that function runs, and takes it out afterwards. The
+game's own code then records it, into the statistics from part 1. Keeping custom missions out of `UnlockableLevels`
+the rest of the time matters: the game sends a mission's index in that list to the backend as the last played mission,
+and quests and achievements count the missions in it.
+
+### Saving it
 
 The level statistics from part 1 have no `database_name`, so the game doesn't save them. This mod saves them itself
 and loads them back into the statistics when a player is registered. The map's completed-difficulty marks then work
@@ -125,11 +187,33 @@ cloud folder, but the cloud folder does have a file from another mod.
 **To check in the game:** whether `Managers.curl` can reach Steam's API in the modded realm. Preview images ship inside
 the mod; there is no way to make a texture from downloaded bytes.
 
-## Order of work
+## Status
 
-1. Registering levels, the lobby hash and the level indices. Move `test_level` onto this mod.
+Done:
+
+- Registering levels, the lobby hash and the level indices. `test_level` uses this mod.
+- The area tile and the mission screen with its rows and pager.
+- The mission panel's completed difficulty and "Completed With", the end screen, and recording what the player beat,
+  with the statistics for careers and the mission streak. What the player beat is lost when the game closes until
+  it is saved.
+
+Next, in this order:
+
+1. Saving what the player beat.
 2. Players missing a level.
-3. Saving what the player beat.
-4. The map.
-5. The Workshop page.
-6. Move Red Moon Inn onto this mod.
+3. The Workshop page.
+4. Move Red Moon Inn onto this mod.
+
+To decide:
+
+- Level keys from Workshop ids. Today a level's key is the one its mod declares, and two mods could pick the same one.
+  This mod could make the key from the mod's Workshop id and the declared key, for example `3846702734_test_level`.
+  The Workshop id is unique, so keys can't collide, and saved progress stays with the mission when its mod is
+  renamed. The level mod's own code would then ask this mod for the full key where it uses it, for example in a chat
+  command that starts the level.
+
+To check in the game:
+
+- The area tile's position, and the pager's position under the bottom row. The pager only shows with more than 16
+  missions.
+- The tile uses the game's `level_image_any` until it has a picture of its own.

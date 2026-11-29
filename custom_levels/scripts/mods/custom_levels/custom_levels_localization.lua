@@ -1,17 +1,15 @@
 return {
 	mod_description = {
-		en = "Adds custom levels to the map, keeps track of which difficulties you beat them on, and lets players with different level mods play together.",
+		en = "Adds custom missions to the map, keeps track of which difficulties you beat them on, and lets players with different mission mods play together.",
 	},
 	custom_levels_area_name = {
-		en = "Workshop Levels",
+		en = "Workshop Missions",
 	},
 	custom_levels_area_description = {
-		en = "Levels made by players and shared on the Steam Workshop.",
+		en = "Player-made missions from the Steam Workshop.",
 	},
-	custom_levels_area_type = {
-		en = "Workshop",
-	},
-	custom_levels_no_description = {
+	-- Fills a text the game always shows, where this mod shows nothing.
+	custom_levels_empty = {
 		en = "",
 	},
 }
