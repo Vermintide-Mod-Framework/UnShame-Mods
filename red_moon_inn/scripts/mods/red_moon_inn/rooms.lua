@@ -160,7 +160,7 @@ local function move_out(room, anchor)
 		local unit = player.player_unit
 
 		if (player.local_player or player.bot_player and is_server) and Unit.alive(unit)
-				and Level.is_point_inside_volume(room.level, "room_volume", POSITION_LOOKUP[unit]) then
+				and Level.is_point_inside_volume(room.level, "room_volume", Unit.world_position(unit, 0)) then
 			ScriptUnit.extension(unit, "locomotion_system"):teleport_to(anchor.position:unbox())
 		end
 	end
