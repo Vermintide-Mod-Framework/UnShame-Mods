@@ -3,17 +3,11 @@ local mod = get_mod("red_moon_inn")
 -- The heroes' rooms, as in Vermintide 1: each player's hero has a room, a level of its own that is spawned at one of the inn's
 -- room anchors. A player's room is the anchor with the number of their slot in the party. The game syncs the slots and each
 -- player's hero, so every machine spawns the same rooms by itself.
---
--- The rooms' state is kept through a reload of the mods, as their levels stay in the world.
-local state = mod:persistent_table("rooms")
-
-state.rooms = state.rooms or {}
-
-local rooms = state.rooms
+local rooms = {}
 
 -- The anchors by room id: the inn's units with room_id script data. A room faces away from its anchor, as the game's
 -- RoomHandler places it.
-local anchors = state.anchors
+local anchors = nil
 
 -- A room's door is the inn's door nearest its anchor. It opens when the room comes and closes when it goes, as Vermintide 1's
 -- stories swing it. The door's pivot is on its hinge, so it swings by turning about its pivot.
@@ -71,7 +65,6 @@ end
 
 local function find_anchors(level)
 	anchors = {}
-	state.anchors = anchors
 
 	local units = Level.units(level)
 
@@ -199,7 +192,7 @@ local function room_level_name(profile_index)
 end
 
 -- For testing, with the extras mod's /rmi_rooms: when on, every anchor has a room, each with a different hero's
-local show_all = state.show_all or false
+local show_all = false
 
 local function all_rooms()
 	local wanted = {}
@@ -402,17 +395,14 @@ end
 
 -- The rooms go with the inn's world when the game leaves it
 Rooms.forget = function ()
-	table.clear(rooms)
+	rooms = {}
 	anchors = nil
-	state.anchors = nil
 	show_all = false
-	state.show_all = false
 end
 
 -- For testing, with the extras mod's /rmi_rooms: turns every anchor's room on or off
 Rooms.toggle_all = function ()
 	show_all = not show_all
-	state.show_all = show_all
 
 	return show_all
 end

@@ -105,8 +105,6 @@ own copy of a door unit, with the interaction and an outline:
   - [x] Lohner's lines, now the keep's.
   - [x] The sound and environment volumes.
   - [x] The room doors' stories.
-- [x] Reloading mods in the inn: the mod's package, which has the inn's level, is kept loaded through the reload and released
-  once the game has left the inn, and the rooms keep their state.
 - [x] Building the mod: `vmb resolve-sources` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order

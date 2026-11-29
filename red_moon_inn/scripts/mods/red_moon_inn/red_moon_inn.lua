@@ -207,39 +207,20 @@ for _, interaction_type in ipairs({ "forge_access", "loot_access" }) do
 	end)
 end
 
--- Reloading mods unloads every mod's package, and this mod's has the inn's level: in the inn, the game would unload the
--- level it is in and crash. There, the mod's package is kept loaded through the reload instead. The reloaded mod loads
--- its package again, and the kept one is released once the game has left the inn.
-local PACKAGE = "resource_packages/red_moon_inn/red_moon_inn"
-local kept_packages = mod:persistent_table("kept_packages")
-
+-- Reloading mods unloads the mod's package, which has the inn's level: in the inn, the game would unload the level it is
+-- in and crash. The reload is skipped there.
 mod:hook(ModManager, "_reload_mods", function (func, self, ...)
 	local handler = Managers.level_transition_handler
 
 	if handler and handler:get_current_level_key() == INN_KEY then
-		for i = 1, self._num_mods do
-			local entry = self._mods[i]
+		self._reload_requested = false
+		mod:echo(mod:localize("reload_blocked"))
 
-			if entry and entry.data and table.contains(entry.data.packages or {}, PACKAGE) then
-				for _, handle in ipairs(entry.loaded_packages) do
-					kept_packages[#kept_packages + 1] = handle
-				end
-
-				-- (the game releases what is left in this list)
-				entry.loaded_packages = {}
-			end
-		end
+		return
 	end
 
 	return func(self, ...)
 end)
-
-local function release_kept_packages()
-	for i = #kept_packages, 1, -1 do
-		Mod.release_resource_package(kept_packages[i])
-		kept_packages[i] = nil
-	end
-end
 
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 
@@ -283,11 +264,6 @@ end)
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
 		rooms.forget()
-	end
-
-	-- (loading comes after the game has taken the inn's world down)
-	if state_name == "StateLoading" and status == "enter" then
-		release_kept_packages()
 	end
 
 	-- (said once the player is back in their own hub, as the chat is cleared on the way)
