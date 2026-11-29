@@ -1,4 +1,4 @@
-# Red Moon Inn: plan
+# The Red Moon Inn: plan
 
 The inn replaces the keep. What the keep has comes from the Modding Tools Content's source of the keep,
 `levels/inn/world.level`: its units, their script data, and the flow they need.

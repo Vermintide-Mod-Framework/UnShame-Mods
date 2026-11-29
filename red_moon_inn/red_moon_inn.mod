@@ -1,6 +1,6 @@
 return {
 	run = function()
-		fassert(rawget(_G, "new_mod"), "`Red Moon Inn` mod must be lower than Vermintide Mod Framework in your launcher's load order.")
+		fassert(rawget(_G, "new_mod"), "`The Red Moon Inn` mod must be lower than Vermintide Mod Framework in your launcher's load order.")
 
 		new_mod("red_moon_inn", {
 			mod_script       = "scripts/mods/red_moon_inn/red_moon_inn",

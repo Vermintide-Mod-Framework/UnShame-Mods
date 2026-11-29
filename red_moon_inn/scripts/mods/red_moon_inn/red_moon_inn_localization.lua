@@ -1,9 +1,9 @@
 return {
 	mod_description = {
-		en = "Red Moon Inn description",
+		en = "The Red Moon Inn description",
 	},
 	level_name = {
-		en = "Red Moon Inn",
+		en = "The Red Moon Inn",
 	},
 	objective_portal = {
 		en = "Portal",
@@ -15,6 +15,6 @@ return {
 		en = "The noticeboard is in the Red Moon Inn.",
 	},
 	reload_blocked = {
-		en = "Mods can't be reloaded in the Red Moon Inn. Reload them outside it, or turn Red Moon Inn off first.",
+		en = "Mods can't be reloaded in the Red Moon Inn. Reload them outside it, or turn The Red Moon Inn off first.",
 	},
 }

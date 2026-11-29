@@ -1,4 +1,4 @@
-Red Moon Inn environment: what the conversion left out
+The Red Moon Inn environment: what the conversion left out
 
 From environment/red_moon_inn, 8e0929053dd7ecd0.patch_024 in resource_packages/levels/inn.
 
