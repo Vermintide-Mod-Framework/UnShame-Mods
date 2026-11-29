@@ -178,11 +178,9 @@ end)
 
 -- A client with the mod off can still end up in the inn: by joining a friend, from an invite, when the host loads the
 -- inn, or by turning the mod off while there. When that happens, the client leaves the game.
-local left_inn = false
-
 hook_always_on(GameModeManager, "wanted_transition", function (func, self, ...)
 	if not mod:is_enabled() and not self.is_server and self._level_key == INN_KEY and Managers.state.network:in_game_session() then
-		left_inn = true
+		mod:echo(mod:localize("left_inn"))
 
 		return "leave_game"
 	end
@@ -255,11 +253,6 @@ end)
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
 		rooms.forget()
-	end
-
-	if state_name == "StateIngame" and status == "enter" and left_inn then
-		left_inn = false
-		mod:echo(mod:localize("left_inn"))
 	end
 end
 
