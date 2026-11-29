@@ -2,6 +2,9 @@ return {
 	mod_description = {
 		en = "Red Moon Inn description",
 	},
+	level_name = {
+		en = "Red Moon Inn",
+	},
 	noticeboard_command = {
 		en = "Show the event noticeboard, as during a live event. Add \"off\" to hide it.",
 	},

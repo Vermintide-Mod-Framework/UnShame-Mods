@@ -52,10 +52,34 @@ local settings = table.clone(LevelSettings.inn_level)
 settings.level_name = INN_LEVEL
 settings.level_id = INN_KEY
 settings.packages = without_tomes(LevelSettings.inn_level.packages)
+settings.display_name = "level_name_red_moon_inn"
 LevelSettings[INN_KEY] = settings
 
 add_to_lookup(NetworkLookup.level_keys, INN_KEY)
 add_to_lookup(NetworkLookup.mission_ids, INN_KEY)
+
+-- The game looks up the level's name by its key; the mod has it
+mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
+	if text_id == settings.display_name then
+		return mod:localize("level_name")
+	end
+
+	return func(self, text_id, ...)
+end)
+
+-- The loading screen shows the inn's picture. The loading view finds a level's picture in a loading screen package, which
+-- it loads by name; the inn's is in the mod's own package, so the inn keeps the keep's package and the view is given the
+-- inn's picture instead.
+local LOADING_SCREEN = "red_moon_inn"
+
+mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
+		optional_loading_ui_package_name, ...)
+	if level_key == INN_KEY then
+		optional_loading_ui_package_name = LOADING_SCREEN
+	end
+
+	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
+end)
 
 -- The dialogue system loads its files by the level's key: the inn has the keep's. Some lines are kept out of the keep
 -- by a rule on the current level's key. The dialogue settings are only loaded with the dialogue system.

@@ -14,7 +14,8 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
 - [x] Turning the mod on or off in the keep loads the other one. Only the host can.
 - [x] Clients load the level the host tells them to. Everyone needs the mod, which adds the inn's key to the game's lookups.
   The lobby browser leaves out lobbies whose level it doesn't know.
-- [ ] The level's name, image and loading screen are fields of the same settings.
+- [x] The level's name and loading screen: its settings name it `level_name_red_moon_inn`, which the mod looks up, and the
+  loading view shows the mod's picture of the inn. The level's image (`level_icon_inn_level`) is still the keep's.
 
 ## 2. Hero rooms
 

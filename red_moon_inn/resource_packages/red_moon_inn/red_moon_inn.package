@@ -22,6 +22,10 @@ level = [
 	"levels/red_moon_inn/rooms/wood_elf/world"
 ]
 
+material = [
+	"materials/ui/loading_screens/red_moon_inn"
+]
+
 wwise_dep = [
 	"wwise/red_moon_inn/red_moon_inn_music"
 	"wwise/red_moon_inn_rain/red_moon_inn_rain"
