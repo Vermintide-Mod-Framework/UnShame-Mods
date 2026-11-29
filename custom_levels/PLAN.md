@@ -149,9 +149,16 @@ The area's mission screen is the game's mission window with a different way of f
 - Missions are grouped by their `group` field. Each group starts a new row with the group's name as the row label,
   where the game shows the act. Rows hold up to four missions.
 - The game starts each act's levels right after the act's label. This mod starts every row's missions right after
-  the widest label, so the columns line up on every page. The widest a label can be is the room left of four
-  missions before the mission panel, about 200 pixels; longer labels are cut short. The pager is centered under the
-  columns.
+  the label that ends furthest right, so the columns line up on every page. A label can end at most where four
+  missions still fit before the mission panel, about 200 pixels from where the game starts a label. The pager is
+  centered under the columns.
+- A label that doesn't fit there on one line:
+  1. starts further left, as far as the left edge of the menu area, 126 pixels further left than the game's labels;
+  2. if it still doesn't fit, is split into lines where the game starts a label;
+  3. if that takes more than three lines, the lines start further left too;
+  4. if it still takes more than three lines, the third line is cut short.
+
+  The game's act labels are one line; these labels wrap at their width, with the lines this mod splits them into.
 - The window has room for four rows, so the rows are split into pages. A pager under the rows, like the one in the
   cosmetics inventory, turns them: its arrows, or the gamepad triggers.
 - The custom levels are not added to `UnlockableLevels` or `GameActs`, so the game's progression code doesn't see them.
@@ -190,14 +197,33 @@ game's own code then records it, into the statistics from part 1. Keeping custom
 the rest of the time matters: the game sends a mission's index in that list to the backend as the last played mission,
 and quests and achievements count the missions in it.
 
+### Keeping it
+
+The game rebuilds the player's statistics every time a level loads: `StateIngame` removes the local player when it
+exits, and the next level adds them again, registering their statistics with the backend's values
+(`managers/player/player_manager.lua`, `add_player`). The level statistics from part 1 have no `database_name`, so
+the backend has no values for them and they start at 0 again. A won mission is recorded in the mission and lost on the
+way back to the keep.
+
+So this mod keeps the values of the local player's custom mission statistics itself:
+
+- After the game records a won mission, and when the local player's statistics are unregistered, it copies their
+  saved values (`persistent_value`) and saves them to a file.
+- When the local player's statistics are registered, it puts the kept values back.
+- It loads the file when the mod loads, and puts the values into the statistics of a local player who is already
+  registered, for when the mods are reloaded in a game.
+
+The local player's statistics are known by their id, `<peer id>:1`. Other players' statistics are on their own
+machines, so only the local player's are kept.
+
+The file holds the values by the statistic's path, for example `completed_career_levels/es_mercenary/<level key>/hard`.
+Level keys hold the Workshop id, so the values stay with the mission whatever else changes.
+
 ### Saving it
 
-The level statistics from part 1 have no `database_name`, so the game doesn't save them. This mod saves them itself
-and loads them back into the statistics when a player is registered. The map's completed-difficulty marks then work
-with no UI changes.
-
 `Managers.save:auto_save(file, data, cb, force_local)` saves through Steam Cloud when `Cloud.enabled()`, and to a local
-file otherwise. Other mods already save their own files this way.
+file otherwise. Other mods already save their own files this way. This mod saves to the file `custom_missions`,
+wherever the game saves its own data. A save that is asked for while one is running is made after it.
 
 **To check in the game:** whether `Cloud.enabled()` is true. The game's own save is in AppData and not in Steam's
 cloud folder, but the cloud folder does have a file from another mod.
@@ -221,19 +247,18 @@ Done:
   description and a group.
 - The area tile and the mission screen with its rows and pager.
 - The mission panel's completed difficulty and "Completed With", the end screen, and recording what the player beat,
-  with the statistics for careers and the mission streak. What the player beat is lost when the game closes until
-  it is saved.
+  with the statistics for careers and the mission streak.
+- Keeping and saving what the player beat.
 
 Next, in this order:
 
-1. Saving what the player beat.
-2. Players missing a level.
-3. The Workshop page.
-4. Move Red Moon Inn onto this mod.
+1. Players missing a level.
+2. The Workshop page.
+3. Move Red Moon Inn onto this mod.
 
 To check in the game:
 
 - The area tile's position, and the pager's position under the bottom row. `test_level` declares 20 test missions in
-  five groups for this: part rows, a hidden mission, a long group name, a group of three rows that continues on the
+  five groups for this: part rows, a hidden mission, a group of three rows that continues on the
   second page, missions without a picture or a description, and a group sorted by `group_order`.
 - The tile uses the game's `level_image_any` until it has a picture of its own.

@@ -25,6 +25,9 @@ local LABEL_OVERLAP = 50
 -- The space kept between the last level in a row and the mission panel.
 local PANEL_GAP = 20
 
+-- Row labels longer than this many lines are cut short.
+local MAX_LABEL_LINES = 3
+
 -- The pager sits under the bottom row.
 local PAGER_Y = -320
 
@@ -216,42 +219,86 @@ local function find_page(pages, level_key)
 	end
 end
 
--- Returns the widest a row label can be with four levels still fitting left of the mission panel.
-local function max_label_width()
+-- Returns where row labels can go, as x positions from where the rows start:
+-- where the game starts a label, the furthest left a label may start (the left edge of the menu area), the furthest
+-- right a label may end with four levels still fitting before the mission panel, and how far right of a label's end
+-- its first level is placed.
+local function label_limits(window)
 	local definitions = local_require(MISSION_DEFINITIONS)
 	local scenegraph = definitions.scenegraph_definition
 	local info_window = scenegraph.info_window
-	local panel_left = definitions.large_window_size[1] - info_window.size[1] + info_window.position[1]
+	local label_node = scenegraph.act_text_root_node
 	local rows_left = scenegraph.level_root_node.position[1]
+	local panel_left = definitions.large_window_size[1] - info_window.size[1] + info_window.position[1]
 
-	return panel_left - PANEL_GAP - rows_left - (LEVELS_PER_ROW - 1) * LEVEL_SPACING - LEVEL_SIZE / 2 + LABEL_OVERLAP
+	local label_start = label_node.position[1] - label_node.size[1] / 2 + window._act_widgets[1].style.text.offset[1]
+	local leftmost_start = -(scenegraph.window.position[1] + rows_left)
+	-- The game places an act's first level at the width of the act's label minus 50.
+	local end_to_level = -label_start - LABEL_OVERLAP
+	local last_first_level_x = panel_left - PANEL_GAP - rows_left - (LEVELS_PER_ROW - 1) * LEVEL_SPACING - LEVEL_SIZE / 2
+
+	return label_start, leftmost_start, last_first_level_x - end_to_level, end_to_level
 end
 
--- Sets the rows' label texts, and where their levels start: right after the widest label, so that the columns line
--- up on every page. Labels too wide for four levels to fit after them are cut short.
+-- Sets each row label's text, where it starts and how wide its lines can be, and where the rows' levels start: right
+-- after the label that ends furthest right, so that the columns line up on every page.
+-- A label that doesn't fit on one line where the game starts it is moved left. If it still doesn't fit, it is split
+-- into lines where the game starts it, and if that takes more than MAX_LABEL_LINES lines, the lines also start
+-- further left. Labels longer than that are cut short.
 local function layout_labels(window)
 	local ui_renderer = window._ui_renderer
 	local style = window._act_widgets[1].style.text
-	local max_width = max_label_width()
-	local widest = 0
+	local font, font_size = UIFontByResolution(style)
+	local label_start, leftmost_start, last_end, end_to_level = label_limits(window)
+	local furthest_end = label_start
+
+	local function wrap(text, start)
+		local lines = {}
+
+		for _, line in ipairs(UIRenderer.word_wrap(ui_renderer, text, font[1], font_size, last_end - start)) do
+			lines[#lines + 1] = line
+		end
+
+		return lines
+	end
 
 	for _, page in ipairs(window._custom_pages) do
 		for _, row in ipairs(page) do
-			local text = row.label
-			local width = UIUtils.get_text_width(ui_renderer, style, text)
+			-- The label is drawn in capitals, so it is measured in capitals.
+			local text = Utf8.upper(row.label)
+			local width = UIRenderer.text_size(ui_renderer, text, font[1], font_size)
+			local start = label_start
+			local label_end = last_end
 
-			-- The label is drawn in capitals, so it is cut short in capitals.
-			if width > max_width then
-				text = UIRenderer.crop_text_width(ui_renderer, TextToUpper(text), max_width, style)
-				width = max_width
+			if label_start + width <= last_end then
+				label_end = label_start + width
+			elseif leftmost_start + width <= last_end then
+				start = last_end - width
+			else
+				local lines = wrap(text, start)
+
+				if #lines > MAX_LABEL_LINES then
+					start = leftmost_start
+					lines = wrap(text, start)
+				end
+
+				if #lines > MAX_LABEL_LINES then
+					local last_line = lines[MAX_LABEL_LINES] .. " " .. lines[MAX_LABEL_LINES + 1]
+
+					lines[MAX_LABEL_LINES] = UIRenderer.crop_text_width(ui_renderer, last_line, last_end - start, style)
+				end
+
+				text = table.concat(lines, "\n", 1, math.min(#lines, MAX_LABEL_LINES))
 			end
 
 			row.text = text
-			widest = math.max(widest, width)
+			row.label_offset = start - label_start
+			row.label_width = last_end - start
+			furthest_end = math.max(furthest_end, label_end)
 		end
 	end
 
-	window._custom_first_level_x = widest - LABEL_OVERLAP
+	window._custom_first_level_x = furthest_end + end_to_level
 end
 
 local function first_level_on_page(window)
@@ -291,8 +338,17 @@ local function present_page(window)
 		local row_y = (ROWS_PER_PAGE - 1 - row_index) * LEVEL_SPACING
 		local act_widget = window._act_widgets[row_index]
 
+		act_widget.offset[1] = row.label_offset
 		act_widget.offset[2] = row_y
 		act_widget.content.text = row.text
+
+		-- The game's act labels are one line. These wrap at the label's width, which keeps the lines that
+		-- layout_labels split the label into. The text pass only reads the width of area_size here; the height is
+		-- the label's own.
+		for _, text_style in pairs({ act_widget.style.text, act_widget.style.text_shadow }) do
+			text_style.word_wrap = true
+			text_style.area_size = { row.label_width, 50 }
+		end
 		act_widgets[#act_widgets + 1] = act_widget
 		navigation_grid[row_index] = {}
 

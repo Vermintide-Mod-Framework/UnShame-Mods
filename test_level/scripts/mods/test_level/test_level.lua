@@ -9,22 +9,22 @@ mod.custom_levels = {
 		level_name = "levels/test_level/world",
 		level_image = "level_image_test_level",
 		level_image_material = "materials/ui/level_images/test_level",
-		group = "level_group_test",
+		group = "level_group_campaign_4",
 		no_terror_events = true,
 	},
 }
 
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages. They all load the test
 -- level. The groups are sorted by name on the map, and a row holds four missions, so:
--- Hills is a part row, Marshes has a hidden mission, the Ruins group's long name is cut short and its nine missions
--- take three rows, the third of them on the second page, Tests joins the test level, and Woods is one full row with
--- its missions in reverse order of their keys.
+-- Campaign 1 is a part row, Campaign 2 has a hidden mission, Campaign 3's nine missions take three rows, the third of
+-- them on the second page, Campaign 4 joins the test level, and Campaign 5 is one full row with its missions in
+-- reverse order of their keys.
 local TEST_GROUPS = {
-	{ group = "level_group_hills", count = 3 },
-	{ group = "level_group_marshes", count = 2, hidden = 1 },
-	{ group = "level_group_ruins", count = 9 },
-	{ group = "level_group_test", count = 1 },
-	{ group = "level_group_woods", count = 4, reverse_order = true },
+	{ group = "level_group_campaign_1", count = 3 },
+	{ group = "level_group_campaign_2", count = 2, hidden = 1 },
+	{ group = "level_group_campaign_3", count = 9 },
+	{ group = "level_group_campaign_4", count = 1 },
+	{ group = "level_group_campaign_5", count = 4, reverse_order = true },
 }
 
 local NUM_GAME_PICTURES = 13
