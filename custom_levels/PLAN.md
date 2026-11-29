@@ -81,12 +81,20 @@ index the client can't load.
 
 ## 3. The map
 
-The map is built from data: the area window lists `AreaSettings`, and the mission window lists `UnlockableLevels`
-grouped into acts. A "Custom levels" area would reuse the game's difficulty window, play button and vote.
+The game has two map layouts. The default one, also used on PC, is in `start_game_window_layout_console.lua`: its
+windows are `StartGameWindowAreaSelectionConsoleV2` and `StartGameWindowMissionSelectionConsole`. The older PC layout
+is only used with the "PC menu layout" option, so this mod works with the default one.
 
-**Needs custom code:** the mission window lays out each act as a row with a few fixed spots, which doesn't fit a list of
-any length. The custom area would need its own level list. What else reads `UnlockableLevels` still has to be checked
-before adding levels to it.
+- The area window shows `AreaSettings` sorted by `sort_order`, skipping `exclude_from_area_selection`, in a grid of
+  15 slots.
+- The mission window takes the levels in `UnlockableLevels` whose `act` is one of the area's `acts`. It only shows acts
+  that are in `MapPresentationActs`, as rows placed by the act's `sorting` in `ActSettings`, and has 20 level slots.
+
+A "Custom levels" area with its own acts would reuse the game's mission window, difficulty window, play button and
+vote. What else reads `UnlockableLevels` still has to be checked before adding levels to it.
+
+**Needs custom code:** the window fits up to 20 levels in a few rows. More levels than that would need a level list of
+this mod's own.
 
 ## 4. Saving what the player beat
 
