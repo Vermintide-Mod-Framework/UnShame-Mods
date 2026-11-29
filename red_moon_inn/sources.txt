@@ -156,6 +156,8 @@ fx/hit_lantern_dynamic.particle_editor
 fx/hit_lantern_dynamic.particles
 fx/hit_wood_hollow_slash.particle_editor
 fx/hit_wood_hollow_slash.particles
+fx/loot_chest_glitter_01.particle_editor
+fx/loot_chest_glitter_01.particles
 fx/luckstone_rune_device_activated_01.particle_editor
 fx/luckstone_rune_device_activated_01.particles
 fx/luckstone_rune_device_activated_01/arrow.material
@@ -286,6 +288,7 @@ fx/units/fx_god_01.bsi
 fx/units/fx_god_01.material
 fx/units/fx_god_01.unit
 fx/units/fx_god_01_event_remap.material
+fx/units/fx_god_02.material
 fx/units/fx_god_04.material
 fx/units/wizard_book_01.bsi
 fx/units/wizard_book_01.material
