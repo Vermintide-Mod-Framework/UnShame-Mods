@@ -86,11 +86,12 @@ own copy of a door unit, with the interaction and an outline:
 ## 5. Cosmetics
 
 1. - [ ] Completion banners: Vermintide 2's banners (`difficulty_banner_vt2_tier_*`, `difficulty_banner_vt1_remaster_tier_*`)
-     where Vermintide 1's were. The inn has five `difficulty_banner_05`, which don't change with completion.
+     where Vermintide 1's were. The inn has five `difficulty_banner_05`, which don't change with completion. The keep shows
+     the leader's highest completed difficulty with its flow, which gives it to every player through `networked_boolean`
+     units (`networked_boolean_difficulty_*`), as with the lodestone.
 2. - [ ] Trophy displays on the walls, where the pieces Vermintide 2 doesn't have were (see `missing.txt`). Placed so far: two
-     duellist seals, the Grey Seer trophy and a dagger.
-3. - [ ] Paintings: a few of the main hall's in the hero rooms. The keep's paintings are slots of `KeepDecorationSystem`, and
-     what a player hangs is saved for each slot, so how slots are named has to be checked.
+     duellist seals, the Grey Seer trophy and a dagger. The keep shows its trophies by achievement the same way
+     (`networked_boolean_trophy_*`).
 
 ## Also needed
 
