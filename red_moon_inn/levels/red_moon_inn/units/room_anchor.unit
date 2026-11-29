@@ -1,0 +1,46 @@
+data = {
+	LevelEditor = {
+		is_gizmo_unit = true
+	}
+	room_id = 0
+}
+editor_metadata = {
+	data_ui = {
+		categories = {
+			room = {
+				label = "Hero Room"
+				order = 100
+			}
+		}
+		controls = {
+			room_id = {
+				category = "room"
+				increment = 1
+				label = "Room ID"
+				min = 1
+				order = 10
+				type = "number"
+			}
+		}
+	}
+}
+materials = [
+	"core/editor_slave/units/sound_source_icon/sound_source_icon"
+]
+mesh = "core/units/wwise_source"
+renderables = {
+	g_sound_source_icon = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

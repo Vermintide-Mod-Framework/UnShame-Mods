@@ -1,0 +1,33 @@
+
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "simple"
+		node = "g_d4_t6_chest_base"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_d4_t6_chest_base"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "detailed"
+		node = "g_d4_t6_chest_base"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_d4_t6_chest_base"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

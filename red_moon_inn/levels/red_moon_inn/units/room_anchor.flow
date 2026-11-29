@@ -1,0 +1,37 @@
+nodes = [
+	{
+		id = "6f1d2a40-3b8e-4c51-9a37-1e5d8c0b7a21"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "9a4c7e12-5d3b-4f86-b0e1-2c7f9d4a6b38:0"
+					node = "9a4c7e12-5d3b-4f86-b0e1-2c7f9d4a6b38"
+				}
+			]
+		}
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		id = "9a4c7e12-5d3b-4f86-b0e1-2c7f9d4a6b38"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "6f1d2a40-3b8e-4c51-9a37-1e5d8c0b7a21"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			visible = false
+		}
+	}
+]

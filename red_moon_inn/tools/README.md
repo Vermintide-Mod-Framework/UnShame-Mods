@@ -22,6 +22,17 @@ Vermintide 2 doesn't have is left out of the level and listed in `missing.txt`, 
 
    Reload the level in the editor afterwards: saving the copy the editor has open writes over the file.
 
+The heroes' rooms are levels of their own in the inn's bundle, which Vermintide 1 loads behind the doorways upstairs, at the
+inn's units with `room_id` script data. `convert_level.py` converts them with the level to read and the name to give it:
+
+    python convert_level.py ... ../levels/red_moon_inn/rooms/<hero>/world.level ../missing_rooms/<hero>.txt --vt1-level levels/inn/rooms/<hero>/world --level-resource levels/red_moon_inn/rooms/<hero>/world
+
+The inn's environment is converted the same way, to `levels/red_moon_inn/environment/red_moon_inn.shading_environment`. What
+Vermintide 2's template doesn't have is listed in `environment_missing.txt`. The inn's baked global probes, which give its
+ambient light, are taken from Vermintide 1's bundle into `levels/red_moon_inn/environment/textures`:
+
+    python convert_environment.py "<Vermintide 1>" "<Modding Tools Content>/content" "<Vermintide 2 SDK>" vt1_strings.txt ../levels/red_moon_inn/environment/red_moon_inn.shading_environment ../environment_missing.txt
+
 `compiled_level.py` says how the compiled level was read. Its fields were found by comparing Vermintide 2's keep, which is
 compiled in Vermintide 2's bundles and in source in the Content: both games' compiled levels are laid out the same way, with a few
 differences.

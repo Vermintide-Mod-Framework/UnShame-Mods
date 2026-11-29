@@ -1,0 +1,103 @@
+
+data = {
+	extensions = [
+		"GenericUnitInteractableExtension"
+		"ElevatorOutlineExtension"
+	]
+	interaction_data = {
+		hud_description = "interact_loot"
+		hud_interaction_action = "interaction_action_open"
+		interaction_length = 0
+		interaction_type = "loot_access"
+		interactor_animation = "interaction_start"
+		interactor_animation_time_variable = "revive_time"
+		only_once = false
+	}
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 0.99825
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			-0.059348
+			0.963551
+			2.53067
+		]
+		projection_type = "perspective"
+		rotation = [
+			0.003026
+			-0.105002
+			0.994055
+			-0.028639
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.05
+	}
+	flow_framing = {
+		scale = 0.739537
+		x = 1805.09
+		y = 1565.89
+	}
+}
+materials = {
+	m_chest_d4 = "units/gameplay/loot_chests/gameplay_loot_chests_d4"
+	m_gold = "units/textures/l/m_lootbox_gold"
+}
+mesh = "units/gameplay/loot_chests/gameplay_loot_chest_keep_01"
+renderables = {
+	g_d4_t6_chest_base = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_d4_t6_door = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_d4_t6_gold = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}
+simple_animation_groups = {
+	chest = [
+		"ap_d4_t6_chest"
+		"ap_d4_t6_lid"
+	]
+}

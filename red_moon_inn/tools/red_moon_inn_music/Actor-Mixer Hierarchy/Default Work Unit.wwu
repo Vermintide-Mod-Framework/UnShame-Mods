@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" SchemaVersion="89">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="red_moon_inn_music" ID="{3E5AA3E2-DD76-4A3D-914B-0EA6FFC4FB1A}" ShortID="2102055897">
+					<PropertyList>
+						<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-12</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="exploration_music" ID="{6ADF52F2-53E5-4657-87F1-1289E849CDD4}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="red_moon_inn_1" ID="{9E4E1C33-7EB2-4389-9C85-B943C4AD6EA4}" ShortID="585537702">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_1" ID="{33C7F4A0-8FB2-47CD-9CAD-A7CB448B6AB1}" ShortID="958724075">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_1.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_1" ID="{33C7F4A0-8FB2-47CD-9CAD-A7CB448B6AB1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_2" ID="{2F625FEC-6545-4873-B989-66F9FB70ABF1}" ShortID="1284034700">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_2" ID="{8AFE3F75-D419-4354-A0EC-6D1A8E2F0771}" ShortID="291127721">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_2.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_2" ID="{8AFE3F75-D419-4354-A0EC-6D1A8E2F0771}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_3" ID="{FCEE2A72-70E7-496D-BD92-F3184F1CFB36}" ShortID="1649802797">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_3" ID="{EBC81972-364D-4AB8-A312-54BC01D76260}" ShortID="830018712">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_3.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_3" ID="{EBC81972-364D-4AB8-A312-54BC01D76260}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_4" ID="{A067FB4A-8FAD-4A14-A5DB-4DC8AC6CCA3D}" ShortID="1515948239">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_4" ID="{4AFD7428-4E58-435B-86BF-7098F8C91187}" ShortID="1159507542">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_4.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_4" ID="{4AFD7428-4E58-435B-86BF-7098F8C91187}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="red_moon_inn_5" ID="{9D219AAE-8198-42BD-BCE8-A8A84830F728}" ShortID="710427871">
+							<ChildrenList>
+								<AudioFileSource Name="red_moon_inn_5" ID="{97CEAB98-B6F3-45A0-BAE0-E6CED6F9E6F6}" ShortID="1925138799">
+									<Language>SFX</Language>
+									<AudioFile>red_moon_inn_5.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="red_moon_inn_5" ID="{97CEAB98-B6F3-45A0-BAE0-E6CED6F9E6F6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="elegy_2" ID="{8C000EB8-7F1C-4C86-AF8D-39C97CB45106}" ShortID="1002474024">
+							<ChildrenList>
+								<AudioFileSource Name="elegy_2" ID="{7B621CA0-C7D4-4C5D-A28C-57B0E3EF1177}" ShortID="1521783536">
+									<Language>SFX</Language>
+									<AudioFile>elegy_2.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="elegy_2" ID="{7B621CA0-C7D4-4C5D-A28C-57B0E3EF1177}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

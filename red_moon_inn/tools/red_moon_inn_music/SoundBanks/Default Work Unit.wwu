@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{93ED9615-8C44-497F-A4F1-D27FAE825693}" SchemaVersion="89">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{93ED9615-8C44-497F-A4F1-D27FAE825693}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="red_moon_inn_music" ID="{5D4271C0-E24E-4BD3-B008-B056034E0DC7}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_red_moon_inn_music" ID="{E7C4984F-5CAE-495D-9653-CB12A676CE4D}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

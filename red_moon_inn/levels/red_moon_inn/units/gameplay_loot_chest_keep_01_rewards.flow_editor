@@ -1,0 +1,999 @@
+Connections = [
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "425d7894-9cfe-443c-8616-533224a22216"
+		Id = "0060c9e0-d086-4dd3-8496-91c881adb94e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "0d4ebf50-0c96-4a42-a33b-1c4b7da01448"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out3"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "035981df-9049-41a5-8a69-36a87fdc0295"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "a60d68d0-0bd1-41e4-b480-c135a4a7722b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "0d4ebf50-0c96-4a42-a33b-1c4b7da01448"
+		Id = "0b7237e2-6342-4159-83e2-cda1c735cd37"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out4"
+		FromNode = "843a8ae0-8f75-4dd0-a6c8-1769a79ae494"
+		Id = "11cbe7dc-165f-4110-bf1a-de432ac37a0b"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "030e9fb4-f56e-4664-a31c-70a1074d6c56"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "ReachedEnd"
+		FromNode = "a60d68d0-0bd1-41e4-b480-c135a4a7722b"
+		Id = "1227bfdc-5d26-4970-9168-1d65b52cb402"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "bf2a684e-26e4-4ae0-aee9-a2a751f08ad2"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+		Id = "130ce364-5f47-4f4c-b51d-10a160c189d4"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "0d4ebf50-0c96-4a42-a33b-1c4b7da01448"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "17520e3e-90b0-4085-a252-a8af20bc7202"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "8cd4f01e-11a6-4c03-9f8c-aa8ca0f9bbee"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "7f4b8fb5-7551-42ec-a525-bc2fc86ba74a"
+		Id = "1c64c0e6-5653-4904-a5d9-9df1f2a1b36a"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "fda7e882-9eba-40a9-ab0f-c293c3d61437"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "6c9130fc-d1af-466c-9c4b-69aff9927e8e"
+		Id = "1cda40a1-fde8-427d-8ed7-3efd404844b7"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "fda7e882-9eba-40a9-ab0f-c293c3d61437"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out5"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "2c0c31cd-f78f-4861-b4c6-b175cc5caf78"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "643d5902-db17-43b4-b375-98f7c6c19f36"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "b69b0f09-1081-48e7-ba30-642ed2dc2c8c"
+		Id = "37bced6e-e793-4d08-aaeb-33ebe8fa0ee5"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ff95a34a-ad68-458b-b652-107540211fe4"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "b69b0f09-1081-48e7-ba30-642ed2dc2c8c"
+		Id = "3a77c765-a8ab-448f-a7ca-269f178210c1"
+		ToItem = "Value"
+		ToNode = "ff95a34a-ad68-458b-b652-107540211fe4"
+		Type = "Float"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "6a1ccd6c-f9b3-40e7-a8aa-5ba6882dbaeb"
+		Id = "3b4b9220-2e10-4d8b-8aad-570dec40c567"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "460185be-729f-42a0-9721-ff1cdac88d99"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "0d4ebf50-0c96-4a42-a33b-1c4b7da01448"
+		Id = "3bb779c1-7d3c-450f-8e40-1576fde891c9"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "bf2a684e-26e4-4ae0-aee9-a2a751f08ad2"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "843a8ae0-8f75-4dd0-a6c8-1769a79ae494"
+		Id = "3bb865e7-7b4d-4c50-8360-29b61bb956bd"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "3a5e8868-7ac8-4402-8212-567c00b8db9d"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out4"
+		FromNode = "214cad2b-63d8-4454-8863-50dff2fca8a6"
+		Id = "3bdfc161-3d05-4542-b516-80e4e9169dfd"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "33cc1d55-47f0-423b-a364-d22dc247acbd"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out3"
+		FromNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+		Id = "3e660c1f-44a5-45c4-9ec1-eb19bf97b2ab"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "8cd4f01e-11a6-4c03-9f8c-aa8ca0f9bbee"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "866b5b65-d33f-4fed-9eeb-6b4c634979f9"
+		Id = "42aa1e0f-905d-427b-9f1e-ce88cd676203"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "1c54e269-134c-47b8-9fb6-db63cbf2684d"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+		Id = "4478a240-86ad-4323-bc2d-f4c6d8283f00"
+		Priority = 0
+		ToItem = "Rewind"
+		ToNode = "8cd4f01e-11a6-4c03-9f8c-aa8ca0f9bbee"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out3"
+		FromNode = "843a8ae0-8f75-4dd0-a6c8-1769a79ae494"
+		Id = "44eff9af-8b07-4f57-afc8-b4e815a886f9"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "6ef26cab-6e69-40f6-baa9-bc2b4af138f8"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out4"
+		FromNode = "214cad2b-63d8-4454-8863-50dff2fca8a6"
+		Id = "52cc1624-c861-4b90-ab67-d1ebb0d7f5e1"
+		Priority = 0
+		ToItem = "Start"
+		ToNode = "f7c85c64-8ce7-4102-89e1-394695054d78"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "55d25c45-0834-4532-9de3-5e0cef57d34e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "22fa200c-164e-47ae-96ed-d80e249d908a"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "214cad2b-63d8-4454-8863-50dff2fca8a6"
+		Id = "5dce9c28-c452-42d1-bc2e-458e9b51453e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "425d7894-9cfe-443c-8616-533224a22216"
+		Id = "5f935fd5-f18b-4fd8-aff7-3fb1d1782ff6"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "d4538218-b49b-4564-97df-585e08449cb9"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
+		Id = "6c070f8a-2cbc-40da-ac7e-01ec1eaa568f"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "8038a11d-e608-4bd3-8e9b-78983fb183a0"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Light"
+		FromNode = "012ca0ad-a8e5-4904-8130-3f0a35418722"
+		Id = "6e688210-964a-43a1-9dc2-aaf77e205780"
+		ToItem = "Light"
+		ToNode = "a5556230-c41f-449f-8f81-11b584b1122f"
+		Type = "Light"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "0d4ebf50-0c96-4a42-a33b-1c4b7da01448"
+		Id = "70fddbc2-ba0f-4b54-84c1-c5c13acc7f72"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "a60d68d0-0bd1-41e4-b480-c135a4a7722b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out3"
+		FromNode = "214cad2b-63d8-4454-8863-50dff2fca8a6"
+		Id = "75499ab4-34b1-4a06-8474-2745225c143e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "051fce19-8536-4a5c-8d2a-2e59c699f0ba"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "f7c85c64-8ce7-4102-89e1-394695054d78"
+		Id = "7cc21152-2e62-4d79-af13-5c45f5176144"
+		ToItem = "Value"
+		ToNode = "04b88787-031b-4cf7-bd73-2f1f01fe78a6"
+		Type = "Float"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "8acdfa28-801b-4729-ab68-371fcb1218e7"
+		Id = "7e175864-ab05-4790-b50b-d55e292fe118"
+		Priority = 0
+		ToItem = "Rewind"
+		ToNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "843a8ae0-8f75-4dd0-a6c8-1769a79ae494"
+		Id = "7e50d6e3-7fdd-45d9-8d87-dd424c32ec14"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "460185be-729f-42a0-9721-ff1cdac88d99"
+		Id = "7e70a42e-0d58-4e7b-833b-b0832aae1176"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "a4420765-9a25-427a-a199-ea84db78c863"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "0d4ebf50-0c96-4a42-a33b-1c4b7da01448"
+		Id = "7f0ac86b-8a17-419b-ab9b-a3cb563d253b"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "ef00c48e-ffc9-4a95-a3a8-d9e4873d321c"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "28bcdfe7-dbbb-42b7-83e6-5809f23a4cc2"
+		Id = "82152df0-adef-4de9-9f53-99e1ad70110f"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "214cad2b-63d8-4454-8863-50dff2fca8a6"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out3"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "8358b7e7-d559-4104-b6a4-17f8a6a631f6"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "bf2a684e-26e4-4ae0-aee9-a2a751f08ad2"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "62efe233-35e2-4d76-b9ac-bf0a80310e6c"
+		Id = "83960ed1-40a6-4ac6-9e69-ae042de0c84e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "a5556230-c41f-449f-8f81-11b584b1122f"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out3"
+		FromNode = "8acdfa28-801b-4729-ab68-371fcb1218e7"
+		Id = "84082051-cd36-4a65-a1ad-3cc018bcad98"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Light"
+		FromNode = "27431499-9851-4ea9-9737-d75b5a60dc51"
+		Id = "86ff2238-8807-4823-ac16-e39cc41b350a"
+		ToItem = "Light"
+		ToNode = "9da07017-01d7-426b-8f11-935c472e12a3"
+		Type = "Light"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "ReachedEnd"
+		FromNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+		Id = "871fd007-4a31-47cc-ad51-b46a249625a7"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "ef00c48e-ffc9-4a95-a3a8-d9e4873d321c"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out4"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "89ad81a7-769e-4fc7-8390-322fd2aaa3a4"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "a60d68d0-0bd1-41e4-b480-c135a4a7722b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out4"
+		FromNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+		Id = "a0b1ac7b-9769-4688-9eb3-d060ed78e846"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "8cd4f01e-11a6-4c03-9f8c-aa8ca0f9bbee"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "094f850c-b7a0-4e1f-a0b2-2ecb4b86a5bd"
+		Id = "a3c537cb-fda7-4058-b4e3-a154bbe1b182"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Light"
+		FromNode = "d6b9c1f9-90c2-4f76-b205-76011a606d99"
+		Id = "a4ea4256-aa02-44e8-8a28-e709e85c415a"
+		ToItem = "Light"
+		ToNode = "fda7e882-9eba-40a9-ab0f-c293c3d61437"
+		Type = "Light"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "63c0b818-46a7-41d5-acd3-6ac9384d7fb4"
+		Id = "aaeb0144-96fe-4896-bd8f-56b5df400909"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "843a8ae0-8f75-4dd0-a6c8-1769a79ae494"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "33cc1d55-47f0-423b-a364-d22dc247acbd"
+		Id = "ae00c25b-f3bf-47fc-81e1-0d41f11bd49c"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "cf3a9739-5131-49bd-b5a6-a561d89178b2"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "8acdfa28-801b-4729-ab68-371fcb1218e7"
+		Id = "b06f4027-da3a-4ba7-a711-ae00120595ac"
+		Priority = 0
+		ToItem = "Rewind"
+		ToNode = "ef00c48e-ffc9-4a95-a3a8-d9e4873d321c"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
+		Id = "b26a4c8a-7c11-4976-b516-ccc004c2a460"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "a5556230-c41f-449f-8f81-11b584b1122f"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out1"
+		FromNode = "425d7894-9cfe-443c-8616-533224a22216"
+		Id = "b2dfa5dc-cfa9-4bee-963c-aa45f41ba89f"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "8cd4f01e-11a6-4c03-9f8c-aa8ca0f9bbee"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "6a1ccd6c-f9b3-40e7-a8aa-5ba6882dbaeb"
+		Id = "b42563ab-b12e-42a0-ab10-cc47a1f5c703"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "fda7e882-9eba-40a9-ab0f-c293c3d61437"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "2ea1a995-3104-4c77-9f9a-db124a047db0"
+		Id = "b443a9e1-1fa3-4468-9b8f-1c9b310045f6"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "425d7894-9cfe-443c-8616-533224a22216"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "8acdfa28-801b-4729-ab68-371fcb1218e7"
+		Id = "b6c210fb-712b-4ab2-852e-1c088f49ba87"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "8acdfa28-801b-4729-ab68-371fcb1218e7"
+		Id = "bbf1b883-27e5-4a4d-ac6e-339260597abf"
+		Priority = 0
+		ToItem = "Pause"
+		ToNode = "ef00c48e-ffc9-4a95-a3a8-d9e4873d321c"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "77678e12-0287-4345-9ce8-a8ad74e9a5e7"
+		Id = "bc51a154-03a9-4c28-9804-5f39e7df89b0"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "425d7894-9cfe-443c-8616-533224a22216"
+		Id = "bc73bc80-2bde-45d4-b4bc-380569cb4b71"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "8acdfa28-801b-4729-ab68-371fcb1218e7"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "ReachedEnd"
+		FromNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+		Id = "bcfc9bc1-2bb2-4cbb-a937-e114bfa8bfe7"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "ecc527ef-4658-48fd-b58a-2785f47c98d3"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out4"
+		FromNode = "843a8ae0-8f75-4dd0-a6c8-1769a79ae494"
+		Id = "bf9bdfea-5cd8-48e0-bca6-94bf51fd06bd"
+		Priority = 0
+		ToItem = "Start"
+		ToNode = "b69b0f09-1081-48e7-ba30-642ed2dc2c8c"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "62efe233-35e2-4d76-b9ac-bf0a80310e6c"
+		Id = "c4fdd629-022c-4007-aaae-7569af8d1717"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "77678e12-0287-4345-9ce8-a8ad74e9a5e7"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "33cc1d55-47f0-423b-a364-d22dc247acbd"
+		Id = "c99876a9-9bc3-4c4a-90ea-b802df9a9541"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "91b36d47-687e-4dbc-a765-ffda55bb11db"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "ReachedEnd"
+		FromNode = "a0ff4a98-0aba-4832-99ea-838ef100d6b9"
+		Id = "cd9b16b9-fd43-4800-8be8-51f63ccb0a0e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "9da07017-01d7-426b-8f11-935c472e12a3"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "7f4b8fb5-7551-42ec-a525-bc2fc86ba74a"
+		Id = "d271e054-9a54-4833-829e-c67c112e0c76"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "460185be-729f-42a0-9721-ff1cdac88d99"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "f7c85c64-8ce7-4102-89e1-394695054d78"
+		Id = "d475c1bd-e07c-4c4a-a7d7-1dda9abfbac3"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "04b88787-031b-4cf7-bd73-2f1f01fe78a6"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "6a1ccd6c-f9b3-40e7-a8aa-5ba6882dbaeb"
+		Id = "d6c94857-0448-4b98-8b40-c63d896b3440"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "ReachedEnd"
+		FromNode = "a60d68d0-0bd1-41e4-b480-c135a4a7722b"
+		Id = "d7aa7862-824e-4a86-b8bc-5fd20014c022"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "9e9e7e36-0088-481d-ab3e-59e2f9897b3b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "214cad2b-63d8-4454-8863-50dff2fca8a6"
+		Id = "dda310b7-6c07-4588-be00-57950c48a588"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "690c2791-94be-4743-abae-09f3b74cdcc4"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
+		Id = "e01ee440-91f2-46a4-97cf-b66bccfe492d"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "77678e12-0287-4345-9ce8-a8ad74e9a5e7"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "6c9130fc-d1af-466c-9c4b-69aff9927e8e"
+		Id = "e2bd3f4e-abf5-48d8-b605-97de16f1ea74"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "7f4b8fb5-7551-42ec-a525-bc2fc86ba74a"
+		Id = "e5c89977-7d4c-4347-bbbd-8105881f14d3"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ea1666fd-d0f4-4e31-a7e4-07b4e0579414"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "e816b48f-7fce-458c-8ff8-fed79492e61f"
+		Priority = 0
+		ToItem = "Rewind"
+		ToNode = "bf2a684e-26e4-4ae0-aee9-a2a751f08ad2"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out2"
+		FromNode = "d2992f26-0e64-4b44-9d81-0482f836c05c"
+		Id = "ee04eec9-bfdc-49d1-bb22-d3bb56bc2d29"
+		Priority = 0
+		ToItem = "Rewind"
+		ToNode = "a60d68d0-0bd1-41e4-b480-c135a4a7722b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "901e95e8-89af-4dea-8d9a-15f5bbe8561d"
+		Id = "f7292665-4557-4290-9562-b6a4cedfc874"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "a5556230-c41f-449f-8f81-11b584b1122f"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
+		Id = "08db1eba-c140-46ed-90a7-6296ae4f7efc"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "9bce02aa-65ce-4861-8802-403345418880"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Success"
+		FromNode = "9bce02aa-65ce-4861-8802-403345418880"
+		Id = "4897178e-6eaf-49bf-8225-6162be4586e0"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "4873201e-3d6e-4078-b24f-3a5dfe8f4934"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
+		Id = "4d3fb4fc-f68a-4600-97fa-7f4d8edfa47e"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "82a0f278-04dc-4699-9e30-d9be7a55b77d"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Actor"
+		FromNode = "026d0e92-4e8a-4a4d-9965-b6f242579f78"
+		Id = "51c3a063-1b35-4ea5-a6b5-9958cf74fd10"
+		ToItem = "Actor"
+		ToNode = "ccbc8816-88e7-47f8-9696-81d36d56a043"
+		Type = "Actor"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+		Id = "54a6f069-f04b-4094-afa6-17deda140311"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "026d0e92-4e8a-4a4d-9965-b6f242579f78"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Success"
+		FromNode = "9f23ee59-eb9c-4c43-b8e2-264bb340042e"
+		Id = "6331dc0a-15d8-405a-ae69-9ca6c3845460"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "dcd3e918-5af7-4627-bc83-f5d0433adc88"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Actor"
+		FromNode = "9bce02aa-65ce-4861-8802-403345418880"
+		Id = "a1777f9f-fbae-47ed-b7d1-71eed08496ff"
+		ToItem = "Actor"
+		ToNode = "4873201e-3d6e-4078-b24f-3a5dfe8f4934"
+		Type = "Actor"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Actor"
+		FromNode = "82a0f278-04dc-4699-9e30-d9be7a55b77d"
+		Id = "a6739be6-711e-480d-9bbc-35f5bd89b39c"
+		ToItem = "Actor"
+		ToNode = "9fbb8465-3e73-455e-aa41-3bf675036dec"
+		Type = "Actor"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+		Id = "a9a49a1c-fde4-441f-a444-0d238fac5688"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "9f23ee59-eb9c-4c43-b8e2-264bb340042e"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Success"
+		FromNode = "82a0f278-04dc-4699-9e30-d9be7a55b77d"
+		Id = "aed98f69-61bf-47ea-82f1-ae8853ba308d"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "9fbb8465-3e73-455e-aa41-3bf675036dec"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Success"
+		FromNode = "026d0e92-4e8a-4a4d-9965-b6f242579f78"
+		Id = "bf8c5991-8014-4d1d-bcf5-57f91418ffa4"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ccbc8816-88e7-47f8-9696-81d36d56a043"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Actor"
+		FromNode = "9f23ee59-eb9c-4c43-b8e2-264bb340042e"
+		Id = "cc6a61a2-e9e1-4127-8fd3-7f613604cef2"
+		ToItem = "Actor"
+		ToNode = "dcd3e918-5af7-4627-bc83-f5d0433adc88"
+		Type = "Actor"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+		Id = "0328f4cf-7633-4e24-9b8b-62b148f7c2e2"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "c77cf6c7-162b-4c8d-b56a-75d7ea970e88"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
+		Id = "07e6b260-c598-4f1e-87d6-1a575b802580"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "cd287090-3f98-4046-90b6-69b8c0f20773"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
+		Id = "9cc17ad1-6026-43db-b6f3-01761fcdd7d3"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "866b5b65-d33f-4fed-9eeb-6b4c634979f9"
+		Id = "e7a2ee4c-98cd-4616-ae6d-d294743312ef"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+		Id = "f48ff580-53c5-480c-9555-7ba9f0c6e084"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "c52020ce-f577-455b-8751-0512adcff8e3"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
+		Id = "ed86fa5b-8f27-4604-9970-856f7757fc53"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "0e2bc32b-c7bb-4d46-9a6d-0d8505eb3792"
+	}
+]
+Groups = [
+	{
+		Collapsed = false
+		Groups = [
+		]
+		Id = "aa7ace2c-3025-47a2-8904-4b62e0345b70"
+		Nodes = [
+			"228d9022-5bcf-40f6-a193-e7ffcbedbe68"
+			"ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+			"866b5b65-d33f-4fed-9eeb-6b4c634979f9"
+			"c6da9642-9e8c-48ea-9212-f651df2a23f0"
+		]
+		Title = "Show / Hide"
+	}
+]
+Nodes = [
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "show"
+		}
+		Id = "228d9022-5bcf-40f6-a193-e7ffcbedbe68"
+		NodeLocation = {
+			X = -2780
+			Y = -1700
+		}
+		Out = {
+		}
+		Width = 300
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "hide"
+		}
+		Id = "866b5b65-d33f-4fed-9eeb-6b4c634979f9"
+		NodeLocation = {
+			X = -2780
+			Y = -1620
+		}
+		Out = {
+		}
+		Width = 300
+	}
+	{
+		Class = "Stingray.Flow.SetUnitVisibility"
+		Group = {
+		}
+		Id = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
+		In = {
+		}
+		NodeLocation = {
+			X = -2160
+			Y = -1560
+		}
+		Out = {
+		}
+		Unit = {
+			UseMyUnit = true
+		}
+		Visible = {
+			Value = false
+		}
+		Width = 200
+	}
+	{
+		Class = "Stingray.Flow.SetUnitVisibility"
+		Group = {
+		}
+		Id = "ec8ed1fd-a460-4349-beee-f44aa1d5a771"
+		In = {
+		}
+		NodeLocation = {
+			X = -2160
+			Y = -1720
+		}
+		Out = {
+		}
+		Unit = {
+			UseMyUnit = true
+		}
+		Visible = {
+			Value = true
+		}
+		Width = 200
+	}
+	{
+		Arguments = [
+			{
+				Name = "Actor"
+				Type = "actor"
+				Variable = {
+					Class = "Stingray.Flow.InVariableActor"
+				}
+			}
+			{
+				Name = "ActorName"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "detailed"
+				}
+			}
+			{
+				Name = "Enabled"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+					Value = false
+				}
+			}
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Foundation/Physics"
+		EnumArguments = [
+		]
+		FlowNodesResource = "script_flow_nodes/foundation/physics_set_actor_enabled"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "0e2bc32b-c7bb-4d46-9a6d-0d8505eb3792"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Set Actor Enabled"
+		NodeLocation = {
+			X = -1700
+			Y = -1540
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Actor"
+				Type = "actor"
+				Variable = {
+					Class = "Stingray.Flow.InVariableActor"
+				}
+			}
+			{
+				Name = "ActorName"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "detailed"
+				}
+			}
+			{
+				Name = "Enabled"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+					Value = true
+				}
+			}
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Foundation/Physics"
+		EnumArguments = [
+		]
+		FlowNodesResource = "script_flow_nodes/foundation/physics_set_actor_enabled"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "c52020ce-f577-455b-8751-0512adcff8e3"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Set Actor Enabled"
+		NodeLocation = {
+			X = -1700
+			Y = -1720
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 160
+	}
+]

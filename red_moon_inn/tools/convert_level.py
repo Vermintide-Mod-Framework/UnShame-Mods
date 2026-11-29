@@ -74,14 +74,44 @@ FOUND_NAMES = [
 
 # Units of the inn that Vermintide 2 doesn't have, and the unit of Vermintide 2 that is used instead
 SKYDOME = 'units/skydome/skydome_hdr'
+
+# The unit that a light Vermintide 2's unit doesn't have is added as
+LIGHT_UNIT = 'units/lights/light'
 SUBSTITUTES = {
     'units/skydome/skydome': SKYDOME,
 }
 
+# Units Vermintide 2 has under the inn's names but made again in another shape, and the unit of Vermintide 2 that has the inn's
+# shape, with the materials to give it. Vermintide 2's 4 m beams are thicker uneven logs of other lengths, so what was put
+# against the inn's straight beams doesn't meet them; the wizard tower's beams are the inn's, square and 4 m long, with the
+# same origin. They keep their own material: given the inn's beams' material, Vermintide 2's texture of it shows carvings.
+REPLACEMENTS = {
+    'units/architecture/generic/generic_wood_beam_4m_%02d' % n: ('units/architecture/wizard/wizard_wood_beam_4m_%02d' % n, {})
+    for n in (1, 2, 3)
+}
+
+# Vermintide 2's chandelier has one light, the dim omni2 at the top. The inn's has a second, omni, which casts the shadows
+# and sits at the centre of the rim. The mod's copy of the chandelier has both, so they swing with it: omni is at the
+# mesh's omni_bottom node, and flickers.
+REPLACEMENTS['units/props/inn/props_generic_chandelier_inn_01'] = (
+    'levels/red_moon_inn/units/props_generic_chandelier_inn_01', {})
+
+# Effects of Vermintide 2 that the mod has its own copy of. The fireplace's copy keeps animating and showing at any distance:
+# Vermintide 2's stops animating 5 m from the camera and hides at 35 m.
+EFFECT_REPLACEMENTS = {
+    'fx/environment_inn_fireplace': 'levels/red_moon_inn/fx/environment_inn_fireplace',
+}
+
 # Pieces of the inn that Vermintide 2 doesn't have, and the pieces of Vermintide 2's inn put in their place: for each, its unit,
-# and its position and scale in the inn piece's own space. The inn pieces of both games have their origin at a corner: x along
+# its position in the inn piece's own space, its scale along its own axes, and how far it is turned about z, in degrees. The inn pieces of both games have their origin at a corner: x along
 # the piece, y through it and z up. The sizes are from Vermintide 1's compiled meshes and Vermintide 2's .bsi files.
 STAND_INS = {
+    # The inn's Red Moon sign, half burnt, with sparks and a small fire. Vermintide 2 only has it whole: the round sign
+    # that Horn of Magnus hangs over the inn's door. It has the same rig, so it goes where the burnt one is.
+    'c2f0983a0f402dfb': [('units/props/signs/sign_emp_round_02', [0, 0, 0], [1, 1, 1])],
+    # The inn's inside door, which it opens with flow. Vermintide 2's wooden door stands in for the open one, at the door
+    # snap of the merchant doorframe that stands in for the inn's. Closed there, it is turned as the inn's closed door is.
+    '74196c3af84deed6': [('units/architecture/generic/doors/generic_wood_door_01', [0.2916, -0.0212, -0.0762], [1, 1, 1])],
     # A 4x4 m stone floor tile (0..4 along x, -4..0 along y). Vermintide 2's inn has a stone floor in its middle, 4.2 m wide.
     '6b9ad3bebc3d3260': [('units/architecture/inn/modular_assets/inn_mud_floor_4x4m_01', [2, -2, 0], [1, 1, 1])],
     # The same floor, 4 m along x and 2 m along y
@@ -95,12 +125,59 @@ STAND_INS = {
     # has a door only 1.9 m high.
     'units/architecture/inn/modular_assets/inn_doorframe_3x3m_01': [
         ('units/architecture/merchant_interior/merchant_int_doorframe_3x3m_01', [0, 0.183, 0], [1, 1.6, 1])],
-    # The front door with its frame, and the wooden floor inside it, level with the door (0..4 along x, -4..0 along y):
-    # Vermintide 2 has the door under another name, with the same nodes, and steps down inside where the floor was
+    # The front door, and inside it the floor (0..4 along x, -4..0 along y) with an opening 2 m wide down to the door (x 1..3,
+    # y -2.2..0), where steps go down from the floor to a landing 1 m below it. Vermintide 2 has the door with the same frame for
+    # the inn seen from outside: its door is 1 m higher, with steps down outside. Lowered 1.28 m, the door's top step is the
+    # landing (z -1.03, to y -0.2) and its steps down are under the floor.
+    # The keep's stone stairs, turned to go up away from the door, go from the landing to the floor: made 1.35 times as deep
+    # so that their four steps reach y -2.2, as low as the landing is, and as wide as the opening. Their top is under the floor.
     '91f790f86abf8c11': [
-        ('units/architecture/inn/modular_assets/inn_red_moon_front_door_outside_01', [0, 0, 0], [1, 1, 1]),
-        ('units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01', [0, 0, 0], [1, 1, 1])],
+        ('units/architecture/inn/modular_assets/inn_red_moon_front_door_outside_01', [0, 0, -1.28], [1, 1, 1]),
+        ('units/architecture/hub/hub_stairs_02', [1.98, -0.511, -1.03], [1, 1.351, 0.971], 180),
+        ('units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01', [0, -2.2, 0], [1, 0.45, 1]),
+        ('units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01', [0, 0, 0], [0.2175, 0.55, 1]),
+        ('units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01', [3.13, 0, 0], [0.2175, 0.55, 1])],
 }
+
+# Pieces of STAND_INS that get no stand-in when they are in an object set. The inn has its inside door twice in one place:
+# closed for the prologue, and open after it. Only the open one is kept.
+NO_STAND_IN = {('74196c3af84deed6', 'flow_prologue')}
+
+# What the inn's missing pieces are and what is done about them, for the report: (what it is, what is done). Most have no
+# name, and were found from what is in them: their interactions, effects and textures.
+INTERACTABLE = "Vermintide 2's interactables take its place later"
+REWARD = "Vermintide 2's rewards take its place later"
+DROPPED = 'Left out'
+DECISIONS = {
+    '1539b52a5947cf9e': ('The forge: an anvil with a Forge interaction', INTERACTABLE),
+    '67b7f04822a93e53': ('The beer barrel, with the drink-beer interaction', INTERACTABLE),
+    'a7e6d593fbf9b950': ('The contracts board', INTERACTABLE),
+    'bba5204f40d04a30': ('The journal', INTERACTABLE),
+    '28a7608ea378d5d4': ('A weapon rack with many swords, to interact with', INTERACTABLE),
+    '74196c3af84deed6': ('The inside door, which the inn opens with flow',
+                         'The closed one, for the prologue, is left out. The open one has a stand-in'),
+    '922e9f0f7181b7ce': ('The anchors of the heroes\' rooms, with room_id 1 to 4', 'To be decided'),
+    '1d154654f8765b8e': ('A wall plaque: Ubersreik\'s arms, with notices pinned beside it', REWARD),
+    '2d76ddf99c180e8d': ('A wall plaque: towers and crossed keys, with notices pinned beside it', REWARD),
+    '8cf2303d5d610761': ('A round painted shield with a sword', REWARD),
+    '19d892bb8c0e32f9': ('A piece of the Drachenfels DLC, probably a trophy', REWARD),
+    '8c001ad7a12311f7': ('A torch with an Empire greatsword', REWARD),
+    '9d458644a1f68911': ('A torch with a dwarf helmet, axe and hammer', REWARD),
+    'adcae9212f59ccc0': ('A torch with an executioner sword', REWARD),
+    '33e8fd23dbc55619': ('A fur rug by the fireplace', 'A wizard carpet placed in the editor takes its place'),
+    '5c2918816057a706': ('Probably an invisible marker: it has no textures', DROPPED),
+    '241904ffe4a89865': ('A wall torch', DROPPED),
+    'a9a0c245db34f2b9': ('Probably light rays through the windows', DROPPED),
+    'b0e280ba2b14137d': ('Probably light rays through the windows', DROPPED),
+    'caa775dc2b2af811': ('Probably light rays through the windows', DROPPED),
+    '29ea8fb980816d15': ('Probably light rays through the windows', DROPPED),
+    'c6dc7fac3e97651d': ('Probably smoke or dust', DROPPED),
+    '25130bc88ea78193': ('Not known', DROPPED),
+    'a9d37d9c': ('Not known', DROPPED),
+    'b8453cfe': ('A key of the inside door\'s script data', DROPPED),
+}
+DECISIONS.update({'units/gameplay/difficulty_banner_%02d' % n: (
+    "Vermintide 1's difficulty banner", "Vermintide 2's banners take its place later") for n in (1, 2, 3, 4)})
 
 # The editor names a placed unit after its type, with a number
 MAX_UNIT_NUMBER = 3000
@@ -172,8 +249,11 @@ def numbered_variants(names, exts):
 
 class Converter:
 
-    def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path):
+    def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path, vt1_level=INN_LEVEL, level_resource=LEVEL_RESOURCE):
+        """vt1_level is the level of Vermintide 1's inn bundle to convert, level_resource the name of the converted level."""
         self.content_dir = content_dir
+        self.vt1_level = vt1_level
+        self.level_resource = level_resource
         self.resources = read_resource_names(content_dir)
         self.resources.update(read_resource_names(os.path.join(sdk_dir, 'sdk', 'core'), 'core/'))
         self.vt1_names, self.words = read_strings(strings_path)
@@ -193,7 +273,7 @@ class Converter:
         self.unit_files = {}
 
         data, self.source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(INN_PACKAGE),
-                                                        INN_LEVEL, 'level')
+                                                        vt1_level, 'level')
         self.level = compiled_level.Level(data)
 
         # What is left out, for the report: {kind: Counter(name)}
@@ -201,6 +281,8 @@ class Converter:
         self.substituted = collections.Counter()
         self.where = collections.defaultdict(list)
         self.renamed_lights = collections.Counter()
+        self.light_units = collections.Counter()
+        self.lights_off = collections.Counter()
         self.stood_in = collections.Counter()
         self.stand_in_ids = set()
         self.notes = []
@@ -295,6 +377,8 @@ class Converter:
         units = self.level.units()
         types = [self.resource(u['type'], 'unit') for u in units]
         extra = []
+        set_names, unit_sets, _ = self.level.object_sets()
+        set_names = {name_hash32(n): n for n in set_names}
 
         for k, u in enumerate(units):
             substitute = SUBSTITUTES.get(self.vt1_name(u['type']))
@@ -305,14 +389,20 @@ class Converter:
 
             stand_ins = STAND_INS.get(self.vt1_name(u['type']))
 
+            if any((self.vt1_name(u['type']), set_names[s]) in NO_STAND_IN for s in unit_sets[k]):
+                stand_ins = None
+
             if types[k] is None and stand_ins:
-                # The first stand-in takes the inn piece's place in the level, the others are added after the inn's units
-                for n, (unit_type, offset, scale) in enumerate(stand_ins):
+                # The first stand-in takes the inn piece's place in the level, the others are added after the inn's units.
+                # All of them are placed from where the inn piece is.
+                piece = dict(u)
+
+                for n, (unit_type, offset, scale, *turn) in enumerate(stand_ins):
                     placed = {
-                        'id': u['id'] if n == 0 else name_hash('%016x/%d' % (u['id'], n)),
-                        'pos': [p + d for p, d in zip(u['pos'], rotate(u['rot'], [o * s for o, s in zip(offset, u['scl'])]))],
-                        'rot': list(u['rot']),
-                        'scl': [a * b for a, b in zip(u['scl'], scale)],
+                        'id': piece['id'] if n == 0 else name_hash('%016x/%d' % (piece['id'], n)),
+                        'pos': [p + d for p, d in zip(piece['pos'], rotate(piece['rot'], [o * s for o, s in zip(offset, piece['scl'])]))],
+                        'rot': multiply(piece['rot'], z_rotation(turn[0] if turn else 0)),
+                        'scl': [a * b for a, b in zip(piece['scl'], scale)],
                     }
                     self.stood_in[(self.vt1_name(u['type']), unit_type)] += 1
                     self.stand_in_ids.add(str(uuid.uuid5(ID_NAMESPACE, '%016x' % placed['id'])))
@@ -325,8 +415,6 @@ class Converter:
 
         names = self.unit_names(units, types)
         unit_data = self.level.unit_data()
-        set_names, unit_sets, _ = self.level.object_sets()
-        set_names = {name_hash32(n): n for n in set_names}
         out, index = [], {}
 
         for k, u in enumerate(units):
@@ -411,43 +499,95 @@ class Converter:
         return kept, {vt1: out_of[k] for vt1, k in index.items()}
 
     def add_lights(self, units, index):
+        lights_of = collections.defaultdict(list)
+
         for unit_index, name_h, light in self.level.lights():
-            if unit_index not in index:
-                continue
+            if unit_index in index:
+                lights_of[unit_index].append((self.word(name_h) or '%08x' % name_h, name_h, light))
 
+        for unit_index, lights in lights_of.items():
             unit = units[index[unit_index]]
-            defaults = self.unit_file(unit['type']).get('lights', {})
+            # The lights of the unit the level ends up with: a unit of REPLACEMENTS is given its replacement afterwards
+            final_type = REPLACEMENTS.get(unit['type'], (unit['type'],))[0]
+            defaults = self.unit_file(final_type).get('lights', {})
             names = {name_hash32(n): n for n in defaults}
-            name = names.get(name_h)
+            given, left = {}, []
 
-            # Vermintide 2 renamed the light of some units: a unit with one light gets the settings of the light the inn sets
-            if name is None and len(defaults) == 1:
-                name = next(iter(defaults))
-                self.renamed_lights[(unit['type'], self.word(name_h) or '%08x' % name_h, name)] += 1
+            if len(lights) > len(defaults):
+                # Vermintide 2's unit has fewer lights than the inn sets. The unit's own lights move with it (a chandelier
+                # swings), so they get the inn's lights that show most: those that cast shadows, then the brightest.
+                ranked = sorted(lights, key=lambda l: (l[2]['cast_shadows'], l[2]['intensity']), reverse=True)
+                given = dict(zip(defaults, ranked))
+                left = ranked[len(given):]
+            else:
+                for vt1_name, name_h, light in lights:
+                    if name_h in names:
+                        given[names[name_h]] = (vt1_name, name_h, light)
+                    else:
+                        left.append((vt1_name, name_h, light))
 
-            if name is None:
-                self.missing['light of a unit'][unit['type']] += 1
-                continue
+                # Vermintide 2 renamed the light of some units: a unit with one light that the inn sets one light on
+                # gets that light's settings
+                if len(defaults) == 1 and len(lights) == 1 and left:
+                    given[next(iter(defaults))] = left.pop()
 
-            material = ''
-            if light['material']:
-                material = self.resource(light['material'], 'material')
+            for name, (vt1_name, name_h, light) in given.items():
+                if name_hash32(name) != name_h:
+                    self.renamed_lights[(unit['type'], vt1_name, name)] += 1
 
-                if material is None:
-                    self.missing['material of a light'][self.vt1_name(light['material'])] += 1
-                    material = ''
+                unit['lights'][name] = self.light_settings(defaults[name], light)
 
-            settings = dict(defaults.get(name, {}))
-            settings.pop('node', None)
-            settings.update({k: v for k, v in light.items() if k != 'material'})
-            settings['material'] = material
-            settings.setdefault('box_min', [-10, 0, -10])
-            settings.setdefault('box_max', [10, 10, 10])
-            settings.setdefault('falloff_exponent', 0)
+            # The inn's other lights are added as light units, where the unit is. A light the inn turns off (intensity 0)
+            # is left out.
+            for vt1_name, _, light in left:
+                if light['intensity'] == 0:
+                    self.lights_off[(unit['type'], vt1_name)] += 1
+                else:
+                    units.append(self.light_unit(unit, vt1_name, light))
+                    self.light_units[(unit['type'], vt1_name)] += 1
 
-            # Vermintide 1's lights have no volumetric intensity: it has no volumetric fog
-            settings['volumetric_intensity'] = 0
-            unit['lights'][name] = settings
+    def light_unit(self, owner, vt1_name, light):
+        """A light unit with a light the inn sets on a unit that Vermintide 2's unit doesn't have, at the unit's place."""
+        unit_id = str(uuid.uuid5(ID_NAMESPACE, 'light %s %s' % (owner['id'], vt1_name)))
+        self.stand_in_ids.add(unit_id)
+        light_name = next(iter(self.unit_file(LIGHT_UNIT)['lights']))
+
+        return {
+            'cameras': {},
+            'data': {},
+            'id': unit_id,
+            'lights': {light_name: self.light_settings(self.unit_file(LIGHT_UNIT)['lights'][light_name], light)},
+            'material': '',
+            'materials': {},
+            'name': '%s_%s' % (owner['name'], vt1_name),
+            'pos': list(owner['pos']),
+            'rot': list(owner['rot']),
+            'scl': [1, 1, 1],
+            'type': LIGHT_UNIT,
+        }
+
+    def light_settings(self, default, light):
+        """A light's settings: the unit file's, with those the inn sets."""
+        material = ''
+
+        if light['material']:
+            material = self.resource(light['material'], 'material')
+
+            if material is None:
+                self.missing['material of a light'][self.vt1_name(light['material'])] += 1
+                material = ''
+
+        settings = dict(default)
+        settings.pop('node', None)
+        settings.update({k: v for k, v in light.items() if k != 'material'})
+        settings['material'] = material
+        settings.setdefault('box_min', [-10, 0, -10])
+        settings.setdefault('box_max', [10, 10, 10])
+        settings.setdefault('falloff_exponent', 0)
+
+        # Vermintide 1's lights have no volumetric intensity: it has no volumetric fog
+        settings['volumetric_intensity'] = 0
+        return settings
 
     def particle_effects(self):
         out, index = [], {}
@@ -463,7 +603,7 @@ class Converter:
 
             index[k] = len(out)
             out.append({
-                'effect': effect,
+                'effect': EFFECT_REPLACEMENTS.get(effect, effect),
                 'id': str(uuid.uuid5(ID_NAMESPACE, 'particle %d' % k)),
                 'pos': p['pos'],
                 'rot': p['rot'],
@@ -558,19 +698,26 @@ class Converter:
             'units': units,
             'volumes': self.volumes(),
         }
-        level['editor_metadata'] = editor_metadata(level)
+        level['editor_metadata'] = editor_metadata(level, self.level_resource)
+
+        for old, (new, _) in sorted(REPLACEMENTS.items()):
+            self.notes.append('%s is replaced with %s, which is closer to the inn\'s (REPLACEMENTS in convert_level.py).' % (old, new))
+
+        replace_units(level)
         self.notes.append('Units keep their own materials: the material Vermintide 1 gives %d units is one of their own, '
                           'or the one of their Vermintide 1 version.' % sum(1 for u in self.level.units() if u['material']))
 
         for what, count in self.level.counts().items():
-            if count:
+            if count is None:
+                self.notes.append('Not converted: %s (how many is not known).' % what)
+            elif count:
                 self.notes.append('Not converted: %s (%d).' % (what, count))
 
         return level
 
     def report(self, level):
-        lines = ['Red Moon Inn: what the conversion left out', '',
-                 'From %s, %s in %s.' % (INN_LEVEL, os.path.basename(self.source), INN_PACKAGE),
+        lines = ['%s: what the conversion left out' % self.level_resource, '',
+                 'From %s, %s in %s.' % (self.vt1_level, os.path.basename(self.source), INN_PACKAGE),
                  'Kept: %d of %d units, %d of %d particle effects, %d volumes, %d object sets.' % (
                      len(level['units']), self.level.head[compiled_level.HEADER_UNITS],
                      len(level['particle_effects']), self.level.head[compiled_level.HEADER_PARTICLES],
@@ -590,6 +737,14 @@ class Converter:
             lines.append('%s calls its light %s in Vermintide 2, not %s: the settings are given to %s%s.' % (
                 unit_type, vt2, vt1, vt2, ' (x%d)' % count if count > 1 else ''))
 
+        for (unit_type, vt1), count in sorted(self.light_units.items()):
+            lines.append('%s has too few lights in Vermintide 2 for its light %s: a %s with its settings is added where the unit is%s.' % (
+                unit_type, vt1, LIGHT_UNIT, ' (x%d)' % count if count > 1 else ''))
+
+        for (unit_type, vt1), count in sorted(self.lights_off.items()):
+            lines.append('%s has too few lights in Vermintide 2 for its light %s: the inn turns it off, so it is left out%s.' % (
+                unit_type, vt1, ' (x%d)' % count if count > 1 else ''))
+
         for kind in sorted(self.missing):
             lines.append('')
             lines.append('Not in Vermintide 2 (%s):' % kind)
@@ -597,10 +752,42 @@ class Converter:
             for name, count in sorted(self.missing[kind].items()):
                 lines.append('  %s%s' % (name, ' (x%d)' % count if count > 1 else ''))
 
+                if name in DECISIONS:
+                    lines.append('    %s. %s.' % DECISIONS[name])
+
                 if kind in ('unit', 'particle effect'):
                     lines.extend('    ' + w for w in self.where[name])
 
         return '\n'.join(lines) + '\n'
+
+
+def replace_units(level):
+    """Gives the units of REPLACEMENTS their replacement, in what the game reads and in what the editor reads, and gives
+    replacements that are in the level already the materials REPLACEMENTS gives them. Returns how many units were changed."""
+    slots_of = {new: slots for new, slots in REPLACEMENTS.values()}
+    changed = 0
+
+    for u in level['units']:
+        before = (u['type'], u['materials'])
+
+        if u['type'] in REPLACEMENTS:
+            u['type'] = REPLACEMENTS[u['type']][0]
+
+        if u['type'] in slots_of:
+            u['materials'] = dict(slots_of[u['type']])
+
+        if (u['type'], u['materials']) != before:
+            changed += 1
+
+    for u in level['editor_metadata']['Units']:
+        if u['Type'] in REPLACEMENTS:
+            u['Type'] = REPLACEMENTS[u['Type']][0]
+            u['Path'] = u['Type']
+
+        if u['Type'] in slots_of:
+            u['MaterialSlots'] = dict(slots_of[u['Type']])
+
+    return changed
 
 
 def _vector(v):
@@ -644,7 +831,7 @@ def _editor_light(light):
     }
 
 
-def editor_metadata(level):
+def editor_metadata(level, level_resource=LEVEL_RESOURCE):
     """What the editor reads the level from. The rest of the level is what the game reads, and the editor writes it from this
     when the level is saved. The editor has the skydome in its settings, not with the units."""
     units = []
@@ -687,7 +874,7 @@ def editor_metadata(level):
         })
         volumes.append(item)
 
-    nav_data = 'navigation\\' + LEVEL_RESOURCE.replace('/', '\\')
+    nav_data = 'navigation\\' + level_resource.replace('/', '\\')
 
     return {
         'Flow': {'Connections': [], 'Groups': [], 'Nodes': []},
@@ -714,7 +901,7 @@ def editor_metadata(level):
             'HiddenLayers': [],
             'HiddenObjects': [],
             'LastHiddenObjects': [],
-            'ShadingEnvironment': level['level_settings']['shading_environment'],
+            'ShadingEnvironment': level['level_settings'].get('shading_environment', SHADING_ENVIRONMENT),
             'SkydomeUnit': SKYDOME,
         },
         'Sounds': [],
@@ -734,6 +921,21 @@ def rotate(q, v):
     cx, cy, cz = y * v[2] - z * v[1], z * v[0] - x * v[2], x * v[1] - y * v[0]
     dx, dy, dz = y * cz - z * cy, z * cx - x * cz, x * cy - y * cx
     return [v[0] + 2 * (w * cx + dx), v[1] + 2 * (w * cy + dy), v[2] + 2 * (w * cz + dz)]
+
+
+def multiply(a, b):
+    """The rotation b, then a (x, y, z, w)."""
+    ax, ay, az, aw = a
+    bx, by, bz, bw = b
+    return [aw * bx + ax * bw + ay * bz - az * by,
+            aw * by - ax * bz + ay * bw + az * bx,
+            aw * bz + ax * by - ay * bx + az * bw,
+            aw * bw - ax * bx - ay * by - az * bz]
+
+
+def z_rotation(degrees):
+    half = math.radians(degrees) / 2
+    return [0, 0, math.sin(half), math.cos(half)]
 
 
 def matrix_pose(m):
@@ -772,9 +974,11 @@ def main():
     parser.add_argument('strings', help='the strings of Vermintide 1\'s bundles, made by vt1_strings.py')
     parser.add_argument('level', help='the world.level to write')
     parser.add_argument('report', help='the report of what was left out, to write')
+    parser.add_argument('--vt1-level', default=INN_LEVEL, help='the level of Vermintide 1\'s inn bundle to convert')
+    parser.add_argument('--level-resource', default=LEVEL_RESOURCE, help='the name of the converted level')
     args = parser.parse_args()
 
-    converter = Converter(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings)
+    converter = Converter(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.vt1_level, args.level_resource)
     level = converter.convert()
 
     with open(args.level, 'w', encoding='utf8', newline='\n') as f:
