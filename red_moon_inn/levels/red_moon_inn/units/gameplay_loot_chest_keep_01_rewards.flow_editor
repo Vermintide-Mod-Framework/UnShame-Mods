@@ -780,31 +780,13 @@ Connections = [
 		Id = "f48ff580-53c5-480c-9555-7ba9f0c6e084"
 		Priority = 0
 		ToItem = "In"
-		ToNode = "fc61b431-a06e-49fa-933a-b9b05efaee7c"
+		ToNode = "c52020ce-f577-455b-8751-0512adcff8e3"
 	}
 	{
 		Class = "Stingray.Flow.EventConnection"
 		FromItem = "Out"
 		FromNode = "c6da9642-9e8c-48ea-9212-f651df2a23f0"
 		Id = "ed86fa5b-8f27-4604-9970-856f7757fc53"
-		Priority = 0
-		ToItem = "In"
-		ToNode = "4f27b953-7c0b-425f-8ac1-ec8da9940054"
-	}
-	{
-		Class = "Stingray.Flow.EventConnection"
-		FromItem = "Out"
-		FromNode = "fc61b431-a06e-49fa-933a-b9b05efaee7c"
-		Id = "411f90f9-00e3-43a9-8772-648b485619c8"
-		Priority = 0
-		ToItem = "In"
-		ToNode = "c52020ce-f577-455b-8751-0512adcff8e3"
-	}
-	{
-		Class = "Stingray.Flow.EventConnection"
-		FromItem = "Out"
-		FromNode = "4f27b953-7c0b-425f-8ac1-ec8da9940054"
-		Id = "7db15476-9629-4da4-a510-8f78fcaca024"
 		Priority = 0
 		ToItem = "In"
 		ToNode = "0e2bc32b-c7bb-4d46-9a6d-0d8505eb3792"
@@ -910,65 +892,6 @@ Nodes = [
 				Type = "string"
 				Variable = {
 					Class = "Stingray.Flow.InVariableString"
-					Value = "simple"
-				}
-			}
-			{
-				Name = "Enabled"
-				Type = "bool"
-				Variable = {
-					Class = "Stingray.Flow.InVariableBoolean"
-					Value = false
-				}
-			}
-			{
-				Name = "Unit"
-				Type = "unit"
-				Variable = {
-					Class = "Stingray.Flow.InVariableUnit"
-					UseMyUnit = true
-				}
-			}
-		]
-		Class = "Stingray.Flow.CustomScriptNode"
-		CustomCategory = "Foundation/Physics"
-		EnumArguments = [
-		]
-		FlowNodesResource = "script_flow_nodes/foundation/physics_set_actor_enabled"
-		FlowNodesResourceKey = "flow_nodes_resource"
-		Id = "4f27b953-7c0b-425f-8ac1-ec8da9940054"
-		InEvents = [
-			"In"
-		]
-		IsQuery = false
-		Name = "Set Actor Enabled"
-		NodeLocation = {
-			X = -1900
-			Y = -1540
-		}
-		OutEvents = [
-			"Out"
-		]
-		Resources = [
-		]
-		ReturnValues = [
-		]
-		Width = 160
-	}
-	{
-		Arguments = [
-			{
-				Name = "Actor"
-				Type = "actor"
-				Variable = {
-					Class = "Stingray.Flow.InVariableActor"
-				}
-			}
-			{
-				Name = "ActorName"
-				Type = "string"
-				Variable = {
-					Class = "Stingray.Flow.InVariableString"
 					Value = "detailed"
 				}
 			}
@@ -1004,65 +927,6 @@ Nodes = [
 		NodeLocation = {
 			X = -1700
 			Y = -1540
-		}
-		OutEvents = [
-			"Out"
-		]
-		Resources = [
-		]
-		ReturnValues = [
-		]
-		Width = 160
-	}
-	{
-		Arguments = [
-			{
-				Name = "Actor"
-				Type = "actor"
-				Variable = {
-					Class = "Stingray.Flow.InVariableActor"
-				}
-			}
-			{
-				Name = "ActorName"
-				Type = "string"
-				Variable = {
-					Class = "Stingray.Flow.InVariableString"
-					Value = "simple"
-				}
-			}
-			{
-				Name = "Enabled"
-				Type = "bool"
-				Variable = {
-					Class = "Stingray.Flow.InVariableBoolean"
-					Value = true
-				}
-			}
-			{
-				Name = "Unit"
-				Type = "unit"
-				Variable = {
-					Class = "Stingray.Flow.InVariableUnit"
-					UseMyUnit = true
-				}
-			}
-		]
-		Class = "Stingray.Flow.CustomScriptNode"
-		CustomCategory = "Foundation/Physics"
-		EnumArguments = [
-		]
-		FlowNodesResource = "script_flow_nodes/foundation/physics_set_actor_enabled"
-		FlowNodesResourceKey = "flow_nodes_resource"
-		Id = "fc61b431-a06e-49fa-933a-b9b05efaee7c"
-		InEvents = [
-			"In"
-		]
-		IsQuery = false
-		Name = "Set Actor Enabled"
-		NodeLocation = {
-			X = -1900
-			Y = -1720
 		}
 		OutEvents = [
 			"Out"
