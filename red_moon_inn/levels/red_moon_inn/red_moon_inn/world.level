@@ -8652,16 +8652,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0.897771
-				Y = 9.774381
-				Z = -2.316919
+				X = 2.422217
+				Y = 10.855497
+				Z = -0.913183
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.850361
-				X = 0.294127
-				Y = -0.142625
-				Z = 0.412351
+				W = -0.552506
+				X = 0.379217
+				Y = -0.420027
+				Z = 0.611971
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.16875
@@ -9063,46 +9063,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_prop_table"
-		}
-		{
-			Cameras = {
-			}
-			Id = "7e5378ea-2245-5c7c-9aaf-2342b9890fa5"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_prop_crate_covered_01_2"
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_prop_crate_covered_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 4.28002
-				Y = 10.7764
-				Z = -4.77187
-			}
-			Rot = {
-				W = -0.866769
-				X = 0
-				Y = 0
-				Z = -0.498709
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_prop_crate_covered_01"
 		}
 		{
 			Cameras = {
@@ -62364,15 +62324,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 4.190001
-				Y = 10.639999
-				Z = -3.832
+				X = 2.87
+				Y = 10.949999
+				Z = -4.790999
 			}
 			Rot = {
-				W = -0.626513
+				W = 0.489415
 				X = 0
 				Y = 0
-				Z = -0.779411
+				Z = 0.872051
 			}
 			Scl = {
 				X = 1
@@ -63126,15 +63086,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 3
-				Y = 11.02
-				Z = -4.717999
+				X = 3.98999
+				Y = 10.729993
+				Z = -4.790999
 			}
 			Rot = {
-				W = -0.685163
-				X = -0.16647
-				Y = -0.175136
-				Z = -0.687144
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
 			}
 			Scl = {
 				X = 1
@@ -70020,36 +69980,6 @@ units = [
 			1
 		]
 		type = "units/props/generic/generic_prop_table"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "7e5378ea-2245-5c7c-9aaf-2342b9890fa5"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_prop_crate_covered_01_2"
-		pos = [
-			4.28002
-			10.7764
-			-4.77187
-		]
-		rot = [
-			0
-			0
-			-0.498709
-			-0.866769
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/generic/generic_prop_crate_covered_01"
 	}
 	{
 		cameras = {
@@ -110492,15 +110422,15 @@ units = [
 		}
 		name = "coop_spawnpoint_009"
 		pos = [
-			4.190001
-			10.639999
-			-3.832
+			2.87
+			10.949999
+			-4.790999
 		]
 		rot = [
 			0
 			0
-			-0.779411
-			-0.626513
+			0.872051
+			0.489415
 		]
 		scl = [
 			1
@@ -111073,15 +111003,15 @@ units = [
 		}
 		name = "training_dummy_spawner_1"
 		pos = [
-			3
-			11.02
-			-4.717999
+			3.98999
+			10.729993
+			-4.790999
 		]
 		rot = [
-			-0.16647
-			-0.175136
-			-0.687144
-			-0.685163
+			0
+			0
+			0
+			-1
 		]
 		scl = [
 			1
