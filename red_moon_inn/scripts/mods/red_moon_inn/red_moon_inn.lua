@@ -1,12 +1,13 @@
 local mod = get_mod("red_moon_inn")
 
--- The inn is a hub level of its own, a copy of the keep's settings with the inn's level. While the mod is on, the host
--- loads it wherever the game would load the keep, or one of the keeps it loads during events. The game checks for the
--- keep by its settings' hub_level, so those checks keep working.
+-- The inn is a hub level of its own, a copy of the keep's settings with the inn's level. While the mod is on and Replace
+-- The Keep is set, the host loads it wherever the game would load the keep, or one of the keeps it loads during events.
+-- The game checks for the keep by its settings' hub_level, so those checks keep working.
 --
--- Clients load the level the host tells them to. Every player needs the mod, which adds the inn's key to the game's
--- lookups; with the mod turned off, a client still has them. The lobby browser leaves out lobbies whose level it doesn't
--- know, so players without the mod don't see a host in the inn.
+-- Clients load the level the host tells them to, so the option only matters when hosting. Every player needs the mod,
+-- which adds the inn's key to the game's lookups. The lobby browser leaves out lobbies whose level it doesn't know, so
+-- players without the mod don't see a host in the inn. With the mod turned off, a player still has the lookups, but
+-- stays out of the inn: the lobby browser hides lobbies in it, and a client that ends up in it leaves.
 
 local INN_KEY = "red_moon_inn"
 local INN_LEVEL = "levels/red_moon_inn/red_moon_inn/world"
@@ -101,8 +102,20 @@ mod:hook("DialogueSystem", "init", function (func, self, ...)
 	end
 end)
 
+local function replaces_keep()
+	return mod:is_enabled() and mod:get("replace_keep")
+end
+
+-- The hub the host loads in place of a keep or the inn: the inn while it replaces the keep, otherwise the keep the game
+-- starts in, which is the event's keep during an event
 local function redirect(level_key)
-	return KEEP_KEYS[level_key] and INN_KEY or level_key
+	if KEEP_KEYS[level_key] and replaces_keep() then
+		return INN_KEY
+	elseif level_key == INN_KEY and not replaces_keep() then
+		return AdventureMechanism.get_starting_level()
+	end
+
+	return level_key
 end
 
 -- Every level the host loads next is set here
@@ -127,17 +140,57 @@ mod:hook("StateIngame", "_gather_backend_flow_events", function (func, self, ...
 	self.level_key = INN_KEY
 end)
 
--- Turning the mod on or off in the keep loads the other one. Only the host can. With no level given, the game loads
--- the keep it starts in, which the hook above makes the inn while the mod is on.
+-- Turning the mod or Replace The Keep on or off in the keep or the inn loads the other one. Only the host can.
 local function swap_keep()
 	local handler = Managers.level_transition_handler
 	local level_key = handler and handler:get_current_level_key()
+	local wanted_key = redirect(level_key)
 
-	if (KEEP_KEYS[level_key] or level_key == INN_KEY) and Managers.player.is_server and Managers.state.game_mode then
-		handler:set_next_level()
+	if wanted_key ~= level_key and Managers.player.is_server and Managers.state.game_mode then
+		handler:set_next_level(wanted_key)
 		handler:promote_next_level_data()
 	end
 end
+
+-- These hooks keep working while the mod is off, to keep the player out of the inn. Each checks the mod's state itself.
+local ALWAYS_ON = {}
+
+local function hook_always_on(obj, method, handler)
+	mod:hook(obj, method, handler)
+	ALWAYS_ON[#ALWAYS_ON + 1] = { obj, method }
+end
+
+-- Leaving a lobby loads the hub the game remembers from its start. It is set again here, as the mod or Replace The Keep
+-- may have changed since.
+hook_always_on(LevelTransitionHandler, "deregister_network_state", function (func, self, ...)
+	func(self, ...)
+
+	local level_data = self._offline_level_data
+	level_data.level_key = redirect(level_data.level_key)
+end)
+
+-- With the mod off, the lobby browser leaves out lobbies in the inn
+hook_always_on(StartGameWindowLobbyBrowser, "_valid_lobby", function (func, self, lobby_data, ...)
+	if not mod:is_enabled() and lobby_data.mission_id == INN_KEY then
+		return false
+	end
+
+	return func(self, lobby_data, ...)
+end)
+
+-- A client with the mod off can still get to the inn: by joining a friend or an invite, by the host loading it, or by
+-- turning the mod off there. Once in the game, the client leaves.
+local left_inn = false
+
+hook_always_on(GameModeManager, "wanted_transition", function (func, self, ...)
+	if not mod:is_enabled() and not self.is_server and self._level_key == INN_KEY and Managers.state.network:in_game_session() then
+		left_inn = true
+
+		return "leave_game"
+	end
+
+	return func(self, ...)
+end)
 
 -- In the modded realm the game's backend is read only, and the forge and the rewards can't be used. They can here, to
 -- open their menus. The menus keep their own checks, so crafting and opening chests stay off in the modded realm.
@@ -198,6 +251,12 @@ mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
 		rooms.forget()
 	end
+
+	-- (said once the player is back in their own hub, as the chat is cleared on the way)
+	if state_name == "StateIngame" and status == "enter" and left_inn then
+		left_inn = false
+		mod:echo(mod:localize("left_inn"))
+	end
 end
 
 mod.on_enabled = function (initial_call)
@@ -206,8 +265,19 @@ mod.on_enabled = function (initial_call)
 	end
 end
 
+-- The framework turns all the mod's hooks off with it
 mod.on_disabled = function (initial_call)
+	for _, hook in ipairs(ALWAYS_ON) do
+		mod:hook_enable(hook[1], hook[2])
+	end
+
 	if not initial_call then
+		swap_keep()
+	end
+end
+
+mod.on_setting_changed = function (setting_id)
+	if setting_id == "replace_keep" then
 		swap_keep()
 	end
 end

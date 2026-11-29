@@ -8,12 +8,14 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
 - [x] The inn is a hub level of its own, `red_moon_inn`: a copy of the keep's settings (`inn_level`) with the inn's level, and
   the keep's packages without its occlusion data. The game checks for the keep by its settings' `hub_level`, so those checks
   keep working.
-- [x] While the mod is on, the host loads the inn wherever it would load the keep, or one of the keeps it loads during events
-  (`inn_level_celebrate`, `inn_level_halloween`, `inn_level_skulls`, `inn_level_sonnstill`), including when coming back from
-  the Chaos Wastes and Versus hubs.
-- [x] Turning the mod on or off in the keep loads the other one. Only the host can.
-- [x] Clients load the level the host tells them to. Everyone needs the mod, which adds the inn's key to the game's lookups.
-  The lobby browser leaves out lobbies whose level it doesn't know.
+- [x] While the mod is on and its Replace The Keep option is set (the default), the host loads the inn wherever it would load
+  the keep, or one of the keeps it loads during events (`inn_level_celebrate`, `inn_level_halloween`, `inn_level_skulls`,
+  `inn_level_sonnstill`), including when coming back from the Chaos Wastes and Versus hubs.
+- [x] Turning the mod or the option on or off in the keep or the inn loads the other one. Only the host can.
+- [x] Clients load the level the host tells them to, whatever their option. Everyone needs the mod, which adds the inn's key
+  to the game's lookups. The lobby browser leaves out lobbies whose level it doesn't know.
+- [x] With the mod off, a player stays out of the inn: the lobby browser hides lobbies in it, and a client that gets there
+  (a friend join, an invite, the host loading it, or turning the mod off there) leaves.
 - [x] The level's name and loading screen: its settings name it `level_name_red_moon_inn`, which the mod looks up, and the
   loading view shows the mod's picture of the inn. The level's image (`level_icon_inn_level`) is still the keep's.
 
