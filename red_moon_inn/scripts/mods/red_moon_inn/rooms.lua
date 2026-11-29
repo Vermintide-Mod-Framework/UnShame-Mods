@@ -81,7 +81,7 @@ local function find_anchors(level)
 		end
 	end
 
-	-- Each doorway has a blocker that stops players, which starts on
+	-- Each doorway has a blocker that stops players, and black fog planes behind the door, which start on
 	for _, unit in ipairs(units) do
 		local anchor = Unit.has_data(unit, "door_blocker_room_id") and anchors[Unit.get_data(unit, "door_blocker_room_id")]
 
@@ -89,10 +89,18 @@ local function find_anchors(level)
 			anchor.blocker = unit
 			anchor.blocked = true
 		end
+
+		anchor = Unit.has_data(unit, "door_void_room_id") and anchors[Unit.get_data(unit, "door_void_room_id")]
+
+		if anchor then
+			anchor.voids = anchor.voids or {}
+			anchor.voids[#anchor.voids + 1] = unit
+		end
 	end
 end
 
--- The doorway is blocked while the room is gone, so no one walks in while the door closes
+-- The doorway is blocked while the room is gone, so no one walks in while the door closes, and black fog hides that
+-- the room isn't there
 local BLOCKER_ACTOR = "mover_blocker"
 
 local function set_blocked(anchor, blocked)
@@ -104,6 +112,10 @@ local function set_blocked(anchor, blocked)
 		else
 			Unit.destroy_actor(anchor.blocker, BLOCKER_ACTOR)
 		end
+	end
+
+	for _, void in ipairs(anchor.voids or {}) do
+		Unit.set_unit_visibility(void, blocked)
 	end
 end
 

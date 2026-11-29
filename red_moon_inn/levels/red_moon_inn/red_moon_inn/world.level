@@ -62796,6 +62796,662 @@ editor_metadata = {
 			}
 			Type = "units/whitebox/whitebox_cube_1x1_invis_mover_blocker"
 		}
+		{
+			Cameras = {
+			}
+			Id = "8955c82e-a958-4c97-85e7-8b32846a6dda"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_1_1"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.955854
+				Y = 7.536055
+				Z = 4.981402
+			}
+			Rot = {
+				W = -0.951757
+				X = 0
+				Y = 0
+				Z = -0.306854
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 1
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8d25a778-557a-4cfc-acda-504e2dd4d0ad"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_1_2"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.967536
+				Y = 7.552288
+				Z = 4.981402
+			}
+			Rot = {
+				W = -0.951757
+				X = 0
+				Y = 0
+				Z = -0.306854
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 1
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "19d69268-ee3a-4927-95d4-e2b7e901eccd"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_1_3"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.979218
+				Y = 7.568522
+				Z = 4.981402
+			}
+			Rot = {
+				W = -0.951757
+				X = 0
+				Y = 0
+				Z = -0.306854
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 1
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "73b51332-f6fa-4e90-99f0-b6a813e74b9c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_1_4"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -6.9909
+				Y = 7.584755
+				Z = 4.981402
+			}
+			Rot = {
+				W = -0.951757
+				X = 0
+				Y = 0
+				Z = -0.306854
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 1
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "fe487be5-ea7e-4fb1-96f7-e23d7ce057f9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_2_1"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.154918
+				Y = 8.980686
+				Z = 4.968606
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 2
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1d9767d9-687b-4c90-97e9-1cca0ebb524e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_2_2"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.154918
+				Y = 9.000686
+				Z = 4.968606
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 2
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d001633e-7304-4c80-92b3-5b0f58063ecc"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_2_3"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.154918
+				Y = 9.020686
+				Z = 4.968606
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 2
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d4486543-beb5-4a83-9cb6-d12c3ee91d09"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_2_4"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.154918
+				Y = 9.040686
+				Z = 4.968606
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 2
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ac77daa5-c270-4325-a24e-ddb2dcfb78b9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_3_1"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.615541
+				Y = 8.135162
+				Z = 5.33214
+			}
+			Rot = {
+				W = -0.960056
+				X = 0
+				Y = 0
+				Z = 0.279807
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 3
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e0ae11ec-9879-4079-9ae1-5bd441afb34a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_3_2"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.626286
+				Y = 8.15203
+				Z = 5.33214
+			}
+			Rot = {
+				W = -0.960056
+				X = 0
+				Y = 0
+				Z = 0.279807
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 3
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d9f6a7f1-8d3a-4038-8ea1-5722bea38015"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_3_3"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.637032
+				Y = 8.168899
+				Z = 5.33214
+			}
+			Rot = {
+				W = -0.960056
+				X = 0
+				Y = 0
+				Z = 0.279807
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 3
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "cc818f10-c855-45e4-8449-6904521090e4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_3_4"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.647777
+				Y = 8.185767
+				Z = 5.33214
+			}
+			Rot = {
+				W = -0.960056
+				X = 0
+				Y = 0
+				Z = 0.279807
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 3
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a50b7918-7e33-4723-8777-71661c26bc8b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_4_1"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.595977
+				Y = 3.297142
+				Z = 5.643306
+			}
+			Rot = {
+				W = 0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 4
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c86f9189-a09a-4e28-b8d4-356a8e9f52a7"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_4_2"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.615977
+				Y = 3.297142
+				Z = 5.643306
+			}
+			Rot = {
+				W = 0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 4
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ddfdd905-cab8-4988-b3ea-57c9fce90b4f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_4_3"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.635977
+				Y = 3.297142
+				Z = 5.643306
+			}
+			Rot = {
+				W = 0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 4
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a00e0291-d2ea-426a-bc4f-51b8c1147e81"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "room_door_void_4_4"
+			OverridePoses = {
+			}
+			Path = "units/fog/black_fog_plane_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.655977
+				Y = 3.297142
+				Z = 5.643306
+			}
+			Rot = {
+				W = 0.707107
+				X = 0
+				Y = 0
+				Z = -0.707107
+			}
+			Scl = {
+				X = 0.8
+				Y = 1
+				Z = 1.4
+			}
+			ScriptData = {
+				door_void_room_id = 4
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/fog/black_fog_plane_01"
+		}
 	]
 	Volumes = [
 		{
@@ -110530,6 +111186,502 @@ units = [
 			2.8
 		]
 		type = "units/whitebox/whitebox_cube_1x1_invis_mover_blocker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 1
+		}
+		id = "8955c82e-a958-4c97-85e7-8b32846a6dda"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_1_1"
+		pos = [
+			-6.955854
+			7.536055
+			4.981402
+		]
+		rot = [
+			0
+			0
+			-0.306854
+			-0.951757
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 1
+		}
+		id = "8d25a778-557a-4cfc-acda-504e2dd4d0ad"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_1_2"
+		pos = [
+			-6.967536
+			7.552288
+			4.981402
+		]
+		rot = [
+			0
+			0
+			-0.306854
+			-0.951757
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 1
+		}
+		id = "19d69268-ee3a-4927-95d4-e2b7e901eccd"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_1_3"
+		pos = [
+			-6.979218
+			7.568522
+			4.981402
+		]
+		rot = [
+			0
+			0
+			-0.306854
+			-0.951757
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 1
+		}
+		id = "73b51332-f6fa-4e90-99f0-b6a813e74b9c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_1_4"
+		pos = [
+			-6.9909
+			7.584755
+			4.981402
+		]
+		rot = [
+			0
+			0
+			-0.306854
+			-0.951757
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 2
+		}
+		id = "fe487be5-ea7e-4fb1-96f7-e23d7ce057f9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_2_1"
+		pos = [
+			-2.154918
+			8.980686
+			4.968606
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 2
+		}
+		id = "1d9767d9-687b-4c90-97e9-1cca0ebb524e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_2_2"
+		pos = [
+			-2.154918
+			9.000686
+			4.968606
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 2
+		}
+		id = "d001633e-7304-4c80-92b3-5b0f58063ecc"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_2_3"
+		pos = [
+			-2.154918
+			9.020686
+			4.968606
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 2
+		}
+		id = "d4486543-beb5-4a83-9cb6-d12c3ee91d09"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_2_4"
+		pos = [
+			-2.154918
+			9.040686
+			4.968606
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 3
+		}
+		id = "ac77daa5-c270-4325-a24e-ddb2dcfb78b9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_3_1"
+		pos = [
+			2.615541
+			8.135162
+			5.33214
+		]
+		rot = [
+			0
+			0
+			0.279807
+			-0.960056
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 3
+		}
+		id = "e0ae11ec-9879-4079-9ae1-5bd441afb34a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_3_2"
+		pos = [
+			2.626286
+			8.15203
+			5.33214
+		]
+		rot = [
+			0
+			0
+			0.279807
+			-0.960056
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 3
+		}
+		id = "d9f6a7f1-8d3a-4038-8ea1-5722bea38015"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_3_3"
+		pos = [
+			2.637032
+			8.168899
+			5.33214
+		]
+		rot = [
+			0
+			0
+			0.279807
+			-0.960056
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 3
+		}
+		id = "cc818f10-c855-45e4-8449-6904521090e4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_3_4"
+		pos = [
+			2.647777
+			8.185767
+			5.33214
+		]
+		rot = [
+			0
+			0
+			0.279807
+			-0.960056
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 4
+		}
+		id = "a50b7918-7e33-4723-8777-71661c26bc8b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_4_1"
+		pos = [
+			3.595977
+			3.297142
+			5.643306
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			0.707107
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 4
+		}
+		id = "c86f9189-a09a-4e28-b8d4-356a8e9f52a7"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_4_2"
+		pos = [
+			3.615977
+			3.297142
+			5.643306
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			0.707107
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 4
+		}
+		id = "ddfdd905-cab8-4988-b3ea-57c9fce90b4f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_4_3"
+		pos = [
+			3.635977
+			3.297142
+			5.643306
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			0.707107
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			door_void_room_id = 4
+		}
+		id = "a00e0291-d2ea-426a-bc4f-51b8c1147e81"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "room_door_void_4_4"
+		pos = [
+			3.655977
+			3.297142
+			5.643306
+		]
+		rot = [
+			0
+			0
+			-0.707107
+			0.707107
+		]
+		scl = [
+			0.8
+			1
+			1.4
+		]
+		type = "units/fog/black_fog_plane_01"
 	}
 	{
 		cameras = {
