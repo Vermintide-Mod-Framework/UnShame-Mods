@@ -110,9 +110,6 @@ own copy of a door unit, with the interaction and an outline:
   - [x] Lohner's lines, now the keep's.
   - [x] The sound and environment volumes.
   - [x] The room doors' stories.
-- [ ] The pub brawl: Vermintide 1's inn has one, run by its compiled flow, with a sound bank of its own (`wwise/pub_brawl`).
-  Vermintide 2 has the same bank (the brawl's start and end bells, a drunk loop, a knocked down sound) and drunk buffs, from
-  A Quiet Drink, but none of its Lua runs a brawl, so how the inn's brawl went has to be found and made.
 - [x] Building the mod: `vmb resolve-sources` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order
