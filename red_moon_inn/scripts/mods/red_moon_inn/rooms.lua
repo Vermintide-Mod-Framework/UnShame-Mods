@@ -281,6 +281,13 @@ local function update_rooms(world)
 		if wanted[room_id] ~= room.level_name then
 			move_out(room, anchors[room_id])
 			set_blocked(anchors[room_id], true)
+
+			-- Effects such as the candles' flames stay in the world when their unit goes. The units turn them off, as when
+			-- the game hides them in an object set.
+			for _, unit in ipairs(Level.units(room.level)) do
+				Unit.flow_event(unit, "unit_object_set_disabled")
+			end
+
 			World.destroy_level(world, room.level)
 			-- (the inn's flow can follow the rooms, as with the game's RoomHandler)
 			LevelHelper:flow_event(world, "room_" .. tostring(room_id) .. "_destroyed")
