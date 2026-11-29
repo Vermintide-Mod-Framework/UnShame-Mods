@@ -259,6 +259,11 @@ Next, in this order:
 To check in the game:
 
 - The area tile's position, and the pager's position under the bottom row. `test_level` declares 20 test missions in
-  five groups for this: part rows, a hidden mission, a group of three rows that continues on the
-  second page, missions without a picture or a description, and a group sorted by `group_order`.
+  five groups for this: part rows, a hidden mission, a group of three rows that continues on the second page with a
+  name too long for one line, missions without a picture or a description, and a group sorted by `group_order`.
+- How the long group name is laid out: moved left, split into lines, cut short on the third.
+- Winning a custom mission: the end screen shows the mission and its group, the score screen draws the mission's own
+  picture without crashing, and back in the keep the mission panel shows the completed difficulty and the career.
+- The win is still there after restarting the game, from the `custom_missions` file. Whether the file is in AppData
+  or Steam Cloud tells whether `Cloud.enabled()` is true.
 - The tile uses the game's `level_image_any` until it has a picture of its own.
