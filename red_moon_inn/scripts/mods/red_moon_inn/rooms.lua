@@ -13,27 +13,9 @@ local DOOR_DISTANCE = 1.5
 local DOOR_OPEN_SOUND = "Play_props_generic_wooden_door_open"
 local DOOR_CLOSE_SOUND = "Play_props_generic_wooden_door_close"
 
--- How each room's door swings, by room id, taken from Vermintide 1's animations. Each entry is: the door's angle at the
--- start and at the end in radians, relative to its closed position, the curve's tangent at the start and at the end, and
--- how long the swing takes in seconds.
-local DOOR_SWINGS = {
-	{
-		open = { 0, -2.1740, 0, -1.1148, 1 },
-		close = { -2.1641, -0.0119, 0, 2.2604, 0.9975 },
-	},
-	{
-		open = { 0, 1.4915, 0, 4.6429, 1 },
-		close = { 1.4915, -0.0414, 0, -0.9474, 1 },
-	},
-	{
-		open = { 0, -1.7660, 0, -1.5708, 1 },
-		close = { -1.7660, -0.0570, 0, 1.7091, 1 },
-	},
-	{
-		open = { 0, 1.4776, 0, 0, 1 },
-		close = { 1.4776, 0, 0, 0, 1 },
-	},
-}
+-- Each room's door's open angle in radians, by room id, from Vermintide 1's animations
+local DOOR_OPEN_ANGLES = { -2.1740, 1.4915, -1.7660, 1.4776 }
+local DOOR_SWING_TIME = 1
 
 local function find_door(units, anchor)
 	local position = anchor.position:unbox()
@@ -57,6 +39,7 @@ local function find_door(units, anchor)
 		unit = nearest,
 		closed = QuaternionBox(Unit.local_rotation(nearest, 0)),
 		open = false,
+		angle = 0,
 	}
 end
 
@@ -137,39 +120,31 @@ local function in_doorway(anchor, position)
 		and math.abs(Vector3.dot(offset, Quaternion.up(rotation))) < half_size.z + MOVER_RADIUS
 end
 
-local function hermite(a, b, ta, tb, t)
-	local t2, t3 = t * t, t * t * t
-
-	return (2 * t3 - 3 * t2 + 1) * a + (t3 - 2 * t2 + t) * ta + (-2 * t3 + 3 * t2) * b + (t3 - t2) * tb
-end
-
 local function swing_doors(world, dt)
 	for room_id, anchor in pairs(anchors) do
 		local door = anchor.door
-		local swings = DOOR_SWINGS[room_id]
+		local open_angle = DOOR_OPEN_ANGLES[room_id]
 
-		if door and swings then
+		if door and open_angle then
 			local open = rooms[room_id] ~= nil
 
 			if open ~= door.open then
 				door.open = open
-				door.swing = open and swings.open or swings.close
+				door.from = door.angle
+				door.to = open and open_angle or 0
 				door.time = 0
 
 				WwiseWorld.trigger_event(Wwise.wwise_world(world), open and DOOR_OPEN_SOUND or DOOR_CLOSE_SOUND, door.unit)
 			end
 
-			local swing = door.swing
+			if door.to then
+				door.time = door.time + dt
+				door.angle = math.lerp(door.from, door.to, math.smoothstep(door.time, 0, DOOR_SWING_TIME))
 
-			if swing then
-				door.time = math.min(door.time + dt, swing[5])
+				Unit.set_local_rotation(door.unit, 0, Quaternion.multiply(door.closed:unbox(), Quaternion.axis_angle(Vector3.up(), door.angle)))
 
-				local turn = hermite(swing[1], swing[2], swing[3], swing[4], door.time / swing[5])
-
-				Unit.set_local_rotation(door.unit, 0, Quaternion.multiply(door.closed:unbox(), Quaternion.axis_angle(Vector3.up(), turn)))
-
-				if door.time >= swing[5] then
-					door.swing = nil
+				if door.time >= DOOR_SWING_TIME then
+					door.to = nil
 				end
 			end
 		end
