@@ -82,9 +82,8 @@ mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, .
 	return func(self, text_id, ...)
 end)
 
--- The loading screen shows the inn's picture. The loading view finds a level's picture in a loading screen package, which
--- it loads by name; the inn's is in the mod's own package, so the inn keeps the keep's package and the view is given the
--- inn's picture instead.
+-- Show the inn's picture on its loading screen instead of the keep's. The picture is in the mod's package, so the
+-- loading view is told to use it directly.
 local LOADING_SCREEN = "red_moon_inn"
 
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
