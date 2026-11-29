@@ -107,9 +107,6 @@ own copy of a door unit, with the interaction and an outline:
   does, and a louder copy of the keep's rooftop rain.
 - [ ] Vermintide 1's flow that wasn't converted: its level flow, 9 triggers and 8 stories (keyframed animations). It is
   compiled, and only the names of the game functions it calls can be read. What it did, and where it stands:
-  - [ ] The inn's acts: Vermintide 1 shows and hides the inn's `flow_` object sets as the story goes on (`flow_act_01`,
-    `flow_act_02`, `flow_act_03`, `flow_act_clear`, `flow_prologue`, `flow_last_stand`, and the DLC ones). Vermintide 2
-    hides every `flow_` set when a level starts, until the level's flow shows it, so their 249 units are hidden in game.
   - [ ] The completion banners (see Cosmetics).
   - [x] Lohner's lines, now the keep's.
   - [x] The sound and environment volumes.
