@@ -49,6 +49,8 @@ local added_keys = mod:persistent_table("added_keys")
 -- The paths in StatisticsDefinitions.player of the statistics created for each level.
 local statistics = {}
 
+mod.statistic_paths = statistics
+
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
 mod.levels = {}
 
@@ -104,10 +106,13 @@ end
 
 -- Creates the level statistics for a player. The game only gives a saved value to statistics that have a
 -- database_name, and it reads the saved value when a level ends, so they are created here with a saved value of 0.
+-- The local player's kept values are then put back (progress.lua).
 local function create_statistics(statistics_db, stats_id)
 	for _, path in ipairs(statistics) do
 		statistics_db:_get_or_create_stat(stats_id, 0, unpack(path))
 	end
+
+	mod.restore_progress(statistics_db, stats_id)
 end
 
 mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
