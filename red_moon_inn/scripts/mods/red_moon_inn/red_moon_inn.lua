@@ -57,10 +57,8 @@ settings.display_name = "level_name_red_moon_inn"
 LevelSettings[INN_KEY] = settings
 
 -- The level's image, which the lobby browser shows for a lobby in the inn: the inn's sign, in the shape of the keep's.
--- It is a texture of its own, in a material the in-game UI is given.
+-- It is a texture of its own, which the mod's data gives the in-game UI.
 settings.level_image = "level_image_red_moon_inn"
-mod:custom_textures(settings.level_image)
-mod:inject_materials("ingame_ui_settings", "materials/ui/level_images/red_moon_inn")
 
 add_to_lookup(NetworkLookup.level_keys, INN_KEY)
 add_to_lookup(NetworkLookup.mission_ids, INN_KEY)
