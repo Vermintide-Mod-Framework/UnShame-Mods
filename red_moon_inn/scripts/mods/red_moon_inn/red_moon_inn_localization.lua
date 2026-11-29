@@ -18,10 +18,10 @@ return {
 		en = "Replace The Keep",
 	},
 	replace_keep_description = {
-		en = "When you host, The Red Moon Inn is loaded in place of the keep. When you join, you go wherever the host is.",
+		en = "Use The Red Moon Inn as the hub instead of The Keep.",
 	},
 	left_inn = {
-		en = "You left The Red Moon Inn because the mod is turned off. Turn it on to join a host there.",
+		en = "You cannot be in The Red Moon Inn with the mod disabled. Enable it and rejoin.",
 	},
 	reload_blocked = {
 		en = "Mods can't be reloaded in the Red Moon Inn. Reload them outside it, or turn The Red Moon Inn off first.",
