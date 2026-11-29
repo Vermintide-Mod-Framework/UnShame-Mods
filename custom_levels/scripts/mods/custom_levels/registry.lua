@@ -22,13 +22,20 @@ local DEFAULT_SETTINGS = {
 local REQUIRED_FIELDS = { "level_name", "display_name" }
 
 -- These fields are only read by this mod, so they are kept out of LevelSettings:
--- hidden keeps the level off the map, group names the row the map shows it in, and group_order sorts the levels in
--- a group.
+-- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
+-- a group, and level_image_material is the material that holds the level's picture.
 local OWN_FIELDS = {
 	hidden = true,
 	group = true,
 	group_order = true,
+	level_image_material = true,
 }
+
+-- The files that create the UI renderers which draw mission pictures: the in-game UI (the map, the victory screen, the
+-- lobby browser and the mission vote) and the level end view's score screen.
+local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
+
+local vmf = get_mod("VMF")
 
 -- These fields are text ids that the level's mod has in its localization file.
 local TEXT_FIELDS = { "display_name", "description_text", "group" }
@@ -148,6 +155,16 @@ local function register(owner, declared_key, declared)
 	for _, field in ipairs(TEXT_FIELDS) do
 		if declared[field] then
 			mod.add_text(declared[field], owner)
+		end
+	end
+
+	-- A picture of the mod's own is given to every renderer that draws mission pictures. Without its material, a
+	-- renderer crashes when it draws the picture.
+	if entry.level_image_material then
+		vmf.custom_textures(owner, settings.level_image)
+
+		for _, creator in ipairs(LEVEL_IMAGE_RENDERER_CREATORS) do
+			vmf.inject_materials(owner, creator, entry.level_image_material)
 		end
 	end
 

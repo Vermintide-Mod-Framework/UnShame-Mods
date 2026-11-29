@@ -17,6 +17,7 @@ mod.custom_levels = {
 		description_text = "my_level_description",
 		level_name = "levels/my_level/world",
 		level_image = "my_level_image",
+		level_image_material = "materials/ui/level_images/my_level",
 		group = "my_group_name",
 	},
 	my_other_level = {
@@ -49,8 +50,14 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
 - `display_name` (required): the mission's name.
 - `level_name` (required): the level's resource path.
 - `description_text`: the text in the mission panel. Without it the panel shows no description.
-- `level_image`: the mission's picture on the map and the end screen. It is a GUI texture the level mod adds, for
-  example with VMF's `custom_gui_textures`. Without it the game's generic mission picture is shown.
+- `level_image`: the mission's picture on the map, the victory screen, the score screen, the lobby browser and the
+  mission vote. It can be one of the game's pictures, or a GUI texture of the level mod's own. Without it the game's
+  generic mission picture is shown.
+- `level_image_material`: the material that holds a picture of the mod's own. This mod registers the picture with
+  VMF and adds the material to every UI renderer that draws mission pictures. VMF knows a renderer by the file that
+  creates it: `ingame_ui` for the in-game UI, which draws the map, the victory screen, the lobby browser and the
+  mission vote, and `level_end_view_base` for the score screen. A renderer without the material crashes when it
+  draws the picture, so level mods don't add the picture to renderers themselves.
 - `group`: the name of the map row the mission is in. Without it, the name of the level's mod.
 - `group_order`: sorts the missions in a group. Missions without it come first, then they are sorted by key.
 - `hidden`: keeps the mission off the map, which is what hub levels like the inn need.

@@ -7,8 +7,8 @@ mod.custom_levels = {
 		display_name = "level_test_level",
 		description_text = "level_test_level_description",
 		level_name = "levels/test_level/world",
-		-- Its texture is registered in test_level_data.lua
 		level_image = "level_image_test_level",
+		level_image_material = "materials/ui/level_images/test_level",
 		group = "level_group_test",
 		no_terror_events = true,
 	},
