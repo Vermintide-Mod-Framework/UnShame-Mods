@@ -88,7 +88,8 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     - `scripts/settings/dlcs/mod_tools/level_settings_mod_tools.lua`: Well Watch's `no_terror_events = false`
     - `scripts/settings/terror_events/terror_events_well_watch.lua`: loads the mod's missions and returns its terror events
     - `scripts/settings/dlc_settings.lua`: the `mod_tools` DLC's `horde_composition_file` is the mod's `hordes.lua`
-    - `resource_packages/dlcs/mod_tools.package`: those three Lua files
+    - `resource_packages/dlcs/mod_tools.package`: those three Lua files, and the mod's `well_watch/terror_events.lua`, which
+      the game needs at boot, before the level's own package is loaded
   - [x] The missions: `courtyard_defend` ("Stand Your Ground"), `courtyard_defend_well_a` ("Defend The Tenement Well"),
     `courtyard_defend_well_b` ("Defend The Burgher Mansion's Well"), all from Vermintide 1's `missions.lua` and its English
     `localization/game`; `escape_wagon` is Vermintide 2's. `well_watch_keep_wells_alive` is a hidden goal mission for
