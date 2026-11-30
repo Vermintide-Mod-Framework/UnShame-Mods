@@ -109,8 +109,12 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     no flow. Not known: which of a compare node's five outs is which; Well Watch's one compare node fails the level when
     the count of destroyed wells is 2, the most it reaches, which equal and greater-or-equal both do.
   - [ ] Check the flow in the editor: open the level, look at the flow graph, and save it.
-  - [ ] The 2 stories (the intro camera flyover, which the user wants ported): the flow's story node is there, pointing at
-    the story that is still to be converted.
+  - [x] The intro camera flyover: the story the flow plays at the start (Vermintide 1's story 1), which moves and turns
+    `cutscene_camera_1` over 16 seconds. Its format was found by compiling stories of known keys with the Vermintide 2 SDK.
+    Left out: Vermintide 1's other story, `open_gate`, which nothing in the flow plays, and whose curves point at a unit
+    that can't be right (a coop spawn point).
+  - [x] The flow graph laid out to be read: a row for each event that starts something, in a group titled after it.
+  - [ ] Check the flyover in a test run.
   - [ ] The flow's sounds and dialogue are Vermintide 1's, which Vermintide 2 doesn't have: they play nothing.
 - [ ] To decide: how the mission is started and listed in the game.
 
