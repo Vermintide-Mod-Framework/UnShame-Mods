@@ -56729,42 +56729,42 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "60ae8d14-acee-4977-b983-941fb17f286e"
+			Id = "d6bc8975-a2f6-5d5f-8f1e-7935728229aa"
 			Layer = "Default"
 			Lights = {
 			}
 			MaterialSlots = {
 			}
-			Name = "wizard_carpet_5x3m_02"
+			Name = "bear_rug"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_carpet_5x3m_02"
+			Path = "levels/red_moon_inn/units/bear_rug"
 			Pivot = {
 				X = 0
 				Y = 0
 				Z = 0
 			}
 			Pos = {
-				X = 7.049992
-				Y = 0.82
-				Z = 0.685
+				X = 6.806455
+				Y = -0.442879
+				Z = 0.652042
 			}
 			Rot = {
-				W = -1
+				W = -0.07203
 				X = 0
 				Y = 0
-				Z = 0
+				Z = 0.997402
 			}
 			Scl = {
-				X = 0.879176
-				Y = 0.879176
+				X = 1
+				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_carpet_5x3m_02"
+			Type = "levels/red_moon_inn/units/bear_rug"
 		}
 		{
 			Cameras = {
@@ -106256,30 +106256,30 @@ units = [
 		}
 		data = {
 		}
-		id = "60ae8d14-acee-4977-b983-941fb17f286e"
+		id = "d6bc8975-a2f6-5d5f-8f1e-7935728229aa"
 		lights = {
 		}
 		material = ""
 		materials = {
 		}
-		name = "wizard_carpet_5x3m_02"
+		name = "bear_rug"
 		pos = [
-			7.049992
-			0.82
-			0.685
+			6.806455
+			-0.442879
+			0.652042
 		]
 		rot = [
 			0
 			0
-			0
-			-1
+			0.997402
+			-0.07203
 		]
 		scl = [
-			0.879176
-			0.879176
+			1
+			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_carpet_5x3m_02"
+		type = "levels/red_moon_inn/units/bear_rug"
 	}
 	{
 		cameras = {

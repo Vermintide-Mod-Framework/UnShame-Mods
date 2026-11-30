@@ -353,6 +353,10 @@ levels/red_moon_inn/rooms/dwarf_ranger/world.level
 levels/red_moon_inn/rooms/empire_soldier/world.level
 levels/red_moon_inn/rooms/witch_hunter/world.level
 levels/red_moon_inn/rooms/wood_elf/world.level
+levels/red_moon_inn/units/bear_rug.bsi
+levels/red_moon_inn/units/bear_rug.material
+levels/red_moon_inn/units/bear_rug.physics
+levels/red_moon_inn/units/bear_rug.unit
 levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.flow
 levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.flow_editor
 levels/red_moon_inn/units/gameplay_loot_chest_keep_01_rewards.physics
@@ -369,6 +373,10 @@ levels/red_moon_inn/units/props_generic_chandelier_inn_01.physx
 levels/red_moon_inn/units/props_generic_chandelier_inn_01.unit
 levels/red_moon_inn/units/room_anchor.flow
 levels/red_moon_inn/units/room_anchor.unit
+levels/red_moon_inn/units/textures/bear_rug_df.dds
+levels/red_moon_inn/units/textures/bear_rug_df.texture
+levels/red_moon_inn/units/textures/bear_rug_nm.dds
+levels/red_moon_inn/units/textures/bear_rug_nm.texture
 script_flow_nodes/foundation/data_convert_event_to_bool.script_flow_nodes
 script_flow_nodes/foundation/debug_print.script_flow_nodes
 script_flow_nodes/foundation/editor_render_cubemap.script_flow_nodes
@@ -406,6 +414,7 @@ shaders/basic_backdrop.material
 shaders/basic_emissive_boost_scroll_masked.material
 shaders/basic_emissive_boost_scroll_masked_detail.material
 shaders/basic_emissive_offset.material
+shaders/basic_no_detail.material
 shaders/basic_parallax.material
 shaders/basic_rgb.material
 shaders/basic_rgb_emissive_transparent_nm.material

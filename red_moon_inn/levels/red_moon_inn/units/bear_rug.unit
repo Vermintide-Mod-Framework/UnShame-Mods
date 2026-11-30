@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_bear_rug"
+		name = "lod"
+		orientation = "g_bear_rug"
+		steps = [
+			{
+				renderables = [
+					"g_bear_rug"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	bear_rug = "levels/red_moon_inn/units/bear_rug"
+}
+mesh = "levels/red_moon_inn/units/bear_rug"
+renderables = {
+	g_bear_rug = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

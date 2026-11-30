@@ -33,6 +33,12 @@ ambient light, are taken from Vermintide 1's bundle into `levels/red_moon_inn/en
 
     python convert_environment.py "<Vermintide 1>" "<Modding Tools Content>/content" "<Vermintide 2 SDK>" vt1_strings.txt ../levels/red_moon_inn/environment/red_moon_inn.shading_environment ../environment_missing.txt
 
+A unit of the inn that Vermintide 2 doesn't have can be ported from Vermintide 1's bundle with `port_unit.py`, by the hash of
+its name. It writes the unit's source files to a folder of the mod: its mesh, material and textures. Add the unit to
+`SUBSTITUTES` in `convert_level.py` so that converting the level again places it:
+
+    python port_unit.py "<Vermintide 1>" "<Modding Tools Content>/content" <unit hash> .. levels/red_moon_inn/units <name>
+
 `compiled_level.py` says how the compiled level was read. Its fields were found by comparing Vermintide 2's keep, which is
 compiled in Vermintide 2's bundles and in source in the Content: both games' compiled levels are laid out the same way, with a few
 differences.

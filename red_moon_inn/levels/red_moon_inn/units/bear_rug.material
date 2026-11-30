@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "cloth"
+}
+parent_material = "shaders/basic_no_detail"
+textures = {
+	texture_map_aeb505ca = "levels/red_moon_inn/units/textures/bear_rug_nm"
+	texture_map_b1e5220a = "levels/red_moon_inn/units/textures/bear_rug_df"
+}

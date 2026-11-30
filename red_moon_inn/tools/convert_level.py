@@ -79,6 +79,8 @@ SKYDOME = 'units/skydome/skydome_hdr'
 LIGHT_UNIT = 'units/lights/light'
 SUBSTITUTES = {
     'units/skydome/skydome': SKYDOME,
+    # The fur rug by the fireplace, which has no name in either game's strings. The mod has it, made by port_unit.py.
+    '33e8fd23dbc55619': 'levels/red_moon_inn/units/bear_rug',
 }
 
 # Units Vermintide 2 has under the inn's names but made again in another shape, and the unit of Vermintide 2 that has the inn's
@@ -164,7 +166,6 @@ DECISIONS = {
     '8c001ad7a12311f7': ('A torch with an Empire greatsword', REWARD),
     '9d458644a1f68911': ('A torch with a dwarf helmet, axe and hammer', REWARD),
     'adcae9212f59ccc0': ('A torch with an executioner sword', REWARD),
-    '33e8fd23dbc55619': ('A fur rug by the fireplace', 'A wizard carpet placed in the editor takes its place'),
     '5c2918816057a706': ('Probably an invisible marker: it has no textures', DROPPED),
     '241904ffe4a89865': ('A wall torch', DROPPED),
     'a9a0c245db34f2b9': ('Probably light rays through the windows', DROPPED),
