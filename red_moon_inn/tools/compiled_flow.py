@@ -23,7 +23,7 @@ number: the node's index, and the index of the node's input event times 65536.
 
 An input that comes from another node's output has that output's place in memory.
 """
-import argparse, os, struct
+import argparse, os, re, struct
 
 import compiled_level
 import vt1_bundles
@@ -210,10 +210,23 @@ def describe(flow, names, unit_names):
     return lines
 
 
+def read_flow_strings(root, by32):
+    """Adds the quoted strings of the flow files under a folder to {hash32: string}: the names of units' flow events,
+    which can have spaces."""
+    for folder, _, files in os.walk(root):
+        for f in files:
+            if f.endswith('.flow'):
+                text = open(os.path.join(folder, f), encoding='utf8', errors='replace').read()
+
+                for s in set(re.findall(r'"([^"\n]+)"', text)):
+                    by32.setdefault(vt1_bundles.name_hash32(s), s)
+
+
 def main():
     import convert_level
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('vt1_dir', help='Vermintide 1\'s folder (the one with the bundle folder)')
+    parser.add_argument('content_dir', help='the Modding Tools Content\'s content folder, for names')
     parser.add_argument('strings', help='the strings of Vermintide 1\'s bundles, made by vt1_strings.py')
     parser.add_argument('package', help='the package of the level, as resource_packages/levels/inn')
     parser.add_argument('level', help='the level, as levels/inn/world')
@@ -221,6 +234,12 @@ def main():
     data = level_data(args.vt1_dir, args.package, args.level)
     flow = Flow(data)
     by64, by32 = convert_level.read_strings(args.strings)
+
+    for h, (name, _) in convert_level.read_resource_names(args.content_dir).items():
+        by64.setdefault(h, name)
+
+    convert_level.read_words(os.path.join(args.content_dir, 'scripts'), by32)
+    read_flow_strings(os.path.join(args.content_dir, 'units'), by32)
     units = compiled_level.Level(data).units()
 
     def unit_name(index):
