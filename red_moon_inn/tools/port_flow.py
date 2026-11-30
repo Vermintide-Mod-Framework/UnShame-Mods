@@ -426,7 +426,13 @@ class FlowPort:
             if not self.connect_variable(k, item, arg_type, pos):
                 value = self.value(arg_type, pos)
 
-                if value is not None:
+                # The editor can't read a vector given as a list, which is how its other values are written ("Container
+                # type System.String has no default constructor"); a vector that isn't zero is listed instead
+                if arg_type == 'vector3':
+                    if value and any(value):
+                        self.report.append('Node %d (%s): %s is %s in Vermintide 1. Not set.' % (
+                            k, definition['name'], item, value))
+                elif value is not None:
                     variable['Value'] = value
 
             arguments.append({'Name': item, 'Type': arg_type, 'Variable': variable})
