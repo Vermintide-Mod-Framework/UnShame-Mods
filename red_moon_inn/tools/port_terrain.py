@@ -164,11 +164,16 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
     size = cell * rows
     shift = (size - 2 * half_x) / 2
 
+    # Vermintide 2's raw images have their rows the other way along y than the compiled samples: with them so, 311 of
+    # dwarf_fest's units stand on its terrain within 15 cm, and at most 70 with them turned or flipped otherwise
+    def flipped(values, width):
+        return [v for r in range(rows - 1, -1, -1) for v in values[r * columns * width:(r + 1) * columns * width]]
+
     with open(os.path.join(out, name + '_hmap.raw'), 'wb') as f:
-        f.write(struct.pack('<%dH' % len(heights), *heights))
+        f.write(struct.pack('<%dH' % len(heights), *flipped(heights, 1)))
 
     with open(os.path.join(out, name + '_mat0.raw'), 'wb') as f:
-        f.write(blend_map(indices, rows, columns))
+        f.write(bytes(flipped(blend_map(indices, rows, columns), 4)))
 
     resource = '%s/%s' % (folder, name)
     port_unit.write(os.path.join(out, name + '_hmap.texture'), sjson.dumps(texture_file(resource + '_hmap', 'R16UNORM', rows, False)))
