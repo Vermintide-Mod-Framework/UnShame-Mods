@@ -175,6 +175,31 @@ class Level:
 
         return out
 
+    def scatter(self):
+        """Each scatter pool: its unit, how far it spawns and unspawns, how it fades, and its instances, each with its
+        world position, the index of the unit it was painted on and its rotation (x, y, z, w). This was found by compiling
+        a level with scatter of known places with the Vermintide 2 SDK. The scatter is the number of pools and 48 bytes
+        for each: the unit, the spawn and unspawn distances, the fade method (2 is scale), range, from and to, two numbers
+        and the number of instances and where they are from the start of the scatter, 32 bytes each."""
+        start = self.head[HEADER_SCATTER]
+        count = self._count_at(start) or 0
+        out = []
+
+        for k in range(count):
+            record = start + 4 + 48 * k
+            unit, spawn, unspawn, method, fade_range, fade_from, fade_to = struct.unpack_from('<Q2fI3f', self.data, record)
+            instances_count, at = struct.unpack_from('<II', self.data, record + 40)
+            instances = []
+
+            for i in range(instances_count):
+                x, y, z, group, qx, qy, qz, qw = struct.unpack_from('<3fI4f', self.data, start + at + 32 * i)
+                instances.append({'pos': [x, y, z], 'unit': group, 'rot': [qx, qy, qz, qw]})
+
+            out.append({'unit': unit, 'spawn_distance': spawn, 'unspawn_distance': unspawn, 'fade_method': method,
+                        'fade_range': fade_range, 'fade_from': fade_from, 'fade_to': fade_to, 'instances': instances})
+
+        return out
+
     def volumes(self):
         """Each volume: its pose (a 4x4 matrix, rows are the axes and then the position), its box in its own space,
         its name (32 bit hash), its points and the triangles of its caps.
@@ -234,6 +259,5 @@ class Level:
         return {
             'triggers': self.head[HEADER_TRIGGERS],
             'stories': self._count_at(self.head[HEADER_STORIES]),
-            'scatter': self._count_at(self.head[HEADER_SCATTER]),
             'flow bytes': self.head[HEADER_FLOW + 1] - self.head[HEADER_FLOW],
         }

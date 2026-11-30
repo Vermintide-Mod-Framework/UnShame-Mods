@@ -43,6 +43,13 @@ MATERIAL_SUBSTITUTES = {
     0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
 }
 
+# Parent materials of Vermintide 1 that Vermintide 2 doesn't have, and the Vermintide 2 parent used instead, which has the
+# same texture slots
+PARENT_SUBSTITUTES = {
+    # Well Watch's grass brushes' parent: the parent of Vermintide 2's own grass brushes (veg_undergrowth_01_grass)
+    0xd1c52f0e68baee4b: 'shaders/env_veg_foliage_grass',
+}
+
 RENDERABLE = {
     'always_keep': False,
     'culling': 'bounding_volume',
@@ -413,7 +420,7 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
     """A ported material: (the .material's contents, report lines). Textures are named texture_name(kind)."""
     texture_type = name_hash('texture')
     parent_hash, textures, contexts = read_material(data)
-    parent = content.names[parent_hash]
+    parent = content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
     slot_names = content.slots(parent)
     material = {'parent_material': parent, 'textures': {}}
     surface = [content.words.get(v) for k, v in contexts if content.words.get(k) == 'surface_material']

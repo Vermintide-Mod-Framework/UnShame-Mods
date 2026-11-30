@@ -77,6 +77,9 @@ SKYDOME = 'units/skydome/skydome_hdr'
 
 # The unit that a light Vermintide 2's unit doesn't have is added as
 LIGHT_UNIT = 'units/lights/light'
+
+# The compiled scatter's fade method that the source calls scale
+SCATTER_FADE_SCALE = 2
 SUBSTITUTES = {
     'units/skydome/skydome': SKYDOME,
 }
@@ -696,6 +699,54 @@ class Converter:
 
         return settings
 
+    def scatter(self, units, unit_index):
+        """The scatter: a pool of each unit Vermintide 2 has, its instances in groups of the units they were painted on,
+        each instance in its unit's own space (the compiled scatter has them in the world's)."""
+        pools = []
+
+        for pool in self.level.scatter():
+            unit = self.resource(pool['unit'], 'unit') or self.substitutes.get(self.vt1_name(pool['unit']))
+
+            if unit is None:
+                self.missing['scatter unit'][self.vt1_name(pool['unit'])] += len(pool['instances'])
+                continue
+
+            if pool['fade_method'] != SCATTER_FADE_SCALE:
+                self.notes.append('Scatter of %s fades with method %d, which is given as scale.' % (unit, pool['fade_method']))
+
+            groups = {}
+
+            for instance in pool['instances']:
+                k = unit_index.get(instance['unit'])
+
+                if k is None:
+                    self.missing['scatter on a unit left out'][unit] += 1
+                    continue
+
+                owner = units[k]
+                group = groups.setdefault(owner['id'], {'pos': list(owner['pos']), 'rot': list(owner['rot']),
+                                                        'scl': list(owner['scl']), 'units': []})
+                inverse = conjugate(owner['rot'])
+                local = rotate(inverse, [p - o for p, o in zip(instance['pos'], owner['pos'])])
+                group['units'].append({
+                    'brush_normal': [0, 0, 0],
+                    'pos': [v / s for v, s in zip(local, owner['scl'])],
+                    'rot': multiply(inverse, instance['rot']),
+                })
+
+            pools.append({
+                'fade_from': pool['fade_from'],
+                'fade_method': 'scale',
+                'fade_range': pool['fade_range'],
+                'fade_to': pool['fade_to'],
+                'groups': groups,
+                'spawn_distance': pool['spawn_distance'],
+                'unit': unit,
+                'unspawn_distance': pool['unspawn_distance'],
+            })
+
+        return pools
+
     def convert(self):
         units, unit_index = self.units()
         effects, effect_index = self.particle_effects()
@@ -709,7 +760,7 @@ class Converter:
             'particle_effects': effects,
             'prototypes': [],
             'replays': [],
-            'scatter': [],
+            'scatter': self.scatter(units, unit_index),
             'sounds': [],
             'splines': [],
             'stories': [],
@@ -850,6 +901,28 @@ def _editor_light(light):
     }
 
 
+def _editor_scatter(pools):
+    """The scatter as the editor keeps it: each pool's settings, and the instances of each group, by their unit."""
+    settings, data = {}, {}
+
+    for pool in pools:
+        settings[pool['unit']] = {
+            'ScaleFadeMethod': {'FadeRange': pool['fade_range'], 'HiddenScaleFactor': pool['fade_from'],
+                                'VisibleScaleFactor': pool['fade_to']},
+            'SelectedFadeMethod': 'ScaleFadeMethod',
+            'SlideZFadeMethod': {'FadeRange': 5, 'HiddenOffset': -1, 'VisibleOffset': 0},
+            'SpawnDistance': pool['spawn_distance'],
+            'UnspawnDistance': pool['unspawn_distance'],
+        }
+
+        for group_id, group in pool['groups'].items():
+            data.setdefault(group_id, {})[pool['unit']] = [
+                {'BrushNormal': _vector(u['brush_normal']), 'Position': _vector(u['pos']), 'Rotation': _rotation(u['rot'])}
+                for u in group['units']]
+
+    return {'Dirty': False, 'PoolSettings': settings, 'ScatterData': data}
+
+
 def editor_metadata(level, level_resource=LEVEL_RESOURCE):
     """What the editor reads the level from. The rest of the level is what the game reads, and the editor writes it from this
     when the level is saved. The editor has the skydome in its settings, not with the units."""
@@ -914,7 +987,7 @@ def editor_metadata(level, level_resource=LEVEL_RESOURCE):
         'PositionMarkers': [],
         'Prototypes': [],
         'Replays': [],
-        'Scatter': {'Dirty': False, 'PoolSettings': {}, 'ScatterData': {}},
+        'Scatter': _editor_scatter(level['scatter']),
         'Settings': {
             'FrozenLayers': [],
             'HiddenLayers': [],
@@ -931,6 +1004,11 @@ def editor_metadata(level, level_resource=LEVEL_RESOURCE):
         'Units': units,
         'Volumes': volumes,
     }
+
+
+def conjugate(q):
+    """The opposite rotation of a unit quaternion (x, y, z, w)."""
+    return [-q[0], -q[1], -q[2], q[3]]
 
 
 def rotate(q, v):
