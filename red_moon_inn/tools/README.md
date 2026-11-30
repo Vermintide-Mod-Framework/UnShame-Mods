@@ -40,6 +40,12 @@ sky. For example, Well Watch:
     python convert_environment.py ... <mod>/levels/<mod>/well_watch/environment/well_watch.shading_environment <report> --mod-dir <mod> --package resource_packages/levels/courtyard_level --vt1-environment environment/courtyard_02 --texture-folder levels/<mod>/well_watch/environment/textures
     python convert_level.py ... <mod>/levels/<mod>/well_watch/world.level <report> --package resource_packages/levels/courtyard_level --vt1-level levels/courtyard_level/world --level-resource levels/<mod>/well_watch/world --shading-environment levels/<mod>/well_watch/environment/well_watch
 
+A level's terrain is a unit of its own in Vermintide 1. `port_terrain.py` makes it a Vermintide 2 terrain unit, with its
+heightmap, a blend map of its layers and its material, and `convert_level.py` places it with `--substitute`:
+
+    python port_terrain.py "<Vermintide 1>" "<Modding Tools Content>/content" resource_packages/levels/courtyard_level <terrain unit hash> <mod> levels/<mod>/well_watch/terrain well_watch_terrain
+    python convert_level.py ... --substitute <terrain unit hash>=levels/<mod>/well_watch/terrain/well_watch_terrain
+
 A unit of the inn that Vermintide 2 doesn't have can be ported from Vermintide 1's bundle with `port_unit.py`, by the hash of
 its name. It writes the unit's source files to a folder of the mod: its mesh, material and textures. Add the unit to
 `SUBSTITUTES` in `convert_level.py` so that converting the level again places it:

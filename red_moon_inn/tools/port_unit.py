@@ -172,11 +172,11 @@ class ContentMaterials:
         return {name_hash32(slot): slot for p, slot in self.slot_textures if p == parent}
 
 
-def resources(vt1_dir, wanted):
-    """The newest version of each resource of the inn's bundle and its patches, of the wanted (type, name hash)."""
+def resources(vt1_dir, wanted, package=INN_PACKAGE):
+    """The newest version of each resource of a package's bundle and its patches, of the wanted (type, name hash)."""
     found = {}
 
-    for path in vt1_bundles.bundle_files(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(INN_PACKAGE)):
+    for path in vt1_bundles.bundle_files(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package)):
         for type_h, name_h, variants in vt1_bundles.resources(path):
             if (type_h, name_h) in wanted and variants and variants[0]:
                 found[(type_h, name_h)] = variants[0]
