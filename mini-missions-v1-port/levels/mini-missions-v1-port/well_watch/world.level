@@ -43983,8 +43983,16 @@ editor_metadata = {
 		HiddenLayers = [
 		]
 		HiddenObjects = [
+			"46cf1158-e636-5d4d-962a-1b08107d0cd4"
+			"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
 		]
 		LastHiddenObjects = [
+			[
+				"46cf1158-e636-5d4d-962a-1b08107d0cd4"
+			]
+			[
+				"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
+			]
 		]
 		ShadingEnvironment = "levels/mini-missions-v1-port/well_watch/environment/well_watch"
 		SkydomeUnit = "units/skydome/skydome_hdr"
@@ -43998,7 +44006,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 12.886102
+			InterestPointDistance = 4.013126
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -44007,16 +44015,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 4.878003
-				Y = 13.512554
-				Z = 13.769574
+				X = 6.21757
+				Y = -24.982117
+				Z = 12.473536
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.530193
-				X = 0.084348
-				Y = 0.132554
-				Z = -0.833193
+				W = -0.179643
+				X = 0.032464
+				Y = -0.174844
+				Z = 0.967525
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.444375
@@ -89948,9 +89956,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -8.75
+				X = -9.751801
 				Y = -8.75
-				Z = 6.29099988937378
+				Z = 6.291
 			}
 			Rot = {
 				W = -1
@@ -152128,9 +152136,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -19.3165130615234
-				Y = -7.03611898422241
-				Z = 5.50221395492554
+				X = -19.316513
+				Y = -7.055995
+				Z = 6.115398
 			}
 			Rot = {
 				W = -1
@@ -246564,9 +246572,9 @@ units = [
 		}
 		name = "seedpoint_32"
 		pos = [
+			-9.751801
 			-8.75
-			-8.75
-			6.29099988937378
+			6.291
 		]
 		rot = [
 			0
@@ -293466,9 +293474,9 @@ units = [
 		}
 		name = "seedpoint_59"
 		pos = [
-			-19.3165130615234
-			-7.03611898422241
-			5.50221395492554
+			-19.316513
+			-7.055995
+			6.115398
 		]
 		rot = [
 			0
