@@ -1,3 +1,18 @@
+data = {
+	death_reaction = "level_object"
+	extensions = [
+		"GenericHealthExtension"
+		"GenericDeathExtension"
+		"GenericHitReactionExtension"
+		"AIAggroableSlotExtension"
+		"GenericAggroableExtension"
+		"ObjectiveHealthTutorialExtension"
+	]
+	health_bar_color = "red"
+	hit_reaction = "level_object"
+	no_damage_from_players = true
+	target_type = "poison_well"
+}
 lod = [
 	{
 		bounding_volume = "g_well_02_0"

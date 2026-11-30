@@ -84,10 +84,14 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     `courtyard_defend_well_b` ("Defend The Burgher Mansion's Well"), all from Vermintide 1's `missions.lua` and its English
     `localization/game`; `escape_wagon` is Vermintide 2's. `well_watch_keep_wells_alive` is a hidden goal mission for
     Vermintide 1's challenge, kept so the flow's mission unit works.
-  - [ ] The wells: Vermintide 2 still has Vermintide 1's poisoned-well mechanics (`gameplay_skaven_overheat` has
-    `target_type = "poison_well"`, the same aggro and health). The wells get its extensions and data, and a flow that sends
-    `damage taken` and `destroyed` to the level when the `level_object` hit and death reactions fire `lua_on_damage_taken`
-    and `lua_on_death`.
+  - [x] The wells: Vermintide 2 still has Vermintide 1's poisoned-well mechanics (`gameplay_skaven_overheat` has
+    `target_type = "poison_well"`, the same aggro and health). The wells have Vermintide 1's unit data (the same
+    extensions, `level_object` hit and death reactions, `poison_well`, no damage from players), except
+    `gwnavgenexcluded`, so that their roofs keep nav. The level sets their health, aggro and slots, as in Vermintide 1.
+    Their flow (`well.flow`, `well_02.flow` and the editor's `.flow_editor`) is Vermintide 1's, read from its compiled
+    unit: `lua_on_damage_taken` and `lua_on_death` send `damage taken` and `destroyed` to the level, `enable` and
+    `disable` show and hide the health bar. Left out: Vermintide 1 synced the health bar to clients who join later. The
+    data and flow are written by hand: porting the wells again with `port_unit.py` would lose them.
   - [ ] The level flow, written by a converter from Vermintide 1's compiled flow, with the trigger and the 2 stories (the
     intro camera flyover, which the user wants ported). Left out: the golden dice and the challenge counter
     (`flow_callback_increment_goal_mission_data_counter`), which Vermintide 2 doesn't have.

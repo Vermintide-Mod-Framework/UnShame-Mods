@@ -1,0 +1,155 @@
+nodes = [
+	{
+		id = "f3f6268a-93bb-4715-804d-f237d1ed55f9"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "b34ea3fe-57f6-4c39-ae55-f0e91c1ae13d:0"
+					node = "b34ea3fe-57f6-4c39-ae55-f0e91c1ae13d"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_on_damage_taken"
+		}
+	}
+	{
+		id = "b34ea3fe-57f6-4c39-ae55-f0e91c1ae13d"
+		type = "level_flow_event"
+		variable_values = {
+			event = "damage taken"
+		}
+	}
+	{
+		id = "861b998a-c076-4a8d-be00-ecfb4fea2d3b"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "bec7bf69-efd3-44e5-95cb-6c0784aef7e8:0"
+					node = "bec7bf69-efd3-44e5-95cb-6c0784aef7e8"
+				}
+				{
+					event = 0
+					id = "094218b8-51bc-4577-b1ac-b8b9012f0d96:0"
+					node = "094218b8-51bc-4577-b1ac-b8b9012f0d96"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_on_death"
+		}
+	}
+	{
+		id = "bec7bf69-efd3-44e5-95cb-6c0784aef7e8"
+		type = "level_flow_event"
+		variable_values = {
+			event = "destroyed"
+		}
+	}
+	{
+		id = "2b7b29f2-bcb7-4c2b-8aab-3596b902ffb5"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "439a2092-ebea-474e-bce9-d3d65f01049a:0"
+					node = "439a2092-ebea-474e-bce9-d3d65f01049a"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "enable"
+		}
+	}
+	{
+		id = "8bfd0c6b-0198-4fa6-9948-1a8e8079206a"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "094218b8-51bc-4577-b1ac-b8b9012f0d96:0"
+					node = "094218b8-51bc-4577-b1ac-b8b9012f0d96"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "disable"
+		}
+	}
+	{
+		id = "3edd69c9-1ca0-4488-85f0-e2c6f94393c2"
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "439a2092-ebea-474e-bce9-d3d65f01049a"
+		in_variables = {
+			show = {
+				type = "bool"
+			}
+			unit = {
+				node = "3edd69c9-1ca0-4488-85f0-e2c6f94393c2"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Show Health Bar"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			show = true
+		}
+		variables = [
+			{
+				name = "show"
+				type = "bool"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "094218b8-51bc-4577-b1ac-b8b9012f0d96"
+		in_variables = {
+			show = {
+				type = "bool"
+			}
+			unit = {
+				node = "3edd69c9-1ca0-4488-85f0-e2c6f94393c2"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Show Health Bar"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			show = false
+		}
+		variables = [
+			{
+				name = "show"
+				type = "bool"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+		]
+	}
+]
