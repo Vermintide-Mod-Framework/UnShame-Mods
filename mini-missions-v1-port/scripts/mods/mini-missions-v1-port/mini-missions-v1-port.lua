@@ -1,4 +1,98 @@
 local mod = get_mod("mini-missions-v1-port")
 
--- Your mod code goes here.
--- https://vmf-docs.verminti.de
+-- This mod adds Vermintide 1's mini-missions to the game. Each level's hordes, missions and terror events are Lua files
+-- in the mod's levels folder, which editor test runs load too. The game has already loaded its own when the mod loads, so
+-- the mod adds the levels' to the game's tables here.
+
+local LEVELS = {
+	well_watch = "levels/mini-missions-v1-port/well_watch",
+}
+
+-- The game sends these numbers between players, so players only agree on them if they have the same mods that add to
+-- these lists, loaded in the same order.
+local function add_to_lookup(lookup, name)
+	if rawget(lookup, name) then
+		return
+	end
+
+	local index = #lookup + 1
+	lookup[index] = name
+	lookup[name] = index
+end
+
+-- The hordes. The game sets up each horde's weights when it loads its own (conflict_settings.lua), so the mod does that
+-- for the mod's hordes, the same way.
+local horde_names = {}
+
+for name in pairs(HordeCompositions) do
+	horde_names[name] = true
+end
+
+mod:dofile("levels/mini-missions-v1-port/hordes")
+
+for name, composition in pairs(HordeCompositions) do
+	if not horde_names[name] then
+		for _, variants in ipairs(composition) do
+			local weights = {}
+
+			for j, variant in ipairs(variants) do
+				weights[j] = variant.weight
+
+				for k = 1, #variant.breeds, 2 do
+					if not Breeds[variant.breeds[k]].can_use_horde_spawners then
+						variant.must_use_hidden_spawners = true
+					end
+				end
+			end
+
+			variants.loaded_probs = {
+				LoadedDice.create(weights),
+			}
+		end
+	end
+end
+
+-- The missions
+local missions = mod:dofile("levels/mini-missions-v1-port/missions")
+
+for name in pairs(missions) do
+	add_to_lookup(NetworkLookup.mission_names, name)
+end
+
+-- The terror events. The game sets up the random chunks' weights when it loads its own (terror_event_blueprints.lua).
+for level_key, folder in pairs(LEVELS) do
+	local terror_events, weighted_random_terror_events = unpack(mod:dofile(folder .. "/terror_events"))
+
+	TerrorEventBlueprints[level_key] = terror_events
+	WeightedRandomTerrorEvents[level_key] = weighted_random_terror_events
+
+	for _, chunk in pairs(weighted_random_terror_events) do
+		chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
+	end
+
+	-- The flow events the terror events send to the level, which the host also sends to the clients
+	for _, event in pairs(terror_events) do
+		for _, element in ipairs(event) do
+			if element.flow_event_name and not element.disable_network_send then
+				add_to_lookup(NetworkLookup.terror_flow_events, element.flow_event_name)
+			end
+		end
+	end
+end
+
+-- The missions' texts, from Vermintide 1
+local TEXTS = {
+	courtyard_defend_mission_text = "courtyard_defend_mission_text",
+	courtyard_well_a_mission_text = "courtyard_well_a_mission_text",
+	courtyard_well_b_mission_text = "courtyard_well_b_mission_text",
+}
+
+mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
+	local text = TEXTS[text_id]
+
+	if text then
+		return mod:localize(text)
+	end
+
+	return func(self, text_id, ...)
+end)

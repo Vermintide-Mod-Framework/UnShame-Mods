@@ -1,0 +1,35 @@
+-- The mini-missions' missions, added to Missions. Their names are Vermintide 1's (its missions.lua), and so are their
+-- texts, which the mod gives the game in English (mini-missions-v1-port.lua).
+-- The game loads this file in editor test runs with the Content's terror events file for a mini-mission, after its own
+-- missions. The mod loads it after the game's own missions.
+
+local MISSIONS = {
+	-- Well Watch
+	courtyard_defend = {
+		mission_template_name = "goal",
+		text = "courtyard_defend_mission_text",
+	},
+	courtyard_defend_well_a = {
+		defend_amount = 1,
+		mission_template_name = "defend",
+		text = "courtyard_well_a_mission_text",
+	},
+	courtyard_defend_well_b = {
+		defend_amount = 1,
+		mission_template_name = "defend",
+		text = "courtyard_well_b_mission_text",
+	},
+	-- Counted Vermintide 1's challenge of keeping both wells. The flow still starts it.
+	well_watch_keep_wells_alive = {
+		hidden = true,
+		mission_template_name = "goal",
+		text = "n/a",
+	},
+}
+
+for name, mission in pairs(MISSIONS) do
+	mission.name = name
+	Missions[name] = mission
+end
+
+return MISSIONS

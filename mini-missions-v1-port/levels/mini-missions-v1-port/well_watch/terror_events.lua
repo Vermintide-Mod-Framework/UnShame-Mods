@@ -1,0 +1,949 @@
+-- Well Watch's terror events, as a level's terror events file: it returns the events and the random event chunks.
+-- The events are Vermintide 1's, copied from its terror_event_blueprints.lua as they were (Vermintide 2 has every step
+-- they use). Grimalackt's Onslaught changes are added at the end, on every difficulty.
+-- The mod loads this file for its level. In editor test runs, the Content's terror_events_well_watch.lua returns it.
+
+local count_breed = TerrorEventUtils.count_breed
+
+local terror_events = {
+	generic_specials_fun_a = {
+		{
+			"spawn",
+			{
+				2,
+				3
+			},
+			breed_name = "skaven_poison_wind_globadier"
+		}
+	},
+	generic_specials_fun_b = {
+		{
+			"spawn",
+			{
+				1,
+				2
+			},
+			breed_name = "skaven_ratling_gunner"
+		}
+	},
+	courtyard_specials_off = {
+		{
+			"control_specials",
+			enable = false
+		},
+		{
+			"delay",
+			duration = 40
+		},
+		{
+			"control_specials",
+			enable = true
+		}
+	},
+	event_courtyard_extra_spice = {
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		}
+	},
+	courtyard_rolling_event = {
+		{
+			"enable_bots_in_carry_event"
+		},
+		{
+			"set_master_event_running",
+			name = "courtyard"
+		},
+		{
+			"control_pacing",
+			enable = false
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"flow_event",
+			flow_event_name = "c_wave_01"
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_starting"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_pause"
+		},
+		{
+			"delay",
+			duration = 15
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_a"
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b_ambush",
+			composition_type = "event_smaller"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_c",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b_ambush",
+			composition_type = "event_small"
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_midway_specials"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_a_end"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 1
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_pause"
+		},
+		{
+			"delay",
+			duration = 15
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_midway_specials"
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_b"
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_a",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b_ambush",
+			composition_type = "event_smaller"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_a",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b_ambush",
+			composition_type = "event_small"
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_midway_specials"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_b_end"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_pause"
+		},
+		{
+			"delay",
+			duration = 15
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_a"
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_a_ambush",
+			composition_type = "event_smaller"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_c",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_a_ambush",
+			composition_type = "event_small"
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_midway_specials"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_a_end"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_pause"
+		},
+		{
+			"delay",
+			duration = 15
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 1
+			end
+		},
+		{
+			"spawn",
+			{
+				1
+			},
+			breed_name = "skaven_rat_ogre"
+		},
+		{
+			"continue_when",
+			duration = 120,
+			condition = function (t)
+				return count_breed("skaven_rat_ogre") < 1
+			end
+		},
+		{
+			"disable_kick"
+		},
+		{
+			"delay",
+			duration = 7
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_close_to_ending"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_big_spice"
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"delay",
+			duration = 8
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_b"
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_a",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b_ambush",
+			composition_type = "event_smaller"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_a",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			spawner_id = "courtyard_b_ambush",
+			composition_type = "event_small"
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_midway_specials"
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_breed("skaven_slave") < 4
+			end
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_objective_b_end"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 40,
+			condition = function (t)
+				return count_breed("skaven_clan_rat") < 8 and count_breed("skaven_storm_vermin_commander") < 3
+			end
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_end"
+		},
+		{
+			"stop_master_event"
+		}
+	},
+}
+
+-- Onslaught adds two Rat Ogres before the one the event spawns (entry 140)
+local ogre = {
+	"spawn",
+	breed_name = "skaven_rat_ogre",
+}
+
+table.insert(terror_events.courtyard_rolling_event, 140, ogre)
+table.insert(terror_events.courtyard_rolling_event, 140, ogre)
+
+-- The chunks the flow picks an event from (Vermintide 1's, in its terror_event_blueprints.lua)
+local weighted_random_terror_events = {
+	courtyard_events = {
+		"courtyard_rolling_event",
+		1,
+	},
+	courtyard_special_fun = {
+		"generic_specials_fun_a",
+		1,
+		"generic_specials_fun_b",
+		1,
+	},
+}
+
+return {
+	terror_events,
+	weighted_random_terror_events,
+}

@@ -8,6 +8,9 @@ package = [
 
 lua = [
 	"scripts/mods/mini-missions-v1-port/*"
+	"levels/mini-missions-v1-port/hordes"
+	"levels/mini-missions-v1-port/missions"
+	"levels/mini-missions-v1-port/well_watch/terror_events"
 	"levels/mini-missions-v1-port/well_watch/world_nav_tag_volumes"
 	"levels/mini-missions-v1-port/well_watch/world_smartobjects"
 	"levels/mini-missions-v1-port/well_watch/world_spawn_zones"

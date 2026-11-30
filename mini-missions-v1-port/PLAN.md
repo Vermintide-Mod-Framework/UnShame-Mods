@@ -58,15 +58,39 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37
   - the potion rack trophies (`trophy_potion_rack_t1` to `t3`), which aren't needed
-- [ ] Not converted: the trigger, the 2 stories.
-- [ ] The flow, rebuilt in the editor from Vermintide 1's: its events, objectives, the wells' damage and destruction, the
-  dialogue, sounds, damage and location volumes, and the terror events it starts.
-- [ ] The terror events (`courtyard_*` in Vermintide 1's `terror_event_blueprints`) and their hordes.
-- [ ] Grimalackt's Onslaught changes, which the user wants in: in `courtyard_rolling_event`, two rat ogre spawns inserted at
-  140 (unless entry 142 is one already); the hordes `event_courtyard_extra_spice` ("plain", weight 25: slave 5-10, clan rat
-  12-18, storm vermin commander 1-2; "somevermin", weight 2: clan rat 10-14, storm vermin commander 3-4) and
-  `event_courtyard_extra_big_spice` ("plain", weight 10: clan rat 22-24, storm vermin commander 1-2; "lotsofvermin", weight 3:
-  storm vermin commander 6-7). From trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338.
+- [ ] The event and mission logic, ported from Vermintide 1 (the user asked for all of it), in this order:
+  - [x] The terror events: `courtyard_rolling_event`, `courtyard_specials_off` and `event_courtyard_extra_spice` from
+    Vermintide 1's `terror_event_blueprints.lua`, the random chunks `courtyard_events` and `courtyard_special_fun`, and the
+    hordes `event_courtyard_extra_spice` and `event_courtyard_extra_big_spice` from its `conflict_settings.lua`. Vermintide 2
+    has every step they use, and `count_breed` as `TerrorEventUtils.count_breed`. Its hordes are one composition for each
+    difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
+    in the mod's levels folder, which editor test runs load too: `levels/mini-missions-v1-port/hordes.lua` and
+    `missions.lua`, and `well_watch/terror_events.lua`. The mod adds their names to the game's network lists.
+  - [x] Grimalackt's Onslaught changes, on every difficulty (the user's choice): in `courtyard_rolling_event`, two rat ogre
+    spawns inserted at 140 (unless entry 142 is one already); the hordes `event_courtyard_extra_spice` ("plain", weight 25:
+    slave 5-10, clan rat 12-18, storm vermin commander 1-2; "somevermin", weight 2: clan rat 10-14, storm vermin commander
+    3-4) and `event_courtyard_extra_big_spice` ("plain", weight 10: clan rat 22-24, storm vermin commander 1-2;
+    "lotsofvermin", weight 3: storm vermin commander 6-7). From trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`,
+    lines 1248-1338.
+  - [x] The terror events for editor test runs too: without them a test run stops at the first random main path event
+    (`TerrorEventBlueprints[level_key]` is nil in `terror_event_mixer.lua`), because `vmb add-level` registers the level
+    with `no_terror_events = true`. Test runs don't load mods, so these are changes to the Modding Tools Content, outside
+    the repo (made by hand; a Steam update of the Content would undo them):
+    - `scripts/settings/dlcs/mod_tools/level_settings_mod_tools.lua`: Well Watch's `no_terror_events = false`
+    - `scripts/settings/terror_events/terror_events_well_watch.lua`: loads the mod's missions and returns its terror events
+    - `scripts/settings/dlc_settings.lua`: the `mod_tools` DLC's `horde_composition_file` is the mod's `hordes.lua`
+    - `resource_packages/dlcs/mod_tools.package`: those three Lua files
+  - [x] The missions: `courtyard_defend` ("Stand Your Ground"), `courtyard_defend_well_a` ("Defend The Tenement Well"),
+    `courtyard_defend_well_b` ("Defend The Burgher Mansion's Well"), all from Vermintide 1's `missions.lua` and its English
+    `localization/game`; `escape_wagon` is Vermintide 2's. `well_watch_keep_wells_alive` is a hidden goal mission for
+    Vermintide 1's challenge, kept so the flow's mission unit works.
+  - [ ] The wells: Vermintide 2 still has Vermintide 1's poisoned-well mechanics (`gameplay_skaven_overheat` has
+    `target_type = "poison_well"`, the same aggro and health). The wells get its extensions and data, and a flow that sends
+    `damage taken` and `destroyed` to the level when the `level_object` hit and death reactions fire `lua_on_damage_taken`
+    and `lua_on_death`.
+  - [ ] The level flow, written by a converter from Vermintide 1's compiled flow, with the trigger and the 2 stories (the
+    intro camera flyover, which the user wants ported). Left out: the golden dice and the challenge counter
+    (`flow_callback_increment_goal_mission_data_counter`), which Vermintide 2 doesn't have.
 - [ ] To decide: how the mission is started and listed in the game.
 
 ## Status
