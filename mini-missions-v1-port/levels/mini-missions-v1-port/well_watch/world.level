@@ -43746,7 +43746,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 3.266926
+			InterestPointDistance = 0.033251
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -43755,19 +43755,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -6.058311
-				Y = 13.017906
-				Z = 9.399814
+				X = -10.6665
+				Y = 27.433287
+				Z = 9.60603
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.25184
-				X = -0.032434
-				Y = -0.123425
-				Z = 0.959318
+				W = -0.801668
+				X = 0.19024
+				Y = 0.130809
+				Z = -0.551386
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.665887
+			TranslationSpeed = 0.29595
 		}
 	}
 	Triggers = [
@@ -47608,18 +47608,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -12.7056980133057
-				Y = 28.5859813690186
-				Z = 7.06246709823608
+				X = -11.889294
+				Y = 28.729935
+				Z = 7.062467
 			}
 			Rot = {
-				W = -0.996195018291473
+				W = -0.996195
 				X = 0
 				Y = 0
-				Z = -0.0871549993753433
+				Z = -0.087155
 			}
 			Scl = {
-				X = 1.73388290405273
+				X = 1.733883
 				Y = 1
 				Z = 1
 			}
@@ -66591,7 +66591,7 @@ editor_metadata = {
 			Pos = {
 				X = -9.085218
 				Y = 27.569393
-				Z = 8.793997
+				Z = 8.755051
 			}
 			Rot = {
 				W = -0.087156
@@ -162384,6 +162384,44 @@ editor_metadata = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
+		{
+			Cameras = {
+			}
+			Id = "c5304d52-0485-48a7-95f7-306a8d8ad5b6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "docks_wood_scaffold_plank_01_040"
+			OverridePoses = {
+			}
+			Path = "units/architecture/docks/docks_wood_scaffold_plank_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -12.79444
+				Y = 28.662046
+				Z = 8.079543
+			}
+			Rot = {
+				W = -0.090201
+				X = -0.024947
+				Y = 0.265383
+				Z = 0.95959
+			}
+			Scl = {
+				X = 2.047643
+				Y = 0.942964
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
+		}
 	]
 	Volumes = [
 		{
@@ -214346,18 +214384,18 @@ units = [
 		}
 		name = "climb_unit_edge_46"
 		pos = [
-			-12.7056980133057
-			28.5859813690186
-			7.06246709823608
+			-11.889294
+			28.729935
+			7.062467
 		]
 		rot = [
 			0
 			0
-			-0.0871549993753433
-			-0.996195018291473
+			-0.087155
+			-0.996195
 		]
 		scl = [
-			1.73388290405273
+			1.733883
 			1
 			1
 		]
@@ -228607,7 +228645,7 @@ units = [
 		pos = [
 			-9.085218
 			27.569393
-			8.793997
+			8.755051
 		]
 		rot = [
 			0
@@ -300925,6 +300963,36 @@ units = [
 			1
 		]
 		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c5304d52-0485-48a7-95f7-306a8d8ad5b6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "docks_wood_scaffold_plank_01_040"
+		pos = [
+			-12.79444
+			28.662046
+			8.079543
+		]
+		rot = [
+			-0.024947
+			0.265383
+			0.95959
+			-0.090201
+		]
+		scl = [
+			2.047643
+			0.942964
+			1
+		]
+		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
 	}
 	{
 		cameras = {
