@@ -637,8 +637,50 @@ class FlowPort:
         self.connect_events()
         nodes = [self.nodes[k] for k in sorted(self.nodes)]
         flow = {'Connections': self.connections, 'Groups': [], 'Nodes': nodes}
+
+        if merge_level_units(flow):
+            self.report.append('Level unit nodes of the same unit were merged into one.')
+
         lay_out(flow, {u['id']: u['name'] for u in self.level['units']}, self.level_resource)
         return flow, self.triggers(), self.stories()
+
+
+def merge_level_units(flow):
+    """Merges level unit nodes of the same unit into the first: a level may have only one for each unit. Vermintide 1's
+    flow can have two, when the converter kept one of two copies of a unit in one place. Returns how many were merged."""
+    first, merged = {}, {}
+
+    for node in flow['Nodes']:
+        if node['Class'] == 'Stingray.Flow.LevelUnit':
+            unit = node['SetUnit']['Id']
+
+            if unit in first:
+                merged[node['Id']] = first[unit]
+            else:
+                first[unit] = node['Id']
+
+    if not merged:
+        return 0
+
+    flow['Nodes'] = [n for n in flow['Nodes'] if n['Id'] not in merged]
+    seen = set()
+    connections = []
+
+    for c in flow['Connections']:
+        c['FromNode'] = merged.get(c['FromNode'], c['FromNode'])
+        c['ToNode'] = merged.get(c['ToNode'], c['ToNode'])
+        key = (c['FromNode'], c['FromItem'], c['ToNode'], c['ToItem'])
+
+        if key not in seen:
+            seen.add(key)
+            connections.append(c)
+
+    flow['Connections'] = connections
+
+    for group in flow.get('Groups', []):
+        group['Nodes'] = [i for i in group['Nodes'] if i not in merged]
+
+    return len(merged)
 
 
 def node_height(node):
@@ -783,17 +825,19 @@ def main():
     parser.add_argument('level', help='the converted world.level to write the flow into')
     parser.add_argument('--level-resource', required=True, help='the converted level, as levels/mod/name/world')
     parser.add_argument('--layout-only', action='store_true',
-                        help='only lay out the flow graph the level has, in rows and groups (Vermintide 1 is not read)')
+                        help='only lay out the flow graph the level has, in rows and groups, after merging level unit '
+                             'nodes of the same unit (Vermintide 1 is not read)')
     args = parser.parse_args()
 
     if args.layout_only:
         text = open(args.level, encoding='utf8', newline='').read()
         level = sjson.loads(text)
         flow = level['editor_metadata']['Flow']
+        merged = merge_level_units(flow)
         lay_out(flow, {u['id']: u['name'] for u in level['units']}, args.level_resource)
         text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
         open(args.level, 'w', encoding='utf8', newline='').write(text)
-        print('Laid out %d nodes in %d groups.' % (len(flow['Nodes']), len(flow['Groups'])))
+        print('Merged %d level unit nodes. Laid out %d nodes in %d groups.' % (merged, len(flow['Nodes']), len(flow['Groups'])))
         return
 
     port = FlowPort(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.package, args.vt1_level, args.level,
