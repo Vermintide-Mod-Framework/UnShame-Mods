@@ -29,9 +29,11 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   is the red and which the green layer's is not known; the cobblestone one is the blue layer's.
 - [x] The light: the camera, fog and ambient light of Vermintide 2's remake of Garden of Morr
   (`environment/holly_cemetery_01`, `--remake`), Vermintide 1's sun and sky, Vermintide 1's fog colour made as bright as
-  the remake's, and the fog as thick at the ground as Vermintide 1's (the remake's height fogs and global extinction for
-  the rest). The user found it good, then the fog thinner than Vermintide 1's, which the last change is for.
-- [ ] Check the fog's thickness again.
+  the remake's. The fog is the remake's two height fogs, which end 44 m up, so the sky shows through. Uniform fog
+  (volumetric_extinction) covered the building and the sky, so it is 0.
+- [x] The fog's thickness, set by eye in the shading environment (not by the converter): the lower height fog's falloff is
+  262 instead of the remake's 523.899, which makes the fog at the ground about 1.6 times the remake's.
+- [ ] Check the fog's thickness again in the editor.
 - [ ] Navigation: generate the nav mesh in the editor.
 - [ ] What Vermintide 2 doesn't have:
   - [x] the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: ported by `port_unit.py` as
