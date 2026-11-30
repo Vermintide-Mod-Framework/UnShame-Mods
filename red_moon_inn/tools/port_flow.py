@@ -683,6 +683,39 @@ def merge_level_units(flow):
     return len(merged)
 
 
+def merge_runtime_level_units(flow):
+    """merge_level_units for the flow the game runs, which the editor writes from the graph when the level is saved: for
+    a level saved before its graph was merged. Returns how many were merged."""
+    first, merged = {}, {}
+
+    for node in flow['nodes']:
+        if node['type'] == 'level_unit':
+            unit = node['variable_values']['set_unit']['id']
+
+            if unit in first:
+                merged[node['id']] = first[unit]
+            else:
+                first[unit] = node['id']
+
+    if not merged:
+        return 0
+
+    flow['nodes'] = [n for n in flow['nodes'] if n['id'] not in merged]
+
+    for node in flow['nodes']:
+        for variable in node.get('in_variables', {}).values():
+            if variable.get('node') in merged:
+                variable['node'] = merged[variable['node']]
+
+        for name, targets in node.get('out_events', {}).items():
+            for target in targets:
+                if target['node'] in merged:
+                    target['node'] = merged[target['node']]
+                    target['id'] = '%s:%d' % (target['node'], target['event'])
+
+    return len(merged)
+
+
 def node_height(node):
     """About how tall the editor draws a node: a title and a row for each of its events and values."""
     rows = len(node.get('Arguments', [])) + len(node.get('EnumArguments', [])) + len(node.get('ReturnValues', []))
@@ -836,6 +869,10 @@ def main():
         merged = merge_level_units(flow)
         lay_out(flow, {u['id']: u['name'] for u in level['units']}, args.level_resource)
         text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
+
+        if level.get('flow', {}).get('nodes') and merge_runtime_level_units(level['flow']):
+            text = replace_block(text, '\nflow = {\n', '\n}\n', '\n' + sjson.dumps({'flow': level['flow']}).rstrip('\n') + '\n')
+            print('Merged level unit nodes of the same unit in the flow the game runs.')
         open(args.level, 'w', encoding='utf8', newline='').write(text)
         print('Merged %d level unit nodes. Laid out %d nodes in %d groups.' % (merged, len(flow['Nodes']), len(flow['Groups'])))
         return
