@@ -52,6 +52,10 @@ its name. It writes the unit's source files to a folder of the mod: its mesh, ma
 
     python port_unit.py "<Vermintide 1>" "<Modding Tools Content>/content" <unit hash> .. levels/red_moon_inn/units <name>
 
+A unit of another level is ported from its package, with `--package`; `--solid` makes players collide with it. Materials
+Vermintide 2 has are used as they are, and those it doesn't are ported or, when made with Vermintide 1's own shaders, given a
+Vermintide 2 material in `MATERIAL_SUBSTITUTES`.
+
 A level's flow isn't converted. `compiled_flow.py` prints it, so that it can be built again in the editor: its events, the
 script functions it calls with their values, its level units with their flow events, and what each node connects to:
 

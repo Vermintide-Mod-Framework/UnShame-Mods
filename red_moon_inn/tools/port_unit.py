@@ -1,20 +1,23 @@
-"""Ports a unit of Vermintide 1's inn that Vermintide 2 doesn't have, with its materials and textures, as source files for
-Vermintide 2: <name>.unit, .bsi and .physics, a .material for each of its materials, and a .dds and .texture for each texture.
+"""Ports a unit of Vermintide 1 that Vermintide 2 doesn't have, with its materials and textures, as source files for
+Vermintide 2: <name>.unit, .bsi and .physics, a .material for each material Vermintide 2 doesn't have, and a .dds and
+.texture for each of their textures.
 
-It reads units with one mesh, made of floats, at the unit's origin, and materials whose parent material Vermintide 2 has.
+The compiled unit starts with its meshes, one after another: the vertices, the layout of their channels, the indices, the
+batches of triangles of each material, the mesh's bounds, and the 32 bit hashes of the names of its material slots.
+Positions, normals, tangents, binormals and colours are the same as in the .bsi the unit was made from (a colour of 4 floats
+is the .bsi's COLOR and ALPHA), and texture coordinates are flipped vertically. This was found by comparing Vermintide 1's
+compiled units with the .bsi files of the same units in the Modding Tools Content.
 
-The compiled unit starts with its mesh: the vertices, the layout of their channels, the indices and the batches of triangles of
-each material. Positions, normals, tangents and binormals are the same as in the .bsi the unit was made from, and texture
-coordinates are flipped vertically: this was found by comparing Vermintide 1's compiled units with the .bsi files of the same
-units in the Modding Tools Content.
-
-The unit's renderable and collision are set up as Vermintide 2's carpets have them.
+The meshes are followed by the scene graph: the number of nodes and each node's local transform (a 3 by 3 rotation, a
+position and a scale), their world matrices, a number for each, and the 32 bit hashes of their names. Then the renderables,
+each with the hash of its node's name 20 bytes before its mesh's bounds. The unit ends with its materials: their number,
+and the hash of each slot's name with the material's name.
 
 The textures are the DDS files that Vermintide 1 compiled, kept as they are. Their settings are those of a texture that
 Vermintide 2 gives the same slot of the same parent material.
 
 Usage:
-  port_unit.py <Vermintide 1 dir> <Content dir> <unit hash> <mod dir> <resource folder> <name>
+  port_unit.py <Vermintide 1 dir> <Content dir> <unit hash> <mod dir> <resource folder> <name> [--package ...] [--solid]
 """
 import argparse, os, re, struct, zlib
 
@@ -25,33 +28,40 @@ from vt1_bundles import name_hash, name_hash32
 INN_PACKAGE = 'resource_packages/levels/inn'
 
 # The components of a compiled vertex channel, as the .bsi names them
-COMPONENTS = {0: 'POSITION', 1: 'NORMAL', 2: 'TANGENT', 3: 'BINORMAL', 4: 'TEXCOORD'}
+COMPONENTS = {0: 'POSITION', 1: 'NORMAL', 2: 'TANGENT', 3: 'BINORMAL', 4: 'TEXCOORD', 5: 'COLOR'}
 # The number of floats of each type of a compiled vertex channel, and the .bsi's name of the type
-CHANNEL_TYPES = {1: (2, 'CT_FLOAT2'), 2: (3, 'CT_FLOAT3')}
+CHANNEL_TYPES = {1: (2, 'CT_FLOAT2'), 2: (3, 'CT_FLOAT3'), 3: (4, 'CT_FLOAT4')}
 
 IDENTITY = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
 
 # The material version this reads
 MATERIAL_VERSION = 0x23
 
-# Collision as Vermintide 2's carpets have it: an actor of the mesh, which only queries and shots hit
-PHYSICS_ACTOR = {
-    'enabled': True,
-    'mass': 0,
-    'name': 'c_detailed',
-    'template': 'static',
+# Materials of Vermintide 1 made with its own shaders, which can't be ported, and the Vermintide 2 material used instead
+MATERIAL_SUBSTITUTES = {
+    # Well Watch's well water: Vermintide 1's water shader with water_a_nm; Vermintide 2's water with the same texture
+    0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
+}
+
+RENDERABLE = {
+    'always_keep': False,
+    'culling': 'bounding_volume',
+    'double_sided': False,
+    'generate_uv_unwrap': False,
+    'not_occluder': False,
+    'not_target': False,
+    'occluder': False,
+    'particle_mesh_spawning': False,
+    'shadow_caster': False,
+    'surface_queries': True,
+    'umbra_updated': True,
+    'viewport_visible': True,
 }
 
 
-def read_unit(data):
-    """The mesh of a compiled unit: {'channels': [(component, type)], 'vertices': [[floats of each channel]],
-    'indices': [...], 'batches': [(material index, first triangle, triangles)]}."""
-    version, meshes = struct.unpack_from('<II', data, 0)
-
-    if meshes != 1:
-        raise ValueError('the unit has %d meshes' % meshes)
-
-    pos = 8
+def read_mesh(data, pos):
+    """A mesh at pos: ({'channels': [(component, type)], 'vertices': [[floats of each channel]], 'indices': [...],
+    'batches': [(material index, first triangle, triangles)], 'bounds': bytes, 'slots': [slot hash32]}, where it ends)."""
     size = struct.unpack_from('<I', data, pos)[0]
     vertex_data = data[pos + 4:pos + 4 + size]
     pos += 4 + size
@@ -100,20 +110,80 @@ def read_unit(data):
     if sum(b[2] for b in batches) * 3 != index_count:
         raise ValueError('the batches are not all the triangles')
 
-    return {'channels': channels, 'vertices': vertices, 'indices': indices, 'batches': batches}
+    bounds = data[pos:pos + 24]
+    pos += 28
+    slot_count = struct.unpack_from('<I', data, pos)[0]
+    slots = list(struct.unpack_from('<%dI' % slot_count, data, pos + 4))
+    pos += 4 + 4 * slot_count
+    mesh = {'channels': channels, 'vertices': vertices, 'indices': indices, 'batches': batches, 'bounds': bounds,
+            'slots': slots}
+    return mesh, pos
+
+
+def read_unit(data, unit_hash):
+    """{'meshes': [mesh, with the local transform of its node], 'materials': [(slot hash32, material hash)]}."""
+    _, count = struct.unpack_from('<II', data, 0)
+    pos, meshes = 8, []
+
+    for _ in range(count):
+        mesh, pos = read_mesh(data, pos)
+        meshes.append(mesh)
+
+    # The scene graph: the number of nodes, and the root's local transform, which has no rotation
+    identity = struct.pack('<9f', 1, 0, 0, 0, 1, 0, 0, 0, 1)
+    nodes_at = next(p for p in range(pos, len(data) - 40, 4)
+                    if 1 <= struct.unpack_from('<I', data, p)[0] <= 256 and data[p + 4:p + 40] == identity)
+    node_count = struct.unpack_from('<I', data, nodes_at)[0]
+    locals_ = [struct.unpack_from('<15f', data, nodes_at + 4 + 60 * k) for k in range(node_count)]
+    names_at = nodes_at + 4 + 60 * node_count + 64 * node_count + 4 * node_count
+    node_names = list(struct.unpack_from('<%dI' % node_count, data, names_at))
+
+    for mesh in meshes:
+        at = data.find(mesh['bounds'], names_at)
+        node = struct.unpack_from('<I', data, at - 20)[0] if at >= 0 else None
+        mesh['node'] = locals_[node_names.index(node)] if node in node_names else None
+
+    # The materials, at the end: the number, and the slot and material of each
+    wanted = {s for mesh in meshes for s in mesh['slots']}
+    materials = None
+
+    for p in range(len(data) - 16, nodes_at, -1):
+        n = struct.unpack_from('<I', data, p)[0]
+
+        if len(wanted) <= n <= 64 and p + 4 + 12 * n <= len(data):
+            entries = [struct.unpack_from('<IQ', data, p + 4 + 12 * k) for k in range(n)]
+
+            if wanted <= {e[0] for e in entries}:
+                materials = entries
+                break
+
+    # A unit with one material and no table, such as the inn's rug, has the material of its own name
+    if materials is None and len(wanted) == 1:
+        materials = [(next(iter(wanted)), unit_hash)]
+
+    if materials is None:
+        raise ValueError('the unit\'s materials are not found')
+
+    return {'meshes': meshes, 'materials': materials}
 
 
 def read_material(data):
-    """A compiled material: (parent hash, [(slot hash32, texture hash)], [(context key hash32, value hash32)])."""
-    version = struct.unpack_from('<I', data, 0)[0]
+    """A compiled material: (parent hash, [(slot hash32, texture hash)], [(context key hash32, value hash32)]), or None for
+    a material that has no parent material. The parent is at 0x24, or at 0x1c when the header's second number is 1."""
+    version, layout = struct.unpack_from('<II', data, 0)
 
     if version != MATERIAL_VERSION:
         raise ValueError('material version %#x is not read' % version)
 
-    parent = struct.unpack_from('<Q', data, 0x24)[0]
-    count = struct.unpack_from('<I', data, 0x2c)[0]
-    textures = [struct.unpack_from('<IQ', data, 0x30 + 12 * k) for k in range(count)]
-    pos = 0x30 + 12 * count
+    pos = 0x1c if layout == 1 else 0x24
+    parent = struct.unpack_from('<Q', data, pos)[0]
+
+    if parent == 0:
+        return None
+
+    count = struct.unpack_from('<I', data, pos + 8)[0]
+    textures = [struct.unpack_from('<IQ', data, pos + 12 + 12 * k) for k in range(count)]
+    pos += 12 + 12 * count
     count = struct.unpack_from('<I', data, pos)[0]
     contexts = [struct.unpack_from('<II', data, pos + 4 + 16 * k) for k in range(count)]
     return parent, textures, contexts
@@ -159,14 +229,19 @@ class ContentMaterials:
 
                 if parent:
                     for slot, texture in re.findall(r'(texture_map_\w+) = "([^"]+)"', text):
-                        self.slot_textures.setdefault((parent.group(1), slot), texture)
+                        self.slot_textures.setdefault((parent.group(1), slot), []).append(texture)
 
     def texture_settings(self, parent, slot):
-        """The settings of a texture Vermintide 2 gives the slot, and the end of its name, such as df or nm."""
-        texture = self.slot_textures[(parent, slot)]
+        """The settings of a texture Vermintide 2 gives the slot, and the end of its name, such as df or nm. Some
+        materials name textures the Content doesn't have, so the first that it has is used."""
+        for texture in self.slot_textures[(parent, slot)]:
+            path = os.path.join(self.content_dir, texture + '.texture')
 
-        with open(os.path.join(self.content_dir, texture + '.texture'), encoding='utf8') as f:
-            return sjson.loads(f.read()), texture.rsplit('_', 1)[1]
+            if os.path.exists(path):
+                with open(path, encoding='utf8') as f:
+                    return sjson.loads(f.read()), texture.rsplit('_', 1)[1]
+
+        raise KeyError('no texture of slot %s of %s is in the Content' % (slot, parent))
 
     def slots(self, parent):
         return {name_hash32(slot): slot for p, slot in self.slot_textures if p == parent}
@@ -184,101 +259,104 @@ def resources(vt1_dir, wanted, package=INN_PACKAGE):
     return found
 
 
-def bsi(mesh, name):
-    """The .bsi of the mesh, with its geometry and the material slots of the batches named <name>_<n> (<name> for one)."""
-    vertices = mesh['vertices']
+def node_matrix(local):
+    """A .bsi node's local matrix from a compiled local transform: the rotation's rows scaled, then the position."""
+    if local is None:
+        return IDENTITY
+
+    r, p, s = local[0:9], local[9:12], local[12:15]
+    return [r[0] * s[0], r[1] * s[0], r[2] * s[0], 0, r[3] * s[1], r[4] * s[1], r[5] * s[1], 0,
+            r[6] * s[2], r[7] * s[2], r[8] * s[2], 0, p[0], p[1], p[2], 1]
+
+
+def geometry_name(name, k, count):
+    return 'g_' + name if count == 1 else 'g_%s_%d' % (name, k)
+
+
+def geometry(mesh, slot_names):
     streams = []
 
     for k, (component, channel_type) in enumerate(mesh['channels']):
         floats, type_name = CHANNEL_TYPES[channel_type]
-        data = []
+        values = [vertex[k] for vertex in mesh['vertices']]
 
-        for vertex in vertices:
-            values = vertex[k]
+        if component == 4:
+            values = [[v[0], 1 - v[1]] for v in values]
 
-            if component == 4:
-                values = [values[0], 1 - values[1]]
+        if component == 5 and floats == 4:
+            # A colour of 4 floats is the .bsi's COLOR and ALPHA
+            streams.append(stream('COLOR', 'CT_FLOAT3', [v[:3] for v in values]))
+            streams.append(stream('ALPHA', 'CT_FLOAT1', [v[3:] for v in values]))
+        else:
+            streams.append(stream(COMPONENTS[component], type_name, values))
 
-            data.extend(values)
-
-        streams.append({
-            'channels': [{'index': 0, 'name': COMPONENTS[component], 'type': type_name}],
-            'data': data,
-            'size': len(vertices),
-            'stride': floats * 4,
-        })
-
-    materials = []
-
-    for material, start, triangles in mesh['batches']:
-        materials.append({'name': material_slot(name, material, mesh), 'primitives': list(range(start, start + triangles))})
-
-    geometry = 'g_' + name
-    triangles = len(mesh['indices']) // 3
+    materials = [{'name': slot_names[mesh['slots'][material]], 'primitives': list(range(start, start + triangles))}
+                 for material, start, triangles in mesh['batches']]
     return {
-        'geometries': {
-            geometry: {
-                'indices': {
-                    'size': len(mesh['indices']),
-                    'streams': [mesh['indices']] * len(streams),
-                    'type': 'TRIANGLE_LIST',
-                },
-                'materials': materials,
-                'smoothing': [1] * triangles,
-                'streams': streams,
-            }
-        },
+        'indices': {'size': len(mesh['indices']), 'streams': [mesh['indices']] * len(streams), 'type': 'TRIANGLE_LIST'},
+        'materials': materials,
+        'smoothing': [1] * (len(mesh['indices']) // 3),
+        'streams': streams,
+    }
+
+
+def stream(name, type_name, values):
+    return {
+        'channels': [{'index': 0, 'name': name, 'type': type_name}],
+        'data': [x for v in values for x in v],
+        'size': len(values),
+        'stride': len(values[0]) * 4,
+    }
+
+
+def bsi(unit_data, name, slot_names):
+    meshes = unit_data['meshes']
+    names = [geometry_name(name, k, len(meshes)) for k in range(len(meshes))]
+    return {
+        'geometries': {names[k]: geometry(mesh, slot_names) for k, mesh in enumerate(meshes)},
         'nodes': {
             'rp_' + name: {
-                'children': {
-                    geometry: {'geometries': [geometry], 'local': IDENTITY, 'parent': 'rp_' + name},
-                },
+                'children': {names[k]: {'geometries': [names[k]], 'local': node_matrix(mesh['node']), 'parent': 'rp_' + name}
+                             for k, mesh in enumerate(meshes)},
                 'local': IDENTITY,
             }
         },
     }
 
 
-def material_slot(name, material, mesh):
-    count = len({b[0] for b in mesh['batches']})
-    return name if count == 1 else '%s_%d' % (name, material)
-
-
-def unit(name, folder, slots):
-    geometry = 'g_' + name
+def unit(name, folder, materials, count):
+    names = [geometry_name(name, k, count) for k in range(count)]
     return {
         'lod': [{
-            'bounding_volume': geometry,
+            'bounding_volume': names[0],
             'name': 'lod',
-            'orientation': geometry,
-            'steps': [{'renderables': [geometry], 'visible_height_range': [1, 0.01]}],
+            'orientation': names[0],
+            'steps': [{'renderables': names, 'visible_height_range': [1, 0.01]}],
         }],
-        'materials': {slot: '%s/%s' % (folder, slot) for slot in slots},
+        'materials': materials,
         'mesh': '%s/%s' % (folder, name),
-        'renderables': {
-            geometry: {
-                'always_keep': False,
-                'culling': 'bounding_volume',
-                'double_sided': False,
-                'generate_uv_unwrap': False,
-                'not_occluder': False,
-                'not_target': False,
-                'occluder': False,
-                'particle_mesh_spawning': False,
-                'shadow_caster': False,
-                'surface_queries': True,
-                'umbra_updated': True,
-                'viewport_visible': True,
-            }
-        },
+        'renderables': {n: dict(RENDERABLE) for n in names},
     }
 
 
-def physics(name):
-    actor = dict(PHYSICS_ACTOR)
-    actor['node'] = 'g_' + name
-    actor['shapes'] = [{'material': 'default', 'shape': 'g_' + name, 'template': 'detailed', 'type': 'mesh'}]
-    return {'actors': [actor]}
+def physics(name, unit_data, solid):
+    """An actor of each mesh that queries and shots hit, as Vermintide 2's carpets have, and for a solid unit, an actor of
+    the convex hull of its largest mesh that blocks, as Vermintide 2's walls have."""
+    meshes = unit_data['meshes']
+    names = [geometry_name(name, k, len(meshes)) for k in range(len(meshes))]
+    actors = []
+
+    if solid:
+        largest = names[max(range(len(meshes)), key=lambda k: len(meshes[k]['vertices']))]
+        actors.append({'enabled': True, 'mass': 0, 'name': 'c_simple', 'node': largest, 'template': 'static',
+                       'shapes': [{'material': 'default', 'shape': largest, 'template': 'simple', 'type': 'convex_computed'}]})
+
+    for k, n in enumerate(names):
+        actors.append({'enabled': True, 'mass': 0, 'name': 'c_detailed' if len(names) == 1 else 'c_detailed_%d' % k,
+                       'node': n, 'template': 'static',
+                       'shapes': [{'material': 'default', 'shape': n, 'template': 'detailed', 'type': 'mesh'}]})
+
+    return {'actors': actors}
 
 
 def write(path, text):
@@ -288,30 +366,21 @@ def write(path, text):
         f.write(text)
 
 
-def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name):
-    unit_type, material_type, texture_type = name_hash('unit'), name_hash('material'), name_hash('texture')
-    found = resources(vt1_dir, {(unit_type, unit_hash)})
-    mesh = read_unit(found[(unit_type, unit_hash)])
-    out = os.path.join(mod_dir, folder)
-    report = []
-
-    # A unit's material has the unit's name when the unit has one material, as the rug's has
-    if len({b[0] for b in mesh['batches']}) != 1:
-        raise ValueError('units with more than one material are not read')
-
-    slot = material_slot(name, 0, mesh)
-    material_data = resources(vt1_dir, {(material_type, unit_hash)})[(material_type, unit_hash)]
-    parent_hash, textures, contexts = read_material(material_data)
-    content = ContentMaterials(content_dir)
+def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folder, texture_name):
+    """A ported material: (the .material's contents, report lines). Textures are named texture_name(kind)."""
+    texture_type = name_hash('texture')
+    parent_hash, textures, contexts = read_material(data)
     parent = content.names[parent_hash]
     slot_names = content.slots(parent)
     material = {'parent_material': parent, 'textures': {}}
     surface = [content.words.get(v) for k, v in contexts if content.words.get(k) == 'surface_material']
+    report = []
 
     if surface and surface[0]:
         material['material_contexts'] = {'surface_material': surface[0]}
 
-    dds = resources(vt1_dir, {(texture_type, h) for _, h in textures})
+    dds = resources(vt1_dir, {(texture_type, h) for _, h in textures}, package)
+    known = content.textures
 
     for slot_h, texture_h in textures:
         texture_slot = slot_names.get(slot_h)
@@ -320,35 +389,90 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name):
             report.append('Texture %016x is left out: %s has no slot of hash %08x' % (texture_h, parent, slot_h))
             continue
 
-        data = dds[(texture_type, texture_h)]
-        data = data[:dds_size(data)]
+        if texture_h in known:
+            material['textures'][texture_slot] = known[texture_h]
+            continue
+
+        texture = dds[(texture_type, texture_h)]
+        texture = texture[:dds_size(texture)]
         settings, kind = content.texture_settings(parent, texture_slot)
-        resource = '%s/textures/%s_%s' % (folder, name, kind)
+        resource = '%s/textures/%s' % (folder, texture_name(kind, texture_h))
         settings['common']['input']['filename'] = resource
         output = settings['common']['output']
         output['apply_processing'] = False
-        output['format'] = data[84:88].decode()
+        output['format'] = texture[84:88].decode()
         output['streamable'] = False
         os.makedirs(os.path.dirname(os.path.join(mod_dir, resource)), exist_ok=True)
 
         with open(os.path.join(mod_dir, resource + '.dds'), 'wb') as f:
-            f.write(data)
+            f.write(texture)
 
         write(os.path.join(mod_dir, resource + '.texture'), sjson.dumps(settings))
         material['textures'][texture_slot] = resource
         report.append('Texture %016x is %s' % (texture_h, resource))
 
-    text = sjson.dumps(bsi(mesh, name)).encode()
+    return material, report
+
+
+def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False):
+    unit_type, material_type = name_hash('unit'), name_hash('material')
+    unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
+    out = os.path.join(mod_dir, folder)
+    content = ContentMaterials(content_dir)
+    content.textures = {h: n for h, n in read_resource_names(content_dir, 'texture').items()}
+    report = []
+    used = {s for mesh in unit_data['meshes'] for s in mesh['slots']}
+    materials = [(slot, m) for slot, m in unit_data['materials'] if slot in used]
+    single = len(materials) == 1
+    slot_names = {slot: name if single else 'm_%08x' % slot for slot, _ in materials}
+    unit_materials = {}
+    data = resources(vt1_dir, {(material_type, m) for _, m in materials}, package)
+
+    for slot, material_hash in materials:
+        if material_hash in content.names:
+            unit_materials[slot_names[slot]] = content.names[material_hash]
+            report.append('Material %s is Vermintide 2\'s' % content.names[material_hash])
+            continue
+
+        if material_hash in MATERIAL_SUBSTITUTES:
+            unit_materials[slot_names[slot]] = MATERIAL_SUBSTITUTES[material_hash]
+            report.append('Material %016x is %s' % (material_hash, MATERIAL_SUBSTITUTES[material_hash]))
+            continue
+
+        def texture_name(kind, texture_h):
+            return '%s_%s' % (name, kind) if single else '%s_%s_%08x' % (name, kind, texture_h >> 32)
+
+        material, lines = port_material(vt1_dir, package, content, material_hash, data[(material_type, material_hash)],
+                                        mod_dir, folder, texture_name)
+        report.extend(lines)
+        write(os.path.join(out, slot_names[slot] + '.material'), sjson.dumps(material))
+        unit_materials[slot_names[slot]] = '%s/%s' % (folder, slot_names[slot])
+
+    text = sjson.dumps(bsi(unit_data, name, slot_names)).encode()
     os.makedirs(out, exist_ok=True)
 
     with open(os.path.join(out, name + '.bsi'), 'wb') as f:
         f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
 
-    write(os.path.join(out, name + '.unit'), sjson.dumps(unit(name, folder, [slot])))
-    write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name)))
-    write(os.path.join(out, slot + '.material'), sjson.dumps(material))
-    report.append('%d vertices, %d triangles, parent material %s' % (len(mesh['vertices']), len(mesh['indices']) // 3, parent))
+    write(os.path.join(out, name + '.unit'), sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']))))
+    write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid)))
+    report.append('%d meshes, %d vertices, %d triangles' % (
+        len(unit_data['meshes']), sum(len(m['vertices']) for m in unit_data['meshes']),
+        sum(len(m['indices']) // 3 for m in unit_data['meshes'])))
     return report
+
+
+def read_resource_names(root, ext):
+    """{hash: name} of the resources of a kind under a folder."""
+    names = {}
+
+    for folder, _, files in os.walk(root):
+        for f in files:
+            if f.endswith('.' + ext):
+                rel = os.path.relpath(os.path.join(folder, f), root).replace(os.sep, '/')[:-len(ext) - 1]
+                names[name_hash(rel)] = rel
+
+    return names
 
 
 def main():
@@ -359,9 +483,12 @@ def main():
     parser.add_argument('mod_dir', help='the mod\'s folder')
     parser.add_argument('folder', help='the resource folder to write to, in the mod\'s folder')
     parser.add_argument('name', help='the name to give the unit')
+    parser.add_argument('--package', default=INN_PACKAGE, help='the package of Vermintide 1 that has the unit')
+    parser.add_argument('--solid', action='store_true', help='players collide with the unit, as with a wall')
     args = parser.parse_args()
 
-    for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name):
+    for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
+                     args.package, args.solid):
         print(line)
 
 
