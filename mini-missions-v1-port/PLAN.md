@@ -35,10 +35,15 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   262 instead of the remake's 523.899, which makes the fog at the ground about 1.6 times the remake's. The editor shows a
   change to it only after the mod is built.
 - [ ] Check the fog's thickness again in the editor.
-- [ ] Navigation: the user generates the nav mesh, ledges and spawn zones in the editor. Without `world_spawn_zones.lua`
+- [x] Navigation: the nav mesh, ledges and spawn zones, generated in the editor by the user. Without `world_spawn_zones.lua`
   the game stops loading the level with a Lua error ("Cant get .../world_spawn_zones", in `enemy_package_loader.lua`).
-- [ ] Then add `world_nav_tag_volumes`, `world_smartobjects` and `world_spawn_zones` (and `world_patrol_waypoints`, if it
-  is made) to the package's `lua`, as the Red Moon Inn's package has them.
+  Raster precision is 0.15: at 0.1 the spawn zones had 67,907 spawn positions, over the 65,536 constants LuaJIT allows
+  in a file, and at 0.15 they have 10,177 (Vermintide 1's had 8,083). Some seedpoints were moved onto the nav mesh, and
+  some beams widened, so that rats have nav on them.
+- [x] `world_nav_tag_volumes`, `world_smartobjects` and `world_spawn_zones` are in the package's `lua`, as the Red Moon
+  Inn's package has them.
+- [ ] The nav mesh still reaches past the play area to the south and south-east (backdrop houses, quays), where Vermintide
+  1's didn't.
 - [ ] What Vermintide 2 doesn't have:
   - [x] the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: ported by `port_unit.py` as
     `levels/mini-missions-v1-port/well_watch/units/well`, its two meshes on their nodes, 7 of its 9 materials Vermintide 2's,

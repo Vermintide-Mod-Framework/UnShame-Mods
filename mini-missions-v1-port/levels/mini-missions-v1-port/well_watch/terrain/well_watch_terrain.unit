@@ -1,3 +1,4 @@
+
 materials = {
 	default = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_mat"
 }
@@ -6,7 +7,7 @@ terrains = {
 		base_material = "default"
 		height = [
 			0
-			200.0030517578125
+			200.003051757813
 		]
 		layers = [
 			{
@@ -24,8 +25,8 @@ terrains = {
 		]
 		node = "rp"
 		size = [
-			75.59055118110236
-			75.59055118110236
+			75.5905511811024
+			75.5905511811024
 		]
 		surface_properties = {
 			surface_material = {
