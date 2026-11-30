@@ -12,6 +12,16 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
 - [x] Its environment, `environment/courtyard_02`, converted to `levels/mini-missions-v1-port/well_watch/environment/well_watch`,
   with Vermintide 1's light probes and sky. The sky is decoded from RGBM to 16 bit floats.
 - [ ] Check the level in the editor: reload it, look at the sky and the light, and save it.
+- [ ] The terrain, which is missing: Vermintide 1's ground is a terrain unit (`2a8e5fd329b60bd9`, at -8.00 0.75 -11.00).
+  It holds a 129 by 129 PhysX heightfield, its collision, and its material (`0f4cbeead525b553`) blends 13 textures, such
+  as `generic_ground_cobblestone_01`, `forest_ground_path_01` and stone detail, with a shader Vermintide 2 doesn't have.
+  Vermintide 2's terrain units (such as `levels/honduras_dlcs/dwarf_fest/level/dwarf_fest_terrain`) are a `terrains` block
+  with a raw 16 bit heightmap, a raw material blend map and a terrain material, and a `height_field` actor.
+- [ ] The light: the sky is pitch black in the editor. The sky texture is right (grey clouds and the moon, decoded from
+  RGBM), but the default setting's sky tint (0.03) and intensity (1.4) make it about 0.007, and its sun is about 90 times
+  dimmer than the keep's: Well Watch is lit as at night, with the exposure 0.5 the inn's conversion also keeps. To check
+  against how Vermintide 1 shows it. Vermintide 2's `skydome` and `skydome_hdr` materials are the same HDR shader, so the
+  sky stays decoded.
 - [ ] Navigation: generate the nav mesh in the editor.
 - [ ] What Vermintide 2 doesn't have:
   - the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: port it with `port_unit.py`
