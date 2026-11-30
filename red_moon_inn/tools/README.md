@@ -33,6 +33,13 @@ ambient light, are taken from Vermintide 1's bundle into `levels/red_moon_inn/en
 
     python convert_environment.py "<Vermintide 1>" "<Modding Tools Content>/content" "<Vermintide 2 SDK>" vt1_strings.txt ../levels/red_moon_inn/environment/red_moon_inn.shading_environment ../environment_missing.txt
 
+Other levels of Vermintide 1 are converted with the package that has them, and their environment the same way; the inn's
+own stand-ins and fixes are only used for the inn. Vermintide 1's sky texture is decoded to 16 bit floats for Vermintide 2's
+sky. For example, Well Watch:
+
+    python convert_environment.py ... <mod>/levels/<mod>/well_watch/environment/well_watch.shading_environment <report> --mod-dir <mod> --package resource_packages/levels/courtyard_level --vt1-environment environment/courtyard_02 --texture-folder levels/<mod>/well_watch/environment/textures
+    python convert_level.py ... <mod>/levels/<mod>/well_watch/world.level <report> --package resource_packages/levels/courtyard_level --vt1-level levels/courtyard_level/world --level-resource levels/<mod>/well_watch/world --shading-environment levels/<mod>/well_watch/environment/well_watch
+
 A unit of the inn that Vermintide 2 doesn't have can be ported from Vermintide 1's bundle with `port_unit.py`, by the hash of
 its name. It writes the unit's source files to a folder of the mod: its mesh, material and textures. Add the unit to
 `SUBSTITUTES` in `convert_level.py` so that converting the level again places it:

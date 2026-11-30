@@ -63,6 +63,35 @@ PROBE_TEXTURE = '''common = {
 }
 '''
 
+# Vermintide 1's sky texture is RGBM, 8 bits a channel, as its probes are. Vermintide 2's sky shader reads its texture as
+# colour, so the sky is decoded to 16 bit floats, with Vermintide 2's rgbm_decode (common.shader_source): (6 * rgb * a)^2.
+# Its settings are those of Vermintide 2's skies (environment/textures/skydome_military), in that format.
+SKYDOME_MAP = 'skydome_map'
+SKY_TEXTURE = PROBE_TEXTURE.replace('cubemap_probes', 'skydome_hdr').replace('"box"', '"kaiser"').replace(
+    'A8R8G8B8', 'R16G16B16A16F').replace('srgb = true', 'srgb = false')
+DDS_FLOAT16 = 10
+
+
+def decode_sky(dds):
+    """A DDS of R16G16B16A16 floats from Vermintide 1's sky: a DDS of 8 bit BGRA, RGBM, one mip."""
+    height, width = struct.unpack_from('<II', dds, 12)
+    pixels = dds[128:128 + width * height * 4]
+    out = bytearray(width * height * 8)
+    pack = struct.Struct('<4e').pack_into
+
+    for k in range(width * height):
+        b, g, r, a = pixels[4 * k:4 * k + 4]
+        m = 6 * a / (255 * 255)
+        pack(out, 8 * k, (r * m) ** 2, (g * m) ** 2, (b * m) ** 2, 1)
+
+    header = bytearray(148)
+    struct.pack_into('<4s7I', header, 0, b'DDS ', 124, 0x1007, height, width, width * 8, 0, 1)
+    struct.pack_into('<2I4s', header, 76, 32, 4, b'DX10')
+    struct.pack_into('<I', header, 108, 0x1000)
+    struct.pack_into('<5I', header, 128, DDS_FLOAT16, 3, 0, 1, 0)
+    return bytes(header) + bytes(out)
+
+
 # Settings Vermintide 2's game looks for that Vermintide 1's inn doesn't have, and the inn's setting that is copied for them.
 # An end zone blends the level's environment to waystone_environment_01 when it opens.
 ADDED_SETTINGS = {'waystone_environment_01': 'default'}
@@ -148,16 +177,19 @@ class Environment:
             self.settings.append((name, values, weights))
 
 
-def convert(vt1_dir, content_dir, sdk_dir, strings_path):
-    data, source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(INN_PACKAGE),
-                                               ENVIRONMENT, 'shading_environment')
+def convert(vt1_dir, content_dir, sdk_dir, strings_path, package=INN_PACKAGE, environment=ENVIRONMENT,
+            texture_folder=TEXTURE_FOLDER):
+    """The inn's brighter exposure and its look in the Bridge of Shadows are for the inn's package only."""
+    inn = package == INN_PACKAGE
+    data, source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package),
+                                               environment, 'shading_environment')
     env = Environment(data)
     template = sjson.loads(open(os.path.join(sdk_dir, 'sdk', TEMPLATE), encoding='utf8').read())['variables']
     textures, words, strings = read_names(content_dir, sdk_dir, strings_path)
     words.update({name_hash32(n): n for n in template})
 
-    report = ['Red Moon Inn environment: what the conversion left out', '',
-              'From %s, %s in %s.' % (ENVIRONMENT, os.path.basename(source), INN_PACKAGE), '']
+    report = ['%s: what the conversion left out' % environment, '',
+              'From %s, %s in %s.' % (environment, os.path.basename(source), package), '']
     left_out, missing_textures = set(), set()
     ported = {}
     settings = {}
@@ -193,8 +225,8 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
                 h = struct.unpack_from('<Q', raw)[0]
                 value = textures.get(h)
 
-                if value is None and name in PORTED_TEXTURES:
-                    value = '%s/%s_%08x' % (TEXTURE_FOLDER, name, h >> 32)
+                if value is None and (name in PORTED_TEXTURES or name == SKYDOME_MAP):
+                    value = '%s/%s_%08x' % (texture_folder, name, h >> 32)
                     ported[value] = h
                 elif value is None:
                     missing_textures.add((name, strings.get(h, '%016x' % h)))
@@ -207,7 +239,7 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
                 value = [_float(x) for x in struct.unpack('<%df' % (size // 4), raw)]
                 value = value[0] if type_id == 0 else value
 
-            if name == 'exposure':
+            if name == 'exposure' and inn:
                 value = _float(value * EXPOSURE_SCALE)
 
             variables[name] = value
@@ -221,18 +253,19 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
             'variables': variables,
         }
 
-    for added, copied in ADDED_SETTINGS.items():
-        if added not in settings:
-            settings[added] = copy.deepcopy(settings[copied])
-            report.append('Setting %s, which Vermintide 2 looks for, is a copy of %s.' % (added, copied))
+    if inn:
+        for added, copied in ADDED_SETTINGS.items():
+            if added not in settings:
+                settings[added] = copy.deepcopy(settings[copied])
+                report.append('Setting %s, which Vermintide 2 looks for, is a copy of %s.' % (added, copied))
 
-    keep = sjson.loads(open(os.path.join(content_dir, KEEP_ENVIRONMENT), encoding='utf8').read())
-    keep_waystone = keep['settings']['waystone_environment_01']['variables']
+        keep = sjson.loads(open(os.path.join(content_dir, KEEP_ENVIRONMENT), encoding='utf8').read())
+        keep_waystone = keep['settings']['waystone_environment_01']['variables']
 
-    for name in WAYSTONE_EFFECTS:
-        settings['waystone_environment_01']['variables'][name] = keep_waystone[name]
+        for name in WAYSTONE_EFFECTS:
+            settings['waystone_environment_01']['variables'][name] = keep_waystone[name]
 
-    report.append('Setting waystone_environment_01 has the keep\'s look of the Bridge of Shadows: %s.' % ', '.join(WAYSTONE_EFFECTS))
+        report.append('Setting waystone_environment_01 has the keep\'s look of the Bridge of Shadows: %s.' % ', '.join(WAYSTONE_EFFECTS))
 
     for old, new in sorted(RENAMED.items()):
         report.append('%s is %s in Vermintide 2.' % (old, new))
@@ -258,7 +291,7 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
     wanted = {h: resource for resource, h in ported.items()}
     dds = {}
 
-    for path in vt1_bundles.bundle_files(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(INN_PACKAGE)):
+    for path in vt1_bundles.bundle_files(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package)):
         for type_h, name_h, variants in vt1_bundles.resources(path):
             if type_h == name_hash('texture') and name_h in wanted and variants:
                 dds[wanted[name_h]] = variants[0]
@@ -267,7 +300,8 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Converts Vermintide 1\'s inn environment to a Vermintide 2 source environment.')
+    parser = argparse.ArgumentParser(description='Converts an environment of Vermintide 1, the inn\'s by default, to a '
+                                                 'Vermintide 2 source environment.')
     parser.add_argument('vt1_dir')
     parser.add_argument('content_dir')
     parser.add_argument('sdk_dir')
@@ -275,9 +309,13 @@ def main():
     parser.add_argument('environment', help='the .shading_environment to write')
     parser.add_argument('report', help='the report of what was left out, to write')
     parser.add_argument('--mod-dir', default='..', help='the mod\'s folder, where textures taken from Vermintide 1 are written')
+    parser.add_argument('--package', default=INN_PACKAGE, help='the package of Vermintide 1 that has the environment')
+    parser.add_argument('--vt1-environment', default=ENVIRONMENT, help='the environment of the package to convert')
+    parser.add_argument('--texture-folder', default=TEXTURE_FOLDER, help='the resource folder for textures taken from Vermintide 1')
     args = parser.parse_args()
 
-    environment, dds, report = convert(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings)
+    environment, dds, report = convert(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.package,
+                                       args.vt1_environment, args.texture_folder)
     os.makedirs(os.path.dirname(os.path.abspath(args.environment)), exist_ok=True)
 
     with open(args.environment, 'w', encoding='utf8', newline='\n') as f:
@@ -286,12 +324,13 @@ def main():
     for resource, data in dds.items():
         path = os.path.join(args.mod_dir, resource)
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        sky = os.path.basename(resource).startswith(SKYDOME_MAP)
 
         with open(path + '.dds', 'wb') as f:
-            f.write(data)
+            f.write(decode_sky(data) if sky else data)
 
         with open(path + '.texture', 'w', encoding='utf8', newline='\n') as f:
-            f.write(PROBE_TEXTURE % resource)
+            f.write((SKY_TEXTURE if sky else PROBE_TEXTURE) % resource)
 
     with open(args.report, 'w', encoding='utf8', newline='\n') as f:
         f.write(report)

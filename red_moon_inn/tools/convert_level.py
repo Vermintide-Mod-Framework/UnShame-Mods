@@ -79,6 +79,10 @@ SKYDOME = 'units/skydome/skydome_hdr'
 LIGHT_UNIT = 'units/lights/light'
 SUBSTITUTES = {
     'units/skydome/skydome': SKYDOME,
+}
+
+# The inn's own: these and REPLACEMENTS, EFFECT_REPLACEMENTS and STAND_INS are used for the inn's package only
+INN_SUBSTITUTES = {
     # The fur rug by the fireplace, which has no name in either game's strings. The mod has it, made by port_unit.py.
     '33e8fd23dbc55619': 'levels/red_moon_inn/units/bear_rug',
 }
@@ -250,8 +254,18 @@ def numbered_variants(names, exts):
 
 class Converter:
 
-    def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path, vt1_level=INN_LEVEL, level_resource=LEVEL_RESOURCE):
-        """vt1_level is the level of Vermintide 1's inn bundle to convert, level_resource the name of the converted level."""
+    def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path, vt1_level=INN_LEVEL, level_resource=LEVEL_RESOURCE,
+                 package=INN_PACKAGE, shading_environment=None):
+        """vt1_level is the level of Vermintide 1's package to convert, level_resource the name of the converted level.
+        shading_environment is the level's environment converted by convert_environment.py, used when Vermintide 2 doesn't
+        have the level's own."""
+        self.package = package
+        self.shading_environment = shading_environment
+        inn = package == INN_PACKAGE
+        self.substitutes = dict(SUBSTITUTES, **INN_SUBSTITUTES) if inn else SUBSTITUTES
+        self.replacements = REPLACEMENTS if inn else {}
+        self.effect_replacements = EFFECT_REPLACEMENTS if inn else {}
+        self.stand_ins = STAND_INS if inn else {}
         self.content_dir = content_dir
         self.vt1_level = vt1_level
         self.level_resource = level_resource
@@ -273,7 +287,7 @@ class Converter:
 
         self.unit_files = {}
 
-        data, self.source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(INN_PACKAGE),
+        data, self.source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package),
                                                         vt1_level, 'level')
         self.level = compiled_level.Level(data)
 
@@ -382,13 +396,13 @@ class Converter:
         set_names = {name_hash32(n): n for n in set_names}
 
         for k, u in enumerate(units):
-            substitute = SUBSTITUTES.get(self.vt1_name(u['type']))
+            substitute = self.substitutes.get(self.vt1_name(u['type']))
 
             if types[k] is None and substitute:
                 types[k] = substitute
                 self.substituted[(self.vt1_name(u['type']), substitute)] += 1
 
-            stand_ins = STAND_INS.get(self.vt1_name(u['type']))
+            stand_ins = self.stand_ins.get(self.vt1_name(u['type']))
 
             if any((self.vt1_name(u['type']), set_names[s]) in NO_STAND_IN for s in unit_sets[k]):
                 stand_ins = None
@@ -509,7 +523,7 @@ class Converter:
         for unit_index, lights in lights_of.items():
             unit = units[index[unit_index]]
             # The lights of the unit the level ends up with: a unit of REPLACEMENTS is given its replacement afterwards
-            final_type = REPLACEMENTS.get(unit['type'], (unit['type'],))[0]
+            final_type = self.replacements.get(unit['type'], (unit['type'],))[0]
             defaults = self.unit_file(final_type).get('lights', {})
             names = {name_hash32(n): n for n in defaults}
             given, left = {}, []
@@ -604,7 +618,7 @@ class Converter:
 
             index[k] = len(out)
             out.append({
-                'effect': EFFECT_REPLACEMENTS.get(effect, effect),
+                'effect': self.effect_replacements.get(effect, effect),
                 'id': str(uuid.uuid5(ID_NAMESPACE, 'particle %d' % k)),
                 'pos': p['pos'],
                 'rot': p['rot'],
@@ -669,6 +683,10 @@ class Converter:
             elif key == 'shading_environment':
                 if self.resource(name_hash(value), 'shading_environment'):
                     settings[key] = value
+                elif self.shading_environment:
+                    self.notes.append('The shading environment %s is not in Vermintide 2: its conversion, %s, is used.' % (
+                        value, self.shading_environment))
+                    settings[key] = self.shading_environment
                 else:
                     self.missing['shading environment'][value] += 1
                     self.notes.append('The shading environment %s is not in Vermintide 2: %s is used.' % (value, SHADING_ENVIRONMENT))
@@ -701,10 +719,10 @@ class Converter:
         }
         level['editor_metadata'] = editor_metadata(level, self.level_resource)
 
-        for old, (new, _) in sorted(REPLACEMENTS.items()):
+        for old, (new, _) in sorted(self.replacements.items()):
             self.notes.append('%s is replaced with %s, which is closer to the inn\'s (REPLACEMENTS in convert_level.py).' % (old, new))
 
-        replace_units(level)
+        replace_units(level, self.replacements)
         self.notes.append('Units keep their own materials: the material Vermintide 1 gives %d units is one of their own, '
                           'or the one of their Vermintide 1 version.' % sum(1 for u in self.level.units() if u['material']))
 
@@ -718,7 +736,7 @@ class Converter:
 
     def report(self, level):
         lines = ['%s: what the conversion left out' % self.level_resource, '',
-                 'From %s, %s in %s.' % (self.vt1_level, os.path.basename(self.source), INN_PACKAGE),
+                 'From %s, %s in %s.' % (self.vt1_level, os.path.basename(self.source), self.package),
                  'Kept: %d of %d units, %d of %d particle effects, %d volumes, %d object sets.' % (
                      len(level['units']), self.level.head[compiled_level.HEADER_UNITS],
                      len(level['particle_effects']), self.level.head[compiled_level.HEADER_PARTICLES],
@@ -762,17 +780,17 @@ class Converter:
         return '\n'.join(lines) + '\n'
 
 
-def replace_units(level):
-    """Gives the units of REPLACEMENTS their replacement, in what the game reads and in what the editor reads, and gives
-    replacements that are in the level already the materials REPLACEMENTS gives them. Returns how many units were changed."""
-    slots_of = {new: slots for new, slots in REPLACEMENTS.values()}
+def replace_units(level, replacements=REPLACEMENTS):
+    """Gives the units of replacements their replacement, in what the game reads and in what the editor reads, and gives
+    replacements that are in the level already the materials replacements gives them. Returns how many units were changed."""
+    slots_of = {new: slots for new, slots in replacements.values()}
     changed = 0
 
     for u in level['units']:
         before = (u['type'], u['materials'])
 
-        if u['type'] in REPLACEMENTS:
-            u['type'] = REPLACEMENTS[u['type']][0]
+        if u['type'] in replacements:
+            u['type'] = replacements[u['type']][0]
 
         if u['type'] in slots_of:
             u['materials'] = dict(slots_of[u['type']])
@@ -781,8 +799,8 @@ def replace_units(level):
             changed += 1
 
     for u in level['editor_metadata']['Units']:
-        if u['Type'] in REPLACEMENTS:
-            u['Type'] = REPLACEMENTS[u['Type']][0]
+        if u['Type'] in replacements:
+            u['Type'] = replacements[u['Type']][0]
             u['Path'] = u['Type']
 
         if u['Type'] in slots_of:
@@ -968,18 +986,22 @@ def matrix_pose(m):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Converts Vermintide 1\'s Red Moon Inn to a Vermintide 2 source level.')
+    parser = argparse.ArgumentParser(description='Converts a level of Vermintide 1, the Red Moon Inn by default, to a '
+                                                 'Vermintide 2 source level.')
     parser.add_argument('vt1_dir', help='Vermintide 1\'s folder (the one with the bundle folder)')
     parser.add_argument('content_dir', help='the Modding Tools Content\'s content folder')
     parser.add_argument('sdk_dir', help='the Vermintide 2 SDK\'s folder')
     parser.add_argument('strings', help='the strings of Vermintide 1\'s bundles, made by vt1_strings.py')
     parser.add_argument('level', help='the world.level to write')
     parser.add_argument('report', help='the report of what was left out, to write')
-    parser.add_argument('--vt1-level', default=INN_LEVEL, help='the level of Vermintide 1\'s inn bundle to convert')
+    parser.add_argument('--package', default=INN_PACKAGE, help='the package of Vermintide 1 that has the level')
+    parser.add_argument('--vt1-level', default=INN_LEVEL, help='the level of the package to convert')
     parser.add_argument('--level-resource', default=LEVEL_RESOURCE, help='the name of the converted level')
+    parser.add_argument('--shading-environment', help='the level\'s environment converted by convert_environment.py')
     args = parser.parse_args()
 
-    converter = Converter(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.vt1_level, args.level_resource)
+    converter = Converter(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.vt1_level, args.level_resource,
+                          args.package, args.shading_environment)
     level = converter.convert()
 
     with open(args.level, 'w', encoding='utf8', newline='\n') as f:
