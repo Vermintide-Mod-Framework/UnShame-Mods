@@ -205,17 +205,12 @@ def apply_remake(settings, content_dir, remake, report):
             continue
 
         variables = setting['variables']
-        thickness = variables.get('volumetric_extinction', 0)
 
+        # The remake's fog replaces Vermintide 1's. Its height fogs end above the buildings, so the sky shows through.
+        # Uniform fog (volumetric_extinction) would also cover the sky, so Vermintide 1's is not kept.
         for k in REMAKE_VARIABLES:
             if k in source:
                 variables[k] = copy.deepcopy(source[k])
-
-        # The fog is made as thick at the ground as Vermintide 1's: Vermintide 2's extinction at a height z is the global
-        # extinction, and density * max((offset - z) / falloff, 0) for each height fog (volumetric_lighting_common.shader_source).
-        # What the remake's height fogs lack at z 0 is the global extinction, as their densities are at most 1.
-        ground = sum(f[0] * max(f[1] / f[2], 0) for f in (variables['fog0_settings'], variables['fog1_settings']))
-        variables['volumetric_extinction'] = _float(max(thickness - ground, 0))
 
         fog = variables.get('fog_color')
 
@@ -224,7 +219,7 @@ def apply_remake(settings, content_dir, remake, report):
             variables['fog_color'] = [_float(c * scale) for c in fog]
 
     report.append('The settings but %s have the camera, fog and ambient light of %s\'s default setting, with their own fog '
-                  'colour made as bright as its, and as thick at z 0 as their own fog: %s.' % (
+                  'colour made as bright as its: %s.' % (
                       ', '.join(sorted(NOT_REMADE)), remake, ', '.join(REMAKE_VARIABLES)))
 
 
