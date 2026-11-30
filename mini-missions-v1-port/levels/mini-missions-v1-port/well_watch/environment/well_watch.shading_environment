@@ -289,7 +289,7 @@ settings = {
 			fog0_settings = [
 				0.219
 				44.444
-				380
+				262
 			]
 			fog1_settings = [
 				0.9175
@@ -529,7 +529,7 @@ settings = {
 			fog0_settings = [
 				0.219
 				44.444
-				380
+				262
 			]
 			fog1_settings = [
 				0.9175
