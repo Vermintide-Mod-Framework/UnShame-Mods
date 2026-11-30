@@ -2531,7 +2531,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_ambience_courtyard_ally_enemies_awaken_03"
+							Value = "Play_ambience_magnus_random_distant_invasion_part_1"
 						}
 					}
 					{
@@ -3397,7 +3397,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_ambience_courtyard_ally_enemies_awaken_01"
+							Value = "Play_ambience_magnus_random_distant_invasion_part_1"
 						}
 					}
 					{
@@ -3507,7 +3507,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_ambience_courtyard_ally_enemies_awaken_02"
+							Value = "Play_ambience_magnus_random_distant_invasion_part_1"
 						}
 					}
 					{
@@ -3956,7 +3956,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_courtyard_outside_after_rain"
+							Value = "ambience_night_city"
 						}
 					}
 					{
@@ -4547,7 +4547,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_courtyard"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -4985,7 +4985,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_ambience_courtyard_poision_well"
+							Value = "Play_emitter_cemetary_poison"
 						}
 					}
 					{
@@ -5092,7 +5092,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_courtyard"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -5778,7 +5778,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_ambience_courtyard_poision_well"
+							Value = "Play_emitter_cemetary_poison"
 						}
 					}
 					{
@@ -6191,7 +6191,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_courtyard"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -6431,7 +6431,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_courtyard_gate_explosion"
+							Value = "Play_bell_pvp_gate_explosion"
 						}
 					}
 					{
@@ -6773,7 +6773,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_courtyard"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -7950,7 +7950,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_courtyard"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -8132,7 +8132,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "Play_ambience_courtyard_ally_enemies_awaken_04"
+							Value = "Play_ambience_magnus_random_distant_invasion_part_1"
 						}
 					}
 					{
@@ -124629,7 +124629,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 1
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -124675,7 +124675,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 2
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -124721,7 +124721,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 1.5
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -124767,7 +124767,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 30
 				"Wwise.box_extents[1]" = 80
 				"Wwise.box_extents[2]" = 5
-				"Wwise.event_name" = "Play_ambience_courtyard_atmosphere"
+				"Wwise.event_name" = "Play_ambience_magnus_exterior_blend"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -124951,7 +124951,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 2.5
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -124997,7 +124997,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 1
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -125043,7 +125043,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 1
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -125089,7 +125089,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 1
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -125135,7 +125135,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 1
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 1.5
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -125181,7 +125181,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 2.5
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -125227,7 +125227,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 2
 				"Wwise.box_extents[1]" = 0.5
 				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+				"Wwise.event_name" = ""
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -161908,7 +161908,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 100
 				"Wwise.box_extents[1]" = 100
 				"Wwise.box_extents[2]" = 50
-				"Wwise.event_name" = "Play_ambience_courtyard_chaos_exterior"
+				"Wwise.event_name" = "Play_ambience_magnus_distant_explosions"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -176508,7 +176508,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_03"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177280,7 +177280,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_01"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177372,7 +177372,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_02"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177772,7 +177772,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_courtyard_outside_after_rain"
+				ambient_sound_event = "ambience_night_city"
 				aux_bus_name = "environment_reverb_outside_city"
 				environment_state = "exterior"
 				fade_time = 1
@@ -178298,7 +178298,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -178764,7 +178764,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_poision_well"
+				name = "Play_emitter_cemetary_poison"
 				playing_id = null
 				position = null
 				source_id = null
@@ -178848,7 +178848,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -179509,7 +179509,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_poision_well"
+				name = "Play_emitter_cemetary_poison"
 				playing_id = null
 				position = null
 				source_id = null
@@ -179822,7 +179822,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -180010,7 +180010,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_courtyard_gate_explosion"
+				name = "Play_bell_pvp_gate_explosion"
 				playing_id = null
 				position = null
 				source_id = null
@@ -180282,7 +180282,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181282,7 +181282,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181454,7 +181454,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_04"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -281917,7 +281917,7 @@ units = [
 			"Wwise.box_extents[0]" = 1
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "115dc234-ec49-570b-ac9e-fe42f5242bec"
@@ -281953,7 +281953,7 @@ units = [
 			"Wwise.box_extents[0]" = 2
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "0e65791d-edd7-5636-b4ff-214450851e6c"
@@ -281989,7 +281989,7 @@ units = [
 			"Wwise.box_extents[0]" = 1.5
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "9a9a5b17-4ab1-58e5-9f26-65799dc3e8f0"
@@ -282025,7 +282025,7 @@ units = [
 			"Wwise.box_extents[0]" = 30
 			"Wwise.box_extents[1]" = 80
 			"Wwise.box_extents[2]" = 5
-			"Wwise.event_name" = "Play_ambience_courtyard_atmosphere"
+			"Wwise.event_name" = "Play_ambience_magnus_exterior_blend"
 			"Wwise.shape" = "box"
 		}
 		id = "bfe43a7f-7643-5308-8e2e-47f42066653b"
@@ -282169,7 +282169,7 @@ units = [
 			"Wwise.box_extents[0]" = 2.5
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "87c3baee-7a37-51c3-9d08-1bfc93eb1ba6"
@@ -282205,7 +282205,7 @@ units = [
 			"Wwise.box_extents[0]" = 1
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "5bfcb771-ea0b-513f-bde5-a6145d556eb4"
@@ -282241,7 +282241,7 @@ units = [
 			"Wwise.box_extents[0]" = 1
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "b395b764-1b57-54c7-882b-8c6508225381"
@@ -282277,7 +282277,7 @@ units = [
 			"Wwise.box_extents[0]" = 1
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "13acef76-85ac-5577-8cba-5dac59251fd4"
@@ -282313,7 +282313,7 @@ units = [
 			"Wwise.box_extents[0]" = 1
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 1.5
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "e559d72a-387a-5d00-a8b4-85220109d812"
@@ -282349,7 +282349,7 @@ units = [
 			"Wwise.box_extents[0]" = 2.5
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "21d95fd1-fbeb-5182-b831-e5c053be7eeb"
@@ -282385,7 +282385,7 @@ units = [
 			"Wwise.box_extents[0]" = 2
 			"Wwise.box_extents[1]" = 0.5
 			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_crossfade_ambience_courtyard_exterior_and_interior"
+			"Wwise.event_name" = ""
 			"Wwise.shape" = "box"
 		}
 		id = "298d5e9f-1df8-53a8-8805-46c318d00dcc"
@@ -310004,7 +310004,7 @@ units = [
 			"Wwise.box_extents[0]" = 100
 			"Wwise.box_extents[1]" = 100
 			"Wwise.box_extents[2]" = 50
-			"Wwise.event_name" = "Play_ambience_courtyard_chaos_exterior"
+			"Wwise.event_name" = "Play_ambience_magnus_distant_explosions"
 			"Wwise.shape" = "box"
 		}
 		id = "f97d80cc-c3c8-5cfe-8d9a-24a9ea7e446a"

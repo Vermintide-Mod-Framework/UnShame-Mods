@@ -19,3 +19,17 @@ lua = [
 level = [
 	"levels/mini-missions-v1-port/well_watch/world"
 ]
+
+wwise_dep = [
+	"wwise/battle_music"
+	"wwise/birds"
+	"wwise/dogs"
+	"wwise/insects"
+	"wwise/level_cemetary"
+	"wwise/level_dlc_reikwald_river"
+	"wwise/level_magnus_tower"
+	"wwise/level_shared_pvp"
+	"wwise/level_sound_share"
+	"wwise/props_torches"
+	"wwise/props_trees"
+]

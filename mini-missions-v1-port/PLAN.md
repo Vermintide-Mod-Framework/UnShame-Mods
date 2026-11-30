@@ -116,7 +116,23 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     that can't be right (a coop spawn point).
   - [x] The flow graph laid out to be read: a row for each event that starts something, in a group titled after it.
   - [ ] Check the flyover in a test run.
-  - [ ] The flow's sounds and dialogue are Vermintide 1's, which Vermintide 2 doesn't have: they play nothing.
+  - [x] The sounds (the user chose Vermintide 2's over rebuilding Vermintide 1's banks, which Vermintide 2's Wwise can't
+    load). Vermintide 2's Wwise metadata still lists Vermintide 1's Well Watch bank (`level_well_watch_v1`), but neither
+    the Content nor the game's bundles have it. Replaced in the level's emitters and flow:
+    - the outdoor sound environment (`ambience_courtyard_outside_after_rain`): `ambience_night_city` (`level_sound_share`)
+    - the houses' (`ambience_interior_courtyard`): `ambience_riekland_river_house` (`level_dlc_reikwald_river`)
+    - the atmosphere emitter: `Play_ambience_magnus_exterior_blend`, the distant battle emitter:
+      `Play_ambience_magnus_distant_explosions`, the allies and enemies awakening:
+      `Play_ambience_magnus_random_distant_invasion_part_1` (the Horn of Magnus remake's, `level_magnus_tower`)
+    - the poisoned wells: `Play_emitter_cemetary_poison` (`level_cemetary`), the gate's explosion:
+      `Play_bell_pvp_gate_explosion` (`level_shared_pvp`)
+    - the 10 interior and exterior crossfade emitters: cleared, as they only blend Vermintide 1's two ambiences
+    The banks, with the shared ones the level's other sounds are in (trees, insects, torches, birds, dogs, music), are the
+    `wwise_dep` of the mod's package, and of the Content's `resource_packages/levels/mini-missions-v1-port/well_watch.package`
+    for test runs. Left as they are: `courtyard_time_running_out_while_getting_ready_for_skaven_attack` (in
+    `level_merchant_v1`, which Vermintide 2 doesn't ship either) and the Wwise state group `level_mix_courtyard`, which
+    Vermintide 2 doesn't have.
+  - [ ] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have: they play nothing.
 - [ ] To decide: how the mission is started and listed in the game.
 
 ## Status
