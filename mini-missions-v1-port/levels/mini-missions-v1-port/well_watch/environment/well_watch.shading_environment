@@ -243,17 +243,22 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1
-				1
-				1
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
 			]
 			ao_enabled = 1
 			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 9
+			bloom_lens_dirt_amount = 5
 			bloom_threshold_offset_falloff = [
-				2.317
-				2
+				0.6
+				1.32
 				1
 			]
 			bloom_tint = [
@@ -270,19 +275,31 @@ settings = {
 			dof_focal_region = 24.39
 			dof_focal_region_end = 475.61
 			dof_focal_region_start = 0.01
-			emissive_particle_intensity = 1
-			exposure = 0.5
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
-				5
-				0.01
-				30
+				2
+				0.0025
+				0.003
 			]
-			eye_intensity = 1
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
 			fog_color = [
-				0.001477737
-				0.002854707
-				0.002838525
+				0.1270305
+				0.2453988
+				0.2440077
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini-missions-v1-port/well_watch/environment/textures/global_diffuse_map_50b6aa6e"
@@ -355,8 +372,8 @@ settings = {
 				0.312
 			]
 			skydome_fog_height_falloff = [
-				0.298
-				-4.15
+				0.178
+				-3.56
 			]
 			skydome_intensity = 1.407332
 			skydome_map = "levels/mini-missions-v1-port/well_watch/environment/textures/skydome_map_3493e283"
@@ -429,7 +446,12 @@ settings = {
 				5
 				0.25
 			]
-			volumetric_extinction = 0.075
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
 			wind_amount = [
 				0
 				0
@@ -461,17 +483,22 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1
-				1
-				1
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
 			]
 			ao_enabled = 1
 			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 9
+			bloom_lens_dirt_amount = 5
 			bloom_threshold_offset_falloff = [
-				2.317
-				2
+				0.6
+				1.32
 				1
 			]
 			bloom_tint = [
@@ -488,19 +515,31 @@ settings = {
 			dof_focal_region = 24.39
 			dof_focal_region_end = 475.61
 			dof_focal_region_start = 0.01
-			emissive_particle_intensity = 1
-			exposure = 0.5
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
-				5
-				0.01
-				30
+				2
+				0.0025
+				0.003
 			]
-			eye_intensity = 1
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
 			fog_color = [
-				0.001477737
-				0.002514492
-				0.002854707
+				0.1330422
+				0.2263824
+				0.2570123
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini-missions-v1-port/well_watch/environment/textures/global_diffuse_map_50b6aa6e"
@@ -573,8 +612,8 @@ settings = {
 				0.02
 			]
 			skydome_fog_height_falloff = [
-				0.273
-				-4.15
+				0.178
+				-3.56
 			]
 			skydome_intensity = 0.4932161
 			skydome_map = "levels/mini-missions-v1-port/well_watch/environment/textures/skydome_map_3493e283"
@@ -647,7 +686,12 @@ settings = {
 				5
 				0.25
 			]
-			volumetric_extinction = 0.075
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
 			wind_amount = [
 				0
 				0
