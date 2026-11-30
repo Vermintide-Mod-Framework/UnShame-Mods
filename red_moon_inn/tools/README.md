@@ -66,10 +66,12 @@ their flow events and inputs, and what each node connects to:
 
     python compiled_flow.py "<Vermintide 1>" "<Modding Tools Content>/content" vt1_strings.txt <package> <level>
 
-`port_flow.py` writes it into a converted level as the editor's flow graph, with the level's triggers. The editor keeps the
-graph in the level's editor metadata and writes the flow the game runs from it, so the level has to be saved in the editor
-afterwards. Script nodes become Vermintide 2's nodes with the same function, and what Vermintide 2 doesn't have is left out and
-listed. It only writes into a level that has no flow graph yet:
+`port_flow.py` writes it into a converted level as the editor's flow graph, with the level's triggers and the stories the
+flow plays. The editor keeps the graph in the level's editor metadata and writes the flow the game runs from it, so the level
+has to be saved in the editor afterwards. Script nodes become Vermintide 2's nodes with the same function, and what Vermintide
+2 doesn't have is left out and listed. The graph is laid out in a row for each event that starts something, in a group titled
+after it. Each part is only written into a level that doesn't have it yet; `--layout-only` lays out the graph a level already
+has, and changes nothing else:
 
     python port_flow.py "<Vermintide 1>" "<Modding Tools Content>/content" "<Vermintide 2 SDK>" vt1_strings.txt <package> <level> <world.level> --level-resource levels/<mod>/<name>/world
 

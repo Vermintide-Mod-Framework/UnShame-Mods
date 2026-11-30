@@ -497,6 +497,99 @@ class FlowPort:
 
         return out
 
+    def stories(self):
+        """The level's stories that the flow plays, as the level's stories and the editor's, and the others' names.
+
+        Found by compiling a level with stories of known keys with the Vermintide 2 SDK, which lays them out as
+        Vermintide 1 does but for a longer story header. The section is the number of stories and each one's name (32
+        bit hash) and place, from after that table. A story is a header (6 numbers in Vermintide 1: a 4, the number of
+        curves, the number of units, where a list after the keys is, the start and the end) and its curves, then their
+        keys. A curve is 11 numbers (the second its level unit, the fourth what it animates: position x, y, z, scale x,
+        y, z, rotation x, y, z) and 6 (2, the number of keys, its kind: 3 for cubic, how it behaves before and after its
+        keys: 0 for constant, and where its keys start, in floats). A key is its time, value and two tangents; a
+        stepped key's first tangent is the largest float."""
+        played = {self.flow.words(k)[2] for k, (start, _) in enumerate(self.flow.nodes) if self.flow._u32(start) == STORY}
+        base = self.vt1.head[compiled_level.HEADER_STORIES]
+        data = self.vt1.data
+        count = struct.unpack_from('<I', data, base)[0]
+        first = base + 4 + 8 * count
+        sources, editors = [], []
+
+        for n in range(count):
+            name_h, offset = struct.unpack_from('<II', data, base + 4 + 8 * n)
+            name = self.names.get(name_h, 'story_vt1_%d' % n)
+
+            if n not in played:
+                self.report.append('Story %d (%s): the flow doesn\'t play it. Left out.' % (n, name))
+                continue
+
+            start = first + offset
+            _, curve_count, _, _, story_start, story_end = struct.unpack_from('<4I2f', data, start)
+            pos, curves = start + 24, []
+
+            for _ in range(curve_count):
+                about = struct.unpack_from('<11I', data, pos)
+                _, key_count, kind, left, right, key_at = struct.unpack_from('<6I', data, pos + 44)
+                curves.append((about[1], about[3], key_count, kind, left, right, key_at))
+                pos += 68
+
+            keys_at = pos
+            story_id = str(uuid.uuid5(ID_NAMESPACE, 'story %s %d' % (self.level_resource, n)))
+            source = {'animations': [], 'curves': [], 'end': round(story_end, 6), 'events': [], 'id': story_id,
+                      'name': name, 'start': round(story_start, 6), 'unit_ids': []}
+            editor = {'Curves': [], 'End': source['end'], 'Id': story_id, 'Keys': [], 'Name': name,
+                      'OnionSkinning': {'Color': {'A': 25, 'B': 255, 'G': 255, 'R': 0}, 'Enabled': False, 'SkinStep': 4,
+                                        'SkinsAfter': 10, 'SkinsBefore': 10},
+                      'Start': source['start'],
+                      'StorySettings': {'CameraPreviewTrack': '00000000-0000-0000-0000-000000000000', 'LoopMode': 'None'},
+                      'Tracks': []}
+            tracks = {}
+
+            for c, (unit_index, channel, key_count, kind, left, right, key_at) in enumerate(curves):
+                unit = self.level_unit(unit_index)
+
+                if unit is None or kind != 3 or left or right or channel > 8:
+                    self.report.append('Story %d (%s), curve %d: not converted (unit %d, channel %d, kind %d, %d, %d).' % (
+                        n, name, c, unit_index, channel, kind, left, right))
+                    continue
+
+                parameter = ('position', 'scale', 'rotation')[channel // 3]
+                component = 'xyz'[channel % 3]
+
+                if unit['id'] not in tracks:
+                    tracks[unit['id']] = str(uuid.uuid5(ID_NAMESPACE, 'track %s %d %s' % (self.level_resource, n, unit['id'])))
+                    source['unit_ids'].append({'unit_id': unit['id']})
+                    editor['Tracks'].append({'Id': tracks[unit['id']], 'Name': unit['name'],
+                                             'Unit': {'Id': unit['id'], 'Index': 0}})
+
+                curve_id = str(uuid.uuid5(ID_NAMESPACE, 'curve %s %d %d' % (self.level_resource, n, c)))
+                times, values, steps = [], [], []
+
+                for k in range(key_count):
+                    time, value, tangent_in, tangent_out = struct.unpack_from('<4f', data, keys_at + 4 * key_at + 16 * k)
+                    step = tangent_in > 3e38
+                    tangent_in = 0 if step else tangent_in
+                    times.append(round(time, 6))
+                    values += [round(value, 6), round(tangent_in, 6), round(tangent_out, 6)]
+                    steps.append(step)
+                    editor['Keys'].append({'AnimationId': '', 'BlendSet': '', 'CurveId': curve_id, 'Duration': 0,
+                                           'Id': str(uuid.uuid5(ID_NAMESPACE, 'key %s %d %d %d' % (self.level_resource, n, c, k))),
+                                           'KeyType': 'Spline', 'Step': step, 'Time': round(time, 6),
+                                           'Value0': round(value, 6), 'Value1': round(tangent_in, 6),
+                                           'Value2': round(tangent_out, 6), 'Value3': 0})
+
+                source['curves'].append({'component': component, 'curve_type': 'cubic', 'left_behavior': 'constant',
+                                         'node': '', 'parameter': parameter, 'right_behavior': 'constant', 'step': steps,
+                                         'times': times, 'type': 'unit_node', 'unit_id': unit['id'], 'values': values})
+                editor['Curves'].append({'Component': component, 'Id': curve_id, 'LeftBehavior': 'Constant', 'Node': '',
+                                         'Parameter': parameter, 'RightBehavior': 'Constant', 'TrackId': tracks[unit['id']],
+                                         'Type': 'UnitNodeCurveModel'})
+
+            sources.append(source)
+            editors.append(editor)
+
+        return sources, editors
+
     def connect_events(self):
         for k, (names, lists) in self.out_events.items():
             for n, targets in enumerate(lists):
@@ -525,35 +618,6 @@ class FlowPort:
                         'ToNode': self.ids[to_k],
                     })
 
-    def lay_out(self):
-        """Places the nodes in columns by how many connections they are from the first nodes."""
-        targets = defaultdict(set)
-
-        for c in self.connections:
-            targets[c['FromNode']].add(c['ToNode'])
-
-        has_source = {c['ToNode'] for c in self.connections}
-        depth = {}
-        queue = [i for i in self.nodes_by_id if i not in has_source]
-
-        for i in queue:
-            depth[i] = 0
-
-        while queue:
-            i = queue.pop(0)
-
-            for t in sorted(targets[i]):
-                if t not in depth and depth[i] < 40:
-                    depth[t] = depth[i] + 1
-                    queue.append(t)
-
-        rows = defaultdict(int)
-
-        for i, node in self.nodes_by_id.items():
-            column = depth.get(i, 0)
-            node['NodeLocation'] = {'X': column * COLUMN, 'Y': rows[column] * ROW}
-            rows[column] += 1
-
     def convert(self):
         self.read_outputs()
 
@@ -571,10 +635,113 @@ class FlowPort:
                 self.nodes[k] = node
 
         self.connect_events()
-        self.nodes_by_id = {node['Id']: node for node in self.nodes.values()}
-        self.lay_out()
         nodes = [self.nodes[k] for k in sorted(self.nodes)]
-        return {'Connections': self.connections, 'Groups': [], 'Nodes': nodes}, self.triggers()
+        flow = {'Connections': self.connections, 'Groups': [], 'Nodes': nodes}
+        lay_out(flow, {u['id']: u['name'] for u in self.level['units']}, self.level_resource)
+        return flow, self.triggers(), self.stories()
+
+
+def node_height(node):
+    """About how tall the editor draws a node: a title and a row for each of its events and values."""
+    rows = len(node.get('Arguments', [])) + len(node.get('EnumArguments', [])) + len(node.get('ReturnValues', []))
+    rows += max(len(node.get('InEvents', [])), len(node.get('OutEvents', [])))
+    rows += len(node.get('InVariables', [])) + len(node.get('OutVariables', []))
+
+    if node['Class'] == 'Stingray.Flow.LevelUnit':
+        rows += 1
+    elif not rows:
+        rows = 3
+
+    return 40 + 22 * rows
+
+
+def lane_title(node, unit_names):
+    c = node['Class']
+
+    if c == 'Stingray.Flow.LevelLoaded':
+        return 'Level loaded'
+    if c == 'Stingray.Flow.ExternalEvent':
+        return 'Event: %s' % node['EventName']['Value']
+    if c == 'Stingray.Flow.LevelUnit':
+        return '%s: %s' % (unit_names.get(node['SetUnit']['Id'], node['Type'].split('/')[-1]), ', '.join(node['OutEvents']))
+    if c == 'Stingray.Flow.Trigger':
+        return 'Trigger'
+
+    return 'Nothing triggers this: %s' % (node.get('Name') or c.split('.')[-1])
+
+
+def lay_out(flow, unit_names, level_resource):
+    """Lays the graph out to be read: a row for each node that starts a chain of events (the level's events, units' out
+    events, triggers), in a group titled after it, with the chain going right from it. A node reached from more than
+    one start is in the row of the first. Nodes that only give values (level units, queries such as Get Random Player)
+    are placed to the left of the first node that takes their values."""
+    nodes = {n['Id']: n for n in flow['Nodes']}
+    order = {n['Id']: k for k, n in enumerate(flow['Nodes'])}
+    events, values = defaultdict(list), defaultdict(list)
+
+    for c in flow['Connections']:
+        (events if c['Class'] == 'Stingray.Flow.EventConnection' else values)[c['FromNode']].append(c['ToNode'])
+
+    has_event_in = {t for targets in events.values() for t in targets}
+    rank = {'Stingray.Flow.LevelLoaded': 0, 'Stingray.Flow.ExternalEvent': 1, 'Stingray.Flow.Trigger': 2,
+            'Stingray.Flow.LevelUnit': 3}
+    starts = sorted((i for i in nodes if i not in has_event_in and events[i]),
+                    key=lambda i: (rank.get(nodes[i]['Class'], 4), order[i]))
+    lane_of, column_of = {}, {}
+
+    # A node reached from more than one start goes in the row of the nearest (the first of those as near)
+    for lane, start in enumerate(starts):
+        distance = {start: 0}
+        queue = [start]
+
+        while queue:
+            i = queue.pop(0)
+
+            for t in sorted(set(events[i]), key=order.get):
+                if t not in distance:
+                    distance[t] = distance[i] + 1
+                    queue.append(t)
+
+        for i, d in distance.items():
+            if i not in lane_of or d < column_of[i]:
+                lane_of[i], column_of[i] = lane, d
+
+    # Nodes that only give values go a column to the left of the first node that takes them
+    for i in sorted(nodes, key=order.get):
+        if i in lane_of:
+            continue
+
+        takers = [t for t in values[i] if t in lane_of]
+
+        if takers:
+            first = min(takers, key=lambda t: (lane_of[t], column_of[t]))
+            lane_of[i], column_of[i] = lane_of[first], column_of[first] - 1
+
+    # Anything left (nodes connected to nothing) gets a row of its own at the end
+    rest = [i for i in nodes if i not in lane_of]
+
+    for i in rest:
+        lane_of[i], column_of[i] = len(starts), 0
+
+    top = 0
+    groups = []
+
+    for lane in range(len(starts) + (1 if rest else 0)):
+        members = sorted((i for i in nodes if lane_of[i] == lane), key=order.get)
+        shift = -min(column_of[i] for i in members)
+        heights = defaultdict(int)
+
+        for i in members:
+            column = column_of[i] + shift
+            nodes[i]['NodeLocation'] = {'X': column * COLUMN, 'Y': top + heights[column]}
+            heights[column] += node_height(nodes[i]) + 40
+
+        title = lane_title(nodes[starts[lane]], unit_names) if lane < len(starts) else 'Not connected'
+        groups.append({'Collapsed': False, 'Groups': [], 'Id': str(uuid.uuid5(ID_NAMESPACE, 'group %s %d' % (level_resource, lane))),
+                       'Nodes': members, 'Title': title})
+        top += max(heights.values()) + ROW
+
+    flow['Groups'] = groups
 
 
 def editor_trigger(trigger, n):
@@ -615,24 +782,49 @@ def main():
     parser.add_argument('vt1_level', help='the Vermintide 1 level, as levels/courtyard_level/world')
     parser.add_argument('level', help='the converted world.level to write the flow into')
     parser.add_argument('--level-resource', required=True, help='the converted level, as levels/mod/name/world')
+    parser.add_argument('--layout-only', action='store_true',
+                        help='only lay out the flow graph the level has, in rows and groups (Vermintide 1 is not read)')
     args = parser.parse_args()
+
+    if args.layout_only:
+        text = open(args.level, encoding='utf8', newline='').read()
+        level = sjson.loads(text)
+        flow = level['editor_metadata']['Flow']
+        lay_out(flow, {u['id']: u['name'] for u in level['units']}, args.level_resource)
+        text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
+        open(args.level, 'w', encoding='utf8', newline='').write(text)
+        print('Laid out %d nodes in %d groups.' % (len(flow['Nodes']), len(flow['Groups'])))
+        return
 
     port = FlowPort(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.package, args.vt1_level, args.level,
                     args.level_resource)
-    flow, triggers = port.convert()
-
+    flow, triggers, (stories, editor_stories) = port.convert()
     text = open(args.level, encoding='utf8', newline='').read()
 
-    if '\t\tNodes = [\n\t\t]\n\t}' not in text[:text.index('\n\tGroups = [')]:
-        raise SystemExit('The level already has a flow graph: it is not overwritten.')
+    # Each part is written only into a level that doesn't have it yet, so that what was done in the editor is kept
+    if '\t\tNodes = [\n\t\t]\n\t}' in text[:text.index('\n\tGroups = [')]:
+        text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
+        print('Flow: %d nodes, %d connections.' % (len(flow['Nodes']), len(flow['Connections'])))
+    else:
+        print('The level already has a flow graph: it is kept.')
 
-    text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
-    editor = [editor_trigger(t, n) for n, t in enumerate(triggers)]
-    text = replace_block(text, '\tTriggers = [\n', '\t]\n', indented(sjson.dumps({'Triggers': editor}).rstrip('\n'), 1) + '\n')
-    text = replace_block(text, '\ntriggers = [\n', ']\n', '\n' + sjson.dumps({'triggers': triggers}))
+    if '\ntriggers = [\n]\n' in text:
+        editor = [editor_trigger(t, n) for n, t in enumerate(triggers)]
+        text = replace_block(text, '\tTriggers = [\n', '\t]\n', indented(sjson.dumps({'Triggers': editor}).rstrip('\n'), 1) + '\n')
+        text = replace_block(text, '\ntriggers = [\n', ']\n', '\n' + sjson.dumps({'triggers': triggers}))
+        print('Triggers: %d.' % len(triggers))
+    else:
+        print('The level already has triggers: they are kept.')
+
+    if '\nstories = [\n]\n' in text:
+        text = replace_block(text, '\tStories = [\n', '\t]\n',
+                             indented(sjson.dumps({'Stories': editor_stories}).rstrip('\n'), 1) + '\n')
+        text = replace_block(text, '\nstories = [\n', ']\n', '\n' + sjson.dumps({'stories': stories}))
+        print('Stories: %d.' % len(stories))
+    else:
+        print('The level already has stories: they are kept.')
+
     open(args.level, 'w', encoding='utf8', newline='').write(text)
-
-    print('%d nodes, %d connections, %d triggers.' % (len(flow['Nodes']), len(flow['Connections']), len(triggers)))
 
     for line in port.report:
         print(line)
