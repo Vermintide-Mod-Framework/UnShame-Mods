@@ -203,6 +203,15 @@ def dds_size(data):
     return size
 
 
+def is_link(path):
+    """A symbolic link or a junction."""
+    if os.path.islink(path):
+        return True
+
+    attributes = getattr(os.stat(path, follow_symlinks=False), 'st_file_attributes', 0)
+    return bool(attributes & 0x400)
+
+
 class ContentMaterials:
     """Vermintide 2's materials: their names by hash, and for each parent material and slot, a texture given to it."""
 
@@ -212,7 +221,10 @@ class ContentMaterials:
         self.slot_textures = {}
         self.words = {}
 
-        for folder, _, files in os.walk(content_dir):
+        for folder, dirs, files in os.walk(content_dir):
+            # Mods' levels are linked into the Content (vmb add-level): their own ported textures aren't Vermintide 2's
+            dirs[:] = [d for d in dirs if not is_link(os.path.join(folder, d))]
+
             for f in files:
                 if not f.endswith('.material'):
                     continue
@@ -255,6 +267,37 @@ def resources(vt1_dir, wanted, package=INN_PACKAGE):
         for type_h, name_h, variants in vt1_bundles.resources(path):
             if (type_h, name_h) in wanted and variants and variants[0]:
                 found[(type_h, name_h)] = variants[0]
+
+    return found
+
+
+def resources_anywhere(vt1_dir, wanted):
+    """The wanted resources from whichever bundles have them, for those a level's package doesn't: some of its materials'
+    textures are only in other bundles. Each bundle's table of resources is read first, which is quick."""
+    folder = os.path.join(vt1_dir, 'bundle')
+    found = {}
+
+    for bundle in sorted(f for f in os.listdir(folder) if '.' not in f):
+        if wanted <= set(found):
+            break
+
+        for path in vt1_bundles.bundle_files(folder, bundle):
+            data = b''
+
+            for chunk in vt1_bundles.chunks(path):
+                data += chunk
+                count = struct.unpack_from('<I', data, 0)[0]
+
+                if len(data) >= 0x104 + 20 * count + 16:
+                    break
+
+            size = vt1_bundles._table_entry_size(data, count)
+            table = {struct.unpack_from('<QQ', data, 0x104 + size * k) for k in range(count)}
+
+            if (wanted - set(found)) & table:
+                for type_h, name_h, variants in vt1_bundles.resources(path):
+                    if (type_h, name_h) in wanted and variants and variants[0]:
+                        found[(type_h, name_h)] = variants[0]
 
     return found
 
@@ -379,8 +422,12 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
     if surface and surface[0]:
         material['material_contexts'] = {'surface_material': surface[0]}
 
-    dds = resources(vt1_dir, {(texture_type, h) for _, h in textures}, package)
     known = content.textures
+    wanted = {(texture_type, h) for _, h in textures if h not in known}
+    dds = resources(vt1_dir, wanted, package)
+
+    if not wanted <= set(dds):
+        dds.update(resources_anywhere(vt1_dir, wanted - set(dds)))
 
     for slot_h, texture_h in textures:
         texture_slot = slot_names.get(slot_h)
