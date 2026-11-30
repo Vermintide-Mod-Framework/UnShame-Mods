@@ -1,0 +1,636 @@
+"""Converts a Vermintide 1 level's flow to the level editor's flow graph of the converted Vermintide 2 level.
+
+The editor keeps a level's flow as a graph in the level's editor_metadata (Flow: its nodes and connections), and writes
+the flow the game runs (the level's flow) from the graph when the level is saved. This writes the graph and the level's
+triggers into a converted world.level, which the level editor then saves. It changes nothing else in the level.
+
+Each node of Vermintide 1's compiled flow (read by compiled_flow.py) becomes the editor node of the same kind. Script
+nodes become the node of Vermintide 2 whose definition (global.script_flow_nodes, the SDK's wwise.script_flow_nodes) has
+the same function. A node whose function Vermintide 2 doesn't have, and a connection to an event a unit of Vermintide 2
+doesn't have, is left out, and the report says so.
+
+Usage: port_flow.py <Vermintide 1 dir> <Content dir> <SDK dir> <vt1 strings file> <package> <vt1 level> <world.level>
+"""
+
+import argparse, math, os, re, struct, uuid
+from collections import defaultdict
+
+import compiled_flow, compiled_level, convert_level, sjson, vt1_bundles
+
+ID_NAMESPACE = convert_level.ID_NAMESPACE
+
+# Vermintide 1's node types, as numbered in its compiled flow (flow_node_types.json and compiled_flow.py)
+EVENT, DEBUG_PRINT, DELAY, LEVEL_UNIT, SCRIPT, ONCE, RELAY, RANDOMIZE, SET_UNIT_VISIBILITY, COUNTER, COMPARE, \
+    PARTICLE_EFFECT, TRIGGER, STORY = 0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 46
+
+# The in events of each kind of node, by their number in Vermintide 1's connections, and its out events, by the
+# order of its lists of connections
+IN_EVENTS = {
+    RELAY: ['In', 'Enable', 'Disable'],
+    ONCE: ['In'],
+    DELAY: ['In'],
+    RANDOMIZE: ['In'],
+    COUNTER: ['Increase', 'Decrease', 'Reset'],
+    COMPARE: ['Compare'],
+    TRIGGER: ['Enable', 'Disable'],
+    SET_UNIT_VISIBILITY: ['In'],
+    PARTICLE_EFFECT: ['Create', 'StopSpawning', 'Kill'],
+    STORY: ['Play', 'Stop'],
+    DEBUG_PRINT: ['In'],
+}
+# A compare node has five lists. Which out each is was not found: the third, the only one the levels so far use, fires
+# when the two are equal (Well Watch fails when the count of destroyed wells is 2, the most it reaches).
+OUT_EVENTS = {
+    EVENT: ['Out'],
+    RELAY: ['Out'],
+    ONCE: ['Out'],
+    DELAY: ['Out'],
+    RANDOMIZE: ['Out%d' % n for n in range(1, 9)],
+    COUNTER: ['Changed'],
+    COMPARE: [None, None, 'Equal', None, None],
+    TRIGGER: ['Touched', 'Untouched'],
+    SET_UNIT_VISIBILITY: ['Out'],
+    STORY: ['Played', 'Stopped'],
+    DEBUG_PRINT: ['Out'],
+}
+
+# Script nodes that are left out: Vermintide 1's golden dice and its challenges, which Vermintide 2 doesn't have
+LEFT_OUT = {'flow_callback_dice_increase', 'flow_callback_increment_goal_mission_data_counter'}
+
+# Vermintide 1's types of flow variables, and Vermintide 2's names for them
+VARIABLE_TYPES = {1: 'unit', 4: 'vector3', 5: 'float', 6: 'bool', 7: 'string'}
+EDITOR_TYPES = {'unit': 'Unit', 'vector3': 'Vector3', 'float': 'Float', 'bool': 'Bool', 'string': 'String'}
+IN_VARIABLE_CLASSES = {'unit': 'InVariableUnit', 'vector3': 'InVariableVector3', 'float': 'InVariableFloat',
+                       'bool': 'InVariableBoolean', 'string': 'InVariableString'}
+OUT_VARIABLE_CLASSES = {'unit': 'OutVariableUnit', 'vector3': 'OutVariableVector3', 'float': 'OutVariableFloat',
+                        'bool': 'OutVariableBoolean', 'string': 'OutVariableString'}
+# A unit flow's external inputs, by their node type
+EXTERNAL_INPUTS = {'external_input_string': 'string', 'external_input_numeric': 'float',
+                   'external_input_boolean': 'bool', 'external_input_unit': 'unit'}
+
+# Space between nodes in the editor's graph
+COLUMN, ROW = 420, 200
+
+
+def editor_name(name):
+    """A script node definition's name for an argument as the editor shows it: Existing_Source_Id is ExistingSourceId."""
+    return name[0].upper() + name[1:].replace('_', '')
+
+
+def source_name(name):
+    """The name of an argument in the flow the game runs: AuxBusName is aux_bus_name."""
+    return re.sub(r'([a-z0-9])([A-Z])', r'\1_\2', name).lower()
+
+
+def node_id(level_resource, k):
+    return str(uuid.uuid5(ID_NAMESPACE, 'flow %s %d' % (level_resource, k)))
+
+
+def read_definitions(content_dir, sdk_dir):
+    """{function: (definition, flow nodes resource, in event)} of Vermintide 2's script nodes. An inline Lua function is
+    keyed by the name of its local function. A node with a function for each in event (its function_map, as Cutscene
+    Logic's Activate and Deactivate) is there for each function, with the in event that calls it; the in event of other
+    nodes is None."""
+    out = {}
+
+    for path, resource in ((os.path.join(content_dir, 'global.script_flow_nodes'), 'global'),
+                           (os.path.join(sdk_dir, 'sdk', 'core', 'wwise', 'wwise.script_flow_nodes'), 'core/wwise/wwise')):
+        for d in sjson.loads(open(path, encoding='utf8').read())['nodes']:
+            function = d.get('function')
+
+            if isinstance(function, str):
+                local = re.search(r'local function (\w+)', function)
+                out[local.group(1) if local else function.strip()] = (d, resource, None)
+
+            for event, mapped in d.get('function_map', []):
+                out[mapped] = (d, resource, event)
+
+    return out
+
+
+def unit_flow_events(content_dir, mod_dir, unit_type):
+    """A unit type's flow: its in events, out events and external inputs ({name: type}), or None if it has no flow."""
+    for root in (mod_dir, content_dir):
+        path = os.path.join(root, unit_type + '.flow')
+
+        if os.path.exists(path):
+            nodes = sjson.loads(open(path, encoding='utf8').read())['nodes']
+            ins = sorted({n['variable_values']['event_name'] for n in nodes if n['type'] == 'external_event'})
+            outs = sorted({n['variable_values']['event'] for n in nodes if n['type'] == 'level_flow_event'})
+            inputs = {n['variable_values']['name']: EXTERNAL_INPUTS[n['type']] for n in nodes if n['type'] in EXTERNAL_INPUTS}
+            return ins, outs, inputs
+
+    return None
+
+
+def normal(name):
+    """A name to compare names by, whatever their case, spaces or underscores."""
+    return re.sub(r'[\s_]', '', name).lower()
+
+
+class FlowPort:
+
+    def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path, package, vt1_level, level_path, level_resource):
+        data = compiled_flow.level_data(vt1_dir, package, vt1_level)
+        self.flow = compiled_flow.Flow(data)
+        self.vt1 = compiled_level.Level(data)
+        self.units = self.vt1.units()
+        self.level_resource = level_resource
+        self.content_dir = content_dir
+        self.mod_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(level_path))))
+        self.definitions = read_definitions(content_dir, sdk_dir)
+        self.report = []
+
+        by64, self.names = convert_level.read_strings(strings_path)
+        convert_level.read_words(os.path.join(content_dir, 'scripts'), self.names)
+        compiled_flow.read_flow_strings(os.path.join(content_dir, 'units'), self.names)
+
+        self.level = sjson.loads(open(level_path, encoding='utf8').read())
+        self.level_units = {u['id']: u for u in self.level['units']}
+
+        # Which node of the editor's graph each Vermintide 1 node is
+        self.ids = {k: node_id(level_resource, k) for k in range(len(self.flow.nodes))}
+        self.nodes = {}
+        self.connections = []
+        # What each place in the flow's memory holds when a node's output is kept there: (node, its output's name, type)
+        self.outputs = {}
+        # Vermintide 1 nodes left out, and the in and out events of each node, by Vermintide 1's numbers
+        self.left_out = set()
+        self.in_events = {}
+        self.out_events = {}
+
+    def name(self, h):
+        return self.names.get(h, '%08x' % h)
+
+    def level_unit(self, unit_index):
+        """The converted level's unit for a Vermintide 1 unit, or the unit of the same type in the same place, which
+        the converter kept of copies in one place."""
+        u = self.units[unit_index]
+        found = self.level_units.get(str(uuid.uuid5(ID_NAMESPACE, '%016x' % u['id'])))
+
+        if found:
+            return found
+
+        for other in self.level['units']:
+            if all(abs(a - b) < 0.01 for a, b in zip(other['pos'], u['pos'])) and other['name'].startswith(
+                    other['type'].split('/')[-1]):
+                return other
+
+        return None
+
+    def lists(self, k, first, count):
+        """count lists of connections that follow a node's words from word first: a number and the connections, each.
+        Each connection is (node, in event)."""
+        w = self.flow.words(k)
+        out, n = [], first
+
+        for _ in range(count):
+            if n >= len(w):
+                out.append([])
+                continue
+
+            out.append([compiled_flow.target(t) for t in w[n + 1:n + 1 + w[n]]])
+            n += 1 + w[n]
+
+        return out
+
+    def value(self, variable_type, pos):
+        """The value Vermintide 1 sets an input to, or None."""
+        if pos == 0xffffffff:
+            return None
+        if variable_type == 'string':
+            return self.flow.memory_string(pos)
+        if variable_type == 'float':
+            return round(struct.unpack_from('<f', self.flow.memory, pos)[0], 6)
+        if variable_type == 'bool':
+            return struct.unpack_from('<I', self.flow.memory, pos)[0] != 0
+        if variable_type == 'vector3':
+            return [round(x, 6) for x in struct.unpack_from('<3f', self.flow.memory, pos)]
+        return None
+
+    def connect_variable(self, k, item, variable_type, pos):
+        """Connects an input of node k to the output that Vermintide 1 keeps at pos in memory, if there is one."""
+        source = self.outputs.get(pos)
+
+        if source is None:
+            return False
+
+        from_k, from_item, _ = source
+        self.connections.append({
+            'Class': 'Stingray.Flow.VariableConnection',
+            'FromItem': from_item,
+            'FromNode': self.ids[from_k],
+            'Id': str(uuid.uuid5(ID_NAMESPACE, 'variable %s %d %s' % (self.level_resource, k, item))),
+            'ToItem': item,
+            'ToNode': self.ids[k],
+            'Type': EDITOR_TYPES[variable_type],
+        })
+        return True
+
+    # Each kind of node
+
+    def script_definition(self, function):
+        """Vermintide 2's definition for a Vermintide 1 script node's function, keyed as read_definitions keys them, or
+        None for a function Vermintide 2 doesn't have or that is left out."""
+        local = re.search(r'local function (\w+)', function)
+        key = local.group(1) if local else function
+
+        if key in LEFT_OUT:
+            return None
+
+        return self.definitions.get(key)
+
+    def read_outputs(self):
+        """Finds where each node keeps its outputs, before the nodes are made, so that inputs can be connected to them."""
+        for k, (start, _) in enumerate(self.flow.nodes):
+            node_type = self.flow._u32(start)
+            w = self.flow.words(k)
+
+            if node_type == LEVEL_UNIT:
+                self.outputs[w[2]] = (k, 'Unit', 'unit')
+            elif node_type == COUNTER:
+                self.outputs[w[4]] = (k, 'Value', 'float')
+            elif node_type == SCRIPT:
+                function, _, outs, _ = self.flow.script_node(k)
+                found = self.script_definition(function)
+
+                if found:
+                    returns = {vt1_bundles.name_hash32(source_name(n)): (n, t) for n, t in found[0].get('returns', {}).items()}
+
+                    for t, pos, h in outs:
+                        if h in returns:
+                            n, rt = returns[h]
+                            self.outputs[pos] = (k, editor_name(n), rt)
+
+    def make(self, k):
+        start, _ = self.flow.nodes[k]
+        node_type = self.flow._u32(start)
+        w = self.flow.words(k)
+        node = {'Id': self.ids[k], 'Width': 160}
+
+        if node_type == EVENT:
+            event = self.name(self.flow.events.get(k, 0))
+
+            if event == 'level_loaded':
+                node['Class'] = 'Stingray.Flow.LevelLoaded'
+            else:
+                node['Class'] = 'Stingray.Flow.ExternalEvent'
+                node['EventName'] = {'Value': event}
+
+            node['Out'] = {}
+            self.out_events[k] = (OUT_EVENTS[EVENT], self.lists(k, 3, 1))
+        elif node_type == RELAY:
+            node.update({'Class': 'Stingray.Flow.Relay', 'Disable': {}, 'Enable': {}, 'Enabled': {}, 'In': {}, 'Out': {},
+                         'StartEnabled': {'Value': self.value('bool', w[2]) is not False}, 'Toggle': {}})
+            self.out_events[k] = (OUT_EVENTS[RELAY], self.lists(k, 3, 1))
+        elif node_type == ONCE:
+            node.update({'Class': 'Stingray.Flow.Once', 'In': {}, 'Out': {}})
+            self.out_events[k] = (OUT_EVENTS[ONCE], self.lists(k, 3, 1))
+        elif node_type == DELAY:
+            node.update({'Class': 'Stingray.Flow.Delay', 'In': {}, 'Out': {}, 'Time': {'Value': self.value('float', w[2])}})
+            self.out_events[k] = (OUT_EVENTS[DELAY], self.lists(k, 3, 1))
+        elif node_type == RANDOMIZE:
+            node.update({'Class': 'Stingray.Flow.Randomize', 'In': {}})
+            node.update({o: {} for o in OUT_EVENTS[RANDOMIZE]})
+            self.out_events[k] = (OUT_EVENTS[RANDOMIZE], self.lists(k, 3, 8))
+        elif node_type == COUNTER:
+            node.update({'Changed': {}, 'Class': 'Stingray.Flow.Counter', 'Decrease': {}, 'Increase': {},
+                         'Increment': {'Value': self.value('float', w[3])}, 'Reset': {},
+                         'StartValue': {'Value': self.value('float', w[2])}, 'Value': {}})
+            self.out_events[k] = (OUT_EVENTS[COUNTER], self.lists(k, 5, 1))
+        elif node_type == COMPARE:
+            node.update({'Class': 'Stingray.Flow.CompareNode', 'Compare': {}, 'Equal': {}, 'Greater': {},
+                         'GreaterOrEqual': {}, 'Less': {}, 'LessOrEqual': {}})
+
+            for item, pos in (('A', w[2]), ('B', w[3])):
+                node[item] = {} if self.connect_variable(k, item, 'float', pos) else {'Value': self.value('float', pos)}
+
+            self.out_events[k] = (OUT_EVENTS[COMPARE], self.lists(k, 4, 5))
+        elif node_type == TRIGGER:
+            node.update({'Class': 'Stingray.Flow.Trigger', 'Disable': {}, 'Enable': {},
+                         'Shape': {'Id': self.trigger_id(k)}, 'Touched': {}, 'TouchingActor': {}, 'TouchingUnit': {},
+                         'Untouched': {}})
+            self.out_events[k] = (OUT_EVENTS[TRIGGER], self.lists(k, 3, 2))
+        elif node_type == SET_UNIT_VISIBILITY:
+            node.update({'Class': 'Stingray.Flow.SetUnitVisibility', 'Group': {}, 'In': {}, 'Out': {},
+                         'Unit': {'UseMyUnit': False}, 'Visible': {'Value': self.value('bool', w[4]) is True}, 'Width': 180})
+            self.connect_variable(k, 'Unit', 'unit', w[2])
+            self.out_events[k] = (OUT_EVENTS[SET_UNIT_VISIBILITY], self.lists(k, 5, 1))
+        elif node_type == PARTICLE_EFFECT:
+            node.update({'Class': 'Stingray.Flow.LevelParticleEffect', 'Create': {}, 'EffectId': {}, 'Kill': {},
+                         'ParticleEffect': {'Id': str(uuid.uuid5(ID_NAMESPACE, 'particle %d' % w[2]))}, 'StopSpawning': {}})
+            self.out_events[k] = ([], [])
+        elif node_type == STORY:
+            node.update({'Class': 'Stingray.Flow.LevelStory', 'LoopEnd': {}, 'LoopMode': {}, 'LoopStart': {},
+                         'OutEvents': [], 'Play': {}, 'Played': {}, 'Speed': {}, 'Stop': {}, 'Stopped': {},
+                         'Story': {'Id': str(uuid.uuid5(ID_NAMESPACE, 'story %s %d' % (self.level_resource, w[2])))},
+                         'StoryId': {}, 'Time': {}, 'Width': 240})
+            self.out_events[k] = ([], [])
+        elif node_type == DEBUG_PRINT:
+            node.update({'Class': 'Stingray.Flow.DebugPrint', 'In': {}, 'Label': {}, 'Out': {},
+                         'Text': {'Value': self.value('string', w[3]) or ''}})
+            self.out_events[k] = (OUT_EVENTS[DEBUG_PRINT], self.lists(k, 4, 1))
+        elif node_type == LEVEL_UNIT:
+            return self.make_level_unit(k, node)
+        elif node_type == SCRIPT:
+            return self.make_script(k, node)
+        else:
+            self.report.append('Node %d: Vermintide 1 node type %d is not converted.' % (k, node_type))
+            return None
+
+        self.in_events[k] = IN_EVENTS.get(node_type, ['In'])
+        return node
+
+    def make_level_unit(self, k, node):
+        w = self.flow.words(k)
+        unit_index = self.flow.unit_nodes.get(k)
+        unit = self.level_unit(unit_index) if unit_index is not None else None
+
+        if unit is None:
+            self.report.append('Node %d: its unit (Vermintide 1 unit %s) is not in the level. Left out.' % (k, unit_index))
+            return None
+
+        events = unit_flow_events(self.content_dir, self.mod_dir, unit['type'])
+        ins, outs, inputs = events or ([], [], {})
+        vt1_ins = [self.name(self.flow._u32(w[4] + 4 * n)) for n in range(w[3])]
+        vt1_outs = [self.name(self.flow._u32(w[6] + 4 * n)) for n in range(w[5])]
+
+        # Vermintide 1's events by their number, as Vermintide 2's unit has them (None: it doesn't)
+        self.in_events[k] = [e if e in ins else None for e in vt1_ins]
+        self.out_events[k] = ([e if e in outs else None for e in vt1_outs], self.lists(k, 11, len(vt1_outs)))
+
+        # The unit's inputs that the level sets
+        values = {}
+
+        for n in range(w[7]):
+            name_h, at, size = struct.unpack_from('<3I', self.flow.data, w[8] + 12 * n)
+            values[normal(self.name(name_h))] = (at, size)
+
+        in_names, in_variables = [], []
+
+        for name, variable_type in sorted(inputs.items()):
+            variable = {'Class': 'Stingray.Flow.' + IN_VARIABLE_CLASSES[variable_type]}
+            set_value = values.get(normal(name))
+
+            if set_value:
+                value = self.value(variable_type, set_value[0])
+
+                if value is not None:
+                    variable['Value'] = value
+
+            in_names.append(name)
+            in_variables.append(variable)
+
+        node.update({'Class': 'Stingray.Flow.LevelUnit', 'InEvents': ins, 'InVariableNames': in_names,
+                     'InVariables': in_variables, 'OutEvents': outs, 'OutVariableNames': [], 'OutVariables': [],
+                     'SetUnit': {'Id': unit['id']}, 'Type': unit['type'], 'Unit': {}, 'Width': 220})
+        return node
+
+    def make_script(self, k, node):
+        function, ins, outs, lists = self.flow.script_node(k)
+        found = self.script_definition(function)
+        label = re.search(r'local function (\w+)', function)
+        label = label.group(1) if label else function
+
+        if found is None:
+            why = 'is left out (LEFT_OUT)' if label in LEFT_OUT else 'is not in Vermintide 2'
+            self.report.append('Node %d: %s %s. Left out.' % (k, label, why))
+            return None
+
+        definition, resource, in_event = found
+        args = definition.get('args', {})
+        given = {name: (VARIABLE_TYPES.get(variable_type), pos) for variable_type, pos, name in ins}
+        arguments, enums = [], []
+
+        for name, arg_type in args.items():
+            item = editor_name(name)
+            variable_type, pos = given.get(source_name(name), (None, 0xffffffff))
+
+            if variable_type and not isinstance(arg_type, list) and variable_type != arg_type:
+                self.report.append('Node %d (%s): %s is a %s in Vermintide 1 and a %s in Vermintide 2. Not set.' % (
+                    k, definition['name'], item, variable_type, arg_type))
+                pos = 0xffffffff
+
+            if isinstance(arg_type, list):
+                variable = {'Class': 'Stingray.Flow.CustomScriptNode+InCustomScriptNodeEnum', 'Enums': list(arg_type)}
+                value = self.value('string', pos)
+                variable['Value'] = value if value in arg_type else arg_type[0]
+                enums.append({'Enums': list(arg_type), 'Name': item, 'Type': 'enum', 'Variable': variable})
+                continue
+
+            variable = {'Class': 'Stingray.Flow.' + IN_VARIABLE_CLASSES.get(arg_type, 'InVariableString')}
+
+            if arg_type == 'unit':
+                variable['UseMyUnit'] = False
+
+            if not self.connect_variable(k, item, arg_type, pos):
+                value = self.value(arg_type, pos)
+
+                if value is not None:
+                    variable['Value'] = value
+
+            arguments.append({'Name': item, 'Type': arg_type, 'Variable': variable})
+
+        returns, event_returns = [], []
+
+        for name, return_type in definition.get('returns', {}).items():
+            if return_type == 'event':
+                event_returns.append(name)
+            else:
+                returns.append({'Name': editor_name(name), 'Type': return_type,
+                                'Variable': {'Class': 'Stingray.Flow.' + OUT_VARIABLE_CLASSES.get(return_type, 'OutVariableFloat')}})
+
+        query = definition.get('query', False)
+        out_names = [] if query else ['Out']
+
+        # A node whose out events are its returns (Is Server: yes and no) fires Vermintide 1's one list of connections
+        # when it is "yes"
+        if event_returns:
+            out_names = sorted(event_returns)
+            self.out_events[k] = (['yes' if 'yes' in event_returns else out_names[0]], lists[:1])
+        else:
+            self.out_events[k] = (out_names, lists[:1])
+
+        # A node with a function for each in event has them in the same order in both games
+        in_events = [e for e, _ in definition['function_map']] if in_event else [] if query else ['In']
+        self.in_events[k] = in_events
+        node.update({'Arguments': arguments, 'Class': 'Stingray.Flow.CustomScriptNode',
+                     'CustomCategory': definition.get('category', ''), 'EnumArguments': enums,
+                     'FlowNodesResource': resource, 'FlowNodesResourceKey': 'flow_nodes_resource',
+                     'InEvents': in_events, 'IsQuery': query, 'Name': definition['name'],
+                     'OutEvents': out_names, 'Resources': [], 'ReturnValues': returns, 'Width': 240})
+        return node
+
+    def trigger_id(self, k):
+        return str(uuid.uuid5(ID_NAMESPACE, 'trigger %s %d' % (self.level_resource, k)))
+
+    def triggers(self):
+        """The level's triggers: a box each, at a pose, with the node of the flow that uses it. The record is a matrix
+        (rows are the axes and then the position), the box's half size, the node, and its actor and shape templates
+        (32 bit hashes)."""
+        count, pos = self.vt1.head[compiled_level.HEADER_TRIGGERS], self.vt1.head[compiled_level.HEADER_TRIGGERS + 1]
+        templates = {vt1_bundles.name_hash32(n): n for n in ('static', 'player_and_husk_trigger', 'local_player_trigger',
+                                                              'local_player_camera_trigger', 'player_trigger')}
+        out = []
+
+        for n in range(count):
+            record = pos + 88 * n
+            matrix = struct.unpack_from('<16f', self.vt1.data, record)
+            radius = list(struct.unpack_from('<3f', self.vt1.data, record + 64))
+            k, actor, shape = struct.unpack_from('<3I', self.vt1.data, record + 76)
+            position, rotation, _ = convert_level.matrix_pose([matrix[0:4], matrix[4:8], matrix[8:12], matrix[12:16]])
+            out.append({
+                'actor_template': templates.get(actor, 'static'),
+                'id': self.trigger_id(k),
+                'pos': [round(x, 6) for x in position],
+                'radius': [round(x, 6) for x in radius],
+                'rot': [round(x, 6) for x in rotation],
+                'scl': [1, 1, 1],
+                'shape_template': templates.get(shape, 'player_and_husk_trigger'),
+            })
+
+        return out
+
+    def connect_events(self):
+        for k, (names, lists) in self.out_events.items():
+            for n, targets in enumerate(lists):
+                from_item = names[n] if n < len(names) else None
+
+                for to_k, to_event in targets:
+                    to_events = self.in_events.get(to_k)
+
+                    if to_k in self.left_out or to_events is None:
+                        continue
+
+                    to_item = to_events[to_event] if to_event < len(to_events) else None
+
+                    if from_item is None or to_item is None:
+                        self.report.append('Connection from node %d (out %d) to node %d (in %d): one of its events is not in '
+                                           'Vermintide 2. Left out.' % (k, n, to_k, to_event))
+                        continue
+
+                    self.connections.append({
+                        'Class': 'Stingray.Flow.EventConnection',
+                        'FromItem': from_item,
+                        'FromNode': self.ids[k],
+                        'Id': str(uuid.uuid5(ID_NAMESPACE, 'event %s %d %d %d %d' % (self.level_resource, k, n, to_k, to_event))),
+                        'Priority': 0,
+                        'ToItem': to_item,
+                        'ToNode': self.ids[to_k],
+                    })
+
+    def lay_out(self):
+        """Places the nodes in columns by how many connections they are from the first nodes."""
+        targets = defaultdict(set)
+
+        for c in self.connections:
+            targets[c['FromNode']].add(c['ToNode'])
+
+        has_source = {c['ToNode'] for c in self.connections}
+        depth = {}
+        queue = [i for i in self.nodes_by_id if i not in has_source]
+
+        for i in queue:
+            depth[i] = 0
+
+        while queue:
+            i = queue.pop(0)
+
+            for t in sorted(targets[i]):
+                if t not in depth and depth[i] < 40:
+                    depth[t] = depth[i] + 1
+                    queue.append(t)
+
+        rows = defaultdict(int)
+
+        for i, node in self.nodes_by_id.items():
+            column = depth.get(i, 0)
+            node['NodeLocation'] = {'X': column * COLUMN, 'Y': rows[column] * ROW}
+            rows[column] += 1
+
+    def convert(self):
+        self.read_outputs()
+
+        for k in range(len(self.flow.nodes)):
+            if self.flow.nodes[k][0] in [self.flow.nodes[j][0] for j in range(k)]:
+                self.report.append('Node %d shares its place with an earlier node (a data node or Relay Unit). Left out.' % k)
+                self.left_out.add(k)
+                continue
+
+            node = self.make(k)
+
+            if node is None:
+                self.left_out.add(k)
+            else:
+                self.nodes[k] = node
+
+        self.connect_events()
+        self.nodes_by_id = {node['Id']: node for node in self.nodes.values()}
+        self.lay_out()
+        nodes = [self.nodes[k] for k in sorted(self.nodes)]
+        return {'Connections': self.connections, 'Groups': [], 'Nodes': nodes}, self.triggers()
+
+
+def editor_trigger(trigger, n):
+    return {
+        'ActorTemplate': trigger['actor_template'],
+        'Id': trigger['id'],
+        'Layer': 'Default',
+        'Name': 'trigger_vt1_%d' % n,
+        'Path': 'trigger',
+        'Pivot': {'X': -trigger['radius'][0], 'Y': -trigger['radius'][1], 'Z': -trigger['radius'][2]},
+        'Pos': {'X': trigger['pos'][0], 'Y': trigger['pos'][1], 'Z': trigger['pos'][2]},
+        'Radius': {'X': trigger['radius'][0], 'Y': trigger['radius'][1], 'Z': trigger['radius'][2]},
+        'Rot': {'W': trigger['rot'][3], 'X': trigger['rot'][0], 'Y': trigger['rot'][1], 'Z': trigger['rot'][2]},
+        'Scl': {'X': 1, 'Y': 1, 'Z': 1},
+        'ShapeTemplate': trigger['shape_template'],
+    }
+
+
+def indented(text, tabs):
+    return '\n'.join(('\t' * tabs + line) if line else line for line in text.split('\n'))
+
+
+def replace_block(text, start, end, new):
+    """Replaces the one block of the level's text from the line start to the line end."""
+    at = text.index(start)
+    assert text.count(start) == 1, start
+    stop = text.index(end, at) + len(end)
+    return text[:at] + new + text[stop:]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('vt1_dir')
+    parser.add_argument('content_dir')
+    parser.add_argument('sdk_dir')
+    parser.add_argument('strings')
+    parser.add_argument('package', help='the Vermintide 1 package of the level, as resource_packages/levels/courtyard_level')
+    parser.add_argument('vt1_level', help='the Vermintide 1 level, as levels/courtyard_level/world')
+    parser.add_argument('level', help='the converted world.level to write the flow into')
+    parser.add_argument('--level-resource', required=True, help='the converted level, as levels/mod/name/world')
+    args = parser.parse_args()
+
+    port = FlowPort(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.package, args.vt1_level, args.level,
+                    args.level_resource)
+    flow, triggers = port.convert()
+
+    text = open(args.level, encoding='utf8', newline='').read()
+
+    if '\t\tNodes = [\n\t\t]\n\t}' not in text[:text.index('\n\tGroups = [')]:
+        raise SystemExit('The level already has a flow graph: it is not overwritten.')
+
+    text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
+    editor = [editor_trigger(t, n) for n, t in enumerate(triggers)]
+    text = replace_block(text, '\tTriggers = [\n', '\t]\n', indented(sjson.dumps({'Triggers': editor}).rstrip('\n'), 1) + '\n')
+    text = replace_block(text, '\ntriggers = [\n', ']\n', '\n' + sjson.dumps({'triggers': triggers}))
+    open(args.level, 'w', encoding='utf8', newline='').write(text)
+
+    print('%d nodes, %d connections, %d triggers.' % (len(flow['Nodes']), len(flow['Connections']), len(triggers)))
+
+    for line in port.report:
+        print(line)
+
+
+if __name__ == '__main__':
+    main()

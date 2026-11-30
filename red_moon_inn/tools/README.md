@@ -56,10 +56,17 @@ A unit of another level is ported from its package, with `--package`; `--solid` 
 Vermintide 2 has are used as they are, and those it doesn't are ported or, when made with Vermintide 1's own shaders, given a
 Vermintide 2 material in `MATERIAL_SUBSTITUTES`.
 
-A level's flow isn't converted. `compiled_flow.py` prints it, so that it can be built again in the editor: its events, the
-script functions it calls with their values, its level units with their flow events, and what each node connects to:
+`compiled_flow.py` prints a level's flow: its events, the script functions it calls with their values, its level units with
+their flow events and inputs, and what each node connects to:
 
     python compiled_flow.py "<Vermintide 1>" "<Modding Tools Content>/content" vt1_strings.txt <package> <level>
+
+`port_flow.py` writes it into a converted level as the editor's flow graph, with the level's triggers. The editor keeps the
+graph in the level's editor metadata and writes the flow the game runs from it, so the level has to be saved in the editor
+afterwards. Script nodes become Vermintide 2's nodes with the same function, and what Vermintide 2 doesn't have is left out and
+listed. It only writes into a level that has no flow graph yet:
+
+    python port_flow.py "<Vermintide 1>" "<Modding Tools Content>/content" "<Vermintide 2 SDK>" vt1_strings.txt <package> <level> <world.level> --level-resource levels/<mod>/<name>/world
 
 The numbers of the kinds of flow node come from `flow_node_types.json`, which `flow_node_types.py` makes by compiling a test
 level with the Vermintide 2 SDK (a few minutes):
