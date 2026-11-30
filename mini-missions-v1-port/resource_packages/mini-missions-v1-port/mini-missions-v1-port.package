@@ -1,0 +1,11 @@
+mod = [
+	"mini-missions-v1-port"
+]
+
+package = [
+	"resource_packages/mini-missions-v1-port/mini-missions-v1-port"
+]
+
+lua = [
+	"scripts/mods/mini-missions-v1-port/*"
+]
