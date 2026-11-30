@@ -54,6 +54,15 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     `levels/mini-missions-v1-port/well_watch/units/well_02`, with two materials ported, one with a texture that is only in
     other levels' bundles
   - [ ] check the wells in the editor: their places, the water's height, their materials
+  - [x] three units Vermintide 2 has only with its red placeholder material (`default_red`), the only ones in the level:
+    `tunnels_rock_floor_01_1`, `tunnels_rock_shape_04_1` and `tunnels_segment_small_curve45_01_1`. Their placements use
+    materials in `levels/mini-missions-v1-port/well_watch/materials` instead. The shape rock's is Vermintide 1's, ported
+    (`port_unit.py --materials-only`). The other two were made by hand, because their Vermintide 1 parents aren't in
+    Vermintide 2: the floor rock's has the shape rock's parent with the floor rock's own Vermintide 1 textures, and the
+    tunnel piece's is Vermintide 2's blend of its tunnel wall into mud on top
+    (`blend_top_tunnels_mud_wall_02_to_tunnels_mud_floor_01_world_scale`), with Vermintide 1's `tunnels_mud_wall_01` and
+    `tunnels_mud_floor_01` textures.
+  - [ ] check those three in the editor
   - a unit of unknown name:
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37

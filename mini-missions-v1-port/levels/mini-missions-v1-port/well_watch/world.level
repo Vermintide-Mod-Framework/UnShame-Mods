@@ -65787,6 +65787,7 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
+				rock_plateu_02 = "levels/mini-missions-v1-port/well_watch/materials/m_01774eb0"
 			}
 			Name = "tunnels_rock_floor_01_1"
 			OverridePoses = {
@@ -119629,6 +119630,7 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
+				forest_rock2 = "levels/mini-missions-v1-port/well_watch/materials/m_c40e737e"
 			}
 			Name = "tunnels_rock_shape_04_1"
 			OverridePoses = {
@@ -159801,6 +159803,7 @@ editor_metadata = {
 			Lights = {
 			}
 			MaterialSlots = {
+				mudwall1 = "levels/mini-missions-v1-port/well_watch/materials/m_b2b75e0c"
 			}
 			Name = "tunnels_segment_small_curve45_01_1"
 			OverridePoses = {
@@ -230455,6 +230458,7 @@ units = [
 		}
 		material = ""
 		materials = {
+			rock_plateu_02 = "levels/mini-missions-v1-port/well_watch/materials/m_01774eb0"
 		}
 		name = "tunnels_rock_floor_01_1"
 		pos = [
@@ -270877,6 +270881,7 @@ units = [
 		}
 		material = ""
 		materials = {
+			forest_rock2 = "levels/mini-missions-v1-port/well_watch/materials/m_c40e737e"
 		}
 		name = "tunnels_rock_shape_04_1"
 		pos = [
@@ -301241,6 +301246,7 @@ units = [
 		}
 		material = ""
 		materials = {
+			mudwall1 = "levels/mini-missions-v1-port/well_watch/materials/m_b2b75e0c"
 		}
 		name = "tunnels_segment_small_curve45_01_1"
 		pos = [
