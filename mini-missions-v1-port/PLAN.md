@@ -38,8 +38,11 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     the roof's shingle material ported, and the water Vermintide 2's `units/materials/d/drachenfels_water_01` (Vermintide 1's
     is made with its own water shader). Players collide with the convex hull of its main mesh. It has no flow yet: Vermintide
     1's well takes damage and is destroyed (its `damage taken` and `destroyed` events), which is for the mission's flow.
-  - [ ] check the well in the editor: its place, the water's height, its materials
-  - three units of unknown name: `2a8e5fd329b60bd9` at -8.00 0.75, `6eaf53736184d337` at -19.00 -7.23,
+  - [x] the second well (`6eaf53736184d337` at -19.00 -7.23), which the flow defends as it does the first: ported as
+    `levels/mini-missions-v1-port/well_watch/units/well_02`, with two materials ported, one with a texture that is only in
+    other levels' bundles
+  - [ ] check the wells in the editor: their places, the water's height, their materials
+  - a unit of unknown name:
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37
   - the potion rack trophies (`trophy_potion_rack_t1` to `t3`), which aren't needed

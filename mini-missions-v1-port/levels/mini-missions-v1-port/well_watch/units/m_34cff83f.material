@@ -1,0 +1,11 @@
+material_contexts = {
+	surface_material = "stone"
+}
+parent_material = "shaders/basic_parallax"
+textures = {
+	texture_map_073106ab = "levels/mini-missions-v1-port/well_watch/units/textures/well_02_df_391e5661"
+	texture_map_210ab329 = "units/textures/g/generic_brick_rough_01_hm"
+	texture_map_4068ab27 = "levels/mini-missions-v1-port/well_watch/units/textures/well_02_ma_f233a926"
+	texture_map_535bc097 = "units/textures/detail_textures/detail_stone_nm"
+	texture_map_8f9ecaf5 = "units/textures/g/generic_brick_rough_01_nm"
+}
