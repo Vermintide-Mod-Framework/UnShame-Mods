@@ -92,6 +92,22 @@ def decode_sky(dds):
     return bytes(header) + bytes(out)
 
 
+# Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik: environment/holly_cemetery_01 and
+# holly_forest_ambush_01) keep Vermintide 1's sun and sky at the same scale, but have their own camera, fog and ambient
+# light: an exposure of 0.045 that the new eye adaptation holds in a narrow range, where Vermintide 1 has 0.2 to 0.5 and lets
+# it range from 0.01 to 30; two height fogs with a fog colour 20 to 60 times as bright as Vermintide 1's and no volumetric
+# extinction; and an ambient tint about 3 times Vermintide 1's. A level converted with a remake (--remake) takes these from
+# its default setting.
+REMAKE_VARIABLES = [
+    'ambient_tint', 'ambient_tint_top', 'bloom_lens_dirt_amount', 'bloom_threshold_offset_falloff', 'emissive_intensity',
+    'emissive_particle_intensity', 'exposure', 'eye_adaptation_enabled', 'eye_adaptation_speed_min_max',
+    'eye_adaptation_use_new', 'eye_intensity', 'fog0_settings', 'fog1_settings', 'skydome_fog_height_falloff',
+    'volumetric_ambient_multiplier', 'volumetric_distance', 'volumetric_extinction', 'volumetric_global_light_multiplier',
+    'volumetric_local_light_multiplier', 'volumetric_phase',
+]
+# The setting that fades the screen to black, which keeps its own
+NOT_REMADE = {'death_zone'}
+
 # Settings Vermintide 2's game looks for that Vermintide 1's inn doesn't have, and the inn's setting that is copied for them.
 # An end zone blends the level's environment to waystone_environment_01 when it opens.
 ADDED_SETTINGS = {'waystone_environment_01': 'default'}
@@ -177,8 +193,35 @@ class Environment:
             self.settings.append((name, values, weights))
 
 
+def apply_remake(settings, content_dir, remake, report):
+    """Gives each setting but the death zone's the camera, fog and ambient light of a Vermintide 2 remake's default setting,
+    with Vermintide 1's fog colour made as bright as the remake's."""
+    other = sjson.loads(open(os.path.join(content_dir, remake + '.shading_environment'), encoding='utf8').read())
+    source = other['settings']['default']['variables']
+    fog_brightness = sum(source['fog_color']) / 3
+
+    for name, setting in settings.items():
+        if name in NOT_REMADE:
+            continue
+
+        variables = setting['variables']
+
+        for k in REMAKE_VARIABLES:
+            if k in source:
+                variables[k] = copy.deepcopy(source[k])
+
+        fog = variables.get('fog_color')
+
+        if fog and sum(fog) > 0:
+            scale = fog_brightness / (sum(fog) / 3)
+            variables['fog_color'] = [_float(c * scale) for c in fog]
+
+    report.append('The settings but %s have the camera, fog and ambient light of %s\'s default setting, with their own fog '
+                  'colour made as bright as its: %s.' % (', '.join(sorted(NOT_REMADE)), remake, ', '.join(REMAKE_VARIABLES)))
+
+
 def convert(vt1_dir, content_dir, sdk_dir, strings_path, package=INN_PACKAGE, environment=ENVIRONMENT,
-            texture_folder=TEXTURE_FOLDER):
+            texture_folder=TEXTURE_FOLDER, remake=None):
     """The inn's brighter exposure and its look in the Bridge of Shadows are for the inn's package only."""
     inn = package == INN_PACKAGE
     data, source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package),
@@ -267,6 +310,9 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path, package=INN_PACKAGE, en
 
         report.append('Setting waystone_environment_01 has the keep\'s look of the Bridge of Shadows: %s.' % ', '.join(WAYSTONE_EFFECTS))
 
+    if remake:
+        apply_remake(settings, content_dir, remake, report)
+
     for old, new in sorted(RENAMED.items()):
         report.append('%s is %s in Vermintide 2.' % (old, new))
 
@@ -312,10 +358,12 @@ def main():
     parser.add_argument('--package', default=INN_PACKAGE, help='the package of Vermintide 1 that has the environment')
     parser.add_argument('--vt1-environment', default=ENVIRONMENT, help='the environment of the package to convert')
     parser.add_argument('--texture-folder', default=TEXTURE_FOLDER, help='the resource folder for textures taken from Vermintide 1')
+    parser.add_argument('--remake', help='a Vermintide 2 remake\'s environment (as environment/holly_cemetery_01) to take '
+                                         'the camera, fog and ambient light from')
     args = parser.parse_args()
 
     environment, dds, report = convert(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.package,
-                                       args.vt1_environment, args.texture_folder)
+                                       args.vt1_environment, args.texture_folder, args.remake)
     os.makedirs(os.path.dirname(os.path.abspath(args.environment)), exist_ok=True)
 
     with open(args.environment, 'w', encoding='utf8', newline='\n') as f:
