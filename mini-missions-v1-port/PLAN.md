@@ -33,7 +33,12 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   sky stays decoded.
 - [ ] Navigation: generate the nav mesh in the editor.
 - [ ] What Vermintide 2 doesn't have:
-  - the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: port it with `port_unit.py`
+  - [x] the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: ported by `port_unit.py` as
+    `levels/mini-missions-v1-port/well_watch/units/well`, its two meshes on their nodes, 7 of its 9 materials Vermintide 2's,
+    the roof's shingle material ported, and the water Vermintide 2's `units/materials/d/drachenfels_water_01` (Vermintide 1's
+    is made with its own water shader). Players collide with the convex hull of its main mesh. It has no flow yet: Vermintide
+    1's well takes damage and is destroyed (its `damage taken` and `destroyed` events), which is for the mission's flow.
+  - [ ] check the well in the editor: its place, the water's height, its materials
   - three units of unknown name: `2a8e5fd329b60bd9` at -8.00 0.75, `6eaf53736184d337` at -19.00 -7.23,
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37

@@ -108787,6 +108787,50 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "6ee0c03f-b75a-55d4-a347-8df07b40bd6a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "well_vt1_2678"
+			OverridePoses = {
+			}
+			Path = "levels/mini-missions-v1-port/well_watch/units/well"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 11.250003814697266
+				Y = 24.424148559570312
+				Z = -0.03533700108528137
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				aggro_modifier_active = 30
+				aggro_modifier_passive = 90
+				ai_slots_count = 6
+				health = 225
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini-missions-v1-port/well_watch/units/well"
+		}
+		{
+			Cameras = {
+			}
 			Id = "90f2d720-d5c5-59b0-857e-3c455cb1c87b"
 			Layer = "Default"
 			Lights = {
@@ -204374,6 +204418,40 @@ units = [
 			1
 		]
 		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			aggro_modifier_active = 30
+			aggro_modifier_passive = 90
+			ai_slots_count = 6
+			health = 225
+		}
+		id = "6ee0c03f-b75a-55d4-a347-8df07b40bd6a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "well_vt1_2678"
+		pos = [
+			11.250003814697266
+			24.424148559570312
+			-0.03533700108528137
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/mini-missions-v1-port/well_watch/units/well"
 	}
 	{
 		cameras = {

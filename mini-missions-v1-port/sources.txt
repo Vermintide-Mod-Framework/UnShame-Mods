@@ -296,6 +296,14 @@ levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_hmap.texture
 levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_mat.material
 levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_mat0.raw
 levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_mat0.texture
+levels/mini-missions-v1-port/well_watch/units/m_42cf31fc.material
+levels/mini-missions-v1-port/well_watch/units/textures/well_df_7725b63b.dds
+levels/mini-missions-v1-port/well_watch/units/textures/well_df_7725b63b.texture
+levels/mini-missions-v1-port/well_watch/units/textures/well_ma_3be2bacd.dds
+levels/mini-missions-v1-port/well_watch/units/textures/well_ma_3be2bacd.texture
+levels/mini-missions-v1-port/well_watch/units/well.bsi
+levels/mini-missions-v1-port/well_watch/units/well.physics
+levels/mini-missions-v1-port/well_watch/units/well.unit
 levels/mini-missions-v1-port/well_watch/world.level
 script_flow_nodes/foundation/debug_print.script_flow_nodes
 script_flow_nodes/foundation/editor_render_cubemap.script_flow_nodes
@@ -413,6 +421,7 @@ shaders/skydome_tiling_clouds_hdr.material
 shaders/spider_web.material
 shaders/sun_primary.material
 shaders/sun_secondary.material
+shaders/water/basic_water_no_op.material
 shaders/water/basic_water_simplified_ocean_reikwald.material
 shaders/weapons/first_person_weapon_glass.material
 shaders/weapons/weapon_glass.material
@@ -1347,6 +1356,7 @@ units/materials/d/default_ladder.material
 units/materials/d/default_material.material
 units/materials/d/default_red.material
 units/materials/d/docks_backdrop_pier_01.material
+units/materials/d/drachenfels_water_01.material
 units/materials/e/editor_mesh_mtr.material
 units/materials/e/empire_banners_still_01.material
 units/materials/f/fine_wood.material
@@ -2816,10 +2826,16 @@ units/textures/w/fine_wood_df.png
 units/textures/w/fine_wood_df.texture
 units/textures/w/fine_wood_nm.png
 units/textures/w/fine_wood_nm.texture
+units/textures/w/water_2_nm.png
+units/textures/w/water_2_nm.texture
 units/textures/w/water_a_nm.png
 units/textures/w/water_a_nm.texture
+units/textures/w/water_hm.png
+units/textures/w/water_hm.texture
 units/textures/w/water_honduras_01_nm.png
 units/textures/w/water_honduras_01_nm.texture
+units/textures/w/water_nm.png
+units/textures/w/water_nm.texture
 units/textures/w/window_inside_room_01_df.png
 units/textures/w/window_inside_room_01_df.texture
 units/textures/w/wood_beams_worn_01_df.png
