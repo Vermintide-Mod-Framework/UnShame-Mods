@@ -56,6 +56,11 @@ A unit of another level is ported from its package, with `--package`; `--solid` 
 Vermintide 2 has are used as they are, and those it doesn't are ported or, when made with Vermintide 1's own shaders, given a
 Vermintide 2 material in `MATERIAL_SUBSTITUTES`.
 
+Some units Vermintide 2 has only have its red placeholder material (`units/materials/d/default_red`), such as Vermintide 1's
+tunnel rocks. `--materials-only` ports just a unit's Vermintide 1 materials and prints each slot's, for the level's placements
+of the unit to use instead (the placement's `materials`, and `MaterialSlots` in the editor's metadata). A material whose parent
+Vermintide 2 doesn't have is not ported, and has to be made by hand.
+
 `compiled_flow.py` prints a level's flow: its events, the script functions it calls with their values, its level units with
 their flow events and inputs, and what each node connects to:
 

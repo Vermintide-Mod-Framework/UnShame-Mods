@@ -516,6 +516,36 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
     return report
 
 
+def port_materials(vt1_dir, content_dir, unit_hash, mod_dir, folder, package=INN_PACKAGE):
+    """Ports only a unit's materials, for a unit Vermintide 2 has with other materials, as the tunnel pieces Vermintide 2
+    gives its red placeholder material: a level's placements of the unit can use them instead of the unit's own.
+    Returns ({slot hash32: material resource}, report lines). Materials are named m_ and their hash's top half."""
+    unit_type, material_type = name_hash('unit'), name_hash('material')
+    unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
+    content = ContentMaterials(content_dir)
+    content.textures = {h: n for h, n in read_resource_names(content_dir, 'texture').items()}
+    data = resources(vt1_dir, {(material_type, m) for _, m in unit_data['materials']}, package)
+    out, report = {}, []
+
+    for slot, material_hash in unit_data['materials']:
+        if material_hash in content.names:
+            out[slot] = content.names[material_hash]
+            continue
+
+        name = 'm_%08x' % (material_hash >> 32)
+
+        def texture_name(kind, texture_h):
+            return '%s_%s_%08x' % (name, kind, texture_h >> 32)
+
+        material, lines = port_material(vt1_dir, package, content, material_hash, data[(material_type, material_hash)],
+                                        mod_dir, folder, texture_name)
+        report.extend(lines)
+        write(os.path.join(mod_dir, folder, name + '.material'), sjson.dumps(material))
+        out[slot] = '%s/%s' % (folder, name)
+
+    return out, report
+
+
 def read_resource_names(root, ext):
     """{hash: name} of the resources of a kind under a folder."""
     names = {}
@@ -539,7 +569,21 @@ def main():
     parser.add_argument('name', help='the name to give the unit')
     parser.add_argument('--package', default=INN_PACKAGE, help='the package of Vermintide 1 that has the unit')
     parser.add_argument('--solid', action='store_true', help='players collide with the unit, as with a wall')
+    parser.add_argument('--materials-only', action='store_true',
+                        help='port only the unit\'s materials, for placements of a unit Vermintide 2 has (name is unused)')
     args = parser.parse_args()
+
+    if args.materials_only:
+        materials, report = port_materials(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder,
+                                           args.package)
+
+        for line in report:
+            print(line)
+
+        for slot, material in materials.items():
+            print('Slot %08x: %s' % (slot, material))
+
+        return
 
     for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
                      args.package, args.solid):
