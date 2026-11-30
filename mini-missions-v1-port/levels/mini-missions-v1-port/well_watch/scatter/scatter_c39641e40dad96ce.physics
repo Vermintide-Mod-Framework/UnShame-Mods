@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_scatter_c39641e40dad96ce"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_scatter_c39641e40dad96ce"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

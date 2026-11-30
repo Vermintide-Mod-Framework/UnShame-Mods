@@ -16,21 +16,22 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   over 75 m. `port_terrain.py` made it a Vermintide 2 terrain unit,
   `levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain`, which the level has in its place, with Vermintide 2's
   three-layer terrain material (`shaders/honduras_terrain_3_blend`).
-- [ ] The terrain where it isn't under other ground: a spike near the stairs by the torch, where Vermintide 1 has none, and
-  a white grid over the red layer's ground (Vermintide 1's cracked dirt), which may be the editor's overlay of the selected
-  terrain. The compiled terrain has no holes: no cell has PhysX's hole material, and its samples' material bytes are 0 to 3.
-- [ ] The grass: Vermintide 1's scatter (20), which isn't converted.
+- [x] The terrain was turned north to south: Vermintide 2's raw images have their rows the other way along y than compiled
+  samples. Fixed; it may be what looked like missing holes and the spike by the stairs (where Vermintide 1 has stairs down).
+- [ ] Holes: to check again in the editor after the fix. The compiled terrain has none to carry over: no cell has PhysX's
+  hole material, its samples' material bytes are 0 to 3, and the flags after the samples are the same in dwarf_fest's.
+- [x] The grass and other scatter: all 20 pools, 2374 instances, in groups of the units they were painted on (2149 on the
+  terrain). 15 pools are Vermintide 2's brushes; the other 5 are ported (`levels/mini-missions-v1-port/well_watch/scatter`),
+  with Vermintide 2's grass parent `shaders/env_veg_foliage_grass` for their parent, which Vermintide 2 doesn't have.
+- [ ] Check the scatter in the editor.
 - [ ] Check the terrain in the editor: that it meets the units standing on it, and its layers. Its blend map is made from
   the cells' physics materials, a layer a cell, so the layers' edges are softer than painted. Which of the three blend masks
   is the red and which the green layer's is not known; the cobblestone one is the blue layer's.
-- [ ] The light, now with the camera, fog and ambient light of Vermintide 2's remake of Garden of Morr
-  (`environment/holly_cemetery_01`, `--remake`), Vermintide 1's sun and sky, and Vermintide 1's fog colour made as bright
-  as the remake's: to check in the editor against Vermintide 1's look (overcast, teal fog). Before, the sky was pitch black
-  in the editor. The sky texture is right (grey clouds and the moon, decoded from
-  RGBM), but the default setting's sky tint (0.03) and intensity (1.4) make it about 0.007, and its sun is about 90 times
-  dimmer than the keep's: Well Watch is lit as at night, with the exposure 0.5 the inn's conversion also keeps. To check
-  against how Vermintide 1 shows it. Vermintide 2's `skydome` and `skydome_hdr` materials are the same HDR shader, so the
-  sky stays decoded.
+- [x] The light: the camera, fog and ambient light of Vermintide 2's remake of Garden of Morr
+  (`environment/holly_cemetery_01`, `--remake`), Vermintide 1's sun and sky, Vermintide 1's fog colour made as bright as
+  the remake's, and the fog as thick at the ground as Vermintide 1's (the remake's height fogs and global extinction for
+  the rest). The user found it good, then the fog thinner than Vermintide 1's, which the last change is for.
+- [ ] Check the fog's thickness again.
 - [ ] Navigation: generate the nav mesh in the editor.
 - [ ] What Vermintide 2 doesn't have:
   - [x] the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: ported by `port_unit.py` as
@@ -46,7 +47,7 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37
   - the potion rack trophies (`trophy_potion_rack_t1` to `t3`), which aren't needed
-- [ ] Not converted: the trigger, the 2 stories, the scatter.
+- [ ] Not converted: the trigger, the 2 stories.
 - [ ] The flow, rebuilt in the editor from Vermintide 1's: its events, objectives, the wells' damage and destruction, the
   dialogue, sounds, damage and location volumes, and the terror events it starts.
 - [ ] The terror events (`courtyard_*` in Vermintide 1's `terror_event_blueprints`) and their hordes.
@@ -59,4 +60,4 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
 
 ## Status
 
-Next: check the level in the editor, then the well.
+Next: check the terrain, holes, scatter, wells and fog in the editor.
