@@ -32,7 +32,8 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   the remake's. The fog is the remake's two height fogs, which end 44 m up, so the sky shows through. Uniform fog
   (volumetric_extinction) covered the building and the sky, so it is 0.
 - [x] The fog's thickness, set by eye in the shading environment (not by the converter): the lower height fog's falloff is
-  262 instead of the remake's 523.899, which makes the fog at the ground about 1.6 times the remake's.
+  380 instead of the remake's 523.899, which makes the fog at the ground about 1.25 times the remake's (262, 1.6 times,
+  was too thick).
 - [ ] Check the fog's thickness again in the editor.
 - [ ] Navigation: generate the nav mesh in the editor.
 - [ ] What Vermintide 2 doesn't have:
