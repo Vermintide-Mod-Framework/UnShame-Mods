@@ -169,7 +169,7 @@ Nodes = [
 				Name = "Show"
 				Type = "bool"
 				Variable = {
-					Class = "Stingray.Flow.InVariableBool"
+					Class = "Stingray.Flow.InVariableBoolean"
 					Value = true
 				}
 			}
@@ -212,7 +212,7 @@ Nodes = [
 				Name = "Show"
 				Type = "bool"
 				Variable = {
-					Class = "Stingray.Flow.InVariableBool"
+					Class = "Stingray.Flow.InVariableBoolean"
 					Value = false
 				}
 			}

@@ -92,9 +92,17 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     unit: `lua_on_damage_taken` and `lua_on_death` send `damage taken` and `destroyed` to the level, `enable` and
     `disable` show and hide the health bar. Left out: Vermintide 1 synced the health bar to clients who join later. The
     data and flow are written by hand: porting the wells again with `port_unit.py` would lose them.
-  - [ ] The level flow, written by a converter from Vermintide 1's compiled flow, with the trigger and the 2 stories (the
-    intro camera flyover, which the user wants ported). Left out: the golden dice and the challenge counter
-    (`flow_callback_increment_goal_mission_data_counter`), which Vermintide 2 doesn't have.
+  - [x] The level flow, written into `world.level` by `port_flow.py` (red_moon_inn/tools) as the editor's flow graph, with
+    the trigger by the coach: 182 nodes, 216 connections. The editor writes the flow the game runs when the level is saved,
+    so the level has to be opened and saved in the editor before the flow runs. Left out: the golden dice and the challenge
+    counter (`flow_callback_increment_goal_mission_data_counter`), which Vermintide 2 doesn't have, Vermintide 1's
+    `render_static_shadows`, and the two sound sources the gate's breaking turns on, which became `wwise_source` units with
+    no flow. Not known: which of a compare node's five outs is which; Well Watch's one compare node fails the level when
+    the count of destroyed wells is 2, the most it reaches, which equal and greater-or-equal both do.
+  - [ ] Check the flow in the editor: open the level, look at the flow graph, and save it.
+  - [ ] The 2 stories (the intro camera flyover, which the user wants ported): the flow's story node is there, pointing at
+    the story that is still to be converted.
+  - [ ] The flow's sounds and dialogue are Vermintide 1's, which Vermintide 2 doesn't have: they play nothing.
 - [ ] To decide: how the mission is started and listed in the game.
 
 ## Status
