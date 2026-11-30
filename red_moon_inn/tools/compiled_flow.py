@@ -110,7 +110,9 @@ class Flow:
         return self.memory[pos:end].decode('utf8', 'replace')
 
     def value(self, variable_type, pos):
-        """The value a node's memory starts with at pos."""
+        """The value a node's memory starts with at pos. A value that isn't set has no place (0xffffffff)."""
+        if pos == 0xffffffff:
+            return 'not set'
         if variable_type == 7:
             return repr(self.memory_string(pos))
         if variable_type == 5:
@@ -218,6 +220,17 @@ def describe(flow, names, unit_names):
             out_events = [names.get(flow._u32(w[6] + 4 * n), '%08x' % flow._u32(w[6] + 4 * n)) for n in range(w[5])]
             lists = flow.target_lists(k, 11)
 
+            # The unit's flow inputs set in the level: a name (32 bit hash), where its value is in memory (no place:
+            # not set) and its size. A string's size is 128.
+            inputs = []
+
+            for n in range(w[7]):
+                name_h, at, size = struct.unpack_from('<3I', flow.data, w[8] + 12 * n)
+                value = flow.value(7 if size == 128 else 5, at)
+                inputs.append('%s = %s' % (names.get(name_h, '%08x' % name_h), value))
+
+            if inputs:
+                line += ' (%s)' % ', '.join(inputs)
             if in_events:
                 line += ' in: ' + ', '.join(in_events)
             if out_events:
