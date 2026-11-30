@@ -1,0 +1,40 @@
+materials = {
+	default = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_mat"
+}
+terrains = {
+	terrain = {
+		base_material = "default"
+		height = [
+			0
+			200.0030517578125
+		]
+		layers = [
+			{
+				file = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_hmap"
+				resolution = 128
+				type = "hmap"
+			}
+			{
+				file = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain_mat0"
+				materials = [
+				]
+				resolution = 128
+				type = "material"
+			}
+		]
+		node = "rp"
+		size = [
+			75.59055118110236
+			75.59055118110236
+		]
+		surface_properties = {
+			surface_material = {
+				alpha = "dirt"
+				base = "stone"
+				blue = "stone"
+				green = "grass"
+				red = "dirt"
+			}
+		}
+	}
+}

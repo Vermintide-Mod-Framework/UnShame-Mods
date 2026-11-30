@@ -6208,6 +6208,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "bdc2d5b9-9050-5f55-aa24-a33bf18ca2be"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "well_watch_terrain_vt1_137"
+			OverridePoses = {
+			}
+			Path = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -8
+				Y = 0.75
+				Z = -11
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain"
+		}
+		{
+			Cameras = {
+			}
 			Id = "323c15e7-87b5-500f-b600-cb4f81c2b3c3"
 			Layer = "Default"
 			Lights = {
@@ -127113,6 +127153,36 @@ units = [
 			1
 		]
 		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "bdc2d5b9-9050-5f55-aa24-a33bf18ca2be"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "well_watch_terrain_vt1_137"
+		pos = [
+			-8
+			0.75
+			-11
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain"
 	}
 	{
 		cameras = {

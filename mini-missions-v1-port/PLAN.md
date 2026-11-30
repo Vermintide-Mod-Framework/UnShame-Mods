@@ -12,11 +12,13 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
 - [x] Its environment, `environment/courtyard_02`, converted to `levels/mini-missions-v1-port/well_watch/environment/well_watch`,
   with Vermintide 1's light probes and sky. The sky is decoded from RGBM to 16 bit floats.
 - [ ] Check the level in the editor: reload it, look at the sky and the light, and save it.
-- [ ] The terrain, which is missing: Vermintide 1's ground is a terrain unit (`2a8e5fd329b60bd9`, at -8.00 0.75 -11.00).
-  It holds a 129 by 129 PhysX heightfield, its collision, and its material (`0f4cbeead525b553`) blends 13 textures, such
-  as `generic_ground_cobblestone_01`, `forest_ground_path_01` and stone detail, with a shader Vermintide 2 doesn't have.
-  Vermintide 2's terrain units (such as `levels/honduras_dlcs/dwarf_fest/level/dwarf_fest_terrain`) are a `terrains` block
-  with a raw 16 bit heightmap, a raw material blend map and a terrain material, and a `height_field` actor.
+- [x] The terrain: Vermintide 1's ground is a terrain unit (`2a8e5fd329b60bd9`, at -8.00 0.75 -11.00), 128 by 128 samples
+  over 75 m. `port_terrain.py` made it a Vermintide 2 terrain unit,
+  `levels/mini-missions-v1-port/well_watch/terrain/well_watch_terrain`, which the level has in its place, with Vermintide 2's
+  three-layer terrain material (`shaders/honduras_terrain_3_blend`).
+- [ ] Check the terrain in the editor: that it meets the units standing on it, and its layers. Its blend map is made from
+  the cells' physics materials, a layer a cell, so the layers' edges are softer than painted. Which of the three blend masks
+  is the red and which the green layer's is not known; the cobblestone one is the blue layer's.
 - [ ] The light: the sky is pitch black in the editor. The sky texture is right (grey clouds and the moon, decoded from
   RGBM), but the default setting's sky tint (0.03) and intensity (1.4) make it about 0.007, and its sun is about 90 times
   dimmer than the keep's: Well Watch is lit as at night, with the exposure 0.5 the inn's conversion also keeps. To check
