@@ -179156,7 +179156,7 @@ flow = {
 					type = "bool"
 				}
 				camera = {
-					node = "c08aeb02-02db-5011-9963-d1ffec64fba5"
+					node = "2e210110-6eeb-5563-afd7-533da5598e80"
 					type = "unit"
 					variable = "unit"
 				}
@@ -179378,25 +179378,6 @@ flow = {
 			variable_values = {
 				set_unit = {
 					id = "1f8c9c86-4abd-5f3b-8be3-e1a3bd13fa77"
-				}
-				unit = null
-			}
-		}
-		{
-			id = "c08aeb02-02db-5011-9963-d1ffec64fba5"
-			in_event_index = [
-			]
-			out_event_index = [
-			]
-			out_variables = {
-				unit = {
-					type = "unit"
-				}
-			}
-			type = "level_unit"
-			variable_values = {
-				set_unit = {
-					id = "8b812e8a-bea3-57b6-8cd2-d60e04ea3f36"
 				}
 				unit = null
 			}
