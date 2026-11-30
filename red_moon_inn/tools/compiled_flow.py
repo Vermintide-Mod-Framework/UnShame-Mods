@@ -23,7 +23,7 @@ number: the node's index, and the index of the node's input event times 65536.
 
 An input that comes from another node's output has that output's place in memory.
 """
-import argparse, os, re, struct
+import argparse, json, os, re, struct
 
 import compiled_level
 import vt1_bundles
@@ -39,23 +39,36 @@ HEADER_EVENT_TABLE = 3
 HEADER_LENGTH = 19
 HEADER_MEMORY = 20
 
-# The number of a node's type, found from levels compiled by the Vermintide 2 SDK. Event nodes are all 0.
-TYPES = {
-    0: 'event',
-    6: 'delay',
-    10: 'level_unit',
-    17: 'custom_script_node',
-    19: 'once',
-    20: 'relay',
-    31: 'compare_node',
-    35: 'trigger',
-    36: 'compare_objects',
-    39: 'flow_subroutine',
-    44: 'sequence',
-    55: 'branch',
-    67: 'max',
-    170: 'timer_node',
+# The numbers of the kinds of node, from flow_node_types.py: what the Vermintide 2 SDK compiles them to. Vermintide 1's
+# nodes up to 46 match these: its inn's Level Story nodes (46) have the indices of its 8 stories, its Level Particle Effect
+# nodes (32) those of its effects, and it has a Trigger node (35) for each of its triggers. Higher numbers are Vermintide
+# 2's, and may name other kinds in Vermintide 1.
+# The test level can't have nodes that need a unit, effect, story or shape set; their numbers are from the inn mod's level
+# and the keep, compiled with their source.
+FOUND_IN_LEVELS = {
+    'custom_script_node': 17,
+    'level_unit': 10,
+    'trigger': 35,
+    'level_particle_effect': 32,
+    'level_story': 46,
 }
+
+
+def read_types():
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'flow_node_types.json'), encoding='utf8') as f:
+        found = json.load(f)['types']
+
+    found.update(FOUND_IN_LEVELS)
+    types = {}
+
+    for name, number in sorted(found.items()):
+        if number is not None:
+            types[number] = name if number not in types else types[number] + ' / ' + name
+
+    return types
+
+
+TYPES = read_types()
 
 # The types of variables
 VARIABLE_TYPES = {1: 'unit', 4: 'vector3', 5: 'float', 6: 'bool', 7: 'string'}
@@ -172,13 +185,20 @@ def describe(flow, names, unit_names):
         return ' | '.join(', '.join('%d' % n if e == 0 else '%d:%d' % (n, e) for n, e in l) for l in lists)
 
     lines = []
+    first_at = {}
+
+    for k, (start, _) in enumerate(flow.nodes):
+        first_at.setdefault(start, k)
 
     for k, (start, _) in enumerate(flow.nodes):
         node_type = flow._u32(start)
         w = flow.words(k)
         name = TYPES.get(node_type, 'type %d' % node_type)
 
-        if node_type == 17:
+        # Data nodes and Relay Unit have no node of their own: their place is another node's
+        if first_at[start] != k:
+            line = 'shares its place with node %d: one of them is a data node or Relay Unit' % first_at[start]
+        elif node_type == 17:
             function, ins, outs, lists = flow.script_node(k)
             args = ', '.join('%s = %s' % (n, outputs.get(at) or flow.value(t, at)) for t, at, n in ins)
             returns = ', '.join(names.get(h, '%08x' % h) for _, _, h in outs)
@@ -202,6 +222,16 @@ def describe(flow, names, unit_names):
                 line += ' in: ' + ', '.join(in_events)
             if out_events:
                 line += ' out: ' + ', '.join('%s => %s' % (e, targets(lists[n:n + 1])) for n, e in enumerate(out_events))
+        elif name in ('relay', 'once', 'randomize'):
+            line = '%s => %s' % (name, targets(flow.target_lists(k, 3)))
+        elif name == 'delay':
+            line = 'delay %s s => %s' % (flow.value(5, w[2]), targets(flow.target_lists(k, 3)))
+        elif name == 'level_story':
+            line = 'level_story %d' % w[2]
+        elif name == 'level_particle_effect':
+            line = 'level_particle_effect %d' % w[2]
+        elif name == 'debug_print':
+            line = 'debug_print %s' % flow.value(7, w[3])
         else:
             line = '%s: %s' % (name, ' '.join(str(x) for x in w[1:]))
 

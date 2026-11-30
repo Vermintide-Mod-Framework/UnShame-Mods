@@ -39,6 +39,16 @@ its name. It writes the unit's source files to a folder of the mod: its mesh, ma
 
     python port_unit.py "<Vermintide 1>" "<Modding Tools Content>/content" <unit hash> .. levels/red_moon_inn/units <name>
 
+A level's flow isn't converted. `compiled_flow.py` prints it, so that it can be built again in the editor: its events, the
+script functions it calls with their values, its level units with their flow events, and what each node connects to:
+
+    python compiled_flow.py "<Vermintide 1>" "<Modding Tools Content>/content" vt1_strings.txt <package> <level>
+
+The numbers of the kinds of flow node come from `flow_node_types.json`, which `flow_node_types.py` makes by compiling a test
+level with the Vermintide 2 SDK (a few minutes):
+
+    python flow_node_types.py "<Vermintide 2 SDK>" <work folder>
+
 `compiled_level.py` says how the compiled level was read. Its fields were found by comparing Vermintide 2's keep, which is
 compiled in Vermintide 2's bundles and in source in the Content: both games' compiled levels are laid out the same way, with a few
 differences.
