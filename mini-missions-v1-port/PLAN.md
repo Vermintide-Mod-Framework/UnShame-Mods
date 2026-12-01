@@ -118,7 +118,8 @@ Rules for every step:
 - [x] The 5 ported scatter units have no collision, as Vermintide 2's brushes have none (2026-12-01). `port_unit.py`
   had given them a mesh actor for shots and queries, and the nav mesh generator made a hole at each instance.
   `port_unit.py --no-collision` ports a unit without one.
-- [ ] Generate Well Watch's nav mesh again, for the holes the scatter left.
+- [x] Well Watch's nav mesh generated again by the user, after the scatter's collision was taken off (2026-12-01).
+- [ ] Check in the editor that the nav mesh has no holes at the scatter.
 - [ ] Check the scatter in the editor.
 - [ ] Check the terrain in the editor: that it meets the units standing on it, and its layers. Its blend map is made from
   the cells' physics materials, a layer a cell, so the layers' edges are softer than painted. Which of the three blend masks
