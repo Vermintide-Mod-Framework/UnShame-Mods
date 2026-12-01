@@ -1,13 +1,13 @@
 common = {
 	input = {
-		filename = "levels/mini-missions-v1-port/well_watch/materials/textures/m_01774eb0_ma_3e85b60c"
+		filename = "levels/mini-missions-v1-port/well_watch/materials/textures/m_01774eb0_nm_36f93a43"
 	}
 	output = {
 		apply_processing = false
-		category = "texture_categories/environment_ma"
+		category = "texture_categories/environment_nm"
 		cut_alpha_threshold = 0.5
 		enable_cut_alpha_threshold = false
-		format = "DXT1"
+		format = "DXT5"
 		mipmap_filter = "kaiser"
 		mipmap_filter_wrap_mode = "mirror"
 		mipmap_keep_original = false

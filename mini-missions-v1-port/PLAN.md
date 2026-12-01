@@ -139,8 +139,10 @@ Rules for every step:
     `tunnels_rock_floor_01_1`, `tunnels_rock_shape_04_1` and `tunnels_segment_small_curve45_01_1`. Their placements use
     materials in `levels/mini-missions-v1-port/well_watch/materials` instead. The shape rock's is Vermintide 1's, ported
     (`port_unit.py --materials-only`). The other two were made by hand, because their Vermintide 1 parents aren't in
-    Vermintide 2: the floor rock's has the shape rock's parent with the floor rock's own Vermintide 1 textures (its two
-    masks, one ported, in the slots of the shape rock's two; a normal map there made it black), and the
+    Vermintide 2. The floor rock's is the rocks' next to it (`forest_rock_boulder_01_moss`, parent
+    `env_topdown_moss_unique`) with the floor rock's own normal map from Vermintide 1, ported, in its unique normal slot
+    (`texture_map_2ec31fb6`, the slot Vermintide 1's material had it in). The shape rock's parent didn't fit it: that
+    parent draws its top layer wherever the surface faces up, so the floor rock showed only mud wall. The
     tunnel piece's is Vermintide 2's blend of its tunnel wall into mud on top
     (`blend_top_tunnels_mud_wall_02_to_tunnels_mud_floor_01_world_scale`), with Vermintide 1's `tunnels_mud_wall_01` and
     `tunnels_mud_floor_01` textures.
