@@ -400,6 +400,25 @@ class FlowPort:
 
         definition, resource, in_event = found
         args = definition.get('args', {})
+
+        # A Wwise state group Vermintide 2 doesn't have (as Well Watch's level_mix_courtyard) makes Wwise log an error
+        # each time it is set, and does nothing
+        if function == 'WwiseFlowCallbacks.wwise_set_state':
+            group = next((self.value('string', pos) for t, pos, n in ins if n == 'group'), None)
+
+            if group not in self.state_groups():
+                self.report.append('Node %d: Wwise state group %s is not in Vermintide 2. Left out.' % (k, group))
+                return None
+
+        # An object set with nothing in it (as Well Watch's leave) is left out of the level when the editor saves it,
+        # and the game stops on turning on a set it doesn't have
+        if function == 'flow_callback_set_flow_object_set_enabled':
+            name = next((self.value('string', pos) for t, pos, n in ins if n == 'set'), None)
+            members = self.level['editor_metadata'].get('LevelObjectSets', {}).get('ObjectIdsBySetName', {})
+
+            if not members.get('flow_%s' % name):
+                self.report.append('Node %d: object set flow_%s has nothing in it. Left out.' % (k, name))
+                return None
         given = {name: (VARIABLE_TYPES.get(variable_type), pos) for variable_type, pos, name in ins}
         arguments, enums = [], []
 
@@ -467,6 +486,14 @@ class FlowPort:
                      'InEvents': in_events, 'IsQuery': query, 'Name': definition['name'],
                      'OutEvents': out_names, 'Resources': [], 'ReturnValues': returns, 'Width': 240})
         return node
+
+    def state_groups(self):
+        """The Wwise state groups Vermintide 2 has, from its Wwise project's metadata in the Content."""
+        if not hasattr(self, '_state_groups'):
+            text = open(os.path.join(self.content_dir, 'wwise', 'project.wwise_metadata'), encoding='utf8').read()
+            self._state_groups = set(sjson.loads(text)['state_groups'])
+
+        return self._state_groups
 
     def trigger_id(self, k):
         return str(uuid.uuid5(ID_NAMESPACE, 'trigger %s %d' % (self.level_resource, k)))
