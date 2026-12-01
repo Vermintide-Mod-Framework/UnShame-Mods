@@ -147,7 +147,8 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   adds them to it. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.
 - [x] Left out of the flow, as they stop the game or log an error and do nothing: the two `level_mix_courtyard` Wwise
   state nodes (Vermintide 2 has no such state group) and turning on the object set `flow_leave`, which is empty in both
-  games (Vermintide 2's editor leaves empty sets out of the level).
+  games (Vermintide 2's editor leaves empty sets out of the level). A save from an editor that had the level open from
+  before puts them back, so they were taken out again after the save on 2026-12-01.
 - [ ] Vermintide 1's other settings for Well Watch, not yet used: its conflict settings (`event_level_with_roaming`,
   which Vermintide 2 doesn't have), its loading screen and map position.
 - [ ] To decide: how the mission is started and listed in the game. The mod's `LevelSettings.well_watch` will take
