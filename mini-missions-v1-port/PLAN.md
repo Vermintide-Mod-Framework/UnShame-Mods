@@ -2,8 +2,91 @@
 
 Vermintide 1's short levels as missions of Vermintide 2: Well Watch first (`levels/courtyard_level`), then Waterfront
 (`docks_short_level`), Wheat and Chaff (`farm`), Black Powder (`bridge`) and Man the Ramparts (`city_wall_01`).
-The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); their flow is rebuilt by hand from what
-`compiled_flow.py` prints.
+The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`), their flow by `port_flow.py`.
+
+## Converting a level
+
+The steps Claude follows to convert one level without the user, worked out on Well Watch. The user is needed only at the
+end, for the steps only the editor or the game can do, so those wait until the level is otherwise done. Each level gets a
+section below, made from these steps when its conversion starts, with every step ticked or noted as it is done.
+
+| Level | Vermintide 1 package | Vermintide 1 level | Vermintide 1 environment | Level name here |
+| --- | --- | --- | --- | --- |
+| Well Watch | `resource_packages/levels/courtyard_level` | `levels/courtyard_level/world` | `environment/courtyard_02` | `well_watch` |
+| Waterfront | `resource_packages/levels/docks_short_level` | `levels/docks_short_level/world` | `environment/docks_short_01` | `waterfront` |
+| Wheat and Chaff | `resource_packages/levels/farm` | `levels/farm/world` | `environment/farm_01` | `wheat_and_chaff` |
+| Black Powder | `resource_packages/levels/bridge` | `levels/bridge/world` | `environment/bridge` | `black_powder` |
+| Man the Ramparts | `resource_packages/levels/city_wall` | `levels/city_wall_01/world` | `environment/city_walls_01` | `man_the_ramparts` |
+
+Rules for every step:
+- Commit and push after each step, on the branch the mod is on. Never force push.
+- Once the user has opened and saved a level in the editor, never convert it again: change its `world.level` in place.
+  Before changing it, check that the editor's last save didn't bring back what was taken out (a save from an editor that
+  had the level open from before does that).
+- Don't build while the user is in the editor.
+- Write what each step found or left out into the level's section. Where a choice was made for the user, say so there,
+  so they can change it.
+
+### Before the first level
+
+- [ ] Tool work, so that no step needs the editor:
+  - `port_flow.py` also writes the flow the game runs (the level's `flow`), as the editor does on save. Check it by
+    writing Well Watch's from its graph and comparing it with the flow the editor saved: they must be the same, apart from
+    order.
+  - The sounds (step 7) and the materials of red units (step 5) stay hand work for each level.
+- [ ] Vermintide 1's Lua source, for the settings each level has there: `Aussiemon/Vermintide-1-Source-Code`, cloned to
+  `E:\Git\Vermintide-1-Source-Code` (Well Watch's were read from it file by file).
+
+### Steps for one level
+
+1. **Set up.** `vmb add-level mini-missions-v1-port <level name>`. Add the level to `LEVELS` in
+   `scripts/mods/mini-missions-v1-port/mini-missions-v1-port.lua` and its folder's Lua files to the mod's package.
+2. **Environment.** `convert_environment.py` with the level's package and environment, into
+   `levels/mini-missions-v1-port/<level>/environment/<level>`. Start the fog from Well Watch's (the remake's two height fogs,
+   the lower one's falloff 262, `volumetric_extinction` 0), with Vermintide 1's fog colour.
+3. **Terrain.** Find the level's terrain unit in `convert_level.py`'s report (Vermintide 1's terrains are units of their
+   own). If there is one, `port_terrain.py` makes it a Vermintide 2 terrain, which step 4 places with `--substitute`.
+4. **Level.** `convert_level.py` with the package, level, level resource, shading environment and substitutes. Read the
+   report: every unit left out goes into the level's section, with what the mission needs from it.
+5. **Missing units and red units.**
+   - Units the mission needs (objectives, things the flow uses, anything players stand on): `port_unit.py`, with
+     `--solid` for what players collide with, and a substitute so step 4 places them. Then convert again (the level
+     hasn't been opened yet).
+   - Units Vermintide 2 has only with `default_red`: `port_unit.py --materials-only`, then the placements' `materials` and
+     `MaterialSlots`. A material whose parent Vermintide 2 doesn't have is made on the nearest Vermintide 2 parent: put
+     each texture in a slot of the same kind (colour, normal, mask, height), found from a Vermintide 2 material on that
+     parent, and check each mask's channels against that parent's graph. A texture of the wrong kind in a slot makes the
+     surface black.
+   - Decoration Vermintide 2 doesn't have is listed, not ported.
+6. **Flow, triggers and stories.** `compiled_flow.py` to read the flow, then `port_flow.py`. Everything it leaves out goes
+   into the level's section. For each object the flow uses (wells, gates, barrels, carried items), check that its unit has
+   Vermintide 1's unit data, extensions and unit flow (`port_unit.py` doesn't port these; the wells' were written by hand
+   from Vermintide 1's compiled unit).
+7. **Sounds.** Vermintide 1's banks don't load in Vermintide 2. For each Vermintide 1 event in the level's emitters and
+   flow, pick a Vermintide 2 event of the same kind, from a bank the game ships. An emitter unit (`wwise_source`) needs an
+   event Vermintide 2's levels use on emitters: a 2D event there logs "Invalid positioning". Add the banks to `wwise_dep`
+   of the mod's package and of the Content's level package. Dialogue lines are left as they are and listed.
+8. **Game logic**, from Vermintide 1's source:
+   - the terror events and random chunks the flow starts (`terror_event_blueprints.lua`), into
+     `<level>/terror_events.lua`
+   - their hordes (`conflict_settings.lua`), into `levels/mini-missions-v1-port/hordes.lua`, with Grimalackt's Onslaught
+     values on every difficulty where `onslaught.lua` has them
+   - the missions (`missions.lua`) into `missions.lua`, with their texts from Vermintide 1's `localization/game`
+   - pickups, surface material and locations (`level_settings.lua`) into `<level>/level_settings.lua`, with the
+     locations' texts
+   - any mechanic Vermintide 2 lacks: flag it in the level's section before writing a hook for it
+9. **Test-run setup in the Content** (outside the repo, listed in the level's section): `no_terror_events = false` and the
+   merge of `<level>/level_settings.lua` in `level_settings_mod_tools.lua`,
+   `scripts/settings/terror_events/terror_events_<level>.lua`, and the Lua files in `mod_tools.package`.
+10. **Check without the game.** Build the mod with vmb and read the whole output: every compile error and warning about the
+    level is fixed before going on. Then check the Lua files load: every breed, horde, mission, flow event and location
+    name they use exists in Vermintide 2's source or the mod.
+11. **Hand over to the user**, listing what only they can do:
+    - in the editor: open the level, generate the nav mesh (raster precision 0.15; seedpoints on surfaces that don't
+      connect), add ledges where rats should climb, save, and check what the level's section lists for the editor
+    - in the game: a test run, and the log or screenshots of what is wrong
+    After their save: check the save kept the flow, and take out again anything it brought back. Then read the test
+    run's newest log and fix what it shows, level by level.
 
 ## Well Watch
 
@@ -156,4 +239,5 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
 
 ## Status
 
-Next: check the terrain, holes, scatter, wells and fog in the editor.
+Next: the tool work before the first level, then Waterfront. Well Watch still waits on the user's checks in the editor
+(terrain, holes, scatter, wells, fog).
