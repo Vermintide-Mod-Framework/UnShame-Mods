@@ -931,8 +931,10 @@ table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 
 -- Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik) mix Chaos waves and elite squads into their events,
 -- and wait less between waves. The event gets the same:
---   After every third wave from the courtyard's vermin spawners, a Chaos wave comes from them: a medium one after a big
---   wave, a small one otherwise. The event waits for it as the remakes do.
+--   After every third wave from the courtyard's vermin spawners, a Chaos wave comes: a medium one after a big wave, a
+--   small one otherwise. The event waits for it as the remakes do. It comes from the ambush spawners, which are all
+--   hidden: Chaos marauders and fanatics have no animations for climbing or coming through windows, so the remakes give
+--   their Chaos waves hidden spawners of their own.
 --   With each large horde comes an elite squad from one of its spawners: plague monks, shielded stormvermin and Chaos
 --   warriors in turn.
 --   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
@@ -953,10 +955,15 @@ local function add(list, element)
 	list[#list + 1] = element
 end
 
+local CHAOS_SPAWNERS = {
+	"courtyard_a_ambush",
+	"courtyard_b_ambush",
+}
+
 local function add_chaos_wave(list, composition_type)
 	add(list, {
 		"event_horde",
-		spawner_id = "courtyard_vermin",
+		spawner_ids = CHAOS_SPAWNERS,
 		limit_spawners = 2,
 		composition_type = composition_type,
 	})

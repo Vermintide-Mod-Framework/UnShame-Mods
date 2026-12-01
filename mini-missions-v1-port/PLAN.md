@@ -184,9 +184,14 @@ Rules for every step:
   - [x] Chaos waves, elite squads and shorter waits, as Vermintide 2's Back to Ubersreik does with Vermintide 1's levels
     (the user asked, 2026-12-01, for Well Watch first). After the Onslaught changes, `terror_events.lua` remakes
     `courtyard_rolling_event`:
-    - After every third wave from `courtyard_vermin`, a Chaos wave from it: `event_medium_chaos` after a big spice wave,
+    - After every third wave from `courtyard_vermin`, a Chaos wave: `event_medium_chaos` after a big spice wave,
       `event_small_chaos` otherwise (10 in all). The event waits for it until fewer than 3 marauders and 3 fanatics are
-      left, or 20 seconds, as Horn of Magnus's door event does.
+      left, or 20 seconds, as Horn of Magnus's door event does. It comes from `courtyard_a_ambush` and
+      `courtyard_b_ambush` (7 spawners, all hidden), not `courtyard_vermin`, whose windows, gratings and manholes play
+      animations marauders and fanatics don't have (they only have `spawn_idle`). Event hordes use any spawner their
+      ids name (`spawner_system.lua`; pacing hordes send only clan rats and slaves to animated spawners), so Magnus gives
+      its Chaos waves hidden spawners of their own. The elite squads (plague monks, shielded stormvermin, Chaos warriors)
+      have every spawn animation.
     - With each `event_large` (8), an elite squad from one of its spawners: `plague_monks_small`,
       `storm_vermin_shields_small` and `chaos_warriors_small` in turn (the user's three).
     - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
