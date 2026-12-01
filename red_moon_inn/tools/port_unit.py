@@ -233,6 +233,19 @@ def dds_size(data):
     return size
 
 
+def keep_dds_format(settings, dds):
+    """Makes a texture's settings, copied from one of Vermintide 2's, keep the DDS as it is: no processing, and the
+    DDS's own format in the common output and in each platform's (Vermintide 2's give a platform a format of its own,
+    as BC7, which the compiler can't make from a DDS it doesn't process)."""
+    image_format = dds[84:88].decode()
+
+    for section in settings.values():
+        if isinstance(section, dict) and 'output' in section:
+            section['output']['format'] = image_format
+
+    settings['common']['output']['apply_processing'] = False
+
+
 def is_link(path):
     """A symbolic link or a junction."""
     if os.path.islink(path):
@@ -486,10 +499,8 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
         settings, kind = content.texture_settings(parent, texture_slot)
         resource = '%s/textures/%s' % (folder, texture_name(kind, texture_h))
         settings['common']['input']['filename'] = resource
-        output = settings['common']['output']
-        output['apply_processing'] = False
-        output['format'] = texture[84:88].decode()
-        output['streamable'] = False
+        keep_dds_format(settings, texture)
+        settings['common']['output']['streamable'] = False
         os.makedirs(os.path.dirname(os.path.join(mod_dir, resource)), exist_ok=True)
 
         with open(os.path.join(mod_dir, resource + '.dds'), 'wb') as f:

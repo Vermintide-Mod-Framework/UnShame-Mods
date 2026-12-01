@@ -1,6 +1,6 @@
 android = {
 	output = {
-		format = "A8R8G8B8"
+		format = "DXT5"
 	}
 }
 common = {
@@ -25,26 +25,26 @@ common = {
 }
 ios = {
 	output = {
-		format = "A8R8G8B8"
+		format = "DXT5"
 	}
 }
 ps4 = {
 	output = {
-		format = "DXT1"
+		format = "DXT5"
 	}
 }
 win32 = {
 	output = {
-		format = "DXT1"
+		format = "DXT5"
 	}
 }
 xb1 = {
 	output = {
-		format = "DXT1"
+		format = "DXT5"
 	}
 }
 xb12 = {
 	output = {
-		format = "DXT1"
+		format = "DXT5"
 	}
 }

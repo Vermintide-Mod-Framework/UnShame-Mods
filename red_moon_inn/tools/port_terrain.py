@@ -235,7 +235,8 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
         settings, kind = content.texture_settings(PARENT, slot)
         texture_resource = '%s/textures/%s_%s_%08x' % (folder, name, kind, texture_h >> 32)
         settings['common']['input']['filename'] = texture_resource
-        settings['common']['output'].update({'apply_processing': False, 'format': texture[84:88].decode(), 'streamable': False})
+        port_unit.keep_dds_format(settings, texture)
+        settings['common']['output']['streamable'] = False
         os.makedirs(os.path.dirname(os.path.join(mod_dir, texture_resource)), exist_ok=True)
 
         with open(os.path.join(mod_dir, texture_resource + '.dds'), 'wb') as f:

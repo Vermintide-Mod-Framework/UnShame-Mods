@@ -30,21 +30,21 @@ ios = {
 }
 ps4 = {
 	output = {
-		format = "BC7"
+		format = "DXT5"
 	}
 }
 win32 = {
 	output = {
-		format = "BC7"
+		format = "DXT5"
 	}
 }
 xb1 = {
 	output = {
-		format = "BC7"
+		format = "DXT5"
 	}
 }
 xb12 = {
 	output = {
-		format = "BC7"
+		format = "DXT5"
 	}
 }
