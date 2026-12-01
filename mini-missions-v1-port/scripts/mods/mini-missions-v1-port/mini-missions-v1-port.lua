@@ -21,17 +21,15 @@ local MAP_ORDER = {
 	waterfront = 12,
 }
 
--- Vermintide 1's conflict settings for the levels (its conflict_settings.lua), which Vermintide 2 doesn't have. Vermintide
--- 1 only had skaven, so they take Vermintide 2's skaven specials and roaming packs.
+-- Vermintide 1's conflict settings for the levels (its conflict_settings.lua), which Vermintide 2 doesn't have
 local function conflict_director(settings)
 	settings.debug_color = "maroon"
 	settings.disabled = false
 	settings.intensity = IntensitySettings.default
-	settings.specials = SpecialsSettings.skaven
+	settings.specials = SpecialsSettings.default
 	settings.roaming = RoamingSettings.default
-	settings.pack_spawning = PackSpawningSettings.skaven
+	settings.pack_spawning = PackSpawningSettings.default
 	settings.horde = HordeSettings.default
-	settings.factions = { "skaven" }
 
 	return settings
 end

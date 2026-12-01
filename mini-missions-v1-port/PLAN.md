@@ -476,8 +476,8 @@ asked for each level's name, description, icon, loading screen and other meta to
   Well Watch, Waterfront, Wheat and Chaff and Black Powder with `event_level_with_roaming` (no pacing, no bosses), and
   Man the Ramparts with `city_wall` (its own pacing, bosses at its hand-placed boss gizmos). The mod adds them to
   `ConflictDirectors` as `vt1_event_level_with_roaming` and `vt1_city_wall`, with their breeds worked out as the game
-  does for its own, and declares them with the levels. Choices made for the user:
-  - Vermintide 2's skaven specials and roaming packs, as Vermintide 1 only had skaven.
+  does for its own, and declares them with the levels. Their specials, roaming, packs and hordes are Vermintide 2's
+  defaults, as Vermintide 1's were its defaults. Choices made for the user:
   - Man the Ramparts' boss is a rat ogre, at most one, as in Vermintide 1. Vermintide 1's other choice there, a storm
     vermin patrol, is left out: Vermintide 2's patrols need patrol routes, which the level doesn't have. Its loot rats
     (rare events) are kept, as Vermintide 1 had them.
