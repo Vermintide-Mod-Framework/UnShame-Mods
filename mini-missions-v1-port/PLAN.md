@@ -138,6 +138,10 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   Recruit, 8 on Veteran and 6 from Champion up, and 4 ammo, 4 potions and 6 grenades on each, as Vermintide 1 had them
   (without its lorebook pages). Editor test runs add them to the Content's `LevelSettings.well_watch`, after it in
   `level_settings_mod_tools.lua`, with the file in the Content's `mod_tools.package`. Without them no pickups spawn.
+- [x] Rats attacking the wells: Vermintide 2's AI line of sight (`AILineOfSightExtension.has_line_of_sight`) is false for
+  anything without a breed, so rats took the wells' slots but never attacked (their attack needs `has_line_of_sight`).
+  The mod hooks it: a `poison_well` target is seen when a ray from the rat hits nothing else, as for characters. Editor
+  test runs don't load mods, so there the rats still don't attack. Not yet checked in a game with the mod.
 - [x] Well Watch's three locations (`location_courtyard_leftwell`, `_rightwell`, `_courtyard`), which the flow registers:
   in `well_watch/level_settings.lua`, from which the game makes its network list of locations in test runs, and the mod
   adds them to it. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.

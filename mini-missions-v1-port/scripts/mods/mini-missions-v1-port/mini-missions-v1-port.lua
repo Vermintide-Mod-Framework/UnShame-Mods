@@ -80,6 +80,32 @@ for level_key, folder in pairs(LEVELS) do
 	end
 end
 
+-- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
+-- with a breed) and is false for anything else. A well (target type poison_well, as Vermintide 1's) is seen the way the
+-- game sees a character: a ray from the rat to the well that hits nothing else.
+local LINE_OF_SIGHT_HEIGHT = 1.5
+
+mod:hook(AILineOfSightExtension, "has_line_of_sight", function (func, self, unit, blackboard, override_target, ...)
+	local target = override_target or blackboard.attacking_target or blackboard.target_unit
+
+	if not (target and Unit.alive(target) and Unit.get_data(target, "target_type") == "poison_well") then
+		return func(self, unit, blackboard, override_target, ...)
+	end
+
+	local from = POSITION_LOOKUP[unit] + Vector3(0, 0, LINE_OF_SIGHT_HEIGHT)
+	local to = Unit.world_position(target, 0) + Vector3(0, 0, LINE_OF_SIGHT_HEIGHT)
+	local distance = Vector3.length(to - from)
+
+	if distance < 0.01 then
+		return true, 0
+	end
+
+	local hit, _, _, _, hit_actor = PhysicsWorld.raycast(self._physics_world, from, Vector3.normalize(to - from), distance,
+		"closest", "collision_filter", "filter_ai_line_of_sight_check")
+
+	return not hit or Actor.unit(hit_actor) == target, 1
+end)
+
 -- The levels' locations, which the flow's location volumes send between players
 for _, folder in pairs(LEVELS) do
 	for _, location in ipairs(mod:dofile(folder .. "/level_settings").locations or {}) do
