@@ -1,0 +1,10 @@
+material_contexts = {
+	surface_material = "water"
+}
+parent_material = "shaders/water/basic_water_no_op"
+textures = {
+	texture_map_5d6b44ee = "units/textures/w/water_2_nm"
+	texture_map_5d8c9098 = "units/textures/w/water_01_nm"
+	texture_map_63fbb8ea = "units/textures/w/water_nm"
+	texture_map_c033ee2e = "units/textures/w/water_hm"
+}

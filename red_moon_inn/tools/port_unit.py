@@ -41,8 +41,6 @@ MATERIAL_VERSION = 0x23
 MATERIAL_SUBSTITUTES = {
     # Well Watch's well water: Vermintide 1's water shader with water_a_nm; Vermintide 2's water with the same texture
     0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
-    # Waterfront's harbour water, on a parent Vermintide 2 doesn't have: the same still water
-    0x601f8fc47d0936ce: 'units/materials/d/drachenfels_water_01',
     # Waterfront's pillar weak points (the Screaming Bell's weak point mesh), on a shader of Vermintide 1's own: rotten
     # wooden beams, as the pillars are wood
     0x67a311a4e9ff8b48: 'units/materials/g/generic_wood_beams_01_rotten',
@@ -359,8 +357,32 @@ def geometry_name(name, k, count):
     return 'g_' + name if count == 1 else 'g_%s_%d' % (name, k)
 
 
+def box_mapping(mesh):
+    """Streams of texture coordinates, tangents and binormals for a mesh that has none, as Vermintide 1 has for meshes
+    drawn with shaders of its own (Waterfront's pillar weak points): Vermintide 2's materials need them. Each vertex is
+    mapped across the axis its normal points most along, a texture to a metre, and its tangent and binormal are those
+    two axes."""
+    components = [component for component, _ in mesh['channels']]
+    position, normal = components.index(0), components.index(1)
+    uvs, tangents, binormals = [], [], []
+
+    for vertex in mesh['vertices']:
+        p, n = vertex[position], vertex[normal]
+        axis = max(range(3), key=lambda a: abs(n[a]))
+        u, v = [a for a in range(3) if a != axis]
+        uvs.append([p[u], 1 - p[v]])
+        tangents.append([1 if a == u else 0 for a in range(3)])
+        binormals.append([1 if a == v else 0 for a in range(3)])
+
+    return [stream('TEXCOORD', 'CT_FLOAT2', uvs), stream('TANGENT', 'CT_FLOAT3', tangents),
+            stream('BINORMAL', 'CT_FLOAT3', binormals)]
+
+
 def geometry(mesh, slot_names):
     streams = []
+
+    if 4 not in [component for component, _ in mesh['channels']]:
+        streams.extend(box_mapping(mesh))
 
     for k, (component, channel_type) in enumerate(mesh['channels']):
         floats, type_name = CHANNEL_TYPES[channel_type]

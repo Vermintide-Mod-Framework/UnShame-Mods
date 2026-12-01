@@ -113,7 +113,7 @@ lod = [
 	}
 ]
 materials = {
-	harbour_water = "units/materials/d/drachenfels_water_01"
+	harbour_water = "levels/mini-missions-v1-port/waterfront/units/harbour_water"
 }
 mesh = "levels/mini-missions-v1-port/waterfront/units/harbour_water"
 renderables = {
