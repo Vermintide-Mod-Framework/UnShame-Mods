@@ -33,6 +33,28 @@ return {
 	level_vt1_man_the_ramparts_description = {
 		en = "I need you to deal with a Skaven Bell. The bloody thing is a danger to us all. A Skaven bell is not to be trifled with.",
 	},
+	-- The texts shown over the levels' objectives (their units' tutorial_text_id), which Vermintide 2 doesn't have
+	courtyard_defend_well = {
+		en = "Defend the well",
+	},
+	mission_goal_bridge_escape = {
+		en = "Escape With Olesya's Ship",
+	},
+	tutorial_coach_sacks = {
+		en = "Coach",
+	},
+	generic_escape_ferry = {
+		en = "Reach the Ship",
+	},
+	mission_city_walls_destroy_chain = {
+		en = "Anchor Point",
+	},
+	mission_city_walls_destroy_support = {
+		en = "Destroy The Support Beam",
+	},
+	tutorial_escape_tower = {
+		en = "Exit The Tower",
+	},
 	-- Well Watch's missions
 	courtyard_defend_mission_text = {
 		en = "Stand Your Ground",

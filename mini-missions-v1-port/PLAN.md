@@ -476,6 +476,11 @@ asked for each level's name, description, icon, loading screen and other meta to
   `LoadingView.texture_resource_loaded` to draw its own material, which the mod's package has.
 - [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
   such state.
+- [x] The texts over the levels' objectives (`tutorial_text_id` on their units): the wells showed no text (2026-12-01).
+  Seven of the nine ids are Vermintide 1's only, so the mod's localization has Vermintide 1's English texts for them:
+  `courtyard_defend_well`, `mission_goal_bridge_escape`, `tutorial_coach_sacks`, `generic_escape_ferry`,
+  `mission_city_walls_destroy_chain`, `mission_city_walls_destroy_support` and `tutorial_escape_tower`. Vermintide 2
+  has `tutorial_socket_barrel` and `tutorial_escape_wagon`.
 - [x] Conflict settings, as Vermintide 1's: the game crashed in Well Watch (2026-12-01, "Missing spline: nil") when
   Vermintide 2's default conflict director placed a boss patrol, as the level has no patrol routes. Vermintide 1 ran
   Well Watch, Waterfront, Wheat and Chaff and Black Powder with `event_level_with_roaming` (no pacing, no bosses), and
