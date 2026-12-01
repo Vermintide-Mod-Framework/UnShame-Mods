@@ -1,5 +1,5 @@
--- Wheat and Chaff's settings from Vermintide 1 (its level_settings.lua), for LevelSettings.wheat_and_chaff. Editor test
--- runs add them to the Content's LevelSettings.wheat_and_chaff (level_settings_mod_tools.lua).
+-- Wheat and Chaff's settings from Vermintide 1 (its level_settings.lua). The mod declares the level with them, and
+-- editor test runs add them to the Content's LevelSettings.wheat_and_chaff (level_settings_mod_tools.lua).
 
 -- Vermintide 1 had a list of pickups for each of its difficulties (easy, normal, hard, nightmare, cataclysm), which
 -- only differ in healing. Vermintide 2 looks them up by its difficulties' names, and takes default for the others.

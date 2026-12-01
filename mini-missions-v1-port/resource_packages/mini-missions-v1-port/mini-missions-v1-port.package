@@ -33,6 +33,19 @@ level = [
 	"levels/mini-missions-v1-port/man_the_ramparts/world"
 ]
 
+material = [
+	"materials/ui/level_images/well_watch"
+	"materials/ui/level_images/waterfront"
+	"materials/ui/level_images/wheat_and_chaff"
+	"materials/ui/level_images/black_powder"
+	"materials/ui/level_images/man_the_ramparts"
+	"materials/ui/loading_screens/loading_screen_well_watch"
+	"materials/ui/loading_screens/loading_screen_waterfront"
+	"materials/ui/loading_screens/loading_screen_wheat_and_chaff"
+	"materials/ui/loading_screens/loading_screen_black_powder"
+	"materials/ui/loading_screens/loading_screen_man_the_ramparts"
+]
+
 wwise_dep = [
 	"wwise/battle_music"
 	"wwise/birds"

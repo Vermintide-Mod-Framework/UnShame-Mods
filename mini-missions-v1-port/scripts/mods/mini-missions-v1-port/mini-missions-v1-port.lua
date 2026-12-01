@@ -12,6 +12,38 @@ local LEVELS = {
 	man_the_ramparts = "levels/mini-missions-v1-port/man_the_ramparts",
 }
 
+-- The levels' order on Vermintide 1's map
+local MAP_ORDER = {
+	black_powder = 5,
+	man_the_ramparts = 7,
+	wheat_and_chaff = 9,
+	well_watch = 11,
+	waterfront = 12,
+}
+
+-- The Custom Missions mod adds the levels to the game and its map. They are shown in a group named after this mod.
+-- Each level's name, description, map picture and loading screen are Vermintide 1's, and its settings file has the rest
+-- (pickups, locations and so on).
+mod.custom_levels = {}
+
+for key, folder in pairs(LEVELS) do
+	local settings = {
+		display_name = "level_vt1_" .. key,
+		description_text = "level_vt1_" .. key .. "_description",
+		level_name = folder .. "/world",
+		level_image = "level_image_" .. key,
+		level_image_material = "materials/ui/level_images/" .. key,
+		group_order = MAP_ORDER[key],
+		no_terror_events = false,
+	}
+
+	for field, value in pairs(mod:dofile(folder .. "/level_settings")) do
+		settings[field] = value
+	end
+
+	mod.custom_levels[key] = settings
+end
+
 -- The game sends these numbers between players, so players only agree on them if they have the same mods that add to
 -- these lists, loaded in the same order.
 local function add_to_lookup(lookup, name)
@@ -63,12 +95,14 @@ for name in pairs(missions) do
 	add_to_lookup(NetworkLookup.mission_names, name)
 end
 
--- The terror events. The game sets up the random chunks' weights when it loads its own (terror_event_blueprints.lua).
-for level_key, folder in pairs(LEVELS) do
+-- The terror events, by the key the level was declared with. The game sets up the random chunks' weights when it loads
+-- its own (terror_event_blueprints.lua).
+local level_terror_events = {}
+
+for key, folder in pairs(LEVELS) do
 	local terror_events, weighted_random_terror_events = unpack(mod:dofile(folder .. "/terror_events"))
 
-	TerrorEventBlueprints[level_key] = terror_events
-	WeightedRandomTerrorEvents[level_key] = weighted_random_terror_events
+	level_terror_events[key] = { terror_events, weighted_random_terror_events }
 
 	for _, chunk in pairs(weighted_random_terror_events) do
 		chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
@@ -111,13 +145,42 @@ mod:hook(AILineOfSightExtension, "has_line_of_sight", function (func, self, unit
 end)
 
 -- The levels' locations, which the flow's location volumes send between players
-for _, folder in pairs(LEVELS) do
-	for _, location in ipairs(mod:dofile(folder .. "/level_settings").locations or {}) do
+for _, settings in pairs(mod.custom_levels) do
+	for _, location in ipairs(settings.locations or {}) do
 		add_to_lookup(NetworkLookup.locations, location)
 	end
 end
 
--- The missions' and locations' texts, from Vermintide 1: every text of the mod's localization file but its description
+-- The loading screens' materials (materials/ui/loading_screens), by level key. The mod's package has them.
+local loading_screens = {}
+
+mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
+		optional_loading_ui_package_name, ...)
+	optional_loading_ui_package_name = loading_screens[level_key] or optional_loading_ui_package_name
+
+	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
+end)
+
+-- The game knows the levels by the keys the Custom Missions mod gives them, so the terror events and loading screens are
+-- added by those keys once it has loaded.
+mod.on_all_mods_loaded = function ()
+	local custom_levels = get_mod("custom_levels")
+
+	if not custom_levels then
+		mod:error("Vermintide 1 Mini-Missions needs the Custom Missions mod.")
+		return
+	end
+
+	for key in pairs(LEVELS) do
+		local level_key = custom_levels.level_key(mod, key)
+
+		TerrorEventBlueprints[level_key], WeightedRandomTerrorEvents[level_key] = unpack(level_terror_events[key])
+		loading_screens[level_key] = "loading_screen_" .. key
+	end
+end
+
+-- The levels', missions' and locations' texts, from Vermintide 1: every text of the mod's localization file but its
+-- description
 local TEXTS = {}
 
 for text_id in pairs(mod:dofile("scripts/mods/mini-missions-v1-port/mini-missions-v1-port_localization")) do

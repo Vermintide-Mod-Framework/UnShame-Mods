@@ -1,5 +1,5 @@
--- Black Powder's settings from Vermintide 1 (its level_settings.lua), for LevelSettings.black_powder. Editor test runs
--- add them to the Content's LevelSettings.black_powder (level_settings_mod_tools.lua).
+-- Black Powder's settings from Vermintide 1 (its level_settings.lua). The mod declares the level with them, and editor
+-- test runs add them to the Content's LevelSettings.black_powder (level_settings_mod_tools.lua).
 
 -- Vermintide 1 had a list of pickups for each of its difficulties (easy, normal, hard, nightmare, cataclysm).
 -- Vermintide 2 looks them up by its difficulties' names, and takes default for the others. Vermintide 1's lorebook

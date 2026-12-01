@@ -2,6 +2,37 @@ return {
 	mod_description = {
 		en = "Vermintide 1's mini-missions in Vermintide 2.",
 	},
+	-- The levels' names, and Lohner's briefings as their descriptions
+	level_vt1_well_watch = {
+		en = "Well Watch",
+	},
+	level_vt1_well_watch_description = {
+		en = "The skaven're after the water again. Cowards. They're going for the wells, but we'll be ready for them.",
+	},
+	level_vt1_waterfront = {
+		en = "Waterfront",
+	},
+	level_vt1_waterfront_description = {
+		en = "Time for a stroll along the river. Bring your guns. A fine opportunity for retaliation has presented itself.",
+	},
+	level_vt1_wheat_and_chaff = {
+		en = "Wheat and Chaff",
+	},
+	level_vt1_wheat_and_chaff_description = {
+		en = "Supplies are running low again. Castles are prepared for a long siege, this town isn't.",
+	},
+	level_vt1_black_powder = {
+		en = "Black Powder",
+	},
+	level_vt1_black_powder_description = {
+		en = "The resistance doesn't lack guns, but we need more gunpowder.",
+	},
+	level_vt1_man_the_ramparts = {
+		en = "Man the Ramparts",
+	},
+	level_vt1_man_the_ramparts_description = {
+		en = "I need you to deal with a Skaven Bell. The bloody thing is a danger to us all. A Skaven bell is not to be trifled with.",
+	},
 	-- Well Watch's missions
 	courtyard_defend_mission_text = {
 		en = "Stand Your Ground",

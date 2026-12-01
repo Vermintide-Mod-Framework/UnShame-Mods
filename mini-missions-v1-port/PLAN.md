@@ -239,9 +239,8 @@ Rules for every step:
   games (Vermintide 2's editor leaves empty sets out of the level). A save from an editor that had the level open from
   before puts them back, so they were taken out again after the save on 2026-12-01.
 - [ ] Vermintide 1's other settings for Well Watch, not yet used: its conflict settings (`event_level_with_roaming`,
-  which Vermintide 2 doesn't have), its loading screen and map position.
-- [ ] To decide: how the mission is started and listed in the game. The mod's `LevelSettings.well_watch` will take
-  `well_watch/level_settings.lua` too.
+  which Vermintide 2 doesn't have). Its loading screen and map position are used (see "In the game").
+- [x] How the mission is started and listed in the game: through the Custom Missions mod (see "In the game").
 
 ## Waterfront
 
@@ -450,9 +449,34 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   merged city pieces, and what the missing planes leave empty.
 - [ ] For the user in the game: a test run, above all the chains and the bell's fall.
 
+## In the game
+
+The Custom Missions mod (`custom_levels`, merged into this branch) adds the levels to the game and its map. The user
+asked for each level's name, description, icon, loading screen and other meta to be converted (2026-12-01).
+
+- [x] The levels are declared in `mod.custom_levels`, with each level's `level_settings.lua` (pickups, locations,
+  surface) and `no_terror_events = false`. The game knows them as `<Workshop id>_<level>`, so the terror events are added
+  by those keys in `on_all_mods_loaded`. Without the Custom Missions mod, the mod logs an error.
+- [x] Names: Vermintide 1's ("Well Watch", "Waterfront", "Wheat and Chaff", "Black Powder", "Man the Ramparts").
+  Descriptions: Lohner's briefings for each level (`nik_map_brief_*` in Vermintide 1's localization).
+- [x] Map group and order: no group is given, so the map shows them under the mod's name. Their order is Vermintide 1's
+  `map_sorting` (Black Powder, Man the Ramparts, Wheat and Chaff, Well Watch, Waterfront).
+- [x] Map pictures: cut from Vermintide 1's console atlas of level pictures (560 by 310, the largest it has) by
+  `port_level_images.py` (red_moon_inn/tools), made 180 by 180 and given the test level's octagon. The uvs are from the
+  game's compiled `gui_level_images_console_atlas`: the released source code's are for another layout and cut out
+  other levels' pictures.
+- [x] Loading screens: Vermintide 1's own 1920 by 1080 pictures, as they are, frame included. The game loads a loading
+  screen package by name (`resource_packages/loading_screens/<loading_ui_package_name>`). Whether it finds one in a
+  mod's bundle is unknown, so, as the Red Moon Inn does, the levels keep the default package and the mod hooks
+  `LoadingView.texture_resource_loaded` to draw its own material, which the mod's package has.
+- [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
+  such state.
+- [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, and the terror events
+  in a game started from the map.
+
 ## Status
 
 All four levels are converted up to the user's steps (2026-12-01): for each, the nav mesh in the editor, then a test
-run. Well Watch still waits on the user's checks in the editor (terrain, holes, scatter, wells, fog). Still to decide:
-how the missions are started and listed in the game. Well Watch still waits on the user's checks
-in the editor (terrain, holes, scatter, wells, fog); Waterfront on its nav mesh and checks.
+run. Well Watch still waits on the user's checks in the editor (terrain, holes, scatter, wells, fog). The levels are
+declared through the Custom Missions mod, with Vermintide 1's names, descriptions, pictures and loading screens; not yet
+seen in the game.

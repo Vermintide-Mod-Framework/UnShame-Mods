@@ -1,0 +1,22 @@
+loading_screen = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "gui/1080p/single_textures/loading_screens/loading_screen_wheat_and_chaff"
+	}
+	variables = {
+	}
+}
+loading_screen_point_sample = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP:POINT_SAMPLE"
+	textures = {
+		diffuse_map = "gui/1080p/single_textures/loading_screens/loading_screen_wheat_and_chaff"
+	}
+	variables = {
+	}
+}
