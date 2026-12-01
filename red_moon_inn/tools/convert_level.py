@@ -262,15 +262,17 @@ def numbered_variants(names, exts):
 class Converter:
 
     def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path, vt1_level=INN_LEVEL, level_resource=LEVEL_RESOURCE,
-                 package=INN_PACKAGE, shading_environment=None, substitutes=None):
+                 package=INN_PACKAGE, shading_environment=None, substitutes=None, replacements=None):
         """vt1_level is the level of Vermintide 1's package to convert, level_resource the name of the converted level.
         shading_environment is the level's environment converted by convert_environment.py, used when Vermintide 2 doesn't
-        have the level's own. substitutes are more units of Vermintide 1 that the mod has made: {name or hash: unit}."""
+        have the level's own. substitutes are more units of Vermintide 1 that the mod has made: {name or hash: unit}.
+        replacements are units of Vermintide 2 that the mod has its own copies of, for the level to use instead: {unit:
+        copy}."""
         self.package = package
         self.shading_environment = shading_environment
         inn = package == INN_PACKAGE
         self.substitutes = dict(SUBSTITUTES, **(INN_SUBSTITUTES if inn else {}), **(substitutes or {}))
-        self.replacements = REPLACEMENTS if inn else {}
+        self.replacements = dict(REPLACEMENTS if inn else {}, **{old: (new, {}) for old, new in (replacements or {}).items()})
         self.effect_replacements = EFFECT_REPLACEMENTS if inn else {}
         self.stand_ins = STAND_INS if inn else {}
         self.content_dir = content_dir
@@ -787,7 +789,7 @@ class Converter:
         level['editor_metadata'] = editor_metadata(level, self.level_resource)
 
         for old, (new, _) in sorted(self.replacements.items()):
-            self.notes.append('%s is replaced with %s, which is closer to the inn\'s (REPLACEMENTS in convert_level.py).' % (old, new))
+            self.notes.append('%s is replaced with the copy %s.' % (old, new))
 
         replace_units(level, self.replacements)
         self.notes.append('Units keep their own materials: the material Vermintide 1 gives %d units is one of their own, '
@@ -1098,11 +1100,14 @@ def main():
     parser.add_argument('--shading-environment', help='the level\'s environment converted by convert_environment.py')
     parser.add_argument('--substitute', action='append', default=[], metavar='VT1_UNIT=UNIT',
                         help='a unit of Vermintide 1 (its name, or its hash as 16 hex digits) and the mod\'s unit made for it')
+    parser.add_argument('--replace', action='append', default=[], metavar='UNIT=COPY',
+                        help='a unit of Vermintide 2 and the mod\'s copy of it, for the level to use instead')
     args = parser.parse_args()
 
     substitutes = dict(s.split('=', 1) for s in args.substitute)
+    replacements = dict(s.split('=', 1) for s in args.replace)
     converter = Converter(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.vt1_level, args.level_resource,
-                          args.package, args.shading_environment, substitutes)
+                          args.package, args.shading_environment, substitutes, replacements)
     level = converter.convert()
 
     with open(args.level, 'w', encoding='utf8', newline='\n') as f:

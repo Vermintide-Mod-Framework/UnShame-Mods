@@ -1,0 +1,876 @@
+
+data = {
+	door_state = 0
+	extensions = [
+		"GenericUnitInteractableExtension"
+		"ObjectiveSocketUnitExtension"
+		"ElevatorOutlineExtension"
+		"SimpleDoorExtension"
+	]
+	ferry_lady = {
+		enabled = true
+		lookat_tag = "generic_spotting_ferry_lady"
+		sitting = true
+	}
+	gwnavgenexcluded = false
+	interaction_data = {
+		hud_description = "interact_close_door"
+		interaction_length = 0
+		interaction_type = "door"
+		interactor_animation = "interaction_start"
+		interactor_animation_time_variable = "revive_time"
+		only_once = false
+	}
+	navtag_volume = {
+		mesh_name = "c_door"
+		padding_x = 0
+		padding_y = 0
+		padding_z = 0
+	}
+	no_target_zone_data = {
+		distance = 4
+	}
+	outlined_meshes = [
+		"g_winch"
+	]
+	pick_config = "ordered"
+	shadow_steed = true
+	socket_number = 12
+	socket_type = "sack_grain"
+	sockets_enabled = false
+	tutorial_text_id = "tutorial_coach_sacks"
+	umbra_dynamic = true
+	umbra_no_occ = false
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 6.07484
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			2.94163
+			-1.27539
+			3.34639
+		]
+		projection_type = "perspective"
+		rotation = [
+			0.063908
+			0.036658
+			-0.496211
+			-0.86507
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.1125
+	}
+	flow_framing = {
+		scale = 0.853001
+		x = -1987.18
+		y = -272.364
+	}
+}
+lights = {
+	light = {
+		box_max = [
+			10
+			10
+			10
+		]
+		box_min = [
+			-10
+			0
+			-10
+		]
+		cast_shadows = true
+		color = [
+			0.201341
+			0.094749
+			0.0347413
+		]
+		falloff_end = 3
+		falloff_exponent = 1
+		falloff_start = 0
+		material = ""
+		node = "fx_light_01"
+		spot_angle_end = 2.0944
+		spot_angle_start = 0
+		type = "spot"
+		volumetric_intensity = 1
+	}
+	light1 = {
+		box_max = [
+			10
+			10
+			10
+		]
+		box_min = [
+			-10
+			0
+			-10
+		]
+		cast_shadows = true
+		color = [
+			0.201341
+			0.094749
+			0.0347413
+		]
+		falloff_end = 3
+		falloff_exponent = 1
+		falloff_start = 0
+		material = ""
+		node = "fx_light_02"
+		spot_angle_end = 2.0944
+		spot_angle_start = 0
+		type = "spot"
+		volumetric_intensity = 1
+	}
+}
+lod = [
+	{
+		bounding_volume = "g_prop_armoured_coach_LOD0"
+		name = "lod"
+		orientation = "g_prop_armoured_coach_LOD0"
+		steps = [
+			{
+				renderables = [
+					"g_prop_armoured_coach_LOD0"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_prop_armoured_coach_LOD1"
+				]
+				visible_height_range = [
+					0.5
+					0.25
+				]
+			}
+			{
+				renderables = [
+					"g_prop_armoured_coach_LOD2"
+				]
+				visible_height_range = [
+					0.25
+					0
+				]
+			}
+		]
+	}
+]
+materials = {
+	default_material = "shaders/physics"
+	default_shadow = "shaders/shadow"
+	m_beam = "units/materials/g/generic_wood_beams_01"
+	m_ghost = "units/materials/b/barrel_ghost"
+	m_glow = "units/materials/l/lantern_basic_il_01"
+	m_iron = "units/materials/c/cast_iron_01"
+	m_iron_bars = "units/materials/c/cast_iron_trims_01"
+	m_ornament = "units/materials/s/sign_ornaments_copper"
+	m_planks = "units/materials/g/generic_floor_wood_planks_01"
+	m_rope = "units/materials/g/generic_rope_01"
+	m_rope_scroll = "units/materials/r/rope_scrolling"
+	m_sack = "units/weapons/player/wpn_sacks/wpn_sacks_01_3p"
+	m_shingles = "units/materials/w/worn_planks_01"
+	m_wood = "units/materials/f/fine_wood"
+}
+mesh = "units/props/armoured_coach/prop_armoured_coach_01"
+renderables = {
+	b_box = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_armoured_coach = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_door = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_interaction = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_sack_collision = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_trigger_volume = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_door = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_prop_armoured_coach_LOD0 = {
+		always_keep = false
+		culling = "b_box"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_prop_armoured_coach_LOD1 = {
+		always_keep = false
+		culling = "b_box"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_prop_armoured_coach_LOD2 = {
+		always_keep = false
+		culling = "b_box"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_prop_armoured_coach_shadow = {
+		always_keep = false
+		culling = "b_box"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_rope_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_rope_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_01_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_02_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_03 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_03_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_04 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_04_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_05 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_05_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_06 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_06_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_07 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_07_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_08 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_08_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_09 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_09_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_10 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_10_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_11 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_11_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_12 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sack_12_ghost = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_winch = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_winch_wheel_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_winch_wheel_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_winch_wheel_03 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+}
+visibility_groups = {
+	sack_01 = [
+		"g_sack_01"
+	]
+	sack_01_ghost = [
+		"g_sack_01_ghost"
+	]
+	sack_02 = [
+		"g_sack_02"
+	]
+	sack_02_ghost = [
+		"g_sack_02_ghost"
+	]
+	sack_03 = [
+		"g_sack_03"
+	]
+	sack_03_ghost = [
+		"g_sack_03_ghost"
+	]
+	sack_04 = [
+		"g_sack_04"
+	]
+	sack_04_ghost = [
+		"g_sack_04_ghost"
+	]
+	sack_05 = [
+		"g_sack_05"
+	]
+	sack_05_ghost = [
+		"g_sack_05_ghost"
+	]
+	sack_06 = [
+		"g_sack_06"
+	]
+	sack_06_ghost = [
+		"g_sack_06_ghost"
+	]
+	sack_07 = [
+		"g_sack_07"
+	]
+	sack_07_ghost = [
+		"g_sack_07_ghost"
+	]
+	sack_08 = [
+		"g_sack_08"
+	]
+	sack_08_ghost = [
+		"g_sack_08_ghost"
+	]
+	sack_09 = [
+		"g_sack_09"
+	]
+	sack_09_ghost = [
+		"g_sack_09_ghost"
+	]
+	sack_10 = [
+		"g_sack_10"
+	]
+	sack_10_ghost = [
+		"g_sack_10_ghost"
+	]
+	sack_11 = [
+		"g_sack_11"
+	]
+	sack_11_ghost = [
+		"g_sack_11_ghost"
+	]
+	sack_12 = [
+		"g_sack_12"
+	]
+	sack_12_ghost = [
+		"g_sack_12_ghost"
+	]
+}

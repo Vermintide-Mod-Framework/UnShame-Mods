@@ -1,0 +1,78 @@
+
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_door"
+		node = "c_door"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_door"
+				template = "default"
+				type = "box"
+			}
+		]
+		template = "keyframed"
+	}
+	{
+		enabled = false
+		mass = 0
+		name = "c_interaction"
+		node = "c_interaction"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_interaction"
+				template = "interact_collision_shape"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_armoured_coach"
+		node = "g_prop_armoured_coach_LOD2"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_prop_armoured_coach_LOD2"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = false
+		mass = 0
+		name = "c_sack_socket"
+		node = "c_sack_collision"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_sack_collision"
+				template = "sack_trigger"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = false
+		mass = 0
+		name = "c_trigger_volume"
+		node = "c_trigger_volume"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_trigger_volume"
+				template = "player_and_husk_trigger"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
+]

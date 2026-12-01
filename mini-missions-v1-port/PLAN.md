@@ -327,6 +327,11 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
   flat pieces (`unit_11234263` x17, `unit_78c4ebf2`, `unit_58cb00dc` x3); a tunnel piece (`unit_91477c1c`); backdrop
   trees and forest clumps (`unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4,
   `unit_d053c891`). `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
+- [x] The escape coach (`prop_armoured_coach_01`) is the mod's copy, `wheat_and_chaff/units/prop_armoured_coach_01_enterable`:
+  Vermintide 2's coach (its mesh, flow, door and sockets) whose body collides as its visible coach (its simplest LOD)
+  instead of its own collision. That one leaves about 1.9 m inside, with a raised floor and a lowered roof, and players
+  couldn't get in. Placed by `convert_level.py --replace`, new for this. To check in the game: that players fit inside
+  and the level ends there.
 - [x] Units placed as Vermintide 2's nearest (choices made for the user): `forest_tree_fir_02` and `_03` as
   `forest_tree_fir_01`, `veg_tree_ash_03` as `veg_tree_ash_01`, `forest_rock_wall_corner_02` as its moss version,
   `tunnels_segment_wall_convex_02` as `_01`. The tunnel curve, red in Vermintide 2, has Vermintide 2's tunnel mud blend.
