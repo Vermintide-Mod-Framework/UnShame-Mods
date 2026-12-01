@@ -10233,7 +10233,7 @@ editor_metadata = {
 	Prototypes = [
 	]
 	Scatter = {
-		Dirty = false
+		Dirty = true
 		PoolSettings = {
 			"levels/mini-missions-v1-port/well_watch/scatter/scatter_0439ebdb7473f7a4" = {
 				ScaleFadeMethod = {
@@ -54190,7 +54190,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 0.011223
+			InterestPointDistance = 5.121435
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -54199,19 +54199,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0.947652
-				Y = 2.810501
-				Z = 3.946965
+				X = 10.536576
+				Y = 8.85378
+				Z = 7.007606
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.397579
-				X = 0.01689
-				Y = -0.038993
-				Z = 0.916583
+				W = 0.277304
+				X = -0.089618
+				Y = -0.294103
+				Z = 0.910261
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.1972
+			TranslationSpeed = 0.4437
 		}
 	}
 	Triggers = [
