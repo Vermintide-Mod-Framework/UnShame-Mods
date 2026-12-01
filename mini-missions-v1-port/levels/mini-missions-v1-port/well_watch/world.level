@@ -3191,6 +3191,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "damage_volume_temp_fix_1"
 						}
 					}
 					{
@@ -3251,6 +3252,7 @@ editor_metadata = {
 								"ai_avoid_area"
 								"cemetery_plague_floor"
 							]
+							Value = "ai_insta_kill"
 						}
 					}
 				]
@@ -3319,6 +3321,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "location_courtyard_rightwell"
 						}
 					}
 					{
@@ -3343,6 +3346,7 @@ editor_metadata = {
 							Enums = [
 								"area_indication"
 							]
+							Value = "area_indication"
 						}
 					}
 				]
@@ -3779,6 +3783,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "damage_volume_temp_fix_1"
 						}
 					}
 				]
@@ -5363,6 +5368,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "location_courtyard_leftwell"
 						}
 					}
 					{
@@ -5387,6 +5393,7 @@ editor_metadata = {
 							Enums = [
 								"area_indication"
 							]
+							Value = "area_indication"
 						}
 					}
 				]
@@ -6056,6 +6063,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "kill_volume"
 						}
 					}
 					{
@@ -6116,6 +6124,7 @@ editor_metadata = {
 								"ai_avoid_area"
 								"cemetery_plague_floor"
 							]
+							Value = "generic_insta_kill"
 						}
 					}
 				]
@@ -6275,6 +6284,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "damage_volume_temp_fix_2"
 						}
 					}
 				]
@@ -6604,6 +6614,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "location_courtyard_courtyard"
 						}
 					}
 					{
@@ -6628,6 +6639,7 @@ editor_metadata = {
 							Enums = [
 								"area_indication"
 							]
+							Value = "area_indication"
 						}
 					}
 				]
@@ -8387,6 +8399,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "damage_volume_temp_fix_2"
 						}
 					}
 					{
@@ -8447,6 +8460,7 @@ editor_metadata = {
 								"ai_avoid_area"
 								"cemetery_plague_floor"
 							]
+							Value = "ai_insta_kill"
 						}
 					}
 				]
@@ -9715,6 +9729,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
+							Value = "dz_belowlevel"
 						}
 					}
 					{
@@ -9722,6 +9737,7 @@ editor_metadata = {
 						Type = "bool"
 						Variable = {
 							Class = "Stingray.Flow.InVariableBoolean"
+							Value = false
 						}
 					}
 				]
@@ -9775,6 +9791,7 @@ editor_metadata = {
 								"ai_avoid_area"
 								"cemetery_plague_floor"
 							]
+							Value = "generic_insta_kill_no_cost"
 						}
 					}
 				]
@@ -176508,7 +176525,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_magnus_random_distant_invasion_part_1"
+				name = "Play_ambience_courtyard_ally_enemies_awaken_03"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177129,8 +177146,8 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				invert_volume = null
-				sub_type = null
-				volume_name = null
+				sub_type = "ai_insta_kill"
+				volume_name = "damage_volume_temp_fix_1"
 			}
 			variables = [
 				{
@@ -177197,8 +177214,8 @@ flow = {
 			variable_values = {
 				invert_volume = null
 				location = "location_courtyard_rightwell"
-				sub_type = null
-				volume_name = null
+				sub_type = "area_indication"
+				volume_name = "location_courtyard_rightwell"
 			}
 			variables = [
 				{
@@ -177280,7 +177297,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_magnus_random_distant_invasion_part_1"
+				name = "Play_ambience_courtyard_ally_enemies_awaken_01"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177372,7 +177389,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_magnus_random_distant_invasion_part_1"
+				name = "Play_ambience_courtyard_ally_enemies_awaken_02"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177589,7 +177606,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				volume_name = null
+				volume_name = "damage_volume_temp_fix_1"
 			}
 			variables = [
 				{
@@ -177772,7 +177789,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_night_city"
+				ambient_sound_event = "ambience_courtyard_outside_after_rain"
 				aux_bus_name = "environment_reverb_outside_city"
 				environment_state = "exterior"
 				fade_time = 1
@@ -178298,7 +178315,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "ambience_interior_courtyard"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -178764,7 +178781,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_emitter_cemetary_poison"
+				name = "Play_ambience_courtyard_poision_well"
 				playing_id = null
 				position = null
 				source_id = null
@@ -178848,7 +178865,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "ambience_interior_courtyard"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -179066,8 +179083,8 @@ flow = {
 			variable_values = {
 				invert_volume = null
 				location = "location_courtyard_leftwell"
-				sub_type = null
-				volume_name = null
+				sub_type = "area_indication"
+				volume_name = "location_courtyard_leftwell"
 			}
 			variables = [
 				{
@@ -179490,7 +179507,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_emitter_cemetary_poison"
+				name = "Play_ambience_courtyard_poision_well"
 				playing_id = null
 				position = null
 				source_id = null
@@ -179723,8 +179740,8 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				invert_volume = null
-				sub_type = null
-				volume_name = null
+				sub_type = "generic_insta_kill"
+				volume_name = "kill_volume"
 			}
 			variables = [
 				{
@@ -179803,7 +179820,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "ambience_interior_courtyard"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -179851,7 +179868,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				volume_name = null
+				volume_name = "damage_volume_temp_fix_2"
 			}
 			variables = [
 				{
@@ -179991,7 +180008,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_bell_pvp_gate_explosion"
+				name = "Play_courtyard_gate_explosion"
 				playing_id = null
 				position = null
 				source_id = null
@@ -180126,8 +180143,8 @@ flow = {
 			variable_values = {
 				invert_volume = null
 				location = "location_courtyard_courtyard"
-				sub_type = null
-				volume_name = null
+				sub_type = "area_indication"
+				volume_name = "location_courtyard_courtyard"
 			}
 			variables = [
 				{
@@ -180263,7 +180280,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "ambience_interior_courtyard"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181263,7 +181280,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "ambience_interior_courtyard"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181435,7 +181452,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_magnus_random_distant_invasion_part_1"
+				name = "Play_ambience_courtyard_ally_enemies_awaken_04"
 				playing_id = null
 				position = null
 				source_id = null
@@ -181669,8 +181686,8 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				invert_volume = null
-				sub_type = null
-				volume_name = null
+				sub_type = "ai_insta_kill"
+				volume_name = "damage_volume_temp_fix_2"
 			}
 			variables = [
 				{
@@ -182857,9 +182874,9 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				invert_volume = null
-				sub_type = null
-				volume_name = null
+				invert_volume = false
+				sub_type = "generic_insta_kill_no_cost"
+				volume_name = "dz_belowlevel"
 			}
 			variables = [
 				{
