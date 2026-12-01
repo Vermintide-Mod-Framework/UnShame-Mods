@@ -76,13 +76,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.219
-				44.444
+				0.024
+				119.5
 				262
 			]
 			fog1_settings = [
-				0.9175
-				44.444
+				0.1
+				119.5
 				3414.67
 			]
 			fog_color = [
@@ -323,13 +323,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.219
-				44.444
+				0.024
+				119.5
 				262
 			]
 			fog1_settings = [
-				0.9175
-				44.444
+				0.1
+				119.5
 				3414.67
 			]
 			fog_color = [
@@ -568,13 +568,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.219
-				44.444
+				0.024
+				119.5
 				262
 			]
 			fog1_settings = [
-				0.9175
-				44.444
+				0.1
+				119.5
 				3414.67
 			]
 			fog_color = [
@@ -1028,13 +1028,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.219
-				44.444
+				0.024
+				119.5
 				262
 			]
 			fog1_settings = [
-				0.9175
-				44.444
+				0.1
+				119.5
 				3414.67
 			]
 			fog_color = [
@@ -1275,13 +1275,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.219
-				44.444
+				0.024
+				119.5
 				262
 			]
 			fog1_settings = [
-				0.9175
-				44.444
+				0.1
+				119.5
 				3414.67
 			]
 			fog_color = [

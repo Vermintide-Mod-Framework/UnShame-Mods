@@ -316,7 +316,8 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
 
 - [x] Set up with `vmb add-level`; in `LEVELS`, the mod's package and the Content's packages.
 - [x] Environment: `environment/farm_01`, with the remake `environment/holly_cemetery_01` and Well Watch's lower fog
-  falloff, as Waterfront (choice made for the user).
+  falloff, as Waterfront (choice made for the user). The fog as Waterfront's thinned one, with its top as far above the
+  level's ground: 119.5 m instead of 44.4 (the farm is at 73 to 87 m, above the remake's fog entirely).
 - [x] Terrain: `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as `wheat_and_chaff/terrain/wheat_and_chaff_terrain`
   (one of its textures has no slot in Vermintide 2's terrain material and is left out). `port_terrain.py` now finds a
   texture in other bundles when the level's doesn't have it.
@@ -361,7 +362,8 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
 Vermintide 1's `levels/bridge/world`, converted without the user (2026-12-01). Not yet opened in the editor.
 
 - [x] Set up with `vmb add-level`; in `LEVELS`, the mod's package and the Content's packages.
-- [x] Environment: `environment/bridge`, as Waterfront's (choice made for the user).
+- [x] Environment: `environment/bridge`, as Waterfront's (choice made for the user). The fog as Waterfront's thinned one,
+  with its top as far above the level's ground: 87.5 m.
 - [x] Terrain: `cf7c60b70b8a30ed`, 80 m with 256 samples, ported as `black_powder/terrain/black_powder_terrain`.
 - [x] The level: 5011 of 5186 Vermintide 1 units before the ported ones, 31 of 33 particle effects (two
   `fx/slow_local_fog_small_02` left out), 36 volumes, one object set. Its one box light is left out
@@ -404,7 +406,9 @@ Vermintide 1's `levels/bridge/world`, converted without the user (2026-12-01). N
 Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-01). Not yet opened in the editor.
 
 - [x] Set up with `vmb add-level`; in `LEVELS`, the mod's package and the Content's packages.
-- [x] Environment: `environment/city_walls_01`, as Waterfront's (choice made for the user). No terrain.
+- [x] Environment: `environment/city_walls_01`, as Waterfront's (choice made for the user). No terrain. The fog as
+  Waterfront's thinned one, with its top as far above the level's highest parts: 64.2 m. The level spans -35 to 32 m, so
+  its lowest streets have about twice the thickness of the ramparts' tops.
 - [x] The level: 8588 of 8618 units, all 41 particle effects, 77 volumes, 3 object sets.
 - [x] Units Vermintide 2 doesn't have, ported (`man_the_ramparts/units`): six large merged pieces of the city in the play
   area (`unit_304ea682`, `unit_e7e33e2c`, `unit_fbbb48eb`, `unit_61162855`, `unit_de017030`, `unit_86997603`) and
