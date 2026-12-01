@@ -38,7 +38,19 @@ own stand-ins and fixes are only used for the inn. Vermintide 1's sky texture is
 sky. For example, Well Watch:
 
     python convert_environment.py ... <mod>/levels/<mod>/well_watch/environment/well_watch.shading_environment <report> --mod-dir <mod> --package resource_packages/levels/courtyard_level --vt1-environment environment/courtyard_02 --texture-folder levels/<mod>/well_watch/environment/textures
-    python convert_level.py ... <mod>/levels/<mod>/well_watch/world.level <report> --package resource_packages/levels/courtyard_level --vt1-level levels/courtyard_level/world --level-resource levels/<mod>/well_watch/world --shading-environment levels/<mod>/well_watch/environment/well_watch
+    python convert_level.py ... <mod>/levels/<mod>/well_watch/world.level <report> --package resource_packages/levels/courtyard_level --vt1-level levels/courtyard_level/world --level-resource levels/<mod>/well_watch/world --shading-environment levels/<mod>/well_watch/environment/well_watch --nav-tag-volumes <world_nav_tag_volumes.lua>
+
+A volume's type is what makes it an invisible wall (a mover blocker), a place enemies don't spawn (a nav tag volume) or a
+damage volume. Vermintide 1's compiled level has no types in its volumes, so `volume_types.py` finds them: the walls from
+the collision the level has for them, and the rest from the level's `world_nav_tag_volumes.lua`. Pass that file to
+`--nav-tag-volumes`, decompiled from Vermintide 1's bundles (a Lua resource, `levels/<level>/world_nav_tag_volumes`), or
+only the walls get their types. For a level that has been edited since it was converted, `volume_types.py` sets the
+types in its `world.level` instead:
+
+    python volume_types.py "<Vermintide 1>" "<Modding Tools Content>/content" resource_packages/levels/courtyard_level levels/courtyard_level/world <world_nav_tag_volumes.lua> <mod>/levels/<mod>/well_watch/world.level
+
+The editor writes the level's own `world_nav_tag_volumes.lua` and bakes the nav tags into the nav mesh from these types,
+so after they change, generate the nav mesh again.
 
 A level's terrain is a unit of its own in Vermintide 1. `port_terrain.py` makes it a Vermintide 2 terrain unit, with its
 heightmap, a blend map of its layers and its material, and `convert_level.py` places it with `--substitute`:

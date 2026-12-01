@@ -466568,7 +466568,7 @@ editor_metadata = {
 				Z = 1.6526060104370117
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer20"
 		}
 		{
 			Bottom = 0
@@ -466628,7 +466628,7 @@ editor_metadata = {
 				Z = 1
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer23"
 		}
 		{
 			Bottom = 0
@@ -466688,7 +466688,7 @@ editor_metadata = {
 				Z = 1
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer24"
 		}
 		{
 			Bottom = 0
@@ -466748,7 +466748,7 @@ editor_metadata = {
 				Z = 1
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer21"
 		}
 		{
 			Bottom = 0
@@ -466808,7 +466808,7 @@ editor_metadata = {
 				Z = 1
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer22"
 		}
 		{
 			Bottom = 0
@@ -466868,7 +466868,7 @@ editor_metadata = {
 				Z = 1.1818809509277344
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer25"
 		}
 		{
 			Bottom = 0
@@ -466960,7 +466960,7 @@ editor_metadata = {
 				Z = 18.068845748901367
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer26"
 		}
 		{
 			Bottom = 0
@@ -467020,7 +467020,7 @@ editor_metadata = {
 				Z = 1.175130009651184
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer28"
 		}
 		{
 			Bottom = 0
@@ -467544,7 +467544,7 @@ editor_metadata = {
 				Z = 18.068845748901367
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -467892,7 +467892,7 @@ editor_metadata = {
 				Z = 7.462799072265625
 			}
 			Top = 1
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -467952,7 +467952,7 @@ editor_metadata = {
 				Z = 1.4532480239868164
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -468012,7 +468012,7 @@ editor_metadata = {
 				Z = 1.4532480239868164
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -468072,7 +468072,7 @@ editor_metadata = {
 				Z = 1.4532480239868164
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -468132,7 +468132,7 @@ editor_metadata = {
 				Z = 1.4532480239868164
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = -0.6251509785652161
@@ -468524,7 +468524,7 @@ editor_metadata = {
 				Z = 3.1668291091918945
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -468624,7 +468624,7 @@ editor_metadata = {
 				Z = 8.084737777709961
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -468684,7 +468684,7 @@ editor_metadata = {
 				Z = 8.267210960388184
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -468744,7 +468744,7 @@ editor_metadata = {
 				Z = 9.27191162109375
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469081,7 +469081,7 @@ editor_metadata = {
 				Z = 10.668190002441406
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469445,7 +469445,7 @@ editor_metadata = {
 				Z = 11.667144775390625
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469505,7 +469505,7 @@ editor_metadata = {
 				Z = 11.91310977935791
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469629,7 +469629,7 @@ editor_metadata = {
 				Z = 9.740029335021973
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469793,7 +469793,7 @@ editor_metadata = {
 				Z = 7.808505058288574
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469885,7 +469885,7 @@ editor_metadata = {
 				Z = 6.24468994140625
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -469945,7 +469945,7 @@ editor_metadata = {
 				Z = 1.4590930938720703
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -470005,7 +470005,7 @@ editor_metadata = {
 				Z = 6.537685871124268
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -470613,7 +470613,7 @@ editor_metadata = {
 				Z = 39.986148834228516
 			}
 			Top = 0.5803359746932983
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -470673,7 +470673,7 @@ editor_metadata = {
 				Z = 4.853217124938965
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -470733,7 +470733,7 @@ editor_metadata = {
 				Z = 1.843775987625122
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/damage_volume"
 		}
 		{
 			Bottom = 0
@@ -470793,7 +470793,7 @@ editor_metadata = {
 				Z = 1.843775987625122
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer27"
 		}
 		{
 			Bottom = 0
@@ -470853,7 +470853,7 @@ editor_metadata = {
 				Z = 4.853217124938965
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer27"
 		}
 		{
 			Bottom = 0
@@ -470977,7 +470977,7 @@ editor_metadata = {
 				Z = 61.242008209228516
 			}
 			Top = 0.5803359746932983
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer27"
 		}
 		{
 			Bottom = 0
@@ -471921,7 +471921,7 @@ editor_metadata = {
 				Z = 0.6385070085525513
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -472053,7 +472053,7 @@ editor_metadata = {
 				Z = 3.979504108428955
 			}
 			Top = 4.648819923400879
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = -0.8795070648193359
@@ -472497,7 +472497,7 @@ editor_metadata = {
 				Z = 3.979504108428955
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = 0
@@ -472589,7 +472589,7 @@ editor_metadata = {
 				Z = 1.175130009651184
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = -20
@@ -472881,7 +472881,7 @@ editor_metadata = {
 				Z = 3.979504108428955
 			}
 			Top = 4.6488189697265625
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = 0
@@ -473013,7 +473013,7 @@ editor_metadata = {
 				Z = 3.979504108428955
 			}
 			Top = 4.648819923400879
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = 0
@@ -473441,7 +473441,7 @@ editor_metadata = {
 				Z = 1.175130009651184
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = 0
@@ -473561,7 +473561,7 @@ editor_metadata = {
 				Z = 1.5602500438690186
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -473789,7 +473789,7 @@ editor_metadata = {
 				Z = 13.595682144165039
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -473849,7 +473849,7 @@ editor_metadata = {
 				Z = 1
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -473909,7 +473909,7 @@ editor_metadata = {
 				Z = 16.033000946044922
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -474017,7 +474017,7 @@ editor_metadata = {
 				Z = 20.154020309448242
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 		{
 			Bottom = 0
@@ -474377,7 +474377,7 @@ editor_metadata = {
 				Z = 1
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = 0
@@ -474453,7 +474453,7 @@ editor_metadata = {
 				Z = 26.089767456054688
 			}
 			Top = 1
-			Type = "default"
+			Type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 		}
 		{
 			Bottom = 0
@@ -474573,7 +474573,7 @@ editor_metadata = {
 				Z = 0.2593000099593678
 			}
 			Top = 2
-			Type = "default"
+			Type = "volume_types/mover_blocker"
 		}
 	]
 }
@@ -857987,7 +857987,7 @@ volumes = [
 			1.6526060104370117
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer20"
 	}
 	{
 		bottom = 0
@@ -858040,7 +858040,7 @@ volumes = [
 			1
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer23"
 	}
 	{
 		bottom = 0
@@ -858093,7 +858093,7 @@ volumes = [
 			1
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer24"
 	}
 	{
 		bottom = 0
@@ -858146,7 +858146,7 @@ volumes = [
 			1
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer21"
 	}
 	{
 		bottom = 0
@@ -858199,7 +858199,7 @@ volumes = [
 			1
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer22"
 	}
 	{
 		bottom = 0
@@ -858252,7 +858252,7 @@ volumes = [
 			1.1818809509277344
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer25"
 	}
 	{
 		bottom = 0
@@ -858337,7 +858337,7 @@ volumes = [
 			18.068845748901367
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer26"
 	}
 	{
 		bottom = 0
@@ -858390,7 +858390,7 @@ volumes = [
 			1.175130009651184
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer28"
 	}
 	{
 		bottom = 0
@@ -858879,7 +858879,7 @@ volumes = [
 			18.068845748901367
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -859206,7 +859206,7 @@ volumes = [
 			7.462799072265625
 		]
 		top = 1
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -859259,7 +859259,7 @@ volumes = [
 			1.4532480239868164
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -859312,7 +859312,7 @@ volumes = [
 			1.4532480239868164
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -859365,7 +859365,7 @@ volumes = [
 			1.4532480239868164
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -859418,7 +859418,7 @@ volumes = [
 			1.4532480239868164
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = -0.6251509785652161
@@ -859782,7 +859782,7 @@ volumes = [
 			3.1668291091918945
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -859875,7 +859875,7 @@ volumes = [
 			8.084737777709961
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -859928,7 +859928,7 @@ volumes = [
 			8.267210960388184
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -859981,7 +859981,7 @@ volumes = [
 			9.27191162109375
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -860311,7 +860311,7 @@ volumes = [
 			10.668190002441406
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -860668,7 +860668,7 @@ volumes = [
 			11.667144775390625
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -860721,7 +860721,7 @@ volumes = [
 			11.91310977935791
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -860838,7 +860838,7 @@ volumes = [
 			9.740029335021973
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -860995,7 +860995,7 @@ volumes = [
 			7.808505058288574
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -861080,7 +861080,7 @@ volumes = [
 			6.24468994140625
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -861133,7 +861133,7 @@ volumes = [
 			1.4590930938720703
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -861186,7 +861186,7 @@ volumes = [
 			6.537685871124268
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -861752,7 +861752,7 @@ volumes = [
 			39.986148834228516
 		]
 		top = 0.5803359746932983
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -861805,7 +861805,7 @@ volumes = [
 			4.853217124938965
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -861858,7 +861858,7 @@ volumes = [
 			1.843775987625122
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/damage_volume"
 	}
 	{
 		bottom = 0
@@ -861911,7 +861911,7 @@ volumes = [
 			1.843775987625122
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer27"
 	}
 	{
 		bottom = 0
@@ -861964,7 +861964,7 @@ volumes = [
 			4.853217124938965
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer27"
 	}
 	{
 		bottom = 0
@@ -862081,7 +862081,7 @@ volumes = [
 			61.242008209228516
 		]
 		top = 0.5803359746932983
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layer27"
 	}
 	{
 		bottom = 0
@@ -862997,7 +862997,7 @@ volumes = [
 			0.6385070085525513
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -863122,7 +863122,7 @@ volumes = [
 			3.979504108428955
 		]
 		top = 4.648819923400879
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = -0.8795070648193359
@@ -863545,7 +863545,7 @@ volumes = [
 			3.979504108428955
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = 0
@@ -863630,7 +863630,7 @@ volumes = [
 			1.175130009651184
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = -20
@@ -863901,7 +863901,7 @@ volumes = [
 			3.979504108428955
 		]
 		top = 4.6488189697265625
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = 0
@@ -864026,7 +864026,7 @@ volumes = [
 			3.979504108428955
 		]
 		top = 4.648819923400879
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = 0
@@ -864419,7 +864419,7 @@ volumes = [
 			1.175130009651184
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = 0
@@ -864525,7 +864525,7 @@ volumes = [
 			1.5602500438690186
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -864732,7 +864732,7 @@ volumes = [
 			13.595682144165039
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -864785,7 +864785,7 @@ volumes = [
 			1
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -864838,7 +864838,7 @@ volumes = [
 			16.033000946044922
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -864939,7 +864939,7 @@ volumes = [
 			20.154020309448242
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 	{
 		bottom = 0
@@ -865257,7 +865257,7 @@ volumes = [
 			1
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = 0
@@ -865326,7 +865326,7 @@ volumes = [
 			26.089767456054688
 		]
 		top = 1
-		type = "default"
+		type = "volume_types/nav_tag_volumes/gwnavtagvolume_layerNO_SPAWN"
 	}
 	{
 		bottom = 0
@@ -865432,6 +865432,6 @@ volumes = [
 			0.2593000099593678
 		]
 		top = 2
-		type = "default"
+		type = "volume_types/mover_blocker"
 	}
 ]

@@ -234,6 +234,53 @@ class Level:
 
         return out
 
+    def _after_volumes(self):
+        count, pos = self.head[HEADER_VOLUMES], self.head[HEADER_VOLUMES + 1]
+
+        for _ in range(count):
+            triangle_count, _, point_count = struct.unpack_from('<III', self.data, pos + 0xa0)
+            pos += 0xac + 8 * point_count + 16 * triangle_count
+
+        return pos
+
+    def physical_volume_colours(self):
+        """The mesh that draws the volumes whose type makes them collision, in their types' colours: each vertex's world
+        position and colour (red, green, blue). It is right after the volumes: 12 bytes, of which the last is its size,
+        then its vertices, 36 bytes each, with the position at 0 and the colour (blue, green, red, alpha) at 24."""
+        pos = self._after_volumes()
+
+        if pos >= self.head[HEADER_VOLUMES + 3]:
+            return []
+
+        size = self._u32(pos + 8)
+        out = []
+
+        for at in range(pos + 12, pos + 12 + size, 36):
+            blue, green, red = self.data[at + 24:at + 27]
+            out.append((struct.unpack_from('<3f', self.data, at), (red, green, blue)))
+
+        return out
+
+    def physical_volumes(self):
+        """The volumes whose type makes them collision, such as mover blockers: one physics actor for each shape
+        template, after the volumes. Each is its shape template and material (32 bit hashes) and the vertices of its
+        cooked mesh, which are the corners of its volumes in world space.
+        Before a cooked mesh ("NXS\\1MESH") are the material, the shape template, a 4x4 matrix and the mesh's size. The
+        mesh has its number of vertices and triangles at 20 and 24, and its vertices from 28."""
+        pos = self._after_volumes()
+        end = self.head[HEADER_VOLUMES + 3]
+        out = []
+        mesh = self.data.find(b'NXS\x01MESH', pos, end)
+
+        while mesh >= 0:
+            material, shape_template = struct.unpack_from('<II', self.data, mesh - 76)
+            vertex_count = struct.unpack_from('<I', self.data, mesh + 20)[0]
+            vertices = [struct.unpack_from('<3f', self.data, mesh + 28 + 12 * k) for k in range(vertex_count)]
+            out.append({'shape_template': shape_template, 'material': material, 'vertices': vertices})
+            mesh = self.data.find(b'NXS\x01MESH', mesh + 1, end)
+
+        return out
+
     def object_sets(self):
         """The object sets' names, and the names (32 bit hashes) of the sets each unit and particle effect is in."""
         count, table = self.head[HEADER_OBJECT_SETS], self.head[HEADER_OBJECT_SETS + 1]

@@ -2,6 +2,7 @@ import argparse, json, math, os, re, sys, uuid, collections
 
 import compiled_level
 import sjson
+import volume_types
 import vt1_bundles
 from vt1_bundles import name_hash, name_hash32
 
@@ -198,6 +199,11 @@ MAX_UNIT_NUMBER = 3000
 ID_NAMESPACE = uuid.UUID('5e6d1c3a-3b8e-4f43-9a51-7a0d5c1f2e60')
 
 
+def volume_id(k):
+    """The id of the converted level's volume k (its place in the compiled level)."""
+    return str(uuid.uuid5(ID_NAMESPACE, 'volume %d' % k))
+
+
 def read_resource_names(root, prefix=''):
     """{hash: (name, {extensions})} of the files under a folder of resources."""
     names = {}
@@ -262,13 +268,15 @@ def numbered_variants(names, exts):
 class Converter:
 
     def __init__(self, vt1_dir, content_dir, sdk_dir, strings_path, vt1_level=INN_LEVEL, level_resource=LEVEL_RESOURCE,
-                 package=INN_PACKAGE, shading_environment=None, substitutes=None, replacements=None):
+                 package=INN_PACKAGE, shading_environment=None, substitutes=None, replacements=None, nav_tag_volumes=None):
         """vt1_level is the level of Vermintide 1's package to convert, level_resource the name of the converted level.
         shading_environment is the level's environment converted by convert_environment.py, used when Vermintide 2 doesn't
         have the level's own. substitutes are more units of Vermintide 1 that the mod has made: {name or hash: unit}.
         replacements are units of Vermintide 2 that the mod has its own copies of, for the level to use instead: {unit:
-        copy}."""
+        copy}. nav_tag_volumes is the level's world_nav_tag_volumes.lua from Vermintide 1, decompiled, for the types of
+        its volumes (see volume_types.py)."""
         self.package = package
+        self.nav_tag_text = open(nav_tag_volumes, encoding='utf8').read() if nav_tag_volumes else None
         self.shading_environment = shading_environment
         inn = package == INN_PACKAGE
         self.substitutes = dict(SUBSTITUTES, **(INN_SUBSTITUTES if inn else {}), **(substitutes or {}))
@@ -651,6 +659,13 @@ class Converter:
 
     def volumes(self):
         out = []
+        types = volume_types.level_volume_types(self.level, self.content_dir, self.nav_tag_text)
+
+        for volume_type in sorted(set(types.values())):
+            self.notes.append('Volumes of the type %s: %d.' % (volume_type, sum(1 for t in types.values() if t == volume_type)))
+
+        if self.nav_tag_text is None:
+            self.notes.append('No world_nav_tag_volumes.lua was given: only the volumes that are collision have a type.')
 
         for k, v in enumerate(self.level.volumes()):
             name = self.word(v['name'])
@@ -663,14 +678,14 @@ class Converter:
             out.append({
                 'bottom': v['box_min'][2],
                 'cap_triangulation': [i + 1 for t in v['triangles'] for i in t],
-                'id': str(uuid.uuid5(ID_NAMESPACE, 'volume %d' % k)),
+                'id': volume_id(k),
                 'name': name,
                 'points': [[x, y, 0] for x, y in v['points']],
                 'pos': pos,
                 'rot': rot,
                 'scl': scl,
                 'top': v['box_max'][2],
-                'type': 'default',
+                'type': types.get(k, 'default'),
             })
 
         return out
@@ -1102,12 +1117,14 @@ def main():
                         help='a unit of Vermintide 1 (its name, or its hash as 16 hex digits) and the mod\'s unit made for it')
     parser.add_argument('--replace', action='append', default=[], metavar='UNIT=COPY',
                         help='a unit of Vermintide 2 and the mod\'s copy of it, for the level to use instead')
+    parser.add_argument('--nav-tag-volumes', help='the level\'s world_nav_tag_volumes.lua from Vermintide 1, decompiled, '
+                                                  'for the types of its volumes')
     args = parser.parse_args()
 
     substitutes = dict(s.split('=', 1) for s in args.substitute)
     replacements = dict(s.split('=', 1) for s in args.replace)
     converter = Converter(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.vt1_level, args.level_resource,
-                          args.package, args.shading_environment, substitutes, replacements)
+                          args.package, args.shading_environment, substitutes, replacements, args.nav_tag_volumes)
     level = converter.convert()
 
     with open(args.level, 'w', encoding='utf8', newline='\n') as f:

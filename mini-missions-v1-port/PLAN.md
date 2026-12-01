@@ -44,8 +44,10 @@ Rules for every step:
    the lower one's falloff 262, `volumetric_extinction` 0), with Vermintide 1's fog colour.
 3. **Terrain.** Find the level's terrain unit in `convert_level.py`'s report (Vermintide 1's terrains are units of their
    own). If there is one, `port_terrain.py` makes it a Vermintide 2 terrain, which step 4 places with `--substitute`.
-4. **Level.** `convert_level.py` with the package, level, level resource, shading environment and substitutes. Read the
-   report: every unit left out goes into the level's section, with what the mission needs from it.
+4. **Level.** `convert_level.py` with the package, level, level resource, shading environment and substitutes, and
+   `--nav-tag-volumes` with the level's `world_nav_tag_volumes.lua` decompiled from Vermintide 1's bundles, for the
+   volumes' types. Read the report: every unit left out goes into the level's section, with what the mission needs
+   from it.
 5. **Missing units and red units.**
    - Units the mission needs (objectives, things the flow uses, anything players stand on): `port_unit.py`, with
      `--solid` for what players collide with, and a substitute so step 4 places them. Then convert again (the level
@@ -454,6 +456,26 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   merged city pieces, and what the missing planes leave empty.
 - [ ] For the user in the game: a test run, above all the chains and the bell's fall.
 
+## Volume types
+
+The converted levels had every volume as `default`, so none did what its type does (2026-12-01: players could walk where
+Well Watch's `volume_20` should stop them). `volume_types.py` (red_moon_inn/tools) set Vermintide 1's types in the five
+`world.level` files in place, and `convert_level.py` sets them when a level is converted.
+
+- [x] Mover blockers (invisible walls), from the collision each compiled level has for them: Well Watch 16, Black Powder
+  25, Wheat and Chaff 17, Waterfront 20, Man the Ramparts 22. One in each of Well Watch, Black Powder and Wheat and Chaff
+  (the volumes named `mover_blocker` in two of them) is `mover_blocker_inverted`, which keeps players inside it.
+- [x] Nav tag volumes and damage volumes, from each level's `world_nav_tag_volumes.lua` in Vermintide 1's bundles: the
+  `NO_SPAWN` volumes (where enemies don't spawn), the nav layers the flow turns on and off (Waterfront's 20 to 28, layer
+  20 in Well Watch and Man the Ramparts), and the kill and death volumes as `damage_volume`. The shipped files match the
+  released source code's but for Waterfront's, which hasn't `volume_warehouse_tunnel_insta_kill_ai`.
+- [x] Left as `default`, as in Vermintide 2's own levels: the locations, `start_area` and the sound volumes, which the
+  flow and the game's scripts use by name.
+- [ ] For the user in the editor, for each level: generate the nav mesh again, which bakes the nav tags and writes the
+  level's `world_nav_tag_volumes.lua` (empty until now), and save.
+- [ ] For the user in the game: the invisible walls (Well Watch's `volume_20`), and no enemies spawning in the
+  `NO_SPAWN` volumes.
+
 ## In the game
 
 The Custom Missions mod (`custom_levels`, merged into this branch) adds the levels to the game and its map. The user
@@ -501,4 +523,5 @@ asked for each level's name, description, icon, loading screen and other meta to
 All four levels are converted up to the user's steps (2026-12-01): for each, the nav mesh in the editor, then a test
 run. Well Watch still waits on the user's checks in the editor (terrain, holes, scatter, wells, fog). The levels are
 declared through the Custom Missions mod, with Vermintide 1's names, descriptions, pictures and loading screens; not yet
-seen in the game.
+seen in the game. The five levels' volumes have Vermintide 1's types; each level's nav mesh needs generating again for
+the nav tags.
