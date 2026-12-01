@@ -1,0 +1,42 @@
+lod = [
+	{
+		bounding_volume = "g_unit_4f7b2374"
+		name = "lod"
+		orientation = "g_unit_4f7b2374"
+		steps = [
+			{
+				renderables = [
+					"g_unit_4f7b2374"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_3d1d4958 = "units/materials/g/generic_iron_rough"
+	m_43634b47 = "units/materials/t/town_cornerstone_01"
+	m_46959118 = "units/fog/black_fog_plane_01"
+	m_6c43d749 = "units/materials/g/generic_brick_damaged_01"
+	m_9d0a8115 = "units/materials/g/generic_brick_rough_01"
+}
+mesh = "levels/mini-missions-v1-port/waterfront/units/unit_4f7b2374"
+renderables = {
+	g_unit_4f7b2374 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

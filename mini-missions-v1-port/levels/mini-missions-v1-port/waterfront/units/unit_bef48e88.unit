@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_bef48e88"
+		name = "lod"
+		orientation = "g_unit_bef48e88"
+		steps = [
+			{
+				renderables = [
+					"g_unit_bef48e88"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_bef48e88 = "units/materials/s/sewer_ground_stones_03"
+}
+mesh = "levels/mini-missions-v1-port/waterfront/units/unit_bef48e88"
+renderables = {
+	g_unit_bef48e88 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

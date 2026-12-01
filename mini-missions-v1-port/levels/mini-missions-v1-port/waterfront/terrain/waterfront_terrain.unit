@@ -1,0 +1,40 @@
+materials = {
+	default = "levels/mini-missions-v1-port/waterfront/terrain/waterfront_terrain_mat"
+}
+terrains = {
+	terrain = {
+		base_material = "default"
+		height = [
+			0
+			50.000762939453125
+		]
+		layers = [
+			{
+				file = "levels/mini-missions-v1-port/waterfront/terrain/waterfront_terrain_hmap"
+				resolution = 256
+				type = "hmap"
+			}
+			{
+				file = "levels/mini-missions-v1-port/waterfront/terrain/waterfront_terrain_mat0"
+				materials = [
+				]
+				resolution = 256
+				type = "material"
+			}
+		]
+		node = "rp"
+		size = [
+			128.50196078431372
+			128.50196078431372
+		]
+		surface_properties = {
+			surface_material = {
+				alpha = "dirt"
+				base = "stone"
+				blue = "stone"
+				green = "grass"
+				red = "dirt"
+			}
+		}
+	}
+}

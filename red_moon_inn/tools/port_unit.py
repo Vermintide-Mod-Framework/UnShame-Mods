@@ -41,6 +41,8 @@ MATERIAL_VERSION = 0x23
 MATERIAL_SUBSTITUTES = {
     # Well Watch's well water: Vermintide 1's water shader with water_a_nm; Vermintide 2's water with the same texture
     0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
+    # Waterfront's harbour water, on a parent Vermintide 2 doesn't have: the same still water
+    0x601f8fc47d0936ce: 'units/materials/d/drachenfels_water_01',
 }
 
 # Parent materials of Vermintide 1 that Vermintide 2 doesn't have, and the Vermintide 2 parent used instead, which has the

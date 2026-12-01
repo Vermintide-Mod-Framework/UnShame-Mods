@@ -1,0 +1,16 @@
+common = {
+	input = {
+		filename = "levels/mini-missions-v1-port/waterfront/terrain/waterfront_terrain_hmap"
+		format = "R16UNORM"
+		height = 256
+		type = "IMAGE2D"
+		width = 256
+	}
+	output = {
+		apply_processing = false
+		format = "R16UNORM"
+		mipmap_filter = "box"
+		mipmap_filter_wrap_mode = "clamp"
+		srgb = false
+	}
+}

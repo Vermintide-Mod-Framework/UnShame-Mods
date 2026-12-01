@@ -1,0 +1,32 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "g_town_walkway_ext_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_town_walkway_ext_02"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_town_walkway_ext_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_town_walkway_ext_02"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

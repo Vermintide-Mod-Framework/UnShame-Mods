@@ -1,0 +1,137 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_unit_4208bc71_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_1"
+		node = "g_unit_4208bc71_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_1"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_2"
+		node = "g_unit_4208bc71_2"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_2"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_3"
+		node = "g_unit_4208bc71_3"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_3"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_4"
+		node = "g_unit_4208bc71_4"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_4"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_5"
+		node = "g_unit_4208bc71_5"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_5"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_6"
+		node = "g_unit_4208bc71_6"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_6"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_7"
+		node = "g_unit_4208bc71_7"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_7"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_8"
+		node = "g_unit_4208bc71_8"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_4208bc71_8"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

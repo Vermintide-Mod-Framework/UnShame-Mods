@@ -1,0 +1,33 @@
+material_contexts = {
+	surface_material = "stone"
+}
+parent_material = "shaders/env_topdown_parallax_moss"
+textures = {
+	texture_map_06d47a4f = "units/textures/d/detail_rock_new_nm"
+	texture_map_5fdd2834 = "units/textures/t/tunnels_mud_floor_01_hm"
+	texture_map_871dd4d7 = "units/textures/t/tunnels_mud_floor_01_df"
+	texture_map_ac93ba11 = "units/textures/t/tunnels_mud_wall_01_nm"
+	texture_map_b1e5220a = "units/textures/t/tunnels_mud_wall_01_df"
+	texture_map_e4087a35 = "units/textures/t/tunnels_mud_floor_01_nm"
+	texture_map_f7701559 = "units/textures/t/tunnels_mud_wall_01_hm"
+}
+variables = {
+	material_variable_3642c603 = {
+		type = "vector2"
+		value = [
+			8
+			8
+		]
+	}
+	material_variable_609d32db = {
+		type = "scalar"
+		value = 2.5
+	}
+	material_variable_937c4af7 = {
+		type = "vector2"
+		value = [
+			0.5
+			0.5
+		]
+	}
+}
