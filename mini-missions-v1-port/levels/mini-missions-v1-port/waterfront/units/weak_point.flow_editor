@@ -1,0 +1,215 @@
+Connections = [
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "5c1e9a40-3f6b-4d7a-9b2e-0a8f4c1d7e21"
+		Id = "b2c6e1f4-7d3a-4b8e-9f0c-1a5d2e7b4c68"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "5c1e9a40-3f6b-4d7a-9b2e-0a8f4c1d7e21"
+		Id = "d5a8f3b2-1e6c-4d9a-8b7f-2c0e4a6d1f89"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "1e6b3f72-4a9d-4c2e-b5f8-6d0a7c3e1f84"
+		Id = "f1b9c4e7-3a2d-4f6b-a8e0-5d1c7b3f2a90"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "9d3a5c61-2b7e-4f0d-8c4a-1f6e9b2d5a05"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "e8b4c2d6-5f1a-4b3e-9a7c-0d2f6e8a1b26"
+		Id = "a7e2d5c8-4b1f-4a3e-9c6d-0f8b2e5a7c11"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Unit"
+		FromNode = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
+		Id = "c3f6a9d2-5e8b-4c1f-b4a7-6d2e9f0c3b32"
+		ToItem = "Unit"
+		ToNode = "9d3a5c61-2b7e-4f0d-8c4a-1f6e9b2d5a05"
+		Type = "Unit"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Unit"
+		FromNode = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
+		Id = "e4b7d0a3-6f9c-4d2e-a5b8-7e3f0a1d4c53"
+		ToItem = "Unit"
+		ToNode = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+		Type = "Unit"
+	}
+]
+Groups = [
+]
+Nodes = [
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "lua_on_death"
+		}
+		Id = "5c1e9a40-3f6b-4d7a-9b2e-0a8f4c1d7e21"
+		NodeLocation = {
+			X = 0
+			Y = 0
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.LevelFlowEvent"
+		Event = {
+			Value = "broken"
+		}
+		Id = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42"
+		In = {
+		}
+		NodeLocation = {
+			X = 400
+			Y = 0
+		}
+		Width = 220
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "enable"
+		}
+		Id = "1e6b3f72-4a9d-4c2e-b5f8-6d0a7c3e1f84"
+		NodeLocation = {
+			X = 0
+			Y = 300
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "disable"
+		}
+		Id = "e8b4c2d6-5f1a-4b3e-9a7c-0d2f6e8a1b26"
+		NodeLocation = {
+			X = 0
+			Y = 440
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.UnitSpawned"
+		Id = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
+		NodeLocation = {
+			X = 0
+			Y = 580
+		}
+		Out = {
+		}
+		Unit = {
+		}
+		Width = 240
+	}
+	{
+		Arguments = [
+			{
+				Name = "Show"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+					Value = true
+				}
+			}
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Bulldozer/HUD/Mission"
+		EnumArguments = [
+		]
+		FlowNodesResource = "global"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "9d3a5c61-2b7e-4f0d-8c4a-1f6e9b2d5a05"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Show Health Bar"
+		NodeLocation = {
+			X = 400
+			Y = 300
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 220
+	}
+	{
+		Arguments = [
+			{
+				Name = "Show"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+					Value = false
+				}
+			}
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Bulldozer/HUD/Mission"
+		EnumArguments = [
+		]
+		FlowNodesResource = "global"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Show Health Bar"
+		NodeLocation = {
+			X = 400
+			Y = 440
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 220
+	}
+]

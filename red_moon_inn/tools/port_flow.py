@@ -21,7 +21,22 @@ ID_NAMESPACE = convert_level.ID_NAMESPACE
 
 # Vermintide 1's node types, as numbered in its compiled flow (flow_node_types.json and compiled_flow.py)
 EVENT, DEBUG_PRINT, DELAY, LEVEL_UNIT, SCRIPT, ONCE, RELAY, RANDOMIZE, SET_UNIT_VISIBILITY, COUNTER, COMPARE, \
-    PARTICLE_EFFECT, TRIGGER, STORY = 0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 46
+    PARTICLE_EFFECT, TRIGGER, SUBROUTINE, LINK_UNIT, SEQUENCE, STORY, MOVE_UNIT = \
+    0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 39, 41, 44, 46, 117
+
+# Vermintide 1's flow subroutines that Vermintide 2 has as a script node for each in event, by the subroutine's in
+# events: the script node's function for each. A subroutine's own flow is a resource that isn't in the level's bundle.
+SUBROUTINES = {
+    # The limited item spawner group (Waterfront's barrels). 76bad1b9 is the hash of "Decrease Pool".
+    ('Activate', 'Deactivate', '76bad1b9', '064dd089', 'Register'): {
+        'Activate': 'flow_callback_limited_item_spawner_group_activate',
+        'Deactivate': 'flow_callback_limited_item_spawner_group_deactivate',
+        '76bad1b9': 'flow_callback_limited_item_spawner_group_decrease_pool_size',
+        'Register': 'flow_callback_limited_item_spawner_group_register',
+    },
+}
+# Their inputs' names in Vermintide 1, and in Vermintide 2's script nodes
+SUBROUTINE_INPUTS = {'group_name': 'name', 'pool': 'pool_size'}
 
 # The in events of each kind of node, by their number in Vermintide 1's connections, and its out events, by the
 # order of its lists of connections
@@ -30,6 +45,9 @@ IN_EVENTS = {
     ONCE: ['In'],
     DELAY: ['In'],
     RANDOMIZE: ['In'],
+    SEQUENCE: ['In'],
+    LINK_UNIT: ['Link', 'Unlink'],
+    MOVE_UNIT: ['In'],
     COUNTER: ['Increase', 'Decrease', 'Reset'],
     COMPARE: ['Compare'],
     TRIGGER: ['Enable', 'Disable'],
@@ -38,16 +56,20 @@ IN_EVENTS = {
     STORY: ['Play', 'Stop'],
     DEBUG_PRINT: ['In'],
 }
-# A compare node has five lists. Which out each is was not found: the third, the only one the levels so far use, fires
-# when the two are equal (Well Watch fails when the count of destroyed wells is 2, the most it reaches).
+# A compare node has five lists. The third fires when the two are equal: Well Watch and Waterfront compare counters
+# with the number they count to there. The others are taken to be in order around it; which of the first and last is
+# less and which greater was not found, and Waterfront's one node that uses them connects both to the same node.
 OUT_EVENTS = {
     EVENT: ['Out'],
     RELAY: ['Out'],
     ONCE: ['Out'],
     DELAY: ['Out'],
     RANDOMIZE: ['Out%d' % n for n in range(1, 9)],
+    SEQUENCE: ['Out%d' % n for n in range(1, 9)],
+    LINK_UNIT: ['Linked', 'Unlinked'],
+    MOVE_UNIT: ['Out'],
     COUNTER: ['Changed'],
-    COMPARE: [None, None, 'Equal', None, None],
+    COMPARE: ['Less', 'LessOrEqual', 'Equal', 'GreaterOrEqual', 'Greater'],
     TRIGGER: ['Touched', 'Untouched'],
     SET_UNIT_VISIBILITY: ['Out'],
     STORY: ['Played', 'Stopped'],
@@ -159,6 +181,8 @@ class FlowPort:
         self.left_out = set()
         self.in_events = {}
         self.out_events = {}
+        # Sound emitters that the flow turns on, whose own events are to be cleared
+        self.emitters = set()
 
     def name(self, h):
         return self.names.get(h, '%08x' % h)
@@ -294,6 +318,27 @@ class FlowPort:
             node.update({'Class': 'Stingray.Flow.Randomize', 'In': {}})
             node.update({o: {} for o in OUT_EVENTS[RANDOMIZE]})
             self.out_events[k] = (OUT_EVENTS[RANDOMIZE], self.lists(k, 3, 8))
+        elif node_type == SEQUENCE:
+            # Fires its outs in their order. Its lists start a word earlier than a randomize node's.
+            node.update({'Class': 'Stingray.Flow.Sequence', 'In': {}})
+            node.update({o: {} for o in OUT_EVENTS[SEQUENCE]})
+            self.out_events[k] = (OUT_EVENTS[SEQUENCE], self.lists(k, 2, 8))
+        elif node_type == LINK_UNIT:
+            # Words: the child unit, the child's node, the parent unit and the parent's node, then the outs' lists
+            node.update({'Class': 'Stingray.Flow.LinkUnit', 'Link': {}, 'Linked': {}, 'Parent': {'UseMyUnit': False},
+                         'ParentNode': {}, 'Unlink': {}, 'Unlinked': {}})
+            self.connect_variable(k, 'Child', 'unit', w[2])
+            self.connect_variable(k, 'Parent', 'unit', w[4])
+            self.out_events[k] = (OUT_EVENTS[LINK_UNIT], self.lists(k, 6, 2))
+        elif node_type == MOVE_UNIT:
+            # Words: the unit, then (as far as Waterfront's one node shows) the move, then the out's list. The editor
+            # writes a vector as text.
+            delta = self.value('vector3', w[4])
+            node.update({'Class': 'Stingray.Flow.MoveUnit', 'In': {}, 'Object': {}, 'Out': {}, 'Teleport': {},
+                         'Unit': {'UseMyUnit': False}, 'Velocity': {},
+                         'DeltaPosition': {'Value': ' '.join('%g' % x for x in delta)} if delta else {}})
+            self.connect_variable(k, 'Unit', 'unit', w[2])
+            self.out_events[k] = (OUT_EVENTS[MOVE_UNIT], self.lists(k, 7, 1))
         elif node_type == COUNTER:
             node.update({'Changed': {}, 'Class': 'Stingray.Flow.Counter', 'Decrease': {}, 'Increase': {},
                          'Increment': {'Value': self.value('float', w[3])}, 'Reset': {},
@@ -331,6 +376,8 @@ class FlowPort:
             node.update({'Class': 'Stingray.Flow.DebugPrint', 'In': {}, 'Label': {}, 'Out': {},
                          'Text': {'Value': self.value('string', w[3]) or ''}})
             self.out_events[k] = (OUT_EVENTS[DEBUG_PRINT], self.lists(k, 4, 1))
+        elif node_type == SUBROUTINE:
+            return self.make_subroutine(k)
         elif node_type == LEVEL_UNIT:
             return self.make_level_unit(k, node)
         elif node_type == SCRIPT:
@@ -342,6 +389,98 @@ class FlowPort:
         self.in_events[k] = IN_EVENTS.get(node_type, ['In'])
         return node
 
+    def make_subroutine(self, k):
+        """A flow subroutine of SUBROUTINES, as a script node for each in event that something sends it. The record:
+        its resource (64 bit hash), and then pairs of a count and where a table is: its in events' names, its out
+        events' names and its inputs (name, where its value is, size). The out events' lists follow."""
+        w = self.flow.words(k)
+        start = self.flow.nodes[k][0]
+
+        def table(n, size):
+            count, at = w[n], w[n + 1]
+            return [w[(at - start) // 4 + size * i:(at - start) // 4 + size * (i + 1)] for i in range(count)]
+
+        ins = tuple(self.name(x[0]) for x in table(8, 1))
+        functions = SUBROUTINES.get(ins)
+
+        if functions is None:
+            self.report.append('Node %d: Vermintide 1 flow subroutine %08x%08x (in events %s) is not converted.' % (
+                k, w[3], w[2], ', '.join(ins)))
+            return None
+
+        values = {}
+
+        for name_h, at, _ in table(12, 3):
+            name = SUBROUTINE_INPUTS.get(self.name(name_h))
+
+            if name:
+                values[name] = at
+
+        self.in_events[k] = []
+        nodes = []
+
+        for event in ins:
+            function = functions.get(event)
+
+            if function is None:
+                self.in_events[k].append(None)
+                continue
+
+            node_id = str(uuid.uuid5(ID_NAMESPACE, 'flow %s %d %s' % (self.level_resource, k, event)))
+            given = {name: self.value(arg_type, values.get(source_name(name), 0xffffffff))
+                     for name, arg_type in self.definitions[function][0].get('args', {}).items()}
+            nodes.append(self.simple_script_node(node_id, function, given))
+            self.in_events[k].append((node_id, 'In'))
+
+        self.out_events[k] = ([], [])
+        return nodes
+
+    def simple_script_node(self, node_id, function, values):
+        """A script node with an In and an Out, of Vermintide 2's definition for function, with values ({argument name
+        as the definition has it: value}) for some of its arguments."""
+        definition, resource, _ = self.definitions[function]
+        arguments, returns = [], []
+
+        for name, arg_type in definition.get('args', {}).items():
+            variable = {'Class': 'Stingray.Flow.' + IN_VARIABLE_CLASSES.get(arg_type, 'InVariableString')}
+
+            if arg_type == 'unit':
+                variable['UseMyUnit'] = False
+            elif values.get(name) is not None and arg_type != 'vector3':
+                variable['Value'] = values[name]
+
+            arguments.append({'Name': editor_name(name), 'Type': arg_type, 'Variable': variable})
+
+        for name, return_type in definition.get('returns', {}).items():
+            returns.append({'Name': editor_name(name), 'Type': return_type,
+                            'Variable': {'Class': 'Stingray.Flow.' + OUT_VARIABLE_CLASSES.get(return_type, 'OutVariableFloat')}})
+
+        return {'Arguments': arguments, 'Class': 'Stingray.Flow.CustomScriptNode',
+                'CustomCategory': definition.get('category', ''), 'EnumArguments': [], 'FlowNodesResource': resource,
+                'FlowNodesResourceKey': 'flow_nodes_resource', 'Id': node_id, 'InEvents': ['In'], 'IsQuery': False,
+                'Name': definition['name'], 'OutEvents': ['Out'], 'Resources': [], 'ReturnValues': returns, 'Width': 240}
+
+    def make_emitter(self, k, node, unit):
+        """A sound emitter that the flow turns on: Vermintide 1's sound source unit, which became Vermintide 2's
+        wwise_source, whose event plays from when it spawns. Its enable becomes a Wwise Trigger Event of its event at it;
+        its disable is left out. Its own event is to be cleared (EMITTERS in the report)."""
+        w = self.flow.words(k)
+        vt1_ins = [self.name(self.flow._u32(w[4] + 4 * n)) for n in range(w[3])]
+        event = unit['data']['Wwise.event_name']
+        trigger_id = str(uuid.uuid5(ID_NAMESPACE, 'flow %s %d enable' % (self.level_resource, k)))
+        trigger = self.simple_script_node(trigger_id, 'WwiseFlowCallbacks.wwise_trigger_event', {'name': event})
+        self.connections.append({
+            'Class': 'Stingray.Flow.VariableConnection', 'FromItem': 'Unit', 'FromNode': self.ids[k],
+            'Id': str(uuid.uuid5(ID_NAMESPACE, 'variable %s %d emitter' % (self.level_resource, k))),
+            'ToItem': 'Unit', 'ToNode': trigger_id, 'Type': 'Unit'})
+        self.in_events[k] = [(trigger_id, 'In') if e == 'enable' else None for e in vt1_ins]
+        self.out_events[k] = ([], [])
+        self.emitters.add(unit['name'])
+        node.update({'Class': 'Stingray.Flow.LevelUnit', 'InEvents': [], 'InVariableNames': [], 'InVariables': [],
+                     'OutEvents': [], 'OutVariableNames': [], 'OutVariables': [], 'SetUnit': {'Id': unit['id']},
+                     'Type': unit['type'], 'Unit': {}, 'Width': 220})
+        return [node, trigger]
+
     def make_level_unit(self, k, node):
         w = self.flow.words(k)
         unit_index = self.flow.unit_nodes.get(k)
@@ -350,6 +489,9 @@ class FlowPort:
         if unit is None:
             self.report.append('Node %d: its unit (Vermintide 1 unit %s) is not in the level. Left out.' % (k, unit_index))
             return None
+
+        if unit['type'] == 'core/units/wwise_source' and (unit.get('data') or {}).get('Wwise.event_name'):
+            return self.make_emitter(k, node, unit)
 
         events = unit_flow_events(self.content_dir, self.mod_dir, unit['type'])
         ins, outs, inputs = events or ([], [], {})
@@ -636,6 +778,12 @@ class FlowPort:
                                            'Vermintide 2. Left out.' % (k, n, to_k, to_event))
                         continue
 
+                    # An in event that is a node of its own (a subroutine's): (that node, its in event)
+                    to_node = self.ids[to_k]
+
+                    if isinstance(to_item, tuple):
+                        to_node, to_item = to_item
+
                     self.connections.append({
                         'Class': 'Stingray.Flow.EventConnection',
                         'FromItem': from_item,
@@ -643,7 +791,7 @@ class FlowPort:
                         'Id': str(uuid.uuid5(ID_NAMESPACE, 'event %s %d %d %d %d' % (self.level_resource, k, n, to_k, to_event))),
                         'Priority': 0,
                         'ToItem': to_item,
-                        'ToNode': self.ids[to_k],
+                        'ToNode': to_node,
                     })
 
     def convert(self):
@@ -663,7 +811,8 @@ class FlowPort:
                 self.nodes[k] = node
 
         self.connect_events()
-        nodes = [self.nodes[k] for k in sorted(self.nodes)]
+        # A subroutine is a list of nodes
+        nodes = [n for k in sorted(self.nodes) for n in (self.nodes[k] if isinstance(self.nodes[k], list) else [self.nodes[k]])]
         flow = {'Connections': self.connections, 'Groups': [], 'Nodes': nodes}
 
         if merge_level_units(flow):
@@ -910,6 +1059,19 @@ def indented(text, tabs):
     return '\n'.join(('\t' * tabs + line) if line else line for line in text.split('\n'))
 
 
+def clear_emitters(text, names):
+    """The level's text with the events of these sound emitters cleared, in the editor's entry (ScriptData, after its
+    Name) and the game's (data, before its name)."""
+    for name in names:
+        editor = r'(\t\t\tName = "%s"\n(?:(?!\t\t\tName = ).*\n)*?\t\t\t\t"Wwise\.event_name" = )"[^"]*"' % re.escape(name)
+        game = r'(\t\t\t"Wwise\.event_name" = )"[^"]*"(\n(?:(?!\t\tname = ).*\n)*?\t\tname = "%s"\n)' % re.escape(name)
+        text, editor_count = re.subn(editor, r'\1""', text)
+        text, game_count = re.subn(game, r'\1""\2', text)
+        assert editor_count == 1 and game_count == 1, name
+
+    return text
+
+
 def replace_block(text, start, end, new):
     """Replaces the one block of the level's text from the line start to the line end."""
     at = text.index(start)
@@ -976,7 +1138,9 @@ def main():
     # Each part is written only into a level that doesn't have it yet, so that what was done in the editor is kept
     if '\t\tNodes = [\n\t\t]\n\t}' in text[:text.index('\n\tGroups = [')]:
         text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
+        text = clear_emitters(text, sorted(port.emitters))
         print('Flow: %d nodes, %d connections.' % (len(flow['Nodes']), len(flow['Connections'])))
+        print('Sound emitters the flow starts, whose own events are cleared: %s.' % ', '.join(sorted(port.emitters)))
     else:
         print('The level already has a flow graph: it is kept.')
 

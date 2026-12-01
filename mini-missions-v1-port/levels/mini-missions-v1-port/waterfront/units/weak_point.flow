@@ -1,0 +1,132 @@
+nodes = [
+	{
+		id = "5c1e9a40-3f6b-4d7a-9b2e-0a8f4c1d7e21"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42:0"
+					node = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42"
+				}
+				{
+					event = 0
+					id = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63:0"
+					node = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_on_death"
+		}
+	}
+	{
+		id = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42"
+		type = "level_flow_event"
+		variable_values = {
+			event = "broken"
+		}
+	}
+	{
+		id = "1e6b3f72-4a9d-4c2e-b5f8-6d0a7c3e1f84"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "9d3a5c61-2b7e-4f0d-8c4a-1f6e9b2d5a05:0"
+					node = "9d3a5c61-2b7e-4f0d-8c4a-1f6e9b2d5a05"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "enable"
+		}
+	}
+	{
+		id = "e8b4c2d6-5f1a-4b3e-9a7c-0d2f6e8a1b26"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63:0"
+					node = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "disable"
+		}
+	}
+	{
+		id = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "9d3a5c61-2b7e-4f0d-8c4a-1f6e9b2d5a05"
+		in_variables = {
+			show = {
+				type = "bool"
+			}
+			unit = {
+				node = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Show Health Bar"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			show = true
+		}
+		variables = [
+			{
+				name = "show"
+				type = "bool"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
+		in_variables = {
+			show = {
+				type = "bool"
+			}
+			unit = {
+				node = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Show Health Bar"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			show = false
+		}
+		variables = [
+			{
+				name = "show"
+				type = "bool"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+		]
+	}
+]

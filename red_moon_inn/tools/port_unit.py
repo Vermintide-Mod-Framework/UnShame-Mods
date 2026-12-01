@@ -43,6 +43,9 @@ MATERIAL_SUBSTITUTES = {
     0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
     # Waterfront's harbour water, on a parent Vermintide 2 doesn't have: the same still water
     0x601f8fc47d0936ce: 'units/materials/d/drachenfels_water_01',
+    # Waterfront's pillar weak points (the Screaming Bell's weak point mesh), on a shader of Vermintide 1's own: rotten
+    # wooden beams, as the pillars are wood
+    0x67a311a4e9ff8b48: 'units/materials/g/generic_wood_beams_01_rotten',
 }
 
 # Parent materials of Vermintide 1 that Vermintide 2 doesn't have, and the Vermintide 2 parent used instead, which has the
