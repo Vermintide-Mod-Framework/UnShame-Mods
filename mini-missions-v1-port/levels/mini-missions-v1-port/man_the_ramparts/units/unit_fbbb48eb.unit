@@ -1,14 +1,59 @@
 lod = [
 	{
 		bounding_volume = "g_unit_fbbb48eb_0"
-		name = "lod"
+		name = "lod_0"
 		orientation = "g_unit_fbbb48eb_0"
 		steps = [
 			{
 				renderables = [
 					"g_unit_fbbb48eb_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_fbbb48eb_1"
+		name = "lod_1"
+		orientation = "g_unit_fbbb48eb_1"
+		steps = [
+			{
+				renderables = [
 					"g_unit_fbbb48eb_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_fbbb48eb_2"
+		name = "lod_2"
+		orientation = "g_unit_fbbb48eb_2"
+		steps = [
+			{
+				renderables = [
 					"g_unit_fbbb48eb_2"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_fbbb48eb_3"
+		name = "lod_3"
+		orientation = "g_unit_fbbb48eb_3"
+		steps = [
+			{
+				renderables = [
 					"g_unit_fbbb48eb_3"
 				]
 				visible_height_range = [

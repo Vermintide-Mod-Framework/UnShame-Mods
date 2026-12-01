@@ -1,26 +1,251 @@
 lod = [
 	{
 		bounding_volume = "g_unit_77f46205_0"
-		name = "lod"
+		name = "lod_0"
 		orientation = "g_unit_77f46205_0"
 		steps = [
 			{
 				renderables = [
 					"g_unit_77f46205_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_1"
+		name = "lod_1"
+		orientation = "g_unit_77f46205_1"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_2"
+		name = "lod_2"
+		orientation = "g_unit_77f46205_2"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_2"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_3"
+		name = "lod_3"
+		orientation = "g_unit_77f46205_3"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_3"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_4"
+		name = "lod_4"
+		orientation = "g_unit_77f46205_4"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_4"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_5"
+		name = "lod_5"
+		orientation = "g_unit_77f46205_5"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_5"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_6"
+		name = "lod_6"
+		orientation = "g_unit_77f46205_6"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_6"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_7"
+		name = "lod_7"
+		orientation = "g_unit_77f46205_7"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_7"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_8"
+		name = "lod_8"
+		orientation = "g_unit_77f46205_8"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_8"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_9"
+		name = "lod_9"
+		orientation = "g_unit_77f46205_9"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_9"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_10"
+		name = "lod_10"
+		orientation = "g_unit_77f46205_10"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_10"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_11"
+		name = "lod_11"
+		orientation = "g_unit_77f46205_11"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_11"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_12"
+		name = "lod_12"
+		orientation = "g_unit_77f46205_12"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_12"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_13"
+		name = "lod_13"
+		orientation = "g_unit_77f46205_13"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_13"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_14"
+		name = "lod_14"
+		orientation = "g_unit_77f46205_14"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_14"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_77f46205_15"
+		name = "lod_15"
+		orientation = "g_unit_77f46205_15"
+		steps = [
+			{
+				renderables = [
 					"g_unit_77f46205_15"
 				]
 				visible_height_range = [

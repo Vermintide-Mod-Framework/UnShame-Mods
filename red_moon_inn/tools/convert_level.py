@@ -75,6 +75,10 @@ FOUND_NAMES = [
 # Units of the inn that Vermintide 2 doesn't have, and the unit of Vermintide 2 that is used instead
 SKYDOME = 'units/skydome/skydome_hdr'
 
+# Unit data that two copies of a unit in one place may differ in and still be one unit: Vermintide 1 gives each unit a
+# smart object id of its own
+IGNORED_COPY_DATA = {'smart_object_id'}
+
 # The unit that a light Vermintide 2's unit doesn't have is added as
 LIGHT_UNIT = 'units/lights/light'
 
@@ -498,12 +502,24 @@ class Converter:
         return self.without_duplicates(out, index)
 
     def without_duplicates(self, units, index):
-        """The units without the inn's exact copies of others: the same unit in the same place with the same settings.
-        The editor's level check reports them as duplicate units."""
+        """The units without copies of others: the same unit in the same place, which the editor's level check reports
+        as duplicate units whatever their settings. A copy with the same settings, or settings that differ only in
+        IGNORED_COPY_DATA, is left out. A copy with other settings of its own (as a spawner with another terror event id)
+        is kept, a millimetre higher, so the check doesn't take it for the other."""
         kept, first, out_of = [], {}, {}
 
+        def settings(u):
+            data = {k: v for k, v in u['data'].items() if k not in IGNORED_COPY_DATA}
+            return json.dumps([data, u['lights']], sort_keys=True)
+
         for k, u in enumerate(units):
-            key = json.dumps([u['type'], [round(v, 4) for v in u['pos'] + u['rot'] + u['scl']], u['data'], u['lights']], sort_keys=True)
+            key = json.dumps([u['type'], [round(v, 4) for v in u['pos'] + u['rot'] + u['scl']]])
+
+            while key in first and settings(kept[first[key]]) != settings(u):
+                self.notes.append('%s is in the same place as %s, with settings of its own: it is moved 1 mm up.' % (
+                    u['name'], kept[first[key]]['name']))
+                u['pos'][2] += 0.001
+                key = json.dumps([u['type'], [round(v, 4) for v in u['pos'] + u['rot'] + u['scl']]])
 
             if key in first:
                 self.notes.append('%s is a copy of %s, in the same place: it is left out.' % (u['name'], kept[first[key]]['name']))

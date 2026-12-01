@@ -1,19 +1,139 @@
 lod = [
 	{
 		bounding_volume = "g_unit_4208bc71_0"
-		name = "lod"
+		name = "lod_0"
 		orientation = "g_unit_4208bc71_0"
 		steps = [
 			{
 				renderables = [
 					"g_unit_4208bc71_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_1"
+		name = "lod_1"
+		orientation = "g_unit_4208bc71_1"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_2"
+		name = "lod_2"
+		orientation = "g_unit_4208bc71_2"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_2"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_3"
+		name = "lod_3"
+		orientation = "g_unit_4208bc71_3"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_3"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_4"
+		name = "lod_4"
+		orientation = "g_unit_4208bc71_4"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_4"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_5"
+		name = "lod_5"
+		orientation = "g_unit_4208bc71_5"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_5"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_6"
+		name = "lod_6"
+		orientation = "g_unit_4208bc71_6"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_6"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_7"
+		name = "lod_7"
+		orientation = "g_unit_4208bc71_7"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_7"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_4208bc71_8"
+		name = "lod_8"
+		orientation = "g_unit_4208bc71_8"
+		steps = [
+			{
+				renderables = [
 					"g_unit_4208bc71_8"
 				]
 				visible_height_range = [

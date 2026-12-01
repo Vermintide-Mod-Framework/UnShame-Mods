@@ -410,15 +410,22 @@ def bsi(unit_data, name, slot_names):
     }
 
 
+def lod_groups(names):
+    """A LOD group for each mesh, with that mesh's own bounds: a group is shown or culled by its bounding volume, so one
+    group for all the meshes of a unit whose meshes are far apart (Waterfront's harbour water) hid them all when its
+    first mesh was out of view."""
+    return [{
+        'bounding_volume': n,
+        'name': 'lod' if len(names) == 1 else 'lod_%d' % k,
+        'orientation': n,
+        'steps': [{'renderables': [n], 'visible_height_range': [1, 0.01]}],
+    } for k, n in enumerate(names)]
+
+
 def unit(name, folder, materials, count):
     names = [geometry_name(name, k, count) for k in range(count)]
     return {
-        'lod': [{
-            'bounding_volume': names[0],
-            'name': 'lod',
-            'orientation': names[0],
-            'steps': [{'renderables': names, 'visible_height_range': [1, 0.01]}],
-        }],
+        'lod': lod_groups(names),
         'materials': materials,
         'mesh': '%s/%s' % (folder, name),
         'renderables': {n: dict(RENDERABLE) for n in names},

@@ -3973,6 +3973,7 @@ editor_metadata = {
 					"d0e4c074-68de-52d4-be2c-0d84fc082ea8"
 					"b52a54e7-e274-509f-b346-6bc69513ef8b"
 					"1afb37d6-2810-5d1a-bd03-e1e118930702"
+					"d91974ac-745d-57b9-ba3a-1b7e80c6276b"
 					"134120ba-88a0-5384-a022-e69ced80519a"
 					"980beb05-e8ce-5827-8678-25f4bf6e6ae9"
 					"b5ef4a70-5453-54b0-bdd5-0cac1522552f"
@@ -4559,6 +4560,42 @@ editor_metadata = {
 							Value = "crescendo"
 						}
 					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode/Spawn"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "d91974ac-745d-57b9-ba3a-1b7e80c6276b"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Limited Item Spawner Group - Deactivate"
+				NodeLocation = {
+					X = 0
+					Y = 22914
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "crescendo"
+						}
+					}
 					{
 						Name = "PoolSize"
 						Type = "float"
@@ -4633,7 +4670,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 22914
+					Y = 23038
 				}
 				OutEvents = [
 					"Out"
@@ -4679,7 +4716,7 @@ editor_metadata = {
 				Id = "980beb05-e8ce-5827-8678-25f4bf6e6ae9"
 				NodeLocation = {
 					X = 0
-					Y = 23082
+					Y = 23206
 				}
 				Shape = {
 					Id = "64751bc3-9be4-5cae-ae94-774bb7518d34"
@@ -4997,7 +5034,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 23228
+					Y = 23352
 				}
 				OutEvents = [
 					"Level Finished"
@@ -5049,7 +5086,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 24012
+					Y = 24136
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -5422,7 +5459,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 24334
+					Y = 24458
 				}
 				OutEvents = [
 					"Out"
@@ -5803,7 +5840,7 @@ editor_metadata = {
 				Id = "061ea9c3-544c-5ae4-b437-641532799745"
 				NodeLocation = {
 					X = 0
-					Y = 24502
+					Y = 24626
 				}
 				Shape = {
 					Id = "be22b3d5-03ea-5832-88ea-d10250545bba"
@@ -5940,7 +5977,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 24648
+					Y = 24772
 				}
 				Out = {
 				}
@@ -6033,7 +6070,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 24794
+					Y = 24918
 				}
 				OutEvents = [
 					"Out"
@@ -6310,7 +6347,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 25094
+					Y = 25218
 				}
 				Out = {
 				}
@@ -6344,7 +6381,7 @@ editor_metadata = {
 				Name = "Stop Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 25240
+					Y = 25364
 				}
 				OutEvents = [
 					"Out"
@@ -6703,7 +6740,7 @@ editor_metadata = {
 				Id = "1cff9dd9-b7b0-5cf9-ade6-53b536d7e4f3"
 				NodeLocation = {
 					X = 0
-					Y = 25364
+					Y = 25488
 				}
 				Shape = {
 					Id = "743396c3-bd68-5c6c-aca9-5645f1148ee8"
@@ -6782,7 +6819,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 25510
+					Y = 25634
 				}
 				OutEvents = [
 					"Out"
@@ -6935,7 +6972,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 25700
+					Y = 25824
 				}
 				OutEvents = [
 					"Out"
@@ -7212,7 +7249,7 @@ editor_metadata = {
 				Id = "a2da0b2d-86bf-5a68-9a8d-d61cde399c0c"
 				NodeLocation = {
 					X = 0
-					Y = 26000
+					Y = 26124
 				}
 				Shape = {
 					Id = "9612a821-3449-5dc5-8f56-74486e48dc2a"
@@ -7415,7 +7452,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 26146
+					Y = 26270
 				}
 				OutEvents = [
 					"Out"
@@ -7442,7 +7479,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 0
-					Y = 26446
+					Y = 26570
 				}
 				OutEvents = [
 				]
@@ -7523,7 +7560,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 26548
+					Y = 26672
 				}
 				Out = {
 				}
@@ -7625,7 +7662,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 26694
+					Y = 26818
 				}
 				OutEvents = [
 					"Out"
@@ -7734,7 +7771,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 26884
+					Y = 27008
 				}
 				OutEvents = [
 					"Out"
@@ -7770,7 +7807,7 @@ editor_metadata = {
 				Name = "Force Random Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 27052
+					Y = 27176
 				}
 				OutEvents = [
 					"Out"
@@ -7846,7 +7883,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 27176
+					Y = 27300
 				}
 				OutEvents = [
 					"On Spawn"
@@ -7976,7 +8013,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 27344
+					Y = 27468
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -8225,7 +8262,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 0
-					Y = 27666
+					Y = 27790
 				}
 				OutEvents = [
 				]
@@ -8398,7 +8435,7 @@ editor_metadata = {
 				Id = "87ccbcdd-1a97-5dd3-a530-4ef62947c3af"
 				NodeLocation = {
 					X = 0
-					Y = 27768
+					Y = 27892
 				}
 				Shape = {
 					Id = "79c95d22-5c0e-50a7-abbe-cec1ddc4a3bb"
@@ -8421,7 +8458,7 @@ editor_metadata = {
 				Id = "9092fc25-f0d6-5fb3-9778-1aa41f9d929c"
 				NodeLocation = {
 					X = 0
-					Y = 27914
+					Y = 28038
 				}
 				Out = {
 				}
@@ -8511,7 +8548,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 28060
+					Y = 28184
 				}
 				OutEvents = [
 					"Out"
@@ -8604,7 +8641,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 0
-					Y = 28360
+					Y = 28484
 				}
 				OutEvents = [
 				]
@@ -8708,7 +8745,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 28462
+					Y = 28586
 				}
 				OutEvents = [
 					"Out"
@@ -8758,7 +8795,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 28630
+					Y = 28754
 				}
 				OutEvents = [
 					"On Spawn"
@@ -8925,7 +8962,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 28798
+					Y = 28922
 				}
 				OutEvents = [
 					"Out"
@@ -8977,7 +9014,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 28966
+					Y = 29090
 				}
 				Out = {
 				}
@@ -9286,7 +9323,7 @@ editor_metadata = {
 				Name = "Force Random Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 29112
+					Y = 29236
 				}
 				OutEvents = [
 					"Out"
@@ -9322,7 +9359,7 @@ editor_metadata = {
 				Name = "Stop Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 29236
+					Y = 29360
 				}
 				OutEvents = [
 					"Out"
@@ -9373,7 +9410,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 0
-					Y = 29360
+					Y = 29484
 				}
 				OutEvents = [
 				]
@@ -9403,7 +9440,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 29462
+					Y = 29586
 				}
 				Out = {
 				}
@@ -10033,7 +10070,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 29608
+					Y = 29732
 				}
 				Width = 160
 			}
@@ -10207,7 +10244,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 29754
+					Y = 29878
 				}
 				Out = {
 				}
@@ -10283,7 +10320,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 0
-					Y = 29900
+					Y = 30024
 				}
 				OutEvents = [
 				]
@@ -10546,7 +10583,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 30002
+					Y = 30126
 				}
 				OutEvents = [
 					"Out"
@@ -10597,7 +10634,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 30170
+					Y = 30294
 				}
 				OutEvents = [
 					"Out"
@@ -10688,7 +10725,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 30360
+					Y = 30484
 				}
 				Width = 160
 			}
@@ -10699,7 +10736,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 30506
+					Y = 30630
 				}
 				Out = {
 				}
@@ -10766,7 +10803,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 0
-					Y = 30652
+					Y = 30776
 				}
 				OutEvents = [
 					"Out"
@@ -10879,7 +10916,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 0
-					Y = 30798
+					Y = 30922
 				}
 				OutEvents = [
 					"Out"
@@ -10930,7 +10967,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 30944
+					Y = 31068
 				}
 				OutEvents = [
 					"Out"
@@ -11057,7 +11094,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 31134
+					Y = 31258
 				}
 				OutEvents = [
 					"Out"
@@ -11196,7 +11233,7 @@ editor_metadata = {
 				Name = "Force Random Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 31302
+					Y = 31426
 				}
 				OutEvents = [
 					"Out"
@@ -11373,7 +11410,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 31426
+					Y = 31550
 				}
 				OutEvents = [
 					"Out"
@@ -11622,7 +11659,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 31726
+					Y = 31850
 				}
 				OutEvents = [
 					"Out"
@@ -11695,7 +11732,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 31894
+					Y = 32018
 				}
 				OutEvents = [
 					"On Spawn"
@@ -11776,7 +11813,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 32062
+					Y = 32186
 				}
 				Out = {
 				}
@@ -12409,7 +12446,7 @@ editor_metadata = {
 				Name = "Stop Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 32208
+					Y = 32332
 				}
 				OutEvents = [
 					"Out"
@@ -12535,7 +12572,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 32332
+					Y = 32456
 				}
 				OutEvents = [
 					"Out"
@@ -12692,7 +12729,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 32522
+					Y = 32646
 				}
 				OutEvents = [
 					"Out"
@@ -13164,7 +13201,7 @@ editor_metadata = {
 				Name = "Change Spawner Id"
 				NodeLocation = {
 					X = 0
-					Y = 32690
+					Y = 32814
 				}
 				OutEvents = [
 					"Out"
@@ -13265,7 +13302,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 32858
+					Y = 32982
 				}
 				Width = 160
 			}
@@ -13282,7 +13319,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 33004
+					Y = 33128
 				}
 				Out = {
 				}
@@ -13616,7 +13653,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 33150
+					Y = 33274
 				}
 				Out = {
 				}
@@ -13878,7 +13915,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 33296
+					Y = 33420
 				}
 				Reset = {
 				}
@@ -14008,7 +14045,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 33442
+					Y = 33566
 				}
 				Out = {
 				}
@@ -14028,7 +14065,7 @@ editor_metadata = {
 				Id = "59c7d0e3-ea58-5dd8-83e8-85fd307917a8"
 				NodeLocation = {
 					X = 0
-					Y = 33588
+					Y = 33712
 				}
 				Shape = {
 					Id = "434ee991-cbe1-5894-b577-f33670c47606"
@@ -14050,7 +14087,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 33734
+					Y = 33858
 				}
 				Out = {
 				}
@@ -14293,7 +14330,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 33880
+					Y = 34004
 				}
 				OutEvents = [
 				]
@@ -14473,7 +14510,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 34092
+					Y = 34216
 				}
 				OutEvents = [
 				]
@@ -14740,7 +14777,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 34216
+					Y = 34340
 				}
 				OutEvents = [
 					"Out"
@@ -14791,7 +14828,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 0
-					Y = 34516
+					Y = 34640
 				}
 				OutEvents = [
 					"Out"
@@ -14816,7 +14853,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 34706
+					Y = 34830
 				}
 				Out = {
 				}
@@ -15288,7 +15325,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 0
-					Y = 34852
+					Y = 34976
 				}
 				OutEvents = [
 				]
@@ -15440,7 +15477,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 34954
+					Y = 35078
 				}
 				Out = {
 				}
@@ -15667,7 +15704,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 35100
+					Y = 35224
 				}
 				Width = 160
 			}
@@ -15788,7 +15825,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 35246
+					Y = 35370
 				}
 				OutEvents = [
 				]
@@ -16022,7 +16059,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 35370
+					Y = 35494
 				}
 				Width = 160
 			}
@@ -16296,7 +16333,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 0
-					Y = 35516
+					Y = 35640
 				}
 				OutEvents = [
 					"Out"
@@ -16432,7 +16469,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 35816
+					Y = 35940
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -280647,47 +280684,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "5fcec6cc-30ba-55ec-8c93-1a550d88033d"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_fence_low_4m_01_vt1_1945"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/generic_wood_fence_low_4m_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.57878875732422
-				Y = 58.599693298339844
-				Z = 76.99922180175781
-			}
-			Rot = {
-				W = -0.5972020626068115
-				X = -0.037046000361442566
-				Y = 0.014968001283705235
-				Z = 0.8010950088500977
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "f4eba2d6-1bac-4779-b4db-84fa090430d4"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/generic_wood_fence_low_4m_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "91eff847-cbc0-5663-95ae-03b6de7c33b9"
 			Layer = "Default"
 			Lights = {
@@ -280762,47 +280758,6 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "6c1d2fae-70fb-4549-ade1-a6ce28f995f9"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/generic_wood_fence_low_4m_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "69d8550e-39ea-566f-8235-30973e9e307e"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_fence_low_4m_01_18"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/generic_wood_fence_low_4m_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.57910919189453
-				Y = 54.91659164428711
-				Z = 76.81968688964844
-			}
-			Rot = {
-				W = -0.39219900965690613
-				X = -0.007792999967932701
-				Y = 0.027375997975468636
-				Z = 0.919439971446991
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "a43ae9a9-c35c-4b5a-b5980c51b25b4745"
 			}
 			StoryOverridePoses = {
 			}
@@ -299973,47 +299928,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/cemetery/cemetery_wall_high_4m_01_moss"
-		}
-		{
-			Cameras = {
-			}
-			Id = "4ed16c4d-fcf9-538a-b4a6-f0c28900a871"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "unit_8a52940e_vt1_2427"
-			OverridePoses = {
-			}
-			Path = "levels/mini-missions-v1-port/wheat_and_chaff/units/unit_8a52940e"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -45.528717041015625
-				Y = 56.550621032714844
-				Z = 75.76058197021484
-			}
-			Rot = {
-				W = -0.7609999775886536
-				X = 0
-				Y = 0
-				Z = -0.6487520933151245
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "0eb27967-0f29-4c65-9d61-ad1572abd4c1"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini-missions-v1-port/wheat_and_chaff/units/unit_8a52940e"
 		}
 		{
 			Cameras = {
@@ -619362,37 +619276,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f4eba2d6-1bac-4779-b4db-84fa090430d4"
-		}
-		id = "5fcec6cc-30ba-55ec-8c93-1a550d88033d"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_fence_low_4m_01_vt1_1945"
-		pos = [
-			-66.57878875732422
-			58.599693298339844
-			76.99922180175781
-		]
-		rot = [
-			-0.037046000361442566
-			0.014968001283705235
-			0.8010950088500977
-			-0.5972020626068115
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/generic/generic_wood_fence_low_4m_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			smart_object_id = "43c67d15-93ef-4266-92fa-2c21d1bdcdd3"
 		}
 		id = "91eff847-cbc0-5663-95ae-03b6de7c33b9"
@@ -619443,37 +619326,6 @@ units = [
 			-0.022859999909996986
 			0.8896769285202026
 			-0.45587602257728577
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/generic/generic_wood_fence_low_4m_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			smart_object_id = "a43ae9a9-c35c-4b5a-b5980c51b25b4745"
-		}
-		id = "69d8550e-39ea-566f-8235-30973e9e307e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_fence_low_4m_01_18"
-		pos = [
-			-67.57910919189453
-			54.91659164428711
-			76.81968688964844
-		]
-		rot = [
-			-0.007792999967932701
-			0.027375997975468636
-			0.919439971446991
-			-0.39219900965690613
 		]
 		scl = [
 			1
@@ -633867,37 +633719,6 @@ units = [
 			1
 		]
 		type = "units/architecture/cemetery/cemetery_wall_high_4m_01_moss"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			smart_object_id = "0eb27967-0f29-4c65-9d61-ad1572abd4c1"
-		}
-		id = "4ed16c4d-fcf9-538a-b4a6-f0c28900a871"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "unit_8a52940e_vt1_2427"
-		pos = [
-			-45.528717041015625
-			56.550621032714844
-			75.76058197021484
-		]
-		rot = [
-			0
-			0
-			-0.6487520933151245
-			-0.7609999775886536
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "levels/mini-missions-v1-port/wheat_and_chaff/units/unit_8a52940e"
 	}
 	{
 		cameras = {
