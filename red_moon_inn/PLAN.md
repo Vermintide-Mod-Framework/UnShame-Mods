@@ -19,6 +19,13 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
 - [x] The level's name and loading screen: its settings name it `level_name_red_moon_inn`, which the mod looks up, and the
   loading view shows the mod's picture of the inn. The level's image, which the lobby browser shows, is the inn's sign, in the
   shape of the keep's (`level_icon_inn_level`).
+- [x] Occlusion culling: the inn has its own Umbra tome (2026-12-02), computed by the user from one view volume around the
+  inn (`umbra_view_volume_1x1`), and listed under `tome` in the mod's package. Without it, the inn was culled with another
+  level's tome after coming back from that level: random parts hidden at random angles. The Vermintide 1 Mini-Missions mod
+  had just added Well Watch's tome, which loads with that mod and stays loaded, as the keep's would (the inn leaves out the
+  keep's tome packages for that reason). The hero rooms are spawned at runtime and have no tomes; the view volume covers
+  them, and the door blockers and fog voids that stand in for a room aren't occluders.
+- [ ] For the user in the game: that nothing in the inn is culled wrongly after coming back from Well Watch.
 
 ## 2. Hero rooms
 
