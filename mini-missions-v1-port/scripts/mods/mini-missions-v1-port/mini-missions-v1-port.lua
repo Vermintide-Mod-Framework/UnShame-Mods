@@ -80,11 +80,21 @@ for level_key, folder in pairs(LEVELS) do
 	end
 end
 
--- The missions' texts, from Vermintide 1
+-- The levels' locations, which the flow's location volumes send between players
+for _, folder in pairs(LEVELS) do
+	for _, location in ipairs(mod:dofile(folder .. "/level_settings").locations or {}) do
+		add_to_lookup(NetworkLookup.locations, location)
+	end
+end
+
+-- The missions' and locations' texts, from Vermintide 1
 local TEXTS = {
 	courtyard_defend_mission_text = "courtyard_defend_mission_text",
 	courtyard_well_a_mission_text = "courtyard_well_a_mission_text",
 	courtyard_well_b_mission_text = "courtyard_well_b_mission_text",
+	location_courtyard_leftwell = "location_courtyard_leftwell",
+	location_courtyard_rightwell = "location_courtyard_rightwell",
+	location_courtyard_courtyard = "location_courtyard_courtyard",
 }
 
 mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)

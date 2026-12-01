@@ -137,10 +137,14 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
   Recruit, 8 on Veteran and 6 from Champion up, and 4 ammo, 4 potions and 6 grenades on each, as Vermintide 1 had them
   (without its lorebook pages). Editor test runs add them to the Content's `LevelSettings.well_watch`, after it in
   `level_settings_mod_tools.lua`, with the file in the Content's `mod_tools.package`. Without them no pickups spawn.
-- [ ] Vermintide 1's other settings for Well Watch, not yet used: its three locations (`location_courtyard_leftwell`,
-  `_rightwell`, `_courtyard`, which the flow registers, with their names "Tenement's Well", "Burgher's Mansion Well" and
-  "The Courtyard"), its conflict settings (`event_level_with_roaming`, which Vermintide 2 doesn't have), its loading
-  screen and map position.
+- [x] Well Watch's three locations (`location_courtyard_leftwell`, `_rightwell`, `_courtyard`), which the flow registers:
+  in `well_watch/level_settings.lua`, from which the game makes its network list of locations in test runs, and the mod
+  adds them to it. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.
+- [x] Left out of the flow, as they stop the game or log an error and do nothing: the two `level_mix_courtyard` Wwise
+  state nodes (Vermintide 2 has no such state group) and turning on the object set `flow_leave`, which is empty in both
+  games (Vermintide 2's editor leaves empty sets out of the level).
+- [ ] Vermintide 1's other settings for Well Watch, not yet used: its conflict settings (`event_level_with_roaming`,
+  which Vermintide 2 doesn't have), its loading screen and map position.
 - [ ] To decide: how the mission is started and listed in the game. The mod's `LevelSettings.well_watch` will take
   `well_watch/level_settings.lua` too.
 

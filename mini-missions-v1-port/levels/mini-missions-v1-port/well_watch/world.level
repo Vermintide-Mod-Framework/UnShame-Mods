@@ -1068,15 +1068,6 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "1903dcf9-6052-59ff-a066-70ba3a9efb63"
-				Id = "90215704-b5ce-53e9-a848-59e9f2042d7c"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "d2c180e2-0ad5-58f6-81ee-776d42a03374"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "1903dcf9-6052-59ff-a066-70ba3a9efb63"
 				Id = "d39a59a6-1dee-5ecd-93ac-66eac16abeee"
 				Priority = 0
 				ToItem = "In"
@@ -1090,15 +1081,6 @@ editor_metadata = {
 				Priority = 0
 				ToItem = "Enable"
 				ToNode = "39cf8452-165a-5645-9145-717a3858d5b2"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "1903dcf9-6052-59ff-a066-70ba3a9efb63"
-				Id = "f1f27b53-ad10-57d5-a6ba-512ac5493eaf"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "88328137-ba34-5dc1-9e83-b19d20b7b42a"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -1905,15 +1887,6 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "open"
 				FromNode = "127ca7b1-b361-5694-9daa-c991cf94767a"
-				Id = "44bc2939-09df-5263-a496-40afbe2dcd25"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "7cf4d17c-fd30-5c65-bc30-6972e79eafed"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "open"
-				FromNode = "127ca7b1-b361-5694-9daa-c991cf94767a"
 				Id = "89cef215-2e10-5233-b787-7acd7425fe77"
 				Priority = 0
 				ToItem = "In"
@@ -1972,7 +1945,6 @@ editor_metadata = {
 					"c3fa4ec8-6e9a-538e-bd4d-2accd2f73dae"
 					"8a3fb3d5-a75a-559d-98c1-cb2962307457"
 					"39cf8452-165a-5645-9145-717a3858d5b2"
-					"d2c180e2-0ad5-58f6-81ee-776d42a03374"
 					"0029a3c2-587f-5e33-a18d-2c4ace671f27"
 					"3b8996b6-997f-506e-b8b1-fc494bc0f385"
 					"6b87ab80-d527-5ba6-8667-d03cd641dc4e"
@@ -1984,7 +1956,6 @@ editor_metadata = {
 					"aa92e8d4-b7c9-5695-a1ab-9c3068106f5e"
 					"d1a47509-d5b1-5973-8c55-d60d09bc5c77"
 					"46cfcc68-acfc-5f6b-b00c-e3a1b4f478e8"
-					"88328137-ba34-5dc1-9e83-b19d20b7b42a"
 					"7abd9dc7-f634-51f1-aace-1bc04abaac80"
 					"e2e4b97b-ec5e-5b7a-840e-4d2ff147cc10"
 					"290ed550-e582-59e6-9a89-0b639e7e5a1b"
@@ -2105,7 +2076,6 @@ editor_metadata = {
 					"decd163b-6994-5f8d-bce6-9c25c43c1a9f"
 					"f5bc2701-c796-5d09-ab74-3b068bb379fd"
 					"543b71ad-5ff0-5ac0-9340-998b500ae7cc"
-					"7cf4d17c-fd30-5c65-bc30-6972e79eafed"
 					"12d343e3-500a-51b6-9355-734998b68d52"
 					"6063b9bb-8528-5912-a200-7c8433f8af0a"
 					"04716df4-f7f7-578b-a62a-046ffa492e1f"
@@ -3860,50 +3830,6 @@ editor_metadata = {
 				Toggle = {
 				}
 				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Group"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "level_mix_courtyard"
-						}
-					}
-					{
-						Name = "State"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "true"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Audio/Wwise/Game Syncs"
-				EnumArguments = [
-				]
-				FlowNodesResource = "core/wwise/wwise"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "d2c180e2-0ad5-58f6-81ee-776d42a03374"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Wwise Set State"
-				NodeLocation = {
-					X = 420
-					Y = 784
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 240
 			}
 			{
 				Class = "Stingray.Flow.LevelUnit"
@@ -5726,50 +5652,6 @@ editor_metadata = {
 				Out = {
 				}
 				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Enabled"
-						Type = "bool"
-						Variable = {
-							Class = "Stingray.Flow.InVariableBoolean"
-							Value = true
-						}
-					}
-					{
-						Name = "Set"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "leave"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Game Mode/Object Set"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "88328137-ba34-5dc1-9e83-b19d20b7b42a"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Set Flow Object Set Enabled"
-				NodeLocation = {
-					X = 420
-					Y = 1412
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 240
 			}
 			{
 				Arguments = [
@@ -8633,50 +8515,6 @@ editor_metadata = {
 				Unit = {
 				}
 				Width = 220
-			}
-			{
-				Arguments = [
-					{
-						Name = "Group"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "level_mix_courtyard"
-						}
-					}
-					{
-						Name = "State"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "false"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Audio/Wwise/Game Syncs"
-				EnumArguments = [
-				]
-				FlowNodesResource = "core/wwise/wwise"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "7cf4d17c-fd30-5c65-bc30-6972e79eafed"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Wwise Set State"
-				NodeLocation = {
-					X = 1260
-					Y = 8150
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 240
 			}
 			{
 				Class = "Stingray.Flow.Delay"
@@ -176525,7 +176363,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_03"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177297,7 +177135,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_01"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177389,7 +177227,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_02"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -177689,37 +177527,6 @@ flow = {
 			}
 		}
 		{
-			flow_nodes_resource = "core/wwise/wwise"
-			id = "d2c180e2-0ad5-58f6-81ee-776d42a03374"
-			in_variables = {
-				group = {
-					type = "string"
-				}
-				state = {
-					type = "string"
-				}
-			}
-			name = "Wwise Set State"
-			query = false
-			return_values = [
-			]
-			type = "custom_script_node"
-			variable_values = {
-				group = "level_mix_courtyard"
-				state = "true"
-			}
-			variables = [
-				{
-					name = "group"
-					type = "string"
-				}
-				{
-					name = "state"
-					type = "string"
-				}
-			]
-		}
-		{
 			id = "a625da7d-e54f-58ac-8023-347a11630f67"
 			in_event_index = [
 				"activate"
@@ -177789,7 +177596,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_courtyard_outside_after_rain"
+				ambient_sound_event = "ambience_night_city"
 				aux_bus_name = "environment_reverb_outside_city"
 				environment_state = "exterior"
 				fade_time = 1
@@ -178315,7 +178122,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -178587,11 +178394,6 @@ flow = {
 					}
 					{
 						event = 0
-						id = "d2c180e2-0ad5-58f6-81ee-776d42a03374:0"
-						node = "d2c180e2-0ad5-58f6-81ee-776d42a03374"
-					}
-					{
-						event = 0
 						id = "39cf8452-165a-5645-9145-717a3858d5b2:0"
 						node = "39cf8452-165a-5645-9145-717a3858d5b2"
 					}
@@ -178599,11 +178401,6 @@ flow = {
 						event = 1
 						id = "39cf8452-165a-5645-9145-717a3858d5b2:1"
 						node = "39cf8452-165a-5645-9145-717a3858d5b2"
-					}
-					{
-						event = 0
-						id = "88328137-ba34-5dc1-9e83-b19d20b7b42a:0"
-						node = "88328137-ba34-5dc1-9e83-b19d20b7b42a"
 					}
 					{
 						event = 0
@@ -178781,7 +178578,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_poision_well"
+				name = "Play_emitter_cemetary_poison"
 				playing_id = null
 				position = null
 				source_id = null
@@ -178865,7 +178662,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -179437,37 +179234,6 @@ flow = {
 			}
 		}
 		{
-			flow_nodes_resource = "global"
-			id = "88328137-ba34-5dc1-9e83-b19d20b7b42a"
-			in_variables = {
-				enabled = {
-					type = "bool"
-				}
-				set = {
-					type = "string"
-				}
-			}
-			name = "Set Flow Object Set Enabled"
-			query = false
-			return_values = [
-			]
-			type = "custom_script_node"
-			variable_values = {
-				enabled = true
-				set = "leave"
-			}
-			variables = [
-				{
-					name = "enabled"
-					type = "bool"
-				}
-				{
-					name = "set"
-					type = "string"
-				}
-			]
-		}
-		{
 			flow_nodes_resource = "core/wwise/wwise"
 			id = "a463d7af-ae95-555a-85e6-2b2bc8ee145c"
 			in_variables = {
@@ -179507,7 +179273,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_poision_well"
+				name = "Play_emitter_cemetary_poison"
 				playing_id = null
 				position = null
 				source_id = null
@@ -179820,7 +179586,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -180008,7 +179774,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_courtyard_gate_explosion"
+				name = "Play_bell_pvp_gate_explosion"
 				playing_id = null
 				position = null
 				source_id = null
@@ -180280,7 +180046,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181280,7 +181046,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_interior_courtyard"
+				ambient_sound_event = "ambience_riekland_river_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181452,7 +181218,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				existing_source_id = null
-				name = "Play_ambience_courtyard_ally_enemies_awaken_04"
+				name = "Play_ambience_magnus_random_distant_invasion_part_1"
 				playing_id = null
 				position = null
 				source_id = null
@@ -181822,37 +181588,6 @@ flow = {
 				}
 				unit = null
 			}
-		}
-		{
-			flow_nodes_resource = "core/wwise/wwise"
-			id = "7cf4d17c-fd30-5c65-bc30-6972e79eafed"
-			in_variables = {
-				group = {
-					type = "string"
-				}
-				state = {
-					type = "string"
-				}
-			}
-			name = "Wwise Set State"
-			query = false
-			return_values = [
-			]
-			type = "custom_script_node"
-			variable_values = {
-				group = "level_mix_courtyard"
-				state = "false"
-			}
-			variables = [
-				{
-					name = "group"
-					type = "string"
-				}
-				{
-					name = "state"
-					type = "string"
-				}
-			]
 		}
 		{
 			id = "a574f06a-28b7-5d4b-be27-27eee404320b"
@@ -182724,11 +182459,6 @@ flow = {
 					}
 				]
 				open = [
-					{
-						event = 0
-						id = "7cf4d17c-fd30-5c65-bc30-6972e79eafed:0"
-						node = "7cf4d17c-fd30-5c65-bc30-6972e79eafed"
-					}
 					{
 						event = 0
 						id = "6063b9bb-8528-5912-a200-7c8433f8af0a:0"

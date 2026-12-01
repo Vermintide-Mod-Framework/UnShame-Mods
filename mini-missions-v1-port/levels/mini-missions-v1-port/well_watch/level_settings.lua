@@ -15,6 +15,13 @@ end
 
 return {
 	default_surface_material = "stone",
+	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
+	-- network list of locations from these.
+	locations = {
+		"location_courtyard_leftwell",
+		"location_courtyard_rightwell",
+		"location_courtyard_courtyard",
+	},
 	pickup_settings = {
 		default = pickups(6),
 		normal = pickups(10),
