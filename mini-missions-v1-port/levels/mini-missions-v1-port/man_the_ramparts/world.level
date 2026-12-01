@@ -347987,6 +347987,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -408976,6 +408977,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409029,6 +409031,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409122,6 +409125,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409175,6 +409179,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409228,6 +409233,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409281,6 +409287,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409334,6 +409341,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409387,6 +409395,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409440,6 +409449,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409493,6 +409503,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -409721,6 +409732,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				healing_draught = false
 				percentage_through_level = 0.797061026096344
@@ -409979,6 +409991,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -410287,6 +410300,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -410427,6 +410441,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -410566,6 +410581,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -410618,6 +410634,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -410670,6 +410687,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
@@ -411272,6 +411290,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -411324,6 +411343,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
@@ -411370,6 +411390,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
@@ -411416,6 +411437,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
@@ -411463,6 +411485,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -411553,6 +411576,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				healing_draught = false
 				percentage_through_level = 0.3603310286998749
@@ -411598,6 +411622,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
@@ -411987,6 +412012,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412039,6 +412065,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412091,6 +412118,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412186,6 +412214,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412446,6 +412475,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412498,6 +412528,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412550,6 +412581,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412602,6 +412634,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412654,6 +412687,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412749,6 +412783,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412801,6 +412836,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412853,6 +412889,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				fire_grenade_t1 = false
 				fire_grenade_t2 = false
@@ -412948,6 +412985,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -413001,6 +413039,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -413054,6 +413093,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -413107,6 +413147,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
+				cooldown_reduction_potion = false
 				damage_boost_potion = false
 				explosive_barrel = true
 				fire_grenade_t1 = false
@@ -685158,6 +685199,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false
@@ -731117,6 +731159,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731160,6 +731203,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731233,6 +731277,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731276,6 +731321,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731319,6 +731365,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731362,6 +731409,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731405,6 +731453,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731448,6 +731497,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731491,6 +731541,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731534,6 +731585,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -731712,6 +731764,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			healing_draught = false
 			percentage_through_level = 0.797061026096344
@@ -731910,6 +731963,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -732148,6 +732202,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false
@@ -732258,6 +732313,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false
@@ -732367,6 +732423,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -732409,6 +732466,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -732451,6 +732509,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
@@ -732913,6 +732972,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -732955,6 +733015,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
@@ -732991,6 +733052,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
@@ -733027,6 +733089,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
@@ -733064,6 +733127,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733134,6 +733198,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			healing_draught = false
 			percentage_through_level = 0.3603310286998749
@@ -733169,6 +733234,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
@@ -733468,6 +733534,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733510,6 +733577,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733552,6 +733620,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733627,6 +733696,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733837,6 +733907,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733879,6 +733950,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733921,6 +733993,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -733963,6 +734036,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -734005,6 +734079,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -734080,6 +734155,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -734122,6 +734198,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -734164,6 +734241,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			fire_grenade_t1 = false
 			fire_grenade_t2 = false
@@ -734239,6 +734317,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false
@@ -734282,6 +734361,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false
@@ -734325,6 +734405,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false
@@ -734368,6 +734449,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
+			cooldown_reduction_potion = false
 			damage_boost_potion = false
 			explosive_barrel = true
 			fire_grenade_t1 = false

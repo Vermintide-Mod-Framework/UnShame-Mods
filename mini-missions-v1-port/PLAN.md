@@ -528,6 +528,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   `courtyard_defend_well`, `mission_goal_bridge_escape`, `tutorial_coach_sacks`, `generic_escape_ferry`,
   `mission_city_walls_destroy_chain`, `mission_city_walls_destroy_support` and `tutorial_escape_tower`. Vermintide 2
   has `tutorial_socket_barrel` and `tutorial_escape_wagon`.
+- [x] Pickup spawners: each keeps Vermintide 1's data, a true or false for each pickup it may spawn. Vermintide 1's
+  spawner unit has the same defaults as Vermintide 2's for every pickup both have, so the data means the same. Vermintide
+  2's concentration potion (`cooldown_reduction_potion`, on by default) is turned off on the spawners that allow neither
+  of Vermintide 1's potions, 178 in the five levels (2026-12-01). Lorebook pages spawn nowhere, as Vermintide 2 has none.
 - [x] Conflict settings, as Vermintide 1's: the game crashed in Well Watch (2026-12-01, "Missing spline: nil") when
   Vermintide 2's default conflict director placed a boss patrol, as the level has no patrol routes. Vermintide 1 ran
   Well Watch, Waterfront, Wheat and Chaff and Black Powder with `event_level_with_roaming` (no pacing, no bosses), and
