@@ -15,76 +15,11 @@ local function every_difficulty(variants)
 	return composition
 end
 
--- Well Watch: Grimalackt's Onslaught hordes (his onslaught.lua for Vermintide 1), on every difficulty
-HordeCompositions.event_courtyard_extra_spice = every_difficulty({
-	{
-		name = "plain",
-		weight = 25,
-		breeds = {
-			"skaven_slave",
-			{
-				5,
-				10,
-			},
-			"skaven_clan_rat",
-			{
-				12,
-				18,
-			},
-			"skaven_storm_vermin_commander",
-			{
-				1,
-				2,
-			},
-		},
-	},
-	{
-		name = "somevermin",
-		weight = 2,
-		breeds = {
-			"skaven_clan_rat",
-			{
-				10,
-				14,
-			},
-			"skaven_storm_vermin_commander",
-			{
-				3,
-				4,
-			},
-		},
-	},
-})
-
-HordeCompositions.event_courtyard_extra_big_spice = every_difficulty({
-	{
-		name = "plain",
-		weight = 10,
-		breeds = {
-			"skaven_clan_rat",
-			{
-				22,
-				24,
-			},
-			"skaven_storm_vermin_commander",
-			{
-				1,
-				2,
-			},
-		},
-	},
-	{
-		name = "lotsofvermin",
-		weight = 3,
-		breeds = {
-			"skaven_storm_vermin_commander",
-			{
-				6,
-				7,
-			},
-		},
-	},
-})
+-- Well Watch and Black Powder: Vermintide 1's two courtyard hordes are Vermintide 2's extra spice hordes, which have the
+-- same two variants with the same weights (clan rats, or fewer clan rats with stormvermin patrol leaders), sized for each
+-- difficulty. On Legend they are about Vermintide 1's size.
+HordeCompositions.event_courtyard_extra_spice = table.clone(HordeCompositions.event_extra_spice_small)
+HordeCompositions.event_courtyard_extra_big_spice = table.clone(HordeCompositions.event_extra_spice_medium)
 
 -- Waterfront: Onslaught's hordes, on every difficulty
 HordeCompositions.event_docks_warehouse_extra_spice = every_difficulty({

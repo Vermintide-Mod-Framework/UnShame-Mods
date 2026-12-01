@@ -175,12 +175,13 @@ Rules for every step:
     difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
     in the mod's levels folder, which editor test runs load too: `levels/mini-missions-v1-port/hordes.lua` and
     `missions.lua`, and `well_watch/terror_events.lua`. The mod adds their names to the game's network lists.
-  - [x] Grimalackt's Onslaught changes, on every difficulty (the user's choice): in `courtyard_rolling_event`, two rat ogre
-    spawns inserted at 140 (unless entry 142 is one already); the hordes `event_courtyard_extra_spice` ("plain", weight 25:
-    slave 5-10, clan rat 12-18, storm vermin commander 1-2; "somevermin", weight 2: clan rat 10-14, storm vermin commander
-    3-4) and `event_courtyard_extra_big_spice` ("plain", weight 10: clan rat 22-24, storm vermin commander 1-2;
-    "lotsofvermin", weight 3: storm vermin commander 6-7). From trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`,
-    lines 1248-1338.
+  - [x] Grimalackt's Onslaught: two rat ogre spawns inserted in `courtyard_rolling_event` at 140, on every difficulty, so
+    the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
+    bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
+  - [x] The two courtyard hordes are Vermintide 2's (the user asked to align them with Vermintide 2, 2026-12-02):
+    `event_courtyard_extra_spice` is a copy of `event_extra_spice_small` and `event_courtyard_extra_big_spice` of
+    `event_extra_spice_medium`. They have Vermintide 1's two variants with the same weights (25 and 2, 10 and 3), sized
+    for each difficulty, and on Legend about Vermintide 1's size. Black Powder uses them too.
   - [x] Chaos waves, elite squads and shorter waits, as Vermintide 2's Back to Ubersreik does with Vermintide 1's levels
     (the user asked, 2026-12-01, for Well Watch first). After the Onslaught changes, `terror_events.lua` remakes
     `courtyard_rolling_event`:
@@ -194,10 +195,14 @@ Rules for every step:
       have every spawn animation.
     - With each `event_large` (8), an elite squad from one of its spawners: `plague_monks_small`,
       `storm_vermin_shields_small` and `chaos_warriors_small` in turn (the user's three).
+    - Specials (the user asked, 2026-12-02): with the first of every three waves from `courtyard_vermin` (11 in all), a
+      `spawn_special` of 1 or 2 of one kind, picked from stormvermin patrol leaders, globadiers, ratling gunners,
+      packmasters and gutter runners, as Magnus places them. `spawn_special` ignores spawner ids: the specials director
+      puts each out of the players' sight.
     - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
       is kept.
     - All of these are Vermintide 2's hordes, which have a size for each difficulty. Choices made for the user: every
-      third wave, the small squads, and the new waits.
+      third wave, the small squads, the specials' kinds and number, and the new waits.
   - [ ] For the user in the game: how the event plays with these.
   - [x] The terror events for editor test runs too: without them a test run stops at the first random main path event
     (`TerrorEventBlueprints[level_key]` is nil in `terror_event_mixer.lua`), because `vmb add-level` registers the level

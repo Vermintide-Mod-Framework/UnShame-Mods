@@ -1,6 +1,6 @@
 -- Well Watch's terror events, as a level's terror events file: it returns the events and the random event chunks.
 -- The events are Vermintide 1's, copied from its terror_event_blueprints.lua as they were (Vermintide 2 has every step
--- they use). Grimalackt's Onslaught changes are added at the end, on every difficulty.
+-- they use). Grimalackt's Onslaught's two extra Rat Ogres are added at the end, on every difficulty.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_well_watch.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
@@ -937,6 +937,8 @@ table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 --   their Chaos waves hidden spawners of their own.
 --   With each large horde comes an elite squad from one of its spawners: plague monks, shielded stormvermin and Chaos
 --   warriors in turn.
+--   With the first of every three waves from the vermin spawners come 1 or 2 specials of one kind, as the remakes place
+--   them in their events. The game spawns them out of the players' sight.
 --   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
 -- These hordes are Vermintide 2's, which have a size for each difficulty.
 local SHORTER_WAITS = {
@@ -949,6 +951,13 @@ local ELITE_SQUADS = {
 	"plague_monks_small",
 	"storm_vermin_shields_small",
 	"chaos_warriors_small",
+}
+local SPECIALS = {
+	"skaven_storm_vermin_commander",
+	"skaven_poison_wind_globadier",
+	"skaven_ratling_gunner",
+	"skaven_pack_master",
+	"skaven_gutter_runner",
 }
 
 local function add(list, element)
@@ -996,6 +1005,17 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 
 	if kind == "event_horde" and element.spawner_id == "courtyard_vermin" then
 		vermin_waves = vermin_waves + 1
+
+		if vermin_waves % CHAOS_WAVE_EVERY == 1 then
+			add(mixed, {
+				"spawn_special",
+				breed_name = SPECIALS,
+				amount = {
+					1,
+					2,
+				},
+			})
+		end
 
 		if vermin_waves % CHAOS_WAVE_EVERY == 0 then
 			chaos_wave = element.composition_type == "event_courtyard_extra_big_spice" and "event_medium_chaos" or "event_small_chaos"
