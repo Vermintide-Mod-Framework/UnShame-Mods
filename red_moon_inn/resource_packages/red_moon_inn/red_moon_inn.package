@@ -22,6 +22,10 @@ level = [
 	"levels/red_moon_inn/rooms/wood_elf/world"
 ]
 
+tome = [
+	"levels/red_moon_inn/red_moon_inn/world"
+]
+
 material = [
 	"materials/ui/loading_screens/red_moon_inn"
 	"materials/ui/level_images/red_moon_inn"

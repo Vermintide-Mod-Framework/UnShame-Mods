@@ -8476,7 +8476,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 13.176987
+			InterestPointDistance = 14.480616
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -8485,19 +8485,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -4.583649
-				Y = -1.457322
-				Z = 3.561733
+				X = 1.780643
+				Y = 2.723773
+				Z = 3.83776
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.864579
-				X = -0.025905
-				Y = 0.015033
-				Z = 0.501603
+				W = -0.524299
+				X = 0.056076
+				Y = 0.090365
+				Z = -0.844867
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2531
+			TranslationSpeed = 1.281319
 		}
 	}
 	Triggers = [
@@ -63124,6 +63124,44 @@ editor_metadata = {
 			}
 			Type = "units/fog/black_fog_plane_01"
 		}
+		{
+			Cameras = {
+			}
+			Id = "c1590428-eeda-4b37-87f6-011375984fc4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "umbra_view_volume_1x1"
+			OverridePoses = {
+			}
+			Path = "units/umbra/umbra_view_volume_1x1"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.830837
+				Y = -0.328121
+				Z = 0.898
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 30.756371
+				Y = 30.756371
+				Z = 30.756371
+			}
+			ScriptData = {
+			}
+			Type = "units/umbra/umbra_view_volume_1x1"
+		}
 	]
 	Volumes = [
 		{
@@ -111106,6 +111144,36 @@ units = [
 			1.4
 		]
 		type = "units/fog/black_fog_plane_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c1590428-eeda-4b37-87f6-011375984fc4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "umbra_view_volume_1x1"
+		pos = [
+			3.830837
+			-0.328121
+			0.898
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			30.756371
+			30.756371
+			30.756371
+		]
+		type = "units/umbra/umbra_view_volume_1x1"
 	}
 	{
 		cameras = {
