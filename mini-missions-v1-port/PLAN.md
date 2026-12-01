@@ -254,6 +254,10 @@ port_sounds.py apply).
 - [x] Environment: `environment/docks_short_01`, with the remake `environment/holly_cemetery_01` as Well Watch's, and Well
   Watch's lower fog falloff (262) in all seven settings. Choice made for the user: no remake of the docks exists, so the
   same base as Well Watch.
+- [x] The fog was too thick to see across the harbour, as Vermintide 1 does: both height fogs' densities are about a ninth
+  of Well Watch's (0.024 and 0.1), which makes the fog at the water about 0.006 per metre, a little over a third of the
+  far shore's light getting through at 200 m. A height fog's thickness is its density × (its top − the height) / its
+  falloff. Set from the user's screenshot of Vermintide 1; to check in the editor.
 - [x] Terrains: two, `5201a6e809d9e22e` (128 m, 256 samples, at 52.18 -17.03) and `59e02a0e17a42887` (64 m, at -18.78
   -13.38), ported as `waterfront/terrain/waterfront_terrain` and `waterfront_terrain_02`. Most of the level's scatter
   (brick, pebble and hay brushes) stands on them.
