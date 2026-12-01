@@ -200,7 +200,12 @@ Rules for every step:
       packmasters and gutter runners, as Magnus places them. `spawn_special` ignores spawner ids: the specials director
       puts each out of the players' sight.
     - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
-      is kept.
+      is kept. More rats may be alive when the next wave comes (the user asked, 2026-12-02): 14 clan rats instead of 8,
+      10 slaves instead of 4, and 2 more stormvermin patrol leaders (3, 4 and 5 instead of 1, 2 and 3), changed in the
+      event's conditions.
+    - A boss halfway through (the user asked, 2026-12-02): when the second well objective ends, one of Vermintide 2's
+      four main bosses (Rat Ogre, Stormfiend, Bile Troll, Chaos Spawn) at random, out of sight; the waves go on. The
+      breed list is a choice made for the user.
     - All of these are Vermintide 2's hordes, which have a size for each difficulty. Choices made for the user: every
       third wave, the small squads, the specials' kinds and number, and the new waits.
   - [ ] For the user in the game: how the event plays with these.
