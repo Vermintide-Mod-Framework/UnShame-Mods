@@ -227,6 +227,11 @@ Rules for every step:
   Recruit, 8 on Veteran and 6 from Champion up, and 4 ammo, 4 potions and 6 grenades on each, as Vermintide 1 had them
   (without its lorebook pages). Editor test runs add them to the Content's `LevelSettings.well_watch`, after it in
   `level_settings_mod_tools.lua`, with the file in the Content's `mod_tools.package`. Without them no pickups spawn.
+- [x] A destroyed well's poison cloud: the game crashed when a well was destroyed (2026-12-01, "no area_damage_template
+  called area_dot_damage_courtyard_well_hack"). The level flow starts the cloud of Vermintide 2's
+  `units/gameplay/poison_wind/poison_wind`, whose data names that template, which Vermintide 2 no longer has. The mod
+  adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates` and to the network list of templates.
+  Not yet seen in the game. Editor test runs don't load the mod, so a destroyed well still crashes them.
 - [x] Rats attacking the wells: Vermintide 2's AI line of sight (`AILineOfSightExtension.has_line_of_sight`) is false for
   anything without a breed, so rats took the wells' slots but never attacked (their attack needs `has_line_of_sight`).
   The mod hooks it: a `poison_well` target is seen when a ray from the rat hits nothing else, as for characters. Editor
