@@ -493,9 +493,13 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   down, 2 m up). The floor inside is at 1.57 m, so in Vermintide 2 the area starts 0.5 m above the players' feet. The
   mod's copy, `units/prop_armoured_coach_01_enterable`, has Vermintide 1's area: 1.4 m down and 1.1 m up from the node,
   from 1.18 m to 3.68 m. Both levels use the copy (Well Watch's coach is changed in place).
-- [ ] The door: open, it is a 45° ramp to the floor, and players can only walk up 40° (their mover's `slope_limit`,
-  0.698 rad, the same in Vermintide 1). Its collision and the body's are Vermintide 1's too. Players get in only by
-  jumping in from higher up.
+- [x] The door: open, it is a 45° ramp to the floor, and players can only walk up 40° (their mover's `slope_limit`,
+  0.698 rad, the same in Vermintide 1). Its collision and the body's are Vermintide 1's too. Players got in only by
+  jumping in from higher up (2026-12-02). Both levels have a ramp players walk up instead, `coach_door_ramp` (the user's
+  choice): Vermintide 2's invisible collision cube `whitebox_cube_1x1_invis_default_collision`, as a plank 3 m long,
+  1.8 m wide and 0.1 m thick at 38°, from the coach's floor edge (1.95 m forward, 1.57 m up) to below the ground, just
+  above the open door. Near the door's lower end, players walk up to about 0.4 m above it. The ramp stays when the door
+  is closed.
 - [ ] For the user in the game: that closing the door with everyone inside ends both levels.
 
 ## Volume types
