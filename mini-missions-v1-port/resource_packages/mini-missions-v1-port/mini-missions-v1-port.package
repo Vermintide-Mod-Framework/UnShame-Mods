@@ -37,6 +37,10 @@ tome = [
 	"levels/mini-missions-v1-port/well_watch/world"
 ]
 
+particles = [
+	"fx/wpnfx_poison_wind_globe_impact_bigger"
+]
+
 material = [
 	"materials/ui/level_images/well_watch"
 	"materials/ui/level_images/waterfront"

@@ -242,6 +242,10 @@ Rules for every step:
   `units/gameplay/poison_wind/poison_wind`, whose data names that template, which Vermintide 2 no longer has. The mod
   adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates` and to the network list of templates.
   Not yet seen in the game. Editor test runs don't load the mod, so a destroyed well still crashes them.
+- [x] The cloud's effect: the game then crashed at the cloud's start (2026-12-01, "Particle effect ... not loaded"). The
+  units' data names `fx/wpnfx_poison_wind_globe_impact_bigger`, which a level package has to list, as Vermintide 2's
+  Fort's does; the mod's package lists it. Its screen effect is in `breeds_common_resources`, which the game always
+  loads.
 - [x] Rats attacking the wells: Vermintide 2's AI line of sight (`AILineOfSightExtension.has_line_of_sight`) is false for
   anything without a breed, so rats took the wells' slots but never attacked (their attack needs `has_line_of_sight`).
   The mod hooks it: a `poison_well` target is seen when a ray from the rat hits nothing else, as for characters. Editor
