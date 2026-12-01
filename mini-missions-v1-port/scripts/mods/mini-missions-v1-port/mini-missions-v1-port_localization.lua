@@ -74,4 +74,15 @@ return {
 	location_farm_right = {
 		en = "Hausler Pig Farm & Granary",
 	},
+	-- Black Powder's mission
+	mission_objective_bridge_gathering_event = {
+		en = "Black Powder Kegs Collected",
+	},
+	-- Black Powder's locations
+	location_bridge_port = {
+		en = "Portside",
+	},
+	location_bridge_underbelly = {
+		en = "The Underbelly",
+	},
 }

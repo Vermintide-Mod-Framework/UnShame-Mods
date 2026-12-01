@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_unit_32765571"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_32765571"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

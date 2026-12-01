@@ -264,7 +264,8 @@ port_sounds.py apply).
   (`45fa9a6bf22a9575`: seven flat planes at -4.76, with Vermintide 2's still water `drachenfels_water_01`), two
   backdrop buildings (`unit_4208bc71`), quay wall pieces (`unit_4f7b2374`, solid), six flat pieces in a row at -5.00 by
   -12 to -47 (`unit_bef48e88`), and a large building block at -41.21 12.49 (`unit_f645a76a`). Their names in Vermintide 1
-  aren't known. Choice made for the user: the building block has no collision (its convex hull would close it off).
+  aren't known. The building block collides by its meshes' own triangles (`port_unit.py --mesh-solid`), as a convex
+  hull would close it off.
 - [x] The pillar weak points (`f9502290384edf96`, x4), which the mission "Break The Support Pillars" counts: Vermintide 1's
   weak point mesh (the Screaming Bell's) with 10 health, its health, death and hit reaction extensions (not
   GenericUnitDamageExtension, which Vermintide 2 doesn't have), and a flow of their own written by hand
@@ -351,7 +352,50 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
   foliage, the substituted trees and rocks.
 - [ ] For the user in the game: a test run of the whole mission.
 
+## Black Powder
+
+Vermintide 1's `levels/bridge/world`, converted without the user (2026-12-01). Not yet opened in the editor.
+
+- [x] Set up with `vmb add-level`; in `LEVELS`, the mod's package and the Content's packages.
+- [x] Environment: `environment/bridge`, as Waterfront's (choice made for the user).
+- [x] Terrain: `cf7c60b70b8a30ed`, 80 m with 256 samples, ported as `black_powder/terrain/black_powder_terrain`.
+- [x] The level: 5011 of 5186 Vermintide 1 units before the ported ones, 31 of 33 particle effects (two
+  `fx/slow_local_fog_small_02` left out), 36 volumes, one object set. Its one box light is left out
+  (`compiled_level.py` doesn't know where Vermintide 1 keeps the box), so its unit keeps its own light.
+- [x] Units Vermintide 2 doesn't have, ported (`black_powder/units`): the bridge, four units at 193.84 -96.70
+  (`unit_77f46205`, `unit_ab12d737`, `unit_b0b52a4b`, `unit_15a731c2`, 312 m long), and the walkable buildings, roofs and
+  floors (`unit_4fb4eb42` x45, `town_roof_walkable_05` x16, `unit_544a7516` x8, `unit_69cd4f66` x3) collide by their
+  meshes' triangles (`--mesh-solid`, new in `port_unit.py`); railings and planks (`unit_b67ba3a1` x77, `unit_a80adaf2`
+  x14, `unit_69c01c9a` x3) by their convex hulls; the backdrop outside the play area (`unit_32765571`, `unit_9f2af424`,
+  `unit_8f7458f3` x2) doesn't collide; the river (`unit_492f025b`, 475 by 383 m at 0) is Vermintide 2's water.
+  `port_unit.py` maps three more Vermintide 1 parents: the standard one and the water have Vermintide 2's slots, and the
+  bridge's rock blend is matched to Well Watch's shape rock's parent by the textures both have; one texture of that
+  blend, whose kind isn't known, is left out, which can make the bridge's top layer look wrong.
+- [x] Red units: the mossy scaffold logs (x116), as Waterfront's.
+- [x] Flow: 282 nodes, 16 triggers, 4 stories. Black Powder's four barrel groups (`crescendo1` to `4`, pool 2) also use
+  the group subroutine's "Disable Pool", which becomes Deactivate, and its "Pool Empty", which is left out: its counter of
+  empty pools, and the random pick of the next pool that follows it (a node Vermintide 2's numbers don't have, made a
+  Randomize), are never reached. Whether the barrels still come back as in Vermintide 1 is to check in a test run.
+  Left out: the Wwise state group `level_mix_bridge`, `render_static_shadows`.
+- [x] Sounds: the events of `level_black_powder_v1` have stand-ins (choices made for the user): the blast wind's creak →
+  `Play_ambience_magnus_invasion_low_hit_rumble_single`, the open area → `ambience_level_town_outside`, the interior →
+  `ambience_riekland_river_house`, the street houses' creak → `Play_ambience_tree_construction_creak`, the fast river →
+  `Play_ambience_forest_ambush_small_river`, the winds → `Play_ambience_reikwald_river_wind`, the water splashes → the
+  docks' splashes, the two music cues → `play_calm_city_docks`. The two town dawn emitters (a 2D event on an emitter)
+  and the interior-exterior crossfade emitter are cleared.
+- [x] Terror events: Vermintide 1's `bridge_event_horde_a` with Onslaught's extra Rat Ogre (two in a row at entry 26),
+  `generic_specials_fun_a` and `_b` and the chunk `generic_special_fun`. Its hordes are Well Watch's and Vermintide 2's.
+- [x] Missions: "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
+  `bridge_reach_bridge` and `bridge_escape`. Two locations with their names. Pickups: Vermintide 1's for normal
+  (healing 12, 4 ammo, 5 potions, 4 grenades) and for the harder difficulties (healing 7, 3 ammo, 4 potions, 2
+  grenades); surface `stone`.
+- [x] Content setup for test runs, as Waterfront's. The mod builds with it.
+- [ ] For the user in the editor: open `levels/mini-missions-v1-port/black_powder/world`, generate the nav mesh and
+  ledges, save, then add the three nav Lua files to the mod's package. Look at: the bridge and its material, the
+  walkable buildings and roofs, the river's height.
+- [ ] For the user in the game: a test run, above all the barrels coming back.
+
 ## Status
 
-Next: Black Powder and Man the Ramparts, as Waterfront. Well Watch still waits on the user's checks
+Next: Man the Ramparts, as Waterfront. Well Watch still waits on the user's checks
 in the editor (terrain, holes, scatter, wells, fog); Waterfront on its nav mesh and checks.

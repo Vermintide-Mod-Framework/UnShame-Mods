@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_4fb4eb42"
+		name = "lod"
+		orientation = "g_unit_4fb4eb42"
+		steps = [
+			{
+				renderables = [
+					"g_unit_4fb4eb42"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_4fb4eb42 = "units/materials/b/blend_sewer_wall_damaged_01_to_forest_moss_01"
+}
+mesh = "levels/mini-missions-v1-port/black_powder/units/unit_4fb4eb42"
+renderables = {
+	g_unit_4fb4eb42 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

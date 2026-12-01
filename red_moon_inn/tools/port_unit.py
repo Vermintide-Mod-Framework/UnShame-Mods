@@ -61,6 +61,16 @@ PARENT_SUBSTITUTES = {
     # normal map, as Vermintide 2's swaying foliage has them
     0x546e3565ddfbbd49: ('shaders/env_veg_foliage_sway', {0x985af338: 'texture_map_b1e5220a',
                                                           0x1d873ac5: 'texture_map_cc2a0934'}),
+    # Black Powder's bridge: Vermintide 2's standard parent and its water have the same slots
+    0xe68a065cf06235f3: 'shaders/env_standard',
+    0xf18a5033f0e173f2: 'shaders/water/basic_water_no_op',
+    # Black Powder's bridge rock: the rock blend of Well Watch's shape rock under other slot names, matched by the
+    # textures both have (rock_flat_01's colour, height and normal maps, the mask, the detail normal map) and the top
+    # layer's colour and normal maps. Its slot 9abd301e, whose kind isn't known, is left out.
+    0x8ec57036a1c3807c: ('shaders/basic_topdown_blend_parallax', {
+        0x39615006: 'texture_map_205db735', 0x85bf936d: 'texture_map_4c1294de', 0x7b27e5fd: 'texture_map_5a5dfe48',
+        0x9bc74217: 'texture_map_96fa1363', 0xb882d942: 'texture_map_c7359812', 0x86d8b7ae: 'texture_map_f9695dc3',
+        0xecee976f: 'texture_map_2b03a640'}),
 }
 
 RENDERABLE = {
@@ -402,14 +412,20 @@ def unit(name, folder, materials, count):
     }
 
 
-def physics(name, unit_data, solid):
+def physics(name, unit_data, solid, mesh_solid=False):
     """An actor of each mesh that queries and shots hit, as Vermintide 2's carpets have, and for a solid unit, an actor of
-    the convex hull of its largest mesh that blocks, as Vermintide 2's walls have."""
+    the convex hull of its largest mesh that blocks, as Vermintide 2's walls have. A mesh-solid unit (a bridge, a large
+    building players walk on or in) is blocked by each mesh's own triangles instead, as some of Vermintide 2's are."""
     meshes = unit_data['meshes']
     names = [geometry_name(name, k, len(meshes)) for k in range(len(meshes))]
     actors = []
 
-    if solid:
+    if mesh_solid:
+        for k, n in enumerate(names):
+            actors.append({'enabled': True, 'mass': 0, 'name': 'c_mesh' if len(names) == 1 else 'c_mesh_%d' % k,
+                           'node': n, 'template': 'static',
+                           'shapes': [{'material': 'default', 'shape': n, 'template': 'simple', 'type': 'mesh'}]})
+    elif solid:
         largest = names[max(range(len(meshes)), key=lambda k: len(meshes[k]['vertices']))]
         actors.append({'enabled': True, 'mass': 0, 'name': 'c_simple', 'node': largest, 'template': 'static',
                        'shapes': [{'material': 'default', 'shape': largest, 'template': 'simple', 'type': 'convex_computed'}]})
@@ -486,7 +502,7 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
     return material, report
 
 
-def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False):
+def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False, mesh_solid=False):
     unit_type, material_type = name_hash('unit'), name_hash('material')
     unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
     out = os.path.join(mod_dir, folder)
@@ -527,7 +543,7 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
 
     write(os.path.join(out, name + '.unit'), sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']))))
-    write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid)))
+    write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid)))
     report.append('%d meshes, %d vertices, %d triangles' % (
         len(unit_data['meshes']), sum(len(m['vertices']) for m in unit_data['meshes']),
         sum(len(m['indices']) // 3 for m in unit_data['meshes'])))
@@ -587,6 +603,8 @@ def main():
     parser.add_argument('name', help='the name to give the unit')
     parser.add_argument('--package', default=INN_PACKAGE, help='the package of Vermintide 1 that has the unit')
     parser.add_argument('--solid', action='store_true', help='players collide with the unit, as with a wall')
+    parser.add_argument('--mesh-solid', action='store_true',
+                        help='players collide with each of the unit\'s meshes as it is, as with a bridge they walk on')
     parser.add_argument('--materials-only', action='store_true',
                         help='port only the unit\'s materials, for placements of a unit Vermintide 2 has (name is unused)')
     args = parser.parse_args()
@@ -604,7 +622,7 @@ def main():
         return
 
     for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
-                     args.package, args.solid):
+                     args.package, args.solid, args.mesh_solid):
         print(line)
 
 

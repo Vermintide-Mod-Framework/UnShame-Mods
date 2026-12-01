@@ -23,15 +23,21 @@ ID_NAMESPACE = convert_level.ID_NAMESPACE
 EVENT, DEBUG_PRINT, DELAY, LEVEL_UNIT, SCRIPT, ONCE, RELAY, RANDOMIZE, SET_UNIT_VISIBILITY, COUNTER, COMPARE, \
     PARTICLE_EFFECT, TRIGGER, SUBROUTINE, LINK_UNIT, RANDOM_NUMERIC, SEQUENCE, STORY, MOVE_UNIT = \
     0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 39, 41, 42, 44, 46, 117
+# A node of Vermintide 1 that Vermintide 2's numbers don't have (Black Powder's one, whose debug prints say "random 1
+# runs" to "random 4"): laid out as a randomize node, a word and then eight lists, and made one
+RANDOMIZE_VT1 = 277
 
 # Vermintide 1's flow subroutines that Vermintide 2 has as a script node for each in event, by the subroutine's in
 # events: the script node's function for each. A subroutine's own flow is a resource that isn't in the level's bundle.
 SUBROUTINES = {
-    # The limited item spawner group (Waterfront's barrels). 76bad1b9 is the hash of "Decrease Pool".
+    # The limited item spawner group (Waterfront's and Black Powder's barrels). 76bad1b9 is the hash of "Decrease Pool"
+    # and 064dd089 of "Disable Pool", which becomes a deactivate, Vermintide 2's nearest. Its out event "Pool Empty"
+    # (44b45e1f) is left out: neither game's system has such an event, so it came from the subroutine itself.
     ('Activate', 'Deactivate', '76bad1b9', '064dd089', 'Register'): {
         'Activate': 'flow_callback_limited_item_spawner_group_activate',
         'Deactivate': 'flow_callback_limited_item_spawner_group_deactivate',
         '76bad1b9': 'flow_callback_limited_item_spawner_group_decrease_pool_size',
+        '064dd089': 'flow_callback_limited_item_spawner_group_deactivate',
         'Register': 'flow_callback_limited_item_spawner_group_register',
     },
 }
@@ -323,7 +329,8 @@ class FlowPort:
             # A time from another node's output (as a random number's) or a value
             node['Time'] = {} if self.connect_variable(k, 'Time', 'float', w[2]) else {'Value': self.value('float', w[2])}
             self.out_events[k] = (OUT_EVENTS[DELAY], self.lists(k, 3, 1))
-        elif node_type == RANDOMIZE:
+        elif node_type in (RANDOMIZE, RANDOMIZE_VT1):
+            node_type = RANDOMIZE
             node.update({'Class': 'Stingray.Flow.Randomize', 'In': {}})
             node.update({o: {} for o in OUT_EVENTS[RANDOMIZE]})
             self.out_events[k] = (OUT_EVENTS[RANDOMIZE], self.lists(k, 3, 8))

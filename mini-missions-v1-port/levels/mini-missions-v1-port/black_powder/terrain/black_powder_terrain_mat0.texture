@@ -1,0 +1,16 @@
+common = {
+	input = {
+		filename = "levels/mini-missions-v1-port/black_powder/terrain/black_powder_terrain_mat0"
+		format = "R8G8B8A8"
+		height = 256
+		type = "IMAGE2D"
+		width = 256
+	}
+	output = {
+		apply_processing = true
+		format = "BC7"
+		mipmap_filter = "box"
+		mipmap_filter_wrap_mode = "clamp"
+		srgb = false
+	}
+}

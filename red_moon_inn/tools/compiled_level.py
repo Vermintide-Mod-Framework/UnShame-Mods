@@ -127,10 +127,11 @@ class Level:
 
     def lights(self):
         """The lights the level sets on its units: the unit's index, the light's name (32 bit hash) and its settings.
-        Vermintide 2 keeps a box light's box where the others have their falloff and angles. The inn has no box
-        lights, so where Vermintide 1 keeps the box is not known."""
+        Vermintide 2 keeps a box light's box where the others have their falloff and angles. Where Vermintide 1 keeps
+        the box is not known, so box lights are left out (box_lights counts them), and their units keep their own."""
         pos = self.head[HEADER_LIGHTS]
         out = []
+        self.box_lights = 0
 
         for k in range(self._u32(pos)):
             record = pos + 4 + LIGHT_SIZE * k
@@ -138,6 +139,10 @@ class Level:
             f = struct.unpack_from('<9f', self.data, record + 8)
             cast_shadows, light_type = struct.unpack_from('<2I', self.data, record + 48)
             material = struct.unpack_from('<Q', self.data, record + 56)[0]
+
+            if LIGHT_TYPES.get(light_type) == 'box':
+                self.box_lights += 1
+                continue
 
             if LIGHT_TYPES.get(light_type) not in ('omni', 'spot'):
                 raise ValueError('light %d has type %d' % (k, light_type))

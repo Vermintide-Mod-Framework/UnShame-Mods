@@ -19,12 +19,15 @@ lua = [
 	"levels/mini-missions-v1-port/waterfront/level_settings"
 	"levels/mini-missions-v1-port/wheat_and_chaff/terror_events"
 	"levels/mini-missions-v1-port/wheat_and_chaff/level_settings"
+	"levels/mini-missions-v1-port/black_powder/terror_events"
+	"levels/mini-missions-v1-port/black_powder/level_settings"
 ]
 
 level = [
 	"levels/mini-missions-v1-port/well_watch/world"
 	"levels/mini-missions-v1-port/waterfront/world"
 	"levels/mini-missions-v1-port/wheat_and_chaff/world"
+	"levels/mini-missions-v1-port/black_powder/world"
 ]
 
 wwise_dep = [
@@ -40,6 +43,7 @@ wwise_dep = [
 	"wwise/level_helmgart_military"
 	"wwise/level_magnus_tower"
 	"wwise/level_morris_snare"
+	"wwise/level_morris_town"
 	"wwise/level_shared_pvp"
 	"wwise/level_sound_share"
 	"wwise/props_ship"

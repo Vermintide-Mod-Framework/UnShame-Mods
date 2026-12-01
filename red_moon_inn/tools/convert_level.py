@@ -815,6 +815,10 @@ class Converter:
             lines.append('%s has too few lights in Vermintide 2 for its light %s: the inn turns it off, so it is left out%s.' % (
                 unit_type, vt1, ' (x%d)' % count if count > 1 else ''))
 
+        if getattr(self.level, 'box_lights', 0):
+            lines.append('Box lights the level sets: %d, left out (where Vermintide 1 keeps the box is not known); their '
+                         'units keep their own lights.' % self.level.box_lights)
+
         for kind in sorted(self.missing):
             lines.append('')
             lines.append('Not in Vermintide 2 (%s):' % kind)
