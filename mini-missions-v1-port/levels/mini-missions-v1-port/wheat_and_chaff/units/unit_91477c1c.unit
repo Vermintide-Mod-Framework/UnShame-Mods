@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_91477c1c"
+		name = "lod"
+		orientation = "g_unit_91477c1c"
+		steps = [
+			{
+				renderables = [
+					"g_unit_91477c1c"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_91477c1c = "units/materials/b/blend_top_tunnels_mud_wall_02_to_tunnels_mud_floor_01_world_scale"
+}
+mesh = "levels/mini-missions-v1-port/wheat_and_chaff/units/unit_91477c1c"
+renderables = {
+	g_unit_91477c1c = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

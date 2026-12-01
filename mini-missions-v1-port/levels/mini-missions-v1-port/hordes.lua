@@ -119,6 +119,93 @@ HordeCompositions.event_docks_warehouse_extra_spice = every_difficulty({
 	},
 })
 
+-- Wheat and Chaff: Onslaught's hordes, on every difficulty
+HordeCompositions.event_farm_extra_spice = every_difficulty({
+	{
+		name = "plain",
+		weight = 6,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				15,
+				22,
+			},
+			"skaven_storm_vermin_commander",
+			2,
+		},
+	},
+	{
+		name = "avermin",
+		weight = 3,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				15,
+				22,
+			},
+			"skaven_storm_vermin_commander",
+			3,
+		},
+	},
+	{
+		name = "somevermin",
+		weight = 1,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				7,
+				12,
+			},
+			"skaven_storm_vermin_commander",
+			5,
+		},
+	},
+})
+
+HordeCompositions.event_farm_extra_big_spice = every_difficulty({
+	{
+		name = "plain",
+		weight = 5,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				20,
+				30,
+			},
+			"skaven_storm_vermin_commander",
+			3,
+		},
+	},
+	{
+		name = "lotsofvermin",
+		weight = 5,
+		breeds = {
+			"skaven_slave",
+			{
+				13,
+				19,
+			},
+			"skaven_storm_vermin_commander",
+			6,
+		},
+	},
+})
+
+-- Vermintide 1's storm vermin horde for its short levels (Wheat and Chaff and Man the Ramparts), which Onslaught keeps
+HordeCompositions.event_generic_short_level_stormvermin = every_difficulty({
+	{
+		name = "somevermin",
+		weight = 3,
+		breeds = {
+			"skaven_storm_vermin_commander",
+			{
+				3,
+				4,
+			},
+		},
+	},
+})
+
 -- Vermintide 1's extra horde for its short levels (Waterfront and Man the Ramparts): Onslaught's, on every difficulty
 HordeCompositions.event_generic_short_level_extra_spice = every_difficulty({
 	{

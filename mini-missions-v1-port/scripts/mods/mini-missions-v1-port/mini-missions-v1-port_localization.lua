@@ -60,4 +60,18 @@ return {
 	location_docks_warehouse = {
 		en = "Von Saponatheim Warehouse no. 3",
 	},
+	-- Wheat and Chaff's mission
+	farm_gathering_event = {
+		en = "Grain Sacks Collected",
+	},
+	-- Wheat and Chaff's locations
+	location_farm_left = {
+		en = "Freudenberger Lodge",
+	},
+	location_farm_middle = {
+		en = "Muller Residence",
+	},
+	location_farm_right = {
+		en = "Hausler Pig Farm & Granary",
+	},
 }

@@ -1,0 +1,85 @@
+lod = [
+	{
+		bounding_volume = "g_unit_cb905301_0"
+		name = "lod"
+		orientation = "g_unit_cb905301_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_cb905301_0"
+					"g_unit_cb905301_1"
+					"g_unit_cb905301_2"
+					"g_unit_cb905301_3"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_9f4de6e0 = "units/materials/g/generic_wood_beams_01"
+	m_cee1d68c = "units/materials/d/default_shadow"
+	m_efc575b2 = "units/materials/g/generic_rope_01"
+}
+mesh = "levels/mini-missions-v1-port/wheat_and_chaff/units/unit_cb905301"
+renderables = {
+	g_unit_cb905301_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_cb905301_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_cb905301_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_cb905301_3 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

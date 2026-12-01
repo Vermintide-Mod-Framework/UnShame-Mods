@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "forest_grass"
+}
+parent_material = "shaders/env_veg_foliage_sway"
+textures = {
+	texture_map_b1e5220a = "levels/mini-missions-v1-port/wheat_and_chaff/units/textures/unit_d053c891_df_2dec8ed2"
+	texture_map_cc2a0934 = "levels/mini-missions-v1-port/wheat_and_chaff/units/textures/unit_d053c891_nm_7df0200c"
+}

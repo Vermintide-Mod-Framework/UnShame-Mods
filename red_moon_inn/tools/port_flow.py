@@ -21,8 +21,8 @@ ID_NAMESPACE = convert_level.ID_NAMESPACE
 
 # Vermintide 1's node types, as numbered in its compiled flow (flow_node_types.json and compiled_flow.py)
 EVENT, DEBUG_PRINT, DELAY, LEVEL_UNIT, SCRIPT, ONCE, RELAY, RANDOMIZE, SET_UNIT_VISIBILITY, COUNTER, COMPARE, \
-    PARTICLE_EFFECT, TRIGGER, SUBROUTINE, LINK_UNIT, SEQUENCE, STORY, MOVE_UNIT = \
-    0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 39, 41, 44, 46, 117
+    PARTICLE_EFFECT, TRIGGER, SUBROUTINE, LINK_UNIT, RANDOM_NUMERIC, SEQUENCE, STORY, MOVE_UNIT = \
+    0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 39, 41, 42, 44, 46, 117
 
 # Vermintide 1's flow subroutines that Vermintide 2 has as a script node for each in event, by the subroutine's in
 # events: the script node's function for each. A subroutine's own flow is a resource that isn't in the level's bundle.
@@ -183,6 +183,8 @@ class FlowPort:
         self.out_events = {}
         # Sound emitters that the flow turns on, whose own events are to be cleared
         self.emitters = set()
+        # Numbers of the node table that are an earlier number's node: {later: earlier}
+        self.alias = {}
 
     def name(self, h):
         return self.names.get(h, '%08x' % h)
@@ -268,12 +270,17 @@ class FlowPort:
     def read_outputs(self):
         """Finds where each node keeps its outputs, before the nodes are made, so that inputs can be connected to them."""
         for k, (start, _) in enumerate(self.flow.nodes):
+            if k in self.alias:
+                continue
+
             node_type = self.flow._u32(start)
             w = self.flow.words(k)
 
             if node_type == LEVEL_UNIT:
                 self.outputs[w[2]] = (k, 'Unit', 'unit')
             elif node_type == COUNTER:
+                self.outputs[w[4]] = (k, 'Value', 'float')
+            elif node_type == RANDOM_NUMERIC:
                 self.outputs[w[4]] = (k, 'Value', 'float')
             elif node_type == SCRIPT:
                 function, _, outs, _ = self.flow.script_node(k)
@@ -312,7 +319,9 @@ class FlowPort:
             node.update({'Class': 'Stingray.Flow.Once', 'In': {}, 'Out': {}})
             self.out_events[k] = (OUT_EVENTS[ONCE], self.lists(k, 3, 1))
         elif node_type == DELAY:
-            node.update({'Class': 'Stingray.Flow.Delay', 'In': {}, 'Out': {}, 'Time': {'Value': self.value('float', w[2])}})
+            node.update({'Class': 'Stingray.Flow.Delay', 'In': {}, 'Out': {}})
+            # A time from another node's output (as a random number's) or a value
+            node['Time'] = {} if self.connect_variable(k, 'Time', 'float', w[2]) else {'Value': self.value('float', w[2])}
             self.out_events[k] = (OUT_EVENTS[DELAY], self.lists(k, 3, 1))
         elif node_type == RANDOMIZE:
             node.update({'Class': 'Stingray.Flow.Randomize', 'In': {}})
@@ -323,6 +332,13 @@ class FlowPort:
             node.update({'Class': 'Stingray.Flow.Sequence', 'In': {}})
             node.update({o: {} for o in OUT_EVENTS[SEQUENCE]})
             self.out_events[k] = (OUT_EVENTS[SEQUENCE], self.lists(k, 2, 8))
+        elif node_type == RANDOM_NUMERIC:
+            # A number between its min and max, which the node that reads it gets: words min, max, the number
+            node.update({'Class': 'Stingray.Flow.RandomNumeric', 'Max': {'Value': self.value('float', w[3])},
+                         'Min': {'Value': self.value('float', w[2])}, 'Value': {}})
+            self.in_events[k] = []
+            self.out_events[k] = ([], [])
+            return node
         elif node_type == LINK_UNIT:
             # Words: the child unit, the child's node, the parent unit and the parent's node, then the outs' lists
             node.update({'Class': 'Stingray.Flow.LinkUnit', 'Link': {}, 'Linked': {}, 'Parent': {'UseMyUnit': False},
@@ -484,6 +500,11 @@ class FlowPort:
     def make_level_unit(self, k, node):
         w = self.flow.words(k)
         unit_index = self.flow.unit_nodes.get(k)
+
+        # The level's unit can name the node by another of its numbers
+        for alias, original in self.alias.items():
+            if unit_index is None and original == k:
+                unit_index = self.flow.unit_nodes.get(alias)
         unit = self.level_unit(unit_index) if unit_index is not None else None
 
         if unit is None:
@@ -766,6 +787,7 @@ class FlowPort:
                 from_item = names[n] if n < len(names) else None
 
                 for to_k, to_event in targets:
+                    to_k = self.alias.get(to_k, to_k)
                     to_events = self.in_events.get(to_k)
 
                     if to_k in self.left_out or to_events is None:
@@ -795,12 +817,20 @@ class FlowPort:
                     })
 
     def convert(self):
+        # Two numbers of the node table can be the same node (Wheat and Chaff has 94): the later one is the earlier, and
+        # the level's units can name either
+        first = {}
+
+        for k, (start, _) in enumerate(self.flow.nodes):
+            if start in first:
+                self.alias[k] = first[start]
+            else:
+                first[start] = k
+
         self.read_outputs()
 
         for k in range(len(self.flow.nodes)):
-            if self.flow.nodes[k][0] in [self.flow.nodes[j][0] for j in range(k)]:
-                self.report.append('Node %d shares its place with an earlier node (a data node or Relay Unit). Left out.' % k)
-                self.left_out.add(k)
+            if k in self.alias:
                 continue
 
             node = self.make(k)
@@ -1140,7 +1170,9 @@ def main():
         text = replace_block(text, '\tFlow = {\n', '\n\t}\n', indented(sjson.dumps({'Flow': flow}).rstrip('\n'), 1) + '\n')
         text = clear_emitters(text, sorted(port.emitters))
         print('Flow: %d nodes, %d connections.' % (len(flow['Nodes']), len(flow['Connections'])))
-        print('Sound emitters the flow starts, whose own events are cleared: %s.' % ', '.join(sorted(port.emitters)))
+
+        if port.emitters:
+            print('Sound emitters the flow starts, whose own events are cleared: %s.' % ', '.join(sorted(port.emitters)))
     else:
         print('The level already has a flow graph: it is kept.')
 

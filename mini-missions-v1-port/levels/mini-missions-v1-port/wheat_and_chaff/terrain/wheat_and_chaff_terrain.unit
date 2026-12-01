@@ -1,0 +1,40 @@
+materials = {
+	default = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/wheat_and_chaff_terrain_mat"
+}
+terrains = {
+	terrain = {
+		base_material = "default"
+		height = [
+			0
+			138.00210571289062
+		]
+		layers = [
+			{
+				file = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/wheat_and_chaff_terrain_hmap"
+				resolution = 1024
+				type = "hmap"
+			}
+			{
+				file = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/wheat_and_chaff_terrain_mat0"
+				materials = [
+				]
+				resolution = 1024
+				type = "material"
+			}
+		]
+		node = "rp"
+		size = [
+			600.5865102639297
+			600.5865102639297
+		]
+		surface_properties = {
+			surface_material = {
+				alpha = "dirt"
+				base = "stone"
+				blue = "stone"
+				green = "grass"
+				red = "dirt"
+			}
+		}
+	}
+}

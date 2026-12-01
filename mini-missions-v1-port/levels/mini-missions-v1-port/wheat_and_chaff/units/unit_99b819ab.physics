@@ -1,0 +1,77 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "g_unit_99b819ab_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_99b819ab_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_unit_99b819ab_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_99b819ab_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_1"
+		node = "g_unit_99b819ab_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_99b819ab_1"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_2"
+		node = "g_unit_99b819ab_2"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_99b819ab_2"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_3"
+		node = "g_unit_99b819ab_3"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_99b819ab_3"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

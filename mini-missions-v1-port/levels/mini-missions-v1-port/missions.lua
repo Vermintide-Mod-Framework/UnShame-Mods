@@ -59,6 +59,19 @@ local MISSIONS = {
 		mission_template_name = "goal",
 		text = "n/a",
 	},
+
+	-- Wheat and Chaff. Its flow also starts escape_wagon, which Vermintide 2 has.
+	farm_gathering_event = {
+		collect_amount = 6,
+		mission_template_name = "collect",
+		text = "farm_gathering_event",
+	},
+	-- Counted Vermintide 1's challenge of not dropping the sacks. The flow still starts it.
+	farm_dont_drop_sacks = {
+		hidden = true,
+		mission_template_name = "goal",
+		text = "n/a",
+	},
 }
 
 for name, mission in pairs(MISSIONS) do

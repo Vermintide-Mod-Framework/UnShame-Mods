@@ -46,6 +46,8 @@ MATERIAL_SUBSTITUTES = {
     # Waterfront's pillar weak points (the Screaming Bell's weak point mesh), on a shader of Vermintide 1's own: rotten
     # wooden beams, as the pillars are wood
     0x67a311a4e9ff8b48: 'units/materials/g/generic_wood_beams_01_rotten',
+    # Vermintide 1's tunnel mud wall blending into mud on top: Vermintide 2's blend of the same
+    0xb2b75e0c79b0f230: 'units/materials/b/blend_top_tunnels_mud_wall_02_to_tunnels_mud_floor_01_world_scale',
 }
 
 # Parent materials of Vermintide 1 that Vermintide 2 doesn't have, and the Vermintide 2 parent used instead, which has the
@@ -53,6 +55,12 @@ MATERIAL_SUBSTITUTES = {
 PARENT_SUBSTITUTES = {
     # Well Watch's grass brushes' parent: the parent of Vermintide 2's own grass brushes (veg_undergrowth_01_grass)
     0xd1c52f0e68baee4b: 'shaders/env_veg_foliage_grass',
+    # Wheat and Chaff's backdrop foliage: Vermintide 2's backdrop flowers, with the same four slots
+    0x473dc609456dcc39: 'shaders/env_veg_foliage_flowers_bd',
+    # Wheat and Chaff's backdrop tree leaves: a colour map (the slot that is the colour map of Vermintide 1's rocks) and a
+    # normal map, as Vermintide 2's swaying foliage has them
+    0x546e3565ddfbbd49: ('shaders/env_veg_foliage_sway', {0x985af338: 'texture_map_b1e5220a',
+                                                          0x1d873ac5: 'texture_map_cc2a0934'}),
 }
 
 RENDERABLE = {
@@ -426,7 +434,12 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
     texture_type = name_hash('texture')
     parent_hash, textures, contexts = read_material(data)
     parent = content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
-    slot_names = content.slots(parent)
+
+    # A substitute parent whose slots have other names: (parent, {Vermintide 1's slot hash: Vermintide 2's slot})
+    if isinstance(parent, tuple):
+        parent, slot_names = parent
+    else:
+        slot_names = content.slots(parent)
     material = {'parent_material': parent, 'textures': {}}
     surface = [content.words.get(v) for k, v in contexts if content.words.get(k) == 'surface_material']
     report = []

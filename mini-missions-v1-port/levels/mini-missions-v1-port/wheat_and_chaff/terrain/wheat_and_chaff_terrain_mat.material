@@ -1,0 +1,26 @@
+parent_material = "shaders/honduras_terrain_3_blend"
+textures = {
+	texture_map_1487b6ce = "units/textures/r/rock_flat_01_nm"
+	texture_map_26349c28 = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_3a8698ae"
+	texture_map_26f3387c = "units/textures/f/forest_ground_path_01_df"
+	texture_map_5a342567 = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_420da219"
+	texture_map_66dd7c52 = "units/textures/f/forest_ground_rocks_01_nm"
+	texture_map_6aa7032a = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_nm_89a19191"
+	texture_map_6d5b9f11 = "units/textures/r/rock_flat_01_df"
+	texture_map_75b1e4da = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_f43dd4a5"
+	texture_map_a4031633 = "units/textures/f/forest_ground_path_01_nm"
+	texture_map_bf94af1f = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_df_51821f81"
+	texture_map_defc9fe5 = "units/textures/f/forest_ground_rocks_01_df"
+	texture_map_f674d9b0 = "levels/mini-missions-v1-port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_d54cd7a6"
+}
+variables = {
+	material_variable = {
+		type = "vector4"
+		value = [
+			2.2420775429197073e-44
+			150
+			2.2420775429197073e-44
+			150
+		]
+	}
+}

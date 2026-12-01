@@ -7,6 +7,7 @@ local mod = get_mod("mini-missions-v1-port")
 local LEVELS = {
 	well_watch = "levels/mini-missions-v1-port/well_watch",
 	waterfront = "levels/mini-missions-v1-port/waterfront",
+	wheat_and_chaff = "levels/mini-missions-v1-port/wheat_and_chaff",
 }
 
 -- The game sends these numbers between players, so players only agree on them if they have the same mods that add to

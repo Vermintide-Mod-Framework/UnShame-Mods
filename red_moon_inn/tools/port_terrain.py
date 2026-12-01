@@ -225,6 +225,11 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
             material['textures'][slot] = texture_names[texture_h]
             continue
 
+        # A texture the level shares with others can be in another bundle
+        if texture_h not in dds:
+            key = (name_hash('texture'), texture_h)
+            dds[texture_h] = port_unit.resources_anywhere(vt1_dir, {key})[key]
+
         texture = dds[texture_h]
         texture = texture[:port_unit.dds_size(texture)]
         settings, kind = content.texture_settings(PARENT, slot)

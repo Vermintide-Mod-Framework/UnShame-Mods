@@ -305,7 +305,53 @@ port_sounds.py apply).
   terrains' layers, the harbour water's height, and the fog.
 - [ ] For the user in the game: a test run of the whole mission.
 
+## Wheat and Chaff
+
+Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not yet opened in the editor.
+
+- [x] Set up with `vmb add-level`; in `LEVELS`, the mod's package and the Content's packages.
+- [x] Environment: `environment/farm_01`, with the remake `environment/holly_cemetery_01` and Well Watch's lower fog
+  falloff, as Waterfront (choice made for the user).
+- [x] Terrain: `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as `wheat_and_chaff/terrain/wheat_and_chaff_terrain`
+  (one of its textures has no slot in Vermintide 2's terrain material and is left out). `port_terrain.py` now finds a
+  texture in other bundles when the level's doesn't have it.
+- [x] The level: 3792 of 3820 units, all 15 particle effects, 65 volumes.
+- [x] Units Vermintide 2 doesn't have, ported (`wheat_and_chaff/units`, named by their hashes): fence and wall pieces
+  (`unit_8a52940e` x25, `unit_cb905301` x28, `unit_a9c34168` x11, `unit_99b819ab` x15, `unit_764579f7`), all solid;
+  flat pieces (`unit_11234263` x17, `unit_78c4ebf2`, `unit_58cb00dc` x3); a tunnel piece (`unit_91477c1c`); backdrop
+  trees and forest clumps (`unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4,
+  `unit_d053c891`). `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
+- [x] Units placed as Vermintide 2's nearest (choices made for the user): `forest_tree_fir_02` and `_03` as
+  `forest_tree_fir_01`, `veg_tree_ash_03` as `veg_tree_ash_01`, `forest_rock_wall_corner_02` as its moss version,
+  `tunnels_segment_wall_convex_02` as `_01`. The tunnel curve, red in Vermintide 2, has Vermintide 2's tunnel mud blend.
+- [ ] Left out: units whose materials are Vermintide 1's own compiled shaders, with no names to find them by (small
+  props of 1 to 4 m: `111a5adf` x8, `cfe1dfc1` x9, `abab54d5` x2, `fcc468ba`, `71af51a0` x3), three units
+  `port_unit.py` can't read (`625fde822ac67b98` 70 m below the play area, `96a060a8bab7dc11` far out,
+  `f3dc9d6154f89200` x3), and the scatter of ten unknown kinds (about 620 instances) and `forest_veg_fern_03`.
+- [x] Flow: 312 nodes, 16 triggers, 1 story. Vermintide 1's node table names 94 of its nodes twice; `port_flow.py` now
+  takes the second number as the first node, where before it left them out with their connections. It learnt the random
+  number node (a delay's random time). Left out: the Wwise state groups `level_mix_farm` and `windy`,
+  `render_static_shadows`.
+- [x] Sounds: the events of `level_wheat_chaff_v1` have stand-ins (choices made for the user): the forest ambience →
+  `ambience_morris_snare_outside_farm`, frogs and insects → `Play_emitter_farm_frog`, the lake →
+  `Play_ambience_river_lake_calm_water`, the wind → `Play_crossfade_magnus_calm_day_and_wind` and
+  `Play_amb_helmgart_wind` (both played unpositioned, so 2D), the houses → `ambience_riekland_river_house`, the mine →
+  `ambience_forrest_cave`.
+- [x] Terror events: Vermintide 1's farm events and its three random chunks, the six "larger" events and the ogre event
+  Onslaught's; Onslaught's hordes `event_farm_extra_spice` and `event_farm_extra_big_spice`, and Vermintide 1's
+  `event_generic_short_level_stormvermin`. Onslaught's hordes named `large` are Vermintide 2's `event_large`. As in
+  Vermintide 1: the third "larger" events use spawner id `farm_vermin_larger_third`, which no spawner has (the level's
+  are `farm_larger_third`), so they spawn nothing; and the flow starts `farm_event_brutal` and `farm_event_shit`, which
+  don't exist, from nodes nothing reaches.
+- [x] Missions: "Grain Sacks Collected" (6), the hidden `farm_dont_drop_sacks`, and Vermintide 2's `escape_wagon`. Three
+  locations with their names. Pickups: healing 12, 9, 7, 7; 5 ammo, 4 potions, 6 grenades; surface `stone`.
+- [x] Content setup for test runs, as Waterfront's. The mod builds with it.
+- [ ] For the user in the editor: open `levels/mini-missions-v1-port/wheat_and_chaff/world`, generate the nav mesh and
+  ledges, save, then add the three nav Lua files to the mod's package. Look at: the fences, the terrain, the backdrop
+  foliage, the substituted trees and rocks.
+- [ ] For the user in the game: a test run of the whole mission.
+
 ## Status
 
-Next: Wheat and Chaff, then Black Powder and Man the Ramparts, as Waterfront. Well Watch still waits on the user's checks
+Next: Black Powder and Man the Ramparts, as Waterfront. Well Watch still waits on the user's checks
 in the editor (terrain, holes, scatter, wells, fog); Waterfront on its nav mesh and checks.

@@ -17,11 +17,14 @@ lua = [
 	"levels/mini-missions-v1-port/well_watch/world_spawn_zones"
 	"levels/mini-missions-v1-port/waterfront/terror_events"
 	"levels/mini-missions-v1-port/waterfront/level_settings"
+	"levels/mini-missions-v1-port/wheat_and_chaff/terror_events"
+	"levels/mini-missions-v1-port/wheat_and_chaff/level_settings"
 ]
 
 level = [
 	"levels/mini-missions-v1-port/well_watch/world"
 	"levels/mini-missions-v1-port/waterfront/world"
+	"levels/mini-missions-v1-port/wheat_and_chaff/world"
 ]
 
 wwise_dep = [
@@ -34,6 +37,7 @@ wwise_dep = [
 	"wwise/level_dlc_reikwald_river"
 	"wwise/level_forest_ambush"
 	"wwise/level_generic_docks"
+	"wwise/level_helmgart_military"
 	"wwise/level_magnus_tower"
 	"wwise/level_morris_snare"
 	"wwise/level_shared_pvp"
