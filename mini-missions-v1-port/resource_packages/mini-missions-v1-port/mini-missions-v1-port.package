@@ -21,6 +21,8 @@ lua = [
 	"levels/mini-missions-v1-port/wheat_and_chaff/level_settings"
 	"levels/mini-missions-v1-port/black_powder/terror_events"
 	"levels/mini-missions-v1-port/black_powder/level_settings"
+	"levels/mini-missions-v1-port/man_the_ramparts/terror_events"
+	"levels/mini-missions-v1-port/man_the_ramparts/level_settings"
 ]
 
 level = [
@@ -28,13 +30,16 @@ level = [
 	"levels/mini-missions-v1-port/waterfront/world"
 	"levels/mini-missions-v1-port/wheat_and_chaff/world"
 	"levels/mini-missions-v1-port/black_powder/world"
+	"levels/mini-missions-v1-port/man_the_ramparts/world"
 ]
 
 wwise_dep = [
 	"wwise/battle_music"
 	"wwise/birds"
 	"wwise/dogs"
+	"wwise/enemy_grey_seer"
 	"wwise/insects"
+	"wwise/level_bell"
 	"wwise/level_cemetary"
 	"wwise/level_dlc_dwarf_ext"
 	"wwise/level_dlc_reikwald_river"

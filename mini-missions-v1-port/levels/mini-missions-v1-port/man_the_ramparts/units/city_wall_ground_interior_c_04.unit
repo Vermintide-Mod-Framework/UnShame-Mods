@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_city_wall_ground_interior_c_04"
+		name = "lod"
+		orientation = "g_city_wall_ground_interior_c_04"
+		steps = [
+			{
+				renderables = [
+					"g_city_wall_ground_interior_c_04"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	city_wall_ground_interior_c_04 = "units/materials/c/city_wall_wood_floor_01"
+}
+mesh = "levels/mini-missions-v1-port/man_the_ramparts/units/city_wall_ground_interior_c_04"
+renderables = {
+	g_city_wall_ground_interior_c_04 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

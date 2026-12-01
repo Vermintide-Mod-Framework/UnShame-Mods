@@ -9,6 +9,7 @@ local LEVELS = {
 	waterfront = "levels/mini-missions-v1-port/waterfront",
 	wheat_and_chaff = "levels/mini-missions-v1-port/wheat_and_chaff",
 	black_powder = "levels/mini-missions-v1-port/black_powder",
+	man_the_ramparts = "levels/mini-missions-v1-port/man_the_ramparts",
 }
 
 -- The game sends these numbers between players, so players only agree on them if they have the same mods that add to

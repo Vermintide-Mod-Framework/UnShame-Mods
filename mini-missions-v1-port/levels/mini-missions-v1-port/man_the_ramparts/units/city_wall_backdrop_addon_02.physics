@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_city_wall_backdrop_addon_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_city_wall_backdrop_addon_02"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

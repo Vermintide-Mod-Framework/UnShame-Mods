@@ -1,0 +1,32 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_mesh"
+		node = "g_city_wall_ground_interior_c_04"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_city_wall_ground_interior_c_04"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_city_wall_ground_interior_c_04"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_city_wall_ground_interior_c_04"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

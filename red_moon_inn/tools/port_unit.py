@@ -514,7 +514,12 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
     single = len(materials) == 1
     slot_names = {slot: name if single else 'm_%08x' % slot for slot, _ in materials}
     unit_materials = {}
-    data = resources(vt1_dir, {(material_type, m) for _, m in materials}, package)
+    wanted = {(material_type, m) for _, m in materials}
+    data = resources(vt1_dir, wanted, package)
+
+    # A material the level shares with others can be in another bundle
+    if not wanted <= set(data):
+        data.update(resources_anywhere(vt1_dir, wanted - set(data)))
 
     for slot, material_hash in materials:
         if material_hash in content.names:

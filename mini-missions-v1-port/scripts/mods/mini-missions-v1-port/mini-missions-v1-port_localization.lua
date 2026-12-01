@@ -85,4 +85,21 @@ return {
 	location_bridge_underbelly = {
 		en = "The Underbelly",
 	},
+	-- Man the Ramparts' mission
+	mission_objective_city_walls_destroy_chains = {
+		en = "Destroy The Chain Supports",
+	},
+	-- Man the Ramparts' locations
+	location_city_wall_tower_1 = {
+		en = "Helmsweg Tower, The City Wall",
+	},
+	location_city_wall_tower_2 = {
+		en = "Hugeldal Tower",
+	},
+	location_city_wall_tower_3 = {
+		en = "South Gatehouse",
+	},
+	location_city_wall_tower_4 = {
+		en = "Von Vogelmann Tower",
+	},
 }
