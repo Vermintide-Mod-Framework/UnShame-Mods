@@ -13131,6 +13131,66 @@ editor_metadata = {
 					}
 				]
 			}
+			"84d45d8e-0c66-4515-8bd0-6f34a6095226" = {
+				"units/brushes/brush_veg_undergrowth_grass_tuft_01" = [
+					{
+						BrushNormal = {
+							X = 0
+							Y = 0
+							Z = 0
+						}
+						Position = {
+							X = 0.079984
+							Y = -1.347068
+							Z = 0.514036
+						}
+						Rotation = {
+							W = -0.183394
+							X = -0.179129
+							Y = 0.684116
+							Z = -0.682836
+						}
+					}
+				]
+				"units/brushes/brush_veg_undergrowth_grass_tuft_02" = [
+					{
+						BrushNormal = {
+							X = 0
+							Y = 0
+							Z = 0
+						}
+						Position = {
+							X = -0.178849
+							Y = -1.409241
+							Z = 0.545825
+						}
+						Rotation = {
+							W = 0.701171
+							X = 0.582715
+							Y = 0.350272
+							Z = -0.214738
+						}
+					}
+					{
+						BrushNormal = {
+							X = 0
+							Y = 0
+							Z = 0
+						}
+						Position = {
+							X = -0.148308
+							Y = -1.464672
+							Z = 0.689701
+						}
+						Rotation = {
+							W = -0.194541
+							X = -0.226776
+							Y = 0.656076
+							Z = -0.693031
+						}
+					}
+				]
+			}
 			"85e781c5-a444-51b0-a619-e09b22c463b5" = {
 				"units/brushes/brush_forest_rock_pebble_01" = [
 					{
@@ -54199,19 +54259,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 10.536576
-				Y = 8.85378
-				Z = 7.007606
+				X = -14.759204
+				Y = 9.418893
+				Z = 6.84321
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.757208
-				X = 0.118342
-				Y = 0.099164
-				Z = -0.634664
+				W = -0.99693
+				X = 0.040919
+				Y = -0.002761
+				Z = 0.066701
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.4437
+			TranslationSpeed = 0.1972
 		}
 	}
 	Triggers = [
@@ -172907,6 +172967,120 @@ editor_metadata = {
 			}
 			Type = "units/architecture/merchant_interior/merchant_int_roof_2x2m_01"
 		}
+		{
+			Cameras = {
+			}
+			Id = "84d45d8e-0c66-4515-8bd0-6f34a6095226"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "town_stairs_02_005"
+			OverridePoses = {
+			}
+			Path = "units/architecture/town/town_stairs_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -9.818939
+				Y = 22.924311
+				Z = 0.027134
+			}
+			Rot = {
+				W = -0.998528
+				X = 0
+				Y = 0
+				Z = -0.054247
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/town/town_stairs_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3ecf5b77-a2e2-4872-9075-ee6d42879061"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "docks_wood_scaffold_plank_01_053"
+			OverridePoses = {
+			}
+			Path = "units/architecture/docks/docks_wood_scaffold_plank_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -8.056891
+				Y = 23.938963
+				Z = 1.198997
+			}
+			Rot = {
+				W = -0.998425
+				X = 0
+				Y = 0
+				Z = -0.056102
+			}
+			Scl = {
+				X = 0.761231
+				Y = 0.761231
+				Z = 0.761231
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a9d78dca-aaac-4ff2-b4cb-85387ec6d727"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "docks_wood_scaffold_plank_01_054"
+			OverridePoses = {
+			}
+			Path = "units/architecture/docks/docks_wood_scaffold_plank_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -8.386209
+				Y = 23.389866
+				Z = 1.436698
+			}
+			Rot = {
+				W = -0.998425
+				X = 0
+				Y = 0
+				Z = -0.056102
+			}
+			Scl = {
+				X = 0.761231
+				Y = 0.502766
+				Z = 0.761231
+			}
+			ScriptData = {
+			}
+			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
+		}
 	]
 	Volumes = [
 		{
@@ -223829,6 +224003,44 @@ scatter = [
 					}
 				]
 			}
+			"84d45d8e-0c66-4515-8bd0-6f34a6095226" = {
+				pos = [
+					-9.818939
+					22.924311
+					0.027134
+				]
+				rot = [
+					0
+					0
+					-0.054247
+					-0.998528
+				]
+				scl = [
+					1
+					1
+					1
+				]
+				units = [
+					{
+						brush_normal = [
+							0
+							0
+							0
+						]
+						pos = [
+							0.079984
+							-1.347068
+							0.514036
+						]
+						rot = [
+							-0.179129
+							0.684116
+							-0.682836
+							-0.183394
+						]
+					}
+				]
+			}
 			"bdc2d5b9-9050-5f55-aa24-a33bf18ca2be" = {
 				pos = [
 					-8
@@ -224848,6 +225060,62 @@ scatter = [
 							0.656075882242217
 							-0.693030963599012
 							-0.194540951777665
+						]
+					}
+				]
+			}
+			"84d45d8e-0c66-4515-8bd0-6f34a6095226" = {
+				pos = [
+					-9.818939
+					22.924311
+					0.027134
+				]
+				rot = [
+					0
+					0
+					-0.054247
+					-0.998528
+				]
+				scl = [
+					1
+					1
+					1
+				]
+				units = [
+					{
+						brush_normal = [
+							0
+							0
+							0
+						]
+						pos = [
+							-0.178849
+							-1.409241
+							0.545825
+						]
+						rot = [
+							0.582715
+							0.350272
+							-0.214738
+							0.701171
+						]
+					}
+					{
+						brush_normal = [
+							0
+							0
+							0
+						]
+						pos = [
+							-0.148308
+							-1.464672
+							0.689701
+						]
+						rot = [
+							-0.226776
+							0.656076
+							-0.693031
+							-0.194541
 						]
 					}
 				]
@@ -318316,6 +318584,96 @@ units = [
 			1
 		]
 		type = "units/architecture/merchant_interior/merchant_int_roof_2x2m_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "84d45d8e-0c66-4515-8bd0-6f34a6095226"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "town_stairs_02_005"
+		pos = [
+			-9.818939
+			22.924311
+			0.027134
+		]
+		rot = [
+			0
+			0
+			-0.054247
+			-0.998528
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/town/town_stairs_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3ecf5b77-a2e2-4872-9075-ee6d42879061"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "docks_wood_scaffold_plank_01_053"
+		pos = [
+			-8.056891
+			23.938963
+			1.198997
+		]
+		rot = [
+			0
+			0
+			-0.056102
+			-0.998425
+		]
+		scl = [
+			0.761231
+			0.761231
+			0.761231
+		]
+		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a9d78dca-aaac-4ff2-b4cb-85387ec6d727"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "docks_wood_scaffold_plank_01_054"
+		pos = [
+			-8.386209
+			23.389866
+			1.436698
+		]
+		rot = [
+			0
+			0
+			-0.056102
+			-0.998425
+		]
+		scl = [
+			0.761231
+			0.502766
+			0.761231
+		]
+		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
 	}
 	{
 		cameras = {

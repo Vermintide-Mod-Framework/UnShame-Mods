@@ -181,6 +181,19 @@ Rules for every step:
     3-4) and `event_courtyard_extra_big_spice` ("plain", weight 10: clan rat 22-24, storm vermin commander 1-2;
     "lotsofvermin", weight 3: storm vermin commander 6-7). From trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`,
     lines 1248-1338.
+  - [x] Chaos waves, elite squads and shorter waits, as Vermintide 2's Back to Ubersreik does with Vermintide 1's levels
+    (the user asked, 2026-12-01, for Well Watch first). After the Onslaught changes, `terror_events.lua` remakes
+    `courtyard_rolling_event`:
+    - After every third wave from `courtyard_vermin`, a Chaos wave from it: `event_medium_chaos` after a big spice wave,
+      `event_small_chaos` otherwise (10 in all). The event waits for it until fewer than 3 marauders and 3 fanatics are
+      left, or 20 seconds, as Horn of Magnus's door event does.
+    - With each `event_large` (8), an elite squad from one of its spawners: `plague_monks_small`,
+      `storm_vermin_shields_small` and `chaos_warriors_small` in turn (the user's three).
+    - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
+      is kept.
+    - All of these are Vermintide 2's hordes, which have a size for each difficulty. Choices made for the user: every
+      third wave, the small squads, and the new waits.
+  - [ ] For the user in the game: how the event plays with these.
   - [x] The terror events for editor test runs too: without them a test run stops at the first random main path event
     (`TerrorEventBlueprints[level_key]` is nil in `terror_event_mixer.lua`), because `vmb add-level` registers the level
     with `no_terror_events = true`. Test runs don't load mods, so these are changes to the Modding Tools Content, outside

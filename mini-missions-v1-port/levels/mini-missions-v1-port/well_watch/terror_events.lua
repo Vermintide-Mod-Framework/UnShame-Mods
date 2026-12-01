@@ -929,6 +929,89 @@ local ogre = {
 table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 
+-- Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik) mix Chaos waves and elite squads into their events,
+-- and wait less between waves. The event gets the same:
+--   After every third wave from the courtyard's vermin spawners, a Chaos wave comes from them: a medium one after a big
+--   wave, a small one otherwise. The event waits for it as the remakes do.
+--   With each large horde comes an elite squad from one of its spawners: plague monks, shielded stormvermin and Chaos
+--   warriors in turn.
+--   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
+-- These hordes are Vermintide 2's, which have a size for each difficulty.
+local SHORTER_WAITS = {
+	[40] = 20,
+	[80] = 30,
+	[90] = 30,
+}
+local CHAOS_WAVE_EVERY = 3
+local ELITE_SQUADS = {
+	"plague_monks_small",
+	"storm_vermin_shields_small",
+	"chaos_warriors_small",
+}
+
+local function add(list, element)
+	list[#list + 1] = element
+end
+
+local function add_chaos_wave(list, composition_type)
+	add(list, {
+		"event_horde",
+		spawner_id = "courtyard_vermin",
+		limit_spawners = 2,
+		composition_type = composition_type,
+	})
+	add(list, {
+		"delay",
+		duration = 5,
+	})
+	add(list, {
+		"continue_when",
+		duration = 20,
+		condition = function (t)
+			return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+		end,
+	})
+end
+
+local mixed = {}
+local vermin_waves = 0
+local elite_squads = 0
+local chaos_wave = nil
+
+for _, element in ipairs(terror_events.courtyard_rolling_event) do
+	local kind = element[1]
+
+	if kind == "continue_when" and SHORTER_WAITS[element.duration] then
+		element.duration = SHORTER_WAITS[element.duration]
+	end
+
+	add(mixed, element)
+
+	if kind == "event_horde" and element.spawner_id == "courtyard_vermin" then
+		vermin_waves = vermin_waves + 1
+
+		if vermin_waves % CHAOS_WAVE_EVERY == 0 then
+			chaos_wave = element.composition_type == "event_courtyard_extra_big_spice" and "event_medium_chaos" or "event_small_chaos"
+		end
+	elseif kind == "event_horde" and element.composition_type == "event_large" then
+		elite_squads = elite_squads + 1
+
+		add(mixed, {
+			"event_horde",
+			spawner_id = element.spawner_id,
+			limit_spawners = 1,
+			composition_type = ELITE_SQUADS[(elite_squads - 1) % #ELITE_SQUADS + 1],
+		})
+	elseif kind == "continue_when" and chaos_wave then
+		-- After the wait for the wave it follows
+		add_chaos_wave(mixed, chaos_wave)
+
+		chaos_wave = nil
+	end
+end
+
+terror_events.courtyard_rolling_event = mixed
+
 -- The chunks the flow picks an event from (Vermintide 1's, in its terror_event_blueprints.lua)
 local weighted_random_terror_events = {
 	courtyard_events = {
