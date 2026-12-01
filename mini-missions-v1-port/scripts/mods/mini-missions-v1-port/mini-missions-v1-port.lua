@@ -21,9 +21,100 @@ local MAP_ORDER = {
 	waterfront = 12,
 }
 
+-- Vermintide 1's conflict settings for the levels (its conflict_settings.lua), which Vermintide 2 doesn't have. Vermintide
+-- 1 only had skaven, so they take Vermintide 2's skaven specials and roaming packs.
+local function conflict_director(settings)
+	settings.debug_color = "maroon"
+	settings.disabled = false
+	settings.intensity = IntensitySettings.default
+	settings.specials = SpecialsSettings.skaven
+	settings.roaming = RoamingSettings.default
+	settings.pack_spawning = PackSpawningSettings.skaven
+	settings.horde = HordeSettings.default
+	settings.factions = { "skaven" }
+
+	return settings
+end
+
+local CONFLICT_DIRECTORS = {
+	-- No pacing and no bosses: the hordes come from the level's terror events
+	vt1_event_level_with_roaming = conflict_director({
+		pacing = PacingSettings.disabled,
+		boss = BossSettings.disabled,
+	}),
+	-- Man the Ramparts' own pacing, and a rat ogre at one of the level's boss gizmos. Vermintide 1 could send a storm
+	-- vermin patrol from a gizmo instead, but Vermintide 2's patrols walk the level's patrol routes, which it doesn't
+	-- have, so that is left out.
+	vt1_city_wall = conflict_director({
+		pacing = PacingSettings.city_wall,
+		boss = {
+			disabled = false,
+			boss_events = {
+				chance_of_encampment = 0,
+				debug_color = "deep_sky_blue",
+				name = "boss_events",
+				terror_events_using_packs = false,
+				events = {
+					"event_boss",
+					"nothing",
+				},
+				event_lookup = {
+					event_boss = {
+						"boss_event_rat_ogre",
+					},
+				},
+			},
+			rare_events = BossSettings.default.rare_events,
+		},
+	}),
+}
+
+-- The game sets up which breeds each conflict director can spawn when it loads its own (conflict_settings.lua), so the
+-- mod does that for the mod's, the same way.
+for name, director in pairs(CONFLICT_DIRECTORS) do
+	director.name = name
+	director.contained_breeds = {}
+
+	for _, difficulty in ipairs(Difficulties) do
+		local breeds = {}
+
+		ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
+		director.contained_breeds[difficulty] = breeds
+	end
+
+	ConflictDirectors[name] = director
+end
+
+-- Each level's conflict settings, as Vermintide 1's
+local CONFLICT_SETTINGS = {
+	well_watch = {
+		conflict_settings = "vt1_event_level_with_roaming",
+	},
+	waterfront = {
+		conflict_settings = "vt1_event_level_with_roaming",
+	},
+	wheat_and_chaff = {
+		conflict_settings = "vt1_event_level_with_roaming",
+	},
+	black_powder = {
+		conflict_settings = "vt1_event_level_with_roaming",
+	},
+	-- Bosses spawn at the level's boss gizmos, and at most one rat ogre, as in Vermintide 1
+	man_the_ramparts = {
+		conflict_settings = "vt1_city_wall",
+		boss_spawning_method = "hand_placed",
+		boss_events = {
+			max_events_of_this_kind = {
+				event_boss = 1,
+			},
+		},
+	},
+}
+
 -- The Custom Missions mod adds the levels to the game and its map. They are shown in a group named after this mod.
--- Each level's name, description, map picture and loading screen are Vermintide 1's, and its settings file has the rest
--- (pickups, locations and so on).
+-- Each level's name, description, map picture, loading screen and conflict settings are Vermintide 1's, and its settings
+-- file has the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs
+-- read it and the Content doesn't have the mod's conflict directors.
 mod.custom_levels = {}
 
 for key, folder in pairs(LEVELS) do
@@ -38,6 +129,10 @@ for key, folder in pairs(LEVELS) do
 	}
 
 	for field, value in pairs(mod:dofile(folder .. "/level_settings")) do
+		settings[field] = value
+	end
+
+	for field, value in pairs(CONFLICT_SETTINGS[key]) do
 		settings[field] = value
 	end
 

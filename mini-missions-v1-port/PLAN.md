@@ -238,8 +238,8 @@ Rules for every step:
   state nodes (Vermintide 2 has no such state group) and turning on the object set `flow_leave`, which is empty in both
   games (Vermintide 2's editor leaves empty sets out of the level). A save from an editor that had the level open from
   before puts them back, so they were taken out again after the save on 2026-12-01.
-- [ ] Vermintide 1's other settings for Well Watch, not yet used: its conflict settings (`event_level_with_roaming`,
-  which Vermintide 2 doesn't have). Its loading screen and map position are used (see "In the game").
+- [x] Vermintide 1's conflict settings (`event_level_with_roaming`), its loading screen and map position are used (see
+  "In the game").
 - [x] How the mission is started and listed in the game: through the Custom Missions mod (see "In the game").
 
 ## Waterfront
@@ -471,8 +471,20 @@ asked for each level's name, description, icon, loading screen and other meta to
   `LoadingView.texture_resource_loaded` to draw its own material, which the mod's package has.
 - [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
   such state.
-- [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, and the terror events
-  in a game started from the map.
+- [x] Conflict settings, as Vermintide 1's: the game crashed in Well Watch (2026-12-01, "Missing spline: nil") when
+  Vermintide 2's default conflict director placed a boss patrol, as the level has no patrol routes. Vermintide 1 ran
+  Well Watch, Waterfront, Wheat and Chaff and Black Powder with `event_level_with_roaming` (no pacing, no bosses), and
+  Man the Ramparts with `city_wall` (its own pacing, bosses at its hand-placed boss gizmos). The mod adds them to
+  `ConflictDirectors` as `vt1_event_level_with_roaming` and `vt1_city_wall`, with their breeds worked out as the game
+  does for its own, and declares them with the levels. Choices made for the user:
+  - Vermintide 2's skaven specials and roaming packs, as Vermintide 1 only had skaven.
+  - Man the Ramparts' boss is a rat ogre, at most one, as in Vermintide 1. Vermintide 1's other choice there, a storm
+    vermin patrol, is left out: Vermintide 2's patrols need patrol routes, which the level doesn't have. Its loot rats
+    (rare events) are kept, as Vermintide 1 had them.
+  - Kept out of `level_settings.lua`, as editor test runs read it and the Content doesn't have the mod's directors. Test
+    runs still use the default director, so they can place patrols and crash the same way.
+- [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
+  a game started from the map, and no bosses or patrols in the four event levels.
 
 ## Status
 
