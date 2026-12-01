@@ -29,11 +29,9 @@ Rules for every step:
 
 ### Before the first level
 
-- [ ] Tool work, so that no step needs the editor:
-  - `port_flow.py` also writes the flow the game runs (the level's `flow`), as the editor does on save. Check it by
-    writing Well Watch's from its graph and comparing it with the flow the editor saved: they must be the same, apart from
-    order.
-  - The sounds (step 7) and the materials of red units (step 5) stay hand work for each level.
+- [x] Tool work: none. The flow the game runs is written by the editor when the user saves the level after generating its
+  nav mesh (step 11), so `port_flow.py` writing it too would save the user nothing. The sounds (step 7) and the
+  materials of red units (step 5) stay hand work for each level.
 - [ ] Vermintide 1's Lua source, for the settings each level has there: `Aussiemon/Vermintide-1-Source-Code`, cloned to
   `E:\Git\Vermintide-1-Source-Code` (Well Watch's were read from it file by file).
 
