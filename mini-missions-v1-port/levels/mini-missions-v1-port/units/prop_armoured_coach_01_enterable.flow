@@ -6587,13 +6587,13 @@ nodes = [
 			left_back_down_extents = [
 				2
 				1.25
-				0.5
+				1.4
 			]
 			object = "c_trigger_volume"
 			right_forward_up_extents = [
 				2
 				1.25
-				2
+				1.1
 			]
 		}
 		variables = [

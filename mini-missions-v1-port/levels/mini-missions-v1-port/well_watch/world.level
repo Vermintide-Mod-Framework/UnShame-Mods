@@ -9449,7 +9449,7 @@ editor_metadata = {
 				SetUnit = {
 					Id = "a9f703ba-13a8-5396-a40c-0d5ba2fef0c8"
 				}
-				Type = "units/props/armoured_coach/prop_armoured_coach_01"
+				Type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 				Unit = {
 				}
 				Width = 220
@@ -158938,7 +158938,7 @@ editor_metadata = {
 			Name = "prop_armoured_coach_01_2"
 			OverridePoses = {
 			}
-			Path = "units/props/armoured_coach/prop_armoured_coach_01"
+			Path = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -158966,7 +158966,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/props/armoured_coach/prop_armoured_coach_01"
+			Type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 		}
 		{
 			Cameras = {
@@ -307904,7 +307904,7 @@ units = [
 			1
 			1
 		]
-		type = "units/props/armoured_coach/prop_armoured_coach_01"
+		type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 	}
 	{
 		cameras = {

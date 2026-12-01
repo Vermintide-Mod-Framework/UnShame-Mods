@@ -10711,7 +10711,7 @@ Nodes = [
 				Type = "vector3"
 				Variable = {
 					Class = "Stingray.Flow.InVariableVector3"
-					Value = "2 1.25 2"
+					Value = "2 1.25 1.1"
 				}
 			}
 			{
@@ -10719,7 +10719,7 @@ Nodes = [
 				Type = "vector3"
 				Variable = {
 					Class = "Stingray.Flow.InVariableVector3"
-					Value = "2 1.25 0.5"
+					Value = "2 1.25 1.4"
 				}
 			}
 		]

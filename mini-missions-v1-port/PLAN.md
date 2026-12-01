@@ -358,11 +358,11 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
   flat pieces (`unit_11234263` x17, `unit_78c4ebf2`, `unit_58cb00dc` x3); a tunnel piece (`unit_91477c1c`); backdrop
   trees and forest clumps (`unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4,
   `unit_d053c891`). `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
-- [x] The escape coach (`prop_armoured_coach_01`) is the mod's copy, `wheat_and_chaff/units/prop_armoured_coach_01_enterable`:
-  Vermintide 2's coach (its mesh, flow, door and sockets) whose body collides as its visible coach (its simplest LOD)
-  instead of its own collision. That one leaves about 1.9 m inside, with a raised floor and a lowered roof, and players
-  couldn't get in. Placed by `convert_level.py --replace`, new for this. To check in the game: that players fit inside
-  and the level ends there.
+- [x] The escape coach (`prop_armoured_coach_01`) is the mod's copy, `units/prop_armoured_coach_01_enterable` (shared with
+  Well Watch, see "The escape coach" below): Vermintide 2's coach (its mesh, flow, door and sockets) whose body collides
+  as its visible coach (its simplest LOD) instead of its own collision. That one leaves about 1.9 m inside, with a raised
+  floor and a lowered roof, and players couldn't get in. Placed by `convert_level.py --replace`, new for this. To check
+  in the game: that players fit inside and the level ends there.
 - [x] Units placed as Vermintide 2's nearest (choices made for the user): `forest_tree_fir_02` and `_03` as
   `forest_tree_fir_01`, `veg_tree_ash_03` as `veg_tree_ash_01`, `forest_rock_wall_corner_02` as its moss version,
   `tunnels_segment_wall_convex_02` as `_01`. The tunnel curve, red in Vermintide 2, has Vermintide 2's tunnel mud blend.
@@ -480,6 +480,23 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   ledges, save, then add the three nav Lua files to the mod's package. Look at: the bell (cauldron) and its chains, the
   merged city pieces, and what the missing planes leave empty.
 - [ ] For the user in the game: a test run, above all the chains and the bell's fall.
+
+## The escape coach
+
+Well Watch and Wheat and Chaff end in Vermintide 1's armoured coach: the level flow opens the way, and the coach's own
+flow ends the level. Its door is used to open and close it, and once it is closed, the game ends the level when every
+human player who isn't downed stands in its end area (`GameModeBase.update_end_level_areas`). Vermintide 2's coach has
+the same flow and the same collision as Vermintide 1's, and no Vermintide 2 level uses it.
+
+- [x] Closing the door didn't end the level (2026-12-01). Vermintide 1's coach has its `c_trigger_volume` node at 1.68 m
+  and Vermintide 2's at 2.58 m, with the same end area around it (2 m to each side, 1.25 m forward and back, 0.5 m
+  down, 2 m up). The floor inside is at 1.57 m, so in Vermintide 2 the area starts 0.5 m above the players' feet. The
+  mod's copy, `units/prop_armoured_coach_01_enterable`, has Vermintide 1's area: 1.4 m down and 1.1 m up from the node,
+  from 1.18 m to 3.68 m. Both levels use the copy (Well Watch's coach is changed in place).
+- [ ] The door: open, it is a 45° ramp to the floor, and players can only walk up 40° (their mover's `slope_limit`,
+  0.698 rad, the same in Vermintide 1). Its collision and the body's are Vermintide 1's too. Players get in only by
+  jumping in from higher up.
+- [ ] For the user in the game: that closing the door with everyone inside ends both levels.
 
 ## Volume types
 

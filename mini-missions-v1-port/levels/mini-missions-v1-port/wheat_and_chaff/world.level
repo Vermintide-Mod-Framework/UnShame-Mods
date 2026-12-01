@@ -5050,7 +5050,7 @@ editor_metadata = {
 				SetUnit = {
 					Id = "227a2b03-af33-5dee-b8a6-b8ed01500901"
 				}
-				Type = "levels/mini-missions-v1-port/wheat_and_chaff/units/prop_armoured_coach_01_enterable"
+				Type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 				Unit = {
 				}
 				Width = 220
@@ -352344,7 +352344,7 @@ editor_metadata = {
 			Name = "prop_armoured_coach_01_vt1_3725"
 			OverridePoses = {
 			}
-			Path = "levels/mini-missions-v1-port/wheat_and_chaff/units/prop_armoured_coach_01_enterable"
+			Path = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -352373,7 +352373,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini-missions-v1-port/wheat_and_chaff/units/prop_armoured_coach_01_enterable"
+			Type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 		}
 		{
 			Cameras = {
@@ -673263,7 +673263,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini-missions-v1-port/wheat_and_chaff/units/prop_armoured_coach_01_enterable"
+		type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
 	}
 	{
 		cameras = {
