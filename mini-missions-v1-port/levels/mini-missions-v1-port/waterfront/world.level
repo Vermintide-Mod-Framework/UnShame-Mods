@@ -11980,7 +11980,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_docks"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -15379,7 +15379,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_docks"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -18991,7 +18991,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_docks"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -20451,7 +20451,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_docks_night_atmosphere"
+							Value = "ambience_morris_snare_outside_docks"
 						}
 					}
 					{
@@ -27536,7 +27536,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_docks"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{
@@ -33706,7 +33706,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_interior_docks"
+							Value = "ambience_riekland_river_house"
 						}
 					}
 					{

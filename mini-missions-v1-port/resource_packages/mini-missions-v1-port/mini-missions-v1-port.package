@@ -15,10 +15,13 @@ lua = [
 	"levels/mini-missions-v1-port/well_watch/world_nav_tag_volumes"
 	"levels/mini-missions-v1-port/well_watch/world_smartobjects"
 	"levels/mini-missions-v1-port/well_watch/world_spawn_zones"
+	"levels/mini-missions-v1-port/waterfront/terror_events"
+	"levels/mini-missions-v1-port/waterfront/level_settings"
 ]
 
 level = [
 	"levels/mini-missions-v1-port/well_watch/world"
+	"levels/mini-missions-v1-port/waterfront/world"
 ]
 
 wwise_dep = [
@@ -27,10 +30,16 @@ wwise_dep = [
 	"wwise/dogs"
 	"wwise/insects"
 	"wwise/level_cemetary"
+	"wwise/level_dlc_dwarf_ext"
 	"wwise/level_dlc_reikwald_river"
+	"wwise/level_forest_ambush"
+	"wwise/level_generic_docks"
 	"wwise/level_magnus_tower"
+	"wwise/level_morris_snare"
 	"wwise/level_shared_pvp"
 	"wwise/level_sound_share"
+	"wwise/props_ship"
 	"wwise/props_torches"
 	"wwise/props_trees"
+	"wwise/sewer_water"
 ]

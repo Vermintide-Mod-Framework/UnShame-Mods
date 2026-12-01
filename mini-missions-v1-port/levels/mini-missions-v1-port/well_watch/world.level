@@ -10233,7 +10233,7 @@ editor_metadata = {
 	Prototypes = [
 	]
 	Scatter = {
-		Dirty = true
+		Dirty = false
 		PoolSettings = {
 			"levels/mini-missions-v1-port/well_watch/scatter/scatter_0439ebdb7473f7a4" = {
 				ScaleFadeMethod = {
@@ -54199,19 +54199,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0.148359
-				Y = -13.962527
-				Z = -1.141726
+				X = 1.393522
+				Y = -18.313829
+				Z = 3.1049
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.622598
-				X = 0.059308
-				Y = -0.074031
-				Z = 0.776771
+				W = -0.990744
+				X = 0.086916
+				Y = 0.00909
+				Z = -0.103876
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.44385
+			TranslationSpeed = 0.4438
 		}
 	}
 	Triggers = [
@@ -154716,9 +154716,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 1.41791498661041
-				Y = -22
-				Z = 1.96173393726349
+				X = 1.417915
+				Y = -20.710722
+				Z = 1.961734
 			}
 			Rot = {
 				W = -1
@@ -304422,9 +304422,9 @@ units = [
 		}
 		name = "pickup_spawner_36"
 		pos = [
-			1.41791498661041
-			-22
-			1.96173393726349
+			1.417915
+			-20.710722
+			1.961734
 		]
 		rot = [
 			0

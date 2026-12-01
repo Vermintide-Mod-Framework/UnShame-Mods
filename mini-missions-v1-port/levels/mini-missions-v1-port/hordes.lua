@@ -85,3 +85,69 @@ HordeCompositions.event_courtyard_extra_big_spice = every_difficulty({
 		},
 	},
 })
+
+-- Waterfront: Onslaught's hordes, on every difficulty
+HordeCompositions.event_docks_warehouse_extra_spice = every_difficulty({
+	{
+		name = "few_clanrats",
+		weight = 10,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				12,
+				17,
+			},
+			"skaven_storm_vermin_commander",
+			1,
+		},
+	},
+	{
+		name = "storm_clanrats",
+		weight = 3,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				8,
+				11,
+			},
+			"skaven_storm_vermin_commander",
+			{
+				2,
+				3,
+			},
+		},
+	},
+})
+
+-- Vermintide 1's extra horde for its short levels (Waterfront and Man the Ramparts): Onslaught's, on every difficulty
+HordeCompositions.event_generic_short_level_extra_spice = every_difficulty({
+	{
+		name = "few_clanrats",
+		weight = 10,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				9,
+				13,
+			},
+			"skaven_storm_vermin_commander",
+			1,
+		},
+	},
+	{
+		name = "storm_clanrats",
+		weight = 3,
+		breeds = {
+			"skaven_clan_rat",
+			{
+				5,
+				8,
+			},
+			"skaven_storm_vermin_commander",
+			{
+				2,
+				3,
+			},
+		},
+	},
+})

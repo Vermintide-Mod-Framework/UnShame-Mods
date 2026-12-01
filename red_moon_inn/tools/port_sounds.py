@@ -17,7 +17,7 @@ import json, os, re, sys
 
 import sjson
 
-WWISE_NODE_ARGUMENTS = ('Name', 'EventName', 'Event')
+WWISE_NODE_ARGUMENTS = ('Name', 'EventName', 'Event', 'AmbientSoundEvent')
 
 
 def metadata(content_dir):
@@ -46,11 +46,16 @@ def uses(level):
             out.append(('emitter %s' % u['name'], event))
 
     for n in level['editor_metadata']['Flow']['Nodes']:
-        if n.get('FlowNodesResource') == 'core/wwise/wwise' or 'Wwise' in n.get('Name', ''):
+        if n.get('FlowNodesResource') == 'core/wwise/wwise' or 'Wwise' in n.get('Name', '') or \
+                n.get('Name') == 'Register Sound Environment':
             for a in n.get('Arguments', []):
                 value = a['Variable'].get('Value')
 
-                if a['Name'] in WWISE_NODE_ARGUMENTS and value:
+                # A sound environment's ambience is played as Play_ and stopped as Stop_ with its name
+                if a['Name'] == 'AmbientSoundEvent' and value:
+                    out.append(('node %s' % n['Name'], 'Play_' + value))
+                    out.append(('node %s' % n['Name'], 'Stop_' + value))
+                elif a['Name'] in WWISE_NODE_ARGUMENTS and value:
                     out.append(('node %s' % n['Name'], value))
 
     return out
@@ -63,6 +68,16 @@ def list_events(content_dir, level_path):
 
     for where, event in uses(level):
         found.setdefault(event, []).append(where)
+
+    # The sound environments' reverbs, which are aux buses
+    buses = set(sjson.loads(open(os.path.join(content_dir, 'wwise', 'project.wwise_metadata'), encoding='utf8').read())['aux_buses'])
+
+    for n in level['editor_metadata']['Flow']['Nodes']:
+        for a in n.get('Arguments', []):
+            value = a['Variable'].get('Value')
+
+            if a['Name'] == 'AuxBusName' and value and value not in buses:
+                print('Aux bus %s (%s) is not in Vermintide 2.' % (value, n['Name']))
 
     for event in sorted(found):
         bank = bank_of.get(event)
@@ -95,6 +110,10 @@ def apply(content_dir, level_path, replacements):
             # Flow nodes: the editor's argument values and the values of the flow the game runs
             text = re.sub(r'(Value = )"%s"' % re.escape(old), r'\1"%s"' % new, text)
             text = re.sub(r'(\b(?:name|event_name|event) = )"%s"' % re.escape(old), r'\1"%s"' % new, text)
+
+            # A sound environment's ambience, by its name without Play_
+            if old.startswith('Play_') and new.startswith('Play_'):
+                text = re.sub(r'(Value = |ambient_sound_event = )"%s"' % re.escape(old[5:]), r'\1"%s"' % new[5:], text)
 
     open(level_path, 'w', encoding='utf8', newline='').write(text)
     level = sjson.loads(text)

@@ -6,6 +6,7 @@ local mod = get_mod("mini-missions-v1-port")
 
 local LEVELS = {
 	well_watch = "levels/mini-missions-v1-port/well_watch",
+	waterfront = "levels/mini-missions-v1-port/waterfront",
 }
 
 -- The game sends these numbers between players, so players only agree on them if they have the same mods that add to
@@ -113,21 +114,18 @@ for _, folder in pairs(LEVELS) do
 	end
 end
 
--- The missions' and locations' texts, from Vermintide 1
-local TEXTS = {
-	courtyard_defend_mission_text = "courtyard_defend_mission_text",
-	courtyard_well_a_mission_text = "courtyard_well_a_mission_text",
-	courtyard_well_b_mission_text = "courtyard_well_b_mission_text",
-	location_courtyard_leftwell = "location_courtyard_leftwell",
-	location_courtyard_rightwell = "location_courtyard_rightwell",
-	location_courtyard_courtyard = "location_courtyard_courtyard",
-}
+-- The missions' and locations' texts, from Vermintide 1: every text of the mod's localization file but its description
+local TEXTS = {}
+
+for text_id in pairs(mod:dofile("scripts/mods/mini-missions-v1-port/mini-missions-v1-port_localization")) do
+	if text_id ~= "mod_description" then
+		TEXTS[text_id] = true
+	end
+end
 
 mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	local text = TEXTS[text_id]
-
-	if text then
-		return mod:localize(text)
+	if TEXTS[text_id] then
+		return mod:localize(text_id)
 	end
 
 	return func(self, text_id, ...)
