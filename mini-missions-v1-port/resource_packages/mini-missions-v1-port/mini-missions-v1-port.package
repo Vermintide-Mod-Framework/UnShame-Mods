@@ -33,6 +33,10 @@ level = [
 	"levels/mini-missions-v1-port/man_the_ramparts/world"
 ]
 
+tome = [
+	"levels/mini-missions-v1-port/well_watch/world"
+]
+
 material = [
 	"materials/ui/level_images/well_watch"
 	"materials/ui/level_images/waterfront"

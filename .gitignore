@@ -6,6 +6,8 @@ __pycache__/
 unreal_tournament/tools/game_paths.json
 # The level editor's backups of a level it changed on load
 *.level.backup
+# The occlusion culling's scene, which the editor computes the level's .tome from
+*.umbrascene
 # The navigation mesh generator's working files (the level keeps its .NavData)
 *.ClientInput
 Generator.DataIndex
