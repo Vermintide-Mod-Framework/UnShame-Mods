@@ -10,7 +10,7 @@ actors = [
 				material = "default"
 				shape = "c_door"
 				template = "default"
-				type = "box"
+				type = "convex"
 			}
 		]
 		template = "keyframed"

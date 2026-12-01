@@ -352378,46 +352378,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "30069e78-88ec-5d36-b473-8e3b35f68b20"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "coach_door_ramp"
-			OverridePoses = {
-			}
-			Path = "units/whitebox/whitebox_cube_1x1_invis_default_collision"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -60.3169888
-				Y = 60.0717934
-				Z = 77.2144987
-			}
-			Rot = {
-				W = -0.818843711
-				X = 0.162783757
-				Y = -0.281950501
-				Z = -0.472758358
-			}
-			Scl = {
-				X = 3.0
-				Y = 1.8
-				Z = 0.1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/whitebox/whitebox_cube_1x1_invis_default_collision"
-		}
-		{
-			Cameras = {
-			}
 			Id = "3bc7d813-d279-5c00-aae6-57ef947b9efc"
 			Layer = "Default"
 			Lights = {
@@ -673304,36 +673264,6 @@ units = [
 			1
 		]
 		type = "levels/mini-missions-v1-port/units/prop_armoured_coach_01_enterable"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "30069e78-88ec-5d36-b473-8e3b35f68b20"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "coach_door_ramp"
-		pos = [
-			-60.3169888
-			60.0717934
-			77.2144987
-		]
-		rot = [
-			0.162783757
-			-0.281950501
-			-0.472758358
-			-0.818843711
-		]
-		scl = [
-			3.0
-			1.8
-			0.1
-		]
-		type = "units/whitebox/whitebox_cube_1x1_invis_default_collision"
 	}
 	{
 		cameras = {
