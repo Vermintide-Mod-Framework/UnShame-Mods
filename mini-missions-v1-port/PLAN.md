@@ -32,8 +32,8 @@ Rules for every step:
 - [x] Tool work: none. The flow the game runs is written by the editor when the user saves the level after generating its
   nav mesh (step 11), so `port_flow.py` writing it too would save the user nothing. The sounds (step 7) and the
   materials of red units (step 5) stay hand work for each level.
-- [ ] Vermintide 1's Lua source, for the settings each level has there: `Aussiemon/Vermintide-1-Source-Code`, cloned to
-  `E:\Git\Vermintide-1-Source-Code` (Well Watch's were read from it file by file).
+- [x] Vermintide 1's Lua source, for the settings each level has there: `Aussiemon/Vermintide-1-Source-Code`, cloned
+  (Well Watch's were read from it file by file).
 
 ### Steps for one level
 
@@ -50,20 +50,25 @@ Rules for every step:
    - Units the mission needs (objectives, things the flow uses, anything players stand on): `port_unit.py`, with
      `--solid` for what players collide with, and a substitute so step 4 places them. Then convert again (the level
      hasn't been opened yet).
-   - Units Vermintide 2 has only with `default_red`: `port_unit.py --materials-only`, then the placements' `materials` and
-     `MaterialSlots`. A material whose parent Vermintide 2 doesn't have is made on the nearest Vermintide 2 parent: put
+   - Units Vermintide 2 has only with `default_red` (not the invisible ledge boxes): `port_unit.py --materials-only`,
+     then `set_materials.py` for the placements' `materials` and `MaterialSlots`. A material Vermintide 1 made on a
+     shader of its own (no parent) gets a Vermintide 2 material in `MATERIAL_SUBSTITUTES`. A material whose parent
+     Vermintide 2 doesn't have is made on the nearest Vermintide 2 parent: put
      each texture in a slot of the same kind (colour, normal, mask, height), found from a Vermintide 2 material on that
      parent, and check each mask's channels against that parent's graph. A texture of the wrong kind in a slot makes the
      surface black.
    - Decoration Vermintide 2 doesn't have is listed, not ported.
 6. **Flow, triggers and stories.** `compiled_flow.py` to read the flow, then `port_flow.py`. Everything it leaves out goes
    into the level's section. For each object the flow uses (wells, gates, barrels, carried items), check that its unit has
-   Vermintide 1's unit data, extensions and unit flow (`port_unit.py` doesn't port these; the wells' were written by hand
-   from Vermintide 1's compiled unit).
-7. **Sounds.** Vermintide 1's banks don't load in Vermintide 2. For each Vermintide 1 event in the level's emitters and
-   flow, pick a Vermintide 2 event of the same kind, from a bank the game ships. An emitter unit (`wwise_source`) needs an
-   event Vermintide 2's levels use on emitters: a 2D event there logs "Invalid positioning". Add the banks to `wwise_dep`
-   of the mod's package and of the Content's level package. Dialogue lines are left as they are and listed.
+   Vermintide 1's unit data, extensions and unit flow (`port_unit.py` doesn't port these; the wells' and Waterfront's weak
+   points' were written by hand from Vermintide 1's compiled unit). A flow node of a kind `port_flow.py` doesn't know is
+   added to it, from Vermintide 1's compiled words and a Vermintide 2 level that has the node. A flow subroutine is added
+   to `SUBROUTINES` when Vermintide 2 has its parts as script nodes; otherwise it is left out and listed.
+7. **Sounds.** Vermintide 1's banks don't load in Vermintide 2. `port_sounds.py list` shows each event the level's
+   emitters, flow and sound environments play, with its bank and positioning; `search` finds stand-ins in banks the game
+   ships; `apply` replaces them from a map (kept with the level's notes) and prints the banks. Pick a stand-in of the same
+   positioning (an emitter needs 3D) and kind (one shot or looping). Add the banks to `wwise_dep` of the mod's package
+   and of the Content's level package. Dialogue lines are left as they are and listed.
 8. **Game logic**, from Vermintide 1's source:
    - the terror events and random chunks the flow starts (`terror_event_blueprints.lua`), into
      `<level>/terror_events.lua`
@@ -76,9 +81,10 @@ Rules for every step:
 9. **Test-run setup in the Content** (outside the repo, listed in the level's section): `no_terror_events = false` and the
    merge of `<level>/level_settings.lua` in `level_settings_mod_tools.lua`,
    `scripts/settings/terror_events/terror_events_<level>.lua`, and the Lua files in `mod_tools.package`.
-10. **Check without the game.** Build the mod with vmb and read the whole output: every compile error and warning about the
-    level is fixed before going on. Then check the Lua files load: every breed, horde, mission, flow event and location
-    name they use exists in Vermintide 2's source or the mod.
+10. **Check without the game.** `vmb resolve-sources mini-missions-v1-port` (the files the mod uses from the Content),
+    then build the mod with vmb and read the whole output: every compile error and warning about the level is fixed
+    before going on. Then check the Lua files load: every breed, horde, mission, flow event and location name they use
+    exists in Vermintide 2's source or the mod.
 11. **Hand over to the user**, listing what only they can do:
     - in the editor: open the level, generate the nav mesh (raster precision 0.15; seedpoints on surfaces that don't
       connect), add ledges where rats should climb, save, and check what the level's section lists for the editor
@@ -237,7 +243,69 @@ Rules for every step:
 - [ ] To decide: how the mission is started and listed in the game. The mod's `LevelSettings.well_watch` will take
   `well_watch/level_settings.lua` too.
 
+## Waterfront
+
+Vermintide 1's `levels/docks_short_level/world`, converted without the user (2026-12-01). Not yet opened in the editor:
+until it is, it may be converted again (convert_level.py with the substitutes below, set_materials.py, port_flow.py,
+port_sounds.py apply).
+
+- [x] Set up with `vmb add-level`; in `LEVELS`, the mod's package (level, `terror_events`, `level_settings`) and the
+  Content's packages.
+- [x] Environment: `environment/docks_short_01`, with the remake `environment/holly_cemetery_01` as Well Watch's, and Well
+  Watch's lower fog falloff (262) in all seven settings. Choice made for the user: no remake of the docks exists, so the
+  same base as Well Watch.
+- [x] Terrains: two, `5201a6e809d9e22e` (128 m, 256 samples, at 52.18 -17.03) and `59e02a0e17a42887` (64 m, at -18.78
+  -13.38), ported as `waterfront/terrain/waterfront_terrain` and `waterfront_terrain_02`. Most of the level's scatter
+  (brick, pebble and hay brushes) stands on them.
+- [x] The level: 6433 of 6437 units, 63 of 67 particle effects, 88 volumes, 19 object sets. Left out: the particle effects
+  `fx/slow_local_fog_small_02` (x3) and `e936f0f546e41d3b`, four kinds of scatter units of unknown names (82 instances),
+  and 16 volumes whose names aren't known.
+- [x] Units Vermintide 2 doesn't have, ported (`waterfront/units`): `town_walkway_ext_02` (solid), the harbour water
+  (`45fa9a6bf22a9575`: seven flat planes at -4.76, with Vermintide 2's still water `drachenfels_water_01`), two
+  backdrop buildings (`unit_4208bc71`), quay wall pieces (`unit_4f7b2374`, solid), six flat pieces in a row at -5.00 by
+  -12 to -47 (`unit_bef48e88`), and a large building block at -41.21 12.49 (`unit_f645a76a`). Their names in Vermintide 1
+  aren't known. Choice made for the user: the building block has no collision (its convex hull would close it off).
+- [x] The pillar weak points (`f9502290384edf96`, x4), which the mission "Break The Support Pillars" counts: Vermintide 1's
+  weak point mesh (the Screaming Bell's) with 10 health, its health, death and hit reaction extensions (not
+  GenericUnitDamageExtension, which Vermintide 2 doesn't have), and a flow of their own written by hand
+  (`weak_point.flow`): `broken` when destroyed, the health bar on `enable`, off on `disable` and death. Left out:
+  Vermintide 1's hit sound and its `hot_joined`, which told players joining later that a pillar was broken. Choice made
+  for the user: Vermintide 1's material is made with a shader of its own, so they are rotten wooden beams.
+- [x] Red units: the mossy scaffold logs (x9) get Vermintide 1's material, which Vermintide 2 has
+  (`blend_top_generic_wood_beams_rotten_01_to_forest_moss_02`); the tunnel end (x1) gets Well Watch's hand-made tunnel
+  material, as Vermintide 1 gives both the same one (`waterfront/materials/m_b2b75e0c`).
+- [x] Flow: 688 nodes, 14 triggers, 6 stories. `port_flow.py` learnt Vermintide 1's sequence, link unit and move unit
+  nodes, the barrel spawner group subroutine (as Vermintide 2's Limited Item Spawner Group nodes, group
+  `docks_warehouse_explosives`, pool 5), and a compare node's other outs. The 16 sound emitters the flow turns on play
+  their event from a Wwise Trigger Event when turned on, instead of from the start. Left out: two subroutines
+  (`9494c38dad0de345`) that make particle effects blink while players stand in two triggers and set two networked
+  booleans nothing reads; turning off the emitters; the empty object set `warehouse_tunnel_lights`; the Wwise state
+  group `level_mix_docks`; `render_static_shadows`.
+- [x] Sounds: the events of `level_waterfront_v1`, which Vermintide 2 doesn't ship, have stand-ins (choices made for the
+  user): rumble and shake → `Play_enemy_rumble_2D_exterior_debris`, the tunnel warehouse →
+  `Play_ambience_cemetery_skaven_tunnel_creaking`, the boat's bell → `Play_emitter_forest_ambush_boat_response_bell`
+  (Engines of War's remake), the pillars' warp explosions → `Play_emitter_dwarf_pipe_explosion`, the house and warehouse
+  collapses → `Play_emitter_scaffold_collapse`, the pillars' rumble → `Play_ambience_magnus_invasion_low_hit_rumble_single`
+  and its loop → `Play_amb_dwarf_ext_ravine_rumble`, the night ambience → `ambience_morris_snare_outside_docks`, the
+  warehouses' → `ambience_riekland_river_house`. The rest are Vermintide 2's own (fires, water, birds, dogs, the barrel
+  explosion, the ship's sail).
+- [x] Terror events: Vermintide 1's eleven `docks_*` events, six of them Onslaught's (more hordes, four rat ogres at the
+  end); Onslaught's hordes `event_docks_warehouse_extra_spice` and `event_generic_short_level_extra_spice`.
+- [x] Missions "Raid the Warehouses", "Raid The Next Warehouse", "Break The Support Pillars" (4), "Bomb The Skaven Tunnel"
+  (5), "Leave The Warehouse", "Return To The Ship", the hidden `waterfront_speed_run`, and Vermintide 2's
+  `forest_ambush_wait_for_boat`. Six locations with their names. Pickups: healing 11, 7, 6, 6; 4 ammo, 3 potions and 4
+  grenades; surface `stone_wet`.
+- [x] Content setup for test runs: `terror_events_waterfront.lua`, `LevelSettings.waterfront` with `no_terror_events =
+  false` and the level settings merged, the Lua files in `mod_tools.package`, the banks in `waterfront.package`.
+- [x] The mod builds with Waterfront. vmb's `resolve-sources` read no level over 8 MB (Waterfront's is 14.7 MB): fixed
+  in vmb.
+- [ ] For the user in the editor: open `levels/mini-missions-v1-port/waterfront/world`, generate the nav mesh and ledges,
+  and save (which writes the flow the game runs); then add `world_nav_tag_volumes`, `world_smartobjects` and
+  `world_spawn_zones` to the mod's package. Look at: the ported units (above), the weak points on the pillars, the
+  terrains' layers, the harbour water's height, and the fog.
+- [ ] For the user in the game: a test run of the whole mission.
+
 ## Status
 
-Next: the tool work before the first level, then Waterfront. Well Watch still waits on the user's checks in the editor
-(terrain, holes, scatter, wells, fog).
+Next: Wheat and Chaff, then Black Powder and Man the Ramparts, as Waterfront. Well Watch still waits on the user's checks
+in the editor (terrain, holes, scatter, wells, fog); Waterfront on its nav mesh and checks.
