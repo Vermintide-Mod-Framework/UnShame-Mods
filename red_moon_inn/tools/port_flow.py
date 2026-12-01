@@ -73,8 +73,9 @@ COLUMN, ROW = 420, 200
 
 
 def editor_name(name):
-    """A script node definition's name for an argument as the editor shows it: Existing_Source_Id is ExistingSourceId."""
-    return name[0].upper() + name[1:].replace('_', '')
+    """A script node definition's name for an argument as the editor shows it: Existing_Source_Id and existing_source_id
+    are ExistingSourceId. The editor drops an argument whose name isn't its own, with its value, when it saves."""
+    return ''.join(part[:1].upper() + part[1:] for part in name.split('_'))
 
 
 def source_name(name):
@@ -645,6 +646,49 @@ class FlowPort:
         return flow, self.triggers(), self.stories()
 
 
+def fill_values(level, converted):
+    """Gives the script nodes of a level's flow the values of the converted flow's nodes of the same id that they are
+    missing: in the editor's graph (its arguments and enum arguments, by name) and in the flow the game runs (its
+    variable values, by the names the game uses). Returns lines saying what was filled."""
+    by_id = {n['Id']: n for n in converted['Nodes'] if n['Class'] == 'Stingray.Flow.CustomScriptNode'}
+    runtime = {n['id']: n for n in level.get('flow', {}).get('nodes', [])}
+    filled = []
+
+    for node in level['editor_metadata']['Flow']['Nodes']:
+        source = by_id.get(node['Id'])
+
+        if source is None:
+            continue
+
+        for key in ('Arguments', 'EnumArguments'):
+            values = {a['Name']: a['Variable'].get('Value') for a in source[key]}
+
+            for argument in node.get(key, []):
+                value = values.get(argument['Name'])
+                current = argument['Variable'].get('Value')
+
+                # An enum argument the editor made again has its first choice
+                if key == 'EnumArguments' and current == argument.get('Enums', [None])[0] and value != current:
+                    current = None
+
+                if value is not None and current is None:
+                    argument['Variable']['Value'] = value
+                    filled.append('%s, %s: %s' % (node['Name'], argument['Name'], value))
+
+                # The flow the game runs keeps the value under the game's name for the argument
+                game_node = runtime.get(node['Id'])
+
+                if value is not None and game_node is not None:
+                    game_name = source_name(argument['Name'])
+                    game_values = game_node.setdefault('variable_values', {})
+
+                    if game_name in game_node.get('in_variables', {}) and 'node' not in game_node['in_variables'][game_name] \
+                            and game_values.get(game_name) != value:
+                        game_values[game_name] = value
+
+    return filled
+
+
 def merge_level_units(flow):
     """Merges level unit nodes of the same unit into the first: a level may have only one for each unit. Vermintide 1's
     flow can have two, when the converter kept one of two copies of a unit in one place. Returns how many were merged."""
@@ -857,6 +901,9 @@ def main():
     parser.add_argument('vt1_level', help='the Vermintide 1 level, as levels/courtyard_level/world')
     parser.add_argument('level', help='the converted world.level to write the flow into')
     parser.add_argument('--level-resource', required=True, help='the converted level, as levels/mod/name/world')
+    parser.add_argument('--fill-values', action='store_true',
+                        help='convert the flow again and give the level\'s script nodes the values they are missing, in '
+                             'the graph and in the flow the game runs, by node; nothing else is changed')
     parser.add_argument('--layout-only', action='store_true',
                         help='only lay out the flow graph the level has, in rows and groups, after merging level unit '
                              'nodes of the same unit (Vermintide 1 is not read)')
@@ -881,6 +928,23 @@ def main():
                     args.level_resource)
     flow, triggers, (stories, editor_stories) = port.convert()
     text = open(args.level, encoding='utf8', newline='').read()
+
+    if args.fill_values:
+        level = sjson.loads(text)
+        filled = fill_values(level, flow)
+        text = replace_block(text, '\tFlow = {\n', '\n\t}\n',
+                             indented(sjson.dumps({'Flow': level['editor_metadata']['Flow']}).rstrip('\n'), 1) + '\n')
+
+        if level.get('flow', {}).get('nodes'):
+            text = replace_block(text, '\nflow = {\n', '\n}\n', '\n' + sjson.dumps({'flow': level['flow']}).rstrip('\n') + '\n')
+
+        open(args.level, 'w', encoding='utf8', newline='').write(text)
+
+        for line in filled:
+            print(line)
+
+        print('%d values filled.' % len(filled))
+        return
 
     # Each part is written only into a level that doesn't have it yet, so that what was done in the editor is kept
     if '\t\tNodes = [\n\t\t]\n\t}' in text[:text.index('\n\tGroups = [')]:
