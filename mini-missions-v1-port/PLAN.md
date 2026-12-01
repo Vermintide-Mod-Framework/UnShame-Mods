@@ -59,7 +59,8 @@ Rules for every step:
      each texture in a slot of the same kind (colour, normal, mask, height), found from a Vermintide 2 material on that
      parent, and check each mask's channels against that parent's graph. A texture of the wrong kind in a slot makes the
      surface black.
-   - Decoration Vermintide 2 doesn't have is listed, not ported.
+   - Decoration Vermintide 2 doesn't have is listed, not ported. Scatter that is ported (Well Watch's grass) gets
+     `--no-collision`: a unit with collision makes a hole in the nav mesh at each instance.
 6. **Flow, triggers and stories.** `compiled_flow.py` to read the flow, then `port_flow.py`. Everything it leaves out goes
    into the level's section. For each object the flow uses (wells, gates, barrels, carried items), check that its unit has
    Vermintide 1's unit data, extensions and unit flow (`port_unit.py` doesn't port these; the wells' and Waterfront's weak
@@ -114,6 +115,10 @@ Rules for every step:
 - [x] The grass and other scatter: all 20 pools, 2374 instances, in groups of the units they were painted on (2149 on the
   terrain). 15 pools are Vermintide 2's brushes; the other 5 are ported (`levels/mini-missions-v1-port/well_watch/scatter`),
   with Vermintide 2's grass parent `shaders/env_veg_foliage_grass` for their parent, which Vermintide 2 doesn't have.
+- [x] The 5 ported scatter units have no collision, as Vermintide 2's brushes have none (2026-12-01). `port_unit.py`
+  had given them a mesh actor for shots and queries, and the nav mesh generator made a hole at each instance.
+  `port_unit.py --no-collision` ports a unit without one.
+- [ ] Generate Well Watch's nav mesh again, for the holes the scatter left.
 - [ ] Check the scatter in the editor.
 - [ ] Check the terrain in the editor: that it meets the units standing on it, and its layers. Its blend map is made from
   the cells' physics materials, a layer a cell, so the layers' edges are softer than painted. Which of the three blend masks

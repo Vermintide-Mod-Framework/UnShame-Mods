@@ -18,6 +18,9 @@ Vermintide 2 gives the same slot of the same parent material.
 
 Usage:
   port_unit.py <Vermintide 1 dir> <Content dir> <unit hash> <mod dir> <resource folder> <name> [--package ...] [--solid]
+
+A unit painted as scatter (grass, pebbles) is ported with --no-collision, as Vermintide 2's brushes have no collision:
+the nav mesh generator makes a hole wherever a unit has collision.
 """
 import argparse, os, re, struct, zlib
 
@@ -542,7 +545,8 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
     return material, report
 
 
-def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False, mesh_solid=False):
+def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False, mesh_solid=False,
+         collision=True):
     unit_type, material_type = name_hash('unit'), name_hash('material')
     unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
     out = os.path.join(mod_dir, folder)
@@ -588,7 +592,8 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
 
     write(os.path.join(out, name + '.unit'), sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']))))
-    write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid)))
+    if collision:
+        write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid)))
     report.append('%d meshes, %d vertices, %d triangles' % (
         len(unit_data['meshes']), sum(len(m['vertices']) for m in unit_data['meshes']),
         sum(len(m['indices']) // 3 for m in unit_data['meshes'])))
@@ -650,6 +655,8 @@ def main():
     parser.add_argument('--solid', action='store_true', help='players collide with the unit, as with a wall')
     parser.add_argument('--mesh-solid', action='store_true',
                         help='players collide with each of the unit\'s meshes as it is, as with a bridge they walk on')
+    parser.add_argument('--no-collision', action='store_true',
+                        help='no .physics: nothing hits the unit, as with scatter (grass, pebbles)')
     parser.add_argument('--materials-only', action='store_true',
                         help='port only the unit\'s materials, for placements of a unit Vermintide 2 has (name is unused)')
     args = parser.parse_args()
@@ -667,7 +674,7 @@ def main():
         return
 
     for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
-                     args.package, args.solid, args.mesh_solid):
+                     args.package, args.solid, args.mesh_solid, not args.no_collision):
         print(line)
 
 
