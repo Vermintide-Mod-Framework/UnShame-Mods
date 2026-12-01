@@ -133,7 +133,16 @@ The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`); t
     `level_merchant_v1`, which Vermintide 2 doesn't ship either) and the Wwise state group `level_mix_courtyard`, which
     Vermintide 2 doesn't have.
   - [ ] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have: they play nothing.
-- [ ] To decide: how the mission is started and listed in the game.
+- [x] Well Watch's pickups and surface material from Vermintide 1's settings, in `well_watch/level_settings.lua`: healing 10 on
+  Recruit, 8 on Veteran and 6 from Champion up, and 4 ammo, 4 potions and 6 grenades on each, as Vermintide 1 had them
+  (without its lorebook pages). Editor test runs add them to the Content's `LevelSettings.well_watch`, after it in
+  `level_settings_mod_tools.lua`, with the file in the Content's `mod_tools.package`. Without them no pickups spawn.
+- [ ] Vermintide 1's other settings for Well Watch, not yet used: its three locations (`location_courtyard_leftwell`,
+  `_rightwell`, `_courtyard`, which the flow registers, with their names "Tenement's Well", "Burgher's Mansion Well" and
+  "The Courtyard"), its conflict settings (`event_level_with_roaming`, which Vermintide 2 doesn't have), its loading
+  screen and map position.
+- [ ] To decide: how the mission is started and listed in the game. The mod's `LevelSettings.well_watch` will take
+  `well_watch/level_settings.lua` too.
 
 ## Status
 
