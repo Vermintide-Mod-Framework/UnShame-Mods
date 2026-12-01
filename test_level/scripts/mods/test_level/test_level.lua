@@ -1,100 +1,76 @@
 local mod = get_mod("test_level")
 
--- Adds the mod's level to the game, and a chat command that starts it.
--- The game builds its tables of levels from LevelSettings when it boots, before mods load,
--- so the level is added to each of those tables here as well.
+-- Adds the mod's level to the game through the Custom Missions mod, and a chat command that starts it.
 
-local LEVEL_KEY = "test_level"
-
--- The level's resources are in the mod's own package, which the mod manager loads with the mod,
--- so the level has no packages of its own for the level transition to load.
-local LEVEL_SETTINGS = {
-	display_name = "level_test_level",
-	level_name = "levels/test_level/world",
-	packages = {},
-	level_particle_effects = {},
-	level_screen_effects = {},
-	knocked_down_setting = "knocked_down",
-	player_aux_bus_name = "environment_reverb_outside",
-	source_aux_bus_name = "environment_reverb_outside_source",
-	environment_state = "exterior",
-	ambient_sound_event = "silent_default_world_sound",
-	locations = {},
-	level_image = "level_image_any",
-	loading_ui_package_name = "loading_screen_1",
-	no_terror_events = true,
+mod.custom_levels = {
+	test_level = {
+		display_name = "level_test_level",
+		description_text = "level_test_level_description",
+		level_name = "levels/test_level/world",
+		level_image = "level_image_test_level",
+		level_image_material = "materials/ui/level_images/test_level",
+		group = "level_group_campaign_4",
+		no_terror_events = true,
+	},
 }
 
--- Adds a name to the end of a network lookup, which is a list with each name's index stored under the name too.
--- Every player has the mod, so every player gives the level the same index.
-local function add_to_lookup(lookup, name)
-	if rawget(lookup, name) then
-		return
-	end
+-- Test missions for checking how the Custom Missions map lays out groups, rows and pages. They all load the test
+-- level. The groups are sorted by name on the map, and a row holds four missions, so:
+-- Campaign 1 is a part row, Campaign 2 has a hidden mission, Campaign 3's nine missions take three rows, the third of
+-- them on the second page, Campaign 4 joins the test level, and Campaign 5 is one full row with its missions in
+-- reverse order of their keys.
+local TEST_GROUPS = {
+	{ group = "level_group_campaign_1", count = 3 },
+	{ group = "level_group_campaign_2", count = 2, hidden = 1 },
+	{ group = "level_group_campaign_3", count = 9 },
+	{ group = "level_group_campaign_4", count = 1 },
+	{ group = "level_group_campaign_5", count = 4, reverse_order = true },
+}
 
-	local index = #lookup + 1
-	lookup[index] = name
-	lookup[name] = index
-end
+local NUM_GAME_PICTURES = 13
 
--- The statistics the game keeps for each level (statistics_definitions.lua, for UnlockableLevels), as { group, name }.
-local STATISTICS = {}
+local mission_number = 0
 
--- Adds the level's statistics. They have no database_name, so they are never sent to the backend, which doesn't know them.
--- The game reads their saved value when a level ends (LevelUnlockUtils.completed_level_difficulty_index), and only
--- statistics with a database_name get one, so they are given a saved value of 0 here.
-local function add_statistics(level_key)
-	local player = StatisticsDefinitions.player
+for _, test_group in ipairs(TEST_GROUPS) do
+	for i = 1, test_group.count + (test_group.hidden or 0) do
+		mission_number = mission_number + 1
 
-	local function add(group, name)
-		player[group][name] = { value = 0, persistent_value = 0, persistent_value_mirror = 0, name = name }
-		STATISTICS[#STATISTICS + 1] = { group, name }
-	end
+		local settings = {
+			display_name = string.format("level_test_mission_%02d", mission_number),
+			level_name = "levels/test_level/world",
+			group = test_group.group,
+			no_terror_events = true,
+		}
 
-	add("completed_levels", level_key)
-	add("played_levels_quickplay", level_key)
-	add("played_levels_weekly_event", level_key)
-	add("collected_grimoires", level_key)
-	add("collected_tomes", level_key)
-	add("collected_dice", level_key)
-	add("collected_painting_scraps", level_key)
+		-- Every fifth mission has no picture and every third has no description, as a level mod might leave them out.
+		if mission_number % 5 ~= 0 then
+			settings.level_image = string.format("level_icon_%02d", (mission_number - 1) % NUM_GAME_PICTURES + 1)
+		end
 
-	for _, hero in ipairs({ "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }) do
-		add("completed_levels_" .. hero, level_key)
-	end
+		if mission_number % 3 ~= 0 then
+			settings.description_text = string.format("level_test_mission_%02d_description", mission_number)
+		end
 
-	local difficulty_name = level_key .. "_difficulty_completed"
-	LevelDifficultyDBNames[level_key] = difficulty_name
-	add("completed_levels_difficulty", difficulty_name)
-end
+		if test_group.reverse_order then
+			settings.group_order = test_group.count - i
+		end
 
--- Creates the level's statistics in a player's statistics. A statistic that doesn't exist yet is read from its
--- definition, which gives no saved value without a database_name, so they are created when the player is registered.
-local function create_statistics(statistics_db, stats_id)
-	for _, path in ipairs(STATISTICS) do
-		statistics_db:_get_or_create_stat(stats_id, 0, path[1], path[2])
+		if i > test_group.count then
+			settings.hidden = true
+		end
+
+		mod.custom_levels[string.format("test_mission_%02d", mission_number)] = settings
 	end
 end
 
-LevelSettings[LEVEL_KEY] = LEVEL_SETTINGS
-add_to_lookup(NetworkLookup.level_keys, LEVEL_KEY)
-add_to_lookup(NetworkLookup.mission_ids, LEVEL_KEY)
-add_statistics(LEVEL_KEY)
-
-mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
-	if category == "player" then
-		create_statistics(self, id)
-	end
-end)
-
--- Players registered before the mod loaded
-local statistics_db = Managers.player and Managers.player:statistics_db()
-if statistics_db then
-	for stats_id in pairs(statistics_db.statistics) do
-		create_statistics(statistics_db, stats_id)
+mod.on_all_mods_loaded = function ()
+	if not get_mod("custom_levels") then
+		mod:error("The Test Level needs the Custom Missions mod.")
 	end
 end
 
 mod:command("test_level", "- starts the test level", function ()
-	Managers.mechanism:debug_load_level(LEVEL_KEY, 0)
+	local level_key = get_mod("custom_levels").level_key(mod, "test_level")
+
+	Managers.mechanism:debug_load_level(level_key, 0)
 end)

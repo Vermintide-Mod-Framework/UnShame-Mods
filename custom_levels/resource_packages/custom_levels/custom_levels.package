@@ -1,0 +1,11 @@
+mod = [
+	"custom_levels"
+]
+
+package = [
+	"resource_packages/custom_levels/custom_levels"
+]
+
+lua = [
+	"scripts/mods/custom_levels/*"
+]
