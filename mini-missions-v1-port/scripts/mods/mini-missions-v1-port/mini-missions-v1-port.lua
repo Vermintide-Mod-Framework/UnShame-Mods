@@ -29,7 +29,7 @@ local function conflict_director(settings)
 	settings.specials = SpecialsSettings.default
 	settings.roaming = RoamingSettings.default
 	settings.pack_spawning = PackSpawningSettings.default
-	settings.horde = HordeSettings.default
+	settings.horde = settings.horde or HordeSettings.default
 
 	return settings
 end
@@ -39,6 +39,13 @@ local CONFLICT_DIRECTORS = {
 	vt1_event_level_with_roaming = conflict_director({
 		pacing = PacingSettings.disabled,
 		boss = BossSettings.disabled,
+	}),
+	-- Well Watch's, the same without the pacing's hordes, as its event leaves the pacing on so that the specials director
+	-- goes on spawning specials during it
+	vt1_well_watch = conflict_director({
+		pacing = PacingSettings.disabled,
+		boss = BossSettings.disabled,
+		horde = HordeSettings.disabled,
 	}),
 	-- Man the Ramparts' own pacing, and a rat ogre at one of the level's boss gizmos. Vermintide 1 could send a storm
 	-- vermin patrol from a gizmo instead, but Vermintide 2's patrols walk the level's patrol routes, which it doesn't
@@ -86,7 +93,7 @@ end
 -- Each level's conflict settings, as Vermintide 1's
 local CONFLICT_SETTINGS = {
 	well_watch = {
-		conflict_settings = "vt1_event_level_with_roaming",
+		conflict_settings = "vt1_well_watch",
 	},
 	waterfront = {
 		conflict_settings = "vt1_event_level_with_roaming",

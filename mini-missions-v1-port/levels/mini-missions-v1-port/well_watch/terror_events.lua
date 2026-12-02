@@ -939,11 +939,11 @@ table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 --   their Chaos waves hidden spawners of their own.
 --   With each large horde comes an elite squad from one of its spawners: plague monks, shielded stormvermin and Chaos
 --   warriors in turn. The vermin wave that comes with it is a big one, so the well attacks have more clan rats.
---   With the first of every three waves from the vermin spawners come 1 or 2 specials of one kind, as the remakes place
---   them in their events. The game spawns them out of the players' sight.
 --   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
 --   The waves go on meanwhile.
 --   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
+--   The event leaves the conflict director's pacing on, so that the specials director goes on spawning specials during
+--   it: turning the pacing off also stops specials. Well Watch's director has no pacing hordes instead.
 -- These hordes are Vermintide 2's, which have a size for each difficulty.
 local SHORTER_WAITS = {
 	[40] = 20,
@@ -961,13 +961,6 @@ local BOSSES = {
 	"skaven_stormfiend",
 	"chaos_troll",
 	"chaos_spawn",
-}
-local SPECIALS = {
-	"skaven_storm_vermin_commander",
-	"skaven_poison_wind_globadier",
-	"skaven_ratling_gunner",
-	"skaven_pack_master",
-	"skaven_gutter_runner",
 }
 
 local function add(list, element)
@@ -1013,7 +1006,9 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 		element.duration = SHORTER_WAITS[element.duration]
 	end
 
-	add(mixed, element)
+	if kind ~= "control_pacing" then
+		add(mixed, element)
+	end
 
 	if kind == "flow_event" and element.flow_event_name == "courtyard_objective_b_end" and not boss_added then
 		add(mixed, {
@@ -1028,17 +1023,6 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 		if well_attack then
 			element.composition_type = "event_courtyard_extra_big_spice"
 			well_attack = false
-		end
-
-		if vermin_waves % CHAOS_WAVE_EVERY == 1 then
-			add(mixed, {
-				"spawn_special",
-				breed_name = SPECIALS,
-				amount = {
-					1,
-					2,
-				},
-			})
 		end
 
 		if vermin_waves % CHAOS_WAVE_EVERY == 0 then

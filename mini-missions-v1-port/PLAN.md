@@ -202,10 +202,14 @@ Rules for every step:
       `event_large` (mostly slaves) is a big spice wave instead of a spice one, which on Legend is 22-24 clan rats and 3
       stormvermin patrol leaders instead of 9-11 clan rats. Only Well Watch's event changes, not the horde. A Chaos wave
       that follows one of these is a medium one, so there are 6 medium and 4 small.
-    - Specials (the user asked, 2026-12-02): with the first of every three waves from `courtyard_vermin` (11 in all), a
-      `spawn_special` of 1 or 2 of one kind, picked from stormvermin patrol leaders, globadiers, ratling gunners,
-      packmasters and gutter runners, as Magnus places them. `spawn_special` ignores spawner ids: the specials director
-      puts each out of the players' sight.
+    - Specials from the specials director, on its own timing (the user asked, 2026-12-02, instead of scripted ones,
+      which were tried first). The director only spawns specials while the pacing's specials population is 1, and
+      Vermintide 1's event turned the pacing off (`control_pacing`, which sets it to 0). The event leaves that step out.
+      Turning the pacing on would also start the pacing's hordes, which come every 0 seconds with
+      `PacingSettings.disabled`, so Well Watch has its own director, `vt1_well_watch`: Vermintide 1's
+      `event_level_with_roaming` with Vermintide 2's `HordeSettings.disabled`, which stops pacing hordes but not event
+      hordes (they only take its compositions). Vermintide 1's `courtyard_specials_off` still pauses specials for the
+      event's first 40 seconds.
     - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
       is kept. More rats may be alive when the next wave comes (the user asked, 2026-12-02): 14 clan rats instead of 8,
       10 slaves instead of 4, and 2 more stormvermin patrol leaders (3, 4 and 5 instead of 1, 2 and 3), changed in the
