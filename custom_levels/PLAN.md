@@ -168,11 +168,13 @@ beaten on, like the other areas' frames.
 The area's mission screen is the game's mission window with a different way of filling it:
 
 - Missions are grouped by their `group` field. Each group starts a new row with the group's name as the row label,
-  where the game shows the act. Rows hold up to four missions.
+  where the game shows the act. Rows hold up to five missions (four until 2026-12-02, when the user asked for five):
+  the window has 20 level widgets, four rows of five. A row's missions are 185 pixels apart instead of the game's 190,
+  so that five fit; rows stay 190 apart.
 - The game starts each act's levels right after the act's label. This mod starts every row's missions right after
-  the label that ends furthest right, so the columns line up on every page. A label can end at most where four
-  missions still fit before the mission panel, about 200 pixels from where the game starts a label. The pager is
-  centered under the columns.
+  the label that ends furthest right, so the columns line up on every page. A label can end at most where five
+  missions still fit before the mission panel, about 30 pixels from where the game starts a label, so a label has at
+  most about 156 pixels from the left edge of the menu area. The pager is centered under the columns.
 - A label that doesn't fit there on one line:
   1. starts further left, as far as the left edge of the menu area, 126 pixels further left than the game's labels;
   2. if it still doesn't fit, is split into lines where the game starts a label;

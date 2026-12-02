@@ -13,12 +13,14 @@ local MISSION_DEFINITIONS = "scripts/ui/views/start_game_view/windows/definition
 local AREA_GRID_GAP = 280
 local AREA_STEP = 180
 
-local LEVELS_PER_ROW = 4
+-- A page has four rows of five levels: the mission window has 20 level widgets.
+local LEVELS_PER_ROW = 5
 local ROWS_PER_PAGE = 4
 
--- The mission window places levels this far apart, in both directions. A level picture is 180 wide, and a row's first
--- level is placed 50 left of where its label ends.
-local LEVEL_SPACING = 190
+-- The mission window places levels 190 apart in both directions. A level picture is 180 wide, and a row's first level is
+-- placed 50 left of where its label ends. Levels in a row are placed closer, so that five fit next to the labels.
+local LEVEL_SPACING_X = 185
+local LEVEL_SPACING_Y = 190
 local LEVEL_SIZE = 180
 local LABEL_OVERLAP = 50
 
@@ -145,7 +147,8 @@ local function group_name(entry)
 	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
 end
 
--- Returns the pages of the mission screen. A page is a list of rows, and a row has a label and up to four level keys.
+-- Returns the pages of the mission screen. A page is a list of rows, and a row has a label and up to LEVELS_PER_ROW
+-- level keys.
 -- Each group starts a new row. A group's label is shown on its first row and again where it continues on a new page.
 local function build_pages()
 	local groups = {}
@@ -221,7 +224,7 @@ end
 
 -- Returns where row labels can go, as x positions from where the rows start:
 -- where the game starts a label, the furthest left a label may start (the left edge of the menu area), the furthest
--- right a label may end with four levels still fitting before the mission panel, and how far right of a label's end
+-- right a label may end with a full row of levels still fitting before the mission panel, and how far right of a label's end
 -- its first level is placed.
 local function label_limits(window)
 	local definitions = local_require(MISSION_DEFINITIONS)
@@ -235,7 +238,7 @@ local function label_limits(window)
 	local leftmost_start = -(scenegraph.window.position[1] + rows_left)
 	-- The game places an act's first level at the width of the act's label minus 50.
 	local end_to_level = -label_start - LABEL_OVERLAP
-	local last_first_level_x = panel_left - PANEL_GAP - rows_left - (LEVELS_PER_ROW - 1) * LEVEL_SPACING - LEVEL_SIZE / 2
+	local last_first_level_x = panel_left - PANEL_GAP - rows_left - (LEVELS_PER_ROW - 1) * LEVEL_SPACING_X - LEVEL_SIZE / 2
 
 	return label_start, leftmost_start, last_first_level_x - end_to_level, end_to_level
 end
@@ -316,7 +319,7 @@ local function update_pager(window)
 	widgets.page_button_next.content.hotspot.disable_button = page_index == num_pages
 
 	-- The pager is centered under the columns.
-	local pager_x = window._custom_first_level_x + LEVEL_SPACING * (LEVELS_PER_ROW - 1) / 2
+	local pager_x = window._custom_first_level_x + LEVEL_SPACING_X * (LEVELS_PER_ROW - 1) / 2
 
 	for _, widget in pairs(widgets) do
 		widget.offset[1] = pager_x
@@ -335,7 +338,7 @@ local function present_page(window)
 	local first_level_x = window._custom_first_level_x
 
 	for row_index, row in ipairs(page) do
-		local row_y = (ROWS_PER_PAGE - 1 - row_index) * LEVEL_SPACING
+		local row_y = (ROWS_PER_PAGE - 1 - row_index) * LEVEL_SPACING_Y
 		local act_widget = window._act_widgets[row_index]
 
 		act_widget.offset[1] = row.label_offset
@@ -368,7 +371,7 @@ local function present_page(window)
 			content.level_data = level_settings
 			content.boss_level = level_settings.boss_level
 
-			widget.offset[1] = first_level_x + (column - 1) * LEVEL_SPACING
+			widget.offset[1] = first_level_x + (column - 1) * LEVEL_SPACING_X
 			widget.offset[2] = row_y
 			assigned_widgets[#assigned_widgets + 1] = widget
 			navigation_grid[row_index][column] = level_key
