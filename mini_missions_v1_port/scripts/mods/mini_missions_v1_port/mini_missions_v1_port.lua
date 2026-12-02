@@ -320,6 +320,62 @@ for _, settings in pairs(mod.custom_levels) do
 	end
 end
 
+-- With the Developer Tools mod loaded, the log shows what each wait in Well Watch's event was waiting for when it runs
+-- its full length. A wait counts every living enemy of a breed, not only the event's, so the log lists each one: where
+-- it is, how far it is from the nearest player, how it was spawned and what it is doing.
+local WAITED_BREEDS = {
+	"skaven_clan_rat",
+	"skaven_storm_vermin_commander",
+	"skaven_slave",
+	"chaos_marauder",
+	"chaos_fanatic",
+}
+local log_waits = false
+
+local function log_wait(event, element)
+	local conflict = Managers.state.conflict
+	local players = Managers.state.side:get_side(conflict.default_enemy_side_id).ENEMY_PLAYER_AND_BOT_POSITIONS
+	local counts = {}
+
+	for _, breed_name in ipairs(WAITED_BREEDS) do
+		counts[#counts + 1] = string.format("%d %s", conflict:count_units_by_breed(breed_name), breed_name)
+	end
+
+	print(string.format("[mini_missions_v1_port] Well Watch: step %d, a %d s wait, ran its full length with %s alive",
+		event.index, element.duration, table.concat(counts, ", ")))
+
+	for _, breed_name in ipairs(WAITED_BREEDS) do
+		for unit in pairs(conflict:spawned_units_by_breed(breed_name)) do
+			local position = POSITION_LOOKUP[unit]
+			local blackboard = BLACKBOARDS[unit]
+			local nearest = math.huge
+
+			for _, player_position in ipairs(players) do
+				nearest = math.min(nearest, Vector3.distance(position, player_position))
+			end
+
+			local target = blackboard.target_unit
+
+			print(string.format("[mini_missions_v1_port]   %s at (%.1f, %.1f, %.1f), %.0f m from the nearest player, spawned by %s%s, %s, target %s, %s",
+				breed_name, position.x, position.y, position.z, nearest, blackboard.spawn_category or "-",
+				blackboard.master_event_id and " in the event" or "", blackboard.active_node and blackboard.active_node.name or "-",
+				target and (Managers.player:owner(target) and "a player" or "other") or "none",
+				blackboard.no_path_found and "no path" or "has a path"))
+		end
+	end
+end
+
+mod:hook(TerrorEventMixer.run_functions, "continue_when", function (func, event, element, t, dt)
+	local done = func(event, element, t, dt)
+
+	if done and log_waits and event.name == "courtyard_rolling_event" and element.duration and t > event.ends_at
+			and not element.condition(t) then
+		log_wait(event, element)
+	end
+
+	return done
+end)
+
 -- The loading screens' materials (materials/ui/loading_screens), by level key. The mod's package has them.
 local loading_screens = {}
 
@@ -347,10 +403,11 @@ mod.on_all_mods_loaded = function ()
 		loading_screens[level_key] = "loading_screen_" .. key
 	end
 
-	-- Well Watch's in-game test, for the Developer Tools mod's test runner when that mod is loaded
+	-- Well Watch's wait log, and its in-game test for the Developer Tools mod's test runner, when that mod is loaded
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
+		log_waits = true
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, custom_levels.level_key(mod, "well_watch"))
 	end
 end
