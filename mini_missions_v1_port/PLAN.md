@@ -614,6 +614,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   screen package by name (`resource_packages/loading_screens/<loading_ui_package_name>`). Whether it finds one in a
   mod's bundle is unknown, so, as the Red Moon Inn does, the levels keep the default package and the mod hooks
   `LoadingView.texture_resource_loaded` to draw its own material, which the mod's package has.
+  - Well Watch's is the user's screenshot of the courtyard (2026-12-02), `tools/loading_screen_well_watch_source.webp`,
+    with the game's dark bands at the top and the bottom: `tools/make_loading_screen.py <Content folder> well_watch`
+    writes the PNG, as the Red Moon Inn's tool does for the inn.
 - [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
   such state.
 - [x] The texts over the levels' objectives (`tutorial_text_id` on their units): the wells showed no text (2026-12-01).
