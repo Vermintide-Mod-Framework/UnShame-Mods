@@ -1,10 +1,10 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("dev_tools")
 
--- In-game tests. A suite is a weapon's tests: it sets up the character, career and weapon, runs its scenarios in a level that is loaded,
--- and puts everything back. It is run with the chat command /ut_test <suite>, several with /ut_test <suite> <suite> ..., or all of them
--- with /ut_test all. /ut_test <suite>:<words> runs only the scenarios whose names have the words (with _ for a space). It prints what
--- passed and failed to the chat and to the game's console log.
+-- In-game tests. Other mods add their suites with runner.add_suite (get_mod("dev_tools").test_runner). A suite sets up the character,
+-- and the career and weapon if it names them, runs its scenarios in a level that is loaded, and puts everything back. It is run with
+-- the chat command /test <suite>, several with /test <suite> <suite> ..., or all of them with /test all. /test <suite>:<words> runs
+-- only the scenarios whose names have the words (with _ for a space). It prints what passed and failed to the chat and to the game's
+-- console log, in lines that start with [test].
 --
 -- The suites run in a mission, Righteous Stand (CONFIG.default_level), on Legend (CONFIG.difficulty), with the level kept empty and the
 -- player unhurt (the quiet flags).
@@ -59,18 +59,18 @@ local ut = get_mod("unreal_tournament")
 --   t.after(fn)                          calls fn after the scenario, whether it passed or not
 --   t.aim_at(unit)                       turns the player to face the middle of a unit
 --   t.aim_at_point(x, y, z)              turns the player to face a point
---   t.projectiles(filter)                the units of the player's projectiles whose action the filter accepts
---   t.explosions()                       a list that is filled with the names of the explosions that happen from now on
 --   t.sounds(prefix)                     a list that is filled with the names of the sound events that start with the prefix
 --   t.critical_hits(on)                  makes every attack of the player a critical hit (true) or none (false) until the scenario ends
 --   t.procs(item_key)                    a list that is filled with the buffs on attack that run for the player's hits with the item
 --   t.raise_shield(unit), t.shield_broken(unit)   puts an enemy's shield up, and whether it is broken
+-- A mod adds its own to t with runner.context_extensions, and clears what they watch with runner.scenario_resets.
 --
 -- A suite is { name, item (the key of the weapon item), template, slot, careers (the careers it is run for), level (the level it is
 -- run in, if not the default one), fresh_level (the level is loaded again for it), loadout (optional: { [slot] = { [career] = item
 -- key } }, items of other slots put in for the suite and put back after it), place (optional: { level, position, yaw }, where the
--- player is put instead of the level's place in CONFIG.places), not_in_all (optional: /ut_test all leaves the suite out), scenarios =
+-- player is put instead of the level's place in CONFIG.places), not_in_all (optional: /test all leaves the suite out), scenarios =
 -- { { name, run, place (a named place it starts in), basic, every_hero } } }.
+-- A suite with no item and no heroes is run with the player's own career and loadout.
 --
 -- A weapon that each hero has a copy of gives heroes = { { item, template, careers } } instead of item, template and careers. The
 -- first career of the first hero runs every scenario. The first career of each other hero runs the scenarios marked every_hero (what
@@ -79,12 +79,16 @@ local ut = get_mod("unreal_tournament")
 -- The tests change the player's loadout and career, and put them back at the end. The loadout is kept in the backend, so what has to be
 -- put back is saved in the settings while a suite runs, and put back the next time the mod loads if a suite was cut short.
 
-local utils = ut.utils
+local utils = mod.utils
 
 local runner = {
 	suites = {},
 	-- Functions that are called every frame while a scenario runs (see t.track_damage)
 	frame_watchers = {},
+	-- Functions called with a new test context t, which add a mod's own functions to it
+	context_extensions = {},
+	-- Functions called before each scenario, which clear what a mod's functions watch
+	scenario_resets = {},
 }
 
 local CONFIG = {
@@ -124,7 +128,7 @@ local CONFIG = {
 			yaw = 135,
 		},
 	},
-	-- (found with /ut_tp, /ut_where and /ut_probe)
+	-- (found with /tp, /where and /probe)
 	named_places = {
 		military = {
 			-- At the foot of the stairs 11 m ahead of the start, facing the same way: flat for 12 m, with nothing above. A gutter runner
@@ -188,11 +192,11 @@ local CONFIG = {
 runner.target_breed = CONFIG.target_breed
 
 local RESTORE_SETTING = "test_restore"
--- What /ut_equip replaced. It is put back the next time the mod loads, or with /ut_equip back.
+-- What /equip replaced. It is put back the next time the mod loads, or with /equip back.
 local EQUIP_SETTING = "equip_restore"
 
 local function log(text, ...)
-	mod:echo("[ut_test] " .. text, ...)
+	mod:echo("[test] " .. text, ...)
 end
 
 -- The game writes its console log to the file in blocks of 32 KB, so the last lines of a suite can wait there for minutes.
@@ -482,7 +486,7 @@ local function make_context(suite)
 	local function ammo_extension()
 		local unit = player_unit()
 		local extension = inventory_extension_of(unit)
-		local slot_data = extension and extension:get_slot_data(suite.slot)
+		local slot_data = extension and extension:get_slot_data(suite.slot or "slot_ranged")
 
 		return slot_data and GearUtils.get_ammo_extension(slot_data.right_unit_1p, slot_data.left_unit_1p)
 	end
@@ -574,8 +578,7 @@ local function make_context(suite)
 		end)
 	end
 
-	-- Knocks the player down with a hit of their own, of all their health, from item_key (a weapon's self damage: utils'
-	-- apply_explosion_self_damage). The guards that keep a hurtable player alive are off for the hit. Returns whether they are down.
+	-- Knocks the player down with a hit of their own, of all their health, from item_key (as a weapon's damage to its own user). The guards that keep a hurtable player alive are off for the hit. Returns whether they are down.
 	function t.knock_down(item_key)
 		local was_invincible, was_unkillable = script_data.player_invincible, script_data.player_unkillable
 
@@ -992,7 +995,7 @@ local function make_context(suite)
 	function t.remove(unit)
 		on_main_thread(function ()
 			if Unit.alive(unit) then
-				Managers.state.conflict:destroy_unit(unit, BLACKBOARDS[unit], "ut_test")
+				Managers.state.conflict:destroy_unit(unit, BLACKBOARDS[unit], "test")
 			end
 		end)
 
@@ -1231,8 +1234,8 @@ local function make_context(suite)
 
 			for _, first_person in ipairs({ true, false }) do
 				for _, package_name in ipairs(WeaponUtils.get_weapon_packages(item_template, item_units, first_person, career_name)) do
-					if not Managers.package:has_loaded(package_name, "ut_test") then
-						Managers.package:load(package_name, "ut_test", nil, false)
+					if not Managers.package:has_loaded(package_name, "dev_tools_test") then
+						Managers.package:load(package_name, "dev_tools_test", nil, false)
 					end
 				end
 			end
@@ -1367,31 +1370,6 @@ local function make_context(suite)
 		return damage.total
 	end
 
-	function t.projectiles(filter)
-		local found = {}
-
-		for _, projectile in ipairs(utils.flying_projectiles() or {}) do
-			local action = projectile.extension._current_action
-
-			if projectile.own and action and filter(action) then
-				found[#found + 1] = projectile.unit
-			end
-		end
-
-		return found
-	end
-
-	-- (and names.positions[i] is where explosion i was, as { x, y, z })
-	function t.explosions()
-		local names = {
-			positions = {},
-		}
-
-		runner.explosion_watch = names
-
-		return names
-	end
-
 	-- Makes every attack of the player a critical hit (true) or none (false) from now on, until the scenario ends. The game rolls it as
 	-- an action starts (ActionUtils.is_critical_strike).
 	function t.critical_hits(on)
@@ -1436,6 +1414,11 @@ local function make_context(suite)
 		return scenario
 	end
 
+	-- (the functions of other mods)
+	for _, extend in ipairs(runner.context_extensions) do
+		extend(t)
+	end
+
 	return t
 end
 
@@ -1459,15 +1442,6 @@ mod:hook(DamageUtils, "buff_on_attack", function (func, unit, hit_unit, attack_t
 
 	return ran
 end)
-
-ut.any_explosion_callbacks.ut_test = function (explosion_template, position)
-	local watch = runner.explosion_watch
-
-	if watch then
-		watch[#watch + 1] = explosion_template.name
-		watch.positions[#watch] = { Vector3.x(position), Vector3.y(position), Vector3.z(position) }
-	end
-end
 
 -- The sound events a scenario watches for (t.sounds)
 mod:hook_safe(WwiseWorld, "trigger_event", function (wwise_world, event_name)
@@ -1542,13 +1516,27 @@ end
 local function setup_character(t, suite, career)
 	local player = local_player()
 	local unit = player_unit()
-	local hero = hero_of(suite, career)
 
 	if not player or not unit then
 		log("there is no player unit: start a mission first")
 
 		return false
 	end
+
+	-- (a suite of no weapon only needs the player in its place)
+	if suite.weaponless then
+		t.spawn_place = nil
+
+		if not go_to_place(t, suite) then
+			return false
+		end
+
+		install_input(player_unit())
+
+		return true
+	end
+
+	local hero = hero_of(suite, career)
 
 	if not hero then
 		log("%s is not a career of %s", career, suite.name)
@@ -1720,7 +1708,7 @@ local function clean_up_scenario(scenario)
 	if conflict then
 		for _, spawned in ipairs(scenario.spawned) do
 			if Unit.alive(spawned) then
-				conflict:destroy_unit(spawned, BLACKBOARDS[spawned], "ut_test")
+				conflict:destroy_unit(spawned, BLACKBOARDS[spawned], "test")
 			end
 		end
 
@@ -1751,9 +1739,17 @@ local function run_suite(suite, only_career)
 		passed = 0,
 		skipped = 0,
 	}
+	if not player_career_name() then
+		log("there is no player: start a mission first")
+
+		return
+	end
+
+	-- (a suite of no weapon runs with the player's career)
+	local suite_careers = suite.careers or { player_career_name() }
 	local careers = {}
 
-	for _, career in ipairs(suite.careers) do
+	for _, career in ipairs(suite_careers) do
 		if not only_career or only_career == career then
 			careers[#careers + 1] = career
 		end
@@ -1762,18 +1758,14 @@ local function run_suite(suite, only_career)
 	-- What has to be put back, saved first
 	local restore = {}
 
-	if not player_career_name() then
-		log("there is no player: start a mission first")
-
-		return
-	end
-
 	for _, career in ipairs(careers) do
-		restore[#restore + 1] = {
-			backend_id = BackendUtils.get_loadout_item_id(career, suite.slot),
-			career = career,
-			slot = suite.slot,
-		}
+		if suite.slot then
+			restore[#restore + 1] = {
+				backend_id = BackendUtils.get_loadout_item_id(career, suite.slot),
+				career = career,
+				slot = suite.slot,
+			}
+		end
 
 		for slot in pairs(suite.loadout or {}) do
 			restore[#restore + 1] = {
@@ -1814,7 +1806,7 @@ local function run_suite(suite, only_career)
 		-- only the basic ones
 		local scenarios = suite.scenarios
 
-		if career ~= suite.careers[1] then
+		if career ~= suite_careers[1] then
 			local first_of_hero = hero_of(suite, career).careers[1] == career
 
 			scenarios = {}
@@ -1852,7 +1844,11 @@ local function run_suite(suite, only_career)
 				t.scenario(scenario)
 				run.scenario = scenario
 				log("RUNNING %s", scenario.name)
-				runner.explosion_watch = nil
+
+				for _, reset in ipairs(runner.scenario_resets) do
+					reset()
+				end
+
 				runner.sound_watch = nil
 				runner.critical_hits = nil
 				runner.proc_watch = nil
@@ -1979,7 +1975,7 @@ end
 -- Starting and stopping. The names are a list of suites, or "all".
 function runner.start(names, career)
 	if run and not run.finished and not run.error then
-		log("a suite is running. /ut_test stop ends it")
+		log("a suite is running. /test stop ends it")
 		push_log_out()
 
 		return
@@ -2067,8 +2063,11 @@ function runner.stop()
 end
 
 function runner.add_suite(suite)
-	-- A suite of one weapon is a suite of one hero. The careers of all the heroes are the suite's careers.
-	if suite.heroes then
+	-- A suite of one weapon is a suite of one hero. The careers of all the heroes are the suite's careers. A suite of no weapon has no
+	-- heroes, and runs with the player's career.
+	if not suite.heroes and not suite.item then
+		suite.weaponless = true
+	elseif suite.heroes then
 		suite.item = suite.heroes[1].item
 		suite.template = suite.heroes[1].template
 		suite.careers = {}
@@ -2209,10 +2208,10 @@ function runner.watch_motion_calls()
 end
 
 -- Puts a suite's weapon in the player's hands, and leaves it there, for looking at it and playing with it. The loadout that is replaced
--- is saved, as it is for a suite, and put back with /ut_equip back.
+-- is saved, as it is for a suite, and put back with /equip back.
 function runner.equip(suite_name, career)
 	if run and not run.finished and not run.error then
-		log("a suite is running. /ut_test stop ends it")
+		log("a suite is running. /test stop ends it")
 
 		return
 	end
@@ -2221,6 +2220,12 @@ function runner.equip(suite_name, career)
 
 	if not suite then
 		log("there is no suite %s. The suites: %s", tostring(suite_name), table.concat(table.keys(runner.suites), ", "))
+
+		return
+	end
+
+	if suite.weaponless then
+		log("%s has no weapon", suite_name)
 
 		return
 	end
@@ -2253,7 +2258,7 @@ function runner.equip(suite_name, career)
 	resume()
 end
 
--- Puts back what /ut_equip replaced
+-- Puts back what /equip replaced
 function runner.unequip()
 	local entries = mod:get(EQUIP_SETTING)
 
@@ -2364,7 +2369,7 @@ local function check_pending_restore(dt)
 
 	local entries = mod:get(RESTORE_SETTING)
 
-	-- A weapon put in the player's hands with /ut_equip is taken out again when the mod loads
+	-- A weapon put in the player's hands with /equip is taken out again when the mod loads
 	if not equip_checked then
 		equip_checked = true
 
@@ -2404,7 +2409,6 @@ mod.unload_callbacks[#mod.unload_callbacks + 1] = function ()
 	end
 
 	runner.restore_input()
-	ut.any_explosion_callbacks.ut_test = nil
 end
 
 mod.level_exit_callbacks[#mod.level_exit_callbacks + 1] = function ()
@@ -2422,13 +2426,13 @@ end
 
 -- For looking at a weapon: an enemy that stands still in front of the player, and the flags that keep the level empty and the
 -- player unhurt (the ones a suite sets).
-mod:command("ut_spawn", "<breed> [distance] - spawns an enemy ahead of you, 5 m away by default", function (breed_name, distance)
+mod:command("spawn", "<breed> [distance] - spawns an enemy ahead of you, 5 m away by default", function (breed_name, distance)
 	local unit = player_unit()
 	local breed = Breeds[breed_name or "chaos_marauder"]
 	local first_person_extension = unit and ScriptUnit.has_extension(unit, "first_person_system")
 
 	if not breed or not first_person_extension then
-		log("ut_spawn: there is no such enemy or no player")
+		log("spawn: there is no such enemy or no player")
 
 		return
 	end
@@ -2440,7 +2444,7 @@ mod:command("ut_spawn", "<breed> [distance] - spawns an enemy ahead of you, 5 m 
 	local hit, _, hit_distance = PhysicsWorld.immediate_raycast(physics_world, above, Vector3.down(), 8, "closest", "collision_filter", "filter_ai_line_of_sight_check")
 
 	if not hit then
-		log("ut_spawn: there is no ground there")
+		log("spawn: there is no ground there")
 
 		return
 	end
@@ -2450,7 +2454,7 @@ mod:command("ut_spawn", "<breed> [distance] - spawns an enemy ahead of you, 5 m 
 	}, Quaternion.look(-flat, Vector3.up()))
 end)
 
-mod:command("ut_quiet", "on | off - no enemies, and nothing hurts you", function (argument)
+mod:command("quiet", "on | off - no enemies, and nothing hurts you", function (argument)
 	if argument == "off" then
 		if runner.quiet_restore then
 			runner.quiet_restore()
@@ -2467,9 +2471,9 @@ end)
 -- when nothing sets it.
 local LEVEL_DIFFICULTIES = { "normal", "hard", "harder", "hardest", "cataclysm", "cataclysm_2", "cataclysm_3" }
 
-mod:command("ut_level", "<level> [weather] [difficulty] - loads a level, such as military for Righteous Stand. Weather: random, or the level's weather by name or number, 0 by default. Difficulty: normal (default), hard, harder, hardest, cataclysm, cataclysm_2 or cataclysm_3", function (level_key, ...)
+mod:command("level", "<level> [weather] [difficulty] - loads a level, such as military for Righteous Stand. Weather: random, or the level's weather by name or number, 0 by default. Difficulty: normal (default), hard, harder, hardest, cataclysm, cataclysm_2 or cataclysm_3", function (level_key, ...)
 	if not level_key or not LevelSettings[level_key] then
-		log("ut_level: there is no level %s", tostring(level_key))
+		log("level: there is no level %s", tostring(level_key))
 
 		return
 	end
@@ -2499,7 +2503,7 @@ mod:command("ut_level", "<level> [weather] [difficulty] - loads a level, such as
 				names[#names + 1] = i .. " " .. name
 			end
 
-			log("ut_level: %s has no weather %s; its weathers are %s", level_key, weather, table.concat(names, ", "))
+			log("level: %s has no weather %s; its weathers are %s", level_key, weather, table.concat(names, ", "))
 
 			return
 		end
@@ -2516,11 +2520,11 @@ mod:command("ut_level", "<level> [weather] [difficulty] - loads a level, such as
 	script_data.current_difficulty_setting = difficulty_setting
 end)
 
-mod:command("ut_tp", "<x> <y> <z> [yaw] - moves you to that point, facing the yaw in degrees", function (x, y, z, yaw)
+mod:command("tp", "<x> <y> <z> [yaw] - moves you to that point, facing the yaw in degrees", function (x, y, z, yaw)
 	local unit = player_unit()
 
 	if not unit or not tonumber(z) then
-		log("ut_tp: there is no player, or no place")
+		log("tp: there is no player, or no place")
 
 		return
 	end
@@ -2529,7 +2533,7 @@ mod:command("ut_tp", "<x> <y> <z> [yaw] - moves you to that point, facing the ya
 end)
 
 -- How far the level is from the player: up, and level in eight ways around them, for finding a place under a ceiling or by a wall
-mod:command("ut_probe", "- shows how far the level is above and around you", function ()
+mod:command("probe", "- shows how far the level is above and around you", function ()
 	local unit = player_unit()
 
 	if not unit then
@@ -2560,16 +2564,16 @@ mod:command("ut_probe", "- shows how far the level is above and around you", fun
 		heights[#heights + 1] = hit and string.format("%.1f", Vector3.z(ground) - Vector3.z(origin) + 0.9) or "-"
 	end
 
-	log("ut_probe: up %s, around from ahead to the left: %s; ground ahead: %s", distance(Vector3.up()), table.concat(around, " "), table.concat(heights, " "))
+	log("probe: up %s, around from ahead to the left: %s; ground ahead: %s", distance(Vector3.up()), table.concat(around, " "), table.concat(heights, " "))
 	push_log_out()
 end)
 
 -- Where the player stands, for a test that has to run at a certain place
-mod:command("ut_where", "- shows where you stand", function ()
+mod:command("where", "- shows where you stand", function ()
 	local unit = player_unit()
 
 	if not unit then
-		log("ut_where: there is no player")
+		log("where: there is no player")
 
 		return
 	end
@@ -2578,19 +2582,19 @@ mod:command("ut_where", "- shows where you stand", function ()
 	local forward = Quaternion.forward(ScriptUnit.extension(unit, "first_person_system"):current_rotation())
 	local yaw = math.deg(math.atan2(-Vector3.x(forward), Vector3.y(forward)))
 
-	log("ut_where: %s Vector3(%.3f, %.3f, %.3f) yaw %.0f", current_level_key(), Vector3.x(position), Vector3.y(position), Vector3.z(position), yaw)
+	log("where: %s Vector3(%.3f, %.3f, %.3f) yaw %.0f", current_level_key(), Vector3.x(position), Vector3.y(position), Vector3.z(position), yaw)
 	push_log_out()
 end)
 
 -- For looking at the weapon in the character's hand: the camera goes behind the shoulder, and the character is shown. The game does this
 -- for its own third person debug mode.
-mod:command("ut_3p", "on | off - switches the third person view on or off", function (argument)
+mod:command("3p", "on | off - switches the third person view on or off", function (argument)
 	local player = local_player()
 	local unit = player_unit()
 	local first_person_extension = unit and ScriptUnit.has_extension(unit, "first_person_system")
 
 	if not player or not first_person_extension or not Unit.alive(player.camera_follow_unit) then
-		log("ut_3p: there is no player")
+		log("3p: there is no player")
 
 		return
 	end
@@ -2611,7 +2615,7 @@ mod:command("ut_3p", "on | off - switches the third person view on or off", func
 	first_person_extension:set_first_person_mode(not on)
 end)
 
-mod:command("ut_equip","<weapon> [career] | back - equips one of the mod's weapons, such as flak, or puts your loadout back", function (argument, career)
+mod:command("equip", "<suite> [career] | back - equips the weapon of a test suite, such as flak, or puts your loadout back", function (argument, career)
 	if argument == "back" or not argument then
 		runner.unequip()
 	else
@@ -2619,7 +2623,7 @@ mod:command("ut_equip","<weapon> [career] | back - equips one of the mod's weapo
 	end
 end)
 
-mod:command("ut_test", "list | stop | all | <suite> [<suite> ...] [career] - runs the weapons' tests", function (...)
+mod:command("test", "list | stop | all | <suite> [<suite> ...] [career] - runs the in-game tests", function (...)
 	local arguments = { ... }
 	local argument = arguments[1]
 

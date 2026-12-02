@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The Bio Rifle's in-game tests (see runner.lua). Run them with /ut_test bio. They run in the runner's level, Righteous Stand. The
+-- The Bio Rifle's in-game tests (see runner.lua). Run them with /test bio. They run in the runner's level, Righteous Stand. The
 -- numbers expected are UT's (XWeapons/BioFire, BioChargedFire and BioGlob) as the mod turns them into this game's.
 
 local runner = mod.test_runner

@@ -2,7 +2,7 @@ local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
 -- The Redeemer's in-game tests (see runner.lua). The Redeemer is the Bounty Hunter's career ability while he holds the Rocket Launcher.
--- Run them with /ut_test redeemer (with the Rocket Launcher) and /ut_test redeemer_vanilla (with the game's pistols, where the ability is
+-- Run them with /test redeemer (with the Rocket Launcher) and /test redeemer_vanilla (with the game's pistols, where the ability is
 -- the game's). They run in the runner's level, Righteous Stand.
 
 local runner = mod.test_runner

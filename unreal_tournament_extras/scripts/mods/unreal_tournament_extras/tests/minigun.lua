@@ -1,8 +1,8 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The Minigun's in-game tests (see runner.lua), for Kruber's and Saltzpyre's. Run them with /ut_test minigun, and the bots' with
--- /ut_test minigun_bots. They run in the runner's level, Righteous Stand. The numbers expected are UT's (XWeapons/Minigun, MinigunFire
+-- The Minigun's in-game tests (see runner.lua), for Kruber's and Saltzpyre's. Run them with /test minigun, and the bots' with
+-- /test minigun_bots. They run in the runner's level, Righteous Stand. The numbers expected are UT's (XWeapons/Minigun, MinigunFire
 -- and MinigunAltFire) as the mod turns them into this game's (minigun/minigun.lua).
 
 local runner = mod.test_runner
@@ -223,7 +223,7 @@ local function scenarios()
 				t.expect(before - (t.ammo() or 0) == #shots, "the rounds used %s ammo, not %d", tostring(before - (t.ammo() or 0)), #shots)
 
 				if shots[1] then
-					mod:echo("[ut_test] first round at the first frame +%.2f s, the last at +%.2f s", 0, shots[#shots].time - shots[1].time)
+					mod:echo("[test] first round at the first frame +%.2f s, the last at +%.2f s", 0, shots[#shots].time - shots[1].time)
 				end
 			end,
 		},

@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The Sniper Rifle's in-game tests (see runner.lua), for Kruber's and Bardin's. Run them with /ut_test sniper. They run in the runner's
+-- The Sniper Rifle's in-game tests (see runner.lua), for Kruber's and Bardin's. Run them with /test sniper. They run in the runner's
 -- level, Righteous Stand.
 
 local runner = mod.test_runner

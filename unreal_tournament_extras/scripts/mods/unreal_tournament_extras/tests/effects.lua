@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- Checks that the game's effects the mod plays are loaded (see runner.lua). Run it with /ut_test effects. The mod plays them without
+-- Checks that the game's effects the mod plays are loaded (see runner.lua). Run it with /test effects. The mod plays them without
 -- checking, and playing an effect that isn't loaded crashes the game, so each must be in a package the game always loads. The career is
 -- one that none of the effects belongs to, so an effect that only comes with a career or a weapon fails here.
 

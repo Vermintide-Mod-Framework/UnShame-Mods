@@ -1,18 +1,14 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
-
--- Checks that rats keep attacking a well in Well Watch, a level of the Vermintide 1 Mini-Missions mod
--- (mini-missions-v1-port), which has to be enabled. Run it with /ut_test well_watch.
+-- Checks that rats keep attacking a well in Well Watch. It is a suite of the Developer Tools mod's test runner (dev_tools), which
+-- the mod adds it to when that mod is loaded. Run it with /test well_watch.
 --
 -- Slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
 -- rats that attack wells: clan rats leave wells alone (their breed's perception_exceptions), in Vermintide 1 too. The test counts
 -- each rat's hits on the well. Every few seconds it logs, for each rat, what its next attack needs: its target, whether
 -- it sees the target, whether it has a slot at it, its attack cooldown and how far away the target is.
 
-local runner = mod.test_runner
+-- The Developer Tools' runner, which the suite is added to
+local runner
 
--- The level's key: the mod's Workshop id and the level's name, as the Custom Missions mod makes it
-local LEVEL = "3848609062_well_watch"
 -- How long the rats are watched
 local WATCH_TIME = 30 -- seconds
 -- How often each rat's state is logged
@@ -182,26 +178,24 @@ local function keeps_attacking(breed_name, count)
 	end
 end
 
--- (the suite needs a weapon: Bardin's flak cannon, as in the effects suite)
-local definition = ut.items.weapons.flak_cannon_dr
+-- Adds the suite to the Developer Tools' runner. The level is Well Watch by the key the game knows it by.
+return function (test_runner, level_key)
+	runner = test_runner
 
-runner.add_suite({
-	name = "well_watch",
-	item = definition.key,
-	template = definition.template,
-	slot = "slot_ranged",
-	careers = { "dr_ironbreaker" },
-	level = LEVEL,
-	-- (it needs the other mod, so the weapons' run leaves it out)
-	not_in_all = true,
-	scenarios = {
-		{
-			name = "slave rats keep attacking a well",
-			run = keeps_attacking("skaven_slave", 4),
+	runner.add_suite({
+		name = "well_watch",
+		level = level_key,
+		-- (/test all leaves it out, so a run of the other mods' suites doesn't load this level)
+		not_in_all = true,
+		scenarios = {
+			{
+				name = "slave rats keep attacking a well",
+				run = keeps_attacking("skaven_slave", 4),
+			},
+			{
+				name = "a crowd of slave rats keeps attacking a well",
+				run = keeps_attacking("skaven_slave", 12),
+			},
 		},
-		{
-			name = "a crowd of slave rats keeps attacking a well",
-			run = keeps_attacking("skaven_slave", 12),
-		},
-	},
-})
+	})
+end

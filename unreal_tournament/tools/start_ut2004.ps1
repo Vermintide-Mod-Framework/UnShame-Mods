@@ -1,5 +1,5 @@
 # Starts Unreal Tournament 2004 in a Deathmatch level with a weapon of each kind, so that the weapons can be looked at and played from the
-# command line (screenshot.ps1 and game_input.ps1 take -Target ut2004). It is the reference for how the mod's weapons look and behave.
+# command line (the Developer Tools mod's screenshot.ps1 and game_input.ps1, in dev_tools/tools, take -Target ut2004). It is the reference for how the mod's weapons look and behave.
 #
 #   start_ut2004.ps1 [-Map DM-IronDeity] [-Bots 0] [-Mutator UTClassic.MutUseSniper] [-Restart]
 #
@@ -19,10 +19,12 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-. (Join-Path $PSScriptRoot "game_paths.ps1")
+$DevTools = Join-Path $PSScriptRoot "..\..\dev_tools\tools"
+
+. (Join-Path $DevTools "game_paths.ps1")
 
 $GameFolder = Get-GameFolder "ut2004"
-$InputScript = Join-Path $PSScriptRoot "game_input.ps1"
+$InputScript = Join-Path $DevTools "game_input.ps1"
 
 Add-Type -TypeDefinition @"
 using System;

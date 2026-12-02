@@ -161,12 +161,12 @@ mod:dofile("scripts/mods/unreal_tournament/combos/invisible")
 mod:dofile("scripts/mods/unreal_tournament/movement")
 mod:dofile("scripts/mods/unreal_tournament/gameplay")
 
--- The chat commands (UT's cheats), the development commands and the in-game tests are in the extras mod (unreal_tournament_extras),
--- which uses this mod's tables and functions.
+-- The chat commands (UT's cheats), the development commands and the test runner are in the Developer Tools mod (dev_tools). This mod's
+-- own development commands and in-game tests are in the extras mod (unreal_tournament_extras), which uses this mod's tables and functions.
 
 -- This message appears in the chat each time the mod is loaded or reloaded, so you can tell which build is running. The build
 -- number is the repository's commit count, which goes up by one with every change. It only appears with the mod framework's
 -- developer mode on.
 if get_mod("VMF"):get("developer_mode") then
-	mod:echo("Unreal Tournament loaded (build 2143)")
+	mod:echo("Unreal Tournament loaded (build 2145)")
 end

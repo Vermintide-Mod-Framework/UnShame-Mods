@@ -2,8 +2,8 @@
 **/bundleV[12]
 *.processed
 __pycache__/
-# Where the games are on each machine (see unreal_tournament/tools/game_paths.ps1)
-unreal_tournament/tools/game_paths.json
+# Where the games are on each machine (see dev_tools/tools/game_paths.ps1)
+dev_tools/tools/game_paths.json
 # The level editor's backups of a level it changed on load
 *.level.backup
 # The occlusion culling's scene, which the editor computes the level's .tome from

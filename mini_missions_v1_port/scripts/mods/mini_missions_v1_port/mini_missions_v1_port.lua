@@ -346,6 +346,13 @@ mod.on_all_mods_loaded = function ()
 		TerrorEventBlueprints[level_key], WeightedRandomTerrorEvents[level_key] = unpack(level_terror_events[key])
 		loading_screens[level_key] = "loading_screen_" .. key
 	end
+
+	-- Well Watch's in-game test, for the Developer Tools mod's test runner when that mod is loaded
+	local dev_tools = get_mod("dev_tools")
+
+	if dev_tools then
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, custom_levels.level_key(mod, "well_watch"))
+	end
 end
 
 -- The levels', missions' and locations' texts, from Vermintide 1: every text of the mod's localization file but its

@@ -6,7 +6,8 @@ Read `README.md` here first (what the mod is, the layout, how it fits together),
 ## Workflow
 
 - Build from the `mods` folder (`E:\Git\vmb\mods`): `../vmb.exe build unreal_tournament unreal_tournament_extras -f . --rc ../vmb-rc` (the
-  extras mod, `../unreal_tournament_extras`, has the chat commands and the tests). **Read the output for errors before committing**: a build with a Lua error still produces files, and a broken commit has been pushed that way. Only report a build to the user if
+  extras mod, `../unreal_tournament_extras`, has `/ut_skin` and the weapons' tests; the chat commands and the test runner are the Developer
+  Tools mod's, `../dev_tools`, built the same way when it changes). **Read the output for errors before committing**: a build with a Lua error still produces files, and a broken commit has been pushed that way. Only report a build to the user if
   it fails.
 - Every commit has its build number: in `scripts/mods/unreal_tournament/unreal_tournament.lua`, `(build N)` with N the number of commits
   (`git rev-list --count HEAD`) plus one. Bump it, build, commit, **and push** to `master`, for every change. Do not ask whether to commit.
@@ -15,17 +16,18 @@ Read `README.md` here first (what the mod is, the layout, how it fits together),
   with N the build number in `unreal_tournament.lua`. The change note of every upload is that build number.
 - Edit code with the Edit and Write tools, not with Python or sed scripts through the shell (they have mangled backslashes and line endings). Every
   text file has LF line endings (`.gitattributes` in the `mods` folder).
-- The game can be started and driven from here with the scripts in `tools/` (PowerShell). `run_tests.ps1 -Suite <suite>` does the whole loop: it
+- The game can be started and driven from here with the Developer Tools mod's scripts in `../dev_tools/tools/` (PowerShell).
+  `run_tests.ps1 -Suite <suite>` does the whole loop: it
   starts the game if it is not running (`start_game.ps1`: the game's program directly, without the launcher, and Enter on Start Game and on
   Adventure in the main menu), runs the in-game suite, and prints its results. It notices a crash (the game's process is gone), prints the
-  Lua error and the dump, and exits with 3. `-Reload` reloads the mods first. Where the games are installed is in `tools/game_paths.json`,
-  which git ignores (copy `game_paths.example.json`). `screenshot.ps1` and `game_input.ps1`
+  Lua error and the dump, and exits with 3. `-Reload` reloads the mods first. Where the games are installed is in
+  `../dev_tools/tools/game_paths.json`, which git ignores (copy `game_paths.example.json`). `screenshot.ps1` and `game_input.ps1`
   give a picture of the game's window, and send it a key or a click.
   **Only ever take pictures of the window of Vermintide 2 or of Unreal Tournament 2004, never of the rest of the screen.** The launcher is not used, and the user has set
   `SendCrashReports = false` in the launcher's config so that a crash leaves no windows. The user still tests by playing and sends
   screenshots, logs and crash text. Do not add "I haven't tested this in game" disclaimers in replies; when something cannot be known from
   the code, say what is guessed and how it can be checked.
-- Unreal Tournament 2004, the reference for the weapons, is driven the same way: `start_ut2004.ps1 [-Restart]` starts it in a level (the map
+- Unreal Tournament 2004, the reference for the weapons, is driven the same way: `tools/start_ut2004.ps1 [-Restart]` starts it in a level (the map
   is the program's argument, so no menus), starts the match, and gives all weapons with the console command `loaded`. Then `screenshot.ps1` and
   `game_input.ps1` with `-Target ut2004` show how the weapons look and play. The game reads the mouse as input, so `game_input.ps1` moves it
   with input events there; Ctrl is Fire and Tilde opens the console. Its window is moved to the top left, or its bottom is under the taskbar.
@@ -33,13 +35,14 @@ Read `README.md` here first (what the mod is, the layout, how it fits together),
   job presses fire: `game_input.ps1 -Press -Hold 100`) and put two of them together with `tools/compare_images.py` (side by side, blended,
   difference, checkerboard), cropped to the weapon. Compare, change, and compare again.
 - The game's own logs and crash dumps: `%APPDATA%\Fatshark\Vermintide 2\console_logs` and `crash_dumps`. Look at them when told about a crash.
-- In-game tests are in the extras mod, `../unreal_tournament_extras/scripts/mods/unreal_tournament_extras/tests` (`runner.lua`, and a suite for
-  each weapon). A test reaches this mod's tables through `ut` (`get_mod("unreal_tournament")`), and registers its commands and hooks on its own
-  mod. `/ut_test <suite>` runs one (or
-  `tools/run_tests.ps1 -Suite <suite>`; several with `-Suite a,b` or `-Suite all`, in one command): it loads its level, sets the career and weapon, and goes back to the Keep.
+- In-game tests: the weapons' suites are in the extras mod, `../unreal_tournament_extras/scripts/mods/unreal_tournament_extras/tests` (a
+  suite for each weapon), and are added to the Developer Tools mod's runner (`../dev_tools/scripts/mods/dev_tools/runner.lua`). A test reaches
+  this mod's tables through `ut` (`get_mod("unreal_tournament")`), and registers its commands and hooks on its own mod. `/test <suite>` runs
+  one (or `../dev_tools/tools/run_tests.ps1 -Suite <suite>`; several with `-Suite a,b` or `-Suite all`, in one command): it loads its level,
+  sets the career and weapon, and goes back to the Keep.
   `<suite>:<words>` runs only the tests of the suite whose names contain the words, with `_` for each space and case-sensitive:
-  `/ut_test bio:ceiling_drips` or `run_tests.ps1 -Suite bio:ceiling_drips` runs only "a glob on a ceiling drips". The results are lines that
-  start with `[ut_test]` in the console log. The game's engine calls that use the world or physics are made on the main thread
+  `/test bio:ceiling_drips` or `run_tests.ps1 -Suite bio:ceiling_drips` runs only "a glob on a ceiling drips". The results are lines that
+  start with `[test]` in the console log. The game's engine calls that use the world or physics are made on the main thread
   (`t.on_main_thread`), because a coroutine's references are refused.
 
 ## How to work with the user

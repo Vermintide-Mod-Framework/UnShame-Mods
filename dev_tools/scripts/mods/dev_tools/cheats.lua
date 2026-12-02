@@ -1,7 +1,17 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("dev_tools")
 
--- UT's console commands as chat commands, done with the game's own mechanics, and /ut_skin for the weapon skins.
+-- Unreal Tournament's cheats as chat commands, done with the game's own mechanics. Other mods add to /allammo and /recharge
+-- with the lists below.
+
+-- Functions called with the player's unit by /allammo, for ammo of a mod's own, and by /recharge, for what a mod fills
+mod.allammo_callbacks = {}
+mod.recharge_callbacks = {}
+
+local function call_all(callbacks, ...)
+	for i = 1, #callbacks do
+		callbacks[i](...)
+	end
+end
 
 local function local_player_and_unit()
 	local player = Managers.player:local_player_safe()
@@ -34,8 +44,8 @@ end)
 local god_mode = false
 local god_unit
 
-mod:network_register("ut_god", function (_, go_id, enabled)
-	local unit = Managers.player.is_server and ut.utils.unit_of_go_id(go_id)
+mod:network_register("god", function (_, go_id, enabled)
+	local unit = Managers.player.is_server and mod.utils.unit_of_go_id(go_id)
 	local health_extension = unit and Unit.alive(unit) and ScriptUnit.has_extension(unit, "health_system")
 
 	if health_extension then
@@ -47,7 +57,7 @@ local function send_god_mode(unit)
 	local go_id = Managers.state.unit_storage:go_id(unit)
 
 	if go_id then
-		mod:network_send("ut_god", "all", go_id, god_mode)
+		mod:network_send("god", "all", go_id, god_mode)
 	end
 end
 
@@ -79,8 +89,8 @@ mod.update_callbacks[#mod.update_callbacks + 1] = function ()
 	end
 end
 
--- UT's cheat "allammo" (CheatManager.AllAmmo): fills the ranged weapon's ammo, or sets it to the amount given, and fills the Assault
--- Rifle's grenades (its rounds are endless)
+-- UT's cheat "allammo" (CheatManager.AllAmmo): fills the ranged weapon's ammo, or sets it to the amount given, and calls the
+-- other mods' allammo_callbacks
 mod:command("allammo", "[amount] - fills your ammo, or sets it to the amount", function (amount)
 	local number = tonumber(amount)
 
@@ -90,9 +100,10 @@ mod:command("allammo", "[amount] - fills your ammo, or sets it to the amount", f
 		return
 	end
 
-	ut.assault.grenade_count = ut.assault.max_grenades
-
 	local _, unit = local_player_and_unit()
+
+	call_all(mod.allammo_callbacks, unit)
+
 	local inventory_extension = unit and ScriptUnit.has_extension(unit, "inventory_system")
 	local slot_data = inventory_extension and inventory_extension:get_slot_data("slot_ranged")
 	local ammo_extension = slot_data and GearUtils.get_ammo_extension(slot_data.right_unit_1p, slot_data.left_unit_1p)
@@ -119,21 +130,21 @@ mod:command("allammo", "[amount] - fills your ammo, or sets it to the amount", f
 	mod:echo("allammo: %d", ammo_extension:total_remaining_ammo())
 end)
 
--- UT's cheats "fly", "ghost" and "walk": the flight is the Unreal Tournament mod's (movement.lua, mod.flight)
+-- UT's cheats "fly", "ghost" and "walk" (the flight is in flight.lua)
 mod:command("fly", "- fly where you look, until /walk", function ()
-	if ut.flight.start(false) then
+	if mod.flight.start(false) then
 		mod:echo("You feel much lighter")
 	end
 end)
 
 mod:command("ghost", "- fly where you look, through walls, until /walk", function ()
-	if ut.flight.start(true) then
+	if mod.flight.start(true) then
 		mod:echo("You feel ethereal")
 	end
 end)
 
 mod:command("walk", "- stops flying", function ()
-	ut.flight.stop()
+	mod.flight.stop()
 end)
 
 -- UT's "suicide" (PlayerController.Suicide): the player dies at once. The host is asked to kill the character with the request the game
@@ -148,9 +159,9 @@ mod:command("suicide", "- kills you", function ()
 	end
 end)
 
--- Fills the career ability's bar at once (the cooldown runs on the machine of the player whose it is), and the adrenaline when it is on
--- (the host keeps it: adrenaline.lua)
-mod:command("recharge", "- fills your career skill and adrenaline", function ()
+-- Fills the career ability's bar at once (the cooldown runs on the machine of the player whose it is), and calls the other mods'
+-- recharge_callbacks
+mod:command("recharge", "- fills your career skill", function ()
 	local _, unit = local_player_and_unit()
 	local career_extension = unit and ScriptUnit.has_extension(unit, "career_system")
 
@@ -158,8 +169,8 @@ mod:command("recharge", "- fills your career skill and adrenaline", function ()
 		career_extension:reduce_activated_ability_cooldown_percent(1, 1, true)
 	end
 
-	if unit and ut.adrenaline then
-		ut.adrenaline.fill(unit)
+	if unit then
+		call_all(mod.recharge_callbacks, unit)
 	end
 end)
 
@@ -233,7 +244,7 @@ end
 -- UT's "togglescreenshotmode" (PlayerController.ToggleScreenShotMode): the HUD, the crosshair and the weapon are hidden, or shown again.
 -- The HUD goes with the game's photo mode, which is what hides it while emoting (the HUD's "emote_photomode" group shows nothing, and the
 -- outlines are hidden too, as UT hides its team beacons). The arms and the weapon go with the game's own switch for the first person
--- units, which the weapon skins follow. A new character (after dying, or in the next level) is hidden too.
+-- units. A new character (after dying, or in the next level) is hidden too.
 -- "/hud 1" hides everything but the arms and the weapon.
 -- What is hidden: nil for nothing, "all", or "hud" for all but the weapon.
 local hud_hidden
@@ -251,7 +262,7 @@ local function show_first_person_units(unit, show)
 	local first_person_extension = unit and Unit.alive(unit) and ScriptUnit.has_extension(unit, "first_person_system")
 
 	if first_person_extension and first_person_extension:first_person_units_visible() ~= show then
-		first_person_extension:toggle_first_person_units_visibility("ut_hud")
+		first_person_extension:toggle_first_person_units_visibility("dev_tools_hud")
 	end
 end
 
@@ -442,23 +453,4 @@ mod:hook(PlayerUnitFirstPerson, "set_look_delta", function (func, self, look_del
 	end
 
 	return func(self, look_delta, ...)
-end)
-
--- The weapon skins' development commands (weapon_skin.lua's command of each skin)
-mod:command("ut_skin", "<weapon> debug | report | play <animation> | set <number> <value> | 3p <number> <value> - inspects and adjusts a weapon's model", function (id, ...)
-	local skins = ut.weapon_skin.skins
-	local skin = id and skins[id]
-
-	if skin then
-		skin.command(...)
-	else
-		local names = {}
-
-		for name in pairs(skins) do
-			names[#names + 1] = name
-		end
-
-		table.sort(names)
-		mod:echo("ut_skin: one of %s", table.concat(names, ", "))
-	end
 end)

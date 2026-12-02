@@ -304,9 +304,11 @@ Rules for every step:
   state, whose timeline has `anim_cb_attack_finished` and `anim_cb_damage` but no `anim_cb_attack_cooldown`. On Champion
   and higher (`BreedTweaks.attack_finished_duration`), `BTAttackAction` ends only after both, so each rat poured once and
   stayed in its attack. Vermintide 1's attack ended on `attack_finished` alone. The mod sets `anim_cb_attack_cooldown`
-  when a rat finishes an attack on a well. Checked with the UT extras mod's `well_watch` suite (`/ut_test well_watch`,
-  Legend): 4 and 12 slave rats, each rat with a slot hits a well about every 1.6 s. Clan rats leave wells alone
-  (`perception_exceptions`), in Vermintide 1 too.
+  when a rat finishes an attack on a well. Checked with the `well_watch` suite (Legend): 4 and 12 slave rats, each rat
+  with a slot hits a well about every 1.6 s. Clan rats leave wells alone (`perception_exceptions`), in Vermintide 1 too.
+- [x] Well Watch's test: `scripts/mods/mini_missions_v1_port/tests/well_watch.lua`, a suite of the Developer Tools mod's
+  test runner (`dev_tools`), which the mod adds when that mod is loaded. Run it with `/test well_watch`, or
+  `dev_tools/tools/run_tests.ps1 -Suite well_watch`.
 - [x] Well Watch's three locations (`location_courtyard_leftwell`, `_rightwell`, `_courtyard`), which the flow registers:
   in `well_watch/level_settings.lua`, from which the game makes its network list of locations in test runs, and the mod
   adds them to it. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.

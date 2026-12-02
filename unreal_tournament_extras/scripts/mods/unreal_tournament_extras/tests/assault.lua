@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The Assault Rifle's in-game tests (see runner.lua). Run them with /ut_test assault. They run in the runner's level, Righteous Stand.
+-- The Assault Rifle's in-game tests (see runner.lua). Run them with /test assault. They run in the runner's level, Righteous Stand.
 
 local runner = mod.test_runner
 local assault = ut.assault

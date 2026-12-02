@@ -1,26 +1,27 @@
-# Runs a suite of the mod's in-game tests (the extras mod's, unreal_tournament_extras/scripts/mods/unreal_tournament_extras/tests) in
-# the running game, from the command line, and prints the results. The game has to be running with both mods, and its window gets the
-# keyboard focus while this runs.
+# Runs suites of the in-game tests (the Developer Tools mod's runner, with the suites other mods add to it) in the running game, from
+# the command line, and prints the results. The game has to be running with the mods, and its window gets the keyboard focus while
+# this runs.
 #
 #   run_tests.ps1 -Suite flak [-Career es_mercenary] [-Build] [-Reload] [-TimeoutSeconds 600]
 #   run_tests.ps1 -Suite flak,shield,assault    several suites, one after the other
-#   run_tests.ps1 -Suite all                    every suite
+#   run_tests.ps1 -Suite all                    every suite but those that leave themselves out of it
 #   run_tests.ps1 -Build -Reload          without a suite: builds, and reloads the mods in the running game
 #
-#   -Build   builds both mods first (vmb build, from the mods folder)
+#   -Build   builds the mods in -BuildMods first (vmb build, from the mods folder)
 #   -Reload  reloads the mods in the game (Ctrl+Shift+R, the framework's hotkey), waits for the reload to show in the log, and then
 #            -ReloadSettleSeconds (25) for the mods to load again
 #
 # If the game is not running, it is started first (start_game.ps1) and taken to the Keep, so this one script does everything.
 # Exit codes: 0 all passed, 1 a test failed, 2 timed out (no new result for -TimeoutSeconds), 3 the game crashed.
 #
-# It types "/ut_test <suites>" into the game's chat. The results are the lines with [ut_test] in the game's console log, and the
+# It types "/test <suites>" into the game's chat. The results are the lines with [test] in the game's console log, and the
 # game's "done:" line ends the run.
 
 param(
     [string]$Suite = "",
     [string]$Career = "",
     [switch]$Build,
+    [string[]]$BuildMods = @("dev_tools", "unreal_tournament", "unreal_tournament_extras"),
     [switch]$Reload,
     [int]$TimeoutSeconds = 600,
     [int]$ReloadWaitSeconds = 15,
@@ -218,7 +219,7 @@ function Run-Suite {
     $log = Latest-Log
     $start = Log-Length
     $names = ($Suite -split "[,\s]+" | Where-Object { $_ -ne "" }) -join " "
-    $command = "/ut_test $names $Career".Trim()
+    $command = "/test $names $Career".Trim()
 
     Write-Host "Running $command"
     Focus-Game
@@ -239,11 +240,11 @@ function Run-Suite {
         $lines = Get-LogLines
 
         for ($i = $shown; $i -lt $lines.Length; $i++) {
-            if ($lines[$i] -match "\[ut_test\]") {
+            if ($lines[$i] -match "\[test\]") {
                 Write-Host $lines[$i]
                 $deadline = (Get-Date).AddSeconds($TimeoutSeconds)
 
-                if ($lines[$i] -cmatch "\[ut_test\] FAIL ") { $script:testsFailed = $true }
+                if ($lines[$i] -cmatch "\[test\] FAIL ") { $script:testsFailed = $true }
             }
         }
 
@@ -254,12 +255,12 @@ function Run-Suite {
             return "crash"
         }
 
-        if ($lines | Select-Object -Skip $start | Select-String "\[ut_test\] (done: \d+ suites|the suite broke|there is no suite|a suite is running)") {
+        if ($lines | Select-Object -Skip $start | Select-String "\[test\] (done: \d+ suites|the suite broke|there is no suite|a suite is running)") {
             # The lines that come with the end
             Start-Sleep -Seconds 3
 
             foreach ($line in (Get-LogLines | Select-Object -Skip $shown)) {
-                if ($line -match "\[ut_test\]") { Write-Host $line }
+                if ($line -match "\[test\]") { Write-Host $line }
             }
 
             return "done"
@@ -272,7 +273,7 @@ function Run-Suite {
 if ($Build) {
     Write-Host "Building..."
     Push-Location $ModsFolder
-    & "..\vmb.exe" build unreal_tournament unreal_tournament_extras -f . --rc ../vmb-rc | Out-Host
+    & "..\vmb.exe" build @BuildMods -f . --rc ../vmb-rc | Out-Host
     Pop-Location
 }
 

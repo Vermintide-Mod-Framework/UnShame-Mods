@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The Lightning Gun's in-game tests (see runner.lua). Run them with /ut_test lightning, and the bots' with /ut_test lightning_bots. They
+-- The Lightning Gun's in-game tests (see runner.lua). Run them with /test lightning, and the bots' with /test lightning_bots. They
 -- run in the runner's level, Righteous Stand.
 
 local runner = mod.test_runner
@@ -587,7 +587,7 @@ local function scenarios()
 				local after = HEALTH_ALIVE[target] and health_extension:current_health() or 0
 
 				t.expect(after < before, "the target was not hurt: %s of %s", tostring(after), tostring(before))
-				mod:echo("[ut_test] the bolt did %s damage to a target with %s health", tostring(before - after), tostring(before))
+				mod:echo("[test] the bolt did %s damage to a target with %s health", tostring(before - after), tostring(before))
 
 				if bolts[1] then
 					-- Vectors are made on the main thread, and the engine refuses them in a coroutine
@@ -605,7 +605,7 @@ local function scenarios()
 						return string.format("the bolt ended %.2f m ahead and %.2f m up, the target's feet are %.2f m ahead and %.2f m up (%s); the view is %.1f degrees up", Vector3.dot(bolt_end, ahead), Vector3.z(bolt_end), Vector3.dot(to_target, ahead), Vector3.z(to_target), bolts[1].hit and "it hit something" or "it hit nothing", pitch)
 					end)
 
-					mod:echo("[ut_test] %s", report)
+					mod:echo("[test] %s", report)
 				end
 			end,
 		},

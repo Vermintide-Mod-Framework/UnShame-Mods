@@ -5,7 +5,7 @@
 #   game_input.ps1 -Move 1200,600      moves the mouse there without a click
 #   game_input.ps1 -Key Ctrl -Hold 5000  holds the key that many milliseconds (80 if it is not given)
 #   game_input.ps1 -Type "loaded"      types letters, digits and spaces as keys
-#   game_input.ps1 -Chat "/ut_equip lightning"   opens the chat of Vermintide 2, types the text, and sends it
+#   game_input.ps1 -Chat "/equip lightning"   opens the chat of Vermintide 2, types the text, and sends it
 #   game_input.ps1 -Press [-Right] [-Hold 900]   a click where the mouse is (the right button with -Right), held that many milliseconds
 #   game_input.ps1 -Turn 300,0         moves the mouse by that much (in steps of 10), which turns the view in first person
 #   game_input.ps1 -Drag 1400,600,300,0  holds the left button at that place while the cursor moves by that much (turns the hero in a menu)

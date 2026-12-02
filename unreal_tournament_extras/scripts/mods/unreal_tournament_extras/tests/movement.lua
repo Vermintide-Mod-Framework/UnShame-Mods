@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The UT movement's in-game tests (see runner.lua). Run them with /ut_test movement. They run in the runner's level, Righteous Stand,
+-- The UT movement's in-game tests (see runner.lua). Run them with /test movement. They run in the runner's level, Righteous Stand,
 -- some of them in its named places.
 
 local runner = mod.test_runner

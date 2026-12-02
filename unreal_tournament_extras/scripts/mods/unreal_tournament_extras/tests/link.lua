@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The Link Gun's in-game tests (see runner.lua), for every hero's copy. Run them with /ut_test link. They run in the runner's
+-- The Link Gun's in-game tests (see runner.lua), for every hero's copy. Run them with /test link. They run in the runner's
 -- level, Righteous Stand. The numbers expected are UT's (XWeapons/LinkGun, LinkAltFire, LinkProjectile and LinkFire) as the mod turns them
 -- into this game's (link/link_gun.lua).
 

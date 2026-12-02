@@ -1,7 +1,7 @@
 local mod = get_mod("unreal_tournament_extras")
 local ut = get_mod("unreal_tournament")
 
--- The adrenaline combos' in-game tests (see runner.lua). Run them with /ut_test combos. A combo is started with a full meter, by its
+-- The adrenaline combos' in-game tests (see runner.lua). Run them with /test combos. A combo is started with a full meter, by its
 -- keys or by combos.start, on this machine, the host.
 
 local runner = mod.test_runner
