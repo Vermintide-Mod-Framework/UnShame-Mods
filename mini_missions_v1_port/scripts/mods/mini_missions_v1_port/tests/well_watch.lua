@@ -1,5 +1,5 @@
 -- Well Watch's tests: rats keep attacking a well, the hidden spawners are on the navmesh, and enemies from the event's spawners
--- and the event's waves reach the players. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
+-- and the event's waves reach the players, as do roamers from where roamers stood in a game. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
 -- is loaded. Run it with /test well_watch.
 --
 -- For the well attacks, slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
@@ -474,6 +474,130 @@ local function hidden_spawners_on_navmesh(t)
 	t.expect(#results > 0, "no hidden spawners")
 end
 
+-- Where roaming enemies stood for the rest of a Champion game, 40 to 55 m from the players, with a player as their target
+local ROAMER_SPOTS = {
+	{ "skaven_clan_rat", 20.7, -48.3, 0.4 },
+	{ "skaven_clan_rat", 34.5, -23.0, 3.9 },
+	{ "chaos_marauder", 27.3, -45.2, 0.4 },
+}
+-- When to log what the roamers are doing, besides at the end
+local ROAMER_LOG_AFTER = 5 -- seconds
+
+-- A line on what a roamer is doing: its action, whether it moves, its target, whether it saw a player, and its path
+local function roamer_state(unit, player)
+	local blackboard = BLACKBOARDS[unit]
+	local ai_extension = ScriptUnit.extension(unit, "ai_system")
+	local navigation = blackboard.navigation_extension
+	local target = blackboard.target_unit
+	local nav_world = Managers.state.entity:system("ai_system"):nav_world()
+	local position = Unit.local_position(unit, 0)
+
+	return string.format(
+		"at %s, %.1f m from the player, on the navmesh %s, action %s, move state %s, target %s, saw a player %s, alerted %s, "
+			.. "path: following %s, computing %s, failed moves %d, navigation on %s, no path found %s",
+		vector_text(as_table(position)), Vector3.distance(position, Unit.local_position(player, 0)),
+		yes_no(GwNavQueries.triangle_from_position(nav_world, position, ON_NAVMESH_DISTANCE, ON_NAVMESH_DISTANCE)),
+		ai_extension:current_action_name(), tostring(blackboard.move_state),
+		target == player and "the player" or target and "other" or "none", yes_no(blackboard.confirmed_player_sighting),
+		yes_no(blackboard.is_alerted), yes_no(navigation:is_following_path()), yes_no(navigation:is_computing_path()),
+		navigation:number_failed_move_attempts(), yes_no(navigation._enabled), yes_no(blackboard.no_path_found))
+end
+
+-- Enemies spawn as the level's roaming enemies do (the enemy recycler's spawn category and roaming spawn type) where roamers
+-- stood in a game, are told about the player, and have to reach the player in time. What each one is doing is logged soon after,
+-- and at the end for those that didn't reach the player.
+local function roamers_reach_player(t)
+	stand_between_wells(t)
+
+	local roamers = t.on_main_thread(function ()
+		local conflict = Managers.state.conflict
+		local list = {}
+
+		for _, spot in ipairs(ROAMER_SPOTS) do
+			local entry = {
+				name = string.format("%s at %s", spot[1], vector_text({ spot[2], spot[3], spot[4] })),
+			}
+
+			conflict:spawn_queued_unit(Breeds[spot[1]], Vector3Box(spot[2], spot[3], spot[4]), QuaternionBox(Quaternion.identity()),
+				"enemy_recycler", nil, "roam", {
+					ignore_event_counter = true,
+					spawned_func = function (unit)
+						entry.unit = unit
+					end,
+				})
+			list[#list + 1] = entry
+		end
+
+		return list
+	end)
+
+	t.wait_until(function ()
+		for _, entry in ipairs(roamers) do
+			if not entry.unit then
+				return false
+			end
+		end
+
+		return true
+	end, 10, "the roamers to spawn")
+
+	-- Told about the player, as an enemy is when an ally sees one
+	t.on_main_thread(function ()
+		local player = Managers.player:local_player().player_unit
+
+		for _, entry in ipairs(roamers) do
+			if entry.unit and HEALTH_ALIVE[entry.unit] then
+				ScriptUnit.extension(entry.unit, "ai_system"):enemy_aggro(entry.unit, player)
+			end
+		end
+	end)
+
+	local started = t.on_main_thread(function ()
+		return Managers.time:time("game")
+	end)
+	local logged = false
+	local reached = {}
+
+	t.watch(REACH_TIME, function ()
+		local player = Managers.player:local_player().player_unit
+		local player_position = Unit.local_position(player, 0)
+		local log_now = not logged and Managers.time:time("game") - started > ROAMER_LOG_AFTER
+
+		for _, entry in ipairs(roamers) do
+			local unit = entry.unit
+
+			if unit and HEALTH_ALIVE[unit] then
+				reached[entry] = reached[entry] or Vector3.distance(Unit.local_position(unit, 0), player_position) < REACH_DISTANCE
+
+				if log_now then
+					entry.early = roamer_state(unit, player)
+				end
+			end
+		end
+
+		logged = logged or log_now
+	end)
+
+	for _, entry in ipairs(roamers) do
+		local unit = entry.unit
+		local now = unit and t.on_main_thread(function ()
+			return HEALTH_ALIVE[unit] and roamer_state(unit, Managers.player:local_player().player_unit)
+		end)
+
+		t.log("%s after %d s: %s", entry.name, ROAMER_LOG_AFTER, entry.early or "-")
+
+		if not reached[entry] then
+			t.log("%s at the end: %s", entry.name, not unit and "never spawned" or now or "died")
+		end
+
+		t.expect(reached[entry], "the %s didn't reach the player", entry.name)
+
+		if unit then
+			t.remove(unit)
+		end
+	end
+end
+
 -- Adds the suite to the Developer Tools' runner. The level is Well Watch by the key the game knows it by.
 return function (test_runner, level_key)
 	runner = test_runner
@@ -523,6 +647,10 @@ return function (test_runner, level_key)
 			{
 				name = "the event's medium chaos waves reach the player",
 				run = waves_reach_player("event_medium_chaos", AMBUSH_SPAWNERS, 2),
+			},
+			{
+				name = "roamers where they stood in a game reach the player",
+				run = roamers_reach_player,
 			},
 		},
 	})
