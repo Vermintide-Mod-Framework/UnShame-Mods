@@ -212,9 +212,15 @@ end)
 
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 
--- Used by the extras mod's chat commands
-mod.INN_KEY = INN_KEY
-mod.rooms = rooms
+-- The chat commands for testing are added only when the Developer Tools mod is there. It is looked for once all mods are
+-- loaded, so it can be anywhere in the load order.
+local add_development = mod:dofile("scripts/mods/red_moon_inn/development")
+
+mod.on_all_mods_loaded = function ()
+	if get_mod("dev_tools") then
+		add_development(INN_KEY, rooms)
+	end
+end
 
 -- The rooms are updated in the game state's update, not the mod's. The mod's update runs at the start of the frame,
 -- before the game refreshes player positions, and moving a player out of a room fails then.

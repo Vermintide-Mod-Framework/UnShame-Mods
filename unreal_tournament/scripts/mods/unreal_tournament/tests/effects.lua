@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- Checks that the game's effects the mod plays are loaded (see runner.lua). Run it with /test effects. The mod plays them without
 -- checking, and playing an effect that isn't loaded crashes the game, so each must be in a package the game always loads. The career is

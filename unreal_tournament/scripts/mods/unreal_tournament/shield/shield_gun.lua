@@ -1580,9 +1580,9 @@ mod:hook(PlayerProjectileImpactUnitExtension, "update", function (func, self, un
 end)
 
 mod.shield.max_reflections = CONFIG.max_reflections
--- (in meters: how far the punch reaches, which the extras mod's tests check the bots' punches against)
+-- (in meters: how far the punch reaches, which the tests check the bots' punches against)
 mod.shield.reach = CONFIG.hit_range * UNIT
--- (in meters: a reflected shot starts where it got to this cylinder, which the extras mod's tests aim from)
+-- (in meters: a reflected shot starts where it got to this cylinder, which the tests aim from)
 mod.shield.pawn_radius = CONFIG.pawn_radius * UNIT
 
 -- What is left of a fall's damage (movement.lua) after the shield takes its part. UT's arc is from where the fall hits, the player's

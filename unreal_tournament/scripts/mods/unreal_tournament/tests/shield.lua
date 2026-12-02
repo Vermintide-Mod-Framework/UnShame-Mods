@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- The Shield Gun's in-game tests (see runner.lua), for each hero's Shield Gun. Run them with /test shield. They run in the runner's
 -- level, Righteous Stand.

@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- The Lightning Gun's in-game tests (see runner.lua). Run them with /test lightning, and the bots' with /test lightning_bots. They
 -- run in the runner's level, Righteous Stand.

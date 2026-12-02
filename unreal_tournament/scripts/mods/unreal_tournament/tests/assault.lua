@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- The Assault Rifle's in-game tests (see runner.lua). Run them with /test assault. They run in the runner's level, Righteous Stand.
 
@@ -105,9 +105,8 @@ local function record_anim(owner_unit, event)
 	end
 end
 
-mod:hook_safe(WeaponUnitExtension, "_play_3p_anim", function (self, event_3p, event, owner_unit)
-	record_anim(owner_unit, event_3p)
-end)
+-- hooks.lua already hooks _play_3p_anim, and a mod can hook a function only once, so those events come from there.
+ut.weapon_third_person_event_callbacks.ut_test = record_anim
 
 mod:hook_safe(WeaponUnitExtension, "_play_end_event_3p", function (self, event)
 	record_anim(self.owner_unit, event)

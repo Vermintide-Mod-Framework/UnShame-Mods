@@ -584,7 +584,15 @@ end)
 
 -- The player's own weapon action plays its third person event on their own character here, and sends it to the others (who play it in
 -- the functions around this). A dropped event is neither played nor sent.
+-- Functions that are told of every such event, dropped or not, by name (the Assault Rifle's tests record them):
+--   mod.weapon_third_person_event_callbacks[name] = function (owner_unit, event_3p)
+mod.weapon_third_person_event_callbacks = {}
+
 mod:hook(WeaponUnitExtension, "_play_3p_anim", function (func, self, event_3p, event, owner_unit, ...)
+	for _, callback in pairs(mod.weapon_third_person_event_callbacks) do
+		callback(owner_unit, event_3p)
+	end
+
 	local template_name = utils.wielded_template_name(owner_unit)
 	local filter = template_name and mod.third_person_animation_filters[template_name]
 

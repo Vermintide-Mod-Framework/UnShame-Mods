@@ -5,14 +5,13 @@ Read `README.md` here first (what the mod is, the layout, how it fits together),
 
 ## Workflow
 
-- Build from the `mods` folder (`E:\Git\vmb\mods`): `../vmb.exe build unreal_tournament unreal_tournament_extras -f . --rc ../vmb-rc` (the
-  extras mod, `../unreal_tournament_extras`, has `/ut_skin` and the weapons' tests; the chat commands and the test runner are the Developer
-  Tools mod's, `../dev_tools`, built the same way when it changes). **Read the output for errors before committing**: a build with a Lua error still produces files, and a broken commit has been pushed that way. Only report a build to the user if
+- Build from the `mods` folder (`E:\Git\vmb\mods`): `../vmb.exe build unreal_tournament -f . --rc ../vmb-rc` (the
+  chat commands and the test runner are the Developer Tools mod's, `../dev_tools`, built the same way when it changes). **Read the output for errors before committing**: a build with a Lua error still produces files, and a broken commit has been pushed that way. Only report a build to the user if
   it fails.
 - Every commit has its build number: in `scripts/mods/unreal_tournament/unreal_tournament.lua`, `(build N)` with N the number of commits
   (`git rev-list --count HEAD`) plus one. Bump it, build, commit, **and push** to `master`, for every change. Do not ask whether to commit.
   A change to documentation only (READMEs, this file) gets no bump and no build: commit and push it.
-- Upload to the Workshop only when asked: `../vmb.exe upload unreal_tournament unreal_tournament_extras -f . --rc ../vmb-rc -n "Build N"`,
+- Upload to the Workshop only when asked: `../vmb.exe upload unreal_tournament -f . --rc ../vmb-rc -n "Build N"`,
   with N the build number in `unreal_tournament.lua`. The change note of every upload is that build number.
 - Edit code with the Edit and Write tools, not with Python or sed scripts through the shell (they have mangled backslashes and line endings). Every
   text file has LF line endings (`.gitattributes` in the `mods` folder).
@@ -35,9 +34,10 @@ Read `README.md` here first (what the mod is, the layout, how it fits together),
   job presses fire: `game_input.ps1 -Press -Hold 100`) and put two of them together with `tools/compare_images.py` (side by side, blended,
   difference, checkerboard), cropped to the weapon. Compare, change, and compare again.
 - The game's own logs and crash dumps: `%APPDATA%\Fatshark\Vermintide 2\console_logs` and `crash_dumps`. Look at them when told about a crash.
-- In-game tests: the weapons' suites are in the extras mod, `../unreal_tournament_extras/scripts/mods/unreal_tournament_extras/tests` (a
-  suite for each weapon), and are added to the Developer Tools mod's runner (`../dev_tools/scripts/mods/dev_tools/runner.lua`). A test reaches
-  this mod's tables through `ut` (`get_mod("unreal_tournament")`), and registers its commands and hooks on its own mod. `/test <suite>` runs
+- In-game tests: the weapons' suites are in `scripts/mods/unreal_tournament/tests` (a suite for each weapon), loaded by
+  `development.lua` only when Developer Tools is there, and are added to its runner (`../dev_tools/scripts/mods/dev_tools/runner.lua`). A
+  test's `ut` and `mod` are both this mod; a function the mod already hooks can't be hooked again by a test, so the test uses a callback
+  table of the mod's hook instead. `/test <suite>` runs
   one (or `../dev_tools/tools/run_tests.ps1 -Suite <suite>`; several with `-Suite a,b` or `-Suite all`, in one command): it loads its level,
   sets the career and weapon, and goes back to the Keep.
   `<suite>:<words>` runs only the tests of the suite whose names contain the words, with `_` for each space and case-sensitive:

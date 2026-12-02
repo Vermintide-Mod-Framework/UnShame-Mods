@@ -13,7 +13,8 @@ mod.setting_changed_callbacks = {}
 mod.update_callbacks = {}
 mod.unload_callbacks = {}
 mod.level_exit_callbacks = {}
--- The all_mods_loaded_callbacks list runs once all mods are loaded. It is for hooks that must run before other mods' hooks.
+-- The all_mods_loaded_callbacks list runs once all mods are loaded. It is for hooks that must run before other mods' hooks, and for
+-- what needs another mod.
 mod.all_mods_loaded_callbacks = {}
 -- The user_joined_callbacks list runs when a player who has the mod joins the game (the framework's on_user_joined, with the player).
 mod.user_joined_callbacks = {}
@@ -161,12 +162,21 @@ mod:dofile("scripts/mods/unreal_tournament/combos/invisible")
 mod:dofile("scripts/mods/unreal_tournament/movement")
 mod:dofile("scripts/mods/unreal_tournament/gameplay")
 
--- The chat commands (UT's cheats), the development commands and the test runner are in the Developer Tools mod (dev_tools). This mod's
--- own development commands and in-game tests are in the extras mod (unreal_tournament_extras), which uses this mod's tables and functions.
+-- The development commands and the in-game tests (development.lua), only when the Developer Tools mod (dev_tools) is there. It is
+-- looked for once all mods are loaded, so it can be anywhere in the load order.
+local add_development = mod:dofile("scripts/mods/unreal_tournament/development")
+
+mod.all_mods_loaded_callbacks[#mod.all_mods_loaded_callbacks + 1] = function ()
+	local dev_tools = get_mod("dev_tools")
+
+	if dev_tools then
+		add_development(dev_tools)
+	end
+end
 
 -- This message appears in the chat each time the mod is loaded or reloaded, so you can tell which build is running. The build
 -- number is the repository's commit count, which goes up by one with every change. It only appears with the mod framework's
 -- developer mode on.
 if get_mod("VMF"):get("developer_mode") then
-	mod:echo("Unreal Tournament loaded (build 2145)")
+	mod:echo("Unreal Tournament loaded (build 2147)")
 end

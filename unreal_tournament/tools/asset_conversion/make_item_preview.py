@@ -1,6 +1,6 @@
 import sys, os, re, subprocess
 
-# Makes the Workshop preview, item_preview.png, of this mod and of the extras mod: a square of a screenshot of the mod in the game
+# Makes the Workshop preview of this mod, item_preview.png: a square of a screenshot of the mod in the game
 # (item_preview_background.jpg next to this script), the round UT2004 emblem over it, the largest picture in ut2004_emblem.ico next to
 # this script, and the mod's name under it in Impact. Every step is ffmpeg's, which must be on the PATH.
 # Usage: make_item_preview.py
@@ -15,7 +15,7 @@ SIZE = 360  # pixels, as the framework's default preview
 CROP_X = 840  # the left edge of the square taken from the screenshot, in its pixels: the right of it, with the weapon
 
 # Each mod's preview: the emblem's width and top, and the lines of text (text, size, top), all in pixels. The name stays above the gun,
-# which starts about 235 pixels down. The extras mod's is the same, with EXTRAS in bigger letters over the gun.
+# which starts about 235 pixels down.
 LOGO_WIDTH = 180
 LOGO_Y = 14
 NAME = [('UNREAL TOURNAMENT', 38, 152), ('WEAPONS & MOVEMENT', 28, 193)]
@@ -26,12 +26,6 @@ PREVIEWS = [
         'logo_width': LOGO_WIDTH,
         'logo_y': LOGO_Y,
         'lines': NAME,
-    },
-    {
-        'path': os.path.join(REPO, '..', 'unreal_tournament_extras', 'item_preview.png'),
-        'logo_width': LOGO_WIDTH,
-        'logo_y': LOGO_Y,
-        'lines': NAME + [('EXTRAS', 56, 232)],
     },
 ]
 

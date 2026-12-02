@@ -1,7 +1,7 @@
 # Developer Tools
 
 Chat commands for testing, and an in-game test runner that other mods add their tests to. It needs nothing but the mod framework, so
-any mod can use it, and a mod's own tests and development commands stay in that mod (or its extras mod).
+any mod can use it. A mod's own tests and development commands stay in that mod, which adds them only when Developer Tools is there.
 
 ## How it fits together
 
@@ -15,8 +15,8 @@ any mod can use it, and a mod's own tests and development commands stay in that 
 ## Adding tests to another mod
 
 A mod gets the runner with `get_mod("dev_tools").test_runner` and adds a suite with `runner.add_suite`, only when Developer Tools is
-there, so the mod works without it. A suite that names a weapon (`item` or `heroes`)
-is run with that weapon for each of its careers; one that names none is run with the player's own career and loadout. A mod with its
+there, so the mod works without it. It does this in `on_all_mods_loaded`, so the two mods can be in either order in the load order.
+A suite that names a weapon (`item` or `heroes`) is run with that weapon for each of its careers; one that names none is run with the player's own career and loadout. A mod with its
 own helpers for the tests adds them to the context with `runner.context_extensions`, and clears what they watch before each scenario
 with `runner.scenario_resets`.
 

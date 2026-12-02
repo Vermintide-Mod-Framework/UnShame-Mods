@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- The Minigun's in-game tests (see runner.lua), for Kruber's and Saltzpyre's. Run them with /test minigun, and the bots' with
 -- /test minigun_bots. They run in the runner's level, Righteous Stand. The numbers expected are UT's (XWeapons/Minigun, MinigunFire

@@ -21,7 +21,7 @@ param(
     [string]$Suite = "",
     [string]$Career = "",
     [switch]$Build,
-    [string[]]$BuildMods = @("dev_tools", "unreal_tournament", "unreal_tournament_extras"),
+    [string[]]$BuildMods = @("dev_tools", "unreal_tournament"),
     [switch]$Reload,
     [int]$TimeoutSeconds = 600,
     [int]$ReloadWaitSeconds = 15,

@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- The announcer's in-game tests (see runner.lua). Run them with /test announcer. They run in the runner's level, Righteous Stand, which
 -- is loaded again for them, because first blood is the first kill of a level. The kills are made by damage the player deals with a weapon

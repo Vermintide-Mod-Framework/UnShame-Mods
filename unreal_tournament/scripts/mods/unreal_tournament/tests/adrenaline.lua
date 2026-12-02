@@ -1,5 +1,5 @@
-local mod = get_mod("unreal_tournament_extras")
-local ut = get_mod("unreal_tournament")
+local mod = get_mod("unreal_tournament")
+local ut = mod
 
 -- Adrenaline's in-game tests (see runner.lua). Run them with /test adrenaline. The kills are made by damage the player deals with a
 -- weapon named as the damage's source. What is checked is the player's adrenaline (adrenaline.lua) as this machine, the host, knows it.

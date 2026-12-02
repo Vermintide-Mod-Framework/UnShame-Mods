@@ -17,7 +17,7 @@ local CONFIG = {
 local effects = {}
 mod.effects = effects
 
--- The game's effects that the mod plays, as a set of names. The extras mod's effects test checks that each is loaded.
+-- The game's effects that the mod plays, as a set of names. The effects test checks that each is loaded.
 effects.game_effects = {}
 
 -- Names a game effect that the mod plays, and returns the name. Every game effect the mod plays is named with this.
