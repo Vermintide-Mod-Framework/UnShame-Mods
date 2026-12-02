@@ -237,6 +237,14 @@ Rules for every step:
       is kept. More rats may be alive when the next wave comes (the user asked, 2026-12-02): 14 clan rats instead of 8,
       10 slaves instead of 4, and 2 more stormvermin patrol leaders (3, 4 and 5 instead of 1, 2 and 3), changed in the
       event's conditions.
+    - Fuller stretches between the well objectives (the user asked, 2026-12-02, for both of these). A Champion game
+      had, between the objectives, only spice waves of 6-7 clan rats about every 25 seconds, and twice in each stretch
+      about 50 seconds with nothing spawning. The well_watch suite's wave scenarios showed the waves' enemies reach the
+      player within 18 seconds, so the gaps were the event's own.
+      - The fixed delays before each well objective (8 seconds, twice) become 3, and the 15 after each
+        `courtyard_crescendo_pause` becomes 5.
+      - Each spice wave from `courtyard_vermin` comes twice in the same step, from 2 more spawners picked at random.
+        Big spice waves stay single, and the copy doesn't count towards the Chaos waves.
     - A boss halfway through (the user asked, 2026-12-02): when the second well objective ends, one of Vermintide 2's
       four main bosses (Rat Ogre, Stormfiend, Bile Troll, Chaos Spawn) at random, out of sight; the waves go on. The
       breed list is a choice made for the user.

@@ -943,6 +943,10 @@ table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 --   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
 --   The waves go on meanwhile.
 --   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
+--   The pauses before each well objective and after each "crescendo pause" are shorter: between the well objectives they
+--   left about 50 seconds with nothing spawning.
+--   Each small wave from the courtyard's vermin spawners comes twice, from 2 more spawners: between the well objectives
+--   these waves are all that spawns.
 --   The event leaves the conflict director's pacing on, so that the specials director goes on spawning specials during
 --   it: turning the pacing off also stops specials. Well Watch's director has no pacing hordes instead.
 -- These hordes are Vermintide 2's, which have a size for each difficulty.
@@ -950,6 +954,10 @@ local SHORTER_WAITS = {
 	[40] = 20,
 	[80] = 30,
 	[90] = 30,
+}
+local SHORTER_DELAYS = {
+	[8] = 3,
+	[15] = 5,
 }
 local CHAOS_WAVE_EVERY = 3
 local ELITE_SQUADS = {
@@ -1005,6 +1013,8 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 
 	if kind == "continue_when" and SHORTER_WAITS[element.duration] then
 		element.duration = SHORTER_WAITS[element.duration]
+	elseif kind == "delay" and SHORTER_DELAYS[element.duration] then
+		element.duration = SHORTER_DELAYS[element.duration]
 	end
 
 	if kind ~= "control_pacing" then
@@ -1024,6 +1034,10 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 		if well_attack then
 			element.composition_type = "event_courtyard_extra_big_spice"
 			well_attack = false
+		end
+
+		if element.composition_type == "event_courtyard_extra_spice" then
+			add(mixed, table.clone(element))
 		end
 
 		if vermin_waves % CHAOS_WAVE_EVERY == 0 then
