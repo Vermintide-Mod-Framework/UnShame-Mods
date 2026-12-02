@@ -181,14 +181,56 @@ end
 -- The spawners elite squads came from (the large hordes'), and the ones they come from now (the ambush spawners)
 local OLD_SQUAD_SPAWNERS = { "courtyard_a", "courtyard_b", "courtyard_c" }
 local SQUAD_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
--- How long a Chaos warrior has to reach the player, and how near counts as reached
+-- How long a Chaos warrior has to reach the player, and how near counts as reached. A warrior stops some way off to attack, and
+-- others crowd it.
 local REACH_TIME = 60 -- seconds
-local REACH_DISTANCE = 4 -- m
+local REACH_DISTANCE = 7 -- m
+
+-- Puts the player on the navmesh between the wells, where players defend them. Far from all players, the game removes enemies.
+local function stand_between_wells(t)
+	local found = t.on_main_thread(function ()
+		local aggro_system = Managers.state.entity:system("aggro_system")
+		local sum = Vector3.zero()
+		local count = 0
+
+		for _, units in pairs(aggro_system.aggroable_units) do
+			for unit in pairs(units) do
+				if Unit.get_data(unit, "target_type") == "poison_well" then
+					sum = sum + Unit.world_position(unit, 0)
+					count = count + 1
+				end
+			end
+		end
+
+		if count == 0 then
+			return false
+		end
+
+		local nav_world = Managers.state.entity:system("ai_system"):nav_world()
+		local spot = ConflictUtils.get_spawn_pos_on_circle(nav_world, sum * (1 / count), 2, 2, 20)
+
+		if not spot then
+			return false
+		end
+
+		runner.move_player(Managers.player:local_player().player_unit, spot)
+
+		return true
+	end)
+
+	if not found then
+		t.skip("no place on the navmesh between the wells")
+	end
+
+	t.wait(1)
+end
 
 -- A Chaos warrior comes out of each spawner of each id at once, as an event horde's would, and goes for the player. Each one
 -- that doesn't get near the player in time is logged with its spawner. Those of the ids in must_reach have to get there.
 local function warriors_reach_player(ids, must_reach)
 	return function (t)
+		stand_between_wells(t)
+
 		local warriors = t.on_main_thread(function ()
 			local spawner_system = Managers.state.entity:system("spawner_system")
 			local side_id = Managers.state.conflict.default_enemy_side_id
