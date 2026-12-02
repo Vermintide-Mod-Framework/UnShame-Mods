@@ -227,7 +227,7 @@ local function warriors_reach_player(ids, must_reach)
 				local unit = entry.unit
 
 				if unit and HEALTH_ALIVE[unit] then
-					local distance = Vector3.distance(POSITION_LOOKUP[unit], player_position)
+					local distance = Vector3.distance(Unit.local_position(unit, 0), player_position)
 
 					nearest[entry] = math.min(nearest[entry] or math.huge, distance)
 					reached[entry] = reached[entry] or distance < REACH_DISTANCE
@@ -237,11 +237,18 @@ local function warriors_reach_player(ids, must_reach)
 
 		for _, entry in ipairs(warriors) do
 			local unit = entry.unit
-			local where = unit and Unit.alive(unit) and POSITION_LOOKUP[unit]
+			local where = unit and t.on_main_thread(function ()
+				if Unit.alive(unit) then
+					local position = Unit.local_position(unit, 0)
+
+					return { Vector3.x(position), Vector3.y(position), Vector3.z(position) }
+				end
+			end)
 			local state = not unit and "never spawned"
 				or reached[entry] and "reached the player"
-				or string.format("didn't reach the player: nearest %.1f m, now at (%.1f, %.1f, %.1f)", nearest[entry] or -1,
-					where and Vector3.x(where) or 0, where and Vector3.y(where) or 0, where and Vector3.z(where) or 0)
+				or where and string.format("didn't reach the player: nearest %.1f m, now at (%.1f, %.1f, %.1f)", nearest[entry] or -1,
+					where[1], where[2], where[3])
+				or string.format("didn't reach the player: nearest %.1f m, then died", nearest[entry] or -1)
 
 			t.log("%s: %s", entry.name, state)
 
