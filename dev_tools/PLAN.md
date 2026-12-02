@@ -26,8 +26,9 @@ runner. Choices the user made:
   uses them from here.
 - [x] Well Watch's suite in the Mini-Missions mod (`scripts/mods/mini_missions_v1_port/tests/well_watch.lua`), with no weapon and the
   level's key from the Custom Missions mod.
-- [ ] The mod in the game's mod list (`user_settings.config`, which the launcher writes), above the Unreal Tournament extras mod.
-- [ ] Checked in the game: one Unreal Tournament suite and Well Watch's.
+- [x] The mod in the game's mod list (`user_settings.config`, which the launcher writes), above the Unreal Tournament extras mod.
+- [x] Checked in the game (2026-12-02): `effects` (1 passed) and `well_watch` (2 passed, run with the player's career as a suite
+  of no weapon).
 - The mods that use this one don't check that they are below it in the load order (the user said not to handle a wrong order).
 - A mod adds its tests (and the Unreal Tournament extras mod its part of /allammo and /recharge) only when this mod is there (the
   user asked for that), so it works without it.
