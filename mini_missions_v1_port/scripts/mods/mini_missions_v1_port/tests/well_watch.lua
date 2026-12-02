@@ -1,7 +1,8 @@
--- Checks that rats keep attacking a well in Well Watch. It is a suite of the Developer Tools mod's test runner (dev_tools), which
--- the mod adds it to when that mod is loaded. Run it with /test well_watch.
+-- Well Watch's tests: rats keep attacking a well, the hidden spawners are on the navmesh, and enemies from the event's spawners
+-- reach the players. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
+-- is loaded. Run it with /test well_watch.
 --
--- Slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
+-- For the well attacks, slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
 -- rats that attack wells: clan rats leave wells alone (their breed's perception_exceptions), in Vermintide 1 too. The test counts
 -- each rat's hits on the well. Every few seconds it logs, for each rat, what its next attack needs: its target, whether
 -- it sees the target, whether it has a slot at it, its attack cooldown and how far away the target is.
@@ -178,59 +179,70 @@ local function keeps_attacking(breed_name, count)
 	end
 end
 
--- The spawners elite squads come from (the ambush spawners)
+-- The spawners elite squads come from (the ambush spawners), and the ones the rat waves come from
 local SQUAD_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
--- How long a Chaos warrior has to reach the player, and how near counts as reached. A warrior stops some way off to attack, and
--- others crowd it.
+local RAT_SPAWNERS = { "courtyard_vermin", "courtyard_a", "courtyard_b", "courtyard_c" }
+-- How long an enemy has to reach the player, and how near counts as reached. An enemy stops some way off to attack, and others
+-- crowd it. Slave rats go for the wells instead, so near a well counts too.
 local REACH_TIME = 60 -- seconds
 local REACH_DISTANCE = 7 -- m
+-- How far above and below a spawner the game looks for the navmesh when an enemy appears there without a spawn animation
+-- (BTSpawningAction.run): on it within this, the enemy stands there; below it within the fall distance, it falls there; with
+-- none, it is killed.
+local ON_NAVMESH_DISTANCE = 0.5 -- m
+local FALL_DISTANCE = 20 -- m
 
 -- Puts the player on the navmesh between the wells, where players defend them. Far from all players, the game removes enemies.
+-- Returns where the wells are, as { x, y, z } each.
 local function stand_between_wells(t)
-	local found = t.on_main_thread(function ()
+	local wells = t.on_main_thread(function ()
 		local aggro_system = Managers.state.entity:system("aggro_system")
 		local sum = Vector3.zero()
-		local count = 0
+		local list = {}
 
 		for _, units in pairs(aggro_system.aggroable_units) do
 			for unit in pairs(units) do
 				if Unit.get_data(unit, "target_type") == "poison_well" then
-					sum = sum + Unit.world_position(unit, 0)
-					count = count + 1
+					local position = Unit.world_position(unit, 0)
+
+					sum = sum + position
+					list[#list + 1] = { Vector3.x(position), Vector3.y(position), Vector3.z(position) }
 				end
 			end
 		end
 
-		if count == 0 then
-			return false
+		if #list == 0 then
+			return nil
 		end
 
 		local nav_world = Managers.state.entity:system("ai_system"):nav_world()
-		local spot = ConflictUtils.get_spawn_pos_on_circle(nav_world, sum * (1 / count), 2, 2, 20)
+		local spot = ConflictUtils.get_spawn_pos_on_circle(nav_world, sum * (1 / #list), 2, 2, 20)
 
 		if not spot then
-			return false
+			return nil
 		end
 
 		runner.move_player(Managers.player:local_player().player_unit, spot)
 
-		return true
+		return list
 	end)
 
-	if not found then
+	if not wells then
 		t.skip("no place on the navmesh between the wells")
 	end
 
 	t.wait(1)
+
+	return wells
 end
 
--- A Chaos warrior comes out of each spawner of each id at once, as an event horde's would, and has to get near the player in
--- time. Where each one got to is logged with its spawner.
-local function warriors_reach_player(ids)
+-- An enemy of the breed comes out of each spawner of each id at once, as an event horde's would, and has to get near the
+-- player or a well in time. Where each one got to is logged with its spawner.
+local function enemies_reach_player(breed_name, ids)
 	return function (t)
-		stand_between_wells(t)
+		local wells = stand_between_wells(t)
 
-		local warriors = t.on_main_thread(function ()
+		local enemies = t.on_main_thread(function ()
 			local spawner_system = Managers.state.entity:system("spawner_system")
 			local side_id = Managers.state.conflict.default_enemy_side_id
 			local list = {}
@@ -246,7 +258,7 @@ local function warriors_reach_player(ids)
 					local extension = ScriptUnit.extension(spawner, "spawner_system")
 
 					spawner_system._active_spawners[spawner] = extension
-					extension:on_activate({ "chaos_warrior" }, side_id, nil, {
+					extension:on_activate({ breed_name }, side_id, nil, {
 						spawned_func = function (unit)
 							entry.unit = unit
 						end,
@@ -264,11 +276,16 @@ local function warriors_reach_player(ids)
 		t.watch(REACH_TIME, function ()
 			local player_position = Unit.local_position(Managers.player:local_player().player_unit, 0)
 
-			for _, entry in ipairs(warriors) do
+			for _, entry in ipairs(enemies) do
 				local unit = entry.unit
 
 				if unit and HEALTH_ALIVE[unit] then
-					local distance = Vector3.distance(Unit.local_position(unit, 0), player_position)
+					local position = Unit.local_position(unit, 0)
+					local distance = Vector3.distance(position, player_position)
+
+					for _, well in ipairs(wells) do
+						distance = math.min(distance, Vector3.distance(position, Vector3(well[1], well[2], well[3])))
+					end
 
 					nearest[entry] = math.min(nearest[entry] or math.huge, distance)
 					reached[entry] = reached[entry] or distance < REACH_DISTANCE
@@ -276,7 +293,7 @@ local function warriors_reach_player(ids)
 			end
 		end)
 
-		for _, entry in ipairs(warriors) do
+		for _, entry in ipairs(enemies) do
 			local unit = entry.unit
 			local where = unit and t.on_main_thread(function ()
 				if Unit.alive(unit) then
@@ -293,15 +310,51 @@ local function warriors_reach_player(ids)
 
 			t.log("%s: %s", entry.name, state)
 
-			t.expect(reached[entry], "the Chaos warrior from %s didn't reach the player", entry.name)
+			t.expect(reached[entry], "the %s from %s didn't reach the player", breed_name, entry.name)
 
 			if unit then
 				t.remove(unit)
 			end
 		end
 
-		t.expect(#warriors > 0, "no spawners with ids %s", table.concat(ids, ", "))
+		t.expect(#enemies > 0, "no spawners with ids %s", table.concat(ids, ", "))
 	end
+end
+
+-- Each hidden spawner has the navmesh where it puts enemies. Specials that find no hidden place on the navmesh appear at a
+-- hidden spawner instead, whatever its id, and the hordes' enemies without a spawn animation appear at one too.
+local function hidden_spawners_on_navmesh(t)
+	local results = t.on_main_thread(function ()
+		local spawner_system = Managers.state.entity:system("spawner_system")
+		local nav_world = Managers.state.entity:system("ai_system"):nav_world()
+		local list = {}
+
+		for spawner in pairs(spawner_system:hidden_spawners_lookup()) do
+			local position = Unit.local_position(spawner, 0)
+			local on_mesh = GwNavQueries.triangle_from_position(nav_world, position, ON_NAVMESH_DISTANCE, ON_NAVMESH_DISTANCE)
+			local below, altitude = GwNavQueries.triangle_from_position(nav_world, position, 0, FALL_DISTANCE)
+
+			list[#list + 1] = {
+				name = string.format("%s at (%.1f, %.1f, %.1f)", Unit.get_data(spawner, "terror_event_id") or "?", Vector3.x(position),
+					Vector3.y(position), Vector3.z(position)),
+				on_mesh = on_mesh,
+				fall = below and Vector3.z(position) - altitude,
+			}
+		end
+
+		return list
+	end)
+
+	for _, spawner in ipairs(results) do
+		if not spawner.on_mesh then
+			t.log("%s: %s", spawner.name, spawner.fall and string.format("no navmesh, enemies fall %.1f m", spawner.fall)
+				or "no navmesh below, enemies are killed")
+		end
+
+		t.expect(spawner.on_mesh, "the hidden spawner %s is off the navmesh", spawner.name)
+	end
+
+	t.expect(#results > 0, "no hidden spawners")
 end
 
 -- Adds the suite to the Developer Tools' runner. The level is Well Watch by the key the game knows it by.
@@ -323,8 +376,21 @@ return function (test_runner, level_key)
 				run = keeps_attacking("skaven_slave", 12),
 			},
 			{
+				name = "hidden spawners are on the navmesh",
+				run = hidden_spawners_on_navmesh,
+			},
+			{
 				name = "chaos warriors from the elite squads' spawners reach the player",
-				run = warriors_reach_player(SQUAD_SPAWNERS),
-			},		},
+				run = enemies_reach_player("chaos_warrior", SQUAD_SPAWNERS),
+			},
+			{
+				name = "clan rats from the rat waves' spawners reach the player",
+				run = enemies_reach_player("skaven_clan_rat", RAT_SPAWNERS),
+			},
+			{
+				name = "slave rats from the rat waves' spawners reach the player or a well",
+				run = enemies_reach_player("skaven_slave", RAT_SPAWNERS),
+			},
+		},
 	})
 end
