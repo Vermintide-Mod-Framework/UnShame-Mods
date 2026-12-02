@@ -254,6 +254,18 @@ mod:hook(AILineOfSightExtension, "has_line_of_sight", function (func, self, unit
 	return not hit or Actor.unit(hit_actor) == target, 1
 end)
 
+-- A rat attacks a well with the game's pouring animation, which signals when the attack is finished but has no attack
+-- cooldown signal. On Champion and higher difficulties an attack only ends after both, so a rat poured once and then stood
+-- at the well. The cooldown signal is given with the finished one, as other attacks do.
+mod:hook_safe(AnimationCallbackTemplates.server, "anim_cb_attack_finished", function (unit)
+	local blackboard = BLACKBOARDS[unit]
+	local target = blackboard and blackboard.attacking_target
+
+	if target and Unit.alive(target) and Unit.get_data(target, "target_type") == "poison_well" then
+		blackboard.anim_cb_attack_cooldown = true
+	end
+end)
+
 -- When a well is destroyed, the level's flow starts the poison cloud of a poison_wind unit. Vermintide 2 still has that
 -- unit, but not the area damage template its data names, so the template is Vermintide 1's. It is Vermintide 1's poison
 -- cloud, which damages players inside it every interval, except that it never ends. Its effects use the client code of

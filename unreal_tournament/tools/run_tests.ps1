@@ -8,7 +8,8 @@
 #   run_tests.ps1 -Build -Reload          without a suite: builds, and reloads the mods in the running game
 #
 #   -Build   builds both mods first (vmb build, from the mods folder)
-#   -Reload  reloads the mods in the game (Ctrl+Shift+R, the framework's hotkey) and waits for the reload to show in the log
+#   -Reload  reloads the mods in the game (Ctrl+Shift+R, the framework's hotkey), waits for the reload to show in the log, and then
+#            -ReloadSettleSeconds (25) for the mods to load again
 #
 # If the game is not running, it is started first (start_game.ps1) and taken to the Keep, so this one script does everything.
 # Exit codes: 0 all passed, 1 a test failed, 2 timed out (no new result for -TimeoutSeconds), 3 the game crashed.
@@ -22,7 +23,10 @@ param(
     [switch]$Build,
     [switch]$Reload,
     [int]$TimeoutSeconds = 600,
-    [int]$ReloadWaitSeconds = 15
+    [int]$ReloadWaitSeconds = 15,
+    # How long the mods take to load again after the reload starts. Mods with levels take longer (Vermintide 1 Mini-Missions took
+    # 10 s), and a test command sent before they are back runs in the middle of the reload.
+    [int]$ReloadSettleSeconds = 25
 )
 
 $ErrorActionPreference = "Stop"
@@ -182,8 +186,8 @@ function Reload-Mods {
         Write-Host "No reload in the log after $ReloadWaitSeconds seconds. Going on anyway."
     }
 
-    # The reload takes a few seconds to put the mods back
-    Start-Sleep -Seconds 8
+    # The reload takes a while to put the mods back
+    Start-Sleep -Seconds $ReloadSettleSeconds
 }
 
 # What the log says about a crash: the Lua error and the crash dump

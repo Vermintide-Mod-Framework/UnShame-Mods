@@ -4,7 +4,8 @@ local ut = get_mod("unreal_tournament")
 -- Checks that rats keep attacking a well in Well Watch, a level of the Vermintide 1 Mini-Missions mod
 -- (mini-missions-v1-port), which has to be enabled. Run it with /ut_test well_watch.
 --
--- Rats are spawned around the well nearest to the player and pick their targets as the game's rats do. The test counts
+-- Slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
+-- rats that attack wells: clan rats leave wells alone (their breed's perception_exceptions), in Vermintide 1 too. The test counts
 -- each rat's hits on the well. Every few seconds it logs, for each rat, what its next attack needs: its target, whether
 -- it sees the target, whether it has a slot at it, its attack cooldown and how far away the target is.
 
@@ -201,10 +202,6 @@ runner.add_suite({
 		{
 			name = "a crowd of slave rats keeps attacking a well",
 			run = keeps_attacking("skaven_slave", 12),
-		},
-		{
-			name = "clan rats keep attacking a well",
-			run = keeps_attacking("skaven_clan_rat", 4),
 		},
 	},
 })

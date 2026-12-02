@@ -291,7 +291,14 @@ Rules for every step:
 - [x] Rats attacking the wells: Vermintide 2's AI line of sight (`AILineOfSightExtension.has_line_of_sight`) is false for
   anything without a breed, so rats took the wells' slots but never attacked (their attack needs `has_line_of_sight`).
   The mod hooks it: a `poison_well` target is seen when a ray from the rat hits nothing else, as for characters. Editor
-  test runs don't load mods, so there the rats still don't attack. Not yet checked in a game with the mod.
+  test runs don't load mods, so there the rats still don't attack.
+- [x] Rats attacking a well only once (2026-12-02): a slave rat's attack on a well is the state machine's `poison_well`
+  state, whose timeline has `anim_cb_attack_finished` and `anim_cb_damage` but no `anim_cb_attack_cooldown`. On Champion
+  and higher (`BreedTweaks.attack_finished_duration`), `BTAttackAction` ends only after both, so each rat poured once and
+  stayed in its attack. Vermintide 1's attack ended on `attack_finished` alone. The mod sets `anim_cb_attack_cooldown`
+  when a rat finishes an attack on a well. Checked with the UT extras mod's `well_watch` suite (`/ut_test well_watch`,
+  Legend): 4 and 12 slave rats, each rat with a slot hits a well about every 1.6 s. Clan rats leave wells alone
+  (`perception_exceptions`), in Vermintide 1 too.
 - [x] Well Watch's three locations (`location_courtyard_leftwell`, `_rightwell`, `_courtyard`), which the flow registers:
   in `well_watch/level_settings.lua`, from which the game makes its network list of locations in test runs, and the mod
   adds them to it. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.
