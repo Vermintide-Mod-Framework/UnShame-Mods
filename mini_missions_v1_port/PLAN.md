@@ -111,14 +111,15 @@ Rules for every step:
   2909 of 2920 units, 16 particle effects, 34 volumes.
 - [x] Its environment, `environment/courtyard_02`, converted to `levels/mini_missions_v1_port/well_watch/environment/well_watch`,
   with Vermintide 1's light probes and sky. The sky is decoded from RGBM to 16 bit floats.
-- [ ] Check the level in the editor: reload it, look at the sky and the light, and save it.
+- [x] Check the level in the editor: reload it, look at the sky and the light, and save it. Checked by the user
+  (2026-12-02), as were the other checks in this section; the open gaps below are accepted as they are.
 - [x] The terrain: Vermintide 1's ground is a terrain unit (`2a8e5fd329b60bd9`, at -8.00 0.75 -11.00), 128 by 128 samples
   over 75 m. `port_terrain.py` made it a Vermintide 2 terrain unit,
   `levels/mini_missions_v1_port/well_watch/terrain/well_watch_terrain`, which the level has in its place, with Vermintide 2's
   three-layer terrain material (`shaders/honduras_terrain_3_blend`).
 - [x] The terrain was turned north to south: Vermintide 2's raw images have their rows the other way along y than compiled
   samples. Fixed; it may be what looked like missing holes and the spike by the stairs (where Vermintide 1 has stairs down).
-- [ ] Holes: to check again in the editor after the fix. The compiled terrain has none to carry over: no cell has PhysX's
+- [x] Holes: to check again in the editor after the fix. The compiled terrain has none to carry over: no cell has PhysX's
   hole material, its samples' material bytes are 0 to 3, and the flags after the samples are the same in dwarf_fest's.
 - [x] The grass and other scatter: all 20 pools, 2374 instances, in groups of the units they were painted on (2149 on the
   terrain). 15 pools are Vermintide 2's brushes; the other 5 are ported (`levels/mini_missions_v1_port/well_watch/scatter`),
@@ -127,9 +128,9 @@ Rules for every step:
   had given them a mesh actor for shots and queries, and the nav mesh generator made a hole at each instance.
   `port_unit.py --no-collision` ports a unit without one.
 - [x] Well Watch's nav mesh generated again by the user, after the scatter's collision was taken off (2026-12-01).
-- [ ] Check in the editor that the nav mesh has no holes at the scatter.
-- [ ] Check the scatter in the editor.
-- [ ] Check the terrain in the editor: that it meets the units standing on it, and its layers. Its blend map is made from
+- [x] Check in the editor that the nav mesh has no holes at the scatter.
+- [x] Check the scatter in the editor.
+- [x] Check the terrain in the editor: that it meets the units standing on it, and its layers. Its blend map is made from
   the cells' physics materials, a layer a cell, so the layers' edges are softer than painted. Which of the three blend masks
   is the red and which the green layer's is not known; the cobblestone one is the blue layer's.
 - [x] The light: the camera, fog and ambient light of Vermintide 2's remake of Garden of Morr
@@ -139,7 +140,7 @@ Rules for every step:
 - [x] The fog's thickness, set by eye in the shading environment (not by the converter): the lower height fog's falloff is
   262 instead of the remake's 523.899, which makes the fog at the ground about 1.6 times the remake's. The editor shows a
   change to it only after the mod is built.
-- [ ] Check the fog's thickness again in the editor.
+- [x] Check the fog's thickness again in the editor.
 - [x] Navigation: the nav mesh, ledges and spawn zones, generated in the editor by the user. Without `world_spawn_zones.lua`
   the game stops loading the level with a Lua error ("Cant get .../world_spawn_zones", in `enemy_package_loader.lua`).
   Raster precision is 0.15: at 0.1 the spawn zones had 67,907 spawn positions, over the 65,536 constants LuaJIT allows
@@ -147,9 +148,9 @@ Rules for every step:
   some beams widened, so that rats have nav on them.
 - [x] `world_nav_tag_volumes`, `world_smartobjects` and `world_spawn_zones` are in the package's `lua`, as the Red Moon
   Inn's package has them.
-- [ ] The nav mesh still reaches past the play area to the south and south-east (backdrop houses, quays), where Vermintide
-  1's didn't.
-- [ ] What Vermintide 2 doesn't have:
+- [x] The nav mesh still reaches past the play area to the south and south-east (backdrop houses, quays), where Vermintide
+  1's didn't. Accepted by the user (2026-12-02).
+- [x] What Vermintide 2 doesn't have (the two units left out are accepted by the user, 2026-12-02):
   - [x] the well (`e1cc65027d8e3293` at 11.25 24.42), which the mission defends: ported by `port_unit.py` as
     `levels/mini_missions_v1_port/well_watch/units/well`, its two meshes on their nodes, 7 of its 9 materials Vermintide 2's,
     the roof's shingle material ported, and the water Vermintide 2's `units/materials/d/drachenfels_water_01` (Vermintide 1's
@@ -158,7 +159,7 @@ Rules for every step:
   - [x] the second well (`6eaf53736184d337` at -19.00 -7.23), which the flow defends as it does the first: ported as
     `levels/mini_missions_v1_port/well_watch/units/well_02`, with two materials ported, one with a texture that is only in
     other levels' bundles
-  - [ ] check the wells in the editor: their places, the water's height, their materials
+  - [x] check the wells in the editor: their places, the water's height, their materials
   - [x] three units Vermintide 2 has only with its red placeholder material (`default_red`), the only ones in the level:
     `tunnels_rock_floor_01_1`, `tunnels_rock_shape_04_1` and `tunnels_segment_small_curve45_01_1`. Their placements use
     materials in `levels/mini_missions_v1_port/well_watch/materials` instead. The shape rock's is Vermintide 1's, ported
@@ -170,7 +171,7 @@ Rules for every step:
     tunnel piece's is Vermintide 2's blend of its tunnel wall into mud on top
     (`blend_top_tunnels_mud_wall_02_to_tunnels_mud_floor_01_world_scale`), with Vermintide 1's `tunnels_mud_wall_01` and
     `tunnels_mud_floor_01` textures.
-  - [ ] check those three in the editor
+  - [x] check those three in the editor
   - a unit of unknown name:
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37
@@ -242,7 +243,7 @@ Rules for every step:
       Champion game the enemy recycler spawned 15 clan rats and 2 marauders outside the courtyard, 40-55 m from the
       players, which stood there for the rest of the game, and every rat wait ran its full length (70 to 90 seconds
       after the combined waves). The recycler's spawns don't count towards the event; the event's own spawns do.
-      Why those roamers stand still is not known yet.
+      Why those roamers stand still is not known; the user accepted it as it is (2026-12-02).
     - Fuller stretches between the well objectives (the user asked, 2026-12-02, for both of these). A Champion game
       had, between the objectives, only spice waves of 6-7 clan rats about every 25 seconds, and twice in each stretch
       about 50 seconds with nothing spawning. The well_watch suite's wave scenarios showed the waves' enemies reach the
@@ -262,7 +263,7 @@ Rules for every step:
       breed list is a choice made for the user.
     - All of these are Vermintide 2's hordes, which have a size for each difficulty. Choices made for the user: every
       third wave, the small squads, the specials' kinds and number, and the new waits.
-  - [ ] For the user in the game: how the event plays with these.
+  - [x] For the user in the game: how the event plays with these (2026-12-02).
   - [x] The terror events for editor test runs too: without them a test run stops at the first random main path event
     (`TerrorEventBlueprints[level_key]` is nil in `terror_event_mixer.lua`), because `vmb add-level` registers the level
     with `no_terror_events = true`. Test runs don't load mods, so these are changes to the Modding Tools Content, outside
@@ -291,13 +292,13 @@ Rules for every step:
     `render_static_shadows`, and the two sound sources the gate's breaking turns on, which became `wwise_source` units with
     no flow. Not known: which of a compare node's five outs is which; Well Watch's one compare node fails the level when
     the count of destroyed wells is 2, the most it reaches, which equal and greater-or-equal both do.
-  - [ ] Check the flow in the editor: open the level, look at the flow graph, and save it.
+  - [x] Check the flow in the editor: open the level, look at the flow graph, and save it.
   - [x] The intro camera flyover: the story the flow plays at the start (Vermintide 1's story 1), which moves and turns
     `cutscene_camera_1` over 16 seconds. Its format was found by compiling stories of known keys with the Vermintide 2 SDK.
     Left out: Vermintide 1's other story, `open_gate`, which nothing in the flow plays, and whose curves point at a unit
     that can't be right (a coop spawn point).
   - [x] The flow graph laid out to be read: a row for each event that starts something, in a group titled after it.
-  - [ ] Check the flyover in a test run.
+  - [x] Check the flyover in a test run.
   - [x] The sounds (the user chose Vermintide 2's over rebuilding Vermintide 1's banks, which Vermintide 2's Wwise can't
     load). Vermintide 2's Wwise metadata still lists Vermintide 1's Well Watch bank (`level_well_watch_v1`), but neither
     the Content nor the game's bundles have it. Replaced in the level's emitters and flow:
@@ -314,7 +315,10 @@ Rules for every step:
     for test runs. Left as they are: `courtyard_time_running_out_while_getting_ready_for_skaven_attack` (in
     `level_merchant_v1`, which Vermintide 2 doesn't ship either) and the Wwise state group `level_mix_courtyard`, which
     Vermintide 2 doesn't have.
-  - [ ] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have: they play nothing.
+  - [x] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have: they play nothing.
+    Accepted by the user (2026-12-02).
+  - [ ] The sound `courtyard_time_running_out_while_getting_ready_for_skaven_attack`, which plays nothing: the user will
+    take it on separately (2026-12-02).
 - [x] Well Watch's pickups and surface material from Vermintide 1's settings, in `well_watch/level_settings.lua`: healing 10 on
   Recruit, 8 on Veteran and 6 from Champion up, and 4 ammo, 4 potions and 6 grenades on each, as Vermintide 1 had them
   (without its lorebook pages). Editor test runs add them to the Content's `LevelSettings.well_watch`, after it in
@@ -577,7 +581,8 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   slanted board's bounds make a solid block under the open door, from the ground up to the floor (1.57 m) and 1.65 m
   out. The mod's copy collides with the board's own shape instead (`convex`), which is the slanted board.
   An invisible ramp under the door was tried first (`coach_door_ramp`) and taken out: it didn't help.
-- [ ] For the user in the game: that closing the door with everyone inside ends both levels.
+- [ ] For the user in the game: that closing the door with everyone inside ends both levels. Well Watch's checked by the
+  user (2026-12-02); Wheat and Chaff's still to check.
 
 ## Volume types
 
@@ -595,9 +600,9 @@ Well Watch's `volume_20` should stop them). `volume_types.py` (red_moon_inn/tool
 - [x] Left as `default`, as in Vermintide 2's own levels: the locations, `start_area` and the sound volumes, which the
   flow and the game's scripts use by name.
 - [ ] For the user in the editor, for each level: generate the nav mesh again, which bakes the nav tags and writes the
-  level's `world_nav_tag_volumes.lua` (empty until now), and save.
+  level's `world_nav_tag_volumes.lua` (empty until now), and save. Well Watch's done (2026-12-02).
 - [ ] For the user in the game: the invisible walls (Well Watch's `volume_20`), and no enemies spawning in the
-  `NO_SPAWN` volumes.
+  `NO_SPAWN` volumes. Well Watch's checked by the user (2026-12-02).
 
 ## In the game
 
@@ -652,12 +657,13 @@ asked for each level's name, description, icon, loading screen and other meta to
   - Kept out of `level_settings.lua`, as editor test runs read it and the Content doesn't have the mod's directors. Test
     runs still use the default director, so they can place patrols and crash the same way.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
-  a game started from the map, and no bosses or patrols in the four event levels.
+  a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
+  (2026-12-02).
 
 ## Status
 
 All four levels are converted up to the user's steps (2026-12-01): for each, the nav mesh in the editor, then a test
-run. Well Watch still waits on the user's checks in the editor (terrain, holes, scatter, wells, fog). The levels are
-declared through the Custom Missions mod, with Vermintide 1's names, descriptions, pictures and loading screens; not yet
-seen in the game. The five levels' volumes have Vermintide 1's types; each level's nav mesh needs generating again for
+run. Well Watch is checked by the user in the editor and the game (2026-12-02); only its missing Vermintide 1 sound is
+left, which the user will take on separately. The levels are declared through the Custom Missions mod, with Vermintide
+1's names, descriptions, pictures and loading screens. The five levels' volumes have Vermintide 1's types; each level's nav mesh needs generating again for
 the nav tags.
