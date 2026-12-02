@@ -207,8 +207,11 @@ Rules for every step:
       Vermintide 1's event turned the pacing off (`control_pacing`, which sets it to 0). The event leaves that step out.
       Turning the pacing on would also start the pacing's hordes, which come every 0 seconds with
       `PacingSettings.disabled`, so Well Watch has its own director, `vt1_well_watch`: Vermintide 1's
-      `event_level_with_roaming` with Vermintide 2's `HordeSettings.disabled`, which stops pacing hordes but not event
-      hordes (they only take its compositions). Vermintide 1's `courtyard_specials_off` still pauses specials for the
+      `event_level_with_roaming` with the default horde settings marked `disabled`, which stops pacing hordes but not
+      event hordes (they only take its compositions). Vermintide 2's own `HordeSettings.disabled` crashed the first event
+      horde (2026-12-02, `horde_spawner.lua`, "attempt to index a nil value"): it is a deep copy made when the game loads,
+      before the mod adds its hordes, so it has no `event_courtyard_extra_spice`. The mod's copy points at the game's
+      live composition lists. Vermintide 1's `courtyard_specials_off` still pauses specials for the
       event's first 40 seconds.
     - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
       is kept. More rats may be alive when the next wave comes (the user asked, 2026-12-02): 14 clan rats instead of 8,
