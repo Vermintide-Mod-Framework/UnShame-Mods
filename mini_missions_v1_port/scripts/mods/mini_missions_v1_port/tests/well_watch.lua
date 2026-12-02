@@ -334,11 +334,15 @@ local function hidden_spawners_on_navmesh(t)
 			local on_mesh = GwNavQueries.triangle_from_position(nav_world, position, ON_NAVMESH_DISTANCE, ON_NAVMESH_DISTANCE)
 			local below, altitude = GwNavQueries.triangle_from_position(nav_world, position, 0, FALL_DISTANCE)
 
+			-- The nearest place on the navmesh, for moving the spawner there
+			local nearest = not on_mesh and GwNavQueries.inside_position_from_outside_position(nav_world, position, 3, 3, 5, 0.3)
+
 			list[#list + 1] = {
-				name = string.format("%s at (%.1f, %.1f, %.1f)", Unit.get_data(spawner, "terror_event_id") or "?", Vector3.x(position),
+				name = string.format("%s at (%.2f, %.2f, %.2f)", Unit.get_data(spawner, "terror_event_id") or "?", Vector3.x(position),
 					Vector3.y(position), Vector3.z(position)),
 				on_mesh = on_mesh,
 				fall = below and Vector3.z(position) - altitude,
+				nearest = nearest and string.format("(%.2f, %.2f, %.2f)", Vector3.x(nearest), Vector3.y(nearest), Vector3.z(nearest)),
 			}
 		end
 
@@ -347,8 +351,8 @@ local function hidden_spawners_on_navmesh(t)
 
 	for _, spawner in ipairs(results) do
 		if not spawner.on_mesh then
-			t.log("%s: %s", spawner.name, spawner.fall and string.format("no navmesh, enemies fall %.1f m", spawner.fall)
-				or "no navmesh below, enemies are killed")
+			t.log("%s: %s; nearest navmesh %s", spawner.name, spawner.fall and string.format("no navmesh, enemies fall %.1f m", spawner.fall)
+				or "no navmesh below, enemies are killed", spawner.nearest or "not within 5 m")
 		end
 
 		t.expect(spawner.on_mesh, "the hidden spawner %s is off the navmesh", spawner.name)
