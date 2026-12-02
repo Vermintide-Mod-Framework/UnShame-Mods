@@ -69,8 +69,8 @@ local ut = get_mod("unreal_tournament")
 -- A suite is { name, item (the key of the weapon item), template, slot, careers (the careers it is run for), level (the level it is
 -- run in, if not the default one), fresh_level (the level is loaded again for it), loadout (optional: { [slot] = { [career] = item
 -- key } }, items of other slots put in for the suite and put back after it), place (optional: { level, position, yaw }, where the
--- player is put instead of the level's place in CONFIG.places), scenarios = { { name, run, place (a named place it starts in), basic,
--- every_hero } } }.
+-- player is put instead of the level's place in CONFIG.places), not_in_all (optional: /ut_test all leaves the suite out), scenarios =
+-- { { name, run, place (a named place it starts in), basic, every_hero } } }.
 --
 -- A weapon that each hero has a copy of gives heroes = { { item, template, careers } } instead of item, template and careers. The
 -- first career of the first hero runs every scenario. The first career of each other hero runs the scenarios marked every_hero (what
@@ -1997,7 +1997,14 @@ function runner.start(names, career)
 	end
 
 	if #names == 1 and names[1] == "all" then
-		names = table.keys(runner.suites)
+		names = {}
+
+		for name, suite in pairs(runner.suites) do
+			if not suite.not_in_all then
+				names[#names + 1] = name
+			end
+		end
+
 		table.sort(names)
 	end
 
