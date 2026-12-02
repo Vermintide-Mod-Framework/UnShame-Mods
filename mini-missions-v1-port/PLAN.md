@@ -180,8 +180,11 @@ Rules for every step:
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
   - [x] The two courtyard hordes are Vermintide 2's (the user asked to align them with Vermintide 2, 2026-12-02):
     `event_courtyard_extra_spice` is a copy of `event_extra_spice_small` and `event_courtyard_extra_big_spice` of
-    `event_extra_spice_medium`. They have Vermintide 1's two variants with the same weights (25 and 2, 10 and 3), sized
-    for each difficulty, and on Legend about Vermintide 1's size. Black Powder uses them too.
+    `event_extra_spice_large`. They have Vermintide 1's two variants with the same weights (25 and 2, 10 and 3), sized
+    for each difficulty; the large one also has Vermintide 1's variant names (`plain`, `lotsofvermin`). Black Powder
+    uses them too. The big one was `event_extra_spice_medium` (about Vermintide 1's size on Legend) until the user found
+    the waves between the objectives too thin (2026-12-02): large is 22-24 clan rats and 3 stormvermin patrol leaders on
+    Legend.
   - [x] Chaos waves, elite squads and shorter waits, as Vermintide 2's Back to Ubersreik does with Vermintide 1's levels
     (the user asked, 2026-12-01, for Well Watch first). After the Onslaught changes, `terror_events.lua` remakes
     `courtyard_rolling_event`:

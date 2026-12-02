@@ -17,9 +17,9 @@ end
 
 -- Well Watch and Black Powder: Vermintide 1's two courtyard hordes are Vermintide 2's extra spice hordes, which have the
 -- same two variants with the same weights (clan rats, or fewer clan rats with stormvermin patrol leaders), sized for each
--- difficulty. On Legend they are about Vermintide 1's size.
+-- difficulty. The big one is the large extra spice horde, which also has Vermintide 1's variant names.
 HordeCompositions.event_courtyard_extra_spice = table.clone(HordeCompositions.event_extra_spice_small)
-HordeCompositions.event_courtyard_extra_big_spice = table.clone(HordeCompositions.event_extra_spice_medium)
+HordeCompositions.event_courtyard_extra_big_spice = table.clone(HordeCompositions.event_extra_spice_large)
 
 -- Waterfront: Onslaught's hordes, on every difficulty
 HordeCompositions.event_docks_warehouse_extra_spice = every_difficulty({
