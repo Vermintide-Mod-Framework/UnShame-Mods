@@ -1,6 +1,6 @@
 common = {
 	input = {
-		filename = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+		filename = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 	}
 	output = {
 		apply_processing = false

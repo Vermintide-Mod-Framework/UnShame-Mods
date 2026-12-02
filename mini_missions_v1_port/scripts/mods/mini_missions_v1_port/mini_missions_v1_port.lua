@@ -9,13 +9,11 @@ local LEVELS = {
 	waterfront = "levels/mini_missions_v1_port/waterfront",
 	wheat_and_chaff = "levels/mini_missions_v1_port/wheat_and_chaff",
 	black_powder = "levels/mini_missions_v1_port/black_powder",
-	man_the_ramparts = "levels/mini_missions_v1_port/man_the_ramparts",
 }
 
--- The levels' order on Vermintide 1's map
+-- The levels' order on Vermintide 1's map. Man the Ramparts (7) is in its own mod for now.
 local MAP_ORDER = {
 	black_powder = 5,
-	man_the_ramparts = 7,
 	wheat_and_chaff = 9,
 	well_watch = 11,
 	waterfront = 12,
@@ -57,31 +55,6 @@ local CONFLICT_DIRECTORS = {
 		boss = BossSettings.disabled,
 		horde = NO_PACING_HORDES,
 	}),
-	-- Man the Ramparts' own pacing, and a rat ogre at one of the level's boss gizmos. Vermintide 1 could send a storm
-	-- vermin patrol from a gizmo instead, but Vermintide 2's patrols walk the level's patrol routes, which it doesn't
-	-- have, so that is left out.
-	vt1_city_wall = conflict_director({
-		pacing = PacingSettings.city_wall,
-		boss = {
-			disabled = false,
-			boss_events = {
-				chance_of_encampment = 0,
-				debug_color = "deep_sky_blue",
-				name = "boss_events",
-				terror_events_using_packs = false,
-				events = {
-					"event_boss",
-					"nothing",
-				},
-				event_lookup = {
-					event_boss = {
-						"boss_event_rat_ogre",
-					},
-				},
-			},
-			rare_events = BossSettings.default.rare_events,
-		},
-	}),
 }
 
 -- The game sets up which breeds each conflict director can spawn when it loads its own (conflict_settings.lua), so the
@@ -113,16 +86,6 @@ local CONFLICT_SETTINGS = {
 	},
 	black_powder = {
 		conflict_settings = "vt1_event_level_with_roaming",
-	},
-	-- Bosses spawn at the level's boss gizmos, and at most one rat ogre, as in Vermintide 1
-	man_the_ramparts = {
-		conflict_settings = "vt1_city_wall",
-		boss_spawning_method = "hand_placed",
-		boss_events = {
-			max_events_of_this_kind = {
-				event_boss = 1,
-			},
-		},
 	},
 }
 
@@ -167,18 +130,13 @@ local function add_to_lookup(lookup, name)
 end
 
 -- The hordes. The game sets up each horde's weights when it loads its own (conflict_settings.lua), so the mod does that
--- for the mod's hordes, the same way.
-local horde_names = {}
-
-for name in pairs(HordeCompositions) do
-	horde_names[name] = true
-end
-
+-- for the mod's hordes, the same way: for every horde without weights yet. The Man the Ramparts mod defines two of the
+-- same hordes, so whichever of the two mods loads second replaces them with tables that have none.
 mod:dofile("levels/mini_missions_v1_port/hordes")
 
-for name, composition in pairs(HordeCompositions) do
-	if not horde_names[name] then
-		for _, variants in ipairs(composition) do
+for _, composition in pairs(HordeCompositions) do
+	for _, variants in ipairs(composition) do
+		if not variants.loaded_probs then
 			local weights = {}
 
 			for j, variant in ipairs(variants) do

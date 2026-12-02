@@ -1,0 +1,75 @@
+lod = [
+	{
+		bounding_volume = "g_unit_e7e33e2c_0"
+		name = "lod_0"
+		orientation = "g_unit_e7e33e2c_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_e7e33e2c_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_e7e33e2c_1"
+		name = "lod_1"
+		orientation = "g_unit_e7e33e2c_1"
+		steps = [
+			{
+				renderables = [
+					"g_unit_e7e33e2c_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_02d26441 = "units/materials/b/blend_generic_brick_rough_01_to_cem_brick_wall_01"
+	m_66808e28 = "units/materials/s/sewer_cornerstone_01_unique"
+	m_6ce34a87 = "units/materials/c/city_wall_cornerstone_01"
+	m_7d7ac34d = "units/materials/c/city_wall_wall_01"
+	m_830103ba = "units/materials/g/generic_wood_beams_01_rotten"
+	m_cee1d68c = "shaders/shadow"
+	m_dc87cd8f = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/m_dc87cd8f"
+	m_e49bfe5b = "units/materials/c/city_wall_wall_02"
+}
+mesh = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_e7e33e2c"
+renderables = {
+	g_unit_e7e33e2c_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_e7e33e2c_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

@@ -85,20 +85,6 @@ local MISSIONS = {
 		mission_template_name = "goal",
 		text = "n/a",
 	},
-
-	-- Man the Ramparts. Its flow also starts mission_city_walls_up, _find_bell, _destroy_bell and _escape, which
-	-- Vermintide 2 has.
-	mission_objective_city_walls_destroy_chains = {
-		collect_amount = 4,
-		mission_template_name = "collect",
-		text = "mission_objective_city_walls_destroy_chains",
-	},
-	-- Counted Vermintide 1's challenge of finishing in time. The flow still starts it.
-	city_wall_timed = {
-		hidden = true,
-		mission_template_name = "goal",
-		text = "n/a",
-	},
 }
 
 for name, mission in pairs(MISSIONS) do

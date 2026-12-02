@@ -25886,7 +25886,7 @@ editor_metadata = {
 		consumeUnitsMode = "All units without gwnavgenexcluded script data"
 		entityHeight = 1.6
 		entityRadius = 0.38
-		generatedNavDataPath = "navigation\\levels\\mini_missions_v1_port\\man_the_ramparts\\world"
+		generatedNavDataPath = "navigation\\levels\\man_the_ramparts_v1_port\\man_the_ramparts\\world"
 		minNavigableSurface = 0.5
 		rasterPrecision = 0.2
 		slopeMax = 60
@@ -65188,7 +65188,7 @@ editor_metadata = {
 		]
 		LastHiddenObjects = [
 		]
-		ShadingEnvironment = "levels/mini_missions_v1_port/man_the_ramparts/environment/man_the_ramparts"
+		ShadingEnvironment = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/man_the_ramparts"
 		SkydomeUnit = "units/skydome/skydome_hdr"
 	}
 	Sounds = [
@@ -93948,7 +93948,7 @@ editor_metadata = {
 			Name = "unit_fdc416a1_vt1_655"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fdc416a1"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -93974,7 +93974,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fdc416a1"
 		}
 		{
 			Cameras = {
@@ -167194,7 +167194,7 @@ editor_metadata = {
 			Name = "city_wall_backdrop_addon_02_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -167220,7 +167220,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 		}
 		{
 			Cameras = {
@@ -252995,7 +252995,7 @@ editor_metadata = {
 			Name = "unit_e7e33e2c_vt1_4652"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_e7e33e2c"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_e7e33e2c"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -253021,7 +253021,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_e7e33e2c"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_e7e33e2c"
 		}
 		{
 			Cameras = {
@@ -254544,7 +254544,7 @@ editor_metadata = {
 			Name = "unit_86997603_vt1_4690"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_86997603"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_86997603"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -254570,7 +254570,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_86997603"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_86997603"
 		}
 		{
 			Cameras = {
@@ -263464,7 +263464,7 @@ editor_metadata = {
 			Name = "unit_fdc416a1_vt1_4913"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fdc416a1"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -263490,7 +263490,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fdc416a1"
 		}
 		{
 			Cameras = {
@@ -283394,7 +283394,7 @@ editor_metadata = {
 			Name = "unit_304ea682_vt1_5411"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_304ea682"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_304ea682"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -283420,7 +283420,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_304ea682"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_304ea682"
 		}
 		{
 			Cameras = {
@@ -283434,7 +283434,7 @@ editor_metadata = {
 			Name = "unit_de017030_vt1_5412"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_de017030"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_de017030"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -283460,7 +283460,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_de017030"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_de017030"
 		}
 		{
 			Cameras = {
@@ -283474,7 +283474,7 @@ editor_metadata = {
 			Name = "unit_61162855_vt1_5413"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_61162855"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_61162855"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -283500,7 +283500,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_61162855"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_61162855"
 		}
 		{
 			Cameras = {
@@ -290946,7 +290946,7 @@ editor_metadata = {
 			Name = "unit_fbbb48eb_vt1_5598"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fbbb48eb"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fbbb48eb"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -290972,7 +290972,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fbbb48eb"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fbbb48eb"
 		}
 		{
 			Cameras = {
@@ -347311,7 +347311,7 @@ editor_metadata = {
 			Name = "city_wall_backdrop_addon_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -347337,7 +347337,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 		}
 		{
 			Cameras = {
@@ -355862,7 +355862,7 @@ editor_metadata = {
 			Name = "city_wall_ground_interior_c_04_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
+			Path = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355888,7 +355888,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
+			Type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
 		}
 		{
 			Cameras = {
@@ -420580,7 +420580,7 @@ level_references = [
 ]
 level_settings = {
 	num_background_units = 1
-	shading_environment = "levels/mini_missions_v1_port/man_the_ramparts/environment/man_the_ramparts"
+	shading_environment = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/man_the_ramparts"
 }
 object_sets = {
 	flow_light = [
@@ -494617,7 +494617,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fdc416a1"
 	}
 	{
 		cameras = {
@@ -549553,7 +549553,7 @@ units = [
 			0.28187301754951477
 			0.28187301754951477
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 	}
 	{
 		cameras = {
@@ -613938,7 +613938,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_e7e33e2c"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_e7e33e2c"
 	}
 	{
 		cameras = {
@@ -615105,7 +615105,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_86997603"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_86997603"
 	}
 	{
 		cameras = {
@@ -621795,7 +621795,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fdc416a1"
 	}
 	{
 		cameras = {
@@ -636745,7 +636745,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_304ea682"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_304ea682"
 	}
 	{
 		cameras = {
@@ -636775,7 +636775,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_de017030"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_de017030"
 	}
 	{
 		cameras = {
@@ -636805,7 +636805,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_61162855"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_61162855"
 	}
 	{
 		cameras = {
@@ -642427,7 +642427,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fbbb48eb"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_fbbb48eb"
 	}
 	{
 		cameras = {
@@ -684730,7 +684730,7 @@ units = [
 			0.47435101866722107
 			0.47435101866722107
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 	}
 	{
 		cameras = {
@@ -691191,7 +691191,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
+		type = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
 	}
 	{
 		cameras = {

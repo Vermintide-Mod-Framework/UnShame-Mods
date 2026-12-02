@@ -27,12 +27,6 @@ return {
 	level_vt1_black_powder_description = {
 		en = "The resistance doesn't lack guns, but we need more gunpowder.",
 	},
-	level_vt1_man_the_ramparts = {
-		en = "Man the Ramparts",
-	},
-	level_vt1_man_the_ramparts_description = {
-		en = "I need you to deal with a Skaven Bell. The bloody thing is a danger to us all. A Skaven bell is not to be trifled with.",
-	},
 	-- The texts shown over the levels' objectives (their units' tutorial_text_id), which Vermintide 2 doesn't have
 	courtyard_defend_well = {
 		en = "Defend the well",
@@ -45,15 +39,6 @@ return {
 	},
 	generic_escape_ferry = {
 		en = "Reach the Ship",
-	},
-	mission_city_walls_destroy_chain = {
-		en = "Anchor Point",
-	},
-	mission_city_walls_destroy_support = {
-		en = "Destroy The Support Beam",
-	},
-	tutorial_escape_tower = {
-		en = "Exit The Tower",
 	},
 	-- Well Watch's missions
 	courtyard_defend_mission_text = {
@@ -137,22 +122,5 @@ return {
 	},
 	location_bridge_underbelly = {
 		en = "The Underbelly",
-	},
-	-- Man the Ramparts' mission
-	mission_objective_city_walls_destroy_chains = {
-		en = "Destroy The Chain Supports",
-	},
-	-- Man the Ramparts' locations
-	location_city_wall_tower_1 = {
-		en = "Helmsweg Tower, The City Wall",
-	},
-	location_city_wall_tower_2 = {
-		en = "Hugeldal Tower",
-	},
-	location_city_wall_tower_3 = {
-		en = "South Gatehouse",
-	},
-	location_city_wall_tower_4 = {
-		en = "Von Vogelmann Tower",
 	},
 }

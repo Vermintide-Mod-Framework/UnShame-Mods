@@ -126,7 +126,8 @@ HordeCompositions.event_farm_extra_big_spice = every_difficulty({
 	},
 })
 
--- Vermintide 1's storm vermin horde for its short levels (Wheat and Chaff and Man the Ramparts), which Onslaught keeps
+-- Vermintide 1's storm vermin horde for its short levels (Wheat and Chaff, and Man the Ramparts, whose mod has a copy),
+-- which Onslaught keeps
 HordeCompositions.event_generic_short_level_stormvermin = every_difficulty({
 	{
 		name = "somevermin",
@@ -141,7 +142,8 @@ HordeCompositions.event_generic_short_level_stormvermin = every_difficulty({
 	},
 })
 
--- Vermintide 1's extra horde for its short levels (Waterfront and Man the Ramparts): Onslaught's, on every difficulty
+-- Vermintide 1's extra horde for its short levels (Waterfront, and Man the Ramparts, whose mod has a copy): Onslaught's,
+-- on every difficulty
 HordeCompositions.event_generic_short_level_extra_spice = every_difficulty({
 	{
 		name = "few_clanrats",

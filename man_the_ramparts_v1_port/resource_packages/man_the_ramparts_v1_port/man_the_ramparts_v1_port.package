@@ -1,0 +1,33 @@
+mod = [
+	"man_the_ramparts_v1_port"
+]
+
+package = [
+	"resource_packages/man_the_ramparts_v1_port/man_the_ramparts_v1_port"
+]
+
+lua = [
+	"scripts/mods/man_the_ramparts_v1_port/*"
+	"levels/man_the_ramparts_v1_port/hordes"
+	"levels/man_the_ramparts_v1_port/missions"
+	"levels/man_the_ramparts_v1_port/man_the_ramparts/terror_events"
+	"levels/man_the_ramparts_v1_port/man_the_ramparts/level_settings"
+]
+
+level = [
+	"levels/man_the_ramparts_v1_port/man_the_ramparts/world"
+]
+
+material = [
+	"materials/ui/level_images/man_the_ramparts"
+	"materials/ui/loading_screens/loading_screen_man_the_ramparts"
+]
+
+wwise_dep = [
+	"wwise/enemy_grey_seer"
+	"wwise/level_bell"
+	"wwise/level_cemetary"
+	"wwise/level_magnus_tower"
+	"wwise/level_sound_share"
+	"wwise/props_torches"
+]
