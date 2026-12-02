@@ -238,6 +238,11 @@ Rules for every step:
       is kept. More rats may be alive when the next wave comes (the user asked, 2026-12-02): 14 clan rats instead of 8,
       10 slaves instead of 4, and 2 more stormvermin patrol leaders (3, 4 and 5 instead of 1, 2 and 3), changed in the
       event's conditions.
+    - The waits count only the event's enemies (`count_event_breed`, as Vermintide 2's events do), since 2026-12-02. In a
+      Champion game the enemy recycler spawned 15 clan rats and 2 marauders outside the courtyard, 40-55 m from the
+      players, which stood there for the rest of the game, and every rat wait ran its full length (70 to 90 seconds
+      after the combined waves). The recycler's spawns don't count towards the event; the event's own spawns do.
+      Why those roamers stand still is not known yet.
     - Fuller stretches between the well objectives (the user asked, 2026-12-02, for both of these). A Champion game
       had, between the objectives, only spice waves of 6-7 clan rats about every 25 seconds, and twice in each stretch
       about 50 seconds with nothing spawning. The well_watch suite's wave scenarios showed the waves' enemies reach the

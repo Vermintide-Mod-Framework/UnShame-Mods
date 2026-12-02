@@ -321,8 +321,9 @@ for _, settings in pairs(mod.custom_levels) do
 end
 
 -- With the Developer Tools mod loaded, the log shows what each wait in Well Watch's event was waiting for when it runs
--- its full length. A wait counts every living enemy of a breed, not only the event's, so the log lists each one: where
--- it is, how far it is from the nearest player, how it was spawned and what it is doing.
+-- its full length: how many of each breed the event has alive, which is what the waits count, then every living enemy
+-- of those breeds, the event's or not. For each it logs where it is, how far it is from the nearest player, how it was
+-- spawned and what it is doing.
 local WAITED_BREEDS = {
 	"skaven_clan_rat",
 	"skaven_storm_vermin_commander",
@@ -338,10 +339,10 @@ local function log_wait(event, element)
 	local counts = {}
 
 	for _, breed_name in ipairs(WAITED_BREEDS) do
-		counts[#counts + 1] = string.format("%d %s", conflict:count_units_by_breed(breed_name), breed_name)
+		counts[#counts + 1] = string.format("%d %s", conflict:count_units_by_breed_during_event(breed_name), breed_name)
 	end
 
-	print(string.format("[mini_missions_v1_port] Well Watch: step %d, a %d s wait, ran its full length with %s alive",
+	print(string.format("[mini_missions_v1_port] Well Watch: step %d, a %d s wait, ran its full length with the event's %s alive",
 		event.index, element.duration, table.concat(counts, ", ")))
 
 	for _, breed_name in ipairs(WAITED_BREEDS) do

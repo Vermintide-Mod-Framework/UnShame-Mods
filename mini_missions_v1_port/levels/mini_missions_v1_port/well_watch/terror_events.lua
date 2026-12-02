@@ -15,6 +15,8 @@
 --   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
 --   The waves go on meanwhile.
 --   Grimalackt's Onslaught's two extra Rat Ogres come with the event's one, on every difficulty.
+--   The waits count only the event's own enemies, as Vermintide 2's events do. Roaming enemies the level spawned outside
+--   the courtyard stood there for the rest of a game, and with every clan rat counted, each wait ran its full length.
 --   More enemies may still be alive when the event goes on: 14 clan rats instead of 8, 10 slaves instead of 4, and two
 --   more stormvermin patrol leaders.
 --   The waits are shorter: 30 seconds instead of 90 for the well attacks' slaves, and 20 or 30 instead of 40 or 80 for
@@ -25,7 +27,7 @@
 -- The hordes are Vermintide 2's, which have a size for each difficulty.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_well_watch.lua returns it.
 
-local count_breed = TerrorEventUtils.count_breed
+local count_event_breed = TerrorEventUtils.count_event_breed
 
 local terror_events = {
 	generic_specials_fun_a = {
@@ -141,8 +143,8 @@ local terror_events = {
 			"continue_when",
 			duration = 90,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -193,7 +195,7 @@ local terror_events = {
 			"continue_when",
 			duration = 40,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4
 			end
 		},
 		{
@@ -245,7 +247,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -265,7 +267,7 @@ local terror_events = {
 			"continue_when",
 			duration = 20,
 			condition = function (t)
-				return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -309,7 +311,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -324,7 +326,7 @@ local terror_events = {
 			"continue_when",
 			duration = 20,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4
 			end
 		},
 		{
@@ -362,8 +364,8 @@ local terror_events = {
 			"continue_when",
 			duration = 70,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 3 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 3 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -439,8 +441,8 @@ local terror_events = {
 			"continue_when",
 			duration = 80,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -492,7 +494,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -536,7 +538,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -599,8 +601,8 @@ local terror_events = {
 			"continue_when",
 			duration = 90,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -654,8 +656,8 @@ local terror_events = {
 			"continue_when",
 			duration = 70,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -707,7 +709,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -751,7 +753,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -771,7 +773,7 @@ local terror_events = {
 			"continue_when",
 			duration = 20,
 			condition = function (t)
-				return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -786,7 +788,7 @@ local terror_events = {
 			"continue_when",
 			duration = 20,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 5
 			end
 		},
 		{
@@ -815,7 +817,7 @@ local terror_events = {
 			"continue_when",
 			duration = 40,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4
 			end
 		},
 		{
@@ -875,8 +877,8 @@ local terror_events = {
 			"continue_when",
 			duration = 100,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 3 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 3 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -895,7 +897,7 @@ local terror_events = {
 			"continue_when",
 			duration = 120,
 			condition = function (t)
-				return count_breed("skaven_rat_ogre") < 1
+				return count_event_breed("skaven_rat_ogre") < 1
 			end
 		},
 		{
@@ -944,8 +946,8 @@ local terror_events = {
 			"continue_when",
 			duration = 70,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
-					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
+					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -997,7 +999,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -1041,7 +1043,7 @@ local terror_events = {
 			"continue_when",
 			duration = 30,
 			condition = function (t)
-				return count_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < 10
 			end
 		},
 		{
@@ -1061,7 +1063,7 @@ local terror_events = {
 			"continue_when",
 			duration = 20,
 			condition = function (t)
-				return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
+				return count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -1088,7 +1090,7 @@ local terror_events = {
 			"continue_when",
 			duration = 20,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
+				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 5
 			end
 		},
 		{
