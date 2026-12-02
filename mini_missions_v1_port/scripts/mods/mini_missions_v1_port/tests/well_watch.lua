@@ -178,8 +178,7 @@ local function keeps_attacking(breed_name, count)
 	end
 end
 
--- The spawners elite squads came from (the large hordes'), and the ones they come from now (the ambush spawners)
-local OLD_SQUAD_SPAWNERS = { "courtyard_a", "courtyard_b", "courtyard_c" }
+-- The spawners elite squads come from (the ambush spawners)
 local SQUAD_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
 -- How long a Chaos warrior has to reach the player, and how near counts as reached. A warrior stops some way off to attack, and
 -- others crowd it.
@@ -225,9 +224,9 @@ local function stand_between_wells(t)
 	t.wait(1)
 end
 
--- A Chaos warrior comes out of each spawner of each id at once, as an event horde's would, and goes for the player. Each one
--- that doesn't get near the player in time is logged with its spawner. Those of the ids in must_reach have to get there.
-local function warriors_reach_player(ids, must_reach)
+-- A Chaos warrior comes out of each spawner of each id at once, as an event horde's would, and has to get near the player in
+-- time. Where each one got to is logged with its spawner.
+local function warriors_reach_player(ids)
 	return function (t)
 		stand_between_wells(t)
 
@@ -294,9 +293,7 @@ local function warriors_reach_player(ids, must_reach)
 
 			t.log("%s: %s", entry.name, state)
 
-			if must_reach then
-				t.expect(reached[entry], "the Chaos warrior from %s didn't reach the player", entry.name)
-			end
+			t.expect(reached[entry], "the Chaos warrior from %s didn't reach the player", entry.name)
 
 			if unit then
 				t.remove(unit)
@@ -327,12 +324,7 @@ return function (test_runner, level_key)
 			},
 			{
 				name = "chaos warriors from the elite squads' spawners reach the player",
-				run = warriors_reach_player(SQUAD_SPAWNERS, true),
-			},
-			{
-				name = "chaos warriors from the large hordes' spawners, which squads came from before",
-				run = warriors_reach_player(OLD_SQUAD_SPAWNERS, false),
-			},
-		},
+				run = warriors_reach_player(SQUAD_SPAWNERS),
+			},		},
 	})
 end

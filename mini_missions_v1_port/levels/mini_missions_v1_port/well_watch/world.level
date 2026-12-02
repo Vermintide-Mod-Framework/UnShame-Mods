@@ -155354,7 +155354,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				"spawner_settings.terror_event_id" = ""
-				terror_event_id = "courtyard_a_ambush"
+				terror_event_id = ""
 			}
 			StoryOverridePoses = {
 			}
@@ -161591,7 +161591,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				"spawner_settings.terror_event_id" = ""
-				terror_event_id = "courtyard_b_ambush"
+				terror_event_id = ""
 			}
 			StoryOverridePoses = {
 			}
@@ -305147,7 +305147,7 @@ units = [
 		}
 		data = {
 			"spawner_settings.terror_event_id" = ""
-			terror_event_id = "courtyard_a_ambush"
+			terror_event_id = ""
 		}
 		id = "9c1f3f81-7fba-5408-a221-90c5d3332c40"
 		lights = {
@@ -309874,7 +309874,7 @@ units = [
 		}
 		data = {
 			"spawner_settings.terror_event_id" = ""
-			terror_event_id = "courtyard_b_ambush"
+			terror_event_id = ""
 		}
 		id = "010b0c79-a58d-53e3-805f-732d7fc83799"
 		lights = {

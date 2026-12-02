@@ -207,8 +207,12 @@ Rules for every step:
     - With each `event_large` (8), an elite squad: `plague_monks_small`, `storm_vermin_shields_small` and
       `chaos_warriors_small` in turn (the user's three). It comes from one of the ambush spawners, as the Chaos waves do
       (2026-12-02): from the `event_large`'s own spawners (`courtyard_a`, `_b`, `_c`: ledges, a roof window, wall climbs
-      and high invisible spawners) the user saw a Chaos warrior standing on a roof. The well_watch suite's "chaos warriors"
-      scenarios check that one from each ambush spawner reaches the player, and log which of the old spawners don't.
+      and high invisible spawners) the user saw a Chaos warrior standing on a roof. Tested from between the wells
+      (2026-12-02), the old spawners left 7 of 12 Chaos warriors stuck: in the roof window, 20 m under the level from the
+      ledge climbs, and on the roofs above the wall climbs. Two ambush spawners, at (-16.3, -27.5, 12.3) and (2.1, 41.3,
+      11.5), left theirs standing where they spawned, so they are out of their groups (`terror_event_id` empty in
+      `world.level`); why is not known. The well_watch suite checks that a Chaos warrior from each ambush spawner reaches
+      the player.
     - More clan rats in the well attacks (the user asked, 2026-12-02): the `courtyard_vermin` wave that comes with each
       `event_large` (mostly slaves) is a big spice wave instead of a spice one, which on Legend is 22-24 clan rats and 3
       stormvermin patrol leaders instead of 9-11 clan rats. Only Well Watch's event changes, not the horde. A Chaos wave
