@@ -288,17 +288,6 @@ Rules for every step:
   units' data names `fx/wpnfx_poison_wind_globe_impact_bigger`, which a level package has to list, as Vermintide 2's
   Fort's does; the mod's package lists it. Its screen effect is in `breeds_common_resources`, which the game always
   loads.
-- [x] Rats stopped attacking a well when too many surrounded it (2026-12-02). The wells' collision for movers was the
-  convex hull of the whole well, roof included (`port_unit.py --solid`): at the ground a block of 3.7 by 2.4 m, where
-  the stone rim is about 1.9 m across. A well has 6 attack slots 1.85 m from its centre, and slots inside or against
-  that block are disabled. Horde rats avoid the slots behind a target once it has 2 disabled slots and the rest are
-  taken (`is_slot_overwhelmed`), and the rest wait. Vermintide 1's wells blocked movers with a round shape around the
-  rim, 0.87 m in radius for well 1 and 0.98 m for well 2 (read from its compiled units). Each well's mesh file now has
-  `c_simple`, an upright 16-sided prism of that radius from the base to the roof, and its blocking actor uses it. The
-  roof and the rest still have their detailed mesh, which shots and sight hit. Added to `well.bsi` and `well_02.bsi`
-  by a script; porting the wells again would lose it.
-- [ ] Generate Well Watch's nav mesh again: it was made around the hull, so the slots stay off the nav mesh until then.
-- [ ] For the user in the game: a crowd of slaves attacking a well.
 - [x] Rats attacking the wells: Vermintide 2's AI line of sight (`AILineOfSightExtension.has_line_of_sight`) is false for
   anything without a breed, so rats took the wells' slots but never attacked (their attack needs `has_line_of_sight`).
   The mod hooks it: a `poison_well` target is seen when a ray from the rat hits nothing else, as for characters. Editor

@@ -3,11 +3,11 @@ actors = [
 		enabled = true
 		mass = 0
 		name = "c_simple"
-		node = "c_simple"
+		node = "g_well_0"
 		shapes = [
 			{
 				material = "default"
-				shape = "c_simple"
+				shape = "g_well_0"
 				template = "simple"
 				type = "convex_computed"
 			}
