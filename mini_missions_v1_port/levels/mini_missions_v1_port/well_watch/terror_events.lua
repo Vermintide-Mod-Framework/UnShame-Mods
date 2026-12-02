@@ -1,8 +1,28 @@
 -- Well Watch's terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, copied from its terror_event_blueprints.lua as they were (Vermintide 2 has every step
--- they use), except that more rats may still be alive when the next wave comes: 14 clan rats instead of 8, 10 slaves
--- instead of 4, and two more stormvermin patrol leaders. Grimalackt's Onslaught's two extra Rat Ogres are added at the
--- end, on every difficulty.
+-- The events are Vermintide 1's, from its terror_event_blueprints.lua. The main event, courtyard_rolling_event, keeps
+-- Vermintide 1's well objectives, crescendo pauses, stingers and Rat Ogre, with these changes:
+--   Between the well objectives, each half of a stretch (up to or from a crescendo pause or the Rat Ogres) comes as one
+--   wave: that half's rat waves, each small one twice, and its Chaos waves. One wait then holds until they are cleared,
+--   for at most the length of their waits added together.
+--   Chaos waves come as in Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik): one for every three of
+--   Vermintide 1's rat waves, a medium one when the third is a big wave and a small one otherwise. They come from the
+--   ambush spawners, which are all hidden: Chaos marauders and fanatics have no animations for climbing or coming
+--   through windows, so the remakes give their Chaos waves hidden spawners of their own.
+--   With each large horde comes an elite squad: plague monks, shielded stormvermin and Chaos warriors in turn. It comes
+--   from one of the ambush spawners too: it came from the large horde's spawners, which include a roof window and high
+--   ledges, and Chaos warriors from there were seen standing on a roof. The rat wave that comes with it is a big one, so
+--   the well attacks have more clan rats.
+--   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
+--   The waves go on meanwhile.
+--   Grimalackt's Onslaught's two extra Rat Ogres come with the event's one, on every difficulty.
+--   More enemies may still be alive when the event goes on: 14 clan rats instead of 8, 10 slaves instead of 4, and two
+--   more stormvermin patrol leaders.
+--   The waits are shorter: 30 seconds instead of 90 for the well attacks' slaves, and 20 or 30 instead of 40 or 80 for
+--   each rat wave. The wait for the Rat Ogres stays as it is. The delays before each well objective are 3 seconds
+--   instead of 8, and the one after each crescendo pause is 5 instead of 15.
+--   The event leaves the conflict director's pacing on, so that the specials director goes on spawning specials during
+--   it: turning the pacing off also stops specials. Well Watch's director has no pacing hordes instead.
+-- The hordes are Vermintide 2's, which have a size for each difficulty.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_well_watch.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
@@ -59,10 +79,6 @@ local terror_events = {
 			name = "courtyard"
 		},
 		{
-			"control_pacing",
-			enable = false
-		},
-		{
 			"delay",
 			duration = 5
 		},
@@ -85,15 +101,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -102,15 +113,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -119,14 +125,24 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_medium_chaos"
+		},
+		{
 			"delay",
 			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = 90,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -139,28 +155,29 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 15
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			duration = 5
 		},
 		{
 			"play_stinger",
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
-			"delay",
-			duration = 5
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -170,7 +187,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 8
+			duration = 5
 		},
 		{
 			"continue_when",
@@ -181,7 +198,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 8
+			duration = 3
 		},
 		{
 			"flow_event",
@@ -202,9 +219,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "plague_monks_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -217,9 +243,29 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_medium_chaos"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 20,
+			condition = function (t)
+				return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -233,9 +279,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "storm_vermin_shields_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -252,7 +307,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
 			end
@@ -267,7 +322,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 40,
+			duration = 20,
 			condition = function (t)
 				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
 			end
@@ -279,15 +334,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 3
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -296,14 +346,24 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_medium_chaos"
+		},
+		{
 			"delay",
 			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = 70,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 3 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -316,7 +376,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 15
+			duration = 5
 		},
 		{
 			"play_stinger",
@@ -329,57 +389,63 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_small_chaos"
 		},
 		{
 			"flow_event",
 			flow_event_name = "courtyard_crescendo_midway_specials"
 		},
 		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
 			"delay",
 			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 40,
+			duration = 80,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 8
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
 			"delay",
-			duration = 8
+			duration = 3
 		},
 		{
 			"flow_event",
@@ -400,9 +466,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "chaos_warriors_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -415,7 +490,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
 			end
@@ -431,9 +506,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "plague_monks_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -450,7 +534,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
 			end
@@ -460,21 +544,13 @@ local terror_events = {
 			flow_event_name = "courtyard_objective_b_end"
 		},
 		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
+			"spawn",
+			breed_name = {
+				"skaven_rat_ogre",
+				"skaven_stormfiend",
+				"chaos_troll",
+				"chaos_spawn"
+			}
 		},
 		{
 			"event_horde",
@@ -483,15 +559,22 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -500,14 +583,24 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_small_chaos"
+		},
+		{
 			"delay",
 			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = 90,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -520,7 +613,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 15
+			duration = 5
 		},
 		{
 			"play_stinger",
@@ -533,15 +626,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -550,19 +638,29 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_small_chaos"
+		},
+		{
 			"delay",
-			duration = 8
+			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = 70,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
 			"delay",
-			duration = 8
+			duration = 3
 		},
 		{
 			"flow_event",
@@ -583,9 +681,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "storm_vermin_shields_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -598,7 +705,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
 			end
@@ -614,9 +721,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "chaos_warriors_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -633,9 +749,29 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_medium_chaos"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 20,
+			condition = function (t)
+				return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -648,7 +784,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 40,
+			duration = 20,
 			condition = function (t)
 				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
 			end
@@ -660,15 +796,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -697,7 +828,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 15
+			duration = 5
 		},
 		{
 			"play_stinger",
@@ -710,15 +841,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -727,38 +853,42 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
-		},
-		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_medium_chaos"
+		},
+		{
 			"delay",
 			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = 100,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 3
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 3 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
 			"spawn",
-			{
-				1
-			},
+			breed_name = "skaven_rat_ogre"
+		},
+		{
+			"spawn",
+			breed_name = "skaven_rat_ogre"
+		},
+		{
+			"spawn",
 			breed_name = "skaven_rat_ogre"
 		},
 		{
@@ -782,19 +912,10 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4
-			end
-		},
-		{
-			"flow_event",
-			flow_event_name = "courtyard_crescendo_close_to_ending"
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -803,19 +924,33 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_small_chaos"
+		},
+		{
+			"flow_event",
+			flow_event_name = "courtyard_crescendo_close_to_ending"
+		},
+		{
 			"delay",
-			duration = 8
+			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = 70,
 			condition = function (t)
-				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
+				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 4 and
+					count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
 			"delay",
-			duration = 8
+			duration = 3
 		},
 		{
 			"flow_event",
@@ -836,9 +971,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "plague_monks_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -851,7 +995,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
 			end
@@ -867,9 +1011,18 @@ local terror_events = {
 		},
 		{
 			"event_horde",
+			limit_spawners = 1,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "storm_vermin_shields_small"
+		},
+		{
+			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
 			"delay",
@@ -886,9 +1039,29 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = 30,
 			condition = function (t)
 				return count_breed("skaven_slave") < 10
+			end
+		},
+		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_ids = {
+				"courtyard_a_ambush",
+				"courtyard_b_ambush"
+			},
+			composition_type = "event_medium_chaos"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 20,
+			condition = function (t)
+				return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
 			end
 		},
 		{
@@ -902,12 +1075,18 @@ local terror_events = {
 			composition_type = "event_courtyard_extra_spice"
 		},
 		{
+			"event_horde",
+			limit_spawners = 2,
+			spawner_id = "courtyard_vermin",
+			composition_type = "event_courtyard_extra_spice"
+		},
+		{
 			"delay",
 			duration = 5
 		},
 		{
 			"continue_when",
-			duration = 40,
+			duration = 20,
 			condition = function (t)
 				return count_breed("skaven_clan_rat") < 14 and count_breed("skaven_storm_vermin_commander") < 5
 			end
@@ -919,149 +1098,8 @@ local terror_events = {
 		{
 			"stop_master_event"
 		}
-	},
+	}
 }
-
--- Onslaught adds two Rat Ogres before the one the event spawns (entry 140)
-local ogre = {
-	"spawn",
-	breed_name = "skaven_rat_ogre",
-}
-
-table.insert(terror_events.courtyard_rolling_event, 140, ogre)
-table.insert(terror_events.courtyard_rolling_event, 140, ogre)
-
--- Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik) mix Chaos waves and elite squads into their events,
--- and wait less between waves. The event gets the same:
---   After every third wave from the courtyard's vermin spawners, a Chaos wave comes: a medium one after a big wave, a
---   small one otherwise. The event waits for it as the remakes do. It comes from the ambush spawners, which are all
---   hidden: Chaos marauders and fanatics have no animations for climbing or coming through windows, so the remakes give
---   their Chaos waves hidden spawners of their own.
---   With each large horde comes an elite squad: plague monks, shielded stormvermin and Chaos warriors in turn. It comes
---   from one of the ambush spawners too: it came from the large horde's spawners, which include a roof window and high
---   ledges, and Chaos warriors from there were seen standing on a roof. The vermin wave that comes with it is a big one, so the well attacks have more clan rats.
---   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
---   The waves go on meanwhile.
---   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
---   The pauses before each well objective and after each "crescendo pause" are shorter: between the well objectives they
---   left about 50 seconds with nothing spawning.
---   Each small wave from the courtyard's vermin spawners comes twice, from 2 more spawners: between the well objectives
---   these waves are all that spawns.
---   The event leaves the conflict director's pacing on, so that the specials director goes on spawning specials during
---   it: turning the pacing off also stops specials. Well Watch's director has no pacing hordes instead.
--- These hordes are Vermintide 2's, which have a size for each difficulty.
-local SHORTER_WAITS = {
-	[40] = 20,
-	[80] = 30,
-	[90] = 30,
-}
-local SHORTER_DELAYS = {
-	[8] = 3,
-	[15] = 5,
-}
-local CHAOS_WAVE_EVERY = 3
-local ELITE_SQUADS = {
-	"plague_monks_small",
-	"storm_vermin_shields_small",
-	"chaos_warriors_small",
-}
-local BOSSES = {
-	"skaven_rat_ogre",
-	"skaven_stormfiend",
-	"chaos_troll",
-	"chaos_spawn",
-}
-
-local function add(list, element)
-	list[#list + 1] = element
-end
-
-local AMBUSH_SPAWNERS = {
-	"courtyard_a_ambush",
-	"courtyard_b_ambush",
-}
-
-local function add_chaos_wave(list, composition_type)
-	add(list, {
-		"event_horde",
-		spawner_ids = AMBUSH_SPAWNERS,
-		limit_spawners = 2,
-		composition_type = composition_type,
-	})
-	add(list, {
-		"delay",
-		duration = 5,
-	})
-	add(list, {
-		"continue_when",
-		duration = 20,
-		condition = function (t)
-			return count_breed("chaos_marauder") < 3 and count_breed("chaos_fanatic") < 3
-		end,
-	})
-end
-
-local mixed = {}
-local vermin_waves = 0
-local elite_squads = 0
-local chaos_wave = nil
-local boss_added = false
-local well_attack = false
-
-for _, element in ipairs(terror_events.courtyard_rolling_event) do
-	local kind = element[1]
-
-	if kind == "continue_when" and SHORTER_WAITS[element.duration] then
-		element.duration = SHORTER_WAITS[element.duration]
-	elseif kind == "delay" and SHORTER_DELAYS[element.duration] then
-		element.duration = SHORTER_DELAYS[element.duration]
-	end
-
-	if kind ~= "control_pacing" then
-		add(mixed, element)
-	end
-
-	if kind == "flow_event" and element.flow_event_name == "courtyard_objective_b_end" and not boss_added then
-		add(mixed, {
-			"spawn",
-			breed_name = BOSSES,
-		})
-
-		boss_added = true
-	elseif kind == "event_horde" and element.spawner_id == "courtyard_vermin" then
-		vermin_waves = vermin_waves + 1
-
-		if well_attack then
-			element.composition_type = "event_courtyard_extra_big_spice"
-			well_attack = false
-		end
-
-		if element.composition_type == "event_courtyard_extra_spice" then
-			add(mixed, table.clone(element))
-		end
-
-		if vermin_waves % CHAOS_WAVE_EVERY == 0 then
-			chaos_wave = element.composition_type == "event_courtyard_extra_big_spice" and "event_medium_chaos" or "event_small_chaos"
-		end
-	elseif kind == "event_horde" and element.composition_type == "event_large" then
-		elite_squads = elite_squads + 1
-		well_attack = true
-
-		add(mixed, {
-			"event_horde",
-			spawner_ids = AMBUSH_SPAWNERS,
-			limit_spawners = 1,
-			composition_type = ELITE_SQUADS[(elite_squads - 1) % #ELITE_SQUADS + 1],
-		})
-	elseif kind == "continue_when" and chaos_wave then
-		-- After the wait for the wave it follows
-		add_chaos_wave(mixed, chaos_wave)
-
-		chaos_wave = nil
-	end
-end
-
-terror_events.courtyard_rolling_event = mixed
 
 -- The chunks the flow picks an event from (Vermintide 1's, in its terror_event_blueprints.lua)
 local weighted_random_terror_events = {

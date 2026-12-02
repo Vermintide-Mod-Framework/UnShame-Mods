@@ -183,7 +183,7 @@ Rules for every step:
     difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
     in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua` and
     `missions.lua`, and `well_watch/terror_events.lua`. The mod adds their names to the game's network lists.
-  - [x] Grimalackt's Onslaught: two rat ogre spawns inserted in `courtyard_rolling_event` at 140, on every difficulty, so
+  - [x] Grimalackt's Onslaught: two rat ogre spawns next to the event's own in `courtyard_rolling_event`, on every difficulty, so
     the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
   - [x] The two courtyard hordes are Vermintide 2's (the user asked to align them with Vermintide 2, 2026-12-02):
@@ -194,8 +194,9 @@ Rules for every step:
     the waves between the objectives too thin (2026-12-02): large is 22-24 clan rats and 3 stormvermin patrol leaders on
     Legend.
   - [x] Chaos waves, elite squads and shorter waits, as Vermintide 2's Back to Ubersreik does with Vermintide 1's levels
-    (the user asked, 2026-12-01, for Well Watch first). After the Onslaught changes, `terror_events.lua` remakes
-    `courtyard_rolling_event`:
+    (the user asked, 2026-12-01, for Well Watch first). `terror_events.lua` has `courtyard_rolling_event` written out
+    with all of these. Until 2026-12-02 it remade Vermintide 1's event in code; the user asked for it written out
+    instead.
     - After every third wave from `courtyard_vermin`, a Chaos wave: `event_medium_chaos` after a big spice wave,
       `event_small_chaos` otherwise (10 in all). The event waits for it until fewer than 3 marauders and 3 fanatics are
       left, or 20 seconds, as Horn of Magnus's door event does. It comes from `courtyard_a_ambush` and
@@ -244,7 +245,13 @@ Rules for every step:
       - The fixed delays before each well objective (8 seconds, twice) become 3, and the 15 after each
         `courtyard_crescendo_pause` becomes 5.
       - Each spice wave from `courtyard_vermin` comes twice in the same step, from 2 more spawners picked at random.
-        Big spice waves stay single, and the copy doesn't count towards the Chaos waves.
+        Big spice waves stay single, and the copies don't count towards the Chaos waves.
+      - Each half of a stretch comes as one wave (the user asked, 2026-12-02). The halves run from an objective's end,
+        the event's start or the Rat Ogres to a `courtyard_crescendo_pause`, and from there to the next objective or the
+        Rat Ogres. All of a half's rat waves and Chaos waves, the copies included, spawn at once. Then one wait holds
+        until all of their waits' conditions are met, for at most their lengths added together. The waits that come
+        right after an objective's end, and the waves inside the objectives, stay as they are. Treating the Rat Ogres
+        as the end of a half is a choice made for the user.
     - A boss halfway through (the user asked, 2026-12-02): when the second well objective ends, one of Vermintide 2's
       four main bosses (Rat Ogre, Stormfiend, Bile Troll, Chaos Spawn) at random, out of sight; the waves go on. The
       breed list is a choice made for the user.
