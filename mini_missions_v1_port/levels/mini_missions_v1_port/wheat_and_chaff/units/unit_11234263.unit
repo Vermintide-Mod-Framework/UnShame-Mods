@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_11234263"
+		name = "lod"
+		orientation = "g_unit_11234263"
+		steps = [
+			{
+				renderables = [
+					"g_unit_11234263"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_11234263 = "units/materials/f/forest_ground_rocks_01"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_11234263"
+renderables = {
+	g_unit_11234263 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

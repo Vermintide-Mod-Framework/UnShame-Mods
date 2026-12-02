@@ -1,0 +1,39 @@
+lod = [
+	{
+		bounding_volume = "g_city_wall_backdrop_addon_02"
+		name = "lod"
+		orientation = "g_city_wall_backdrop_addon_02"
+		steps = [
+			{
+				renderables = [
+					"g_city_wall_backdrop_addon_02"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_0497ce39 = "units/materials/c/city_wall_wall_01_BD"
+	m_7185ff2b = "units/materials/s/sewer_ground_stones_03_BD"
+}
+mesh = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+renderables = {
+	g_city_wall_backdrop_addon_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

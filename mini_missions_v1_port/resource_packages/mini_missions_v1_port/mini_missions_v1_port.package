@@ -1,0 +1,79 @@
+mod = [
+	"mini_missions_v1_port"
+]
+
+package = [
+	"resource_packages/mini_missions_v1_port/mini_missions_v1_port"
+]
+
+lua = [
+	"scripts/mods/mini_missions_v1_port/*"
+	"levels/mini_missions_v1_port/hordes"
+	"levels/mini_missions_v1_port/missions"
+	"levels/mini_missions_v1_port/well_watch/terror_events"
+	"levels/mini_missions_v1_port/well_watch/level_settings"
+	"levels/mini_missions_v1_port/well_watch/world_nav_tag_volumes"
+	"levels/mini_missions_v1_port/well_watch/world_smartobjects"
+	"levels/mini_missions_v1_port/well_watch/world_spawn_zones"
+	"levels/mini_missions_v1_port/waterfront/terror_events"
+	"levels/mini_missions_v1_port/waterfront/level_settings"
+	"levels/mini_missions_v1_port/wheat_and_chaff/terror_events"
+	"levels/mini_missions_v1_port/wheat_and_chaff/level_settings"
+	"levels/mini_missions_v1_port/black_powder/terror_events"
+	"levels/mini_missions_v1_port/black_powder/level_settings"
+	"levels/mini_missions_v1_port/man_the_ramparts/terror_events"
+	"levels/mini_missions_v1_port/man_the_ramparts/level_settings"
+]
+
+level = [
+	"levels/mini_missions_v1_port/well_watch/world"
+	"levels/mini_missions_v1_port/waterfront/world"
+	"levels/mini_missions_v1_port/wheat_and_chaff/world"
+	"levels/mini_missions_v1_port/black_powder/world"
+	"levels/mini_missions_v1_port/man_the_ramparts/world"
+]
+
+tome = [
+	"levels/mini_missions_v1_port/well_watch/world"
+]
+
+particles = [
+	"fx/wpnfx_poison_wind_globe_impact_bigger"
+]
+
+material = [
+	"materials/ui/level_images/well_watch"
+	"materials/ui/level_images/waterfront"
+	"materials/ui/level_images/wheat_and_chaff"
+	"materials/ui/level_images/black_powder"
+	"materials/ui/level_images/man_the_ramparts"
+	"materials/ui/loading_screens/loading_screen_well_watch"
+	"materials/ui/loading_screens/loading_screen_waterfront"
+	"materials/ui/loading_screens/loading_screen_wheat_and_chaff"
+	"materials/ui/loading_screens/loading_screen_black_powder"
+	"materials/ui/loading_screens/loading_screen_man_the_ramparts"
+]
+
+wwise_dep = [
+	"wwise/battle_music"
+	"wwise/birds"
+	"wwise/dogs"
+	"wwise/enemy_grey_seer"
+	"wwise/insects"
+	"wwise/level_bell"
+	"wwise/level_cemetary"
+	"wwise/level_dlc_dwarf_ext"
+	"wwise/level_dlc_reikwald_river"
+	"wwise/level_forest_ambush"
+	"wwise/level_generic_docks"
+	"wwise/level_helmgart_military"
+	"wwise/level_magnus_tower"
+	"wwise/level_morris_snare"
+	"wwise/level_morris_town"
+	"wwise/level_shared_pvp"
+	"wwise/level_sound_share"
+	"wwise/props_ship"
+	"wwise/props_torches"
+	"wwise/props_trees"
+	"wwise/sewer_water"
+]

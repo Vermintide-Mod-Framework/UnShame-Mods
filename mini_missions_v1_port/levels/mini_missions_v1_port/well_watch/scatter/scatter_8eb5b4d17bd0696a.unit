@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_scatter_8eb5b4d17bd0696a"
+		name = "lod"
+		orientation = "g_scatter_8eb5b4d17bd0696a"
+		steps = [
+			{
+				renderables = [
+					"g_scatter_8eb5b4d17bd0696a"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	scatter_8eb5b4d17bd0696a = "levels/mini_missions_v1_port/well_watch/scatter/scatter_8eb5b4d17bd0696a"
+}
+mesh = "levels/mini_missions_v1_port/well_watch/scatter/scatter_8eb5b4d17bd0696a"
+renderables = {
+	g_scatter_8eb5b4d17bd0696a = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "forest_grass"
+}
+parent_material = "shaders/env_veg_foliage_grass"
+textures = {
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/well_watch/scatter/textures/scatter_0439ebdb7473f7a4_df"
+	texture_map_cc2a0934 = "units/textures/d/default_texture_nm"
+}

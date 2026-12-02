@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_b67ba3a1"
+		name = "lod"
+		orientation = "g_unit_b67ba3a1"
+		steps = [
+			{
+				renderables = [
+					"g_unit_b67ba3a1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_b67ba3a1 = "units/materials/g/generic_wood_beams_01_rotten"
+}
+mesh = "levels/mini_missions_v1_port/black_powder/units/unit_b67ba3a1"
+renderables = {
+	g_unit_b67ba3a1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

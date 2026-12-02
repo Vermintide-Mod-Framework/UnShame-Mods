@@ -1,0 +1,10 @@
+material_contexts = {
+	surface_material = "stone"
+}
+parent_material = "shaders/env_standard"
+textures = {
+	texture_map_06d47a4f = "units/textures/detail_textures/detail_stone_02_nm"
+	texture_map_35e14de4 = "levels/mini_missions_v1_port/black_powder/units/textures/unit_ab12d737_ma_5e523720"
+	texture_map_ac93ba11 = "levels/mini_missions_v1_port/black_powder/units/textures/unit_ab12d737_nm_1d1d110f"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/black_powder/units/textures/unit_ab12d737_df_d9d1838e"
+}

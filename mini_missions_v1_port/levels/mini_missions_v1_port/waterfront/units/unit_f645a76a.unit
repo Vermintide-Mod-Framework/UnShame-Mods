@@ -1,0 +1,139 @@
+lod = [
+	{
+		bounding_volume = "g_unit_f645a76a_0"
+		name = "lod_0"
+		orientation = "g_unit_f645a76a_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_f645a76a_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_f645a76a_1"
+		name = "lod_1"
+		orientation = "g_unit_f645a76a_1"
+		steps = [
+			{
+				renderables = [
+					"g_unit_f645a76a_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_f645a76a_2"
+		name = "lod_2"
+		orientation = "g_unit_f645a76a_2"
+		steps = [
+			{
+				renderables = [
+					"g_unit_f645a76a_2"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_f645a76a_3"
+		name = "lod_3"
+		orientation = "g_unit_f645a76a_3"
+		steps = [
+			{
+				renderables = [
+					"g_unit_f645a76a_3"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_10f40a9c = "units/materials/t/town_roof_shingle_05"
+	m_2344cf34 = "units/materials/t/town_street_stone_01"
+	m_2621665d = "units/materials/g/generic_wood_beams_01"
+	m_6ce34a87 = "units/materials/c/city_wall_cornerstone_01"
+	m_7acb928f = "units/materials/t/town_cornerstone_01"
+	m_9bec5ff5 = "units/materials/t/town_stair_stones_01"
+	m_9d0a8115 = "units/materials/g/generic_brick_rough_01"
+	m_bbcb496f = "units/materials/t/town_wood_wall_02"
+	m_c70235a3 = "units/materials/b/brush_bricks_rough_01"
+	m_cee1d68c = "units/materials/d/default_shadow"
+	m_d9be1e75 = "units/materials/b/blend_brick_small_01_to_plaster_wall_01"
+	m_e3d18ca2 = "units/materials/g/generic_iron_rough"
+}
+mesh = "levels/mini_missions_v1_port/waterfront/units/unit_f645a76a"
+renderables = {
+	g_unit_f645a76a_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_f645a76a_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_f645a76a_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_f645a76a_3 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}
