@@ -209,10 +209,15 @@ Rules for every step:
       (2026-12-02): from the `event_large`'s own spawners (`courtyard_a`, `_b`, `_c`: ledges, a roof window, wall climbs
       and high invisible spawners) the user saw a Chaos warrior standing on a roof. Tested from between the wells
       (2026-12-02), the old spawners left 7 of 12 Chaos warriors stuck: in the roof window, 20 m under the level from the
-      ledge climbs, and on the roofs above the wall climbs. Two ambush spawners, at (-16.3, -27.5, 12.3) and (2.1, 41.3,
-      11.5), left theirs standing where they spawned, so they are out of their groups (`terror_event_id` empty in
-      `world.level`); why is not known. The well_watch suite checks that a Chaos warrior from each ambush spawner reaches
-      the player.
+      ledge climbs, and on the roofs above the wall climbs. Clan rats and slave rats get out of all of them. The well_watch
+      suite checks that a Chaos warrior from each ambush spawner, and a clan rat and a slave rat from each rat wave
+      spawner, reach the player.
+  - [x] Hidden spawners on the navmesh (2026-12-02). 8 of Vermintide 1's hidden spawners (`spawner_invis_directional`
+    3, 11, 13, 14, 16, 19, 20 and 21) were 0.5 to 2.9 m off Vermintide 2's navmesh. An enemy that appears there with no
+    navmesh within 20 m below is killed at once, and one with navmesh below falls to it. Specials that find no hidden
+    place on the navmesh fall back to a hidden spawner, whatever its id: globadiers died on spawn at two of them, and the
+    rats of the waves at two others. Chaos warriors stood where they appeared. Each is moved to the nearest navmesh, which
+    the well_watch suite's "hidden spawners" scenario logs, and that scenario checks them all.
     - More clan rats in the well attacks (the user asked, 2026-12-02): the `courtyard_vermin` wave that comes with each
       `event_large` (mostly slaves) is a big spice wave instead of a spice one, which on Legend is 22-24 clan rats and 3
       stormvermin patrol leaders instead of 9-11 clan rats. Only Well Watch's event changes, not the horde. A Chaos wave

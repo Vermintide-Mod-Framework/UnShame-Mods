@@ -151758,9 +151758,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -14.0258359909058
-				Y = 39.6924324035645
-				Z = 13.3077974319458
+				X = -13.59
+				Y = 38.89
+				Z = 13.26
 			}
 			Rot = {
 				W = 0
@@ -151880,9 +151880,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 9.88720989227295
+				X = 9.58
 				Y = 47.5
-				Z = 10.4026918411255
+				Z = 8.35
 			}
 			Rot = {
 				W = -0.70710700750351
@@ -152088,9 +152088,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -15
-				Y = -27.5
-				Z = 12.3489999771118
+				X = -14.89
+				Y = -25.56
+				Z = 14.07
 			}
 			Rot = {
 				W = -0.70710700750351
@@ -152129,9 +152129,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 28.8944282531738
-				Y = -7.9387378692627
-				Z = 10.2948474884033
+				X = 29.63
+				Y = -7.74
+				Z = 9.9
 			}
 			Rot = {
 				W = -0.646351039409637
@@ -155337,9 +155337,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -16.290283203125
-				Y = -27.5
-				Z = 12.3489999771118
+				X = -16.04
+				Y = -25.41
+				Z = 14
 			}
 			Rot = {
 				W = -0.70710700750351
@@ -155354,7 +155354,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				"spawner_settings.terror_event_id" = ""
-				terror_event_id = ""
+				terror_event_id = "courtyard_a_ambush"
 			}
 			StoryOverridePoses = {
 			}
@@ -161490,9 +161490,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 12.338623046875
-				Y = 41.439582824707
-				Z = 11.1201009750366
+				X = 12.34
+				Y = 38.59
+				Z = 12.29
 			}
 			Rot = {
 				W = -0.701532006263733
@@ -161532,9 +161532,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.59202098846436
-				Y = 41.3664512634277
-				Z = 11.2844696044922
+				X = 7.43
+				Y = 39.22
+				Z = 12.82
 			}
 			Rot = {
 				W = -0.701532006263733
@@ -161574,9 +161574,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 2.09595990180969
-				Y = 41.2817726135254
-				Z = 11.4747905731201
+				X = 2.32
+				Y = 38.65
+				Z = 12.35
 			}
 			Rot = {
 				W = -0.712427973747253
@@ -161591,7 +161591,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				"spawner_settings.terror_event_id" = ""
-				terror_event_id = ""
+				terror_event_id = "courtyard_b_ambush"
 			}
 			StoryOverridePoses = {
 			}
@@ -302447,9 +302447,9 @@ units = [
 		}
 		name = "spawner_invis_directional_11"
 		pos = [
-			-14.0258359909058
-			39.6924324035645
-			13.3077974319458
+			-13.59
+			38.89
+			13.26
 		]
 		rot = [
 			0
@@ -302542,9 +302542,9 @@ units = [
 		}
 		name = "spawner_invis_directional_3"
 		pos = [
-			9.88720989227295
+			9.58
 			47.5
-			10.4026918411255
+			8.35
 		]
 		rot = [
 			0
@@ -302697,9 +302697,9 @@ units = [
 		}
 		name = "spawner_invis_directional_13"
 		pos = [
-			-15
-			-27.5
-			12.3489999771118
+			-14.89
+			-25.56
+			14.07
 		]
 		rot = [
 			0
@@ -302728,9 +302728,9 @@ units = [
 		}
 		name = "spawner_invis_directional_14"
 		pos = [
-			28.8944282531738
-			-7.9387378692627
-			10.2948474884033
+			29.63
+			-7.74
+			9.9
 		]
 		rot = [
 			0
@@ -305147,7 +305147,7 @@ units = [
 		}
 		data = {
 			"spawner_settings.terror_event_id" = ""
-			terror_event_id = ""
+			terror_event_id = "courtyard_a_ambush"
 		}
 		id = "9c1f3f81-7fba-5408-a221-90c5d3332c40"
 		lights = {
@@ -305157,9 +305157,9 @@ units = [
 		}
 		name = "spawner_invis_directional_16"
 		pos = [
-			-16.290283203125
-			-27.5
-			12.3489999771118
+			-16.04
+			-25.41
+			14
 		]
 		rot = [
 			0
@@ -309820,9 +309820,9 @@ units = [
 		}
 		name = "spawner_invis_directional_19"
 		pos = [
-			12.338623046875
-			41.439582824707
-			11.1201009750366
+			12.34
+			38.59
+			12.29
 		]
 		rot = [
 			-0.0120119992643595
@@ -309852,9 +309852,9 @@ units = [
 		}
 		name = "spawner_invis_directional_20"
 		pos = [
-			7.59202098846436
-			41.3664512634277
-			11.2844696044922
+			7.43
+			39.22
+			12.82
 		]
 		rot = [
 			-0.0120119992643595
@@ -309874,7 +309874,7 @@ units = [
 		}
 		data = {
 			"spawner_settings.terror_event_id" = ""
-			terror_event_id = ""
+			terror_event_id = "courtyard_b_ambush"
 		}
 		id = "010b0c79-a58d-53e3-805f-732d7fc83799"
 		lights = {
@@ -309884,9 +309884,9 @@ units = [
 		}
 		name = "spawner_invis_directional_21"
 		pos = [
-			2.09595990180969
-			41.2817726135254
-			11.4747905731201
+			2.32
+			38.65
+			12.35
 		]
 		rot = [
 			0.0124570000916719
