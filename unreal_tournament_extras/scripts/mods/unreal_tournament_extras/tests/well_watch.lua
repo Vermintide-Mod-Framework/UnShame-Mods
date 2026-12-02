@@ -24,7 +24,7 @@ local MIN_HITS = 3
 -- The standing well nearest to the player
 local function find_well(t)
 	return t.on_main_thread(function ()
-		local player_position = POSITION_LOOKUP[Managers.player:local_player().player_unit]
+		local player_position = Unit.local_position(Managers.player:local_player().player_unit, 0)
 		local aggro_system = Managers.state.entity:system("aggro_system")
 		local nearest, nearest_distance
 
