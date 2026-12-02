@@ -377,6 +377,31 @@ mod:hook(TerrorEventMixer.run_functions, "continue_when", function (func, event,
 	return done
 end)
 
+-- The levels end as in Vermintide 1. When every player is in the end area, such as Well Watch's closed coach, the level is
+-- completed first, which sends lua_level_completed_triggered to the area's unit: the coach's "Level Finished" flow ends
+-- the escape missions. The game is won 0.4 seconds later. Vermintide 2 is won at once and doesn't send the event.
+local LEVEL_COMPLETE_DELAY = 0.4
+local mod_level_keys = {}
+
+mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, round_started, dt, t, ...)
+	if not mod_level_keys[self._level_key] or script_data.disable_gamemode_end then
+		return func(self, round_started, dt, t, ...)
+	end
+
+	if not self._level_completed and self:update_end_level_areas() then
+		Managers.state.game_mode:complete_level()
+		self.mini_missions_won_at = t + LEVEL_COMPLETE_DELAY
+
+		return false
+	end
+
+	if self.mini_missions_won_at and t < self.mini_missions_won_at then
+		return false
+	end
+
+	return func(self, round_started, dt, t, ...)
+end)
+
 -- The loading screens' materials (materials/ui/loading_screens), by level key. The mod's package has them.
 local loading_screens = {}
 
@@ -402,6 +427,7 @@ mod.on_all_mods_loaded = function ()
 
 		TerrorEventBlueprints[level_key], WeightedRandomTerrorEvents[level_key] = unpack(level_terror_events[key])
 		loading_screens[level_key] = "loading_screen_" .. key
+		mod_level_keys[level_key] = true
 	end
 
 	-- Well Watch's wait log, and its in-game test for the Developer Tools mod's test runner, when that mod is loaded

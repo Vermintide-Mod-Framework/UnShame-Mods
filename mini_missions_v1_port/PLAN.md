@@ -622,6 +622,12 @@ asked for each level's name, description, icon, loading screen and other meta to
   - Well Watch's is the user's screenshot of the courtyard (2026-12-02), `tools/loading_screen_well_watch_source.webp`,
     with the game's dark bands at the top and the bottom: `tools/make_loading_screen.py <Content folder> well_watch`
     writes the PNG, as the Red Moon Inn's tool does for the inn.
+- [x] The levels end as Vermintide 1's do (the user asked, 2026-12-02): when every player who isn't disabled is in an end
+  area (Well Watch's closed coach), the level is completed, which sends `lua_level_completed_triggered` to the area's
+  unit, and the game is won 0.4 seconds later (Vermintide 1's `game_mode_adventure.lua`). Vermintide 2 is won on the same
+  frame and never sends the event, so the coach's "Level Finished" flow, which ends Well Watch's `escape_wagon` and
+  `well_watch_keep_wells_alive` missions, didn't run. The mod hooks `GameModeAdventure.evaluate_end_conditions` for its
+  levels.
 - [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
   such state.
 - [x] The texts over the levels' objectives (`tutorial_text_id` on their units): the wells showed no text (2026-12-01).
