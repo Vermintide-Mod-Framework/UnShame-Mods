@@ -250,11 +250,13 @@ Rules for every step:
       player within 18 seconds, so the gaps were the event's own.
       - The fixed delays before each well objective (8 seconds, twice) become 3, and the 15 after each
         `courtyard_crescendo_pause` becomes 5.
-      - Each spice wave from `courtyard_vermin` comes twice in the same step, from 2 more spawners picked at random.
-        Big spice waves stay single, and the copies don't count towards the Chaos waves.
+      - Each spice wave from `courtyard_vermin` came twice in the same step, from 2 more spawners picked at random.
+        Dropped (the user asked, 2026-12-02): the gaps were the roamers holding the waits (see the waits below), and
+        with the halves combined a Legend game had 58-68 clan rats at once in the first half and was lost at the
+        second well objective.
       - Each half of a stretch comes as one wave (the user asked, 2026-12-02). The halves run from an objective's end,
         the event's start or the Rat Ogres to a `courtyard_crescendo_pause`, and from there to the next objective or the
-        Rat Ogres. All of a half's rat waves and Chaos waves, the copies included, spawn at once. Then one wait holds
+        Rat Ogres. All of a half's rat waves and Chaos waves spawn at once. Then one wait holds
         until all of their waits' conditions are met, for at most their lengths added together. The waits that come
         right after an objective's end, and the waves inside the objectives, stay as they are. Treating the Rat Ogres
         as the end of a half is a choice made for the user.

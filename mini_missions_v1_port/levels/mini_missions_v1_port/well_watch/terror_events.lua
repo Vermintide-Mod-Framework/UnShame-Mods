@@ -2,7 +2,7 @@
 -- The events are Vermintide 1's, from its terror_event_blueprints.lua. The main event, courtyard_rolling_event, keeps
 -- Vermintide 1's well objectives, crescendo pauses, stingers and Rat Ogre, with these changes:
 --   Between the well objectives, each half of a stretch (up to or from a crescendo pause or the Rat Ogres) comes as one
---   wave: that half's rat waves, each small one twice, and its Chaos waves. One wait then holds until they are cleared,
+--   wave: that half's rat waves and Chaos waves. One wait then holds until they are cleared,
 --   for at most the length of their waits added together.
 --   Chaos waves come as in Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik): one for every three of
 --   Vermintide 1's rat waves, a medium one when the third is a big wave and a small one otherwise. They come from the
@@ -112,18 +112,6 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
@@ -162,18 +150,6 @@ local terror_events = {
 		{
 			"play_stinger",
 			stinger_name = "enemy_horde_stinger"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -339,12 +315,6 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
@@ -383,24 +353,6 @@ local terror_events = {
 		{
 			"play_stinger",
 			stinger_name = "enemy_horde_stinger"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -570,18 +522,6 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
@@ -620,12 +560,6 @@ local terror_events = {
 		{
 			"play_stinger",
 			stinger_name = "enemy_horde_stinger"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -801,12 +735,6 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
 			composition_type = "event_courtyard_extra_big_spice"
 		},
 		{
@@ -841,12 +769,6 @@ local terror_events = {
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
 			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -906,12 +828,6 @@ local terror_events = {
 		{
 			"delay",
 			duration = 7
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
@@ -1069,12 +985,6 @@ local terror_events = {
 		{
 			"flow_event",
 			flow_event_name = "courtyard_objective_b_end"
-		},
-		{
-			"event_horde",
-			limit_spawners = 2,
-			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
 		},
 		{
 			"event_horde",
