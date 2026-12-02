@@ -1,5 +1,5 @@
 -- Well Watch's tests: rats keep attacking a well, the hidden spawners are on the navmesh, and enemies from the event's spawners
--- reach the players. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
+-- and the event's waves reach the players. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
 -- is loaded. Run it with /test well_watch.
 --
 -- For the well attacks, slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
@@ -179,8 +179,8 @@ local function keeps_attacking(breed_name, count)
 	end
 end
 
--- The spawners elite squads come from (the ambush spawners), and the ones the rat waves come from
-local SQUAD_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
+-- The ambush spawners, which elite squads and Chaos waves come from, and the ones the rat waves come from
+local AMBUSH_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
 local RAT_SPAWNERS = { "courtyard_vermin", "courtyard_a", "courtyard_b", "courtyard_c" }
 -- How long an enemy has to reach the player, and how near counts as reached. An enemy stops some way off to attack, and others
 -- crowd it. Slave rats go for the wells instead, so near a well counts too.
@@ -321,6 +321,119 @@ local function enemies_reach_player(breed_name, ids)
 	end
 end
 
+-- How long a wave's enemies have to reach the player
+local WAVE_TIME = 90 -- seconds
+
+local function vector_text(position)
+	return string.format("(%.1f, %.1f, %.1f)", position[1], position[2], position[3])
+end
+
+local function as_table(position)
+	return { Vector3.x(position), Vector3.y(position), Vector3.z(position) }
+end
+
+-- Starts a few of the event's waves at once, as the event starts each one: from 2 spawners picked at random among the ids. Each
+-- enemy has to get near the player or a well in time, and is taken away when it does, as if the players killed it. For each enemy
+-- that doesn't, it logs where it came from, where it is, and what it is doing.
+local function waves_reach_player(composition_type, ids, waves)
+	return function (t)
+		local wells = stand_between_wells(t)
+		local enemies = {}
+
+		local started = t.on_main_thread(function ()
+			local conflict = Managers.state.conflict
+			local now = Managers.time:time("game")
+
+			for _ = 1, waves do
+				local optional_data = {
+					spawned_func = function (unit, breed)
+						enemies[#enemies + 1] = {
+							unit = unit,
+							breed_name = breed.name,
+							spawned_at = Managers.time:time("game"),
+							from = as_table(Unit.local_position(unit, 0)),
+						}
+					end,
+				}
+
+				conflict.horde_spawner:execute_event_horde(now, ids, conflict.default_enemy_side_id, composition_type, 2, false, nil,
+					nil, nil, nil, nil, optional_data)
+			end
+
+			return now
+		end)
+
+		-- Until every enemy that spawned has reached the player or is gone, with none spawned for the last 5 s
+		t.wait_until(function ()
+			local now = Managers.time:time("game")
+			local player = Managers.player:local_player().player_unit
+			local player_position = Unit.local_position(player, 0)
+			local waiting = #enemies == 0
+			local last_spawn = started
+
+			for _, enemy in ipairs(enemies) do
+				local unit = enemy.unit
+
+				last_spawn = math.max(last_spawn, enemy.spawned_at)
+
+				if not enemy.reached_after and HEALTH_ALIVE[unit] then
+					local position = Unit.local_position(unit, 0)
+					local distance = Vector3.distance(position, player_position)
+
+					for _, well in ipairs(wells) do
+						distance = math.min(distance, Vector3.distance(position, Vector3(well[1], well[2], well[3])))
+					end
+
+					enemy.last_seen = as_table(position)
+					enemy.nearest = math.min(enemy.nearest or math.huge, distance)
+
+					if distance < REACH_DISTANCE then
+						enemy.reached_after = now - enemy.spawned_at
+
+						Managers.state.conflict:destroy_unit(unit, BLACKBOARDS[unit], "test")
+					else
+						local blackboard = BLACKBOARDS[unit]
+						local target = blackboard.target_unit
+
+						enemy.doing = string.format("%s, target %s, %s", blackboard.active_node and blackboard.active_node.name or "-",
+							target == player and "player" or target and "other" or "none",
+							blackboard.no_path_found and "no path" or "has a path")
+						waiting = true
+					end
+				end
+			end
+
+			return not waiting and now - last_spawn > 5
+		end, WAVE_TIME, "the waves' enemies")
+
+		if not t.expect(#enemies > 0, "no enemies spawned") then
+			return
+		end
+
+		local reached = 0
+		local slowest = 0
+
+		for _, enemy in ipairs(enemies) do
+			if enemy.reached_after then
+				reached = reached + 1
+				slowest = math.max(slowest, enemy.reached_after)
+			else
+				local alive = t.on_main_thread(function ()
+					return HEALTH_ALIVE[enemy.unit] and true or false
+				end)
+				local state = alive and string.format("now at %s, %s", vector_text(enemy.last_seen), enemy.doing)
+					or string.format("gone, last seen at %s", enemy.last_seen and vector_text(enemy.last_seen) or "its spawner")
+
+				t.log("%s from %s didn't reach the player: nearest %.1f m, %s", enemy.breed_name, vector_text(enemy.from),
+					enemy.nearest or -1, state)
+				t.expect(false, "the %s from %s didn't reach the player", enemy.breed_name, vector_text(enemy.from))
+			end
+		end
+
+		t.log("%d of %d enemies reached the player, the slowest after %.0f s", reached, #enemies, slowest)
+	end
+end
+
 -- Each hidden spawner has the navmesh where it puts enemies. Specials that find no hidden place on the navmesh appear at a
 -- hidden spawner instead, whatever its id, and the hordes' enemies without a spawn animation appear at one too.
 local function hidden_spawners_on_navmesh(t)
@@ -385,7 +498,7 @@ return function (test_runner, level_key)
 			},
 			{
 				name = "chaos warriors from the elite squads' spawners reach the player",
-				run = enemies_reach_player("chaos_warrior", SQUAD_SPAWNERS),
+				run = enemies_reach_player("chaos_warrior", AMBUSH_SPAWNERS),
 			},
 			{
 				name = "clan rats from the rat waves' spawners reach the player",
@@ -394,6 +507,22 @@ return function (test_runner, level_key)
 			{
 				name = "slave rats from the rat waves' spawners reach the player or a well",
 				run = enemies_reach_player("skaven_slave", RAT_SPAWNERS),
+			},
+			{
+				name = "the event's rat waves reach the player",
+				run = waves_reach_player("event_courtyard_extra_spice", { "courtyard_vermin" }, 3),
+			},
+			{
+				name = "the event's big rat waves reach the player",
+				run = waves_reach_player("event_courtyard_extra_big_spice", { "courtyard_vermin" }, 2),
+			},
+			{
+				name = "the event's small chaos waves reach the player",
+				run = waves_reach_player("event_small_chaos", AMBUSH_SPAWNERS, 2),
+			},
+			{
+				name = "the event's medium chaos waves reach the player",
+				run = waves_reach_player("event_medium_chaos", AMBUSH_SPAWNERS, 2),
 			},
 		},
 	})
