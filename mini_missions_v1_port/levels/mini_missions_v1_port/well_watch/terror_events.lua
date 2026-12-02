@@ -937,8 +937,9 @@ table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 --   small one otherwise. The event waits for it as the remakes do. It comes from the ambush spawners, which are all
 --   hidden: Chaos marauders and fanatics have no animations for climbing or coming through windows, so the remakes give
 --   their Chaos waves hidden spawners of their own.
---   With each large horde comes an elite squad from one of its spawners: plague monks, shielded stormvermin and Chaos
---   warriors in turn. The vermin wave that comes with it is a big one, so the well attacks have more clan rats.
+--   With each large horde comes an elite squad: plague monks, shielded stormvermin and Chaos warriors in turn. It comes
+--   from one of the ambush spawners too: it came from the large horde's spawners, which include a roof window and high
+--   ledges, and Chaos warriors from there were seen standing on a roof. The vermin wave that comes with it is a big one, so the well attacks have more clan rats.
 --   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
 --   The waves go on meanwhile.
 --   The waits after waves end sooner. The wait for the Rat Ogres stays as it is.
@@ -967,7 +968,7 @@ local function add(list, element)
 	list[#list + 1] = element
 end
 
-local CHAOS_SPAWNERS = {
+local AMBUSH_SPAWNERS = {
 	"courtyard_a_ambush",
 	"courtyard_b_ambush",
 }
@@ -975,7 +976,7 @@ local CHAOS_SPAWNERS = {
 local function add_chaos_wave(list, composition_type)
 	add(list, {
 		"event_horde",
-		spawner_ids = CHAOS_SPAWNERS,
+		spawner_ids = AMBUSH_SPAWNERS,
 		limit_spawners = 2,
 		composition_type = composition_type,
 	})
@@ -1034,7 +1035,7 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 
 		add(mixed, {
 			"event_horde",
-			spawner_id = element.spawner_id,
+			spawner_ids = AMBUSH_SPAWNERS,
 			limit_spawners = 1,
 			composition_type = ELITE_SQUADS[(elite_squads - 1) % #ELITE_SQUADS + 1],
 		})

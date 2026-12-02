@@ -204,8 +204,11 @@ Rules for every step:
       ids name (`spawner_system.lua`; pacing hordes send only clan rats and slaves to animated spawners), so Magnus gives
       its Chaos waves hidden spawners of their own. The elite squads (plague monks, shielded stormvermin, Chaos warriors)
       have every spawn animation.
-    - With each `event_large` (8), an elite squad from one of its spawners: `plague_monks_small`,
-      `storm_vermin_shields_small` and `chaos_warriors_small` in turn (the user's three).
+    - With each `event_large` (8), an elite squad: `plague_monks_small`, `storm_vermin_shields_small` and
+      `chaos_warriors_small` in turn (the user's three). It comes from one of the ambush spawners, as the Chaos waves do
+      (2026-12-02): from the `event_large`'s own spawners (`courtyard_a`, `_b`, `_c`: ledges, a roof window, wall climbs
+      and high invisible spawners) the user saw a Chaos warrior standing on a roof. The well_watch suite's "chaos warriors"
+      scenarios check that one from each ambush spawner reaches the player, and log which of the old spawners don't.
     - More clan rats in the well attacks (the user asked, 2026-12-02): the `courtyard_vermin` wave that comes with each
       `event_large` (mostly slaves) is a big spice wave instead of a spice one, which on Legend is 22-24 clan rats and 3
       stormvermin patrol leaders instead of 9-11 clan rats. Only Well Watch's event changes, not the horde. A Chaos wave

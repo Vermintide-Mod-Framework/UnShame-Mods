@@ -178,6 +178,86 @@ local function keeps_attacking(breed_name, count)
 	end
 end
 
+-- The spawners elite squads came from (the large hordes'), and the ones they come from now (the ambush spawners)
+local OLD_SQUAD_SPAWNERS = { "courtyard_a", "courtyard_b", "courtyard_c" }
+local SQUAD_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
+-- How long a Chaos warrior has to reach the player, and how near counts as reached
+local REACH_TIME = 60 -- seconds
+local REACH_DISTANCE = 4 -- m
+
+-- A Chaos warrior comes out of each spawner of each id at once, as an event horde's would, and goes for the player. Each one
+-- that doesn't get near the player in time is logged with its spawner. Those of the ids in must_reach have to get there.
+local function warriors_reach_player(ids, must_reach)
+	return function (t)
+		local warriors = t.on_main_thread(function ()
+			local spawner_system = Managers.state.entity:system("spawner_system")
+			local side_id = Managers.state.conflict.default_enemy_side_id
+			local list = {}
+
+			for _, id in ipairs(ids) do
+				for _, spawner in ipairs(spawner_system._id_lookup[id] or {}) do
+					local position = Unit.world_position(spawner, 0)
+					local entry = {
+						id = id,
+						name = string.format("%s at (%.1f, %.1f, %.1f)", id, Vector3.x(position), Vector3.y(position), Vector3.z(position)),
+					}
+
+					local extension = ScriptUnit.extension(spawner, "spawner_system")
+
+					spawner_system._active_spawners[spawner] = extension
+					extension:on_activate({ "chaos_warrior" }, side_id, nil, {
+						spawned_func = function (unit)
+							entry.unit = unit
+						end,
+					})
+					list[#list + 1] = entry
+				end
+			end
+
+			return list
+		end)
+
+		local reached = {}
+		local nearest = {}
+
+		t.watch(REACH_TIME, function ()
+			local player_position = Unit.local_position(Managers.player:local_player().player_unit, 0)
+
+			for _, entry in ipairs(warriors) do
+				local unit = entry.unit
+
+				if unit and HEALTH_ALIVE[unit] then
+					local distance = Vector3.distance(POSITION_LOOKUP[unit], player_position)
+
+					nearest[entry] = math.min(nearest[entry] or math.huge, distance)
+					reached[entry] = reached[entry] or distance < REACH_DISTANCE
+				end
+			end
+		end)
+
+		for _, entry in ipairs(warriors) do
+			local unit = entry.unit
+			local where = unit and Unit.alive(unit) and POSITION_LOOKUP[unit]
+			local state = not unit and "never spawned"
+				or reached[entry] and "reached the player"
+				or string.format("didn't reach the player: nearest %.1f m, now at (%.1f, %.1f, %.1f)", nearest[entry] or -1,
+					where and Vector3.x(where) or 0, where and Vector3.y(where) or 0, where and Vector3.z(where) or 0)
+
+			t.log("%s: %s", entry.name, state)
+
+			if must_reach then
+				t.expect(reached[entry], "the Chaos warrior from %s didn't reach the player", entry.name)
+			end
+
+			if unit then
+				t.remove(unit)
+			end
+		end
+
+		t.expect(#warriors > 0, "no spawners with ids %s", table.concat(ids, ", "))
+	end
+end
+
 -- Adds the suite to the Developer Tools' runner. The level is Well Watch by the key the game knows it by.
 return function (test_runner, level_key)
 	runner = test_runner
@@ -195,6 +275,14 @@ return function (test_runner, level_key)
 			{
 				name = "a crowd of slave rats keeps attacking a well",
 				run = keeps_attacking("skaven_slave", 12),
+			},
+			{
+				name = "chaos warriors from the elite squads' spawners reach the player",
+				run = warriors_reach_player(SQUAD_SPAWNERS, true),
+			},
+			{
+				name = "chaos warriors from the large hordes' spawners, which squads came from before",
+				run = warriors_reach_player(OLD_SQUAD_SPAWNERS, false),
 			},
 		},
 	})
