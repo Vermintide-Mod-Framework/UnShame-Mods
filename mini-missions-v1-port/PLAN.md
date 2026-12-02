@@ -198,6 +198,10 @@ Rules for every step:
       have every spawn animation.
     - With each `event_large` (8), an elite squad from one of its spawners: `plague_monks_small`,
       `storm_vermin_shields_small` and `chaos_warriors_small` in turn (the user's three).
+    - More clan rats in the well attacks (the user asked, 2026-12-02): the `courtyard_vermin` wave that comes with each
+      `event_large` (mostly slaves) is a big spice wave instead of a spice one, which on Legend is 22-24 clan rats and 3
+      stormvermin patrol leaders instead of 9-11 clan rats. Only Well Watch's event changes, not the horde. A Chaos wave
+      that follows one of these is a medium one, so there are 6 medium and 4 small.
     - Specials (the user asked, 2026-12-02): with the first of every three waves from `courtyard_vermin` (11 in all), a
       `spawn_special` of 1 or 2 of one kind, picked from stormvermin patrol leaders, globadiers, ratling gunners,
       packmasters and gutter runners, as Magnus places them. `spawn_special` ignores spawner ids: the specials director

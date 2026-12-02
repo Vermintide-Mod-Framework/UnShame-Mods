@@ -938,7 +938,7 @@ table.insert(terror_events.courtyard_rolling_event, 140, ogre)
 --   hidden: Chaos marauders and fanatics have no animations for climbing or coming through windows, so the remakes give
 --   their Chaos waves hidden spawners of their own.
 --   With each large horde comes an elite squad from one of its spawners: plague monks, shielded stormvermin and Chaos
---   warriors in turn.
+--   warriors in turn. The vermin wave that comes with it is a big one, so the well attacks have more clan rats.
 --   With the first of every three waves from the vermin spawners come 1 or 2 specials of one kind, as the remakes place
 --   them in their events. The game spawns them out of the players' sight.
 --   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
@@ -1004,6 +1004,7 @@ local vermin_waves = 0
 local elite_squads = 0
 local chaos_wave = nil
 local boss_added = false
+local well_attack = false
 
 for _, element in ipairs(terror_events.courtyard_rolling_event) do
 	local kind = element[1]
@@ -1024,6 +1025,11 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 	elseif kind == "event_horde" and element.spawner_id == "courtyard_vermin" then
 		vermin_waves = vermin_waves + 1
 
+		if well_attack then
+			element.composition_type = "event_courtyard_extra_big_spice"
+			well_attack = false
+		end
+
 		if vermin_waves % CHAOS_WAVE_EVERY == 1 then
 			add(mixed, {
 				"spawn_special",
@@ -1040,6 +1046,7 @@ for _, element in ipairs(terror_events.courtyard_rolling_event) do
 		end
 	elseif kind == "event_horde" and element.composition_type == "event_large" then
 		elite_squads = elite_squads + 1
+		well_attack = true
 
 		add(mixed, {
 			"event_horde",
