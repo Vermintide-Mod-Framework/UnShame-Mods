@@ -47,7 +47,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"play_stinger",
@@ -68,7 +68,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -85,7 +85,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -100,7 +100,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"continue_when",
@@ -124,7 +124,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -171,7 +171,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"continue_when",
@@ -188,7 +188,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -205,7 +205,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -234,7 +234,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -264,7 +264,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -286,7 +286,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -303,7 +303,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -320,7 +320,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -337,7 +337,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -358,7 +358,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -375,7 +375,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -392,7 +392,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -430,7 +430,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -457,7 +457,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -474,7 +474,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -491,7 +491,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -508,7 +508,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -525,7 +525,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -558,7 +558,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -575,7 +575,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -596,7 +596,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -626,7 +626,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -653,7 +653,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -670,7 +670,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -687,7 +687,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -704,7 +704,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -721,7 +721,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -754,7 +754,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -775,7 +775,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -792,7 +792,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -830,7 +830,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -861,7 +861,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -878,7 +878,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -899,7 +899,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -920,70 +920,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1004,7 +941,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1025,7 +962,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1046,70 +983,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1130,7 +1004,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1151,7 +1025,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1172,70 +1046,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1256,7 +1067,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1277,7 +1088,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1298,70 +1109,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1382,7 +1130,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1403,7 +1151,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1424,70 +1172,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1508,7 +1193,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1529,7 +1214,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1550,70 +1235,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1634,7 +1256,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1655,7 +1277,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1676,70 +1298,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 20
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1760,7 +1319,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1781,7 +1340,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1802,7 +1361,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1823,7 +1382,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1844,7 +1403,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -1865,7 +1424,448 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 20
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",

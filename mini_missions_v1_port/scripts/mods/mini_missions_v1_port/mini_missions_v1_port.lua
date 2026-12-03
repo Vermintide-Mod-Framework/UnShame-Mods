@@ -1,8 +1,7 @@
 local mod = get_mod("mini_missions_v1_port")
 
--- This mod adds Vermintide 1's mini-missions to the game. Each level's hordes, missions and terror events are Lua files
--- in the mod's levels folder, which editor test runs load too. The game has already loaded its own when the mod loads, so
--- the mod adds the levels' to the game's tables here.
+-- This mod adds Vermintide 1's mini-missions to the game. Each level's missions, terror events and settings are Lua files
+-- in the mod's levels folder, which editor test runs load too. Their hordes are Vermintide 2's own.
 
 mod:dofile("scripts/mods/mini_missions_v1_port/conflict_directors")
 
@@ -91,9 +90,6 @@ mod.custom_levels = {
 	},
 }
 
-
--- The hordes. The Custom Missions mod sets up their weights.
-mod:dofile("levels/mini_missions_v1_port/hordes")
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
 -- with a breed) and is false for anything else. A well (target type poison_well, as Vermintide 1's) is seen the way the

@@ -106,7 +106,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		}
 	},
 	courtyard_rolling_event = {
@@ -137,19 +137,19 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
@@ -194,13 +194,13 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -248,7 +248,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -309,7 +309,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -351,13 +351,13 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
@@ -402,19 +402,19 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
@@ -477,7 +477,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -517,7 +517,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -556,19 +556,19 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
@@ -613,13 +613,13 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
@@ -678,7 +678,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -718,7 +718,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -781,13 +781,13 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -821,19 +821,19 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
@@ -888,13 +888,13 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"event_horde",
@@ -957,7 +957,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -997,7 +997,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_big_spice"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
@@ -1048,7 +1048,7 @@ local terror_events = {
 			"event_horde",
 			limit_spawners = 2,
 			spawner_id = "courtyard_vermin",
-			composition_type = "event_courtyard_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",

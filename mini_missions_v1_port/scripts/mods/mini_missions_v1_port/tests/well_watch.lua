@@ -510,11 +510,11 @@ return function (test_runner, level_key)
 			},
 			{
 				name = "the event's rat waves reach the player",
-				run = waves_reach_player("event_courtyard_extra_spice", { "courtyard_vermin" }, 3),
+				run = waves_reach_player("event_extra_spice_small", { "courtyard_vermin" }, 3),
 			},
 			{
 				name = "the event's big rat waves reach the player",
-				run = waves_reach_player("event_courtyard_extra_big_spice", { "courtyard_vermin" }, 2),
+				run = waves_reach_player("event_extra_spice_large", { "courtyard_vermin" }, 2),
 			},
 			{
 				name = "the event's small chaos waves reach the player",

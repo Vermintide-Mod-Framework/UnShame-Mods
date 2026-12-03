@@ -8,7 +8,6 @@ package = [
 
 lua = [
 	"scripts/mods/mini_missions_v1_port/*"
-	"levels/mini_missions_v1_port/hordes"
 	"levels/mini_missions_v1_port/well_watch/missions"
 	"levels/mini_missions_v1_port/well_watch/terror_events"
 	"levels/mini_missions_v1_port/well_watch/level_settings"

@@ -180,18 +180,17 @@ Rules for every step:
   - [x] The terror events: `courtyard_rolling_event`, `courtyard_specials_off` and `event_courtyard_extra_spice` from
     Vermintide 1's `terror_event_blueprints.lua`, the random chunks `courtyard_events` and `courtyard_special_fun`, and the
     hordes `event_courtyard_extra_spice` and `event_courtyard_extra_big_spice` from its `conflict_settings.lua`. Vermintide 2
-    has every step they use, and `count_breed` as `TerrorEventUtils.count_breed`. Its hordes are one composition for each
-    difficulty, whose weights `conflict_settings.lua` sets up at load; the Custom Missions mod does that for these. They are Lua files
-    in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua`, and each
-    level's `missions.lua` and `terror_events.lua`. The level definitions name them, and the Custom Missions mod adds the
+    has every step they use, and `count_breed` as `TerrorEventUtils.count_breed`. The terror events name Vermintide 2's
+    hordes directly (2026-12-03), so the mod adds none. Each level's `missions.lua` and `terror_events.lua` are Lua files
+    in the mod's levels folder, which editor test runs load too. The level definitions name them, and the Custom Missions mod adds the
     missions and terror events to the game, and their names to the network lists in the host's order. In editor test
     runs the Content's `terror_events_<level>.lua` adds the level's missions.
   - [x] Grimalackt's Onslaught: two rat ogre spawns next to the event's own in `courtyard_rolling_event`, on every difficulty, so
     the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
   - [x] The two courtyard hordes are Vermintide 2's (the user asked to align them with Vermintide 2, 2026-12-02):
-    `event_courtyard_extra_spice` is a copy of `event_extra_spice_small` and `event_courtyard_extra_big_spice` of
-    `event_extra_spice_large`. They have Vermintide 1's two variants with the same weights (25 and 2, 10 and 3), sized
+    `event_courtyard_extra_spice` became `event_extra_spice_small` and `event_courtyard_extra_big_spice`
+    `event_extra_spice_large`, which the terror events now name directly (2026-12-03). They have Vermintide 1's two variants with the same weights (25 and 2, 10 and 3), sized
     for each difficulty; the large one also has Vermintide 1's variant names (`plain`, `lotsofvermin`). Black Powder
     uses them too. The big one was `event_extra_spice_medium` (about Vermintide 1's size on Legend) until the user found
     the waves between the objectives too thin (2026-12-02): large is 22-24 clan rats and 3 stormvermin patrol leaders on
@@ -275,7 +274,6 @@ Rules for every step:
     - `scripts/settings/dlcs/mod_tools/level_settings_mod_tools.lua`: Well Watch's `no_terror_events = false`
     - `scripts/settings/terror_events/terror_events_well_watch.lua`: adds the level's missions (`well_watch/missions.lua`)
       to `Missions` and returns its terror events
-    - `scripts/settings/dlc_settings.lua`: the `mod_tools` DLC's `horde_composition_file` is the mod's `hordes.lua`
     - `resource_packages/dlcs/mod_tools.package`: those three Lua files, and the mod's `well_watch/terror_events.lua`, which
       the game needs at boot, before the level's own package is loaded
   - [x] The missions: `courtyard_defend` ("Stand Your Ground"), `courtyard_defend_well_a` ("Defend The Tenement Well"),
