@@ -1,8 +1,9 @@
 local mod = get_mod("custom_levels")
 
 -- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
--- refuses votes for missions a player lacks. A player can't join a lobby on a mission they don't have, and a client
--- leaves if the host loads one anyway.
+-- refuses votes for missions a player lacks. The lobby browser lists lobbies on missions the player doesn't have, with
+-- a link to the Workshop page. A player can't join a lobby on a mission they don't have, and a client leaves if the
+-- host loads one anyway.
 
 local JOIN_FAILED_REASON = "custom_mission_missing"
 local JOIN_FAILED_TEXT = "matchmaking_status_join_game_failed_" .. JOIN_FAILED_REASON
@@ -95,12 +96,179 @@ mod:hook("VoteManager", "can_start_vote", function (func, self, name, vote_data,
 	return func(self, name, vote_data, ...)
 end)
 
--- Joining
-
--- Returns whether this player has a lobby's mission, the same way the lobby browser checks it.
+-- Returns whether this player has a lobby's mission, the same way the game's lobby check does.
 local function has_mission(mission_id)
 	return not mission_id or rawget(NetworkLookup.mission_ids, mission_id) or WeaveSettings.templates[mission_id]
 end
+
+-- The lobby browser
+
+-- Returns the Workshop id of a lobby's custom mission that this player doesn't have. Missions the host doesn't list as
+-- its custom missions don't count, nor do missions without a Workshop id.
+local function missing_workshop_id(lobby_data)
+	local host_missions = "," .. (lobby_data.custom_levels or "") .. ","
+	local workshop_id
+
+	for _, key in ipairs({ "selected_mission_id", "mission_id" }) do
+		local mission_id = lobby_data[key]
+
+		if not has_mission(mission_id) then
+			if not string.find(host_missions, "," .. mission_id .. ",", 1, true) then
+				return nil
+			end
+
+			workshop_id = workshop_id or mission_id:match("^(%d+)_")
+		end
+	end
+
+	return workshop_id
+end
+
+-- Returns a copy of a lobby where the missions this player doesn't have are replaced by the keep, so the game's checks
+-- and texts can read it.
+local function as_in_keep(lobby_data)
+	local copy = table.shallow_copy(lobby_data)
+
+	if not has_mission(copy.selected_mission_id) then
+		copy.selected_mission_id = nil
+	end
+
+	if not has_mission(copy.mission_id) then
+		copy.mission_id = "inn_level"
+	end
+
+	return copy
+end
+
+-- The lobby browser's own lobby finders. Matchmaking uses other ones, which still leave these lobbies out.
+local browser_lobby_finders = setmetatable({}, { __mode = "k" })
+local updating_browser_lobby_finder = false
+
+mod:hook_safe("StartGameWindowLobbyBrowserConsole", "on_enter", function (self)
+	browser_lobby_finders[self._lobby_finder] = true
+end)
+
+mod:hook("LobbyFinder", "update", function (func, self, ...)
+	updating_browser_lobby_finder = browser_lobby_finders[self] or false
+
+	func(self, ...)
+
+	updating_browser_lobby_finder = false
+end)
+
+-- The game leaves out lobbies on missions the player doesn't have. For the lobby browser, a lobby on a missing custom
+-- mission is kept if it passes the game's other checks.
+mod:hook("LobbyAux", "verify_lobby_data", function (func, lobby_data, ...)
+	if updating_browser_lobby_finder and missing_workshop_id(lobby_data) then
+		return func(as_in_keep(lobby_data), ...)
+	end
+
+	return func(lobby_data, ...)
+end)
+
+-- The browser's list drops lobbies on missions the player doesn't have, so the ones on missing custom missions are
+-- added back.
+mod:hook("LobbyBrowserConsoleUI", "_remove_invalid_lobbies", function (func, self, lobbies, ...)
+	local valid_lobbies, valid_lobbies_by_id = func(self, lobbies, ...)
+
+	for i = 1, #lobbies do
+		local lobby_data = lobbies[i]
+
+		if lobby_data and not valid_lobbies_by_id[lobby_data.id] and missing_workshop_id(lobby_data) then
+			valid_lobbies[#valid_lobbies + 1] = lobby_data
+			valid_lobbies_by_id[lobby_data.id] = lobby_data
+		end
+	end
+
+	return valid_lobbies, valid_lobbies_by_id
+end)
+
+-- The "joinable" filter checks the rest of the lobby.
+mod:hook("StartGameWindowLobbyBrowserConsole", "_valid_lobby", function (func, self, lobby_data, ...)
+	if missing_workshop_id(lobby_data) then
+		return func(self, as_in_keep(lobby_data), ...)
+	end
+
+	return func(self, lobby_data, ...)
+end)
+
+-- Joining a lobby on a missing mission opens its Workshop page, which always works.
+mod:hook("StartGameWindowLobbyBrowserConsole", "is_lobby_joinable", function (func, self, lobby_data, ...)
+	if missing_workshop_id(lobby_data) then
+		return true, "tutorial_no_text"
+	end
+
+	return func(self, lobby_data, ...)
+end)
+
+-- The list's entries come from the browser's definitions file, which reads the mission's level settings. The file is
+-- loaded once the browser's UI is.
+local LOBBY_BROWSER_DEFINITIONS = "scripts/ui/views/lobby_browser_console_ui_definitions"
+local hooked_definitions = setmetatable({}, { __mode = "k" })
+
+mod:hook_safe("LobbyBrowserConsoleUI", "init", function ()
+	local definitions = package.loaded[LOBBY_BROWSER_DEFINITIONS]
+
+	if not definitions or hooked_definitions[definitions] then
+		return
+	end
+
+	hooked_definitions[definitions] = true
+
+	mod:hook(definitions, "create_lobby_entry_func", function (func, offset_y, lobby_data, ...)
+		if not missing_workshop_id(lobby_data) then
+			return func(offset_y, lobby_data, ...)
+		end
+
+		local entry = func(offset_y, as_in_keep(lobby_data), ...)
+
+		entry.content.lobby_data = lobby_data
+		entry.content.selected_level_name = mod:localize("mission_not_installed")
+
+		return entry
+	end)
+end)
+
+mod:hook("LobbyBrowserConsoleUI", "_fill_details", function (func, self, lobby_data, ...)
+	if not lobby_data or not missing_workshop_id(lobby_data) then
+		return func(self, lobby_data, ...)
+	end
+
+	func(self, as_in_keep(lobby_data), ...)
+
+	local details_widgets = self._details_widgets.adventure
+
+	details_widgets.level_image.content.texture_id = "level_image_any"
+	details_widgets.level_name.content.text = mod:localize("mission_not_installed")
+	details_widgets.locked_reason.content.text = "tutorial_no_text"
+	self._widgets.join_button.content.button_hotspot.disable_button = false
+
+	if not has_mission(lobby_data.mission_id) then
+		details_widgets.details_information.content.status_id = "lb_playing"
+	end
+end)
+
+mod:hook_safe("LobbyBrowserConsoleUI", "_update_lobby_details", function (self, valid_lobbies_by_id)
+	local lobby_data = self._selected_lobby_id and valid_lobbies_by_id[self._selected_lobby_id]
+	local opens_workshop_page = lobby_data and missing_workshop_id(lobby_data)
+
+	self._widgets.join_button.content.title_text = opens_workshop_page and mod:localize("open_workshop_page")
+		or Localize("lb_join")
+end)
+
+mod:hook("StartGameWindowLobbyBrowserConsole", "_join", function (func, self, lobby_data, ...)
+	local workshop_id = missing_workshop_id(lobby_data)
+
+	if workshop_id then
+		Steam.open_url("https://steamcommunity.com/sharedfiles/filedetails/?id=" .. workshop_id)
+
+		return
+	end
+
+	return func(self, lobby_data, ...)
+end)
+
+-- Joining
 
 -- The join checks the lobby's network hash once the player is in the Steam lobby, and then moves on to checking
 -- whether the host is blocked. At that point, this checks the lobby's mission too.

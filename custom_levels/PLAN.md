@@ -203,9 +203,9 @@ client's lookup holds the host's names, including slots for the ones it lacks, t
 
 ### Players missing a level
 
-The lobby browser hides lobbies on levels the player doesn't have. A player can still end up with a host who is going
-to one: through an invite, or when the host picks the level after the player joined. The host's vote would then send an
-index the client can't load.
+The game hides lobbies on levels the player doesn't have. A player can still end up with a host who is going to one:
+through an invite, or when the host picks the level after the player joined. The host's vote would then send an index
+the client can't load.
 
 Since the lobby hash no longer counts custom levels, players without this mod at all can join a host who has it, so
 they are covered too: a player who never says which custom levels they have has none.
@@ -221,11 +221,19 @@ data (`mission_id`, or `level_key` for the vote for the next level). For a custo
 players doesn't have, the host refuses the vote the way the game's vote templates do
 (`_trigger_can_vote_fail_reply`): the player who started it gets a popup naming the players without the mission.
 
-**Joining.** The lobby browser and matchmaking already hide lobbies on missions the player doesn't have
-(`LobbyAux.verify_lobby_data`). Invites and joins through the friends list don't. Every join goes through
-`MatchmakingStateRequestJoinGame`, which checks the lobby's network hash once the player is in the Steam lobby. Right
-after that check, this mod checks the lobby's `mission_id` and `selected_mission_id` the same way the lobby browser
-does, and fails the join if the player doesn't have them, with a popup for invites and friend joins and a chat
+**The lobby browser.** The game leaves out lobbies on missions the player doesn't have, in the lobby finder
+(`LobbyAux.verify_lobby_data`) and again in the browser's list (`LobbyBrowserConsoleUI._remove_invalid_lobbies`). The
+browser lists them anyway when the missing mission is one of the host's custom missions (the `custom_levels` lobby
+data) and has a Workshop id. Only the browser's own lobby finder keeps them; matchmaking's still leaves them out. The
+game's other checks and texts read the mission's level settings, so they run on a copy of the lobby with the missing
+missions replaced by the keep. The list and the details show "Not installed" as the mission, and the join button says
+"Open in Workshop" and opens the mission's Workshop page in the Steam overlay. Only the browser of the default menu
+layout is changed (`StartGameWindowLobbyBrowserConsole`), not the older one.
+
+**Joining.** Matchmaking hides lobbies on missions the player doesn't have (`LobbyAux.verify_lobby_data`). Invites and
+joins through the friends list don't. Every join goes through `MatchmakingStateRequestJoinGame`, which checks the
+lobby's network hash once the player is in the Steam lobby. Right after that check, this mod checks the lobby's
+`mission_id` and `selected_mission_id` the same way `LobbyAux.verify_lobby_data` does, and fails the join if the player doesn't have them, with a popup for invites and friend joins and a chat
 message.
 
 **A client in a level it doesn't have.** If the host still loads one, for example with a chat command, the client
@@ -394,7 +402,7 @@ Done:
   with the statistics for careers and the mission streak.
 - Keeping and saving what the player beat.
 - Players missing a level: sharing which missions each player has, refusing votes, failing joins, and leaving a
-  level the player doesn't have.
+  level the player doesn't have. The lobby browser lists lobbies on missing missions with their Workshop page.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
 

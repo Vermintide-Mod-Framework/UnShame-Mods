@@ -27,4 +27,10 @@ return {
 	left_missing_mission = {
 		en = "You left the game: the host started a mission you don't have.",
 	},
+	mission_not_installed = {
+		en = "Not installed",
+	},
+	open_workshop_page = {
+		en = "Open in Workshop",
+	},
 }
