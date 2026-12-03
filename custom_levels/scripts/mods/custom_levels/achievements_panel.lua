@@ -1,47 +1,191 @@
 local mod = get_mod("custom_levels")
 
--- Lists a custom mission's achievements in the mission panel, under the description. Each one is a line with its name,
--- and its count when its goal is above 1. A complete one is green with a check mark in front, as the panel's completed
--- difficulty is. Hovering over a line shows the achievement's description. Achievements that are hidden and not
--- complete are left out. The description gives up the bottom of its space to the list, and its text shrinks to fit.
+-- Shows a custom mission's achievements in the mission panel. The panel's grid of loot counters gets an Achievements
+-- counter with how many of them are complete. Clicking it switches the description's box between the description and
+-- the list of achievements. Achievements that are hidden and not complete are neither counted nor listed.
 
+-- The names of this file's widgets among the window's loot objective widgets, which the window draws.
+local WIDGET_NAME_PREFIX = "custom_levels_achievements"
+local COUNTER_NAME = "custom_levels_achievements_counter"
+local LIST_AREA_NAME = "custom_levels_achievements_list"
+local ENTRY_NAME_PREFIX = "custom_levels_achievements_entry_"
+
+-- The counter is drawn like the game's loot counters (create_loot_widget in the mission window's definitions): an
+-- icon in an 80 by 90 slot, and the title and the count to its right.
+local SLOT_SIZE = { 80, 90 }
+local SLOT_TEXT_GAP = 15
+local SLOT_TEXT_WIDTH = 150
+
+-- The quest book's achievement symbol, and the frame it lights up with.
+local ICON = "achievement_symbol_book"
+local ICON_GLOW = "achievement_symbol_book_glow_1"
+local ICON_SIZE = { 63, 58 }
+
+-- In the list, each achievement has a line with its name, and its description under it.
 local ROW_HEIGHT = 30
-
--- The space between the description and the list
-local LIST_GAP = 10
-
-local ROW_NAME_PREFIX = "custom_levels_achievement_"
+local ENTRY_GAP = 10
+local DESCRIPTION_FONT_SIZE = 20
 
 -- The check mark is the completed difficulty's (start_game_window_mission_selection_console_definitions.lua).
 local CHECKMARK_SIZE = { 27.75, 23.25 }
 local CHECKMARK_OFFSET = { 0, (ROW_HEIGHT - CHECKMARK_SIZE[2]) / 2, 2 }
 local TEXT_OFFSET_X = 35
 
--- The description's own size, before the list takes part of it
-local description_size
+local HOVER_SOUND = "play_gui_lobby_button_02_mission_act_hover"
+local CLICK_SOUND = "play_gui_lobby_button_02_mission_act_click"
 
--- Adds the places for the shorter description and the list's lines to the window's layout before the window builds it.
+-- The size of the description's box, which the list is drawn in
+local list_size
+
+-- Adds the place of the list's first line to the window's layout before the window builds it.
 local function add_scenegraph(scenegraph_definition)
-	description_size = scenegraph_definition.description_text.size
+	list_size = scenegraph_definition.description_text.size
 
-	scenegraph_definition.custom_levels_description = {
-		parent = "description_text",
-		horizontal_alignment = "center",
-		vertical_alignment = "top",
-		size = { description_size[1], description_size[2] },
-		position = { 0, 0, 0 },
-	}
 	scenegraph_definition.custom_levels_achievement = {
 		parent = "description_text",
 		horizontal_alignment = "center",
-		vertical_alignment = "bottom",
-		size = { description_size[1], ROW_HEIGHT },
+		vertical_alignment = "top",
+		size = { list_size[1], ROW_HEIGHT },
 		position = { 0, 0, 1 },
 	}
 end
 
+-- The counter's title and count, with their shadows 1 pixel down and right, as the game's loot counters have.
+local function slot_text_style(vertical_alignment, color, offset)
+	return {
+		font_size = 32,
+		font_type = "hell_shark_header",
+		horizontal_alignment = "left",
+		vertical_alignment = vertical_alignment,
+		area_size = { SLOT_TEXT_WIDTH, 300 },
+		text_color = color,
+		offset = offset,
+	}
+end
+
+local function create_counter_widget(completed_count, count, offset)
+	local all_completed = completed_count == count
+	local text_x = SLOT_SIZE[1] + SLOT_TEXT_GAP
+	local title_y = SLOT_SIZE[2] - 50
+	local definition = {
+		scenegraph_id = "loot_objective",
+		element = {
+			passes = {
+				{
+					pass_type = "hotspot",
+					content_id = "hotspot",
+					style_id = "hotspot",
+				},
+				{
+					pass_type = "texture",
+					style_id = "icon",
+					texture_id = "icon",
+				},
+				{
+					pass_type = "texture",
+					style_id = "glow_icon",
+					texture_id = "glow_icon",
+					content_check_function = function (content)
+						return content.hotspot.is_hover
+					end,
+				},
+				{
+					pass_type = "text",
+					style_id = "text",
+					text_id = "text",
+				},
+				{
+					pass_type = "text",
+					style_id = "text_shadow",
+					text_id = "text",
+				},
+				{
+					pass_type = "text",
+					style_id = "counter_text",
+					text_id = "counter_text",
+				},
+				{
+					pass_type = "text",
+					style_id = "counter_text_shadow",
+					text_id = "counter_text",
+				},
+				{
+					pass_type = "texture",
+					style_id = "checkmark",
+					texture_id = "checkmark",
+					content_check_function = function (content)
+						return content.all_completed
+					end,
+				},
+			},
+		},
+		content = {
+			hotspot = {},
+			icon = ICON,
+			glow_icon = ICON_GLOW,
+			checkmark = "matchmaking_checkbox",
+			all_completed = all_completed,
+			text = Localize("achv_menu_achievements_category_title"),
+			counter_text = completed_count .. "/" .. count,
+		},
+		style = {
+			hotspot = {
+				size = { text_x + SLOT_TEXT_WIDTH, SLOT_SIZE[2] },
+				offset = { 0, 0, 0 },
+			},
+			icon = {
+				horizontal_alignment = "left",
+				vertical_alignment = "top",
+				color = { 255, 255, 255, 255 },
+				texture_size = ICON_SIZE,
+				offset = { (SLOT_SIZE[1] - ICON_SIZE[1]) / 2, -(SLOT_SIZE[2] - ICON_SIZE[2]) / 2, 1 },
+			},
+			glow_icon = {
+				horizontal_alignment = "left",
+				vertical_alignment = "top",
+				color = { 255, 255, 255, 255 },
+				texture_size = ICON_SIZE,
+				offset = { (SLOT_SIZE[1] - ICON_SIZE[1]) / 2, -(SLOT_SIZE[2] - ICON_SIZE[2]) / 2, 2 },
+			},
+			text = slot_text_style("bottom", Colors.get_table("font_title"), { text_x, title_y, 1 }),
+			text_shadow = slot_text_style("bottom", Colors.get_table("black"), { text_x + 1, title_y - 1, 0 }),
+			counter_text = slot_text_style("top",
+				Colors.get_table(all_completed and "online_green" or "font_default"), { text_x, -40, 10 }),
+			counter_text_shadow = slot_text_style("top", Colors.get_table("black"), { text_x + 1, -41, 0 }),
+			checkmark = {
+				color = Colors.get_table("online_green"),
+				texture_size = CHECKMARK_SIZE,
+				offset = { 68, 20, 5 },
+			},
+		},
+		offset = { offset[1], offset[2], 0 },
+	}
+
+	return UIWidget.init(definition)
+end
+
+-- The part of the window the list is drawn in, for the mouse wheel.
+local function create_list_area_widget()
+	return UIWidget.init({
+		scenegraph_id = "description_text",
+		element = {
+			passes = {
+				{
+					pass_type = "hotspot",
+					content_id = "hotspot",
+				},
+			},
+		},
+		content = {
+			hotspot = {},
+		},
+		style = {},
+		offset = { 0, 0, 0 },
+	})
+end
+
 -- The shadow is 1 pixel down and right, under the text, as the completed difficulty's is.
-local function text_style(color_name, offset_x, offset_y, offset_z)
+local function name_style(color_name, offset_x, offset_y, offset_z)
 	return {
 		font_size = 24,
 		font_type = "hell_shark",
@@ -50,20 +194,38 @@ local function text_style(color_name, offset_x, offset_y, offset_z)
 		dynamic_font_size = true,
 		word_wrap = false,
 		text_color = Colors.get_color_table_with_alpha(color_name, 255),
-		size = { description_size[1] - TEXT_OFFSET_X, ROW_HEIGHT },
+		size = { list_size[1] - TEXT_OFFSET_X, ROW_HEIGHT },
 		offset = { offset_x, offset_y, offset_z },
 	}
 end
 
-local function create_row_widget(text, description, completed)
+local function description_style(color_name, height, offset_x, offset_y, offset_z)
+	return {
+		font_size = DESCRIPTION_FONT_SIZE,
+		font_type = "hell_shark",
+		horizontal_alignment = "left",
+		vertical_alignment = "top",
+		localize = false,
+		word_wrap = true,
+		text_color = Colors.get_color_table_with_alpha(color_name, 255),
+		size = { list_size[1] - TEXT_OFFSET_X, height },
+		offset = { offset_x, offset_y - height, offset_z },
+	}
+end
+
+-- Returns an achievement's widget for the list, and how high it is. The description is under the name's line.
+local function create_entry_widget(ui_renderer, name, description, completed)
+	local description_height = 0
+
+	if description ~= "" then
+		description_height = UIUtils.get_text_height(ui_renderer, { list_size[1] - TEXT_OFFSET_X, 0 },
+			description_style("font_default", 0, 0, 0, 0), description)
+	end
+
 	local definition = {
 		scenegraph_id = "custom_levels_achievement",
 		element = {
 			passes = {
-				{
-					pass_type = "hotspot",
-					content_id = "hotspot",
-				},
 				{
 					pass_type = "texture",
 					style_id = "checkmark",
@@ -83,20 +245,21 @@ local function create_row_widget(text, description, completed)
 					text_id = "text",
 				},
 				{
-					pass_type = "tooltip_text",
-					style_id = "tooltip_text",
+					pass_type = "text",
+					style_id = "description",
 					text_id = "description",
-					content_check_function = function (content)
-						return content.description ~= "" and content.hotspot.is_hover
-					end,
+				},
+				{
+					pass_type = "text",
+					style_id = "description_shadow",
+					text_id = "description",
 				},
 			},
 		},
 		content = {
-			hotspot = {},
 			checkmark = "matchmaking_checkbox",
 			completed = completed,
-			text = text,
+			text = name,
 			description = description,
 		},
 		style = {
@@ -105,73 +268,200 @@ local function create_row_widget(text, description, completed)
 				offset = CHECKMARK_OFFSET,
 				color = Colors.get_color_table_with_alpha("online_green", 255),
 			},
-			text = text_style(completed and "online_green" or "font_default", TEXT_OFFSET_X, 0, 2),
-			text_shadow = text_style("black", TEXT_OFFSET_X + 1, -1, 1),
-			-- As the versus lobby's tooltips
-			tooltip_text = {
-				font_size = 18,
-				font_type = "hell_shark",
-				horizontal_alignment = "left",
-				vertical_alignment = "top",
-				localize = false,
-				max_width = 500,
-				text_color = Colors.get_color_table_with_alpha("white", 255),
-				offset = { 0, 0, 20 },
-			},
+			text = name_style(completed and "online_green" or "font_default", TEXT_OFFSET_X, 0, 2),
+			text_shadow = name_style("black", TEXT_OFFSET_X + 1, -1, 1),
+			description = description_style("font_default", description_height, TEXT_OFFSET_X, 0, 2),
+			description_shadow = description_style("black", description_height, TEXT_OFFSET_X + 1, -1, 1),
 		},
 		offset = { 0, 0, 0 },
 	}
 
-	return UIWidget.init(definition)
+	return UIWidget.init(definition), ROW_HEIGHT + description_height
 end
 
--- Shows the achievements of the window's selected level, or none for a level that isn't a custom one. The window
--- draws the lines with its loot objectives.
-local function show(window, level_key)
+-- Puts the list's achievements that fit in the box, from the one it is scrolled to, among the drawn widgets, or the
+-- description back in the box when the list is closed.
+local function update_list(window)
 	local widgets = window._loot_object_widgets
+	local entries = window._custom_levels_achievement_entries
 
 	for name in pairs(widgets) do
-		if string.find(name, ROW_NAME_PREFIX, 1, true) == 1 then
+		if string.find(name, ENTRY_NAME_PREFIX, 1, true) == 1 then
 			widgets[name] = nil
 		end
 	end
 
-	local entry = mod._registered_levels[level_key]
-	local shown = {}
+	local list_open = window._custom_levels_achievement_list_open and #entries > 0
+
+	window._widgets_by_name.description_text.content.text = list_open and "" or window._custom_levels_description
+
+	if not list_open then
+		widgets[LIST_AREA_NAME] = nil
+
+		return
+	end
+
+	-- The same widget is kept, so that it doesn't lose its hover until it is drawn again.
+	window._custom_levels_achievement_list_area = window._custom_levels_achievement_list_area
+		or create_list_area_widget()
+	widgets[LIST_AREA_NAME] = window._custom_levels_achievement_list_area
+
+	local top = 0
+
+	for i = window._custom_levels_achievement_first, #entries do
+		local entry = entries[i]
+
+		if i > window._custom_levels_achievement_first and top + entry.height > list_size[2] then
+			break
+		end
+
+		entry.widget.offset[2] = -top
+		widgets[ENTRY_NAME_PREFIX .. i] = entry.widget
+		top = top + entry.height + ENTRY_GAP
+	end
+end
+
+-- Returns the first achievement the list can be scrolled to: the one from which the rest of them fit in the box.
+local function last_first_entry(entries)
+	local last_first = #entries
+	local used = entries[#entries].height
+
+	for i = #entries - 1, 1, -1 do
+		used = used + ENTRY_GAP + entries[i].height
+
+		if used > list_size[2] then
+			break
+		end
+
+		last_first = i
+	end
+
+	return last_first
+end
+
+-- Returns the grid position of the counter: the painting scraps' on a mission with loot objectives, since custom
+-- missions have none, and otherwise under the completed difficulty, which is the grid's first entry.
+local function counter_offset(window, level_key)
+	if not LevelSettings[level_key].loot_objectives then
+		return { 0, 0 }
+	end
+
+	local widgets = window._loot_object_widgets
+	local painting_scraps = widgets.painting_scrap_counter
+
+	if not painting_scraps then
+		return nil
+	end
+
+	widgets.painting_scrap_counter = nil
+
+	return painting_scraps.offset
+end
+
+-- Shows the counter for the achievements of the window's selected level, and the list if it is open. A level that
+-- isn't a custom one, or has none to show, gets neither. Called after the window has set up the panel for the level.
+local function show(window, level_key)
+	local widgets = window._loot_object_widgets
+
+	for name in pairs(widgets) do
+		if string.find(name, WIDGET_NAME_PREFIX, 1, true) == 1 then
+			widgets[name] = nil
+		end
+	end
+
+	local entry = level_key and mod._registered_levels[level_key]
+	local entries = {}
+	local completed_count = 0
 
 	for _, achievement in ipairs(entry and entry.achievements or {}) do
 		local count = window._statistics_db:get_persistent_stat(window._stats_id, achievement.statistic)
 		local completed = count >= achievement.goal
 
 		if completed or not achievement.hidden then
-			shown[#shown + 1] = { achievement = achievement, count = math.min(count, achievement.goal), completed = completed }
+			local name = Localize(achievement.name)
+
+			-- The quest book writes a count this way.
+			if achievement.goal > 1 then
+				name = name .. " (" .. math.min(count, achievement.goal) .. "/" .. achievement.goal .. ")"
+			end
+
+			local description = achievement.description and Localize(achievement.description) or ""
+			local widget, height = create_entry_widget(window._ui_top_renderer, name, description, completed)
+
+			entries[#entries + 1] = { widget = widget, height = height }
+			completed_count = completed_count + (completed and 1 or 0)
 		end
 	end
 
-	for i, row in ipairs(shown) do
-		local achievement = row.achievement
-		local text = Localize(achievement.name)
+	window._custom_levels_achievement_entries = entries
+	window._custom_levels_achievement_first = 1
+	window._custom_levels_achievement_last_first = #entries > 0 and last_first_entry(entries) or 1
+	window._custom_levels_description = window._widgets_by_name.description_text.content.text
 
-		-- The quest book writes a count this way.
-		if achievement.goal > 1 then
-			text = text .. " (" .. row.count .. "/" .. achievement.goal .. ")"
-		end
+	local offset = #entries > 0 and counter_offset(window, level_key)
 
-		local description = achievement.description and Localize(achievement.description) or ""
-		local widget = create_row_widget(text, description, row.completed)
-
-		widget.offset[2] = (#shown - i) * ROW_HEIGHT
-		widgets[ROW_NAME_PREFIX .. i] = widget
+	if offset then
+		widgets[COUNTER_NAME] = create_counter_widget(completed_count, #entries, offset)
 	end
 
-	local list_height = #shown > 0 and #shown * ROW_HEIGHT + LIST_GAP or 0
+	update_list(window)
+end
 
-	window._ui_scenegraph.custom_levels_description.size[2] = description_size[2] - list_height
-	window._widgets_by_name.description_text.scenegraph_id = #shown > 0 and "custom_levels_description"
-		or "description_text"
+local function take_release(hotspot)
+	if hotspot.on_release then
+		hotspot.on_release = false
+
+		return true
+	end
+end
+
+-- Opens or closes the list when the counter is clicked, and scrolls it with the mouse wheel.
+local function handle_input(window, input_service)
+	local widgets = window._loot_object_widgets
+	local counter = widgets[COUNTER_NAME]
+
+	if not counter then
+		return
+	end
+
+	if counter.content.hotspot.on_hover_enter then
+		window:_play_sound(HOVER_SOUND)
+	end
+
+	if take_release(counter.content.hotspot) then
+		window._custom_levels_achievement_list_open = not window._custom_levels_achievement_list_open
+		window._custom_levels_achievement_first = 1
+
+		window:_play_sound(CLICK_SOUND)
+		update_list(window)
+
+		return
+	end
+
+	local list_area = widgets[LIST_AREA_NAME]
+
+	if not list_area or not list_area.content.hotspot.is_hover then
+		return
+	end
+
+	local scroll = input_service:get("scroll_axis")[2]
+
+	if scroll == 0 then
+		return
+	end
+
+	local first = math.clamp(window._custom_levels_achievement_first - math.sign(scroll), 1,
+		window._custom_levels_achievement_last_first)
+
+	if first ~= window._custom_levels_achievement_first then
+		window._custom_levels_achievement_first = first
+
+		update_list(window)
+	end
 end
 
 return {
 	add_scenegraph = add_scenegraph,
 	show = show,
+	handle_input = handle_input,
 }

@@ -289,7 +289,8 @@ The panel on the right shows, for the mission under the cursor:
 
 - the name and the description;
 - the completed difficulty, as for the game's missions;
-- "Completed With": the careers the player beat the mission with, and on which difficulty.
+- "Completed With": the careers the player beat the mission with, and on which difficulty;
+- the achievements counter, which opens their list (part 6).
 
 The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
 missions have none. For custom missions this mod shows them without the loot counters.
@@ -360,7 +361,7 @@ the mod; there is no way to make a texture from downloaded bytes.
 ## 6. Achievements
 
 A level mod can give its levels achievements, such as Well Watch's "both wells survive" from Vermintide 1. The mission
-panel shows them under the mission's description, in a way similar to the quest book.
+panel counts them, and lists them in place of the mission's description when the count is clicked.
 
 **Declaring them.** A level lists its achievements in an `achievements` field, in the order the panel shows them. Each
 one has:
@@ -370,9 +371,8 @@ one has:
 - `goal`, how many times it has to happen. The default is 1. With a goal above 1 the panel shows the progress, X/Y;
 - `hidden`: the panel shows the achievement only once it is complete.
 
-A level can have four at most, which is what the panel has room for. If any of a level's achievements is wrong (no id,
-an id twice, no name, a goal below 1 or not a whole number), or there are more than four, an error says so and the
-level is added without them.
+A level can have any number of them. If any of a level's achievements is wrong (no id, an id twice, no name, a goal
+below 1 or not a whole number), an error says so and the level is added without them.
 
 **Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
 achievement's id. It is complete when the count reaches the goal. These statistics are created, kept and saved like the
@@ -387,18 +387,32 @@ other names (part 2), so the host can send them to clients.
   sends `rpc_increment_stat` to the clients, as the flow node does. On a client it does nothing, so level code can call
   it everywhere.
 
-**The panel.** Under the description, one line per achievement, 30 pixels high: its name, with " (X/Y)" after it when
-its goal is above 1, as the quest book writes a count. A complete one is green (`online_green`) with a green
-`matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the user asked); an incomplete one
-has nothing in front. The text's shadow is 1 pixel down and right, under it, as the difficulty's is. Hovering over a
-line shows the achievement's description, with the game's `tooltip_text` pass; with a gamepad there is no hover, so the
-description isn't shown. Hidden achievements that aren't complete are left out.
+**The counter.** The panel's grid of loot counters gets an "Achievements" entry (the user asked), drawn like the
+game's tome counter: the quest book's achievement symbol (`achievement_symbol_book`), the quest book's "Achievements"
+title (`achv_menu_achievements_category_title`), and how many of the listed achievements are complete, X/Y. When all
+are complete the count is green with the check mark, as a complete tome count is. Hidden achievements that aren't
+complete are neither counted nor listed, and a level with nothing to list has no entry.
 
-This list is new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a reward and a
-claim button, and the mission panel's text is about 460 pixels wide. The list takes the bottom of the description's
-200-pixel box, and the description is drawn in the rest of it. The game shrinks the description's font to fit its box
-(`dynamic_font_size_word_wrap`). The lines are drawn with the panel's loot objectives, and the code is in
-`achievements_panel.lua`.
+The grid holds two entries per row. On a custom mission without loot objectives the completed difficulty is the first
+entry, and the counter goes under it, in the row the panel otherwise leaves empty. On one with loot objectives it takes
+the painting scraps' place: custom missions have none, so the game shows "x0" there.
+
+**The list.** Clicking the counter switches the description's 200-pixel box between the mission's description and
+the list; hovering over it lights up the symbol's frame (`achievement_symbol_book_glow_1`), as the quest book does.
+The choice stays while other missions are picked, and a mission with no achievements to list shows its description.
+
+Each achievement in the list is a line 30 pixels high with its name, and " (X/Y)" after it when its goal is above 1,
+as the quest book writes a count. Its description is under the line in smaller text. A complete one's name is green
+(`online_green`) with a green `matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the
+user asked); an incomplete one has nothing in front. The name's shadow is 1 pixel down and right, under it, as the
+difficulty's is. When the achievements don't all fit in the box, the mouse wheel over the box scrolls the list by one
+achievement.
+
+There is no gamepad button for the list yet (the user said so), so with a gamepad it can't be opened.
+
+The counter and the list are new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a
+reward and a claim button, and the mission panel's text is about 460 pixels wide. They are drawn with the panel's loot
+objectives, and the code is in `achievements_panel.lua`.
 
 **Well Watch's achievements** (Vermintide 1 Mini-Missions) are Vermintide 1's "Not On Your Watch (Nightmare)" and
 "(Cataclysm)", for winning on that difficulty or higher without a well being poisoned. The mod counts them in Lua: the
@@ -431,8 +445,8 @@ Done:
   level the player doesn't have. The lobby browser lists lobbies on missing missions with their Workshop page.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
-- Achievements: declaring them, their statistics, counting them from Lua or flow, and the list in the mission panel.
-  Well Watch has Vermintide 1's two.
+- Achievements: declaring them, their statistics, counting them from Lua or flow, and the mission panel's counter
+  that opens their list. Well Watch has Vermintide 1's two.
 
 Next, in this order:
 
@@ -461,14 +475,20 @@ To check in the game:
 - With a host who has Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts, and a client who has only
   Mini-Missions: in Well Watch the client sees the objectives, the wells' health bars, the location names and a
   destroyed well's poison cloud.
-- Achievements on Test Level's missions: each has none to four fake ones (a plain one, one counted to 10, a hidden
-  one and one with a name too long for a line), and a description of one of four lengths, from one short line to more
-  than the box holds, or none. The description shrinks to fit above the list, and the long name shrinks to its line.
-  `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark, and a hidden one
-  appears. The panel reads the counts when a mission is picked.
+- Achievements on Test Level's missions: each has none to five fake ones (a plain one, one counted to 10, a hidden
+  one, one with a name too long for a line and no description, and one with a description of several lines), and a
+  description of one of four lengths, from one short line to more than the box holds, or none. Test missions 6, 12 and
+  18 have all five, which don't fit in the box together.
+  - The counter sits under the completed difficulty, says how many are complete, and its symbol looks right next to
+    the game's loot icons. Its frame lights up on hover.
+  - Clicking it shows the list in the description's place, and clicking again shows the description. The list stays
+    while picking other missions, and a mission without achievements shows its description.
+  - The long name shrinks to its line, the descriptions wrap under the names, and the mouse wheel scrolls a list
+    that doesn't fit.
+  - `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark, and a hidden one
+    appears. The panel reads the counts when a mission is picked.
 - Achievements, in Well Watch:
-  - the mission panel lists both, unticked, under the description, which shrinks to fit above them; hovering over one
-    shows its description;
+  - the counter says 0/2, and its list shows both, unticked, with their descriptions;
   - winning on Champion without losing a well ticks "Not On Your Watch (Champion)" for every player, host and clients,
     and it is still ticked after restarting the game;
   - losing a well, or winning on Veteran, ticks neither; winning on Legend or Cataclysm ticks both.

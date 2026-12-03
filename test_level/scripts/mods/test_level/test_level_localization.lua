@@ -30,6 +30,14 @@ local localization = {
 	test_achievement_long_name = {
 		en = "Test Achievement With a Name Far Too Long to Fit on One Line of the Mission Panel",
 	},
+	test_achievement_long_description = {
+		en = "Long Description Test Achievement",
+	},
+	test_achievement_long_description_description = {
+		en = "A test achievement with a description of several lines, as an achievement with a few conditions might "
+			.. "have: win the mission on Champion or higher, with no hero downed, and with every tome and grimoire carried "
+			.. "to the end.",
+	},
 }
 
 -- The names of the test groups and test missions in test_level.lua
@@ -42,8 +50,8 @@ end
 -- A name too long for one line, for checking how the map splits row labels into lines
 localization.level_group_campaign_3.en = "Campaign 3 with a long name that does not fit on one line"
 
--- Descriptions of different lengths, for checking how the mission panel fits them above the achievements: from one short
--- line to more than the panel's box holds at its normal font size
+-- Descriptions of different lengths, for checking how the mission panel fits them in its box: from one short line to
+-- more than the box holds at its normal font size
 local TEST_DESCRIPTIONS = {
 	"Test mission %d.",
 	"Test mission %d: a description of two lines or so, as most of the game's missions have.",

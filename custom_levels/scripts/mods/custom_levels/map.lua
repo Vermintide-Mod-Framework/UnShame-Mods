@@ -397,13 +397,10 @@ local function change_page(window, page_index)
 end
 
 -- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
--- objectives. Custom missions show them without the loot counters, and with their achievements.
+-- objectives. Custom missions show them without the loot counters.
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
 	if not mod._registered_levels[level_settings.level_id] or level_settings.loot_objectives then
-		func(self, level_settings, ...)
-		achievements_panel.show(self, level_settings.level_id)
-
-		return
+		return func(self, level_settings, ...)
 	end
 
 	local widgets_by_name = self._widgets_by_name
@@ -417,7 +414,11 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function
 
 	self:_sync_completed_difficulty(0, entry_width, level_settings)
 	self:_sync_hero_completion(level_settings)
-	achievements_panel.show(self, level_settings.level_id)
+end)
+
+-- The achievements are shown once the window has set up the panel and the description for the picked mission.
+mod:hook_safe(StartGameWindowMissionSelectionConsole, "_set_presentation_info", function (self, level_id)
+	achievements_panel.show(self, level_id)
 end)
 
 -- End screen
@@ -580,6 +581,8 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_get_first_level_id", function
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
+	achievements_panel.handle_input(self, self._parent:window_input_service())
+
 	if shows_pager(self) then
 		local widgets = self._custom_pager_widgets
 		local input_service = self._parent:window_input_service()

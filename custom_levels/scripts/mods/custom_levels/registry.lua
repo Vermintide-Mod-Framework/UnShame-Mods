@@ -77,9 +77,6 @@ local LOADOUT_LOOKUPS = {
 	equipment_slots = true,
 }
 
--- The mission panel has room for this many achievements.
-local MAX_ACHIEVEMENTS = 4
-
 -- Collects a level's network names by lookup: the ones it lists, plus its missions, flow events, locations, music
 -- won state and achievement statistics. Loadout lookups and lookups the game doesn't have are skipped.
 local function level_network_names(owner_name, level_key, declared, settings, missions, terror_events, achievements)
@@ -131,12 +128,6 @@ end
 -- Returns a level's achievements, each with the name of the statistic it counts in. If one of them is wrong, this
 -- logs an error and returns nil.
 local function level_achievements(owner_name, declared_key, level_key, declared)
-	if #declared > MAX_ACHIEVEMENTS then
-		mod:error("Level '%s' of mod '%s' has %d achievements. The mission panel has room for %d.", declared_key,
-			owner_name, #declared, MAX_ACHIEVEMENTS)
-		return nil
-	end
-
 	local achievements = {}
 	local ids = {}
 

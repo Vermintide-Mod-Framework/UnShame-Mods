@@ -36,13 +36,19 @@ local TEST_GROUPS = {
 
 local NUM_GAME_PICTURES = 13
 
--- Fake achievements for checking the mission panel's list. Each mission takes the first few, from none to all four:
--- a plain one, one with a count, a hidden one, and one with a name too long for a line and no description.
+-- Fake achievements for checking the mission panel's counter and list. Each mission takes the first few, from none to
+-- all five: a plain one, one with a count, a hidden one, one with a name too long for a line and no description, and
+-- one with a description of several lines. Together they don't fit in the list's box, so the list scrolls.
 local TEST_ACHIEVEMENTS = {
 	{ id = "plain", name = "test_achievement_plain", description = "test_achievement_plain_description" },
 	{ id = "counted", name = "test_achievement_counted", description = "test_achievement_counted_description", goal = 10 },
 	{ id = "hidden", name = "test_achievement_hidden", description = "test_achievement_hidden_description", hidden = true },
 	{ id = "long_name", name = "test_achievement_long_name" },
+	{
+		id = "long_description",
+		name = "test_achievement_long_description",
+		description = "test_achievement_long_description_description",
+	},
 }
 
 local function test_achievements(count)
@@ -66,7 +72,7 @@ for _, test_group in ipairs(TEST_GROUPS) do
 			level_name = "levels/test_level/world",
 			group = test_group.group,
 			no_terror_events = true,
-			-- Missions 1, 6, 11 and so on have none, the next one has one, and so on up to four.
+			-- Missions 1, 7, 13 and 19 have none, the next one has one, and so on up to five.
 			achievements = test_achievements((mission_number - 1) % (#TEST_ACHIEVEMENTS + 1)),
 		}
 
