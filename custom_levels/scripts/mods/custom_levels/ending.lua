@@ -7,7 +7,7 @@ local mod = get_mod("custom_levels")
 require("scripts/settings/end_zone_settings")
 
 mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, round_started, dt, t, ...)
-	if not mod.levels[self._level_key] or script_data.disable_gamemode_end then
+	if not mod._registered_levels[self._level_key] or script_data.disable_gamemode_end then
 		return func(self, round_started, dt, t, ...)
 	end
 

@@ -4,7 +4,7 @@ local mod = get_mod("man_the_ramparts_v1_port")
 -- kept in a mod of its own for now, and set up the same way: its missions and terror events are Lua files in the mod's
 -- levels folder, which editor test runs load too. Its hordes are Vermintide 2's own.
 
-if not mod.add_custom_level then
+if not mod.levels then
 	mod:error("Vermintide 1 Man the Ramparts needs the Custom Missions mod, loaded before it.")
 	return
 end
@@ -73,7 +73,7 @@ ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 -- runs load too.
 local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
 
-mod:add_custom_level(LEVEL_KEY, {
+mod.levels:add(LEVEL_KEY, {
 	display_name = "level_vt1_" .. LEVEL_KEY,
 	description_text = "level_vt1_" .. LEVEL_KEY .. "_description",
 	level_name = LEVEL_FOLDER .. "/world",

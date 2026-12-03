@@ -8,7 +8,7 @@ local JOIN_FAILED_REASON = "custom_mission_missing"
 local JOIN_FAILED_TEXT = "matchmaking_status_join_game_failed_" .. JOIN_FAILED_REASON
 
 for _, text_id in ipairs({ JOIN_FAILED_TEXT, "custom_levels_join_failed_popup", "custom_levels_vote_refused" }) do
-	mod.add_text(text_id, mod)
+	mod._add_text(text_id, mod)
 end
 
 -- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
@@ -23,7 +23,7 @@ local function own_mission_parts()
 	local parts = {}
 	local part = ""
 
-	for level_key in pairs(mod.levels) do
+	for level_key in pairs(mod._registered_levels) do
 		if part ~= "" and #part + 1 + #level_key > MAX_PART_LENGTH then
 			parts[#parts + 1] = part
 			part = ""
@@ -81,7 +81,7 @@ end
 mod:hook("VoteManager", "can_start_vote", function (func, self, name, vote_data, ...)
 	local level_key = vote_data.mission_id or vote_data.level_key
 
-	if self.is_server and level_key and mod.levels[level_key] then
+	if self.is_server and level_key and mod._registered_levels[level_key] then
 		local names = players_without(level_key)
 
 		if #names > 0 then

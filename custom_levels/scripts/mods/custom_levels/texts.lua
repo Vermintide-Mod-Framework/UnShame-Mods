@@ -18,12 +18,12 @@ local VMF_TEXTS = {
 }
 
 -- Makes Localize look up a text in a mod's localization file.
-mod.add_text = function (text_id, owner)
+mod._add_text = function (text_id, owner)
 	owners[text_id] = owner
 end
 
 -- Makes Localize look up every text in a level mod's localization file.
-mod.add_level_mod_texts = function (owner)
+mod._add_level_mod_texts = function (owner)
 	level_mods[owner] = true
 end
 

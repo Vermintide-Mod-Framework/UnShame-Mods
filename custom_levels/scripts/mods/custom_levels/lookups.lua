@@ -22,7 +22,7 @@ local base_lengths = mod:persistent_table("base_lengths")
 local function groups(host_lookups)
 	local lookup_names = {}
 
-	for _, entry in pairs(mod.levels) do
+	for _, entry in pairs(mod._registered_levels) do
 		for lookup_name in pairs(entry.network_names) do
 			lookup_names[lookup_name] = true
 		end
@@ -62,7 +62,7 @@ end
 local function group_names(group)
 	local names = {}
 
-	for level_key, entry in pairs(mod.levels) do
+	for level_key, entry in pairs(mod._registered_levels) do
 		if group == LEVELS_GROUP then
 			names[level_key] = true
 		else

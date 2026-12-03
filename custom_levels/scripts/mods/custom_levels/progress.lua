@@ -58,7 +58,7 @@ local function keep(statistics_db)
 
 	local changed = false
 
-	for _, path in ipairs(mod.statistic_paths) do
+	for _, path in ipairs(mod._statistic_paths) do
 		local stat = statistics_db:_get_stat(stats, unpack(path))
 		local value = stat and stat.persistent_value
 		local name = path_name(path)
@@ -75,14 +75,14 @@ local function keep(statistics_db)
 end
 
 -- Puts the kept values into the local player's custom mission statistics.
-mod.restore_progress = function (statistics_db, stats_id)
+mod._restore_progress = function (statistics_db, stats_id)
 	if stats_id ~= local_stats_id() then
 		return
 	end
 
 	local stats = statistics_db.statistics[stats_id]
 
-	for _, path in ipairs(mod.statistic_paths) do
+	for _, path in ipairs(mod._statistic_paths) do
 		local value = progress.values[path_name(path)]
 		local stat = value and statistics_db:_get_stat(stats, unpack(path))
 
@@ -122,7 +122,7 @@ local function load()
 		local statistics_db = Managers.player and Managers.player:statistics_db()
 
 		if statistics_db and statistics_db.statistics[local_stats_id()] then
-			mod.restore_progress(statistics_db, local_stats_id())
+			mod._restore_progress(statistics_db, local_stats_id())
 		end
 
 		if kept_before then
@@ -137,7 +137,7 @@ end
 mod:hook(StatisticsUtil, "register_complete_level", function (func, statistics_db, ...)
 	local level_key = LevelHelper:current_level_settings().level_id
 
-	if not mod.levels[level_key] then
+	if not mod._registered_levels[level_key] then
 		return func(statistics_db, ...)
 	end
 

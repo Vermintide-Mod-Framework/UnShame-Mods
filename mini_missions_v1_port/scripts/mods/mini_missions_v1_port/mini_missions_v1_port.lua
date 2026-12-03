@@ -3,7 +3,7 @@ local mod = get_mod("mini_missions_v1_port")
 -- This mod adds Vermintide 1's mini-missions to the game. Each level's missions, terror events and settings are Lua files
 -- in the mod's levels folder, which editor test runs load too. Their hordes are Vermintide 2's own.
 
-if not mod.add_custom_level then
+if not mod.levels then
 	mod:error("Vermintide 1 Mini-Missions needs the Custom Missions mod, loaded before it.")
 	return
 end
@@ -22,7 +22,7 @@ local black_powder_terror_events, black_powder_random_terror_events =
 
 -- The levels, through the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its
 -- own mod for now.
-local WELL_WATCH_KEY = mod:add_custom_level("well_watch", {
+local well_watch = mod.levels:add("well_watch", {
 	display_name = "level_vt1_well_watch",
 	description_text = "level_vt1_well_watch_description",
 	level_name = "levels/mini_missions_v1_port/well_watch/world",
@@ -45,7 +45,7 @@ local WELL_WATCH_KEY = mod:add_custom_level("well_watch", {
 	},
 })
 
-mod:add_custom_level("waterfront", {
+mod.levels:add("waterfront", {
 	display_name = "level_vt1_waterfront",
 	description_text = "level_vt1_waterfront_description",
 	level_name = "levels/mini_missions_v1_port/waterfront/world",
@@ -62,7 +62,7 @@ mod:add_custom_level("waterfront", {
 	level_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/level_settings"),
 })
 
-mod:add_custom_level("wheat_and_chaff", {
+mod.levels:add("wheat_and_chaff", {
 	display_name = "level_vt1_wheat_and_chaff",
 	description_text = "level_vt1_wheat_and_chaff_description",
 	level_name = "levels/mini_missions_v1_port/wheat_and_chaff/world",
@@ -79,7 +79,7 @@ mod:add_custom_level("wheat_and_chaff", {
 	level_settings = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level_settings"),
 })
 
-mod:add_custom_level("black_powder", {
+mod.levels:add("black_powder", {
 	display_name = "level_vt1_black_powder",
 	description_text = "level_vt1_black_powder_description",
 	level_name = "levels/mini_missions_v1_port/black_powder/world",
@@ -203,6 +203,6 @@ mod.on_all_mods_loaded = function ()
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
-		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, WELL_WATCH_KEY)
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch.key)
 	end
 end

@@ -8,11 +8,11 @@ Paths to game code are relative to the game's `scripts` folder.
 
 ## 1. Registering levels
 
-A level mod adds each level with a method on its mod object, the way VMF's own features work (`mod:command`,
-`mod:network_register`). One mod can add any number of levels:
+Every mod has `mod.levels`, the way VMF's own features are on the mod object (`mod:command`, `mod:network_register`).
+One mod can add any number of levels:
 
 ```lua
-local my_level_key = mod:add_custom_level("my_level", {
+local my_level = mod.levels:add("my_level", {
 	display_name = "my_level_name",
 	description_text = "my_level_description",
 	level_name = "levels/my_level/world",
@@ -21,7 +21,7 @@ local my_level_key = mod:add_custom_level("my_level", {
 	group = "my_group_name",
 })
 
-mod:add_custom_level("my_other_level", {
+mod.levels:add("my_other_level", {
 	display_name = "my_other_level_name",
 	level_name = "levels/my_other_level/world",
 	group = "my_group_name",
@@ -29,11 +29,22 @@ mod:add_custom_level("my_other_level", {
 })
 ```
 
-This mod adds the method to `VMFMod`, so it has to load before the level mods: in the launcher, level mods go below
-it. A level mod checks for the method and logs an error without it. The method only keeps the definition; this mod
-registers the levels in `on_all_mods_loaded`, as nothing in the game needs a level before that point. A `_data.lua`
-field was considered too, but VMF drops the data fields it doesn't know, so this mod would have to hook how VMF reads
-them. If this moves into VMF, the method becomes one of VMF's and the load order no longer matters.
+- `mod.levels:add(name, definition)` adds a level and returns it: a table with `name`, `key` (the key the game knows
+  it by), `mod` and `definition`. It is a table so that more can be added to it later.
+- `mod.levels:get(name)` returns a level the mod added.
+- `mod.levels:update(name, fields)` sets fields of its definition.
+- `mod.levels:remove(name)` removes it.
+
+The levels are registered in `on_all_mods_loaded`, as nothing in the game needs a level before that point. After that
+they can't be added, updated or removed, and trying logs an error.
+
+This mod gives each mod its `levels` object by hooking `VMFMod.init`, which VMF runs before a mod's script. So it has to
+load before the level mods: in the launcher, level mods go below it. A level mod checks for `mod.levels` and logs an
+error without it. A `_data.lua` field was considered too, but VMF drops the data fields it doesn't know, so this mod
+would have to hook how VMF reads them. If this moves into VMF, `mod.levels` becomes one of VMF's and the load order no
+longer matters.
+
+This mod's own fields that other files of it use start with `_`, such as `mod._registered_levels`.
 
 ### Level keys
 
@@ -43,7 +54,7 @@ saved progress. A custom level's key is its mod's Workshop id and the key the mo
 other mods', and saved progress stays with the mission when its mod is renamed.
 
 The mod manager reads the Workshop id from Steam and VMF keeps it as the mod's `workshop_id`, from when it creates the
-mod. `mod:add_custom_level` returns the level's full key, for example for a chat command that starts the level.
+mod. The level `mod.levels:add` returns has its full key, for example for a chat command that starts the level.
 
 ### Fields
 

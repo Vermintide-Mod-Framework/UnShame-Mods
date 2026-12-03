@@ -48,14 +48,14 @@ local AREA_SETTINGS = {
 }
 
 for _, text_id in ipairs({ "custom_levels_area_name", "custom_levels_area_description", "custom_levels_empty" }) do
-	mod.add_text(text_id, mod)
+	mod._add_text(text_id, mod)
 end
 
 -- Returns the keys of the levels shown on the map.
 local function visible_levels()
 	local level_keys = {}
 
-	for level_key, entry in pairs(mod.levels) do
+	for level_key, entry in pairs(mod._registered_levels) do
 		if not entry.hidden then
 			level_keys[#level_keys + 1] = level_key
 		end
@@ -152,7 +152,7 @@ local function build_pages()
 	local group_names = {}
 
 	for _, level_key in ipairs(visible_levels()) do
-		local name = group_name(mod.levels[level_key])
+		local name = group_name(mod._registered_levels[level_key])
 
 		if not groups[name] then
 			groups[name] = {}
@@ -166,8 +166,8 @@ local function build_pages()
 	table.sort(group_names)
 
 	local function sort_levels(a, b)
-		local order_a = mod.levels[a].group_order or 0
-		local order_b = mod.levels[b].group_order or 0
+		local order_a = mod._registered_levels[a].group_order or 0
+		local order_b = mod._registered_levels[b].group_order or 0
 
 		if order_a ~= order_b then
 			return order_a < order_b
@@ -397,7 +397,7 @@ end
 -- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
 -- objectives. Custom missions show them without the loot counters.
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
-	if not mod.levels[level_settings.level_id] or level_settings.loot_objectives then
+	if not mod._registered_levels[level_settings.level_id] or level_settings.loot_objectives then
 		return func(self, level_settings, ...)
 	end
 
@@ -421,7 +421,7 @@ end)
 -- their group's name where the act's name goes. The rest is the game's start function.
 -- The class is hooked by name, because the game only loads it with the end screens.
 mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous_completed_difficulty_index, ...)
-	local entry = mod.levels[level_key]
+	local entry = mod._registered_levels[level_key]
 
 	if not entry then
 		return func(self, level_key, previous_completed_difficulty_index, ...)

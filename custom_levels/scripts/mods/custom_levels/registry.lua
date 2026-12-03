@@ -60,10 +60,10 @@ local added_keys = mod:persistent_table("added_keys")
 -- The paths in StatisticsDefinitions.player of the statistics created for each level.
 local statistics = {}
 
-mod.statistic_paths = statistics
+mod._statistic_paths = statistics
 
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
-mod.levels = {}
+mod._registered_levels = {}
 
 -- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {
@@ -207,7 +207,7 @@ local function create_statistics(statistics_db, stats_id)
 		statistics_db:_get_or_create_stat(stats_id, 0, unpack(path))
 	end
 
-	mod.restore_progress(statistics_db, stats_id)
+	mod._restore_progress(statistics_db, stats_id)
 end
 
 mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
@@ -221,21 +221,95 @@ local function game_level_key(owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
--- The levels mods add, in order. They are registered once all mods have loaded.
+-- The levels mods add, in order. They are registered once all mods have loaded, and can't be changed after that.
 local added_levels = {}
+local levels_registered = false
 
--- Adds a level, as mod:add_custom_level(key, definition), like VMF's own mod methods. Returns the key the game knows
--- the level by. Custom Missions has to load before the mods that call it.
-VMFMod.add_custom_level = function (self, declared_key, definition)
-	added_levels[#added_levels + 1] = { owner = self, declared_key = declared_key, definition = definition }
+-- A mod's levels, as mod.levels. Each level is a table: name, the mod's key for it; key, the key the game knows it by;
+-- mod; and definition, its fields.
+local ModLevels = {}
 
-	return game_level_key(self, declared_key)
+ModLevels.__index = ModLevels
+
+-- Returns a level that can still be changed, or nil with an error.
+function ModLevels:_changeable(name, action)
+	if levels_registered then
+		self._mod:error("Level '%s' can't be %s once all mods have loaded.", name, action)
+		return nil
+	end
+
+	local level = self._levels[name]
+
+	if not level then
+		self._mod:error("Level '%s' can't be %s: the mod hasn't added it.", name, action)
+	end
+
+	return level
 end
+
+-- Adds a level and returns it.
+function ModLevels:add(name, definition)
+	if levels_registered then
+		self._mod:error("Level '%s' can't be added once all mods have loaded.", name)
+		return nil
+	end
+
+	if self._levels[name] then
+		self._mod:error("Level '%s' is added already.", name)
+		return nil
+	end
+
+	local level = {
+		name = name,
+		key = game_level_key(self._mod, name),
+		mod = self._mod,
+		definition = definition,
+	}
+
+	self._levels[name] = level
+	added_levels[#added_levels + 1] = level
+
+	return level
+end
+
+-- Returns a level the mod added, or nil.
+function ModLevels:get(name)
+	return self._levels[name]
+end
+
+-- Sets fields of a level's definition and returns the level.
+function ModLevels:update(name, fields)
+	local level = self:_changeable(name, "updated")
+
+	if level then
+		for field, value in pairs(fields) do
+			level.definition[field] = value
+		end
+	end
+
+	return level
+end
+
+-- Removes a level the mod added.
+function ModLevels:remove(name)
+	local level = self:_changeable(name, "removed")
+
+	if level then
+		self._levels[name] = nil
+		table.remove(added_levels, table.find(added_levels, level))
+	end
+end
+
+-- VMF creates each mod before running its script, so every mod gets its levels object first. Custom Missions has to
+-- load before the mods that add levels.
+mod:hook_safe(VMFMod, "init", function (self)
+	self.levels = setmetatable({ _mod = self, _levels = {} }, ModLevels)
+end)
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
 		game_difficulty, optional_loading_ui_package_name, ...)
-	local entry = mod.levels[level_key]
+	local entry = mod._registered_levels[level_key]
 
 	if entry and entry.loading_screen then
 		optional_loading_ui_package_name = entry.loading_screen
@@ -288,7 +362,7 @@ local function register(owner, declared_key, declared)
 		Missions[name] = mission
 	end
 
-	mod.add_level_mod_texts(owner)
+	mod._add_level_mod_texts(owner)
 
 	-- A picture of the mod's own is given to every renderer that draws mission pictures. Without its material, a
 	-- renderer crashes when it draws the picture.
@@ -321,7 +395,7 @@ local function register(owner, declared_key, declared)
 
 	LevelSettings[level_key] = settings
 	added_keys[level_key] = true
-	mod.levels[level_key] = entry
+	mod._registered_levels[level_key] = entry
 	add_statistics(level_key)
 end
 
@@ -355,9 +429,11 @@ end
 local function register_all()
 	set_up_hordes()
 
-	for _, added in ipairs(added_levels) do
-		register(added.owner, added.declared_key, added.definition)
+	for _, level in ipairs(added_levels) do
+		register(level.mod, level.name, level.definition)
 	end
+
+	levels_registered = true
 
 	-- Players registered before the levels were added
 	local statistics_db = Managers.player and Managers.player:statistics_db()

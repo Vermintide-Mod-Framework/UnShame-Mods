@@ -2,12 +2,12 @@ local mod = get_mod("test_level")
 
 -- Adds the mod's level to the game through the Custom Missions mod, and a chat command that starts it.
 
-if not mod.add_custom_level then
+if not mod.levels then
 	mod:error("The Test Level needs the Custom Missions mod, loaded before it.")
 	return
 end
 
-local TEST_LEVEL_KEY = mod:add_custom_level("test_level", {
+local test_level = mod.levels:add("test_level", {
 	display_name = "level_test_level",
 	description_text = "level_test_level_description",
 	level_name = "levels/test_level/world",
@@ -62,10 +62,10 @@ for _, test_group in ipairs(TEST_GROUPS) do
 			settings.hidden = true
 		end
 
-		mod:add_custom_level(string.format("test_mission_%02d", mission_number), settings)
+		mod.levels:add(string.format("test_mission_%02d", mission_number), settings)
 	end
 end
 
 mod:command("test_level", "- starts the test level", function ()
-	Managers.mechanism:debug_load_level(TEST_LEVEL_KEY, 0)
+	Managers.mechanism:debug_load_level(test_level.key, 0)
 end)
