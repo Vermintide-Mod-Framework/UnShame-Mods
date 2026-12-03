@@ -596,6 +596,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   `port_level_images.py` (red_moon_inn/tools), made 180 by 180 and given the test level's octagon. The uvs are from the
   game's compiled `gui_level_images_console_atlas`: the released source code's are for another layout and cut out
   other levels' pictures.
+- [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
+  `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
+  declared as `small_level_image` and `small_level_image_material`. To check in the game: the lobby browser's list
+  shows them.
 - [x] Loading screens: Vermintide 1's own 1920 by 1080 pictures, as they are, frame included. The game loads a loading
   screen package by name (`resource_packages/loading_screens/<loading_ui_package_name>`). Whether it finds one in a
   mod's bundle is unknown, so, as the Red Moon Inn does, the levels keep the default package and the mod hooks

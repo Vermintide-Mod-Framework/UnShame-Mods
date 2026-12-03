@@ -90,7 +90,7 @@ local CONFLICT_SETTINGS = {
 }
 
 -- The Custom Missions mod adds the levels to the game and its map. They are shown in a group named after this mod.
--- Each level's name, description, map picture, loading screen and conflict settings are Vermintide 1's, and its settings
+-- Each level's name, description, pictures, loading screen and conflict settings are Vermintide 1's, and its settings
 -- file has the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs
 -- read it and the Content doesn't have the mod's conflict directors. The terror events are Lua files in the level's
 -- folder, which editor test runs load too.
@@ -104,6 +104,8 @@ for key, folder in pairs(LEVELS) do
 		level_name = folder .. "/world",
 		level_image = "level_image_" .. key,
 		level_image_material = "materials/ui/level_images/" .. key,
+		small_level_image = "level_image_" .. key .. "_small",
+		small_level_image_material = "materials/ui/level_images/" .. key .. "_small",
 		group_order = MAP_ORDER[key],
 		terror_events = terror_events,
 		weighted_random_terror_events = weighted_random_terror_events,
