@@ -1402,6 +1402,6 @@ local weighted_random_terror_events = {
 }
 
 return {
-	terror_events,
-	weighted_random_terror_events,
+	terror_events = terror_events,
+	weighted_random_terror_events = weighted_random_terror_events,
 }

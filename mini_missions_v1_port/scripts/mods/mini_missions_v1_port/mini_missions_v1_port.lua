@@ -10,15 +10,12 @@ end
 
 mod:dofile("scripts/mods/mini_missions_v1_port/conflict_directors")
 
--- The levels' terror events, in the levels folder, which editor test runs load too.
-local well_watch_terror_events, well_watch_random_terror_events =
-	unpack(mod:dofile("levels/mini_missions_v1_port/well_watch/terror_events"))
-local waterfront_terror_events, waterfront_random_terror_events =
-	unpack(mod:dofile("levels/mini_missions_v1_port/waterfront/terror_events"))
-local wheat_and_chaff_terror_events, wheat_and_chaff_random_terror_events =
-	unpack(mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/terror_events"))
-local black_powder_terror_events, black_powder_random_terror_events =
-	unpack(mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events"))
+-- The levels' terror events, in the levels folder, which editor test runs load too. Each file has a level's
+-- terror_events and weighted_random_terror_events.
+local well_watch_events = mod:dofile("levels/mini_missions_v1_port/well_watch/terror_events")
+local waterfront_events = mod:dofile("levels/mini_missions_v1_port/waterfront/terror_events")
+local wheat_and_chaff_events = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/terror_events")
+local black_powder_events = mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events")
 
 -- The levels, through the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its
 -- own mod for now.
@@ -33,8 +30,8 @@ local well_watch = mod.levels:add("well_watch", {
 	loading_screen = "loading_screen_well_watch",
 	group_order = 11,
 	conflict_settings = "vt1_well_watch",
-	terror_events = well_watch_terror_events,
-	weighted_random_terror_events = well_watch_random_terror_events,
+	terror_events = well_watch_events.terror_events,
+	weighted_random_terror_events = well_watch_events.weighted_random_terror_events,
 	missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
 	level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
 	network_names = {
@@ -69,8 +66,8 @@ mod.levels:add("waterfront", {
 	loading_screen = "loading_screen_waterfront",
 	group_order = 12,
 	conflict_settings = "vt1_event_level_with_roaming",
-	terror_events = waterfront_terror_events,
-	weighted_random_terror_events = waterfront_random_terror_events,
+	terror_events = waterfront_events.terror_events,
+	weighted_random_terror_events = waterfront_events.weighted_random_terror_events,
 	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
 	level_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/level_settings"),
 })
@@ -86,8 +83,8 @@ mod.levels:add("wheat_and_chaff", {
 	loading_screen = "loading_screen_wheat_and_chaff",
 	group_order = 9,
 	conflict_settings = "vt1_event_level_with_roaming",
-	terror_events = wheat_and_chaff_terror_events,
-	weighted_random_terror_events = wheat_and_chaff_random_terror_events,
+	terror_events = wheat_and_chaff_events.terror_events,
+	weighted_random_terror_events = wheat_and_chaff_events.weighted_random_terror_events,
 	missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
 	level_settings = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level_settings"),
 })
@@ -103,8 +100,8 @@ mod.levels:add("black_powder", {
 	loading_screen = "loading_screen_black_powder",
 	group_order = 5,
 	conflict_settings = "vt1_event_level_with_roaming",
-	terror_events = black_powder_terror_events,
-	weighted_random_terror_events = black_powder_random_terror_events,
+	terror_events = black_powder_events.terror_events,
+	weighted_random_terror_events = black_powder_events.weighted_random_terror_events,
 	missions = mod:dofile("levels/mini_missions_v1_port/black_powder/missions"),
 	level_settings = mod:dofile("levels/mini_missions_v1_port/black_powder/level_settings"),
 })
