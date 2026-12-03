@@ -11,12 +11,14 @@ Vermintide 2's loading view draws (materials/ui/loading_screens/<name>, with a l
 lists the material, and the mod passes its name to LoadingView.texture_resource_loaded, as the Red Moon Inn does.
 
 The lobby browser's picture is cut from the same picture, made 97 by 58 with a black edge, as Vermintide 2's small level
-pictures are (small_level_image and small_level_image_material). --small-only writes only that one.
+pictures are (small_level_image and small_level_image_material). --small-only writes only that one. With --source, it is
+cut from that image instead (any image ffmpeg reads, such as a screenshot of the level).
 
   port_level_images.py <Vermintide 1 dir> <mod dir> <name> --atlas-uv U0 V0 U1 V1 --mask <png> --loading-package <package>
   port_level_images.py <Vermintide 1 dir> <mod dir> <name> --atlas-uv U0 V0 U1 V1 --small-only
+  port_level_images.py <Vermintide 1 dir> <mod dir> <name> --source <image> --small-only
 """
-import argparse, os, struct, zlib
+import argparse, os, struct, subprocess, zlib
 
 import port_unit
 import sjson
@@ -237,11 +239,22 @@ def level_picture(vt1_dir, mod_dir, name, uv, mask_path):
     return image, write_picture(mod_dir, image, name, picture)
 
 
-def small_level_picture(vt1_dir, mod_dir, name, uv):
-    """Writes the lobby browser's picture, as Vermintide 2's small level pictures are: 97 by 58, with a black edge 2
-    pixels wide. Its files are level_image_<name>_small and materials/ui/level_images/<name>_small.material. Returns the
-    small_level_image and small_level_image_material to declare."""
-    picture = cover(atlas_picture(vt1_dir, uv), SMALL_PICTURE_SIZE[0] - 2 * SMALL_PICTURE_EDGE,
+def image_picture(path):
+    """An image file, read with ffmpeg, as rows of (r, g, b, a)."""
+    size = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
+                           '-of', 'csv=p=0', path], capture_output=True, text=True, check=True).stdout
+    width, height = (int(n) for n in size.strip().split(','))
+    data = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-'],
+                          capture_output=True, check=True).stdout
+    return [[tuple(data[4 * (y * width + x):4 * (y * width + x) + 4]) for x in range(width)] for y in range(height)]
+
+
+def small_level_picture(mod_dir, name, source):
+    """Writes the lobby browser's picture from source (rows of pixels), as Vermintide 2's small level pictures are: 97
+    by 58, with a black edge 2 pixels wide. Its files are level_image_<name>_small and
+    materials/ui/level_images/<name>_small.material. Returns the small_level_image and small_level_image_material to
+    declare."""
+    picture = cover(source, SMALL_PICTURE_SIZE[0] - 2 * SMALL_PICTURE_EDGE,
                     SMALL_PICTURE_SIZE[1] - 2 * SMALL_PICTURE_EDGE)
     black_row = [(0, 0, 0, 255)] * SMALL_PICTURE_SIZE[0]
     edge = [(0, 0, 0, 255)] * SMALL_PICTURE_EDGE
@@ -283,7 +296,7 @@ def main():
     parser.add_argument('vt1_dir')
     parser.add_argument('mod_dir')
     parser.add_argument('name', help='the level\'s name, as well_watch')
-    parser.add_argument('--atlas-uv', nargs=4, type=float, required=True,
+    parser.add_argument('--atlas-uv', nargs=4, type=float,
                         help='the picture\'s uv00 and uv11 in gui_level_images_console_atlas, as the game\'s compiled script has them (the '
                              'released source code\'s are for another layout)')
     parser.add_argument('--mask', help='a 180 by 180 RGBA PNG whose alpha is the map\'s octagon')
@@ -291,9 +304,14 @@ def main():
                         help='the level\'s loading screen package, as resource_packages/loading_screens/loading_bg_courtyard')
     parser.add_argument('--small-only', action='store_true',
                         help='write only the lobby browser\'s picture, for a level whose other pictures are done')
+    parser.add_argument('--source', help='an image to cut the lobby browser\'s picture from, instead of the atlas')
     args = parser.parse_args()
 
-    small_image, small_material = small_level_picture(args.vt1_dir, args.mod_dir, args.name, args.atlas_uv)
+    if not args.atlas_uv and not (args.source and args.small_only):
+        parser.error('--atlas-uv is needed, unless --source and --small-only are given')
+
+    source = image_picture(args.source) if args.source else atlas_picture(args.vt1_dir, args.atlas_uv)
+    small_image, small_material = small_level_picture(args.mod_dir, args.name, source)
     print('small_level_image = "%s"\nsmall_level_image_material = "%s"' % (small_image, small_material))
 
     if args.small_only:
