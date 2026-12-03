@@ -34,7 +34,7 @@ return {
 		en = "Download",
 	},
 	mod_page_button = {
-		en = "Mod Page",
+		en = "Open Workshop Page",
 	},
 	restart_after_subscribing = {
 		en = "Restart the game after subscribing to the mod on Steam Workshop.",

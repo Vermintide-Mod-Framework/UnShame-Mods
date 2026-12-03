@@ -325,7 +325,7 @@ missions have none. For custom missions this mod shows them without the loot cou
 
 The button is the game's "redirect" icon (`icon_redirect`, 42 by 42, in the frames atlas, which the panel's own frame
 comes from), a box with an arrow pointing out of it, and `icon_redirect_hover` under the cursor (the user chose it).
-Hovering also shows "Mod Page" as a tooltip. It is in the panel's top right corner, 20 pixels in from each edge,
+Hovering also shows "Open Workshop Page" as a tooltip. It is in the panel's top right corner, 20 pixels in from each edge,
 beside the mission's picture. The grid of loot counters is for tomes and grimoires, and the bottom of the panel, where
 the window's layout keeps a place for a select button (`select_button`), has "Completed With" (the user said not to use
 the grid). It plays the game's button sounds (`play_gui_lobby_button_01_difficulty_confirm_hover` and `_click`), as
