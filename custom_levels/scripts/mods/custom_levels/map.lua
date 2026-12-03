@@ -498,7 +498,7 @@ local function page_number_style(horizontal_alignment, offset_x)
 		use_shadow = true,
 		word_wrap = true,
 		text_color = Colors.get_color_table_with_alpha("font_default", 255),
-		offset = { offset_x, 4, 2 },
+		offset = { offset_x, 0, 2 },
 	}
 end
 
