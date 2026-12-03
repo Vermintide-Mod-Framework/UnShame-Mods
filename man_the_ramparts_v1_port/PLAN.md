@@ -10,9 +10,9 @@ settings), is in `mini_missions_v1_port/PLAN.md`.
 - [x] The level is `levels/man_the_ramparts_v1_port/man_the_ramparts`, its resource paths rewritten from
   `levels/mini_missions_v1_port/man_the_ramparts`. Its map picture and loading screen moved with it.
 - [x] The mod sets the level up as Mini-Missions does: its conflict director `vt1_city_wall`, its missions, terror
-  events, flow events and locations, its texts, its loading screen, and the Vermintide 1 ending (completed, then won 0.4
-  seconds later). The two hordes it shares with Mini-Missions' other short levels are copied into its `hordes.lua`. Both
-  mods give weights to every horde without any, so either can load first.
+  events, flow events and locations, its texts and its loading screen. Custom Missions ends it after the end area's
+  countdown and sets up its hordes' weights. The two hordes it shares with Mini-Missions' other short levels are copied
+  into its `hordes.lua`, and Custom Missions sets them up once all mods have loaded, so either can load first.
 - [x] It is in its own group on the map, named after this mod.
 - [x] The Content: the junction `levels/man_the_ramparts_v1_port` (`vmb add-level`), and the level's package,
   `LevelSettings.man_the_ramparts`, `terror_events_man_the_ramparts.lua` and the `mod_tools` package pointed at the new

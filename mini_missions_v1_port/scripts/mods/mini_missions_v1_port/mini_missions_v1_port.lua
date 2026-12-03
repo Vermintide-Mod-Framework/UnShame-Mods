@@ -174,32 +174,8 @@ for key, settings in pairs(mod.custom_levels) do
 	end
 end
 
--- The hordes. The game sets up each horde's weights when it loads its own (conflict_settings.lua), so the mod does that
--- for the mod's hordes, the same way: for every horde without weights yet. The Man the Ramparts mod defines two of the
--- same hordes, so whichever of the two mods loads second replaces them with tables that have none.
+-- The hordes. The Custom Missions mod sets up their weights.
 mod:dofile("levels/mini_missions_v1_port/hordes")
-
-for _, composition in pairs(HordeCompositions) do
-	for _, variants in ipairs(composition) do
-		if not variants.loaded_probs then
-			local weights = {}
-
-			for j, variant in ipairs(variants) do
-				weights[j] = variant.weight
-
-				for k = 1, #variant.breeds, 2 do
-					if not Breeds[variant.breeds[k]].can_use_horde_spawners then
-						variant.must_use_hidden_spawners = true
-					end
-				end
-			end
-
-			variants.loaded_probs = {
-				LoadedDice.create(weights),
-			}
-		end
-	end
-end
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
 -- with a breed) and is false for anything else. A well (target type poison_well, as Vermintide 1's) is seen the way the
@@ -300,32 +276,6 @@ mod:hook_safe(AreaDamageExtension, "hot_join_sync", function (self, peer_id)
 		network_manager.network_transmit:send_rpc("rpc_enable_area_damage", peer_id,
 			network_manager:level_object_id(self.unit), true)
 	end
-end)
-
--- The levels end as in Vermintide 1. When every player is in the end area, such as Well Watch's closed coach, the level is
--- completed first, which sends lua_level_completed_triggered to the area's unit: the coach's "Level Finished" flow ends
--- the escape missions. The game is won 0.4 seconds later. Vermintide 2 is won at once and doesn't send the event.
-local LEVEL_COMPLETE_DELAY = 0.4
-
-mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, round_started, dt, t, ...)
-	local custom_levels = get_mod("custom_levels")
-
-	if not (custom_levels and custom_levels.level_owner(self._level_key) == mod) or script_data.disable_gamemode_end then
-		return func(self, round_started, dt, t, ...)
-	end
-
-	if not self._level_completed and self:update_end_level_areas() then
-		Managers.state.game_mode:complete_level()
-		self.mini_missions_won_at = t + LEVEL_COMPLETE_DELAY
-
-		return false
-	end
-
-	if self.mini_missions_won_at and t < self.mini_missions_won_at then
-		return false
-	end
-
-	return func(self, round_started, dt, t, ...)
 end)
 
 mod.on_all_mods_loaded = function ()

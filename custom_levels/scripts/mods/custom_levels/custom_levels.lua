@@ -27,6 +27,7 @@ local map = mod:dofile("scripts/mods/custom_levels/map")
 local progress = mod:dofile("scripts/mods/custom_levels/progress")
 
 mod:dofile("scripts/mods/custom_levels/missing")
+mod:dofile("scripts/mods/custom_levels/ending")
 
 mod.on_all_mods_loaded = function ()
 	progress.load()

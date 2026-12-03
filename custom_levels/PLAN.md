@@ -82,8 +82,17 @@ the game's `Localize` look up every text of a level mod's file, so its missions'
 - `loading_screen`: the material of the level's own loading screen, which the level mod's package has. This mod hooks
   the loading view to show it.
 
-A level mod can ask whether a level is one of its own with `get_mod("custom_levels").level_owner(level_key)`, which
-returns the mod that declared it.
+Level mods add their hordes to `HordeCompositions`, and this mod sets up their weights once all mods have loaded, as the
+game does for its own (`settings/conflict_settings.lua`). A horde two mods both add is set up once.
+
+### Ending a mission
+
+In a custom level, players in the end areas complete the level after a countdown, like the game's portal end zones
+(`EndZoneSettings.end_zone_timer`, 3 seconds). The game's own check would win as soon as every player who isn't down
+is in an end area. An end area only counts once the level's flow turns it on with the "End of Level Area" node, such
+as when a coach's door closes. If a player leaves, or the area is turned off, the countdown starts over. Completing
+the level also sends the areas' units their `lua_level_completed_triggered` flow event, which the game's adventure
+levels never get.
 
 A `_data.lua` field would be nicer, but VMF doesn't keep the data table after it reads it, so a separate mod can't see
 the data of mods that loaded before it. That option comes back if this moves into VMF.

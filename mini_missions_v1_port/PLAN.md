@@ -181,7 +181,7 @@ Rules for every step:
     Vermintide 1's `terror_event_blueprints.lua`, the random chunks `courtyard_events` and `courtyard_special_fun`, and the
     hordes `event_courtyard_extra_spice` and `event_courtyard_extra_big_spice` from its `conflict_settings.lua`. Vermintide 2
     has every step they use, and `count_breed` as `TerrorEventUtils.count_breed`. Its hordes are one composition for each
-    difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
+    difficulty, whose weights `conflict_settings.lua` sets up at load; the Custom Missions mod does that for these. They are Lua files
     in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua` and
     `missions.lua`, and `well_watch/terror_events.lua`. The Custom Missions mod adds the terror events by the level's key,
     and their names to the game's network lists, in the host's order. Each level's definition lists its missions'
@@ -614,8 +614,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   area (Well Watch's closed coach), the level is completed, which sends `lua_level_completed_triggered` to the area's
   unit, and the game is won 0.4 seconds later (Vermintide 1's `game_mode_adventure.lua`). Vermintide 2 is won on the same
   frame and never sends the event, so the coach's "Level Finished" flow, which ends Well Watch's `escape_wagon` and
-  `well_watch_keep_wells_alive` missions, didn't run. The mod hooks `GameModeAdventure.evaluate_end_conditions` for its
-  levels.
+  `well_watch_keep_wells_alive` missions, didn't run. Since 2026-12-03 the Custom Missions mod does this for every
+  custom level, the Vermintide 2 way (the user asked): once the coach's door closes and turns its end area on, everyone
+  inside completes the level after the portal end zones' 3-second countdown, and the event is sent.
 - [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
   such state.
 - [x] The texts over the levels' objectives (`tutorial_text_id` on their units): the wells showed no text (2026-12-01).

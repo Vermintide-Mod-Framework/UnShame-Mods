@@ -216,13 +216,6 @@ mod.level_key = function (owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
--- Returns the mod that declared a level, or nil for a level that isn't a custom one.
-mod.level_owner = function (level_key)
-	local entry = mod.levels[level_key]
-
-	return entry and entry.owner
-end
-
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
 		game_difficulty, optional_loading_ui_package_name, ...)
@@ -305,8 +298,36 @@ local function register(owner, declared_key, declared)
 	add_statistics(level_key)
 end
 
+-- Sets up the weights of every horde that level mods added to HordeCompositions, as the game does for its own
+-- (conflict_settings.lua). It runs once all mods have loaded, so a horde two mods both add is set up once.
+local function set_up_hordes()
+	for _, composition in pairs(HordeCompositions) do
+		for _, variants in ipairs(composition) do
+			if not variants.loaded_probs then
+				local weights = {}
+
+				for j, variant in ipairs(variants) do
+					weights[j] = variant.weight
+
+					for k = 1, #variant.breeds, 2 do
+						if not Breeds[variant.breeds[k]].can_use_horde_spawners then
+							variant.must_use_hidden_spawners = true
+						end
+					end
+				end
+
+				variants.loaded_probs = {
+					LoadedDice.create(weights),
+				}
+			end
+		end
+	end
+end
+
 -- Adds the levels from the custom_levels table of every mod.
 local function register_all()
+	set_up_hordes()
+
 	local mods = get_mod("VMF").mods
 	local mod_names = {}
 
