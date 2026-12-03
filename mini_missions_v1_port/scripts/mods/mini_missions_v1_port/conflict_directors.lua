@@ -13,16 +13,6 @@ local function conflict_director(settings)
 	return settings
 end
 
--- The default horde settings with the pacing's hordes off, for Well Watch. Vermintide 2's HordeSettings.disabled can't be
--- used: it is a copy made when the game loads, with the hordes there were then, so the mod's hordes aren't in it.
-local NO_PACING_HORDES = {}
-
-for key, value in pairs(HordeSettings.default) do
-	NO_PACING_HORDES[key] = value
-end
-
-NO_PACING_HORDES.disabled = true
-
 local CONFLICT_DIRECTORS = {
 	-- No pacing and no bosses: the hordes come from the level's terror events
 	vt1_event_level_with_roaming = conflict_director({
@@ -34,7 +24,7 @@ local CONFLICT_DIRECTORS = {
 	vt1_well_watch = conflict_director({
 		pacing = PacingSettings.disabled,
 		boss = BossSettings.disabled,
-		horde = NO_PACING_HORDES,
+		horde = HordeSettings.disabled,
 	}),
 }
 
