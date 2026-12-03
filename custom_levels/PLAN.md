@@ -146,12 +146,10 @@ the lookup already has:
   `InteractionDefinitions` and so on).
 - `damage_sources`: every breed, liquid area template and environmental hazard, which the game counts as damage
   sources.
-- `statistics_path_names`: the names in the paths of statistics that are synced between players
-  (`sync_on_hot_join` or `sync_to_host`). This mod's own statistics aren't synced, so they aren't counted.
 
 The game writes some lookups out by hand, so there is no table a level mod could add to: `sound_events`, `effects`,
-`husks`, `tutorials`, `objective_names`, `objective_tooltips`, `dialogue_events`, `dialogue_event_data_names` and
-`statistics`. A level lists its names for these in its `network_names` field, by lookup, and can list names for any of
+`husks`, `tutorials`, `objective_names`, `objective_tooltips`, `dialogue_events` and `dialogue_event_data_names`. A
+level lists its names for these in its `network_names` field, by lookup, and can list names for any of
 the lookups above there too:
 
 ```lua
