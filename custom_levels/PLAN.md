@@ -142,13 +142,11 @@ custom levels' names for them from the same places:
 - `music_group_states`: the custom levels' `music_won_state`, which the game adds to its music states.
 
 Everything else a level brings is in tables the game doesn't keep per level, such as `Missions`, so a level lists the
-names in its `network_names` field, by lookup. Only the lookups for what a level brings can be listed there:
-`mission_names`, `terror_flow_events`, `locations`, `music_group_states`, `area_damage_templates`,
-`liquid_area_damage_templates`, `explosion_templates`, `pickup_names`, `husks`, `interactions`, `objective_names`,
-`objective_lists`, `objective_tooltips`, `tutorials`, `sound_events`, `effects`, `dialogue_events`,
-`dialogue_event_data_names`, `statistics` and `statistics_path_names`. Weapons' and careers' lookups, such as buffs,
-damage waves and blobs, breeds and damage sources, are left to their mods, and names a level lists for them are left
-out with an error:
+names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,
+effects, pickups, buffs, hazards, objectives, and a boss with its own breed and attacks. So every lookup can be listed
+there except those of what players carry, which a level never adds to: `item_names`, `item_template_names`,
+`inventory_packages`, `traits`, `properties`, `weapon_skins`, `cosmetics`, `hero_names` and `equipment_slots`. They are
+left to the mods that add weapons and careers, and names a level lists for them are left out with an error:
 
 ```lua
 network_names = {

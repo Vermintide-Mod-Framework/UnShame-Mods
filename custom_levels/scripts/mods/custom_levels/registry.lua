@@ -65,29 +65,19 @@ mod.statistic_paths = statistics
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
 mod.levels = {}
 
--- The network lookups a level can list names for in network_names: those for what a level brings, such as missions,
--- sounds, pickups and objectives. Weapons' and careers' lookups, such as buffs and breeds, are left to their mods.
-mod.level_network_lookups = {
-	mission_names = true,
-	terror_flow_events = true,
-	locations = true,
-	music_group_states = true,
-	area_damage_templates = true,
-	liquid_area_damage_templates = true,
-	explosion_templates = true,
-	pickup_names = true,
-	husks = true,
-	interactions = true,
-	objective_names = true,
-	objective_lists = true,
-	objective_tooltips = true,
-	tutorials = true,
-	sound_events = true,
-	effects = true,
-	dialogue_events = true,
-	dialogue_event_data_names = true,
-	statistics = true,
-	statistics_path_names = true,
+-- The network lookups of what players carry: their items, weapons' traits, properties and skins, cosmetics, heroes and
+-- equipment slots. A level never adds to them, so a level can't list names for them in network_names, and they are
+-- left to the mods that add weapons and careers.
+mod.loadout_network_lookups = {
+	item_names = true,
+	item_template_names = true,
+	inventory_packages = true,
+	traits = true,
+	properties = true,
+	weapon_skins = true,
+	cosmetics = true,
+	hero_names = true,
+	equipment_slots = true,
 }
 
 -- The names of the levels' pictures that are their mods' own, as keys.
@@ -224,10 +214,14 @@ local function register(owner, declared_key, declared)
 
 	settings.level_id = level_key
 
-	-- Names for a lookup that isn't one of the levels' are left out.
+	-- Names for a lookup of what players carry, or for one the game doesn't have, are left out.
 	for lookup_name in pairs(entry.network_names or {}) do
-		if not mod.level_network_lookups[lookup_name] then
+		if mod.loadout_network_lookups[lookup_name] then
 			mod:error("Mod '%s' lists names for the network lookup '%s', which levels can't add to.", owner_name,
+				lookup_name)
+			entry.network_names[lookup_name] = nil
+		elseif type(rawget(NetworkLookup, lookup_name)) ~= "table" then
+			mod:error("Mod '%s' lists names for the network lookup '%s', which the game doesn't have.", owner_name,
 				lookup_name)
 			entry.network_names[lookup_name] = nil
 		end
