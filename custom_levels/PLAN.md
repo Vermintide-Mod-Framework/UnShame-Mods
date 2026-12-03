@@ -405,6 +405,12 @@ claim button, and the mission panel's text is about 460 pixels wide. The list ta
 host notes when the level's flow turns on a well's poison cloud, and when the players win it counts the achievements
 for the difficulty.
 
+**Testing them.** `/achievement <level> <achievement> [count]` changes the local player's own count of any custom
+level's achievement and saves it. Without a count it makes an incomplete achievement complete, and a complete one 0
+again; with a count it sets that count. The level is its key or the name its mod gave it, such as `well_watch`; when
+two mods have a level of that name, it needs the key. Without a known achievement id it lists the level's ids. It
+counts for this player only, without the host, so it is for checking the panel, not the counting.
+
 **Not the game's achievements.** They don't go into `AchievementTemplates`: the game's `AchievementManager` asks the
 backend about rewards for every template, and the quest book shows only the game's categories.
 
@@ -457,9 +463,8 @@ To check in the game:
 - Achievements on Test Level's missions: each has none to four fake ones (a plain one, one counted to 10, a hidden
   one and one with a name too long for a line), and a description of one of four lengths, from one short line to more
   than the box holds, or none. The description shrinks to fit above the list, and the long name shrinks to its line.
-  `/test_achievement <level> <id> [times]`, such as `/test_achievement test_mission_05 counted 10`, counts one as the
-  host, so complete ones show green with a check mark, and a hidden one appears once counted. The panel reads the
-  counts when a mission is picked.
+  `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark, and a hidden one
+  appears. The panel reads the counts when a mission is picked.
 - Achievements, in Well Watch:
   - the mission panel lists both, unticked, under the description, which shrinks to fit above them; hovering over one
     shows its description;

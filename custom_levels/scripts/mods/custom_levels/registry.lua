@@ -63,7 +63,8 @@ local statistics = {}
 
 mod._statistic_paths = statistics
 
--- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
+-- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
+-- from OWN_FIELDS.
 mod._registered_levels = {}
 
 -- Loadout lookups. Levels never add to these.
@@ -415,7 +416,7 @@ local function register(owner, declared_key, declared)
 	end
 
 	local settings = table.clone(DEFAULT_SETTINGS)
-	local entry = { owner = owner }
+	local entry = { owner = owner, name = declared_key }
 
 	-- A table of more LevelSettings fields, such as a settings file editor test runs read too
 	for field, value in pairs(declared.level_settings or {}) do

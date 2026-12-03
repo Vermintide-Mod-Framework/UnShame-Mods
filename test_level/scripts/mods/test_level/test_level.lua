@@ -94,18 +94,3 @@ end
 mod:command("test_level", "- starts the test level", function ()
 	Managers.mechanism:debug_load_level(test_level.key, 0)
 end)
-
--- Counts a fake achievement, for seeing complete ones in the mission panel. It counts as the host, for every player.
-mod:command("test_achievement", "<level> <achievement id> [times] - counts a test achievement, such as "
-	.. "/test_achievement test_mission_05 counted 10", function (level_name, achievement_id, times)
-	local level = level_name and mod.levels:get(level_name)
-
-	if not level or not achievement_id then
-		mod:echo("Give a level, such as test_level or test_mission_05, and an achievement: plain, counted, hidden or long_name.")
-		return
-	end
-
-	for _ = 1, tonumber(times) or 1 do
-		level:increment_achievement(achievement_id)
-	end
-end)

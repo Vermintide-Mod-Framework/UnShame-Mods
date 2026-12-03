@@ -159,6 +159,85 @@ mod:hook(StatisticsDatabase, "unregister", function (func, self, id, ...)
 	return func(self, id, ...)
 end)
 
+-- Returns a custom level by its key or by the name its mod gave it, or nil with why.
+local function find_level(name)
+	if mod._registered_levels[name] then
+		return mod._registered_levels[name]
+	end
+
+	local found
+
+	for _, entry in pairs(mod._registered_levels) do
+		if entry.name == name then
+			if found then
+				return nil, string.format("More than one mod has a level named %s. Give its key.", name)
+			end
+
+			found = entry
+		end
+	end
+
+	return found, not found and string.format("There is no custom level %s.", tostring(name)) or nil
+end
+
+-- For testing: completes or clears an achievement for the local player, or sets its count, and saves it.
+mod:command("achievement", "<level> <achievement> [count] - completes a custom level's achievement for you, or clears "
+	.. "it if it is complete; with a count, sets its count. The level is its key or its name, such as well_watch",
+	function (level_name, achievement_id, count)
+	local statistics_db = Managers.player and Managers.player:statistics_db()
+	local stats = statistics_db and statistics_db.statistics[local_stats_id()]
+
+	if not stats then
+		mod:echo("Achievements can be changed once you are in the keep or a mission.")
+		return
+	end
+
+	local entry, problem = find_level(level_name)
+
+	if not entry then
+		mod:echo(problem)
+		return
+	end
+
+	local achievement
+	local ids = {}
+
+	for _, level_achievement in ipairs(entry.achievements or {}) do
+		ids[#ids + 1] = level_achievement.id
+
+		if level_achievement.id == achievement_id then
+			achievement = level_achievement
+		end
+	end
+
+	if not achievement then
+		mod:echo("%s's achievements: %s.", entry.name, #ids > 0 and table.concat(ids, ", ") or "none")
+		return
+	end
+
+	local stat = statistics_db:_get_stat(stats, achievement.statistic)
+	local value
+
+	if count then
+		value = tonumber(count)
+
+		if not value or value < 0 or value % 1 ~= 0 then
+			mod:echo("The count has to be a whole number, 0 or more.")
+			return
+		end
+	else
+		value = stat.persistent_value >= achievement.goal and 0 or achievement.goal
+	end
+
+	stat.value = value
+	stat.persistent_value = value
+	stat.persistent_value_mirror = value
+
+	keep(statistics_db)
+	mod:echo("%s, %s: %d/%d. Pick the mission again on the map to see it.", entry.name, achievement.id, value,
+		achievement.goal)
+end)
+
 return {
 	load = load,
 }
