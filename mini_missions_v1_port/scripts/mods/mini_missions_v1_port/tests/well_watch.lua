@@ -1,5 +1,5 @@
--- Well Watch's tests: rats keep attacking a well, the hidden spawners are on the navmesh, and enemies from the event's spawners
--- and the event's waves reach the players. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
+-- Well Watch's tests: rats keep attacking a well, the hidden spawners are on the navmesh, enemies from the event's spawners
+-- and the event's waves reach the players, and the end coach completes the level. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
 -- is loaded. Run it with /test well_watch.
 --
 -- For the well attacks, slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
@@ -474,6 +474,186 @@ local function hidden_spawners_on_navmesh(t)
 	t.expect(#results > 0, "no hidden spawners")
 end
 
+-- The end coach. Its flow turns its end area on when its door is closed, around the node c_trigger_volume. Custom Missions
+-- completes the level once every player has been in the end area for the portal end zones' countdown.
+local COACH_UNIT = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
+local END_AREA_NODE = "c_trigger_volume"
+-- The flow event the door interaction sends the coach, which closes an open door and opens a closed one
+local DOOR_EVENT = "lua_interaction_stopped_door_SUCCESS"
+-- How long the coach's flow ignores the door after it moves
+local DOOR_WAIT = 2 -- seconds
+-- How far the level's completion may be from the countdown's end
+local COUNTDOWN_MARGIN = 0.5 -- seconds
+-- The missions the coach's "Level Finished" flow ends. The level flow has started both by the time the coach closes.
+local ESCAPE_MISSIONS = { "escape_wagon", "well_watch_keep_wells_alive" }
+
+local function game_time()
+	return Managers.time:time("game")
+end
+
+-- Sets up a scenario at the closed coach: finds the coach, starts the escape missions that aren't running, and stands in for
+-- the game mode manager's complete_level on the object itself. Mini-Missions hooks it for the achievements, and a mod
+-- may hook a function only once. The stand-in does what the game's does except winning the game: it sends the end areas
+-- their lua_level_completed_triggered event, once. Then it turns the coach's end area off, which stops the countdown, and
+-- notes the time. Everything is put back after the scenario. Returns the coach and the list of completion times.
+local function at_the_coach(t)
+	local completions = {}
+	local coach = t.on_main_thread(function ()
+		local level = LevelHelper:current_level(Managers.world:world("level_world"))
+
+		for _, unit in ipairs(Level.units(level)) do
+			if Unit.is_a(unit, COACH_UNIT) then
+				return unit
+			end
+		end
+	end)
+
+	if not coach then
+		t.skip("the level has no end coach")
+	end
+
+	t.on_main_thread(function ()
+		local mission_system = Managers.state.entity:system("mission_system")
+
+		for _, mission_name in ipairs(ESCAPE_MISSIONS) do
+			if not mission_system.active_missions[mission_name] then
+				mission_system:start_mission(mission_name)
+			end
+		end
+
+		local game_mode_manager = Managers.state.game_mode
+
+		game_mode_manager.complete_level = function (self)
+			completions[#completions + 1] = game_time()
+
+			if #completions == 1 then
+				self._game_mode:trigger_end_level_area_events()
+			end
+
+			self._game_mode:disable_end_level_area(coach)
+		end
+	end)
+
+	t.after(function ()
+		Managers.state.game_mode.complete_level = nil
+		Managers.state.game_mode._game_mode:disable_end_level_area(coach)
+	end)
+
+	return coach, completions
+end
+
+-- Where the coach's end area is: the node it is around. Players stand on the coach's floor just below it.
+local function inside_coach(t, coach)
+	return t.on_main_thread(function ()
+		return as_table(Unit.world_position(coach, Unit.node(coach, END_AREA_NODE)))
+	end)
+end
+
+local function move_player_to(t, place)
+	t.on_main_thread(function ()
+		runner.move_player(Managers.player:local_player().player_unit, Vector3(place[1], place[2], place[3]))
+	end)
+end
+
+-- Closes or opens the coach's door, as the door interaction does, and waits until the coach's flow takes the door again
+local function use_door(t, coach)
+	t.on_main_thread(function ()
+		Unit.flow_event(coach, DOOR_EVENT)
+	end)
+	t.wait(DOOR_WAIT)
+end
+
+-- Closes the door with the player inside, and returns when the end area turned on, or nil if it didn't
+local function close_with_player_inside(t, coach)
+	move_player_to(t, inside_coach(t, coach))
+	t.wait(0.5)
+	t.on_main_thread(function ()
+		Unit.flow_event(coach, DOOR_EVENT)
+	end)
+
+	local turned_on = t.wait_until(function ()
+		return Managers.state.game_mode._game_mode._end_level_areas[coach] ~= nil
+	end, 2, "the coach's end area")
+
+	return turned_on and game_time() or nil
+end
+
+-- Waits for the level to complete, and checks it came the countdown after the time
+local function expect_completion_after_countdown(t, completions, since)
+	local countdown = EndZoneSettings.end_zone_timer
+
+	t.wait_until(function ()
+		return #completions > 0
+	end, countdown + 2, "the level's completion")
+
+	if not t.expect(#completions > 0, "the level didn't complete") then
+		return false
+	end
+
+	local took = completions[1] - since
+
+	t.log("the level completed %.2f s after the countdown started", took)
+	t.expect(math.abs(took - countdown) <= COUNTDOWN_MARGIN, "the level completed after %.2f s instead of %.1f s", took,
+		countdown)
+
+	return true
+end
+
+local function coach_completes_level(t)
+	local start = { t.position() }
+	local coach, completions = at_the_coach(t)
+	local closed_at = close_with_player_inside(t, coach)
+
+	if not t.expect(closed_at, "closing the door with the player inside didn't turn the end area on") then
+		return
+	end
+
+	if expect_completion_after_countdown(t, completions, closed_at) then
+		t.wait(1)
+		t.expect(#completions == 1, "the level completed %d times", #completions)
+
+		local running = t.on_main_thread(function ()
+			local active_missions = Managers.state.entity:system("mission_system").active_missions
+			local names = {}
+
+			for _, mission_name in ipairs(ESCAPE_MISSIONS) do
+				if active_missions[mission_name] then
+					names[#names + 1] = mission_name
+				end
+			end
+
+			return names
+		end)
+
+		t.expect(#running == 0, "the coach's flow didn't end %s", table.concat(running, ", "))
+	end
+
+	use_door(t, coach)
+	move_player_to(t, start)
+end
+
+local function leaving_coach_starts_over(t)
+	local start = { t.position() }
+	local coach, completions = at_the_coach(t)
+	local closed_at = close_with_player_inside(t, coach)
+
+	if not t.expect(closed_at, "closing the door with the player inside didn't turn the end area on") then
+		return
+	end
+
+	t.wait(2)
+	move_player_to(t, start)
+	t.wait(2)
+	t.expect(#completions == 0, "the level completed while the player was out of the coach")
+
+	move_player_to(t, inside_coach(t, coach))
+
+	expect_completion_after_countdown(t, completions, game_time())
+
+	use_door(t, coach)
+	move_player_to(t, start)
+end
+
 -- Adds the suite to the Developer Tools' runner. The level is Well Watch by the key the game knows it by.
 return function (test_runner, level_key)
 	runner = test_runner
@@ -523,6 +703,14 @@ return function (test_runner, level_key)
 			{
 				name = "the event's medium chaos waves reach the player",
 				run = waves_reach_player("event_medium_chaos", AMBUSH_SPAWNERS, 2),
+			},
+			{
+				name = "closing the coach with the player inside completes the level after the countdown",
+				run = coach_completes_level,
+			},
+			{
+				name = "leaving the coach before the countdown ends starts it over",
+				run = leaving_coach_starts_over,
 			},
 		},
 	})

@@ -562,6 +562,24 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   An invisible ramp under the door was tried first (`coach_door_ramp`) and taken out: it didn't help.
 - [ ] For the user in the game: that closing the door with everyone inside ends both levels. Well Watch's checked by the
   user (2026-12-02); Wheat and Chaff's still to check.
+- [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. Not run yet:
+  - "closing the coach with the player inside completes the level after the countdown":
+    the player is put in the coach's end area (around its `c_trigger_volume` node), and the door is closed the way the
+    door interaction does it, with the coach's `lua_interaction_stopped_door_SUCCESS` flow event. That makes the coach's
+    flow turn its end area on. The level has to complete once, 3 seconds later (`EndZoneSettings.end_zone_timer`, the
+    countdown Custom Missions runs), give or take half a second. The coach's "Level Finished" flow then has to have
+    ended `escape_wagon` and `well_watch_keep_wells_alive`.
+  - "leaving the coach before the countdown ends starts it over": the player leaves the closed coach after 2 seconds,
+    stays out 2 seconds, and goes back in; the level completes 3 seconds after going back in, not before.
+  - The level isn't won: for the scenario, the game mode manager's `complete_level` is replaced on the object itself
+    (this mod already hooks it, and VMF lets a mod hook a function once). The stand-in does what the game's does
+    except winning: it sends the end areas their `lua_level_completed_triggered` event, once. Then the coach's end area
+    is turned off, so the countdown stops, and the stand-in is taken away. Well Watch's achievements aren't counted,
+    since their hook is on the class.
+  - The level flow ends both missions without checking they are running, and Vermintide 2 stops the game on ending one
+    that isn't (`MissionSystem.end_mission`, `fassert`). So each scenario starts the two missions first when they aren't
+    running, as the level flow does by then in a real game.
+  - Afterwards the door is opened again with the same event, and the end area is turned off.
 
 ## Volume types
 
