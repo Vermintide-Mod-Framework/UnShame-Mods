@@ -63,6 +63,37 @@ mod.statistic_paths = statistics
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
 mod.levels = {}
 
+-- The names of the levels' pictures that are their mods' own, as keys.
+local own_level_images = {}
+
+-- The mission vote and the game settings windows size the mission's picture by its atlas settings. A picture of a
+-- mod's own isn't in an atlas, so the game found no settings and crashed. While these windows set the picture, it gets
+-- the size of the game's own mission pictures.
+local function with_level_image_size(func, ...)
+	local get_atlas_settings = UIAtlasHelper.get_atlas_settings_by_texture_name
+	local size = get_atlas_settings("level_image_any").size
+
+	UIAtlasHelper.get_atlas_settings_by_texture_name = function (texture_name, ...)
+		if own_level_images[texture_name] then
+			return { size = size }
+		end
+
+		return get_atlas_settings(texture_name, ...)
+	end
+
+	func(...)
+
+	UIAtlasHelper.get_atlas_settings_by_texture_name = get_atlas_settings
+end
+
+-- The classes are hooked by name, because the game only loads them with the windows.
+mod:hook("MissionVotingUI", "_set_custom_game_presentation", with_level_image_size)
+
+for _, class_name in ipairs({ "StartGameWindowSettings", "StartGameWindowAdventureModeSettings",
+		"StartGameWindowTwitchGameSettings" }) do
+	mod:hook(class_name, "_set_selected_level", with_level_image_size)
+end
+
 -- Adds a statistic definition at a path in StatisticsDefinitions.player. It has no database_name, so the game never
 -- sends it to the backend.
 local function add_statistic(...)
@@ -176,6 +207,7 @@ local function register(owner, declared_key, declared)
 	-- renderer crashes when it draws the picture.
 	if entry.level_image_material then
 		vmf.custom_textures(owner, settings.level_image)
+		own_level_images[settings.level_image] = true
 
 		for _, creator in ipairs(LEVEL_IMAGE_RENDERER_CREATORS) do
 			vmf.inject_materials(owner, creator, entry.level_image_material)

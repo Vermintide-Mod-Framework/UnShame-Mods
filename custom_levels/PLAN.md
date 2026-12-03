@@ -57,7 +57,10 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   VMF and adds the material to every UI renderer that draws mission pictures. VMF knows a renderer by the file that
   creates it: `ingame_ui` for the in-game UI, which draws the map, the victory screen, the lobby browser and the
   mission vote, and `level_end_view_base` for the score screen. A renderer without the material crashes when it
-  draws the picture, so level mods don't add the picture to renderers themselves.
+  draws the picture, so level mods don't add the picture to renderers themselves. The mission vote and the game
+  settings windows size the picture by its atlas settings (`UIAtlasHelper.get_atlas_settings_by_texture_name`), which a
+  picture of a mod's own doesn't have, and crashed. While they set the picture, this mod gives it the size of the
+  game's mission pictures (`level_image_any`, 168 by 168).
 - `small_level_image`: the mission's small picture (97 by 58, with a black edge 2 pixels wide, as the game's are), which
   the lobby browser's list of games shows. Without it, or when the game doesn't know the texture's name
   (`LevelHelper.get_small_level_image`), the list shows a "?" picture.
