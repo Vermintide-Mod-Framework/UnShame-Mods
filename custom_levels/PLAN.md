@@ -275,6 +275,9 @@ asked for a map), centred, scaled to 180 pixels and cut to the Test Level pictur
 `tools/make_area_picture.py`. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
 mod's package, injected into the in-game UI's renderer.
 
+Hovering or picking an area plays its `menu_sound_event`, a music sting. This area plays Bogenhafen's
+(`Play_hud_menu_area_bogenhafen`), which the Carousel, Celebrate and Dwarf Fest areas use too.
+
 The area screen draws a black rectangle over the map's 3D background, and the presented area's video over that. This
 area has no video, so while it is presented the black rectangles (`background`, and `foreground`, which the screen
 fades out when a video starts) are made clear, and the area screen shows the same 3D background as the mission

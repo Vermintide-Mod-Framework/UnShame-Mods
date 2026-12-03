@@ -42,8 +42,9 @@ local AREA_SETTINGS = {
 	area_type = "custom_levels_empty",
 	-- The compass rose of the Ubersreik map, made by tools/make_area_picture.py
 	level_image = "level_image_custom_levels_area",
-	-- The area screen plays this when the area is picked. It stops the music of the area picked before.
-	menu_sound_event = "Stop_hud_menu_area_music",
+	-- The area screen plays this when the area is hovered or picked. It is Bogenhafen's, which the Carousel, Celebrate
+	-- and Dwarf Fest areas use too.
+	menu_sound_event = "Play_hud_menu_area_bogenhafen",
 	sort_order = 1000,
 	acts = {},
 	-- The area screen's grid leaves this area out, because this mod adds its own tile for it.
