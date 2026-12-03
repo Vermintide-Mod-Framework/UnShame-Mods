@@ -134,10 +134,20 @@ mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_setup_area_widgets", func
 	self._selection_grid[#self._selection_grid + 1] = { widget }
 end)
 
--- The area has no video, so the video of the area picked before is removed.
+-- The area has no video, so the video of the area picked before is removed. The area screen's black rectangles are
+-- made clear instead, so that it shows the map's 3D background, as the mission screen does. The foreground one is
+-- black until a video fades it out.
 mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_set_area_presentation_info", function (self, area_name)
-	if area_name == AREA_NAME then
+	local widgets_by_name = self._widgets_by_name
+	local is_custom_area = area_name == AREA_NAME
+
+	widgets_by_name.background.style.rect.color[1] = is_custom_area and 0 or 255
+
+	if is_custom_area then
 		self:_destroy_video_widget()
+
+		self._ui_animations.fade_in = nil
+		widgets_by_name.foreground.style.rect.color[1] = 0
 	end
 end)
 

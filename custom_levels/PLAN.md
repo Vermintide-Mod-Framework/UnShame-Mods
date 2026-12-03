@@ -267,7 +267,14 @@ Players see the levels as missions, like the game's own, so every text players s
 This mod adds a Workshop Missions area. Its tile sits to the right of the area grid, the same size as the Campaign
 tile on the left, with its name under it. The area screen's grid leaves the area out (`exclude_from_area_selection`),
 and this mod adds the tile and its label itself. The tile's frame shows the lowest difficulty that every mission was
-beaten on, like the other areas' frames.
+beaten on, like the other areas' frames. Players see it named "Custom Missions", as the mod is (the user decided);
+its description says the missions come from the Steam Workshop.
+
+The area screen draws a black rectangle over the map's 3D background, and the presented area's video over that. This
+area has no video, so while it is presented the black rectangles (`background`, and `foreground`, which the screen
+fades out when a video starts) are made clear, and the area screen shows the same 3D background as the mission
+screen (the user asked). The area screen's dark edges (`left_fade`, `window_fade`) stay on top. Presenting another
+area makes them black again.
 
 ### The mission screen
 
