@@ -1,31 +1,4 @@
--- Well Watch's terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, from its terror_event_blueprints.lua. The main event, courtyard_rolling_event, keeps
--- Vermintide 1's well objectives, crescendo pauses, stingers and Rat Ogre, with these changes:
---   Between the well objectives, each half of a stretch (up to or from a crescendo pause or the Rat Ogres) comes as one
---   wave: that half's rat waves and Chaos waves. One wait then holds until they are cleared,
---   for at most the length of their waits added together.
---   Chaos waves come as in Vermintide 2's remakes of Vermintide 1's levels (Back to Ubersreik): one for every three of
---   Vermintide 1's rat waves, a medium one when the third is a big wave and a small one otherwise. They come from the
---   ambush spawners, which are all hidden: Chaos marauders and fanatics have no animations for climbing or coming
---   through windows, so the remakes give their Chaos waves hidden spawners of their own.
---   With each large horde comes an elite squad: plague monks, shielded stormvermin and Chaos warriors in turn. It comes
---   from one of the ambush spawners too: it came from the large horde's spawners, which include a roof window and high
---   ledges, and Chaos warriors from there were seen standing on a roof. The rat wave that comes with it is a big one, so
---   the well attacks have more clan rats.
---   When the second well objective ends, halfway through, a boss comes: one of Vermintide 2's four, picked at random.
---   The waves go on meanwhile.
---   Grimalackt's Onslaught's two extra Rat Ogres come with the event's one, on every difficulty.
---   The waits count only the event's own enemies, as Vermintide 2's events do. Roaming enemies the level spawned outside
---   the courtyard stood there for the rest of a game, and with every clan rat counted, each wait ran its full length.
---   More enemies may still be alive when the event goes on: 14 clan rats instead of 8, 10 slaves instead of 4, and two
---   more stormvermin patrol leaders.
---   The waits are shorter: 30 seconds instead of 90 for the well attacks' slaves, and 20 or 30 instead of 40 or 80 for
---   each rat wave. The wait for the Rat Ogres stays as it is. The delays before each well objective are 3 seconds
---   instead of 8, and the one after each crescendo pause is 5 instead of 15.
---   The event leaves the conflict director's pacing on, so that the specials director goes on spawning specials during
---   it: turning the pacing off also stops specials. Well Watch's director has no pacing hordes instead.
--- The hordes are Vermintide 2's, which have a size for each difficulty.
--- The mod loads this file for its level. In editor test runs, the Content's terror_events_well_watch.lua returns it.
+-- Well Watch's terror events and random event chunks. The changes from Vermintide 1's are in the mod's PLAN.md.
 
 local count_event_breed = TerrorEventUtils.count_event_breed
 
