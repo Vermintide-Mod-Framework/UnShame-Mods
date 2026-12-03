@@ -1,13 +1,13 @@
 local mod = get_mod("custom_levels")
 
 -- Shows a custom mission's achievements in the mission panel. The panel's grid of loot counters gets an Achievements
--- counter with how many of them are complete. Clicking it switches the description's box between the description and
--- the list of achievements. Achievements that are hidden and not complete are neither counted nor listed.
+-- counter with how many of them are complete. While it is hovered, the description's box shows the list of
+-- achievements in place of the description. Achievements that are hidden and not complete are neither counted nor
+-- listed.
 
 -- The names of this file's widgets among the window's loot objective widgets, which the window draws.
 local WIDGET_NAME_PREFIX = "custom_levels_achievements"
 local COUNTER_NAME = "custom_levels_achievements_counter"
-local LIST_AREA_NAME = "custom_levels_achievements_list"
 local ENTRY_NAME_PREFIX = "custom_levels_achievements_entry_"
 
 -- The counter is drawn like the game's loot counters (create_loot_widget in the mission window's definitions): an
@@ -32,7 +32,6 @@ local CHECKMARK_OFFSET = { 0, (ROW_HEIGHT - CHECKMARK_SIZE[2]) / 2, 2 }
 local TEXT_OFFSET_X = 35
 
 local HOVER_SOUND = "play_gui_lobby_button_02_mission_act_hover"
-local CLICK_SOUND = "play_gui_lobby_button_02_mission_act_click"
 
 -- The size of the description's box, which the list is drawn in
 local list_size
@@ -164,26 +163,6 @@ local function create_counter_widget(completed_count, count, offset)
 	return UIWidget.init(definition)
 end
 
--- The part of the window the list is drawn in, for the mouse wheel.
-local function create_list_area_widget()
-	return UIWidget.init({
-		scenegraph_id = "description_text",
-		element = {
-			passes = {
-				{
-					pass_type = "hotspot",
-					content_id = "hotspot",
-				},
-			},
-		},
-		content = {
-			hotspot = {},
-		},
-		style = {},
-		offset = { 0, 0, 0 },
-	})
-end
-
 -- The shadow is 1 pixel down and right, under the text, as the completed difficulty's is.
 local function name_style(color_name, offset_x, offset_y, offset_z)
 	return {
@@ -280,7 +259,7 @@ local function create_entry_widget(ui_renderer, name, description, completed)
 end
 
 -- Puts the list's achievements that fit in the box, from the one it is scrolled to, among the drawn widgets, or the
--- description back in the box when the list is closed.
+-- description back in the box when the list is hidden.
 local function update_list(window)
 	local widgets = window._loot_object_widgets
 	local entries = window._custom_levels_achievement_entries
@@ -296,15 +275,8 @@ local function update_list(window)
 	window._widgets_by_name.description_text.content.text = list_open and "" or window._custom_levels_description
 
 	if not list_open then
-		widgets[LIST_AREA_NAME] = nil
-
 		return
 	end
-
-	-- The same widget is kept, so that it doesn't lose its hover until it is drawn again.
-	window._custom_levels_achievement_list_area = window._custom_levels_achievement_list_area
-		or create_list_area_widget()
-	widgets[LIST_AREA_NAME] = window._custom_levels_achievement_list_area
 
 	local top = 0
 
@@ -358,8 +330,8 @@ local function counter_offset(window, level_key)
 	return painting_scraps.offset
 end
 
--- Shows the counter for the achievements of the window's selected level, and the list if it is open. A level that
--- isn't a custom one, or has none to show, gets neither. Called after the window has set up the panel for the level.
+-- Shows the counter for the achievements of the window's selected level. A level that isn't a custom one, or has none
+-- to show, gets none. Called after the window has set up the panel for the level.
 local function show(window, level_key)
 	local widgets = window._loot_object_widgets
 
@@ -394,6 +366,7 @@ local function show(window, level_key)
 	end
 
 	window._custom_levels_achievement_entries = entries
+	window._custom_levels_achievement_list_open = false
 	window._custom_levels_achievement_first = 1
 	window._custom_levels_achievement_last_first = #entries > 0 and last_first_entry(entries) or 1
 	window._custom_levels_description = window._widgets_by_name.description_text.content.text
@@ -407,40 +380,29 @@ local function show(window, level_key)
 	update_list(window)
 end
 
-local function take_release(hotspot)
-	if hotspot.on_release then
-		hotspot.on_release = false
-
-		return true
-	end
-end
-
--- Opens or closes the list when the counter is clicked, and scrolls it with the mouse wheel.
+-- Shows the list while the counter is hovered, and scrolls it with the mouse wheel.
 local function handle_input(window, input_service)
-	local widgets = window._loot_object_widgets
-	local counter = widgets[COUNTER_NAME]
+	local counter = window._loot_object_widgets[COUNTER_NAME]
 
 	if not counter then
 		return
 	end
 
-	if counter.content.hotspot.on_hover_enter then
+	local hotspot = counter.content.hotspot
+	local hovered = hotspot.is_hover or false
+
+	if hotspot.on_hover_enter then
 		window:_play_sound(HOVER_SOUND)
 	end
 
-	if take_release(counter.content.hotspot) then
-		window._custom_levels_achievement_list_open = not window._custom_levels_achievement_list_open
+	if hovered ~= window._custom_levels_achievement_list_open then
+		window._custom_levels_achievement_list_open = hovered
 		window._custom_levels_achievement_first = 1
 
-		window:_play_sound(CLICK_SOUND)
 		update_list(window)
-
-		return
 	end
 
-	local list_area = widgets[LIST_AREA_NAME]
-
-	if not list_area or not list_area.content.hotspot.is_hover then
+	if not hovered then
 		return
 	end
 

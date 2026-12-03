@@ -15,7 +15,7 @@ local mod = get_mod("custom_levels")
 -- example "3846702734_my_level". mod.levels:get, update and remove find and change a level. The text ids are looked up
 -- in the level mod's localization file. The levels are registered once all mods have loaded.
 --
--- A level can have achievements. The mission panel counts them, and lists them when the count is clicked:
+-- A level can have achievements. The mission panel counts them, and lists them while the count is hovered:
 --
 --   achievements = {
 --     { id = "no_deaths", name = "my_achievement_name", description = "my_achievement_description" },

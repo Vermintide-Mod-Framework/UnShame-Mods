@@ -290,7 +290,7 @@ The panel on the right shows, for the mission under the cursor:
 - the name and the description;
 - the completed difficulty, as for the game's missions;
 - "Completed With": the careers the player beat the mission with, and on which difficulty;
-- the achievements counter, which opens their list (part 6).
+- the achievements counter, which shows their list while hovered (part 6).
 
 The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
 missions have none. For custom missions this mod shows them without the loot counters.
@@ -361,7 +361,7 @@ the mod; there is no way to make a texture from downloaded bytes.
 ## 6. Achievements
 
 A level mod can give its levels achievements, such as Well Watch's "both wells survive" from Vermintide 1. The mission
-panel counts them, and lists them in place of the mission's description when the count is clicked.
+panel counts them, and lists them in place of the mission's description while the count is hovered.
 
 **Declaring them.** A level lists its achievements in an `achievements` field, in the order the panel shows them. Each
 one has:
@@ -397,18 +397,19 @@ The grid holds two entries per row. On a custom mission without loot objectives 
 entry, and the counter goes under it, in the row the panel otherwise leaves empty. On one with loot objectives it takes
 the painting scraps' place: custom missions have none, so the game shows "x0" there.
 
-**The list.** Clicking the counter switches the description's 200-pixel box between the mission's description and
-the list; hovering over it lights up the symbol's frame (`achievement_symbol_book_glow_1`), as the quest book does.
-The choice stays while other missions are picked, and a mission with no achievements to list shows its description.
+**The list.** While the counter is hovered (the user asked for hover rather than a click), the description's
+200-pixel box shows the list in place of the mission's description, and the symbol's frame lights up
+(`achievement_symbol_book_glow_1`), as the quest book does.
 
 Each achievement in the list is a line 30 pixels high with its name, and " (X/Y)" after it when its goal is above 1,
 as the quest book writes a count. Its description is under the line in smaller text. A complete one's name is green
 (`online_green`) with a green `matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the
 user asked); an incomplete one has nothing in front. The name's shadow is 1 pixel down and right, under it, as the
-difficulty's is. When the achievements don't all fit in the box, the mouse wheel over the box scrolls the list by one
-achievement.
+difficulty's is. When the achievements don't all fit in the box, the mouse wheel scrolls the list by one achievement
+while the counter is hovered; moving the cursor to the list would leave the counter and hide it.
 
-There is no gamepad button for the list yet (the user said so), so with a gamepad it can't be opened.
+There is no gamepad support for the list yet (the user said so): without the mouse there is no hover, so it can't be
+shown.
 
 The counter and the list are new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a
 reward and a claim button, and the mission panel's text is about 460 pixels wide. They are drawn with the panel's loot
@@ -446,7 +447,7 @@ Done:
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
 - Achievements: declaring them, their statistics, counting them from Lua or flow, and the mission panel's counter
-  that opens their list. Well Watch has Vermintide 1's two.
+  that shows their list while hovered. Well Watch has Vermintide 1's two.
 
 Next, in this order:
 
@@ -481,10 +482,9 @@ To check in the game:
   18 have all five, which don't fit in the box together.
   - The counter sits under the completed difficulty, says how many are complete, and its symbol looks right next to
     the game's loot icons. Its frame lights up on hover.
-  - Clicking it shows the list in the description's place, and clicking again shows the description. The list stays
-    while picking other missions, and a mission without achievements shows its description.
-  - The long name shrinks to its line, the descriptions wrap under the names, and the mouse wheel scrolls a list
-    that doesn't fit.
+  - Hovering over it shows the list in the description's place, and moving off it shows the description again.
+  - The long name shrinks to its line, the descriptions wrap under the names, and the mouse wheel over the counter
+    scrolls a list that doesn't fit.
   - `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark, and a hidden one
     appears. The panel reads the counts when a mission is picked.
 - Achievements, in Well Watch:
