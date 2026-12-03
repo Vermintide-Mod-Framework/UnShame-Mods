@@ -218,25 +218,24 @@ local WELL_WATCH_ACHIEVEMENT_DIFFICULTIES = {
 	not_on_your_watch_legend = "hardest",
 }
 
--- Whether a well has been poisoned in the current game. Only the host knows.
-local well_poisoned = false
+-- Whether a well was destroyed, which poisons it. A destroyed well stays in the level with its health dead: its death is
+-- what makes the level's flow poison it. Its poison cloud is no record, since the flow turns it off after 60 seconds.
+local function a_well_was_destroyed()
+	local level = LevelHelper:current_level(Managers.world:world("level_world"))
 
-mod.on_game_state_changed = function (status, state_name)
-	if status == "enter" and state_name == "StateIngame" then
-		well_poisoned = false
+	for _, unit in ipairs(Level.units(level)) do
+		if Unit.get_data(unit, "target_type") == "poison_well" and
+			not ScriptUnit.extension(unit, "health_system"):is_alive() then
+			return true
+		end
 	end
+
+	return false
 end
-
--- The level's flow poisons a well by turning on its cloud, which only the host does.
-mod:hook_safe("AreaDamageSystem", "enable_area_damage", function (self, unit, enable)
-	if enable and ScriptUnit.extension(unit, "area_damage_system").area_damage_template == WELL_POISON_TEMPLATE then
-		well_poisoned = true
-	end
-end)
 
 -- The host counts the achievements when the players win.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
-	if self:level_key() ~= well_watch.key or well_poisoned then
+	if self:level_key() ~= well_watch.key or a_well_was_destroyed() then
 		return
 	end
 

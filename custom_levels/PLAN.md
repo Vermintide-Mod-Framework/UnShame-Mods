@@ -475,9 +475,8 @@ reward and a claim button, and the mission panel's text is about 460 pixels wide
 objectives, and the code is in `achievements_panel.lua`.
 
 **Well Watch's achievements** (Vermintide 1 Mini-Missions) are Vermintide 1's "Not On Your Watch (Nightmare)" and
-"(Cataclysm)", for winning on that difficulty or higher without a well being poisoned. The mod counts them in Lua: the
-host notes when the level's flow turns on a well's poison cloud, and when the players win it counts the achievements
-for the difficulty.
+"(Cataclysm)", for winning on that difficulty or higher without a well being poisoned. The mod counts them in Lua: when
+the players win, the host checks that neither well's health is dead, and counts the achievements for the difficulty.
 
 **Testing them.** `/achievement <level> <achievement> [count]` changes the local player's own count of any custom
 level's achievement and saves it. Without a count it makes an incomplete achievement complete, and a complete one 0

@@ -647,9 +647,12 @@ asked for each level's name, description, icon, loading screen and other meta to
   being poisoned" (Vermintide 1's Steam achievements, whose names and description are only on Steam). Vermintide 1
   counted one when the game was won on its difficulty (`harder`, `hardest`) or higher and the hidden
   `well_watch_keep_wells_alive` mission's counter was 0 (`achievement_templates.lua`). Vermintide 2's missions have no
-  such counter, so the mod counts in Lua: the host notes when the flow turns on a well's poison cloud
-  (`AreaDamageSystem.enable_area_damage`), and when the level is completed it counts each achievement whose difficulty
-  the game is on or above. `harder` and `hardest` are Champion and Legend here, so the names say those.
+  such counter (the flow node that added to it is left out), so the mod counts in Lua, from the game's own state rather
+  than a variable of its own (the user asked): when the level is completed, the host looks at the level's wells (the
+  units with `target_type = "poison_well"`). A destroyed well stays in the level with its health dead; its death is
+  what makes the flow poison it. If neither is dead, it counts each achievement whose difficulty the game is on or
+  above. A well's poison cloud is no record: the flow turns it off 60 seconds after the well is destroyed. `harder` and
+  `hardest` are Champion and Legend here, so the names say those.
   - [ ] For the user in the game: the checks in Custom Missions' plan (Status, "To check in the game").
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
