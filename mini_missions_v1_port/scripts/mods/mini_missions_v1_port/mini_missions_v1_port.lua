@@ -94,10 +94,22 @@ local CONFLICT_SETTINGS = {
 -- file has the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs
 -- read it and the Content doesn't have the mod's conflict directors. The terror events are Lua files in the level's
 -- folder, which editor test runs load too.
+--
+-- The game sends some of what a level brings between players as its index in a network list. The Custom Missions mod
+-- adds the levels' terror events' flow events and their locations to those lists itself; the missions, and Well Watch's
+-- poison cloud below, each level lists in network_names.
+local missions_by_level = mod:dofile("levels/mini_missions_v1_port/missions")
+
 mod.custom_levels = {}
 
 for key, folder in pairs(LEVELS) do
 	local terror_events, weighted_random_terror_events = unpack(mod:dofile(folder .. "/terror_events"))
+	local mission_names = {}
+
+	for name in pairs(missions_by_level[key]) do
+		mission_names[#mission_names + 1] = name
+	end
+
 	local settings = {
 		display_name = "level_vt1_" .. key,
 		description_text = "level_vt1_" .. key .. "_description",
@@ -109,6 +121,9 @@ for key, folder in pairs(LEVELS) do
 		group_order = MAP_ORDER[key],
 		terror_events = terror_events,
 		weighted_random_terror_events = weighted_random_terror_events,
+		network_names = {
+			mission_names = mission_names,
+		},
 	}
 
 	for field, value in pairs(mod:dofile(folder .. "/level_settings")) do
@@ -148,10 +163,6 @@ for _, composition in pairs(HordeCompositions) do
 		end
 	end
 end
-
--- The missions. The Custom Missions mod adds them, the terror events' flow events, the locations and the well's poison
--- cloud below to the game's network lists.
-mod:dofile("levels/mini_missions_v1_port/missions")
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
 -- with a breed) and is false for anything else. A well (target type poison_well, as Vermintide 1's) is seen the way the
@@ -235,6 +246,8 @@ AreaDamageTemplates.templates[WELL_POISON_TEMPLATE] = {
 	},
 	client = AreaDamageTemplates.templates.globadier_area_dot_damage.client,
 }
+
+mod.custom_levels.well_watch.network_names.area_damage_templates = { WELL_POISON_TEMPLATE }
 
 -- The host turns a cloud on and off for the clients with rpc_enable_area_damage, whose handler calls the cloud's enable
 -- method. AreaDamageExtension has none, so clients crashed when a well was destroyed. It is given one.

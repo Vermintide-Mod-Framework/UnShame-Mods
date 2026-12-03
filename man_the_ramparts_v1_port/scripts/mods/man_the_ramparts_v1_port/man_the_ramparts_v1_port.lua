@@ -66,7 +66,15 @@ ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 -- the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs read it
 -- and the Content doesn't have the mod's conflict director. Bosses spawn at the level's boss gizmos, and at most one
 -- rat ogre, as in Vermintide 1. The terror events are a Lua file in the level's folder, which editor test runs load too.
+-- The game sends missions between players as their index in a network list, so the level lists its missions'
+-- names in network_names, and the Custom Missions mod adds them to that list.
 local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
+local mission_names = {}
+
+for name in pairs(mod:dofile("levels/man_the_ramparts_v1_port/missions")) do
+	mission_names[#mission_names + 1] = name
+end
+
 local settings = {
 	display_name = "level_vt1_" .. LEVEL_KEY,
 	description_text = "level_vt1_" .. LEVEL_KEY .. "_description",
@@ -76,6 +84,9 @@ local settings = {
 	group_order = MAP_ORDER,
 	terror_events = terror_events,
 	weighted_random_terror_events = weighted_random_terror_events,
+	network_names = {
+		mission_names = mission_names,
+	},
 	conflict_settings = CONFLICT_DIRECTOR_NAME,
 	boss_spawning_method = "hand_placed",
 	boss_events = {
@@ -119,10 +130,6 @@ for _, composition in pairs(HordeCompositions) do
 		end
 	end
 end
-
--- The missions. The Custom Missions mod adds them, the terror events' flow events and the locations to the game's
--- network lists.
-mod:dofile("levels/man_the_ramparts_v1_port/missions")
 
 -- The level ends as in Vermintide 1. When every player is in an end area, the level is completed first, which sends
 -- lua_level_completed_triggered to the area's unit, and the game is won 0.4 seconds later. Vermintide 2 is won at once

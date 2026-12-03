@@ -199,6 +199,15 @@ local function register(owner, declared_key, declared)
 
 	settings.level_id = level_key
 
+	-- A lookup the game doesn't have can't be filled, so its names are left out.
+	for lookup_name in pairs(entry.network_names or {}) do
+		if type(rawget(NetworkLookup, lookup_name)) ~= "table" then
+			mod:error("Mod '%s' lists names for the network lookup '%s', which the game doesn't have.", owner_name,
+				lookup_name)
+			entry.network_names[lookup_name] = nil
+		end
+	end
+
 	for _, field in ipairs(TEXT_FIELDS) do
 		if declared[field] then
 			mod.add_text(declared[field], owner)

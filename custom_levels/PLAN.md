@@ -129,42 +129,37 @@ friend joins also join the lobby, so they get the list too.
 ### The other names
 
 A level brings other names that the game sends as indices in a lookup. This mod adds them to the lookups and keeps
-them in the host's order the same way, with a list in the lobby data for each lookup. It takes the names from the
-tables the game makes these lookups from (`network_lookup/network_lookup.lua`), leaving out names the game's part of
-the lookup already has:
+them in the host's order the same way, with a list in the lobby data for each lookup. It only changes the lookups a
+custom level brings names for: other mods' entries in other lookups, such as weapons' and careers', stay where they
+are.
 
-- `mission_names`: every mission in `Missions`. Missions aren't kept per level, so this counts every mission a mod
-  adds.
+The game fills some lookups from the levels themselves (`network_lookup/network_lookup.lua`), so this mod takes the
+custom levels' names for them from the same places:
+
 - `terror_flow_events`: the flow events of the custom levels' terror events, except those with
   `disable_network_send`. The host sends them to the clients when a terror event triggers one.
 - `locations`: the custom levels' `locations`, which the level's location volumes send between players.
-- `area_damage_templates`: every template in `AreaDamageTemplates.templates`, such as a level's poison cloud.
 - `music_group_states`: the custom levels' `music_won_state`, which the game adds to its music states.
-- `liquid_area_damage_templates`, `damage_wave_templates`, `damage_blob_templates`, `explosion_templates`,
-  `buff_templates`, `group_buff_templates`, `pickup_names`, `interactions`, `objective_lists` and `breeds`: every entry
-  in the table the game makes each from (`LiquidAreaDamageTemplates.templates`, `BuffTemplates`, `AllPickups`,
-  `InteractionDefinitions` and so on).
-- `damage_sources`: every breed, liquid area template and environmental hazard, which the game counts as damage
-  sources.
-- `statistics_path_names`: the names in the paths of statistics that are synced between players
-  (`sync_on_hot_join` or `sync_to_host`). This mod's own statistics aren't synced, so they aren't counted.
 
-The game writes some lookups out by hand, so there is no table a level mod could add to: `sound_events`, `effects`,
-`husks`, `tutorials`, `objective_names`, `objective_tooltips`, `dialogue_events`, `dialogue_event_data_names` and
-`statistics`. A level lists its names for these in its `network_names` field, by lookup, and can list names for any of
-the lookups above there too:
+Everything else a level brings is in tables the game doesn't keep per level, such as `Missions`, so a level lists the
+names in its `network_names` field, by lookup. Any of the game's lookups can be listed there:
 
 ```lua
 network_names = {
+	mission_names = { "my_level_defend_the_gate" },
+	area_damage_templates = { "my_level_poison_cloud" },
 	sound_events = { "my_level_stinger" },
-	effects = { "fx/my_level_explosion" },
 },
 ```
 
-Level mods add the missions, templates and the rest to the game's tables and leave the lookups to this mod. Entries a
-mod adds to one of these lookups itself once all mods have loaded are replaced. The lookups have size limits, set by
-the network messages that carry them (see Vermintide 1 Mini-Missions' `NETWORK_LOOKUPS.md`), and a client's lookup
-holds the host's names, including slots for the ones it lacks, then its own.
+The host's lobby data lists the lookups it has names for under `custom_levels_lookups`, and each one's names under
+`custom_levels_<lookup>`. A client fills the lookups it or the host has names for. This mod saves a lookup's length the
+first time it adds names to it, and later puts its names after that length, so entries a mod adds to such a lookup
+itself after that are replaced.
+
+The lookups have size limits, set by the network messages that carry them (see Vermintide 1 Mini-Missions'
+`NETWORK_LOOKUPS.md`), and a client's lookup holds the host's names, including slots for the ones it lacks, then its
+own.
 
 ### Players missing a level
 

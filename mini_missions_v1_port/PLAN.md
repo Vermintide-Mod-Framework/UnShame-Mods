@@ -184,7 +184,9 @@ Rules for every step:
     difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
     in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua` and
     `missions.lua`, and `well_watch/terror_events.lua`. The Custom Missions mod adds the terror events by the level's key,
-    and their names to the game's network lists, in the host's order.
+    and their names to the game's network lists, in the host's order. `missions.lua` holds the missions by level, and
+    each level lists its missions' names in `network_names`, as Custom Missions can't tell which level a mission is
+    for.
   - [x] Grimalackt's Onslaught: two rat ogre spawns next to the event's own in `courtyard_rolling_event`, on every difficulty, so
     the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
@@ -333,8 +335,8 @@ Rules for every step:
 - [x] A destroyed well's poison cloud: the game crashed when a well was destroyed (2026-12-01, "no area_damage_template
   called area_dot_damage_courtyard_well_hack"). The level flow starts the cloud of Vermintide 2's
   `units/gameplay/poison_wind/poison_wind`, whose data names that template, which Vermintide 2 no longer has. The mod
-  adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates`, and the Custom Missions mod adds it to
-  the network list of templates.
+  adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates`, and Well Watch lists it in
+  `network_names`, so the Custom Missions mod adds it to the network list of templates.
   Not yet seen in the game. Editor test runs don't load the mod, so a destroyed well still crashes them.
 - [x] The cloud with other players (2026-12-03): the host turns a cloud on for the clients with `rpc_enable_area_damage`,
   whose handler calls the cloud's `enable`, which `AreaDamageExtension` doesn't have, so every client would crash when a
