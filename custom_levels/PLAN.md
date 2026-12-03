@@ -321,14 +321,14 @@ The panel on the right shows, for the mission under the cursor:
 The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
 missions have none. For custom missions this mod shows them without the loot counters.
 
-The button is the game's default button (`UIWidgets.create_default_button`) as the crafting window's Apply button
-has it: 150 by 42, text size 18, and without the side ornaments, which are 70 pixels high and stuck out of a button
-this small. It is in the panel's top right corner, 20 pixels in from each edge, beside the mission's picture. The grid of loot counters is for
-tomes and grimoires, and the bottom of the panel, where the window's layout keeps a place for a select button
-(`select_button`), has "Completed With" (the user said not to use the grid). It plays the game's button sounds
-(`play_gui_lobby_button_01_difficulty_confirm_hover` and `_click`), as the older mission window's select button does.
-It is shown only on the Custom Missions area, for a mission whose key has a Workshop id. With a gamepad it is hidden, as
-the game hides default buttons made with `disable_with_gamepad`.
+The button is the game's "redirect" icon (`icon_redirect`, 42 by 42, in the frames atlas, which the panel's own frame
+comes from), a box with an arrow pointing out of it, and `icon_redirect_hover` under the cursor (the user chose it).
+Hovering also shows "Mod Page" as a tooltip. It is in the panel's top right corner, 20 pixels in from each edge,
+beside the mission's picture. The grid of loot counters is for tomes and grimoires, and the bottom of the panel, where
+the window's layout keeps a place for a select button (`select_button`), has "Completed With" (the user said not to use
+the grid). It plays the game's button sounds (`play_gui_lobby_button_01_difficulty_confirm_hover` and `_click`), as
+the older mission window's select button does. It is shown only on the Custom Missions area, for a mission whose key
+has a Workshop id. With a gamepad it is hidden, as the game hides widgets marked `disable_with_gamepad`.
 
 The difficulty window, play button and vote are the game's own.
 

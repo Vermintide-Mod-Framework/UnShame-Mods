@@ -33,12 +33,12 @@ local MAX_LABEL_LINES = 3
 -- The pager sits under the bottom row.
 local PAGER_Y = -320
 
--- The Mod Page button sits in the mission panel's top right corner, beside the mission's picture. It is the size of
--- the crafting window's Apply button (pc_apply_button in hero_window_crafting_inventory_console_definitions.lua), a
--- default button too small for the side ornaments, which are 70 pixels high.
-local MOD_PAGE_BUTTON_SIZE = { 150, 42 }
+-- The Mod Page button sits in the mission panel's top right corner, beside the mission's picture. It is the game's
+-- "redirect" icon, a box with an arrow pointing out of it, which has a version for hover.
+local MOD_PAGE_BUTTON_SIZE = { 42, 42 }
 local MOD_PAGE_BUTTON_POSITION = { -20, -20, 10 }
-local MOD_PAGE_FONT_SIZE = 18
+local MOD_PAGE_ICON = "icon_redirect"
+local MOD_PAGE_HOVER_ICON = "icon_redirect_hover"
 
 local AREA_SETTINGS = {
 	name = AREA_NAME,
@@ -532,6 +532,71 @@ local function add_mod_page_button_scenegraph(scenegraph_definition)
 	}
 end
 
+-- The Mod Page button: the icon, its hover version under the cursor, and "Mod Page" as its tooltip, in the style of
+-- the versus lobby's tooltips. The game hides it while a gamepad is in use, as it does buttons made with
+-- disable_with_gamepad.
+local function create_mod_page_button()
+	return UIWidget.init({
+		scenegraph_id = "custom_levels_mod_page_button",
+		element = {
+			passes = {
+				{
+					pass_type = "hotspot",
+					content_id = "button_hotspot",
+				},
+				{
+					pass_type = "texture",
+					style_id = "icon",
+					texture_id = "icon",
+					content_check_function = function (content)
+						return not content.button_hotspot.is_hover
+					end,
+				},
+				{
+					pass_type = "texture",
+					style_id = "icon",
+					texture_id = "hover_icon",
+					content_check_function = function (content)
+						return content.button_hotspot.is_hover
+					end,
+				},
+				{
+					pass_type = "tooltip_text",
+					style_id = "tooltip_text",
+					text_id = "tooltip_text",
+					content_check_function = function (content)
+						return content.button_hotspot.is_hover
+					end,
+				},
+			},
+		},
+		content = {
+			button_hotspot = {},
+			icon = MOD_PAGE_ICON,
+			hover_icon = MOD_PAGE_HOVER_ICON,
+			tooltip_text = mod:localize("mod_page_button"),
+			disable_with_gamepad = true,
+		},
+		style = {
+			icon = {
+				color = { 255, 255, 255, 255 },
+				offset = { 0, 0, 1 },
+			},
+			tooltip_text = {
+				font_size = 18,
+				font_type = "hell_shark",
+				horizontal_alignment = "left",
+				vertical_alignment = "top",
+				localize = false,
+				max_width = 500,
+				text_color = Colors.get_color_table_with_alpha("white", 255),
+				offset = { 0, 0, 20 },
+			},
+		},
+		offset = { 0, 0, 0 },
+	})
+end
+
 -- The pager looks like the one in the cosmetics inventory: the page number, the number of pages and two arrows.
 local function page_number_style(horizontal_alignment, offset_x)
 	return {
@@ -568,7 +633,7 @@ local function create_pager_widgets()
 	return widgets
 end
 
--- The pager's arrows have a hotspot, and the game's default buttons a button_hotspot.
+-- The pager's arrows have a hotspot, and the Mod Page button a button_hotspot.
 local function is_pressed(widget)
 	local hotspot = widget.content.button_hotspot or widget.content.hotspot
 
@@ -605,9 +670,7 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function
 	func(self, ...)
 
 	self._custom_pager_widgets = create_pager_widgets()
-	-- As the crafting window's Apply button: hidden with a gamepad, and without the side ornaments
-	self._custom_mod_page_button = UIWidget.init(UIWidgets.create_default_button("custom_levels_mod_page_button",
-		MOD_PAGE_BUTTON_SIZE, nil, nil, mod:localize("mod_page_button"), MOD_PAGE_FONT_SIZE, nil, nil, nil, true, true))
+	self._custom_mod_page_button = create_mod_page_button()
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
@@ -692,10 +755,6 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_update_animations", func
 	if shows_pager(self) then
 		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_next, dt)
 		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_previous, dt)
-	end
-
-	if mod_page_workshop_id(self) then
-		UIWidgetUtils.animate_default_button(self._custom_mod_page_button, dt)
 	end
 end)
 
