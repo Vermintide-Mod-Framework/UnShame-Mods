@@ -2,17 +2,20 @@ local mod = get_mod("test_level")
 
 -- Adds the mod's level to the game through the Custom Missions mod, and a chat command that starts it.
 
-mod.custom_levels = {
-	test_level = {
-		display_name = "level_test_level",
-		description_text = "level_test_level_description",
-		level_name = "levels/test_level/world",
-		level_image = "level_image_test_level",
-		level_image_material = "materials/ui/level_images/test_level",
-		group = "level_group_campaign_4",
-		no_terror_events = true,
-	},
-}
+if not mod.add_custom_level then
+	mod:error("The Test Level needs the Custom Missions mod, loaded before it.")
+	return
+end
+
+local TEST_LEVEL_KEY = mod:add_custom_level("test_level", {
+	display_name = "level_test_level",
+	description_text = "level_test_level_description",
+	level_name = "levels/test_level/world",
+	level_image = "level_image_test_level",
+	level_image_material = "materials/ui/level_images/test_level",
+	group = "level_group_campaign_4",
+	no_terror_events = true,
+})
 
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages. They all load the test
 -- level. The groups are sorted by name on the map, and a row holds four missions, so:
@@ -59,18 +62,10 @@ for _, test_group in ipairs(TEST_GROUPS) do
 			settings.hidden = true
 		end
 
-		mod.custom_levels[string.format("test_mission_%02d", mission_number)] = settings
-	end
-end
-
-mod.on_all_mods_loaded = function ()
-	if not get_mod("custom_levels") then
-		mod:error("The Test Level needs the Custom Missions mod.")
+		mod:add_custom_level(string.format("test_mission_%02d", mission_number), settings)
 	end
 end
 
 mod:command("test_level", "- starts the test level", function ()
-	local level_key = get_mod("custom_levels").level_key(mod, "test_level")
-
-	Managers.mechanism:debug_load_level(level_key, 0)
+	Managers.mechanism:debug_load_level(TEST_LEVEL_KEY, 0)
 end)

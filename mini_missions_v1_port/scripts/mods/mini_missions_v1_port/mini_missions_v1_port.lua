@@ -3,6 +3,11 @@ local mod = get_mod("mini_missions_v1_port")
 -- This mod adds Vermintide 1's mini-missions to the game. Each level's missions, terror events and settings are Lua files
 -- in the mod's levels folder, which editor test runs load too. Their hordes are Vermintide 2's own.
 
+if not mod.add_custom_level then
+	mod:error("Vermintide 1 Mini-Missions needs the Custom Missions mod, loaded before it.")
+	return
+end
+
 mod:dofile("scripts/mods/mini_missions_v1_port/conflict_directors")
 
 -- The levels' terror events, in the levels folder, which editor test runs load too.
@@ -15,80 +20,81 @@ local wheat_and_chaff_terror_events, wheat_and_chaff_random_terror_events =
 local black_powder_terror_events, black_powder_random_terror_events =
 	unpack(mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events"))
 
--- The levels, for the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its own
--- mod for now.
-mod.custom_levels = {
-	well_watch = {
-		display_name = "level_vt1_well_watch",
-		description_text = "level_vt1_well_watch_description",
-		level_name = "levels/mini_missions_v1_port/well_watch/world",
-		level_image = "level_image_well_watch",
-		level_image_material = "materials/ui/level_images/well_watch",
-		small_level_image = "level_image_well_watch_small",
-		small_level_image_material = "materials/ui/level_images/well_watch_small",
-		loading_screen = "loading_screen_well_watch",
-		group_order = 11,
-		conflict_settings = "vt1_well_watch",
-		terror_events = well_watch_terror_events,
-		weighted_random_terror_events = well_watch_random_terror_events,
-		missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
-		level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
-		network_names = {
-			-- The destroyed wells' poison cloud, added below
-			area_damage_templates = {
-				"area_dot_damage_courtyard_well_hack",
-			},
+-- The levels, through the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its
+-- own mod for now.
+local WELL_WATCH_KEY = mod:add_custom_level("well_watch", {
+	display_name = "level_vt1_well_watch",
+	description_text = "level_vt1_well_watch_description",
+	level_name = "levels/mini_missions_v1_port/well_watch/world",
+	level_image = "level_image_well_watch",
+	level_image_material = "materials/ui/level_images/well_watch",
+	small_level_image = "level_image_well_watch_small",
+	small_level_image_material = "materials/ui/level_images/well_watch_small",
+	loading_screen = "loading_screen_well_watch",
+	group_order = 11,
+	conflict_settings = "vt1_well_watch",
+	terror_events = well_watch_terror_events,
+	weighted_random_terror_events = well_watch_random_terror_events,
+	missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
+	level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
+	network_names = {
+		-- The destroyed wells' poison cloud, added below
+		area_damage_templates = {
+			"area_dot_damage_courtyard_well_hack",
 		},
 	},
-	waterfront = {
-		display_name = "level_vt1_waterfront",
-		description_text = "level_vt1_waterfront_description",
-		level_name = "levels/mini_missions_v1_port/waterfront/world",
-		level_image = "level_image_waterfront",
-		level_image_material = "materials/ui/level_images/waterfront",
-		small_level_image = "level_image_waterfront_small",
-		small_level_image_material = "materials/ui/level_images/waterfront_small",
-		loading_screen = "loading_screen_waterfront",
-		group_order = 12,
-		conflict_settings = "vt1_event_level_with_roaming",
-		terror_events = waterfront_terror_events,
-		weighted_random_terror_events = waterfront_random_terror_events,
-		missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
-		level_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/level_settings"),
-	},
-	wheat_and_chaff = {
-		display_name = "level_vt1_wheat_and_chaff",
-		description_text = "level_vt1_wheat_and_chaff_description",
-		level_name = "levels/mini_missions_v1_port/wheat_and_chaff/world",
-		level_image = "level_image_wheat_and_chaff",
-		level_image_material = "materials/ui/level_images/wheat_and_chaff",
-		small_level_image = "level_image_wheat_and_chaff_small",
-		small_level_image_material = "materials/ui/level_images/wheat_and_chaff_small",
-		loading_screen = "loading_screen_wheat_and_chaff",
-		group_order = 9,
-		conflict_settings = "vt1_event_level_with_roaming",
-		terror_events = wheat_and_chaff_terror_events,
-		weighted_random_terror_events = wheat_and_chaff_random_terror_events,
-		missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
-		level_settings = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level_settings"),
-	},
-	black_powder = {
-		display_name = "level_vt1_black_powder",
-		description_text = "level_vt1_black_powder_description",
-		level_name = "levels/mini_missions_v1_port/black_powder/world",
-		level_image = "level_image_black_powder",
-		level_image_material = "materials/ui/level_images/black_powder",
-		small_level_image = "level_image_black_powder_small",
-		small_level_image_material = "materials/ui/level_images/black_powder_small",
-		loading_screen = "loading_screen_black_powder",
-		group_order = 5,
-		conflict_settings = "vt1_event_level_with_roaming",
-		terror_events = black_powder_terror_events,
-		weighted_random_terror_events = black_powder_random_terror_events,
-		missions = mod:dofile("levels/mini_missions_v1_port/black_powder/missions"),
-		level_settings = mod:dofile("levels/mini_missions_v1_port/black_powder/level_settings"),
-	},
-}
+})
+
+mod:add_custom_level("waterfront", {
+	display_name = "level_vt1_waterfront",
+	description_text = "level_vt1_waterfront_description",
+	level_name = "levels/mini_missions_v1_port/waterfront/world",
+	level_image = "level_image_waterfront",
+	level_image_material = "materials/ui/level_images/waterfront",
+	small_level_image = "level_image_waterfront_small",
+	small_level_image_material = "materials/ui/level_images/waterfront_small",
+	loading_screen = "loading_screen_waterfront",
+	group_order = 12,
+	conflict_settings = "vt1_event_level_with_roaming",
+	terror_events = waterfront_terror_events,
+	weighted_random_terror_events = waterfront_random_terror_events,
+	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
+	level_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/level_settings"),
+})
+
+mod:add_custom_level("wheat_and_chaff", {
+	display_name = "level_vt1_wheat_and_chaff",
+	description_text = "level_vt1_wheat_and_chaff_description",
+	level_name = "levels/mini_missions_v1_port/wheat_and_chaff/world",
+	level_image = "level_image_wheat_and_chaff",
+	level_image_material = "materials/ui/level_images/wheat_and_chaff",
+	small_level_image = "level_image_wheat_and_chaff_small",
+	small_level_image_material = "materials/ui/level_images/wheat_and_chaff_small",
+	loading_screen = "loading_screen_wheat_and_chaff",
+	group_order = 9,
+	conflict_settings = "vt1_event_level_with_roaming",
+	terror_events = wheat_and_chaff_terror_events,
+	weighted_random_terror_events = wheat_and_chaff_random_terror_events,
+	missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
+	level_settings = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level_settings"),
+})
+
+mod:add_custom_level("black_powder", {
+	display_name = "level_vt1_black_powder",
+	description_text = "level_vt1_black_powder_description",
+	level_name = "levels/mini_missions_v1_port/black_powder/world",
+	level_image = "level_image_black_powder",
+	level_image_material = "materials/ui/level_images/black_powder",
+	small_level_image = "level_image_black_powder_small",
+	small_level_image_material = "materials/ui/level_images/black_powder_small",
+	loading_screen = "loading_screen_black_powder",
+	group_order = 5,
+	conflict_settings = "vt1_event_level_with_roaming",
+	terror_events = black_powder_terror_events,
+	weighted_random_terror_events = black_powder_random_terror_events,
+	missions = mod:dofile("levels/mini_missions_v1_port/black_powder/missions"),
+	level_settings = mod:dofile("levels/mini_missions_v1_port/black_powder/level_settings"),
+})
 
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
@@ -193,17 +199,10 @@ mod:hook_safe(AreaDamageExtension, "hot_join_sync", function (self, peer_id)
 end)
 
 mod.on_all_mods_loaded = function ()
-	local custom_levels = get_mod("custom_levels")
-
-	if not custom_levels then
-		mod:error("Vermintide 1 Mini-Missions needs the Custom Missions mod.")
-		return
-	end
-
 	-- Well Watch's in-game test, for the Developer Tools mod's test runner when that mod is loaded
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
-		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, custom_levels.level_key(mod, "well_watch"))
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, WELL_WATCH_KEY)
 	end
 end

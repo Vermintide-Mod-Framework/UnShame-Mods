@@ -3,21 +3,17 @@ local mod = get_mod("custom_levels")
 -- Adds the levels that other mods declare to the game and the map, and keeps their network indices the same as the
 -- host's.
 --
--- A level mod declares its levels in mod.custom_levels, a table of level settings by level key:
+-- A level mod adds each level with a method, like VMF's own, so this mod has to load before it:
 --
---   mod.custom_levels = {
---     my_level = {
---       display_name = "my_level_name",
---       level_name = "levels/my_level/world",
---       group = "my_group_name",
---     },
---   }
+--   local my_level_key = mod:add_custom_level("my_level", {
+--     display_name = "my_level_name",
+--     level_name = "levels/my_level/world",
+--     group = "my_group_name",
+--   })
 --
--- The text ids are looked up in the level mod's localization file. The levels are collected once all mods have
--- loaded, so the load order of the mods doesn't matter.
---
--- The game knows the level by the mod's Workshop id and the declared key, for example "3846702734_my_level". A level
--- mod gets that key with get_mod("custom_levels").level_key(mod, "my_level").
+-- It returns the key the game knows the level by: the mod's Workshop id and the given key, for example
+-- "3846702734_my_level". The text ids are looked up in the level mod's localization file. The levels are registered
+-- once all mods have loaded.
 
 mod:dofile("scripts/mods/custom_levels/texts")
 

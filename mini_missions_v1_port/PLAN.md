@@ -588,9 +588,9 @@ Well Watch's `volume_20` should stop them). `volume_types.py` (red_moon_inn/tool
 The Custom Missions mod (`custom_levels`, merged into this branch) adds the levels to the game and its map. The user
 asked for each level's name, description, icon, loading screen and other meta to be converted (2026-12-01).
 
-- [x] The levels are declared in `mod.custom_levels`, with each level's `level_settings.lua` (pickups, locations,
-  surface) and `no_terror_events = false`. The game knows them as `<Workshop id>_<level>`, so the terror events are added
-  by those keys in `on_all_mods_loaded`. Without the Custom Missions mod, the mod logs an error.
+- [x] Each level is added with `mod:add_custom_level`, which the Custom Missions mod provides, with its settings file,
+  missions and terror events. The game knows them as `<Workshop id>_<level>`, which the method returns. Without the
+  Custom Missions mod loaded before it, the mod logs an error and adds nothing.
 - [x] Names: Vermintide 1's ("Well Watch", "Waterfront", "Wheat and Chaff", "Black Powder", "Man the Ramparts").
   Descriptions: Lohner's briefings for each level (`nik_map_brief_*` in Vermintide 1's localization).
 - [x] Map group and order: no group is given, so the map shows them under the mod's name. Their order is Vermintide 1's

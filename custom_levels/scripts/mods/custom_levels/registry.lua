@@ -216,10 +216,20 @@ mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
 	end
 end)
 
--- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod declared. Level mods call
--- this to get the key of their own level.
-mod.level_key = function (owner, declared_key)
+-- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod gave it.
+local function game_level_key(owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
+end
+
+-- The levels mods add, in order. They are registered once all mods have loaded.
+local added_levels = {}
+
+-- Adds a level, as mod:add_custom_level(key, definition), like VMF's own mod methods. Returns the key the game knows
+-- the level by. Custom Missions has to load before the mods that call it.
+VMFMod.add_custom_level = function (self, declared_key, definition)
+	added_levels[#added_levels + 1] = { owner = self, declared_key = declared_key, definition = definition }
+
+	return game_level_key(self, declared_key)
 end
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
@@ -237,7 +247,7 @@ end)
 -- Adds a level that a mod declared, unless its key is taken or a required field is missing.
 local function register(owner, declared_key, declared)
 	local owner_name = owner:get_name()
-	local level_key = mod.level_key(owner, declared_key)
+	local level_key = game_level_key(owner, declared_key)
 
 	if rawget(LevelSettings, level_key) and not added_keys[level_key] then
 		mod:error("Mod '%s' declares level '%s', which the game or another mod already has.", owner_name, level_key)
@@ -345,21 +355,8 @@ end
 local function register_all()
 	set_up_hordes()
 
-	local mods = get_mod("VMF").mods
-	local mod_names = {}
-
-	for mod_name, other_mod in pairs(mods) do
-		if type(other_mod.custom_levels) == "table" then
-			mod_names[#mod_names + 1] = mod_name
-		end
-	end
-
-	table.sort(mod_names)
-
-	for _, mod_name in ipairs(mod_names) do
-		for declared_key, declared in pairs(mods[mod_name].custom_levels) do
-			register(mods[mod_name], declared_key, declared)
-		end
+	for _, added in ipairs(added_levels) do
+		register(added.owner, added.declared_key, added.definition)
 	end
 
 	-- Players registered before the levels were added

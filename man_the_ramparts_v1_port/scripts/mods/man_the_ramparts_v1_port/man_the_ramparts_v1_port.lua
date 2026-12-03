@@ -2,8 +2,12 @@ local mod = get_mod("man_the_ramparts_v1_port")
 
 -- This mod adds Vermintide 1's Man the Ramparts to the game. It is one of the Vermintide 1 Mini-Missions mod's levels,
 -- kept in a mod of its own for now, and set up the same way: its missions and terror events are Lua files in the mod's
--- levels folder, which editor test runs load too. Its hordes are Vermintide 2's own. The game has already loaded its own when the mod loads, so the
--- mod adds the level's to the game's tables here.
+-- levels folder, which editor test runs load too. Its hordes are Vermintide 2's own.
+
+if not mod.add_custom_level then
+	mod:error("Vermintide 1 Man the Ramparts needs the Custom Missions mod, loaded before it.")
+	return
+end
 
 local LEVEL_KEY = "man_the_ramparts"
 local LEVEL_FOLDER = "levels/man_the_ramparts_v1_port/man_the_ramparts"
@@ -61,7 +65,7 @@ end
 
 ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 
--- The Custom Missions mod adds the level to the game and its map. It is shown in a group named after this mod. Its
+-- The level, through the Custom Missions mod. It is shown in a group named after this mod. Its
 -- name, description, map picture, loading screen and conflict settings are Vermintide 1's, and its settings file has
 -- the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs read it
 -- and the Content doesn't have the mod's conflict director. Bosses spawn at the level's boss gizmos, and at most one
@@ -69,7 +73,7 @@ ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 -- runs load too.
 local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
 
-local settings = {
+mod:add_custom_level(LEVEL_KEY, {
 	display_name = "level_vt1_" .. LEVEL_KEY,
 	description_text = "level_vt1_" .. LEVEL_KEY .. "_description",
 	level_name = LEVEL_FOLDER .. "/world",
@@ -88,14 +92,4 @@ local settings = {
 			event_boss = 1,
 		},
 	},
-}
-
-mod.custom_levels = {
-	[LEVEL_KEY] = settings,
-}
-
-mod.on_all_mods_loaded = function ()
-	if not get_mod("custom_levels") then
-		mod:error("Vermintide 1 Man the Ramparts needs the Custom Missions mod.")
-	end
-end
+})
