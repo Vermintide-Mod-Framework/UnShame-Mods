@@ -4,21 +4,6 @@ local mod = get_mod("mini_missions_v1_port")
 -- in the mod's levels folder, which editor test runs load too. The game has already loaded its own when the mod loads, so
 -- the mod adds the levels' to the game's tables here.
 
-local LEVELS = {
-	well_watch = "levels/mini_missions_v1_port/well_watch",
-	waterfront = "levels/mini_missions_v1_port/waterfront",
-	wheat_and_chaff = "levels/mini_missions_v1_port/wheat_and_chaff",
-	black_powder = "levels/mini_missions_v1_port/black_powder",
-}
-
--- The levels' order on Vermintide 1's map. Man the Ramparts (7) is in its own mod for now.
-local MAP_ORDER = {
-	black_powder = 5,
-	wheat_and_chaff = 9,
-	well_watch = 11,
-	waterfront = 12,
-}
-
 -- Vermintide 1's conflict settings for the levels (its conflict_settings.lua), which Vermintide 2 doesn't have
 local function conflict_director(settings)
 	settings.debug_color = "maroon"
@@ -73,68 +58,116 @@ for name, director in pairs(CONFLICT_DIRECTORS) do
 	ConflictDirectors[name] = director
 end
 
--- Each level's conflict settings, as Vermintide 1's
-local CONFLICT_SETTINGS = {
+-- The levels' missions and terror events, in the levels folder, which editor test runs load too.
+mod:dofile("levels/mini_missions_v1_port/missions")
+
+local well_watch_terror_events, well_watch_random_terror_events =
+	unpack(mod:dofile("levels/mini_missions_v1_port/well_watch/terror_events"))
+local waterfront_terror_events, waterfront_random_terror_events =
+	unpack(mod:dofile("levels/mini_missions_v1_port/waterfront/terror_events"))
+local wheat_and_chaff_terror_events, wheat_and_chaff_random_terror_events =
+	unpack(mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/terror_events"))
+local black_powder_terror_events, black_powder_random_terror_events =
+	unpack(mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events"))
+
+-- The levels, for the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its own
+-- mod for now. network_names lists the missions and templates the game sends between players by index.
+mod.custom_levels = {
 	well_watch = {
+		display_name = "level_vt1_well_watch",
+		description_text = "level_vt1_well_watch_description",
+		level_name = "levels/mini_missions_v1_port/well_watch/world",
+		level_image = "level_image_well_watch",
+		level_image_material = "materials/ui/level_images/well_watch",
+		small_level_image = "level_image_well_watch_small",
+		small_level_image_material = "materials/ui/level_images/well_watch_small",
+		group_order = 11,
 		conflict_settings = "vt1_well_watch",
+		terror_events = well_watch_terror_events,
+		weighted_random_terror_events = well_watch_random_terror_events,
+		network_names = {
+			mission_names = {
+				"courtyard_defend",
+				"courtyard_defend_well_a",
+				"courtyard_defend_well_b",
+				"well_watch_keep_wells_alive",
+			},
+			-- The destroyed wells' poison cloud, added below
+			area_damage_templates = {
+				"area_dot_damage_courtyard_well_hack",
+			},
+		},
 	},
 	waterfront = {
+		display_name = "level_vt1_waterfront",
+		description_text = "level_vt1_waterfront_description",
+		level_name = "levels/mini_missions_v1_port/waterfront/world",
+		level_image = "level_image_waterfront",
+		level_image_material = "materials/ui/level_images/waterfront",
+		small_level_image = "level_image_waterfront_small",
+		small_level_image_material = "materials/ui/level_images/waterfront_small",
+		group_order = 12,
 		conflict_settings = "vt1_event_level_with_roaming",
+		terror_events = waterfront_terror_events,
+		weighted_random_terror_events = waterfront_random_terror_events,
+		network_names = {
+			mission_names = {
+				"docks_start_goal",
+				"docks_next_warehouse",
+				"docks_destroy_pillars",
+				"docks_bomb_event",
+				"docks_escape_house",
+				"docks_back_to_boat",
+				"waterfront_speed_run",
+			},
+		},
 	},
 	wheat_and_chaff = {
+		display_name = "level_vt1_wheat_and_chaff",
+		description_text = "level_vt1_wheat_and_chaff_description",
+		level_name = "levels/mini_missions_v1_port/wheat_and_chaff/world",
+		level_image = "level_image_wheat_and_chaff",
+		level_image_material = "materials/ui/level_images/wheat_and_chaff",
+		small_level_image = "level_image_wheat_and_chaff_small",
+		small_level_image_material = "materials/ui/level_images/wheat_and_chaff_small",
+		group_order = 9,
 		conflict_settings = "vt1_event_level_with_roaming",
+		terror_events = wheat_and_chaff_terror_events,
+		weighted_random_terror_events = wheat_and_chaff_random_terror_events,
+		network_names = {
+			mission_names = {
+				"farm_gathering_event",
+				"farm_dont_drop_sacks",
+			},
+		},
 	},
 	black_powder = {
+		display_name = "level_vt1_black_powder",
+		description_text = "level_vt1_black_powder_description",
+		level_name = "levels/mini_missions_v1_port/black_powder/world",
+		level_image = "level_image_black_powder",
+		level_image_material = "materials/ui/level_images/black_powder",
+		small_level_image = "level_image_black_powder_small",
+		small_level_image_material = "materials/ui/level_images/black_powder_small",
+		group_order = 5,
 		conflict_settings = "vt1_event_level_with_roaming",
+		terror_events = black_powder_terror_events,
+		weighted_random_terror_events = black_powder_random_terror_events,
+		network_names = {
+			mission_names = {
+				"bridge_gathering_event",
+				"black_powder_dont_kill_rat_ogre",
+			},
+		},
 	},
 }
 
--- The Custom Missions mod adds the levels to the game and its map. They are shown in a group named after this mod.
--- Each level's name, description, pictures, loading screen and conflict settings are Vermintide 1's, and its settings
--- file has the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs
--- read it and the Content doesn't have the mod's conflict directors. The terror events are Lua files in the level's
--- folder, which editor test runs load too.
---
--- The game sends some of what a level brings between players as its index in a network list. The Custom Missions mod
--- adds the levels' terror events' flow events and their locations to those lists itself; the missions, and Well Watch's
--- poison cloud below, each level lists in network_names.
-local missions_by_level = mod:dofile("levels/mini_missions_v1_port/missions")
-
-mod.custom_levels = {}
-
-for key, folder in pairs(LEVELS) do
-	local terror_events, weighted_random_terror_events = unpack(mod:dofile(folder .. "/terror_events"))
-	local mission_names = {}
-
-	for name in pairs(missions_by_level[key]) do
-		mission_names[#mission_names + 1] = name
-	end
-
-	local settings = {
-		display_name = "level_vt1_" .. key,
-		description_text = "level_vt1_" .. key .. "_description",
-		level_name = folder .. "/world",
-		level_image = "level_image_" .. key,
-		level_image_material = "materials/ui/level_images/" .. key,
-		small_level_image = "level_image_" .. key .. "_small",
-		small_level_image_material = "materials/ui/level_images/" .. key .. "_small",
-		group_order = MAP_ORDER[key],
-		terror_events = terror_events,
-		weighted_random_terror_events = weighted_random_terror_events,
-		network_names = {
-			mission_names = mission_names,
-		},
-	}
-
-	for field, value in pairs(mod:dofile(folder .. "/level_settings")) do
+-- Each level's settings file has the rest: pickups, locations and so on. Editor test runs read it too, so it can't
+-- name the mod's conflict directors.
+for key, settings in pairs(mod.custom_levels) do
+	for field, value in pairs(mod:dofile("levels/mini_missions_v1_port/" .. key .. "/level_settings")) do
 		settings[field] = value
 	end
-
-	for field, value in pairs(CONFLICT_SETTINGS[key]) do
-		settings[field] = value
-	end
-
-	mod.custom_levels[key] = settings
 end
 
 -- The hordes. The game sets up each horde's weights when it loads its own (conflict_settings.lua), so the mod does that
@@ -246,8 +279,6 @@ AreaDamageTemplates.templates[WELL_POISON_TEMPLATE] = {
 	},
 	client = AreaDamageTemplates.templates.globadier_area_dot_damage.client,
 }
-
-mod.custom_levels.well_watch.network_names.area_damage_templates = { WELL_POISON_TEMPLATE }
 
 -- The host turns a cloud on and off for the clients with rpc_enable_area_damage, whose handler calls the cloud's enable
 -- method. AreaDamageExtension has none, so clients crashed when a well was destroyed. It is given one.
@@ -369,7 +400,7 @@ mod.on_all_mods_loaded = function ()
 		return
 	end
 
-	for key in pairs(LEVELS) do
+	for key in pairs(mod.custom_levels) do
 		local level_key = custom_levels.level_key(mod, key)
 
 		loading_screens[level_key] = "loading_screen_" .. key

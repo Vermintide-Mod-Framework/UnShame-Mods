@@ -184,9 +184,8 @@ Rules for every step:
     difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
     in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua` and
     `missions.lua`, and `well_watch/terror_events.lua`. The Custom Missions mod adds the terror events by the level's key,
-    and their names to the game's network lists, in the host's order. `missions.lua` holds the missions by level, and
-    each level lists its missions' names in `network_names`, as Custom Missions can't tell which level a mission is
-    for.
+    and their names to the game's network lists, in the host's order. Each level's definition lists its missions'
+    names in `network_names`, as Custom Missions can't tell which level a mission is for.
   - [x] Grimalackt's Onslaught: two rat ogre spawns next to the event's own in `courtyard_rolling_event`, on every difficulty, so
     the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
