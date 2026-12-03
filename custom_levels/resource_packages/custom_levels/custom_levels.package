@@ -9,3 +9,7 @@ package = [
 lua = [
 	"scripts/mods/custom_levels/*"
 ]
+
+material = [
+	"materials/ui/level_images/custom_levels_area"
+]

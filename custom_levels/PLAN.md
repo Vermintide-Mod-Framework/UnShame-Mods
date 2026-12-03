@@ -270,6 +270,11 @@ and this mod adds the tile and its label itself. The tile's frame shows the lowe
 beaten on, like the other areas' frames. Players see it named "Custom Missions", as the mod is (the user decided);
 its description says the missions come from the Steam Workshop.
 
+The tile's picture is, for now, the compass rose of the Ubersreik map from Vermintide 2's Collector's Edition (the user
+asked for a map), centred, scaled to 180 pixels and cut to the Test Level picture's octagon by
+`tools/make_area_picture.py`. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
+mod's package, injected into the in-game UI's renderer.
+
 The area screen draws a black rectangle over the map's 3D background, and the presented area's video over that. This
 area has no video, so while it is presented the black rectangles (`background`, and `foreground`, which the screen
 fades out when a video starts) are made clear, and the area screen shows the same 3D background as the mission

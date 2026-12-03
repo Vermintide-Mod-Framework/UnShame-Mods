@@ -40,7 +40,8 @@ local AREA_SETTINGS = {
 	long_description_text = "custom_levels_area_description",
 	-- The line above the area's name, which says "Campaign" or "Side Quest" for the game's areas, is left empty.
 	area_type = "custom_levels_empty",
-	level_image = "level_image_any",
+	-- The compass rose of the Ubersreik map, made by tools/make_area_picture.py
+	level_image = "level_image_custom_levels_area",
 	-- The area screen plays this when the area is picked. It stops the music of the area picked before.
 	menu_sound_event = "Stop_hud_menu_area_music",
 	sort_order = 1000,
@@ -66,9 +67,20 @@ local function visible_levels()
 	return level_keys
 end
 
--- Adds the area when there are levels to show in it.
+-- The material of the area's picture, which is in this mod's package, and the file that creates the renderer that draws
+-- the map.
+local AREA_IMAGE_MATERIAL = "materials/ui/level_images/custom_levels_area"
+local AREA_IMAGE_RENDERER_CREATOR = "ingame_ui"
+
+-- Adds the area when there are levels to show in it, with its picture, which renderers draw as they draw a level's own
+-- picture.
 local function setup()
 	AreaSettings[AREA_NAME] = #visible_levels() > 0 and AREA_SETTINGS or nil
+
+	local vmf = get_mod("VMF")
+
+	vmf.custom_textures(mod, AREA_SETTINGS.level_image)
+	vmf.inject_materials(mod, AREA_IMAGE_RENDERER_CREATOR, AREA_IMAGE_MATERIAL)
 end
 
 -- During a mod reload, this mod has no levels until every mod has loaded again, so the area is taken out until then.
