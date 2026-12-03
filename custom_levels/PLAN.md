@@ -145,7 +145,9 @@ they are covered too: a player who never says which custom levels they have has 
 
 **Which levels each player has.** VMF pings each player when they are added to the game and fires `on_user_joined`
 on both sides once the other side, with this mod, answers. There each player sends the other the keys of their
-custom levels, with `mod:network_send`. `on_user_left` forgets them.
+custom levels, with `mod:network_send`. A message can't carry a string longer than 500 characters, so the keys are
+sent in parts of at most 400 characters, and the first part replaces what the player sent before. `on_user_left`
+forgets them.
 
 **Votes.** Every mission vote goes through the host's `VoteManager.can_start_vote`, with the mission in the vote's
 data (`mission_id`, or `level_key` for the vote for the next level). For a custom mission that one of the human

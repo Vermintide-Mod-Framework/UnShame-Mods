@@ -14,20 +14,33 @@ end
 -- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
 local missions_by_peer = {}
 
-local function own_mission_list()
-	local level_keys = {}
+-- A network message can't carry more than 500 characters, so the list of missions is sent in parts of at most this
+-- many, which leaves room for how the message is packed.
+local MAX_PART_LENGTH = 400
+
+-- Returns this player's mission keys as comma-separated parts.
+local function own_mission_parts()
+	local parts = {}
+	local part = ""
 
 	for level_key in pairs(mod.levels) do
-		level_keys[#level_keys + 1] = level_key
+		if part ~= "" and #part + 1 + #level_key > MAX_PART_LENGTH then
+			parts[#parts + 1] = part
+			part = ""
+		end
+
+		part = part == "" and level_key or part .. "," .. level_key
 	end
 
-	return table.concat(level_keys, ",")
+	parts[#parts + 1] = part
+
+	return parts
 end
 
--- Which missions each player has
+-- Which missions each player has. The first part of a list replaces what the player sent before.
 
-mod:network_register("missions", function (sender, mission_list)
-	local missions = {}
+mod:network_register("missions", function (sender, is_first_part, mission_list)
+	local missions = not is_first_part and missions_by_peer[sender] or {}
 
 	for level_key in string.gmatch(mission_list, "[^,]+") do
 		missions[level_key] = true
@@ -37,7 +50,9 @@ mod:network_register("missions", function (sender, mission_list)
 end)
 
 mod.on_user_joined = function (player)
-	mod:network_send("missions", player.peer_id, own_mission_list())
+	for i, part in ipairs(own_mission_parts()) do
+		mod:network_send("missions", player.peer_id, i == 1, part)
+	end
 end
 
 mod.on_user_left = function (player)
