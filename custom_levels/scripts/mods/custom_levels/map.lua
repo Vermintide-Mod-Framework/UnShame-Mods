@@ -47,7 +47,7 @@ local AREA_SETTINGS = {
 	long_description_text = "custom_levels_area_description",
 	-- The line above the area's name, which says "Campaign" or "Side Quest" for the game's areas, is left empty.
 	area_type = "custom_levels_empty",
-	-- The compass rose of the Ubersreik map, made by tools/make_area_picture.py
+	-- The mod's Workshop preview, made by tools/make_area_picture.py
 	level_image = "level_image_custom_levels_area",
 	-- The area screen plays this when the area is hovered or picked. It is Bogenhafen's, which the Carousel, Celebrate
 	-- and Dwarf Fest areas use too.

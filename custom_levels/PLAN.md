@@ -272,9 +272,8 @@ and this mod adds the tile and its label itself. The tile's frame shows the lowe
 beaten on, like the other areas' frames. Players see it named "Custom Missions", as the mod is (the user decided);
 its description says the missions come from the Steam Workshop.
 
-The tile's picture is, for now, the compass rose of the Ubersreik map from Vermintide 2's Collector's Edition (the user
-asked for a map), centred, scaled to 180 pixels and cut to the Test Level picture's octagon by
-`tools/make_area_picture.py`. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
+The tile's picture is the mod's Workshop preview (`item_preview.png`, vmb's default one) as it is (the user chose it),
+scaled to 180 pixels and cut to the Test Level picture's octagon by `tools/make_area_picture.py`. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
 mod's package, injected into the in-game UI's renderer.
 
 Hovering or picking an area plays its `menu_sound_event`, a music sting. This area plays Bogenhafen's

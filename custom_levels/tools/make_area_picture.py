@@ -1,17 +1,15 @@
-"""Makes the Custom Missions area's picture on the map: a square cut from one of Vermintide 2's Collector's Edition
-maps, scaled to the map's 180 pixels and given the octagon of the Test Level's picture (its alpha). It is written as
+"""Makes the Custom Missions area's picture on the map: the mod's Workshop preview (item_preview.png), scaled to the
+map's 180 pixels and given the octagon of the Test Level's picture (its alpha). It is written as
 gui/1080p/single_textures/level_images/level_image_custom_levels_area.png with a .texture and the material
 materials/ui/level_images/custom_levels_area.material, as the Test Level's picture is.
 
-  make_area_picture.py <Vermintide 2 dir> <Test Level's picture PNG> <Custom Missions dir>
+  make_area_picture.py <Test Level's picture PNG> <Custom Missions dir>
 
-The square is the compass rose of the Ubersreik map. It needs ffmpeg.
+It needs ffmpeg.
 """
 import os, subprocess, sys
 
-MAP = 'Collectors Edition/Maps/Ubersreik.png'
-# The square's left, top and size, in the map's pixels. It is centred on the rose, whose centre is at 9010, 4713.
-CROP = (8260, 3963, 1500)
+SOURCE = 'item_preview.png'
 SIZE = 180
 NAME = 'custom_levels_area'
 IMAGE = 'level_image_' + NAME
@@ -101,10 +99,8 @@ def write(path, text):
         f.write(text)
 
 
-def main(game_dir, mask_path, mod_dir):
-    left, top, size = CROP
-    picture = bytearray(rgba(os.path.join(game_dir, MAP), 'crop=%d:%d:%d:%d,scale=%d:%d:flags=area' %
-                             (size, size, left, top, SIZE, SIZE)))
+def main(mask_path, mod_dir):
+    picture = bytearray(rgba(os.path.join(mod_dir, SOURCE), 'scale=%d:%d:flags=area' % (SIZE, SIZE)))
     mask = rgba(mask_path, 'scale=%d:%d' % (SIZE, SIZE))
 
     # The octagon is the mask's alpha.
