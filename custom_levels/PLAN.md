@@ -195,9 +195,8 @@ The host's lobby data lists the lookups it has names for under `custom_levels_lo
 first time it adds names to it, and later puts its names after that length, so entries a mod adds to such a lookup
 itself after that are replaced.
 
-The lookups have size limits, set by the network messages that carry them (see Vermintide 1 Mini-Missions'
-`NETWORK_LOOKUPS.md`), and a client's lookup holds the host's names, including slots for the ones it lacks, then its
-own.
+The lookups have size limits, set by the network messages that carry them (see this mod's `NETWORK_LOOKUPS.md`), and a
+client's lookup holds the host's names, including slots for the ones it lacks, then its own.
 
 ### Players missing a level
 

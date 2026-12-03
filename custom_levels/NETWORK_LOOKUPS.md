@@ -1,6 +1,7 @@
 # The game's network lookups
 
-Paths to game code are relative to the game's `scripts` folder.
+Paths to game code are relative to the game's `scripts` folder. How this mod keeps the lookups in step is in its
+`PLAN.md` (part 2) and `scripts/mods/custom_levels/lookups.lua`.
 
 ## What they are
 
@@ -15,12 +16,25 @@ flow event, a location or a level adds entries to the end of these tables after 
 need the same entries at the same indices, or an index points at the wrong thing or at nothing, and the game errors.
 Mods that add nothing to the tables don't affect this, whatever their order.
 
-The Custom Missions mod keeps the indices it owns in step with the host's (`custom_levels/.../lookups.lua`). The
-mini-missions' missions, terror flow events, locations and the well's poison cloud go through it.
+## How this mod handles them
+
+Level mods leave the lookups to this mod. It adds each custom level's names after the game's entries and keeps them
+at the host's indices:
+
+- The levels themselves, in `level_keys` and `mission_ids`.
+- What the game takes from a level: its terror events' flow events (`terror_flow_events`), its `locations` and its
+  `music_won_state` (`music_group_states`), and the missions in its `missions` field (`mission_names`).
+- Anything else a level lists in its `network_names` field, by lookup: area damage templates, sounds, effects,
+  pickups, buffs, breeds and so on. Only the loadout lookups are refused (`traits`, `properties`, `weapon_skins`,
+  `cosmetics`, `hero_names`, `equipment_slots`).
+
+Only the lookups a custom level has names for are changed, so other mods' entries elsewhere stay where they are. The
+host lists its names in the lobby data, one list per lookup, and a client copies them slot by slot when it joins, with
+a placeholder for each name it doesn't have and its own extra names after the host's.
 
 The number of levels is also mixed into the lobby hash (`LobbyAux.create_network_hash`, `network/lobby_aux.lua`), so a
-mod that adds a level hides its players from everyone without it. Custom Missions gives the hash the count from before
-its own levels.
+mod that adds a level hides its players from everyone without it. This mod gives the hash the count from before its own
+levels. A mod that adds a level without this mod still counts, as the Red Moon Inn does for now.
 
 ## Their size limits
 
@@ -46,7 +60,8 @@ words in the game's Lua.
 | `area_damage_templates` | a field of a game object; its type wasn't matched | ? | ? |
 
 `interactions` is the only one known to be close to full. `terror_flow_events` has room for about 140 more, shared by
-every mod that adds terror events.
+every mod that adds terror events. A client's lookup holds the host's names, including a placeholder for each one it
+doesn't have, and then its own, so it can be longer than either player's would be alone.
 
 What is read from the config and what is assumed:
 
