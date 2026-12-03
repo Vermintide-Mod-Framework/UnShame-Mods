@@ -234,6 +234,24 @@ AreaDamageTemplates.templates[WELL_POISON_TEMPLATE] = {
 	client = AreaDamageTemplates.templates.globadier_area_dot_damage.client,
 }
 
+-- The host turns a cloud on and off for the clients with rpc_enable_area_damage, whose handler calls the cloud's enable
+-- method. AreaDamageExtension has none, so clients crashed when a well was destroyed. It is given one.
+if not AreaDamageExtension.enable then
+	AreaDamageExtension.enable = function (self, enable)
+		self:enable_area_damage(enable)
+	end
+end
+
+-- The game doesn't tell a player who joins later which clouds are on. The host tells them about a well's cloud that is.
+mod:hook_safe(AreaDamageExtension, "hot_join_sync", function (self, peer_id)
+	if self.enabled and self.area_damage_template == WELL_POISON_TEMPLATE then
+		local network_manager = Managers.state.network
+
+		network_manager.network_transmit:send_rpc("rpc_enable_area_damage", peer_id,
+			network_manager:level_object_id(self.unit), true)
+	end
+end)
+
 -- With the Developer Tools mod loaded, the log shows what each wait in Well Watch's event was waiting for when it runs
 -- its full length: how many of each breed the event has alive, which is what the waits count, then every living enemy
 -- of those breeds, the event's or not. For each it logs where it is, how far it is from the nearest player, how it was

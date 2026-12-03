@@ -62,6 +62,78 @@ Connections = [
 		ToNode = "094218b8-51bc-4577-b1ac-b8b9012f0d96"
 		Type = "Unit"
 	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "3edd69c9-1ca0-4488-85f0-e2c6f94393c2"
+		Id = "48c3340e-7f97-4740-88ec-b280a3b44915"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "2b7b29f2-bcb7-4c2b-8aab-3596b902ffb5"
+		Id = "c4219e8b-74cf-4fa3-9ab7-e98725e12f1b"
+		Priority = 0
+		ToItem = "Set True"
+		ToNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "8bfd0c6b-0198-4fa6-9948-1a8e8079206a"
+		Id = "f19acb18-abd3-4a92-8d7f-435d0670b2e6"
+		Priority = 0
+		ToItem = "Set False"
+		ToNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "861b998a-c076-4a8d-be00-ecfb4fea2d3b"
+		Id = "4c267b27-0bf3-4283-8e11-ccc7d04a0135"
+		Priority = 0
+		ToItem = "Set False"
+		ToNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "74c2f152-890f-4f6c-9a6c-7022a471fe2c"
+		Id = "af93c7e3-610c-4500-98cc-e1ec89d98242"
+		Priority = 0
+		ToItem = "Client Hot Join"
+		ToNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Set"
+		FromNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+		Id = "ff1a6221-1042-489c-972e-c77e6e552b5a"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "92ff72b9-1f85-49d5-8e89-8c7ed097f327"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Out Value"
+		FromNode = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+		Id = "6e84cb78-5d13-47b0-8bc1-3c9078331799"
+		ToItem = "Show"
+		ToNode = "92ff72b9-1f85-49d5-8e89-8c7ed097f327"
+		Type = "Bool"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Unit"
+		FromNode = "3edd69c9-1ca0-4488-85f0-e2c6f94393c2"
+		Id = "518f87c7-6da4-4b3c-9153-d9e5e0c6c8a7"
+		ToItem = "Unit"
+		ToNode = "92ff72b9-1f85-49d5-8e89-8c7ed097f327"
+		Type = "Unit"
+	}
 ]
 Groups = [
 ]
@@ -239,6 +311,132 @@ Nodes = [
 		NodeLocation = {
 			X = 400
 			Y = 440
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 220
+	}
+	{
+		Class = "Stingray.Flow.FlowSubroutine"
+		Disable = {
+		}
+		Enable = {
+		}
+		Flow = {
+			Value = "subflow/networked_boolean"
+		}
+		Id = "7310657a-a1e0-4024-a48a-f0a21e2a5022"
+		InEvents = [
+			"Client Hot Join"
+			"Client State Changed"
+			"Create"
+			"Set False"
+			"Set In Value"
+			"Set True"
+		]
+		InVariableNames = [
+			"Client Hot Join Event"
+			"Client State Changed Event"
+			"In Value"
+			"is_game_object"
+			"State Name"
+			"Unit"
+		]
+		InVariables = [
+			{
+				Class = "Stingray.Flow.InVariableString"
+				Value = "lua_state_hot_join"
+			}
+			{
+				Class = "Stingray.Flow.InVariableString"
+				Value = "lua_state_change"
+			}
+			{
+				Class = "Stingray.Flow.InVariableBoolean"
+				Value = false
+			}
+			{
+				Class = "Stingray.Flow.InVariableBoolean"
+			}
+			{
+				Class = "Stingray.Flow.InVariableString"
+				Value = "health_bar"
+			}
+			{
+				Class = "Stingray.Flow.InVariableUnit"
+				UseMyUnit = true
+			}
+		]
+		NodeLocation = {
+			X = 800
+			Y = 300
+		}
+		OutEvents = [
+			"Changed"
+			"Created"
+			"Set"
+		]
+		OutVariableNames = [
+			"Out Value"
+		]
+		OutVariables = [
+			{
+				Class = "Stingray.Flow.OutVariableBoolean"
+			}
+		]
+		Width = 220
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "lua_state_hot_join"
+		}
+		Id = "74c2f152-890f-4f6c-9a6c-7022a471fe2c"
+		NodeLocation = {
+			X = 400
+			Y = 720
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Arguments = [
+			{
+				Name = "Show"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Bulldozer/HUD/Mission"
+		EnumArguments = [
+		]
+		FlowNodesResource = "global"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "92ff72b9-1f85-49d5-8e89-8c7ed097f327"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Show Health Bar"
+		NodeLocation = {
+			X = 1200
+			Y = 300
 		}
 		OutEvents = [
 			"Out"

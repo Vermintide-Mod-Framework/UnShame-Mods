@@ -286,8 +286,12 @@ Rules for every step:
     `gwnavgenexcluded`, so that their roofs keep nav. The level sets their health, aggro and slots, as in Vermintide 1.
     Their flow (`well.flow`, `well_02.flow` and the editor's `.flow_editor`) is Vermintide 1's, read from its compiled
     unit: `lua_on_damage_taken` and `lua_on_death` send `damage taken` and `destroyed` to the level, `enable` and
-    `disable` show and hide the health bar. Left out: Vermintide 1 synced the health bar to clients who join later. The
-    data and flow are written by hand: porting the wells again with `port_unit.py` would lose them.
+    `disable` show and hide the health bar. The data and flow are written by hand: porting the wells again with
+    `port_unit.py` would lose them.
+  - [x] The health bar for players who join later, which Vermintide 1 synced (2026-12-03): the wells' flow keeps whether
+    the bar is shown in a networked boolean (`subflow/networked_boolean`, state `health_bar`), as Vermintide 2's
+    `courtyard_gate` keeps whether it is open. The host sets it on `enable`, `disable` and death, and a player who joins
+    later shows or hides the bar from it. To check in the game, with a player who joins during a well's objective.
   - [x] The level flow, written into `world.level` by `port_flow.py` (red_moon_inn/tools) as the editor's flow graph, with
     the trigger by the coach: 182 nodes, 216 connections. The editor writes the flow the game runs when the level is saved,
     so the level has to be opened and saved in the editor before the flow runs. Left out: the golden dice and the challenge
@@ -332,6 +336,11 @@ Rules for every step:
   adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates`, and the Custom Missions mod adds it to
   the network list of templates.
   Not yet seen in the game. Editor test runs don't load the mod, so a destroyed well still crashes them.
+- [x] The cloud with other players (2026-12-03): the host turns a cloud on for the clients with `rpc_enable_area_damage`,
+  whose handler calls the cloud's `enable`, which `AreaDamageExtension` doesn't have, so every client would crash when a
+  well is destroyed. The mod gives it one that calls `enable_area_damage`. The game also doesn't tell a player who joins
+  later which clouds are on (`AreaDamageExtension.hot_join_sync` is empty), so the host sends them the well clouds that
+  are. To check in the game: a client sees the cloud, and so does a player who joins during its 60 seconds.
 - [x] The cloud's effect: the game then crashed at the cloud's start (2026-12-01, "Particle effect ... not loaded"). The
   units' data names `fx/wpnfx_poison_wind_globe_impact_bigger`, which a level package has to list, as Vermintide 2's
   Fort's does; the mod's package lists it. Its screen effect is in `breeds_common_resources`, which the game always
