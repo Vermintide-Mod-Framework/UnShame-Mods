@@ -122,7 +122,8 @@ local function groups(host_lookups)
 	local sorted = {}
 
 	for lookup_name in pairs(lookup_names) do
-		if not LEVEL_GROUP_LOOKUPS[lookup_name] and type(rawget(NetworkLookup, lookup_name)) == "table" then
+		if not LEVEL_GROUP_LOOKUPS[lookup_name] and mod.level_network_lookups[lookup_name] and
+				type(rawget(NetworkLookup, lookup_name)) == "table" then
 			sorted[#sorted + 1] = lookup_name
 		end
 	end
