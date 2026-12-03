@@ -457,6 +457,9 @@ To check in the game:
 - Achievements on Test Level's missions: each has none to four fake ones (a plain one, one counted to 10, a hidden
   one and one with a name too long for a line), and a description of one of four lengths, from one short line to more
   than the box holds, or none. The description shrinks to fit above the list, and the long name shrinks to its line.
+  `/test_achievement <level> <id> [times]`, such as `/test_achievement test_mission_05 counted 10`, counts one as the
+  host, so complete ones show green with a check mark, and a hidden one appears once counted. The panel reads the
+  counts when a mission is picked.
 - Achievements, in Well Watch:
   - the mission panel lists both, unticked, under the description, which shrinks to fit above them; hovering over one
     shows its description;
