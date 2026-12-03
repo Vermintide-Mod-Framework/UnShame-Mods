@@ -562,6 +562,15 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   An invisible ramp under the door was tried first (`coach_door_ramp`) and taken out: it didn't help.
 - [ ] For the user in the game: that closing the door with everyone inside ends both levels. Well Watch's checked by the
   user (2026-12-02); Wheat and Chaff's still to check.
+- [ ] The door's ropes don't move with the door (the user saw it, 2026-12-04): closed, they still hang from the winch to
+  where the open door's end was. The ropes `g_rope_01` and `_02` are skinned meshes, each to a bone under the door node
+  (`Bone003`, `Bone004`, under `rp_door`) and one at the winch (`Bone001`, `Bone005`). The flow plays the coach's
+  simple animation (frames 0 to 100), which turns `rp_door`. In the game the bones move with it (`Bone003` and
+  `Bone004` 3.22 m, from the ground up to the closed door), but the ropes are drawn as modeled. The coach has no
+  animation blender: `Unit.set_bones_lod` on it stops the game with "Unit has no animation blender" (an engine
+  assertion, which `pcall` doesn't catch). A unit gets a blender from a state machine, and the coach has none, so
+  nothing skins the ropes. The copy's compiled geometry, skin and animation are byte for byte Vermintide 2's coach,
+  which no Vermintide 2 level uses. Not fixed yet.
 - [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. First run: the countdown passed
   (3.00 s and 3.01 s), and the missions weren't ended, which led to starting them the level's way. Not run again yet:
   - "closing the coach with the player inside completes the level after the countdown":
