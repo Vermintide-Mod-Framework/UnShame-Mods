@@ -266,11 +266,15 @@ mod:hook_safe("LobbyBrowserConsoleUI", "_update_lobby_details", function (self, 
 		or Localize("lb_join")
 end)
 
+-- The Download button opens the mission's Workshop page, with a popup that says the game needs a restart once the mod is
+-- subscribed to.
 mod:hook("StartGameWindowLobbyBrowserConsole", "_join", function (func, self, lobby_data, ...)
 	local workshop_id = missing_workshop_id(lobby_data)
 
 	if workshop_id then
 		Steam.open_url("https://steamcommunity.com/sharedfiles/filedetails/?id=" .. workshop_id)
+		Managers.simple_popup:queue_popup(mod:localize("restart_after_subscribing"), Localize("popup_needs_restart_topic"),
+			"ok", Localize("popup_choice_ok"))
 
 		return
 	end

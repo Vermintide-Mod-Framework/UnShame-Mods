@@ -28,9 +28,12 @@ return {
 		en = "You left the game: the host started a mission you don't have.",
 	},
 	mission_not_installed = {
-		en = "Not installed",
+		en = "Mission Not Downloaded",
 	},
 	open_workshop_page = {
-		en = "Open in Workshop",
+		en = "Download",
+	},
+	restart_after_subscribing = {
+		en = "Restart the game after subscribing to the mod on Steam Workshop.",
 	},
 }

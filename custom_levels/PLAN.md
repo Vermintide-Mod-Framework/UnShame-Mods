@@ -233,8 +233,10 @@ players doesn't have, the host refuses the vote the way the game's vote template
 browser lists them anyway when the missing mission is one of the host's custom missions (the `custom_levels` lobby
 data) and has a Workshop id. Only the browser's own lobby finder keeps them; matchmaking's still leaves them out. The
 game's other checks and texts read the mission's level settings, so they run on a copy of the lobby with the missing
-missions replaced by the keep. The list and the details show "Not installed" as the mission, and the join button says
-"Open in Workshop" and opens the mission's Workshop page in the Steam overlay. Only the browser of the default menu
+missions replaced by the keep. The list and the details show "Mission Not Downloaded" as the mission, and the join
+button says "Download" (the user chose both texts). It opens the mission's Workshop page in the Steam overlay, and with
+it the game's popup with the "needs restart" title (`popup_needs_restart_topic`): "Restart the game after subscribing to
+the mod on Steam Workshop.", with an OK button. Only the browser of the default menu
 layout is changed (`StartGameWindowLobbyBrowserConsole`), not the older one.
 
 **Joining.** Matchmaking hides lobbies on missions the player doesn't have (`LobbyAux.verify_lobby_data`). Invites and
