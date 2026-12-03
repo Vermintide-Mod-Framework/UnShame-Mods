@@ -71,7 +71,7 @@ ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 -- and the Content doesn't have the mod's conflict director. Bosses spawn at the level's boss gizmos, and at most one
 -- rat ogre, as in Vermintide 1. The terror events and missions are Lua files in the level's folder, which editor test
 -- runs load too.
-local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
+local level_terror_events = mod:dofile(LEVEL_FOLDER .. "/terror_events")
 
 mod.levels:add(LEVEL_KEY, {
 	display_name = "level_vt1_" .. LEVEL_KEY,
@@ -81,8 +81,8 @@ mod.levels:add(LEVEL_KEY, {
 	level_image_material = "materials/ui/level_images/" .. LEVEL_KEY,
 	loading_screen = "loading_screen_" .. LEVEL_KEY,
 	group_order = MAP_ORDER,
-	terror_events = terror_events,
-	weighted_random_terror_events = weighted_random_terror_events,
+	terror_events = level_terror_events.terror_events,
+	weighted_random_terror_events = level_terror_events.weighted_random_terror_events,
 	missions = mod:dofile(LEVEL_FOLDER .. "/missions"),
 	level_settings = mod:dofile(LEVEL_FOLDER .. "/level_settings"),
 	conflict_settings = CONFLICT_DIRECTOR_NAME,
