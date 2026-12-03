@@ -10,78 +10,9 @@ local mod = get_mod("custom_levels")
 -- Only the lookups that a custom level brings names for are changed. Other mods' entries in other lookups, such as
 -- weapons' and careers', stay as they are.
 
--- Returns the set of this player's custom level keys.
-local function level_names()
-	local names = {}
-
-	for level_key in pairs(mod.levels) do
-		names[level_key] = true
-	end
-
-	return names
-end
-
--- Returns the set of flow events that the custom levels' terror events send to the clients.
-local function flow_event_names()
-	local names = {}
-
-	for level_key in pairs(mod.levels) do
-		for _, event in pairs(TerrorEventBlueprints[level_key] or {}) do
-			for _, element in ipairs(event) do
-				if element.flow_event_name and not element.disable_network_send then
-					names[element.flow_event_name] = true
-				end
-			end
-		end
-	end
-
-	return names
-end
-
--- Returns the set of the custom levels' locations.
-local function location_names()
-	local names = {}
-
-	for level_key in pairs(mod.levels) do
-		for _, location in ipairs(LevelSettings[level_key].locations) do
-			names[location] = true
-		end
-	end
-
-	return names
-end
-
--- Returns the set of the custom levels' music won states, which the game adds to its music states.
-local function music_state_names()
-	local names = {}
-
-	for level_key in pairs(mod.levels) do
-		local won_state = LevelSettings[level_key].music_won_state
-
-		if won_state then
-			names[won_state] = true
-		end
-	end
-
-	return names
-end
-
--- The groups of lookups that the game fills from the levels' settings and terror events (network_lookup.lua), so this
--- mod takes the custom levels' names for them from there. The lookups in a group share one order.
-local LEVEL_GROUPS = {
-	{ lookups = { "level_keys", "mission_ids" }, names = level_names },
-	{ lookups = { "terror_flow_events" }, names = flow_event_names },
-	{ lookups = { "locations" }, names = location_names },
-	{ lookups = { "music_group_states" }, names = music_state_names },
-}
-
-local LEVEL_GROUP_LOOKUPS = {}
-
-for _, group in ipairs(LEVEL_GROUPS) do
-	for _, lookup_name in ipairs(group.lookups) do
-		LEVEL_GROUP_LOOKUPS[lookup_name] = true
-	end
-end
+-- The levels themselves are in two lookups, which share one order. Every other lookup a level brings names for is a
+-- group of its own, with the level's names for it in its network_names (registry.lua).
+local LEVELS_GROUP = { lookups = { "level_keys", "mission_ids" } }
 
 -- The lobby data key that holds the host's list for a group, and the key that lists the lookups the host has names
 -- for, besides the levels'.
@@ -95,18 +26,13 @@ local HOST_LOOKUPS_KEY = "custom_levels_lookups"
 -- through mod reloads, when the lookups still have those names in them. A lookup that has one is one this mod fills.
 local base_lengths = mod:persistent_table("base_lengths")
 
--- Returns no names, for a lookup whose names the levels list in network_names.
-local function none()
-	return {}
-end
-
--- Returns the groups of lookups to fill: the levels', and one for each other lookup that a custom level lists names
--- for in its network_names field, that the host lists (host_lookups, a set) or that this mod has filled before.
+-- Returns the groups of lookups to fill: the levels', and one for each other lookup that a custom level brings names
+-- for, that the host lists (host_lookups, a set) or that this mod has filled before.
 local function groups(host_lookups)
 	local lookup_names = {}
 
 	for _, entry in pairs(mod.levels) do
-		for lookup_name in pairs(entry.network_names or {}) do
+		for lookup_name in pairs(entry.network_names) do
 			lookup_names[lookup_name] = true
 		end
 	end
@@ -119,43 +45,38 @@ local function groups(host_lookups)
 		lookup_names[lookup_name] = true
 	end
 
+	lookup_names.level_keys = nil
+	lookup_names.mission_ids = nil
+
 	local sorted = {}
 
 	for lookup_name in pairs(lookup_names) do
-		if not LEVEL_GROUP_LOOKUPS[lookup_name] and not mod.loadout_network_lookups[lookup_name] and
-				type(rawget(NetworkLookup, lookup_name)) == "table" then
+		if type(rawget(NetworkLookup, lookup_name)) == "table" then
 			sorted[#sorted + 1] = lookup_name
 		end
 	end
 
 	table.sort(sorted)
 
-	local result = {}
-
-	for _, group in ipairs(LEVEL_GROUPS) do
-		result[#result + 1] = group
-	end
+	local result = { LEVELS_GROUP }
 
 	for _, lookup_name in ipairs(sorted) do
-		result[#result + 1] = { lookups = { lookup_name }, names = none }
+		result[#result + 1] = { lookups = { lookup_name } }
 	end
 
 	return result
 end
 
--- Returns the names this player has for a group: those that come from the levels, and those the custom levels list
--- for its lookups in network_names.
+-- Returns the set of names this player has for a group: the level keys, or the levels' names for the group's lookup.
 local function group_names(group)
-	local names = group.names()
+	local names = {}
 
-	for _, entry in pairs(mod.levels) do
-		local network_names = entry.network_names
-
-		if network_names then
-			for _, lookup_name in ipairs(group.lookups) do
-				for _, name in ipairs(network_names[lookup_name] or {}) do
-					names[name] = true
-				end
+	for level_key, entry in pairs(mod.levels) do
+		if group == LEVELS_GROUP then
+			names[level_key] = true
+		else
+			for _, name in ipairs(entry.network_names[group.lookups[1]] or {}) do
+				names[name] = true
 			end
 		end
 	end

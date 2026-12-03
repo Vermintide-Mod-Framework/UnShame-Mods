@@ -26,7 +26,7 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
 -- random chunks. network_names lists, by network lookup, the names the level brings that the game sends by index
--- (lookups.lua).
+-- (level_network_names).
 local OWN_FIELDS = {
 	network_names = true,
 	hidden = true,
@@ -66,9 +66,9 @@ mod.statistic_paths = statistics
 mod.levels = {}
 
 -- The network lookups of players' loadouts: weapons' traits, properties and skins, cosmetics, heroes and equipment
--- slots. A level never adds to them, so a level can't list names for them in network_names, and they are left to the
--- mods that add weapons and careers. Items aren't among them, as a level can have its own, such as a torch.
-mod.loadout_network_lookups = {
+-- slots. A level never adds to them, so they are left to the mods that add weapons and careers. Items aren't among
+-- them, as a level can have its own, such as a torch.
+local LOADOUT_LOOKUPS = {
 	traits = true,
 	properties = true,
 	weapon_skins = true,
@@ -76,6 +76,48 @@ mod.loadout_network_lookups = {
 	hero_names = true,
 	equipment_slots = true,
 }
+
+-- Returns the names a level brings that the game sends by their index in a network lookup, as lists by lookup: the
+-- names the level lists in network_names, and those the game takes from a level itself (network_lookup.lua), which
+-- are its terror events' flow events, its locations and its music won state. lookups.lua keeps them in the host's
+-- order. Names for a loadout lookup, or a lookup the game doesn't have, are left out.
+local function level_network_names(owner_name, level_key, declared, settings, terror_events)
+	local names = {}
+
+	local function add(lookup_name, name)
+		names[lookup_name] = names[lookup_name] or {}
+		names[lookup_name][#names[lookup_name] + 1] = name
+	end
+
+	for lookup_name, list in pairs(declared or {}) do
+		if LOADOUT_LOOKUPS[lookup_name] or type(rawget(NetworkLookup, lookup_name)) ~= "table" then
+			mod:error("Level '%s' of mod '%s' lists names for the network lookup '%s', which levels can't add to.",
+				level_key, owner_name, lookup_name)
+		else
+			for _, name in ipairs(list) do
+				add(lookup_name, name)
+			end
+		end
+	end
+
+	for _, event in pairs(terror_events or {}) do
+		for _, element in ipairs(event) do
+			if element.flow_event_name and not element.disable_network_send then
+				add("terror_flow_events", element.flow_event_name)
+			end
+		end
+	end
+
+	for _, location in ipairs(settings.locations) do
+		add("locations", location)
+	end
+
+	if settings.music_won_state then
+		add("music_group_states", settings.music_won_state)
+	end
+
+	return names
+end
 
 -- The names of the levels' pictures that are their mods' own, as keys.
 local own_level_images = {}
@@ -211,18 +253,8 @@ local function register(owner, declared_key, declared)
 
 	settings.level_id = level_key
 
-	-- Names for a lookup of what players carry, or for one the game doesn't have, are left out.
-	for lookup_name in pairs(entry.network_names or {}) do
-		if mod.loadout_network_lookups[lookup_name] then
-			mod:error("Mod '%s' lists names for the network lookup '%s', which levels can't add to.", owner_name,
-				lookup_name)
-			entry.network_names[lookup_name] = nil
-		elseif type(rawget(NetworkLookup, lookup_name)) ~= "table" then
-			mod:error("Mod '%s' lists names for the network lookup '%s', which the game doesn't have.", owner_name,
-				lookup_name)
-			entry.network_names[lookup_name] = nil
-		end
-	end
+	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
+		entry.terror_events)
 
 	for _, field in ipairs(TEXT_FIELDS) do
 		if declared[field] then

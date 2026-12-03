@@ -133,8 +133,8 @@ them in the host's order the same way, with a list in the lobby data for each lo
 custom level brings names for: other mods' entries in other lookups, such as weapons' and careers', stay where they
 are.
 
-The game fills some lookups from the levels themselves (`network_lookup/network_lookup.lua`), so this mod takes the
-custom levels' names for them from the same places:
+When a level is registered, this mod collects its names by lookup: those it lists in `network_names`, and those the
+game takes from a level itself (`network_lookup/network_lookup.lua`), which this mod takes from the same places:
 
 - `terror_flow_events`: the flow events of the custom levels' terror events, except those with
   `disable_network_send`. The host sends them to the clients when a terror event triggers one.
