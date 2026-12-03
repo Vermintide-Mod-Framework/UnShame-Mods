@@ -65,15 +65,9 @@ ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 -- name, description, map picture, loading screen and conflict settings are Vermintide 1's, and its settings file has
 -- the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs read it
 -- and the Content doesn't have the mod's conflict director. Bosses spawn at the level's boss gizmos, and at most one
--- rat ogre, as in Vermintide 1. The terror events are a Lua file in the level's folder, which editor test runs load too.
--- The game sends missions between players as their index in a network list, so the level lists its missions'
--- names in network_names, and the Custom Missions mod adds them to that list.
+-- rat ogre, as in Vermintide 1. The terror events and missions are Lua files in the level's folder, which editor test
+-- runs load too.
 local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
-local mission_names = {}
-
-for name in pairs(mod:dofile("levels/man_the_ramparts_v1_port/missions")) do
-	mission_names[#mission_names + 1] = name
-end
 
 local settings = {
 	display_name = "level_vt1_" .. LEVEL_KEY,
@@ -85,9 +79,7 @@ local settings = {
 	group_order = MAP_ORDER,
 	terror_events = terror_events,
 	weighted_random_terror_events = weighted_random_terror_events,
-	network_names = {
-		mission_names = mission_names,
-	},
+	missions = mod:dofile(LEVEL_FOLDER .. "/missions"),
 	conflict_settings = CONFLICT_DIRECTOR_NAME,
 	boss_spawning_method = "hand_placed",
 	boss_events = {

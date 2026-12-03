@@ -6,9 +6,7 @@ local mod = get_mod("mini_missions_v1_port")
 
 mod:dofile("scripts/mods/mini_missions_v1_port/conflict_directors")
 
--- The levels' missions and terror events, in the levels folder, which editor test runs load too.
-mod:dofile("levels/mini_missions_v1_port/missions")
-
+-- The levels' terror events, in the levels folder, which editor test runs load too.
 local well_watch_terror_events, well_watch_random_terror_events =
 	unpack(mod:dofile("levels/mini_missions_v1_port/well_watch/terror_events"))
 local waterfront_terror_events, waterfront_random_terror_events =
@@ -19,7 +17,7 @@ local black_powder_terror_events, black_powder_random_terror_events =
 	unpack(mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events"))
 
 -- The levels, for the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its own
--- mod for now. network_names lists the missions and templates the game sends between players by index.
+-- mod for now.
 mod.custom_levels = {
 	well_watch = {
 		display_name = "level_vt1_well_watch",
@@ -34,13 +32,8 @@ mod.custom_levels = {
 		conflict_settings = "vt1_well_watch",
 		terror_events = well_watch_terror_events,
 		weighted_random_terror_events = well_watch_random_terror_events,
+		missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
 		network_names = {
-			mission_names = {
-				"courtyard_defend",
-				"courtyard_defend_well_a",
-				"courtyard_defend_well_b",
-				"well_watch_keep_wells_alive",
-			},
 			-- The destroyed wells' poison cloud, added below
 			area_damage_templates = {
 				"area_dot_damage_courtyard_well_hack",
@@ -60,17 +53,7 @@ mod.custom_levels = {
 		conflict_settings = "vt1_event_level_with_roaming",
 		terror_events = waterfront_terror_events,
 		weighted_random_terror_events = waterfront_random_terror_events,
-		network_names = {
-			mission_names = {
-				"docks_start_goal",
-				"docks_next_warehouse",
-				"docks_destroy_pillars",
-				"docks_bomb_event",
-				"docks_escape_house",
-				"docks_back_to_boat",
-				"waterfront_speed_run",
-			},
-		},
+		missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
 	},
 	wheat_and_chaff = {
 		display_name = "level_vt1_wheat_and_chaff",
@@ -85,12 +68,7 @@ mod.custom_levels = {
 		conflict_settings = "vt1_event_level_with_roaming",
 		terror_events = wheat_and_chaff_terror_events,
 		weighted_random_terror_events = wheat_and_chaff_random_terror_events,
-		network_names = {
-			mission_names = {
-				"farm_gathering_event",
-				"farm_dont_drop_sacks",
-			},
-		},
+		missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
 	},
 	black_powder = {
 		display_name = "level_vt1_black_powder",
@@ -105,12 +83,7 @@ mod.custom_levels = {
 		conflict_settings = "vt1_event_level_with_roaming",
 		terror_events = black_powder_terror_events,
 		weighted_random_terror_events = black_powder_random_terror_events,
-		network_names = {
-			mission_names = {
-				"bridge_gathering_event",
-				"black_powder_dont_kill_rat_ogre",
-			},
-		},
+		missions = mod:dofile("levels/mini_missions_v1_port/black_powder/missions"),
 	},
 }
 

@@ -8,7 +8,7 @@ package = [
 
 lua = [
 	"scripts/mods/man_the_ramparts_v1_port/*"
-	"levels/man_the_ramparts_v1_port/missions"
+	"levels/man_the_ramparts_v1_port/man_the_ramparts/missions"
 	"levels/man_the_ramparts_v1_port/man_the_ramparts/terror_events"
 	"levels/man_the_ramparts_v1_port/man_the_ramparts/level_settings"
 ]

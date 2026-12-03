@@ -182,10 +182,10 @@ Rules for every step:
     hordes `event_courtyard_extra_spice` and `event_courtyard_extra_big_spice` from its `conflict_settings.lua`. Vermintide 2
     has every step they use, and `count_breed` as `TerrorEventUtils.count_breed`. Its hordes are one composition for each
     difficulty, whose weights `conflict_settings.lua` sets up at load; the Custom Missions mod does that for these. They are Lua files
-    in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua` and
-    `missions.lua`, and `well_watch/terror_events.lua`. The Custom Missions mod adds the terror events by the level's key,
-    and their names to the game's network lists, in the host's order. Each level's definition lists its missions'
-    names in `network_names`, as Custom Missions can't tell which level a mission is for.
+    in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua`, and each
+    level's `missions.lua` and `terror_events.lua`. The level definitions name them, and the Custom Missions mod adds the
+    missions and terror events to the game, and their names to the network lists in the host's order. In editor test
+    runs the Content's `terror_events_<level>.lua` adds the level's missions.
   - [x] Grimalackt's Onslaught: two rat ogre spawns next to the event's own in `courtyard_rolling_event`, on every difficulty, so
     the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
@@ -273,7 +273,8 @@ Rules for every step:
     with `no_terror_events = true`. Test runs don't load mods, so these are changes to the Modding Tools Content, outside
     the repo (made by hand; a Steam update of the Content would undo them):
     - `scripts/settings/dlcs/mod_tools/level_settings_mod_tools.lua`: Well Watch's `no_terror_events = false`
-    - `scripts/settings/terror_events/terror_events_well_watch.lua`: loads the mod's missions and returns its terror events
+    - `scripts/settings/terror_events/terror_events_well_watch.lua`: adds the level's missions (`well_watch/missions.lua`)
+      to `Missions` and returns its terror events
     - `scripts/settings/dlc_settings.lua`: the `mod_tools` DLC's `horde_composition_file` is the mod's `hordes.lua`
     - `resource_packages/dlcs/mod_tools.package`: those three Lua files, and the mod's `well_watch/terror_events.lua`, which
       the game needs at boot, before the level's own package is loaded

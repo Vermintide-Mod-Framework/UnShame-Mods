@@ -25,9 +25,10 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks. network_names lists the level's names by network lookup. loading_screen is the material of the
--- level's loading screen.
+-- random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
+-- loading_screen is the material of the level's loading screen.
 local OWN_FIELDS = {
+	missions = true,
 	network_names = true,
 	loading_screen = true,
 	hidden = true,
@@ -73,9 +74,9 @@ local LOADOUT_LOOKUPS = {
 	equipment_slots = true,
 }
 
--- Collects a level's network names by lookup: the ones it lists, plus its flow events, locations and music won state.
--- Loadout lookups and lookups the game doesn't have are skipped.
-local function level_network_names(owner_name, level_key, declared, settings, terror_events)
+-- Collects a level's network names by lookup: the ones it lists, plus its missions, flow events, locations and music
+-- won state. Loadout lookups and lookups the game doesn't have are skipped.
+local function level_network_names(owner_name, level_key, declared, settings, missions, terror_events)
 	local names = {}
 
 	local function add(lookup_name, name)
@@ -92,6 +93,10 @@ local function level_network_names(owner_name, level_key, declared, settings, te
 				add(lookup_name, name)
 			end
 		end
+	end
+
+	for name in pairs(missions or {}) do
+		add("mission_names", name)
 	end
 
 	for _, event in pairs(terror_events or {}) do
@@ -259,7 +264,13 @@ local function register(owner, declared_key, declared)
 	settings.level_id = level_key
 
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
-		entry.terror_events)
+		entry.missions, entry.terror_events)
+
+	-- Missions are added to the game's, named as the game names its own (settings/missions.lua).
+	for name, mission in pairs(entry.missions or {}) do
+		mission.name = name
+		Missions[name] = mission
+	end
 
 	mod.add_level_mod_texts(owner)
 

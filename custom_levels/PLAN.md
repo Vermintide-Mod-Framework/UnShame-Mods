@@ -74,6 +74,8 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   game level's `terror_events_<level>.lua` returns. This mod puts them into `TerrorEventBlueprints` and
   `WeightedRandomTerrorEvents` by the level's key and sets up the chunks' weights, as the game does for its own levels
   (`settings/terror_event_blueprints.lua`). A level with terror events gets `no_terror_events = false`.
+- `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
+  (`settings/missions.lua`).
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
 the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too
@@ -157,8 +159,10 @@ game takes from a level itself (`network_lookup/network_lookup.lua`), which this
 - `locations`: the custom levels' `locations`, which the level's location volumes send between players.
 - `music_group_states`: the custom levels' `music_won_state`, which the game adds to its music states.
 
-Everything else a level brings is in tables the game doesn't keep per level, such as `Missions`, so a level lists the
-names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,
+- `mission_names`: the names of the missions the level declares in its `missions` field.
+
+Everything else a level brings is in tables the game doesn't keep per level, such as `AreaDamageTemplates`, so a level
+lists the names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,
 effects, pickups, items such as a torch, buffs, hazards, objectives, and a boss with its own breed and attacks. So
 every lookup can be listed there except those of players' loadouts, which a level never adds to: `traits`,
 `properties`, `weapon_skins`, `cosmetics`, `hero_names` and `equipment_slots`. They are left to the mods that add
@@ -166,7 +170,6 @@ weapons and careers, and names a level lists for them are left out with an error
 
 ```lua
 network_names = {
-	mission_names = { "my_level_defend_the_gate" },
 	area_damage_templates = { "my_level_poison_cloud" },
 	sound_events = { "my_level_stinger" },
 },
