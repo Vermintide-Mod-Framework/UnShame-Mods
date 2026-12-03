@@ -584,6 +584,7 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   - the unit names the state machine (`animation_state_machine`).
   The door ends of the ropes (`Bone003`, `Bone004`) are children of `rp_door`, so they follow the door. The winch end
   `Bone001` moves 9 cm in the coach's animation; the still pose holds it, which the eye can't tell.
+  To check in the game: that the ropes go up with the door as it closes, and down as it opens.
 - [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. First run: the countdown passed
   (3.00 s and 3.01 s), and the missions weren't ended, which led to starting them the level's way. Not run again yet:
   - "closing the coach with the player inside completes the level after the countdown":
