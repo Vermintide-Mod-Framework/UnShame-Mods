@@ -139,9 +139,32 @@ the lookup already has:
   `disable_network_send`. The host sends them to the clients when a terror event triggers one.
 - `locations`: the custom levels' `locations`, which the level's location volumes send between players.
 - `area_damage_templates`: every template in `AreaDamageTemplates.templates`, such as a level's poison cloud.
+- `music_group_states`: the custom levels' `music_won_state`, which the game adds to its music states.
+- `liquid_area_damage_templates`, `damage_wave_templates`, `damage_blob_templates`, `explosion_templates`,
+  `buff_templates`, `group_buff_templates`, `pickup_names`, `interactions`, `objective_lists` and `breeds`: every entry
+  in the table the game makes each from (`LiquidAreaDamageTemplates.templates`, `BuffTemplates`, `AllPickups`,
+  `InteractionDefinitions` and so on).
+- `damage_sources`: every breed, liquid area template and environmental hazard, which the game counts as damage
+  sources.
+- `statistics_path_names`: the names in the paths of statistics that are synced between players
+  (`sync_on_hot_join` or `sync_to_host`). This mod's own statistics aren't synced, so they aren't counted.
 
-Level mods add the missions and templates to `Missions` and `AreaDamageTemplates.templates` and leave the lookups to
-this mod. Entries a mod adds to one of these lookups itself once all mods have loaded are replaced.
+The game writes some lookups out by hand, so there is no table a level mod could add to: `sound_events`, `effects`,
+`husks`, `tutorials`, `objective_names`, `objective_tooltips`, `dialogue_events`, `dialogue_event_data_names` and
+`statistics`. A level lists its names for these in its `network_names` field, by lookup, and can list names for any of
+the lookups above there too:
+
+```lua
+network_names = {
+	sound_events = { "my_level_stinger" },
+	effects = { "fx/my_level_explosion" },
+},
+```
+
+Level mods add the missions, templates and the rest to the game's tables and leave the lookups to this mod. Entries a
+mod adds to one of these lookups itself once all mods have loaded are replaced. The lookups have size limits, set by
+the network messages that carry them (see Vermintide 1 Mini-Missions' `NETWORK_LOOKUPS.md`), and a client's lookup
+holds the host's names, including slots for the ones it lacks, then its own.
 
 ### Players missing a level
 

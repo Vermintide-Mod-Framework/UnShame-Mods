@@ -25,8 +25,10 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks.
+-- random chunks. network_names lists, by network lookup, the names the level brings that the game sends by index
+-- (lookups.lua).
 local OWN_FIELDS = {
+	network_names = true,
 	hidden = true,
 	group = true,
 	group_order = true,
