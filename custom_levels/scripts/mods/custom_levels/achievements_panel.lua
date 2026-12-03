@@ -310,6 +310,11 @@ local function create_mask_widget()
 		scenegraph_id = "description_text",
 		element = {
 			passes = {
+				-- For whether the cursor is over the list
+				{
+					pass_type = "hotspot",
+					content_id = "hotspot",
+				},
 				{
 					pass_type = "texture",
 					style_id = "mask",
@@ -334,6 +339,7 @@ local function create_mask_widget()
 			},
 		},
 		content = {
+			hotspot = {},
 			mask = "mask_rect",
 			edge = "mask_rect_edge_fade",
 			top_edge = false,
@@ -395,9 +401,11 @@ local function update_list(window)
 	mask.style.mask.size[2] = list_size[2] - top_fade - bottom_fade
 	mask.style.mask.offset[2] = bottom_fade
 
-	-- The scrollbar's value goes from 0 with the list at its top to 1 at its bottom.
+	-- The scrollbar's value goes from 0 with the list at its top to 1 at its bottom. The value set here is kept, to tell
+	-- when the scrollbar is dragged.
 	if list.scrollbar then
-		list.scrollbar.content.scroll_bar_info.value = scroll / list.max_scroll
+		list.scrollbar_value = scroll / list.max_scroll
+		list.scrollbar.content.scroll_bar_info.value = list.scrollbar_value
 	end
 
 	for i, entry in ipairs(list.entries) do
@@ -535,14 +543,24 @@ local function show_description(window)
 	update_list(window)
 end
 
--- Scrolls a list that doesn't fit: with the mouse wheel while the counter is hovered, and on its own. Once it has
--- waited at its end, the description shows again, or the list goes back to its top while the counter is hovered or
--- when the mission has no description.
+-- Scrolls a list that doesn't fit: by dragging the scrollbar, with the mouse wheel while the counter or the list is
+-- hovered, and on its own. Once it has waited at its end, the description shows again, or the list goes back to its
+-- top while it or the counter is hovered or when the mission has no description.
 local function scroll_list(window, input_service, dt)
 	local list = window._custom_levels_achievement_list
 	local wheel = list.hovered and input_service:get("scroll_axis")[2] or 0
+	local scroll_bar_info = list.scrollbar.content.scroll_bar_info
 
-	if wheel ~= 0 then
+	if scroll_bar_info.is_held or scroll_bar_info.value ~= list.scrollbar_value then
+		-- The scrollbar is being dragged, and the list goes straight where it says.
+		list.target = scroll_bar_info.value * list.max_scroll
+		list.scroll = list.target
+		list.scroll_wait = AUTO_SCROLL_DELAY
+
+		update_list(window)
+
+		return
+	elseif wheel ~= 0 then
 		list.target = math.clamp(list.target - math.sign(wheel) * WHEEL_STEP, 0, list.max_scroll)
 		list.scroll_wait = AUTO_SCROLL_DELAY
 	else
@@ -579,8 +597,8 @@ local function scroll_list(window, input_service, dt)
 	end
 end
 
--- Switches the box between the description and the list after a while, shows the list while the counter is hovered
--- or when the mission has no description, and scrolls a list that doesn't fit. Called every frame.
+-- Switches the box between the description and the list after a while, shows the list while the counter or the list
+-- is hovered or when the mission has no description, and scrolls a list that doesn't fit. Called every frame.
 local function handle_input(window, input_service, dt)
 	local list = window._custom_levels_achievement_list
 
@@ -590,7 +608,10 @@ local function handle_input(window, input_service, dt)
 
 	local counter = window._loot_object_widgets[COUNTER_NAME]
 	local hotspot = counter and counter.content.hotspot
-	local hovered = hotspot and hotspot.is_hover or false
+
+	-- The list stays while the cursor is over the counter, or over the list while it shows, so that it can be scrolled
+	-- there.
+	local hovered = hotspot and hotspot.is_hover or list.open and list.mask.content.hotspot.is_hover or false
 
 	if hotspot and hotspot.on_hover_enter then
 		window:_play_sound(HOVER_SOUND)

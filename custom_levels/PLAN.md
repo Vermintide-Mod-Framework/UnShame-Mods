@@ -412,8 +412,9 @@ without a description (its text is empty) always shows the list, and a list that
 its end wait (the user asked).
 
 While the counter is hovered (the user asked for hover rather than a click), the box shows the list and keeps it, and
-the symbol's frame lights up (`achievement_symbol_book_glow_1`), as the quest book does. When the cursor leaves the
-counter, the description shows again and the switching starts over.
+the symbol's frame lights up (`achievement_symbol_book_glow_1`), as the quest book does. The list also stays while the
+cursor is over it, so that it can be scrolled there. When the cursor leaves both, the description shows again and the
+switching starts over.
 
 Each achievement in the list is a line 30 pixels high with its name, and " (X/Y)" after it when its goal is above 1,
 as the quest book writes a count. Its description is under the line in smaller text. A complete one's name is green
@@ -426,16 +427,15 @@ is cut off (the user asked). The cut is the game's own masking: a `mask_rect` ov
 on an edge where more of the list is past it, and the list's text and check marks drawn masked (`hell_shark_masked`,
 `masked = true`), as the item customization window does.
 
-- The mouse wheel, while the counter is hovered, moves the list 40 pixels a notch, and the list glides there.
-  Moving the cursor to the list would leave the counter and hide it.
+- The mouse wheel, over the counter or the list, moves the list 40 pixels a notch, and the list glides there.
 - It scrolls on its own (the user asked): 2 seconds after the list shows, or after the wheel was last used, it moves
   down at 25 pixels a second. At the bottom it waits 2 seconds. Then the description shows again, or, while the
   counter is hovered or when the mission has no description, the list glides back to the top and starts again after
   the same 2-second wait.
 - The game's thin scrollbar (`UIWidgets.create_scrollbar`, 6 pixels wide as in the item customization window) is on
-  the right of the box (the user asked). It only shows where the list is: its thumb is as long, against the bar, as
-  the box against the whole list. It can't be dragged, since the list hides when the cursor leaves the counter. The
-  lines always leave room for it.
+  the right of the box (the user asked). Its thumb is as long, against the bar, as the box against the whole list.
+  Dragging the thumb moves the list straight there, and the list doesn't scroll on its own while the thumb is held
+  or for 2 seconds after. The lines always leave room for it.
 
 With a gamepad there is no hover and no wheel, so the list only shows when the box switches to it, and scrolls on its
 own.
