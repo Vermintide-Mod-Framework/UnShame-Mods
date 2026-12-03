@@ -314,10 +314,20 @@ The panel on the right shows, for the mission under the cursor:
 - the name and the description;
 - the completed difficulty, as for the game's missions;
 - "Completed With": the careers the player beat the mission with, and on which difficulty;
-- the achievements counter, which shows their list while hovered (part 6).
+- the achievements counter, which shows their list while hovered (part 6);
+- a "Mod Page" button (the user asked), which opens the Workshop page of the mod the mission comes from in the Steam
+  overlay.
 
 The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
 missions have none. For custom missions this mod shows them without the loot counters.
+
+The button is the game's default button (`UIWidgets.create_default_button`), 150 by 44 with text size 24, in the
+panel's top right corner, 20 pixels in from each edge, beside the mission's picture. The grid of loot counters is for
+tomes and grimoires, and the bottom of the panel, where the window's layout keeps a place for a select button
+(`select_button`), has "Completed With" (the user said not to use the grid). It plays the game's button sounds
+(`play_gui_lobby_button_01_difficulty_confirm_hover` and `_click`), as the older mission window's select button does.
+It is shown only on the Custom Missions area, for a mission whose key has a Workshop id. With a gamepad it is hidden, as
+the game hides default buttons made with `disable_with_gamepad`.
 
 The difficulty window, play button and vote are the game's own.
 

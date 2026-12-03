@@ -33,6 +33,11 @@ local MAX_LABEL_LINES = 3
 -- The pager sits under the bottom row.
 local PAGER_Y = -320
 
+-- The Mod Page button sits in the mission panel's top right corner, beside the mission's picture.
+local MOD_PAGE_BUTTON_SIZE = { 150, 44 }
+local MOD_PAGE_BUTTON_POSITION = { -20, -20, 10 }
+local MOD_PAGE_FONT_SIZE = 24
+
 local AREA_SETTINGS = {
 	name = AREA_NAME,
 	display_name = "custom_levels_area_name",
@@ -515,6 +520,16 @@ local function add_pager_scenegraph(scenegraph_definition)
 	}
 end
 
+local function add_mod_page_button_scenegraph(scenegraph_definition)
+	scenegraph_definition.custom_levels_mod_page_button = {
+		parent = "info_window",
+		horizontal_alignment = "right",
+		vertical_alignment = "top",
+		size = MOD_PAGE_BUTTON_SIZE,
+		position = MOD_PAGE_BUTTON_POSITION,
+	}
+end
+
 -- The pager looks like the one in the cosmetics inventory: the page number, the number of pages and two arrows.
 local function page_number_style(horizontal_alignment, offset_x)
 	return {
@@ -551,8 +566,9 @@ local function create_pager_widgets()
 	return widgets
 end
 
+-- The pager's arrows have a hotspot, and the game's default buttons a button_hotspot.
 local function is_pressed(widget)
-	local hotspot = widget.content.hotspot
+	local hotspot = widget.content.button_hotspot or widget.content.hotspot
 
 	if hotspot.on_release then
 		hotspot.on_release = false
@@ -565,15 +581,31 @@ local function shows_pager(window)
 	return is_custom_area(window) and window._custom_pages and #window._custom_pages > 1
 end
 
+-- Returns the Workshop id of the mod of the custom mission the panel shows, which its key starts with, for the Mod
+-- Page button.
+local function mod_page_workshop_id(window)
+	local level_key = window._selected_level_id
+
+	if not is_custom_area(window) or not level_key or not mod._registered_levels[level_key] then
+		return nil
+	end
+
+	return level_key:match("^(%d+)_")
+end
+
 mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
 	local scenegraph_definition = local_require(MISSION_DEFINITIONS).scenegraph_definition
 
 	add_pager_scenegraph(scenegraph_definition)
+	add_mod_page_button_scenegraph(scenegraph_definition)
 	achievements_panel.add_scenegraph(scenegraph_definition)
 
 	func(self, ...)
 
 	self._custom_pager_widgets = create_pager_widgets()
+	-- As the older mission window's select button, which is hidden with a gamepad
+	self._custom_mod_page_button = UIWidget.init(UIWidgets.create_default_button("custom_levels_mod_page_button",
+		MOD_PAGE_BUTTON_SIZE, nil, nil, mod:localize("mod_page_button"), MOD_PAGE_FONT_SIZE, nil, nil, nil, true))
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
@@ -611,6 +643,21 @@ end)
 mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
 	achievements_panel.handle_input(self, self._parent:window_input_service(), dt)
 
+	local workshop_id = mod_page_workshop_id(self)
+
+	if workshop_id then
+		local button = self._custom_mod_page_button
+
+		if UIUtils.is_button_hover_enter(button) then
+			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_hover")
+		end
+
+		if is_pressed(button) then
+			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
+			Steam.open_url("https://steamcommunity.com/sharedfiles/filedetails/?id=" .. workshop_id)
+		end
+	end
+
 	if shows_pager(self) then
 		local widgets = self._custom_pager_widgets
 		local input_service = self._parent:window_input_service()
@@ -644,10 +691,17 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_update_animations", func
 		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_next, dt)
 		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_previous, dt)
 	end
+
+	if mod_page_workshop_id(self) then
+		UIWidgetUtils.animate_default_button(self._custom_mod_page_button, dt)
+	end
 end)
 
 mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
-	if not shows_pager(self) then
+	local draws_pager = shows_pager(self)
+	local draws_mod_page_button = mod_page_workshop_id(self) ~= nil
+
+	if not draws_pager and not draws_mod_page_button then
 		return
 	end
 
@@ -656,8 +710,14 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, d
 
 	UIRenderer.begin_pass(ui_top_renderer, self._ui_scenegraph, input_service, dt, nil, self._render_settings)
 
-	for _, widget in pairs(self._custom_pager_widgets) do
-		UIRenderer.draw_widget(ui_top_renderer, widget)
+	if draws_pager then
+		for _, widget in pairs(self._custom_pager_widgets) do
+			UIRenderer.draw_widget(ui_top_renderer, widget)
+		end
+	end
+
+	if draws_mod_page_button then
+		UIRenderer.draw_widget(ui_top_renderer, self._custom_mod_page_button)
 	end
 
 	UIRenderer.end_pass(ui_top_renderer)
