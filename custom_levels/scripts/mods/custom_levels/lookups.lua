@@ -69,6 +69,46 @@ local function music_state_names()
 	return names
 end
 
+-- Whether a statistic, or one under it, is synced between players.
+local function is_synced_statistic(statistic)
+	if statistic.value then
+		return statistic.sync_on_hot_join or statistic.sync_to_host
+	end
+
+	for _, child in pairs(statistic) do
+		if type(child) == "table" and is_synced_statistic(child) then
+			return true
+		end
+	end
+
+	return false
+end
+
+-- Adds the names in the paths of synced statistics under a statistic to the set names.
+local function add_synced_statistic_names(names, statistic)
+	if statistic.value then
+		return
+	end
+
+	for name, child in pairs(statistic) do
+		if type(child) == "table" and is_synced_statistic(child) then
+			names[name] = true
+			add_synced_statistic_names(names, child)
+		end
+	end
+end
+
+-- Returns the set of names in the paths of synced statistics.
+local function statistic_path_names()
+	local names = {}
+
+	for _, definitions in pairs(StatisticsDefinitions) do
+		add_synced_statistic_names(names, definitions)
+	end
+
+	return names
+end
+
 -- Returns the set of names a table holds as its keys, for the tables the game makes lookups from.
 local function keys_of(...)
 	local tables = { ... }
@@ -123,6 +163,7 @@ local GROUPS = {
 	-- Breeds and liquid areas are damage sources too.
 	{ lookups = { "damage_sources" },
 		names = keys_of("Breeds", "PlayerBreeds", "LiquidAreaDamageTemplates.templates", "EnvironmentalHazards") },
+	{ lookups = { "statistics_path_names" }, names = statistic_path_names },
 	{ lookups = { "sound_events" }, names = none },
 	{ lookups = { "effects" }, names = none },
 	{ lookups = { "husks" }, names = none },
@@ -131,6 +172,7 @@ local GROUPS = {
 	{ lookups = { "objective_tooltips" }, names = none },
 	{ lookups = { "dialogue_events" }, names = none },
 	{ lookups = { "dialogue_event_data_names" }, names = none },
+	{ lookups = { "statistics" }, names = none },
 }
 
 for _, group in ipairs(GROUPS) do
