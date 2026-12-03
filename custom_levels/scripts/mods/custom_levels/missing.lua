@@ -91,20 +91,21 @@ end
 -- whether the host is blocked. At that point, this checks the lobby's mission too.
 mod:hook("MatchmakingStateRequestJoinGame", "update", function (func, self, dt, t, ...)
 	local state_before = self._state
-	local new_state = func(self, dt, t, ...)
+	-- The game returns the next state and its state context.
+	local new_state, state_context = func(self, dt, t, ...)
 
 	if new_state or state_before ~= "check_network_hash" or self._state ~= "verify_not_blocked" then
-		return new_state
+		return new_state, state_context
 	end
 
 	local lobby_client = Managers.lobby:query_lobby("matchmaking_join_lobby")
 
 	if not lobby_client then
-		return new_state
+		return new_state, state_context
 	end
 
 	if has_mission(lobby_client:lobby_data("mission_id")) and has_mission(lobby_client:lobby_data("selected_mission_id")) then
-		return new_state
+		return new_state, state_context
 	end
 
 	self:_join_fail_popup(Localize("custom_levels_join_failed_popup"))
