@@ -166,18 +166,28 @@ mod:hook("LobbyAux", "verify_lobby_data", function (func, lobby_data, ...)
 	return func(lobby_data, ...)
 end)
 
--- The browser's list drops lobbies on missions the player doesn't have, so the ones on missing custom missions are
--- added back.
+-- The browser's list drops lobbies on missions the player doesn't have. It looks each mission up in
+-- NetworkLookup.mission_ids, which errors for a mission it doesn't have, so the lobbies on missing custom missions are
+-- kept out of the game's check and added after it.
 mod:hook("LobbyBrowserConsoleUI", "_remove_invalid_lobbies", function (func, self, lobbies, ...)
-	local valid_lobbies, valid_lobbies_by_id = func(self, lobbies, ...)
+	local checked_lobbies = {}
+	local missing_mission_lobbies = {}
 
 	for i = 1, #lobbies do
 		local lobby_data = lobbies[i]
 
-		if lobby_data and not valid_lobbies_by_id[lobby_data.id] and missing_workshop_id(lobby_data) then
-			valid_lobbies[#valid_lobbies + 1] = lobby_data
-			valid_lobbies_by_id[lobby_data.id] = lobby_data
+		if lobby_data and missing_workshop_id(lobby_data) then
+			missing_mission_lobbies[#missing_mission_lobbies + 1] = lobby_data
+		else
+			checked_lobbies[#checked_lobbies + 1] = lobby_data
 		end
+	end
+
+	local valid_lobbies, valid_lobbies_by_id = func(self, checked_lobbies, ...)
+
+	for _, lobby_data in ipairs(missing_mission_lobbies) do
+		valid_lobbies[#valid_lobbies + 1] = lobby_data
+		valid_lobbies_by_id[lobby_data.id] = lobby_data
 	end
 
 	return valid_lobbies, valid_lobbies_by_id
