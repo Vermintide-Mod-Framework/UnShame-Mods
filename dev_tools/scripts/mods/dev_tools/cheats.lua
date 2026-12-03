@@ -89,6 +89,29 @@ mod.update_callbacks[#mod.update_callbacks + 1] = function ()
 	end
 end
 
+-- Stops or continues enemy spawns by holding the conflict director's spawn queue, which every enemy spawn goes through.
+-- Stopping also removes the enemies already there. Hordes, events and the pacing go on and queue their enemies, which
+-- spawn when spawns continue.
+local spawns_stopped = false
+
+mod:hook(ConflictDirector, "update_spawn_queue", function (func, self, t)
+	if not spawns_stopped then
+		return func(self, t)
+	end
+end)
+
+mod:command("spawns", "- toggles enemy spawns; turning them off removes all enemies, and held ones spawn when they are back on", function ()
+	spawns_stopped = not spawns_stopped
+
+	local conflict = Managers.state.conflict
+
+	if spawns_stopped and conflict then
+		conflict:destroy_all_units()
+	end
+
+	mod:echo(spawns_stopped and "Enemy spawns stopped" or "Enemy spawns continue")
+end)
+
 -- UT's cheat "allammo" (CheatManager.AllAmmo): fills the ranged weapon's ammo, or sets it to the amount given, and calls the
 -- other mods' allammo_callbacks
 mod:command("allammo", "[amount] - fills your ammo, or sets it to the amount", function (amount)
