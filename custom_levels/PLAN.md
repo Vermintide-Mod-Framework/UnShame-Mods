@@ -413,7 +413,11 @@ as the quest book writes a count. Its description is under the line in smaller t
 (`online_green`) with a green `matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the
 user asked); an incomplete one has nothing in front. The name's shadow is 1 pixel down and right, under it, as the
 difficulty's is. When the achievements don't all fit in the box, the mouse wheel scrolls the list by one achievement
-while the counter is hovered; moving the cursor to the list would leave the counter and hide it.
+while the counter is hovered; moving the cursor to the list would leave the counter and hide it. Such a list has the
+game's thin scrollbar (`UIWidgets.create_scrollbar`, 6 pixels wide as in the item customization window) on the right
+of the box (the user asked). It only shows where the list is: its thumb is as long, against the bar, as the box
+against the whole list, and moves one step per achievement. It can't be dragged, since the list hides when the cursor
+leaves the counter. The lines always leave room for it.
 
 There is no gamepad support for the list yet (the user said so): without the mouse there is no hover, so it can't be
 shown.

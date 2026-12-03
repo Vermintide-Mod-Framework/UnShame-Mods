@@ -9,6 +9,7 @@ local mod = get_mod("custom_levels")
 local WIDGET_NAME_PREFIX = "custom_levels_achievements"
 local COUNTER_NAME = "custom_levels_achievements_counter"
 local ENTRY_NAME_PREFIX = "custom_levels_achievements_entry_"
+local SCROLLBAR_NAME = "custom_levels_achievements_scrollbar"
 
 -- The counter is drawn like the game's loot counters (create_loot_widget in the mission window's definitions): an
 -- icon in an 80 by 90 slot, and the title and the count to its right.
@@ -31,12 +32,22 @@ local CHECKMARK_SIZE = { 27.75, 23.25 }
 local CHECKMARK_OFFSET = { 0, (ROW_HEIGHT - CHECKMARK_SIZE[2]) / 2, 2 }
 local TEXT_OFFSET_X = 35
 
+-- A list that doesn't fit has the game's thin scrollbar on the right of the box, as wide as the item customization
+-- window's. The lines always leave room for it.
+local SCROLLBAR_WIDTH = 6
+local SCROLLBAR_GAP = 10
+
 local HOVER_SOUND = "play_gui_lobby_button_02_mission_act_hover"
 
 -- The size of the description's box, which the list is drawn in
 local list_size
 
--- Adds the place of the list's first line to the window's layout before the window builds it.
+-- The width of a name or a description in the list
+local function text_width()
+	return list_size[1] - TEXT_OFFSET_X - SCROLLBAR_GAP - SCROLLBAR_WIDTH
+end
+
+-- Adds the places of the list's first line and its scrollbar to the window's layout before the window builds it.
 local function add_scenegraph(scenegraph_definition)
 	list_size = scenegraph_definition.description_text.size
 
@@ -45,6 +56,13 @@ local function add_scenegraph(scenegraph_definition)
 		horizontal_alignment = "center",
 		vertical_alignment = "top",
 		size = { list_size[1], ROW_HEIGHT },
+		position = { 0, 0, 1 },
+	}
+	scenegraph_definition.custom_levels_achievement_scrollbar = {
+		parent = "description_text",
+		horizontal_alignment = "right",
+		vertical_alignment = "top",
+		size = { SCROLLBAR_WIDTH, list_size[2] },
 		position = { 0, 0, 1 },
 	}
 end
@@ -173,7 +191,7 @@ local function name_style(color_name, offset_x, offset_y, offset_z)
 		dynamic_font_size = true,
 		word_wrap = false,
 		text_color = Colors.get_color_table_with_alpha(color_name, 255),
-		size = { list_size[1] - TEXT_OFFSET_X, ROW_HEIGHT },
+		size = { text_width(), ROW_HEIGHT },
 		offset = { offset_x, offset_y, offset_z },
 	}
 end
@@ -187,7 +205,7 @@ local function description_style(color_name, height, offset_x, offset_y, offset_
 		localize = false,
 		word_wrap = true,
 		text_color = Colors.get_color_table_with_alpha(color_name, 255),
-		size = { list_size[1] - TEXT_OFFSET_X, height },
+		size = { text_width(), height },
 		offset = { offset_x, offset_y - height, offset_z },
 	}
 end
@@ -197,7 +215,7 @@ local function create_entry_widget(ui_renderer, name, description, completed)
 	local description_height = 0
 
 	if description ~= "" then
-		description_height = UIUtils.get_text_height(ui_renderer, { list_size[1] - TEXT_OFFSET_X, 0 },
+		description_height = UIUtils.get_text_height(ui_renderer, { text_width(), 0 },
 			description_style("font_default", 0, 0, 0, 0), description)
 	end
 
@@ -274,8 +292,18 @@ local function update_list(window)
 
 	window._widgets_by_name.description_text.content.text = list_open and "" or window._custom_levels_description
 
+	local scrollbar = window._custom_levels_achievement_scrollbar
+
+	widgets[SCROLLBAR_NAME] = list_open and scrollbar or nil
+
 	if not list_open then
 		return
+	end
+
+	-- The scrollbar's value goes from 0 with the list at its top to 1 at its bottom.
+	if scrollbar then
+		scrollbar.content.scroll_bar_info.value = (window._custom_levels_achievement_first - 1)
+			/ (window._custom_levels_achievement_last_first - 1)
 	end
 
 	local top = 0
@@ -370,6 +398,22 @@ local function show(window, level_key)
 	window._custom_levels_achievement_first = 1
 	window._custom_levels_achievement_last_first = #entries > 0 and last_first_entry(entries) or 1
 	window._custom_levels_description = window._widgets_by_name.description_text.content.text
+	window._custom_levels_achievement_scrollbar = nil
+
+	if window._custom_levels_achievement_last_first > 1 then
+		local list_height = (#entries - 1) * ENTRY_GAP
+
+		for _, list_entry in ipairs(entries) do
+			list_height = list_height + list_entry.height
+		end
+
+		local scrollbar = UIWidget.init(UIWidgets.create_scrollbar("custom_levels_achievement_scrollbar",
+			{ SCROLLBAR_WIDTH, list_size[2] }))
+
+		-- The thumb is as long, compared with the bar, as the box is compared with the whole list.
+		scrollbar.content.scroll_bar_info.bar_height_percentage = list_size[2] / list_height
+		window._custom_levels_achievement_scrollbar = scrollbar
+	end
 
 	local offset = #entries > 0 and counter_offset(window, level_key)
 
