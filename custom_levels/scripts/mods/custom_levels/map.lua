@@ -586,7 +586,7 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_get_first_level_id", function
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
-	achievements_panel.handle_input(self, self._parent:window_input_service())
+	achievements_panel.handle_input(self, self._parent:window_input_service(), dt)
 
 	if shows_pager(self) then
 		local widgets = self._custom_pager_widgets

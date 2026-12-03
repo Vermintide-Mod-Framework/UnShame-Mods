@@ -404,23 +404,38 @@ The grid holds two entries per row. On a custom mission without loot objectives 
 entry, and the counter goes under it, in the row the panel otherwise leaves empty. On one with loot objectives it takes
 the painting scraps' place: custom missions have none, so the game shows "x0" there.
 
-**The list.** While the counter is hovered (the user asked for hover rather than a click), the description's
-200-pixel box shows the list in place of the mission's description, and the symbol's frame lights up
-(`achievement_symbol_book_glow_1`), as the quest book does.
+**The list.** The description's 200-pixel box switches between the mission's description and the list on its own
+(the user asked, so that it works with any input, a gamepad included): the description shows for 8 seconds, then the
+list. A list that fits shows for 6 seconds; one that scrolls shows until it has scrolled to its end and waited there.
+Then the description shows again, and so on. Picking another mission starts over with its description.
+
+While the counter is hovered (the user asked for hover rather than a click), the box shows the list and keeps it, and
+the symbol's frame lights up (`achievement_symbol_book_glow_1`), as the quest book does. When the cursor leaves the
+counter, the description shows again and the switching starts over.
 
 Each achievement in the list is a line 30 pixels high with its name, and " (X/Y)" after it when its goal is above 1,
 as the quest book writes a count. Its description is under the line in smaller text. A complete one's name is green
 (`online_green`) with a green `matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the
 user asked); an incomplete one has nothing in front. The name's shadow is 1 pixel down and right, under it, as the
-difficulty's is. When the achievements don't all fit in the box, the mouse wheel scrolls the list by one achievement
-while the counter is hovered; moving the cursor to the list would leave the counter and hide it. Such a list has the
-game's thin scrollbar (`UIWidgets.create_scrollbar`, 6 pixels wide as in the item customization window) on the right
-of the box (the user asked). It only shows where the list is: its thumb is as long, against the bar, as the box
-against the whole list, and moves one step per achievement. It can't be dragged, since the list hides when the cursor
-leaves the counter. The lines always leave room for it.
+difficulty's is.
 
-There is no gamepad support for the list yet (the user said so): without the mouse there is no hover, so it can't be
-shown.
+**Scrolling.** When the achievements don't all fit in the box, the list scrolls by pixels, and what is outside the box
+is cut off (the user asked). The cut is the game's own masking: a `mask_rect` over the box, with `mask_rect_edge_fade`
+on an edge where more of the list is past it, and the list's text and check marks drawn masked (`hell_shark_masked`,
+`masked = true`), as the item customization window does.
+
+- The mouse wheel, while the counter is hovered, moves the list 40 pixels a notch, and the list glides there.
+  Moving the cursor to the list would leave the counter and hide it.
+- It scrolls on its own (the user asked): 2 seconds after the list shows, or after the wheel was last used, it moves
+  down at 25 pixels a second. At the bottom it waits 2 seconds. Then the description shows again, or, while the
+  counter is hovered, the list glides back to the top and starts again after the same 2-second wait.
+- The game's thin scrollbar (`UIWidgets.create_scrollbar`, 6 pixels wide as in the item customization window) is on
+  the right of the box (the user asked). It only shows where the list is: its thumb is as long, against the bar, as
+  the box against the whole list. It can't be dragged, since the list hides when the cursor leaves the counter. The
+  lines always leave room for it.
+
+With a gamepad there is no hover and no wheel, so the list only shows when the box switches to it, and scrolls on its
+own.
 
 The counter and the list are new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a
 reward and a claim button, and the mission panel's text is about 460 pixels wide. They are drawn with the panel's loot
@@ -493,9 +508,11 @@ To check in the game:
   18 have all five, which don't fit in the box together.
   - The counter sits under the completed difficulty, says how many are complete, and its symbol looks right next to
     the game's loot icons. Its frame lights up on hover.
-  - Hovering over it shows the list in the description's place, and moving off it shows the description again.
-  - The long name shrinks to its line, the descriptions wrap under the names, and the mouse wheel over the counter
-    scrolls a list that doesn't fit.
+  - The box switches between the description and the list on its own, with the mouse and with a gamepad. Hovering
+    over the counter shows the list and keeps it; moving off it shows the description again.
+  - The long name shrinks to its line, and the descriptions wrap under the names.
+  - A list that doesn't fit has a scrollbar, scrolls on its own after 2 seconds and with the mouse wheel over the
+    counter, and is cut off at the box's edges, faded where more of it is past them.
   - `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark, and a hidden one
     appears. The panel reads the counts when a mission is picked.
 - Achievements, in Well Watch:
