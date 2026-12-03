@@ -2,9 +2,13 @@
 -- localization has in English. The flow also starts mission_city_walls_up, _find_bell, _destroy_bell and _escape,
 -- which Vermintide 2 has.
 
+local CONFIG = {
+	chains = 4, -- chain supports to destroy
+}
+
 return {
 	mission_objective_city_walls_destroy_chains = {
-		collect_amount = 4,
+		collect_amount = CONFIG.chains,
 		mission_template_name = "collect",
 		text = "mission_objective_city_walls_destroy_chains",
 	},

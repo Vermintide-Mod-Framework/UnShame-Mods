@@ -74,6 +74,8 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   game level's `terror_events_<level>.lua` returns. This mod puts them into `TerrorEventBlueprints` and
   `WeightedRandomTerrorEvents` by the level's key and sets up the chunks' weights, as the game does for its own levels
   (`settings/terror_event_blueprints.lua`). A level with terror events gets `no_terror_events = false`.
+- `level_settings`: a table of more `LevelSettings` fields, such as a settings file that editor test runs read too.
+  The level's own fields win over it.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
   (`settings/missions.lua`).
 

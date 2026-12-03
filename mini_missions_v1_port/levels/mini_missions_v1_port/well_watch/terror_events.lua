@@ -29,6 +29,43 @@
 
 local count_event_breed = TerrorEventUtils.count_event_breed
 
+local CONFIG = {
+	-- How many of the event's enemies may still be alive when a wait ends
+	clan_rats_left = 14,
+	slaves_left = 10,
+	marauders_left = 3,
+	fanatics_left = 3,
+
+	-- The longest a wait holds, in seconds: for a well attack's slaves, a Chaos wave and the Rat Ogres
+	slave_wait = 30,
+	chaos_wait = 20,
+	rat_ogre_wait = 120,
+
+	-- Each wave's wait: the longest it holds, in seconds, and how many stormvermin patrol leaders may still be alive
+	waves = {
+		start = { wait = 90, patrol_leaders_left = 4 },
+		before_first_well_a = { wait = 40, patrol_leaders_left = 4 },
+		after_first_well_a_end = { wait = 20, patrol_leaders_left = 4 },
+		after_first_well_a = { wait = 70, patrol_leaders_left = 3 },
+		before_first_well_b = { wait = 80, patrol_leaders_left = 4 },
+		after_first_well_b = { wait = 90, patrol_leaders_left = 4 },
+		before_second_well_a = { wait = 70, patrol_leaders_left = 4 },
+		after_second_well_a_end = { wait = 20, patrol_leaders_left = 5 },
+		after_second_well_a = { wait = 40, patrol_leaders_left = 4 },
+		before_rat_ogres = { wait = 100, patrol_leaders_left = 3 },
+		after_rat_ogres = { wait = 70, patrol_leaders_left = 4 },
+		end_wait = { wait = 20, patrol_leaders_left = 5 },
+	},
+
+	-- Delays, in seconds
+	step_delay = 5, -- between spawning a wave and waiting for it, and around the crescendo pauses
+	pause_delay = 5, -- after each crescendo pause
+	objective_delay = 3, -- before each well objective
+	well_attack_delay = 10, -- between a well objective's start and its attack
+	after_rat_ogres_delay = 7,
+	specials_off_time = 40, -- how long courtyard_specials_off keeps the specials off
+}
+
 local terror_events = {
 	generic_specials_fun_a = {
 		{
@@ -57,7 +94,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 40
+			duration = CONFIG.specials_off_time
 		},
 		{
 			"control_specials",
@@ -82,7 +119,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"flow_event",
@@ -125,19 +162,21 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = CONFIG.waves.start.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.start.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"flow_event",
@@ -145,7 +184,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.pause_delay
 		},
 		{
 			"play_stinger",
@@ -165,18 +204,19 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 40,
+			duration = CONFIG.waves.before_first_well_a.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.before_first_well_a.patrol_leaders_left
 			end
 		},
 		{
 			"delay",
-			duration = 3
+			duration = CONFIG.objective_delay
 		},
 		{
 			"flow_event",
@@ -184,7 +224,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 10
+			duration = CONFIG.well_attack_delay
 		},
 		{
 			"play_stinger",
@@ -212,7 +252,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -221,9 +261,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -237,13 +277,14 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.chaos_wait,
 			condition = function (t)
-				return count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
@@ -272,7 +313,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -285,9 +326,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -296,13 +337,14 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.waves.after_first_well_a_end.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.after_first_well_a_end.patrol_leaders_left
 			end
 		},
 		{
@@ -328,19 +370,21 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 70,
+			duration = CONFIG.waves.after_first_well_a.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 3 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.after_first_well_a.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"flow_event",
@@ -348,7 +392,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.pause_delay
 		},
 		{
 			"play_stinger",
@@ -387,19 +431,21 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 80,
+			duration = CONFIG.waves.before_first_well_b.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.before_first_well_b.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
 			"delay",
-			duration = 3
+			duration = CONFIG.objective_delay
 		},
 		{
 			"flow_event",
@@ -407,7 +453,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 10
+			duration = CONFIG.well_attack_delay
 		},
 		{
 			"play_stinger",
@@ -435,7 +481,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -444,9 +490,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -475,7 +521,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -488,9 +534,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -535,19 +581,21 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 90,
+			duration = CONFIG.waves.after_first_well_b.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.after_first_well_b.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"flow_event",
@@ -555,7 +603,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.pause_delay
 		},
 		{
 			"play_stinger",
@@ -584,19 +632,21 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 70,
+			duration = CONFIG.waves.before_second_well_a.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.before_second_well_a.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
 			"delay",
-			duration = 3
+			duration = CONFIG.objective_delay
 		},
 		{
 			"flow_event",
@@ -604,7 +654,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 10
+			duration = CONFIG.well_attack_delay
 		},
 		{
 			"play_stinger",
@@ -632,7 +682,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -641,9 +691,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -672,7 +722,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -685,9 +735,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -701,13 +751,14 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.chaos_wait,
 			condition = function (t)
-				return count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
@@ -716,13 +767,14 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.waves.after_second_well_a_end.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 5
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.after_second_well_a_end.patrol_leaders_left
 			end
 		},
 		{
@@ -739,18 +791,19 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 40,
+			duration = CONFIG.waves.after_second_well_a.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.after_second_well_a.patrol_leaders_left
 			end
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"flow_event",
@@ -758,7 +811,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.pause_delay
 		},
 		{
 			"play_stinger",
@@ -793,14 +846,16 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 100,
+			duration = CONFIG.waves.before_rat_ogres.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 3 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.before_rat_ogres.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
@@ -817,7 +872,7 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 120,
+			duration = CONFIG.rat_ogre_wait,
 			condition = function (t)
 				return count_event_breed("skaven_rat_ogre") < 1
 			end
@@ -827,7 +882,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 7
+			duration = CONFIG.after_rat_ogres_delay
 		},
 		{
 			"event_horde",
@@ -856,19 +911,21 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 70,
+			duration = CONFIG.waves.after_rat_ogres.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 4 and
-					count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.after_rat_ogres.patrol_leaders_left and
+					count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
 			"delay",
-			duration = 3
+			duration = CONFIG.objective_delay
 		},
 		{
 			"flow_event",
@@ -876,7 +933,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 10
+			duration = CONFIG.well_attack_delay
 		},
 		{
 			"play_stinger",
@@ -904,7 +961,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -913,9 +970,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -944,7 +1001,7 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"event_horde",
@@ -957,9 +1014,9 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 30,
+			duration = CONFIG.slave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_slave") < 10
+				return count_event_breed("skaven_slave") < CONFIG.slaves_left
 			end
 		},
 		{
@@ -973,13 +1030,14 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.chaos_wait,
 			condition = function (t)
-				return count_event_breed("chaos_marauder") < 3 and count_event_breed("chaos_fanatic") < 3
+				return count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+					count_event_breed("chaos_fanatic") < CONFIG.fanatics_left
 			end
 		},
 		{
@@ -994,13 +1052,14 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.waves.end_wait.wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 14 and count_event_breed("skaven_storm_vermin_commander") < 5
+				return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+					count_event_breed("skaven_storm_vermin_commander") < CONFIG.waves.end_wait.patrol_leaders_left
 			end
 		},
 		{

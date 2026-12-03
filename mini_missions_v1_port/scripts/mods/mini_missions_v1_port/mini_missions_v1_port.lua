@@ -33,6 +33,7 @@ mod.custom_levels = {
 		terror_events = well_watch_terror_events,
 		weighted_random_terror_events = well_watch_random_terror_events,
 		missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
+		level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
 		network_names = {
 			-- The destroyed wells' poison cloud, added below
 			area_damage_templates = {
@@ -54,6 +55,7 @@ mod.custom_levels = {
 		terror_events = waterfront_terror_events,
 		weighted_random_terror_events = waterfront_random_terror_events,
 		missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
+		level_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/level_settings"),
 	},
 	wheat_and_chaff = {
 		display_name = "level_vt1_wheat_and_chaff",
@@ -69,6 +71,7 @@ mod.custom_levels = {
 		terror_events = wheat_and_chaff_terror_events,
 		weighted_random_terror_events = wheat_and_chaff_random_terror_events,
 		missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
+		level_settings = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level_settings"),
 	},
 	black_powder = {
 		display_name = "level_vt1_black_powder",
@@ -84,16 +87,10 @@ mod.custom_levels = {
 		terror_events = black_powder_terror_events,
 		weighted_random_terror_events = black_powder_random_terror_events,
 		missions = mod:dofile("levels/mini_missions_v1_port/black_powder/missions"),
+		level_settings = mod:dofile("levels/mini_missions_v1_port/black_powder/level_settings"),
 	},
 }
 
--- Each level's settings file has the rest: pickups, locations and so on. Editor test runs read it too, so it can't
--- name the mod's conflict directors.
-for key, settings in pairs(mod.custom_levels) do
-	for field, value in pairs(mod:dofile("levels/mini_missions_v1_port/" .. key .. "/level_settings")) do
-		settings[field] = value
-	end
-end
 
 -- The hordes. The Custom Missions mod sets up their weights.
 mod:dofile("levels/mini_missions_v1_port/hordes")

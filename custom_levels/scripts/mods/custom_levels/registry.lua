@@ -25,9 +25,10 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
+-- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen.
 local OWN_FIELDS = {
+	level_settings = true,
 	missions = true,
 	network_names = true,
 	loading_screen = true,
@@ -252,6 +253,11 @@ local function register(owner, declared_key, declared)
 
 	local settings = table.clone(DEFAULT_SETTINGS)
 	local entry = { owner = owner }
+
+	-- A table of more LevelSettings fields, such as a settings file editor test runs read too
+	for field, value in pairs(declared.level_settings or {}) do
+		settings[field] = value
+	end
 
 	for field, value in pairs(declared) do
 		if OWN_FIELDS[field] then

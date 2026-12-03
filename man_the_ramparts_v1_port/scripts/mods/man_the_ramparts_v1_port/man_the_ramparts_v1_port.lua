@@ -80,6 +80,7 @@ local settings = {
 	terror_events = terror_events,
 	weighted_random_terror_events = weighted_random_terror_events,
 	missions = mod:dofile(LEVEL_FOLDER .. "/missions"),
+	level_settings = mod:dofile(LEVEL_FOLDER .. "/level_settings"),
 	conflict_settings = CONFLICT_DIRECTOR_NAME,
 	boss_spawning_method = "hand_placed",
 	boss_events = {
@@ -88,10 +89,6 @@ local settings = {
 		},
 	},
 }
-
-for field, value in pairs(mod:dofile(LEVEL_FOLDER .. "/level_settings")) do
-	settings[field] = value
-end
 
 mod.custom_levels = {
 	[LEVEL_KEY] = settings,
