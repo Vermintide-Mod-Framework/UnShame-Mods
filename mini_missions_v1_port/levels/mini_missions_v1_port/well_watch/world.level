@@ -54250,7 +54250,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 5.121435
+			InterestPointDistance = 6.008557
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -54259,19 +54259,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -10.6696
-				Y = 25.597898
-				Z = 9.403136
+				X = 27.158253
+				Y = 0.093517
+				Z = 4.084118
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.982491
-				X = 0.123491
-				Y = -0.017425
-				Z = 0.138411
+				W = -0.241241
+				X = -0.006773
+				Y = 0.027123
+				Z = 0.970062
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2956
+			TranslationSpeed = 0.2955
 		}
 	}
 	Triggers = [
@@ -158929,48 +158929,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "a9f703ba-13a8-5396-a40c-0d5ba2fef0c8"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_armoured_coach_01_2"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 30.1059703826904
-				Y = -4.08679819107056
-				Z = 0.0469439998269081
-			}
-			Rot = {
-				W = 0.126593992114067
-				X = 0
-				Y = 0
-				Z = 0.991954982280731
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"ferry_lady.enabled" = true
-				"ferry_lady.sitting" = false
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
-		}
-		{
-			Cameras = {
-			}
 			Id = "0aa33ac2-b44c-5557-b777-074efdc1662a"
 			Layer = "Default"
 			Lights = {
@@ -173161,7 +173119,47 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/sewer/sewer_ground_stones_03"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a9f703ba-13a8-5396-a40c-0d5ba2fef0c8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_armoured_coach_01_2"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 30.1059703826904
+				Y = -4.08679819107056
+				Z = 0.0469439998269081
+			}
+			Rot = {
+				W = 0.126593992114067
+				X = 0
+				Y = 0
+				Z = 0.991954982280731
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
 		}
 	]
 	Volumes = [
@@ -307922,38 +307920,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			"ferry_lady.enabled" = true
-			"ferry_lady.sitting" = false
-		}
-		id = "a9f703ba-13a8-5396-a40c-0d5ba2fef0c8"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_armoured_coach_01_2"
-		pos = [
-			30.1059703826904
-			-4.08679819107056
-			0.0469439998269081
-		]
-		rot = [
-			0
-			0
-			0.991954982280731
-			0.126593992114067
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
-	}
-	{
-		cameras = {
-		}
-		data = {
 		}
 		id = "0aa33ac2-b44c-5557-b777-074efdc1662a"
 		lights = {
@@ -318824,6 +318790,36 @@ units = [
 			1
 		]
 		type = "units/architecture/sewer/sewer_ground_stones_03"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a9f703ba-13a8-5396-a40c-0d5ba2fef0c8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_armoured_coach_01_2"
+		pos = [
+			30.1059703826904
+			-4.08679819107056
+			0.0469439998269081
+		]
+		rot = [
+			0
+			0
+			0.991954982280731
+			0.126593992114067
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
 	}
 	{
 		cameras = {
