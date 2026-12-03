@@ -1,0 +1,25 @@
+
+bones = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
+layers = [
+	{
+		default_state = "idle"
+		states = [
+			{
+				animations = [
+					"levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable_idle"
+				]
+				loop_animation = true
+				name = "idle"
+				randomization_type = "every_loop"
+				root_driving = "ignore"
+				speed = "1"
+				state_type = "regular"
+				transitions = [
+				]
+				weights = [
+					"1.0"
+				]
+			}
+		]
+	}
+]

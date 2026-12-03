@@ -569,8 +569,21 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   `Bone004` 3.22 m, from the ground up to the closed door), but the ropes are drawn as modeled. The coach has no
   animation blender: `Unit.set_bones_lod` on it stops the game with "Unit has no animation blender" (an engine
   assertion, which `pcall` doesn't catch). A unit gets a blender from a state machine, and the coach has none, so
-  nothing skins the ropes. The copy's compiled geometry, skin and animation are byte for byte Vermintide 2's coach,
-  which no Vermintide 2 level uses. Not fixed yet.
+  nothing skins the ropes. The copy's compiled geometry, skin and animation are byte for byte Vermintide 2's coach
+  (its `mesh` is the original's), which no Vermintide 2 level uses.
+  The fix (the user asked, 2026-12-04) gives the copy a state machine, as Vermintide 2's Termite windlass has for the
+  chains its arms carry (`termite_windlass_01`): its flow turns the arms with a simple animation, and its state machine
+  drives only the chain bones, with a still "idle" animation of two frames. The blender sets each listed bone in its
+  parent's frame, so the chains ride on the turning arms, and the blender skins them. The copy gets the same:
+  - `prop_armoured_coach_01_enterable.bones`: the four rope bones;
+  - `prop_armoured_coach_01_enterable.state_machine`: one layer with an "idle" state that loops
+    `prop_armoured_coach_01_enterable_idle`;
+  - `prop_armoured_coach_01_enterable_idle.animation` and `.bsi`: the coach's own animation at its first frame (the
+    open door) for every node, held for two frames, with its node tree. `tools/make_coach_rope_animation.py` makes the
+    `.bsi` from the coach's geometry file in the Content;
+  - the unit names the state machine (`animation_state_machine`).
+  The door ends of the ropes (`Bone003`, `Bone004`) are children of `rp_door`, so they follow the door. The winch end
+  `Bone001` moves 9 cm in the coach's animation; the still pose holds it, which the eye can't tell.
 - [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. First run: the countdown passed
   (3.00 s and 3.01 s), and the missions weren't ended, which led to starting them the level's way. Not run again yet:
   - "closing the coach with the player inside completes the level after the countdown":

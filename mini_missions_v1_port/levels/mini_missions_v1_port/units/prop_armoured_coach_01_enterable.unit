@@ -1,4 +1,5 @@
 
+animation_state_machine = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
 data = {
 	door_state = 0
 	extensions = [

@@ -1,0 +1,12 @@
+
+bones = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
+tolerance = {
+	 = [
+		0.001
+		0.001
+		0.001
+		true
+		true
+		false
+	]
+}
