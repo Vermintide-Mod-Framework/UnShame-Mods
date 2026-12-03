@@ -71,6 +71,11 @@ local function setup()
 	AreaSettings[AREA_NAME] = #visible_levels() > 0 and AREA_SETTINGS or nil
 end
 
+-- During a mod reload, this mod has no levels until every mod has loaded again, so the area is taken out until then.
+local function remove_area()
+	AreaSettings[AREA_NAME] = nil
+end
+
 -- Returns the lowest difficulty that every level was beaten on. The area tile's frame shows it, as the other areas'
 -- frames do.
 local function lowest_completed_difficulty(statistics_db, stats_id)
@@ -637,4 +642,5 @@ end)
 
 return {
 	setup = setup,
+	remove_area = remove_area,
 }

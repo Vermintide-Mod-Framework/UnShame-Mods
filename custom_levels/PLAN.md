@@ -129,6 +129,13 @@ For each level, this mod:
 
 Fields that only this mod reads are removed before the settings go into `LevelSettings`.
 
+**Reloading the mods.** `LevelSettings` keeps the levels through a mod reload, and they are added again once every mod
+has loaded. In between, the level mods' packages are unloaded, and with them the materials of the levels' pictures.
+The map could be opened in that time, and it crashed drawing the selected mission's picture
+(`Material level_image_well_watch not found in Gui`). So when this mod unloads, the levels get the game's pictures
+(`level_image_any`, and no small picture, which the game shows as its "any" one), and the Workshop Missions area is
+taken out, since it has no levels until they are added again. A saved area that is missing falls back to Helmgart.
+
 Levels added by mods that don't use this mod stay where they are in the lookups. Players then need the same mods in
 the same order for those levels, as before.
 

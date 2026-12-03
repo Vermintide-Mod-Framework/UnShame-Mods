@@ -47,3 +47,9 @@ mod.on_all_mods_loaded = function ()
 	map.setup()
 	progress.add_test_commands()
 end
+
+-- Menus can be opened while the mods reload, before the levels are added again.
+mod.on_unload = function ()
+	registry.use_game_pictures()
+	map.remove_area()
+end

@@ -509,6 +509,24 @@ local function set_up_hordes()
 	end
 end
 
+-- A mod reload unloads the level mods, and their pictures' materials with them, but LevelSettings keeps the levels
+-- until every mod has loaded again and they are added again. A menu opened in between would crash on a mod's own
+-- picture, so the levels get the game's pictures until then.
+local function use_game_pictures()
+	for level_key, entry in pairs(mod._registered_levels) do
+		local settings = LevelSettings[level_key]
+
+		if entry.level_image_material then
+			settings.level_image = "level_image_any"
+		end
+
+		-- Without a small picture of its own, the game uses its "any" one.
+		if entry.small_level_image_material then
+			settings.small_level_image = nil
+		end
+	end
+end
+
 -- Adds the levels from the custom_levels table of every mod.
 local function register_all()
 	set_up_hordes()
@@ -531,4 +549,5 @@ end
 
 return {
 	register_all = register_all,
+	use_game_pictures = use_game_pictures,
 }
