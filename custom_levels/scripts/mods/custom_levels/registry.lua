@@ -382,13 +382,20 @@ local function register(owner, declared_key, declared)
 		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, entry.small_level_image_material)
 	end
 
-	-- Terror events are set up as the game does its own (terror_event_blueprints.lua).
+	-- Terror events are set up as the game does its own (terror_event_blueprints.lua). Where the game stops on a random
+	-- chunk that names an event the level doesn't have, this logs an error.
 	if entry.terror_events then
-		settings.no_terror_events = false
 		TerrorEventBlueprints[level_key] = entry.terror_events
 		WeightedRandomTerrorEvents[level_key] = entry.weighted_random_terror_events
 
-		for _, chunk in pairs(entry.weighted_random_terror_events or {}) do
+		for chunk_name, chunk in pairs(entry.weighted_random_terror_events or {}) do
+			for i = 1, #chunk, 2 do
+				if not entry.terror_events[chunk[i]] then
+					mod:error("Level '%s' of mod '%s' has a random terror event chunk '%s' with an event it doesn't have: '%s'.",
+						declared_key, owner_name, chunk_name, tostring(chunk[i]))
+				end
+			end
+
 			chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
 		end
 	end

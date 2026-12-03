@@ -86,7 +86,10 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
 - `terror_events` and `weighted_random_terror_events`: the level's terror events and random chunks, the two tables a
   game level's `terror_events_<level>.lua` returns. This mod puts them into `TerrorEventBlueprints` and
   `WeightedRandomTerrorEvents` by the level's key and sets up the chunks' weights, as the game does for its own levels
-  (`settings/terror_event_blueprints.lua`). A level with terror events gets `no_terror_events = false`.
+  (`settings/terror_event_blueprints.lua`). The game reads them by the level's key whenever it needs them: the terror
+  event mixer, the conflict director and the enemy package loader, which preloads the breeds they spawn. Where the game
+  stops on a random chunk that names an event the level doesn't have, this mod logs an error. `no_terror_events` is
+  left alone: the game only reads it at boot, to pick which levels' terror event files to load.
 - `level_settings`: a table of more `LevelSettings` fields, such as a settings file that editor test runs read too.
   The level's own fields win over it.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
