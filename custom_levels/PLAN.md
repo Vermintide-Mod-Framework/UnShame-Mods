@@ -349,6 +349,38 @@ cloud folder, but the cloud folder does have a file from another mod.
 **To check in the game:** whether `Managers.curl` can reach Steam's API in the modded realm. Preview images ship inside
 the mod; there is no way to make a texture from downloaded bytes.
 
+## 6. Achievements
+
+A level mod can give its levels achievements, such as Well Watch's "both wells survive" from Vermintide 1. The mission
+panel shows them under the mission's description, in a way similar to the quest book.
+
+**Declaring them.** A level lists its achievements in an `achievements` field. Each one has:
+
+- an id, unique within the level;
+- a name and a description, as text ids;
+- `goal`, how many times it has to happen. The default is 1. With a goal above 1 the panel shows the progress, X/Y;
+- `hidden`: the panel shows the achievement only once it is complete.
+
+**Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
+achievement's id. It is complete when the count reaches the goal. These statistics are created, kept and saved like the
+statistics for what the player beat (part 4). Their names go into the `statistics` network lookup with the level's
+other names (part 2), so the host can send them to clients.
+
+**Triggering them.** The host adds to the count for every player at once:
+
+- from the level's flow, with the game's "increment all players stats" node
+  (`flow_callback_increment_all_players_stats`), given the statistic's name;
+- from Lua, with a function on the level that does the same.
+
+**The panel.** Under the description, one line per achievement: whether it is complete, its name and, with a goal
+above 1, X/Y. Hidden achievements that aren't complete are left out. This list is new UI written for this mod: the
+quest book's entry widget is about 800 pixels wide with a reward and a claim button, and the mission panel's text is
+about 460 pixels wide. The panel already has the loot objectives and "Completed With" under the description, so the
+list needs room taken from the description or from them.
+
+**Not the game's achievements.** They don't go into `AchievementTemplates`: the game's `AchievementManager` asks the
+backend about rewards for every template, and the quest book shows only the game's categories.
+
 ## Status
 
 Done:
@@ -368,8 +400,9 @@ Done:
 
 Next, in this order:
 
-1. The Workshop page.
-2. Move Red Moon Inn onto this mod.
+1. Achievements (part 6), with Well Watch's "both wells survive" as the first one.
+2. The Workshop page.
+3. Move Red Moon Inn onto this mod.
 
 To check in the game:
 
