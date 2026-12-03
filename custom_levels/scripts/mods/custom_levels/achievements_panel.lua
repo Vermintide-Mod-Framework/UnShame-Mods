@@ -42,8 +42,9 @@ local SCROLLBAR_GAP = 10
 local MASK_EDGE_HEIGHT = 10
 
 -- The box shows the description for this many seconds, then the list. A list that fits shows for LIST_TIME, and one
--- that scrolls until it has scrolled to its end and waited there.
-local DESCRIPTION_TIME = 8
+-- that scrolls until it has scrolled to its end and waited there. A mission without a description always shows the
+-- list.
+local DESCRIPTION_TIME = 4
 local LIST_TIME = 6
 
 -- A list that doesn't fit scrolls on its own this long after it shows or the mouse wheel was last used, at this many
@@ -473,16 +474,20 @@ local function show(window, level_key)
 
 	list_height = math.max(list_height - ENTRY_GAP, 0)
 
-	-- open: whether the box shows the list. time_left: how long the description, or a list that fits, shows before the
-	-- box switches. scroll: how far down the list is scrolled, in pixels, gliding to target. scroll_wait: how long until
-	-- the list scrolls on its own, or leaves its end.
+	local description = window._widgets_by_name.description_text.content.text
+
+	-- keeps_list: whether the box always shows the list, for a mission without a description. open: whether the box
+	-- shows the list. time_left: how long the description, or a list that fits, shows before the box switches. scroll:
+	-- how far down the list is scrolled, in pixels, gliding to target. scroll_wait: how long until the list scrolls on
+	-- its own, or leaves its end.
 	local list = {
 		entries = entries,
-		description = window._widgets_by_name.description_text.content.text,
+		description = description,
 		mask = create_mask_widget(),
 		max_scroll = math.max(list_height - list_size[2], 0),
+		keeps_list = description == "",
 		hovered = false,
-		open = false,
+		open = description == "" and #entries > 0,
 		time_left = DESCRIPTION_TIME,
 		scroll = 0,
 		target = 0,
@@ -531,7 +536,8 @@ local function show_description(window)
 end
 
 -- Scrolls a list that doesn't fit: with the mouse wheel while the counter is hovered, and on its own. Once it has
--- waited at its end, the description shows again, or, while the counter is hovered, the list goes back to its top.
+-- waited at its end, the description shows again, or the list goes back to its top while the counter is hovered or
+-- when the mission has no description.
 local function scroll_list(window, input_service, dt)
 	local list = window._custom_levels_achievement_list
 	local wheel = list.hovered and input_service:get("scroll_axis")[2] or 0
@@ -549,7 +555,7 @@ local function scroll_list(window, input_service, dt)
 				if list.target == list.max_scroll then
 					list.scroll_wait = AUTO_SCROLL_END_WAIT
 				end
-			elseif list.hovered then
+			elseif list.hovered or list.keeps_list then
 				list.target = 0
 				list.scroll_wait = AUTO_SCROLL_DELAY
 			else
@@ -573,8 +579,8 @@ local function scroll_list(window, input_service, dt)
 	end
 end
 
--- Switches the box between the description and the list after a while, shows the list while the counter is hovered,
--- and scrolls a list that doesn't fit. Called every frame.
+-- Switches the box between the description and the list after a while, shows the list while the counter is hovered
+-- or when the mission has no description, and scrolls a list that doesn't fit. Called every frame.
 local function handle_input(window, input_service, dt)
 	local list = window._custom_levels_achievement_list
 
@@ -597,7 +603,7 @@ local function handle_input(window, input_service, dt)
 			if not list.open then
 				show_list(window)
 			end
-		else
+		elseif not list.keeps_list then
 			show_description(window)
 		end
 	end
@@ -608,7 +614,7 @@ local function handle_input(window, input_service, dt)
 		return
 	end
 
-	if hovered then
+	if hovered or list.keeps_list then
 		return
 	end
 

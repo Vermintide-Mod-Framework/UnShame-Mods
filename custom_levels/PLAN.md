@@ -405,9 +405,11 @@ entry, and the counter goes under it, in the row the panel otherwise leaves empt
 the painting scraps' place: custom missions have none, so the game shows "x0" there.
 
 **The list.** The description's 200-pixel box switches between the mission's description and the list on its own
-(the user asked, so that it works with any input, a gamepad included): the description shows for 8 seconds, then the
+(the user asked, so that it works with any input, a gamepad included): the description shows for 4 seconds, then the
 list. A list that fits shows for 6 seconds; one that scrolls shows until it has scrolled to its end and waited there.
-Then the description shows again, and so on. Picking another mission starts over with its description.
+Then the description shows again, and so on. Picking another mission starts over with its description. A mission
+without a description (its text is empty) always shows the list, and a list that scrolls goes back to its top after
+its end wait (the user asked).
 
 While the counter is hovered (the user asked for hover rather than a click), the box shows the list and keeps it, and
 the symbol's frame lights up (`achievement_symbol_book_glow_1`), as the quest book does. When the cursor leaves the
@@ -428,7 +430,8 @@ on an edge where more of the list is past it, and the list's text and check mark
   Moving the cursor to the list would leave the counter and hide it.
 - It scrolls on its own (the user asked): 2 seconds after the list shows, or after the wheel was last used, it moves
   down at 25 pixels a second. At the bottom it waits 2 seconds. Then the description shows again, or, while the
-  counter is hovered, the list glides back to the top and starts again after the same 2-second wait.
+  counter is hovered or when the mission has no description, the list glides back to the top and starts again after
+  the same 2-second wait.
 - The game's thin scrollbar (`UIWidgets.create_scrollbar`, 6 pixels wide as in the item customization window) is on
   the right of the box (the user asked). It only shows where the list is: its thumb is as long, against the bar, as
   the box against the whole list. It can't be dragged, since the list hides when the cursor leaves the counter. The
@@ -509,7 +512,8 @@ To check in the game:
   - The counter sits under the completed difficulty, says how many are complete, and its symbol looks right next to
     the game's loot icons. Its frame lights up on hover.
   - The box switches between the description and the list on its own, with the mouse and with a gamepad. Hovering
-    over the counter shows the list and keeps it; moving off it shows the description again.
+    over the counter shows the list and keeps it; moving off it shows the description again. Every third test
+    mission has no description and shows only its list.
   - The long name shrinks to its line, and the descriptions wrap under the names.
   - A list that doesn't fit has a scrollbar, scrolls on its own after 2 seconds and with the mouse wheel over the
     counter, and is cut off at the box's edges, faded where more of it is past them.
