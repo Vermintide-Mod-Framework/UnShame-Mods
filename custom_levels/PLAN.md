@@ -321,8 +321,9 @@ The panel on the right shows, for the mission under the cursor:
 The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
 missions have none. For custom missions this mod shows them without the loot counters.
 
-The button is the game's default button (`UIWidgets.create_default_button`), 150 by 44 with text size 24, in the
-panel's top right corner, 20 pixels in from each edge, beside the mission's picture. The grid of loot counters is for
+The button is the game's default button (`UIWidgets.create_default_button`) as the crafting window's Apply button
+has it: 150 by 42, text size 18, and without the side ornaments, which are 70 pixels high and stuck out of a button
+this small. It is in the panel's top right corner, 20 pixels in from each edge, beside the mission's picture. The grid of loot counters is for
 tomes and grimoires, and the bottom of the panel, where the window's layout keeps a place for a select button
 (`select_button`), has "Completed With" (the user said not to use the grid). It plays the game's button sounds
 (`play_gui_lobby_button_01_difficulty_confirm_hover` and `_click`), as the older mission window's select button does.

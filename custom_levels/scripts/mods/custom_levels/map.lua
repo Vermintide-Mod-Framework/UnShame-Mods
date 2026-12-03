@@ -33,10 +33,12 @@ local MAX_LABEL_LINES = 3
 -- The pager sits under the bottom row.
 local PAGER_Y = -320
 
--- The Mod Page button sits in the mission panel's top right corner, beside the mission's picture.
-local MOD_PAGE_BUTTON_SIZE = { 150, 44 }
+-- The Mod Page button sits in the mission panel's top right corner, beside the mission's picture. It is the size of
+-- the crafting window's Apply button (pc_apply_button in hero_window_crafting_inventory_console_definitions.lua), a
+-- default button too small for the side ornaments, which are 70 pixels high.
+local MOD_PAGE_BUTTON_SIZE = { 150, 42 }
 local MOD_PAGE_BUTTON_POSITION = { -20, -20, 10 }
-local MOD_PAGE_FONT_SIZE = 24
+local MOD_PAGE_FONT_SIZE = 18
 
 local AREA_SETTINGS = {
 	name = AREA_NAME,
@@ -603,9 +605,9 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function
 	func(self, ...)
 
 	self._custom_pager_widgets = create_pager_widgets()
-	-- As the older mission window's select button, which is hidden with a gamepad
+	-- As the crafting window's Apply button: hidden with a gamepad, and without the side ornaments
 	self._custom_mod_page_button = UIWidget.init(UIWidgets.create_default_button("custom_levels_mod_page_button",
-		MOD_PAGE_BUTTON_SIZE, nil, nil, mod:localize("mod_page_button"), MOD_PAGE_FONT_SIZE, nil, nil, nil, true))
+		MOD_PAGE_BUTTON_SIZE, nil, nil, mod:localize("mod_page_button"), MOD_PAGE_FONT_SIZE, nil, nil, nil, true, true))
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
