@@ -154,17 +154,17 @@ mod:hook("LevelTransitionHandler", "needs_level_load", function (func, self, ...
 	return func(self, ...)
 end)
 
--- The level the player was told about, so that the chat says it once while the game is left.
-local told_level_key
+-- The missing level whose chat message has been shown, so that it is shown once while the game is left.
+local shown_missing_level_key
 
 mod:hook("GameModeManager", "wanted_transition", function (func, self, ...)
 	local level_key = Managers.level_transition_handler and missing_host_level(Managers.level_transition_handler)
 
 	if not level_key then
-		told_level_key = nil
+		shown_missing_level_key = nil
 	else
-		if told_level_key ~= level_key then
-			told_level_key = level_key
+		if shown_missing_level_key ~= level_key then
+			shown_missing_level_key = level_key
 
 			local workshop_id = level_key:match("^(%d+)_")
 
