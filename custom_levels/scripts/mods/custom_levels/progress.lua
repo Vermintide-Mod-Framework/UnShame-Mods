@@ -181,9 +181,7 @@ local function find_level(name)
 end
 
 -- For testing: completes or clears an achievement for the local player, or sets its count, and saves it.
-mod:command("achievement", "<level> <achievement> [count] - completes a custom level's achievement for you, or clears "
-	.. "it if it is complete; with a count, sets its count. The level is its key or its name, such as well_watch",
-	function (level_name, achievement_id, count)
+local function change_achievement(level_name, achievement_id, count)
 	local statistics_db = Managers.player and Managers.player:statistics_db()
 	local stats = statistics_db and statistics_db.statistics[local_stats_id()]
 
@@ -236,8 +234,18 @@ mod:command("achievement", "<level> <achievement> [count] - completes a custom l
 	keep(statistics_db)
 	mod:echo("%s, %s: %d/%d. Pick the mission again on the map to see it.", entry.name, achievement.id, value,
 		achievement.goal)
-end)
+end
+
+-- The command is only there for players who have the Developer Tools mod.
+local function add_test_commands()
+	if get_mod("dev_tools") then
+		mod:command("achievement", "<level> <achievement> [count] - completes a custom level's achievement for you, or "
+			.. "clears it if it is complete; with a count, sets its count. The level is its key or its name, such as "
+			.. "well_watch", change_achievement)
+	end
+end
 
 return {
 	load = load,
+	add_test_commands = add_test_commands,
 }

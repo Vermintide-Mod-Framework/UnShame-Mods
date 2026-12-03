@@ -409,7 +409,8 @@ for the difficulty.
 level's achievement and saves it. Without a count it makes an incomplete achievement complete, and a complete one 0
 again; with a count it sets that count. The level is its key or the name its mod gave it, such as `well_watch`; when
 two mods have a level of that name, it needs the key. Without a known achievement id it lists the level's ids. It
-counts for this player only, without the host, so it is for checking the panel, not the counting.
+counts for this player only, without the host, so it is for checking the panel, not the counting. The command is only
+added when the Developer Tools mod (`dev_tools`) is loaded (the user asked), once all mods have loaded.
 
 **Not the game's achievements.** They don't go into `AchievementTemplates`: the game's `AchievementManager` asks the
 backend about rewards for every template, and the quest book shows only the game's categories.

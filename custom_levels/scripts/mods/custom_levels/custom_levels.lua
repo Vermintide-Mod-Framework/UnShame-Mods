@@ -26,8 +26,8 @@ local mod = get_mod("custom_levels")
 -- An achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the panel shows
 -- the count. A hidden one is shown only once it is complete. The host counts one for every player in the game with
 -- my_level:increment_achievement("no_deaths"), or from the level's flow with the game's "increment all players stats"
--- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths". For testing, the chat command
--- /achievement my_level no_deaths completes or clears it for the local player.
+-- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths". For testing, with the Developer
+-- Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the local player.
 
 mod:dofile("scripts/mods/custom_levels/texts")
 
@@ -45,4 +45,5 @@ mod.on_all_mods_loaded = function ()
 	registry.register_all()
 	lookups.use_own_order()
 	map.setup()
+	progress.add_test_commands()
 end
