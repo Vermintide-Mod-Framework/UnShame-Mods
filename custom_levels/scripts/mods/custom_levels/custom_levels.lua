@@ -14,6 +14,19 @@ local mod = get_mod("custom_levels")
 -- add returns the level, whose key is the one the game knows it by: the mod's Workshop id and the given name, for
 -- example "3846702734_my_level". mod.levels:get, update and remove find and change a level. The text ids are looked up
 -- in the level mod's localization file. The levels are registered once all mods have loaded.
+--
+-- A level can have achievements, which the mission panel lists under its description:
+--
+--   achievements = {
+--     { id = "no_deaths", name = "my_achievement_name", description = "my_achievement_description" },
+--     { id = "kill_ogres", name = "...", description = "...", goal = 10 },
+--     { id = "secret", name = "...", description = "...", hidden = true },
+--   },
+--
+-- An achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the panel shows
+-- the count. A hidden one is shown only once it is complete. The host counts one for every player in the game with
+-- my_level:increment_achievement("no_deaths"), or from the level's flow with the game's "increment all players stats"
+-- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths".
 
 mod:dofile("scripts/mods/custom_levels/texts")
 

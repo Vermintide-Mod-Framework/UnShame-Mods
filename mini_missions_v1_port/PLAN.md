@@ -642,6 +642,15 @@ asked for each level's name, description, icon, loading screen and other meta to
     (rare events) are kept, as Vermintide 1 had them.
   - Kept out of `level_settings.lua`, as editor test runs read it and the Content doesn't have the mod's directors. Test
     runs still use the default director, so they can place patrols and crash the same way.
+- [x] Well Watch's achievements (the user asked, 2026-12-03), through Custom Missions' `achievements`: Vermintide 1's
+  "Not On Your Watch (Nightmare)" and "Not On Your Watch (Cataclysm)", "Complete Well Watch without either of the wells
+  being poisoned" (Vermintide 1's Steam achievements, whose names and description are only on Steam). Vermintide 1
+  counted one when the game was won on its difficulty (`harder`, `hardest`) or higher and the hidden
+  `well_watch_keep_wells_alive` mission's counter was 0 (`achievement_templates.lua`). Vermintide 2's missions have no
+  such counter, so the mod counts in Lua: the host notes when the flow turns on a well's poison cloud
+  (`AreaDamageSystem.enable_area_damage`), and when the level is completed it counts each achievement whose difficulty
+  the game is on or above. `harder` and `hardest` are Champion and Legend here, so the names say those.
+  - [ ] For the user in the game: the checks in Custom Missions' plan (Status, "To check in the game").
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
   (2026-12-02).

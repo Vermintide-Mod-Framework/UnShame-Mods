@@ -43,6 +43,19 @@ local well_watch = mod.levels:add("well_watch", {
 			"area_dot_damage_courtyard_well_hack",
 		},
 	},
+	-- Counted below
+	achievements = {
+		{
+			id = "not_on_your_watch_champion",
+			name = "achievement_vt1_not_on_your_watch_champion",
+			description = "achievement_vt1_not_on_your_watch_description",
+		},
+		{
+			id = "not_on_your_watch_legend",
+			name = "achievement_vt1_not_on_your_watch_legend",
+			description = "achievement_vt1_not_on_your_watch_description",
+		},
+	},
 })
 
 mod.levels:add("waterfront", {
@@ -195,6 +208,44 @@ mod:hook_safe(AreaDamageExtension, "hot_join_sync", function (self, peer_id)
 
 		network_manager.network_transmit:send_rpc("rpc_enable_area_damage", peer_id,
 			network_manager:level_object_id(self.unit), true)
+	end
+end)
+
+-- Well Watch's achievements are Vermintide 1's: winning on a difficulty or higher without a well being poisoned. They
+-- were for Nightmare and Cataclysm, Vermintide 1's harder and hardest difficulties, which are Champion and Legend here.
+local WELL_WATCH_ACHIEVEMENT_DIFFICULTIES = {
+	not_on_your_watch_champion = "harder",
+	not_on_your_watch_legend = "hardest",
+}
+
+-- Whether a well has been poisoned in the current game. Only the host knows.
+local well_poisoned = false
+
+mod.on_game_state_changed = function (status, state_name)
+	if status == "enter" and state_name == "StateIngame" then
+		well_poisoned = false
+	end
+end
+
+-- The level's flow poisons a well by turning on its cloud, which only the host does.
+mod:hook_safe("AreaDamageSystem", "enable_area_damage", function (self, unit, enable)
+	if enable and ScriptUnit.extension(unit, "area_damage_system").area_damage_template == WELL_POISON_TEMPLATE then
+		well_poisoned = true
+	end
+end)
+
+-- The host counts the achievements when the players win.
+mod:hook_safe("GameModeManager", "complete_level", function (self)
+	if self:level_key() ~= well_watch.key or well_poisoned then
+		return
+	end
+
+	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
+
+	for id, difficulty in pairs(WELL_WATCH_ACHIEVEMENT_DIFFICULTIES) do
+		if difficulty_rank >= DifficultySettings[difficulty].rank then
+			well_watch:increment_achievement(id)
+		end
 	end
 end)
 

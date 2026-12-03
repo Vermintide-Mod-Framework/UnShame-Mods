@@ -23,7 +23,8 @@ at the host's indices:
 
 - The levels themselves, in `level_keys` and `mission_ids`.
 - What the game takes from a level: its terror events' flow events (`terror_flow_events`), its `locations` and its
-  `music_won_state` (`music_group_states`), and the missions in its `missions` field (`mission_names`).
+  `music_won_state` (`music_group_states`), the missions in its `missions` field (`mission_names`), and its
+  achievements' statistics (`statistics`), which `rpc_increment_stat` sends.
 - Anything else a level lists in its `network_names` field, by lookup: area damage templates, sounds, effects,
   pickups, buffs, breeds and so on. Only the loadout lookups are refused (`traits`, `properties`, `weapon_skins`,
   `cosmetics`, `hero_names`, `equipment_slots`).
@@ -57,6 +58,7 @@ words in the game's Lua.
 | `sound_events` | `sound_event`, 9 bits | 512 | not counted |
 | music states, with each level's `music_won_state` | `music_group_states`, 7 bits | 128 | not counted |
 | `statistics_path_names` | `statistics_path_lookup`, 10 bits | 1024 | not counted |
+| `statistics` | `rpc_increment_stat`'s parameter; its type wasn't read | ? | about 60 in the source |
 | `area_damage_templates` | a field of a game object; its type wasn't matched | ? | ? |
 
 `interactions` is the only one known to be close to full. `terror_flow_events` has room for about 140 more, shared by
@@ -74,7 +76,7 @@ What is read from the config and what is assumed:
 The exact counts come from the game's console:
 
 ```lua
-for _, n in ipairs({"interactions","mutator_templates","terror_flow_events","level_keys","mission_ids","mission_names","locations","objective_lists","sound_events","statistics_path_names","area_damage_templates"}) do print(n, #NetworkLookup[n]) end
+for _, n in ipairs({"interactions","mutator_templates","terror_flow_events","level_keys","mission_ids","mission_names","locations","objective_lists","sound_events","statistics_path_names","statistics","area_damage_templates"}) do print(n, #NetworkLookup[n]) end
 ```
 
 ## Reading the config again

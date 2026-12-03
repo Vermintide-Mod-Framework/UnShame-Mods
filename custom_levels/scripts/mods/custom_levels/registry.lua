@@ -26,8 +26,9 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
 -- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
--- loading_screen is the material of the level's loading screen.
+-- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 local OWN_FIELDS = {
+	achievements = true,
 	level_settings = true,
 	missions = true,
 	network_names = true,
@@ -75,9 +76,12 @@ local LOADOUT_LOOKUPS = {
 	equipment_slots = true,
 }
 
--- Collects a level's network names by lookup: the ones it lists, plus its missions, flow events, locations and music
--- won state. Loadout lookups and lookups the game doesn't have are skipped.
-local function level_network_names(owner_name, level_key, declared, settings, missions, terror_events)
+-- The mission panel has room for this many achievements.
+local MAX_ACHIEVEMENTS = 4
+
+-- Collects a level's network names by lookup: the ones it lists, plus its missions, flow events, locations, music
+-- won state and achievement statistics. Loadout lookups and lookups the game doesn't have are skipped.
+local function level_network_names(owner_name, level_key, declared, settings, missions, terror_events, achievements)
 	local names = {}
 
 	local function add(lookup_name, name)
@@ -116,7 +120,48 @@ local function level_network_names(owner_name, level_key, declared, settings, mi
 		add("music_group_states", settings.music_won_state)
 	end
 
+	for _, achievement in ipairs(achievements or {}) do
+		add("statistics", achievement.statistic)
+	end
+
 	return names
+end
+
+-- Returns a level's achievements, each with the name of the statistic it counts in. If one of them is wrong, this
+-- logs an error and returns nil.
+local function level_achievements(owner_name, declared_key, level_key, declared)
+	if #declared > MAX_ACHIEVEMENTS then
+		mod:error("Level '%s' of mod '%s' has %d achievements. The mission panel has room for %d.", declared_key,
+			owner_name, #declared, MAX_ACHIEVEMENTS)
+		return nil
+	end
+
+	local achievements = {}
+	local ids = {}
+
+	for i, achievement in ipairs(declared) do
+		local id = achievement.id
+		local goal = achievement.goal or 1
+
+		if type(id) ~= "string" or ids[id] or type(achievement.name) ~= "string" or type(goal) ~= "number"
+			or goal < 1 or goal % 1 ~= 0 then
+			mod:error("Level '%s' of mod '%s' has a wrong achievement: each one needs an id of its own, a name and a goal of 1 or more.",
+				declared_key, owner_name)
+			return nil
+		end
+
+		ids[id] = true
+		achievements[i] = {
+			id = id,
+			name = achievement.name,
+			description = achievement.description,
+			goal = goal,
+			hidden = achievement.hidden or false,
+			statistic = level_key .. "_" .. id,
+		}
+	end
+
+	return achievements
 end
 
 -- The names of the levels' pictures that are their mods' own, as keys.
@@ -225,8 +270,42 @@ end
 local added_levels = {}
 local levels_registered = false
 
+-- A level from mod.levels.
+local Level = {}
+
+Level.__index = Level
+
+-- Adds 1 to an achievement's count for every player in the game. Only the host counts: on a client this does nothing.
+function Level:increment_achievement(id)
+	local entry = mod._registered_levels[self.key]
+	local achievement
+
+	for _, level_achievement in ipairs(entry and entry.achievements or {}) do
+		if level_achievement.id == id then
+			achievement = level_achievement
+		end
+	end
+
+	if not achievement then
+		self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))
+		return
+	end
+
+	local network_manager = Managers.state.network
+	local player = Managers.player:local_player()
+
+	if not (network_manager and network_manager.is_server and player) then
+		return
+	end
+
+	-- As the game's "increment all players stats" flow node does
+	Managers.player:statistics_db():increment_stat(player:stats_id(), achievement.statistic)
+	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat",
+		NetworkLookup.statistics[achievement.statistic])
+end
+
 -- A mod's levels, as mod.levels. Each level is a table: name, the mod's key for it; key, the key the game knows it by;
--- mod; and definition, its fields.
+-- mod; and definition, its fields. It has the methods of Level.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels
@@ -259,12 +338,12 @@ function ModLevels:add(name, definition)
 		return nil
 	end
 
-	local level = {
+	local level = setmetatable({
 		name = name,
 		key = game_level_key(self._mod, name),
 		mod = self._mod,
 		definition = definition,
-	}
+	}, Level)
 
 	self._levels[name] = level
 	added_levels[#added_levels + 1] = level
@@ -353,8 +432,10 @@ local function register(owner, declared_key, declared)
 
 	settings.level_id = level_key
 
+	entry.achievements = declared.achievements and level_achievements(owner_name, declared_key, level_key,
+		declared.achievements)
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
-		entry.missions, entry.terror_events)
+		entry.missions, entry.terror_events, entry.achievements)
 
 	-- Missions are added to the game's, named as the game names its own (settings/missions.lua).
 	for name, mission in pairs(entry.missions or {}) do
@@ -404,6 +485,10 @@ local function register(owner, declared_key, declared)
 	added_keys[level_key] = true
 	mod._registered_levels[level_key] = entry
 	add_statistics(level_key)
+
+	for _, achievement in ipairs(entry.achievements or {}) do
+		add_statistic(achievement.statistic)
+	end
 end
 
 -- Sets up the weights of every horde that level mods added to HordeCompositions, as the game does for its own

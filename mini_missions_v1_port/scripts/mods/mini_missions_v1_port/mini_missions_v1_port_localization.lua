@@ -123,4 +123,15 @@ return {
 	location_bridge_underbelly = {
 		en = "The Underbelly",
 	},
+	-- Well Watch's achievements, Vermintide 1's "Not On Your Watch (Nightmare)" and "(Cataclysm)" with Vermintide 2's
+	-- difficulty names
+	achievement_vt1_not_on_your_watch_champion = {
+		en = "Not On Your Watch (Champion)",
+	},
+	achievement_vt1_not_on_your_watch_legend = {
+		en = "Not On Your Watch (Legend)",
+	},
+	achievement_vt1_not_on_your_watch_description = {
+		en = "Complete Well Watch without either of the wells being poisoned.",
+	},
 }

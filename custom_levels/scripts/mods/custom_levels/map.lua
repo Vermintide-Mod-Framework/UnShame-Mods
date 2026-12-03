@@ -3,6 +3,8 @@ local mod = get_mod("custom_levels")
 -- Shows the custom levels on the map. The area screen gets a Workshop Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
 
+local achievements_panel = mod:dofile("scripts/mods/custom_levels/achievements_panel")
+
 local AREA_NAME = "workshop_levels"
 
 local AREA_DEFINITIONS = "scripts/ui/views/start_game_view/windows/definitions/start_game_window_area_selection_console_v2_definitions"
@@ -395,10 +397,13 @@ local function change_page(window, page_index)
 end
 
 -- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
--- objectives. Custom missions show them without the loot counters.
+-- objectives. Custom missions show them without the loot counters, and with their achievements.
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
 	if not mod._registered_levels[level_settings.level_id] or level_settings.loot_objectives then
-		return func(self, level_settings, ...)
+		func(self, level_settings, ...)
+		achievements_panel.show(self, level_settings.level_id)
+
+		return
 	end
 
 	local widgets_by_name = self._widgets_by_name
@@ -412,6 +417,7 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function
 
 	self:_sync_completed_difficulty(0, entry_width, level_settings)
 	self:_sync_hero_completion(level_settings)
+	achievements_panel.show(self, level_settings.level_id)
 end)
 
 -- End screen
@@ -531,7 +537,10 @@ local function shows_pager(window)
 end
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
-	add_pager_scenegraph(local_require(MISSION_DEFINITIONS).scenegraph_definition)
+	local scenegraph_definition = local_require(MISSION_DEFINITIONS).scenegraph_definition
+
+	add_pager_scenegraph(scenegraph_definition)
+	achievements_panel.add_scenegraph(scenegraph_definition)
 
 	func(self, ...)
 

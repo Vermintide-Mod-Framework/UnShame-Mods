@@ -362,12 +362,17 @@ the mod; there is no way to make a texture from downloaded bytes.
 A level mod can give its levels achievements, such as Well Watch's "both wells survive" from Vermintide 1. The mission
 panel shows them under the mission's description, in a way similar to the quest book.
 
-**Declaring them.** A level lists its achievements in an `achievements` field. Each one has:
+**Declaring them.** A level lists its achievements in an `achievements` field, in the order the panel shows them. Each
+one has:
 
 - an id, unique within the level;
-- a name and a description, as text ids;
+- a name and a description, as text ids. The description is optional;
 - `goal`, how many times it has to happen. The default is 1. With a goal above 1 the panel shows the progress, X/Y;
 - `hidden`: the panel shows the achievement only once it is complete.
+
+A level can have four at most, which is what the panel has room for. If any of a level's achievements is wrong (no id,
+an id twice, no name, a goal below 1 or not a whole number), or there are more than four, an error says so and the
+level is added without them.
 
 **Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
 achievement's id. It is complete when the count reaches the goal. These statistics are created, kept and saved like the
@@ -377,14 +382,27 @@ other names (part 2), so the host can send them to clients.
 **Triggering them.** The host adds to the count for every player at once:
 
 - from the level's flow, with the game's "increment all players stats" node
-  (`flow_callback_increment_all_players_stats`), given the statistic's name;
-- from Lua, with a function on the level that does the same.
+  (`flow_callback_increment_all_players_stats`), given the statistic's name, `<level key>_<id>`;
+- from Lua, with `level:increment_achievement(id)` on the level `mod.levels:add` returned. It counts for the host and
+  sends `rpc_increment_stat` to the clients, as the flow node does. On a client it does nothing, so level code can call
+  it everywhere.
 
-**The panel.** Under the description, one line per achievement: whether it is complete, its name and, with a goal
-above 1, X/Y. Hidden achievements that aren't complete are left out. This list is new UI written for this mod: the
-quest book's entry widget is about 800 pixels wide with a reward and a claim button, and the mission panel's text is
-about 460 pixels wide. The panel already has the loot objectives and "Completed With" under the description, so the
-list needs room taken from the description or from them.
+**The panel.** Under the description, one line per achievement, 30 pixels high: a checkbox, ticked once it is complete,
+and its name, with " (X/Y)" after it when its goal is above 1, as the quest book writes a count. Hovering over a line
+shows the achievement's description, with the game's `tooltip_text` pass; with a gamepad there is no hover, so the
+description isn't shown. Hidden achievements that aren't complete are left out. The checkbox is the weave window's: a
+black square in `menu_frame_06` with `matchmaking_checkbox` as the tick, both drawn by the map's renderer already.
+
+This list is new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a reward and a
+claim button, and the mission panel's text is about 460 pixels wide. The list takes the bottom of the description's
+200-pixel box, and the description is drawn in the rest of it. The game shrinks the description's font to fit its box
+(`dynamic_font_size_word_wrap`). The lines are drawn with the panel's loot objectives, and the code is in
+`achievements_panel.lua`.
+
+**Well Watch's achievements** (Vermintide 1 Mini-Missions) are Vermintide 1's "Not On Your Watch (Nightmare)" and
+"(Cataclysm)", for winning on that difficulty or higher without a well being poisoned. The mod counts them in Lua: the
+host notes when the level's flow turns on a well's poison cloud, and when the players win it counts the achievements
+for the difficulty.
 
 **Not the game's achievements.** They don't go into `AchievementTemplates`: the game's `AchievementManager` asks the
 backend about rewards for every template, and the quest book shows only the game's categories.
@@ -405,12 +423,13 @@ Done:
   level the player doesn't have. The lobby browser lists lobbies on missing missions with their Workshop page.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
+- Achievements: declaring them, their statistics, counting them from Lua or flow, and the list in the mission panel.
+  Well Watch has Vermintide 1's two.
 
 Next, in this order:
 
-1. Achievements (part 6), with Well Watch's "both wells survive" as the first one.
-2. The Workshop page.
-3. Move Red Moon Inn onto this mod.
+1. The Workshop page.
+2. Move Red Moon Inn onto this mod.
 
 To check in the game:
 
@@ -434,3 +453,9 @@ To check in the game:
 - With a host who has Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts, and a client who has only
   Mini-Missions: in Well Watch the client sees the objectives, the wells' health bars, the location names and a
   destroyed well's poison cloud.
+- Achievements, in Well Watch:
+  - the mission panel lists both, unticked, under the description, which shrinks to fit above them; hovering over one
+    shows its description;
+  - winning on Champion without losing a well ticks "Not On Your Watch (Champion)" for every player, host and clients,
+    and it is still ticked after restarting the game;
+  - losing a well, or winning on Veteran, ticks neither; winning on Legend or Cataclysm ticks both.
