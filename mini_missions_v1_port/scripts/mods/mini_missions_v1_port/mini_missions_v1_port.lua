@@ -92,10 +92,12 @@ local CONFLICT_SETTINGS = {
 -- The Custom Missions mod adds the levels to the game and its map. They are shown in a group named after this mod.
 -- Each level's name, description, map picture, loading screen and conflict settings are Vermintide 1's, and its settings
 -- file has the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs
--- read it and the Content doesn't have the mod's conflict directors.
+-- read it and the Content doesn't have the mod's conflict directors. The terror events are Lua files in the level's
+-- folder, which editor test runs load too.
 mod.custom_levels = {}
 
 for key, folder in pairs(LEVELS) do
+	local terror_events, weighted_random_terror_events = unpack(mod:dofile(folder .. "/terror_events"))
 	local settings = {
 		display_name = "level_vt1_" .. key,
 		description_text = "level_vt1_" .. key .. "_description",
@@ -103,7 +105,8 @@ for key, folder in pairs(LEVELS) do
 		level_image = "level_image_" .. key,
 		level_image_material = "materials/ui/level_images/" .. key,
 		group_order = MAP_ORDER[key],
-		no_terror_events = false,
+		terror_events = terror_events,
+		weighted_random_terror_events = weighted_random_terror_events,
 	}
 
 	for field, value in pairs(mod:dofile(folder .. "/level_settings")) do
@@ -115,18 +118,6 @@ for key, folder in pairs(LEVELS) do
 	end
 
 	mod.custom_levels[key] = settings
-end
-
--- The game sends these numbers between players, so players only agree on them if they have the same mods that add to
--- these lists, loaded in the same order.
-local function add_to_lookup(lookup, name)
-	if rawget(lookup, name) then
-		return
-	end
-
-	local index = #lookup + 1
-	lookup[index] = name
-	lookup[name] = index
 end
 
 -- The hordes. The game sets up each horde's weights when it loads its own (conflict_settings.lua), so the mod does that
@@ -156,35 +147,9 @@ for _, composition in pairs(HordeCompositions) do
 	end
 end
 
--- The missions
-local missions = mod:dofile("levels/mini_missions_v1_port/missions")
-
-for name in pairs(missions) do
-	add_to_lookup(NetworkLookup.mission_names, name)
-end
-
--- The terror events, by the key the level was declared with. The game sets up the random chunks' weights when it loads
--- its own (terror_event_blueprints.lua).
-local level_terror_events = {}
-
-for key, folder in pairs(LEVELS) do
-	local terror_events, weighted_random_terror_events = unpack(mod:dofile(folder .. "/terror_events"))
-
-	level_terror_events[key] = { terror_events, weighted_random_terror_events }
-
-	for _, chunk in pairs(weighted_random_terror_events) do
-		chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
-	end
-
-	-- The flow events the terror events send to the level, which the host also sends to the clients
-	for _, event in pairs(terror_events) do
-		for _, element in ipairs(event) do
-			if element.flow_event_name and not element.disable_network_send then
-				add_to_lookup(NetworkLookup.terror_flow_events, element.flow_event_name)
-			end
-		end
-	end
-end
+-- The missions. The Custom Missions mod adds them, the terror events' flow events, the locations and the well's poison
+-- cloud below to the game's network lists.
+mod:dofile("levels/mini_missions_v1_port/missions")
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
 -- with a breed) and is false for anything else. A well (target type poison_well, as Vermintide 1's) is seen the way the
@@ -268,15 +233,6 @@ AreaDamageTemplates.templates[WELL_POISON_TEMPLATE] = {
 	},
 	client = AreaDamageTemplates.templates.globadier_area_dot_damage.client,
 }
-
-add_to_lookup(NetworkLookup.area_damage_templates, WELL_POISON_TEMPLATE)
-
--- The levels' locations, which the flow's location volumes send between players
-for _, settings in pairs(mod.custom_levels) do
-	for _, location in ipairs(settings.locations or {}) do
-		add_to_lookup(NetworkLookup.locations, location)
-	end
-end
 
 -- With the Developer Tools mod loaded, the log shows what each wait in Well Watch's event was waiting for when it runs
 -- its full length: how many of each breed the event has alive, which is what the waits count, then every living enemy
@@ -370,8 +326,8 @@ mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_k
 	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
 end)
 
--- The game knows the levels by the keys the Custom Missions mod gives them, so the terror events and loading screens are
--- added by those keys once it has loaded.
+-- The game knows the levels by the keys the Custom Missions mod gives them, so the loading screens are added by those
+-- keys once it has loaded.
 mod.on_all_mods_loaded = function ()
 	local custom_levels = get_mod("custom_levels")
 
@@ -383,7 +339,6 @@ mod.on_all_mods_loaded = function ()
 	for key in pairs(LEVELS) do
 		local level_key = custom_levels.level_key(mod, key)
 
-		TerrorEventBlueprints[level_key], WeightedRandomTerrorEvents[level_key] = unpack(level_terror_events[key])
 		loading_screens[level_key] = "loading_screen_" .. key
 		mod_level_keys[level_key] = true
 	end

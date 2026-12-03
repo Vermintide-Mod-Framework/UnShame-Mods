@@ -1,33 +1,99 @@
 local mod = get_mod("custom_levels")
 
--- Keeps the indices of custom levels in the network lookups the same as the host's.
+-- Keeps the indices of the custom levels' names in the network lookups the same as the host's: the levels, and the
+-- missions, terror event flow events, locations and area damage templates they bring.
 --
--- Every player's lookups start with the same entries: the game's levels, then levels from mods that don't use this
--- mod. The custom levels come after them. A host puts its custom levels there sorted by key, and lists them in the
--- lobby data. A client copies the host's list slot by slot when it joins.
+-- Every player's lookups start with the same entries: the game's, then those of mods that don't use this mod. The
+-- custom levels' names come after them. A host puts its own names there, sorted, and lists them in the lobby data. A
+-- client copies the host's lists slot by slot when it joins.
 
-local LOOKUP_NAMES = { "level_keys", "mission_ids" }
+-- Returns the set of this player's custom level keys.
+local function level_names()
+	return mod.levels
+end
 
--- The lobby data key that holds the host's custom levels, in order, separated by commas.
-local LOBBY_DATA_KEY = "custom_levels"
+-- Returns the set of flow events that the custom levels' terror events send to the clients.
+local function flow_event_names()
+	local names = {}
 
--- Fills the slot of a host level that this player doesn't have. No level has this name, so it can't be loaded.
+	for level_key in pairs(mod.levels) do
+		for _, event in pairs(TerrorEventBlueprints[level_key] or {}) do
+			for _, element in ipairs(event) do
+				if element.flow_event_name and not element.disable_network_send then
+					names[element.flow_event_name] = true
+				end
+			end
+		end
+	end
+
+	return names
+end
+
+-- Returns the set of the custom levels' locations.
+local function location_names()
+	local names = {}
+
+	for level_key in pairs(mod.levels) do
+		for _, location in ipairs(LevelSettings[level_key].locations) do
+			names[location] = true
+		end
+	end
+
+	return names
+end
+
+-- The groups of lookups that this mod fills. The lookups in a group share one order. Each group has the lobby data
+-- key that holds the host's list, and a function that returns the names this player has for it, as the keys of a
+-- table. Missions and area damage templates aren't kept per level, so every mission and template that isn't in the
+-- game's lookup is counted. The names come from the tables the game makes these lookups from (network_lookup.lua).
+local GROUPS = {
+	{
+		lookups = { "level_keys", "mission_ids" },
+		lobby_data_key = "custom_levels",
+		names = level_names,
+	},
+	{
+		lookups = { "mission_names" },
+		lobby_data_key = "custom_levels_mission_names",
+		names = function () return Missions end,
+	},
+	{
+		lookups = { "terror_flow_events" },
+		lobby_data_key = "custom_levels_terror_flow_events",
+		names = flow_event_names,
+	},
+	{
+		lookups = { "locations" },
+		lobby_data_key = "custom_levels_locations",
+		names = location_names,
+	},
+	{
+		lookups = { "area_damage_templates" },
+		lobby_data_key = "custom_levels_area_damage_templates",
+		names = function () return AreaDamageTemplates.templates end,
+	},
+}
+
+-- Fills the slot of a name the host has and this player doesn't. Nothing has this name.
 local PLACEHOLDER_PREFIX = "custom_levels_missing_"
 
--- The length of each lookup before the custom levels. It is kept through mod reloads, when the lookups still have
--- the custom levels in them.
+-- The length of each lookup before the custom levels' names. It is kept through mod reloads, when the lookups still
+-- have those names in them.
 local base_lengths = mod:persistent_table("base_lengths")
 
--- The custom levels in the order they are in the lookups now.
-local current_order = {}
+-- The names each group has in its lookups now, in order, by group
+local current_orders = {}
 
 -- A table with as many entries as level_keys has before the custom levels. The lobby hash only reads its length.
 local base_level_keys
 
--- Saves the length of each lookup before any custom level is added.
+-- Saves the length of each lookup before any custom level's name is added. Level mods leave these lookups to this
+-- mod, so this is the length the game made them with.
 local function save_base_lengths()
-	for _, name in ipairs(LOOKUP_NAMES) do
-		base_lengths[name] = base_lengths[name] or #NetworkLookup[name]
+	for _, group in ipairs(GROUPS) do
+		for _, name in ipairs(group.lookups) do
+			base_lengths[name] = base_lengths[name] or #NetworkLookup[name]
+		end
 	end
 
 	base_level_keys = {}
@@ -51,20 +117,26 @@ local function replace_entries(lookup, first_index, names)
 	end
 end
 
-local function use_order(order)
-	for _, name in ipairs(LOOKUP_NAMES) do
+local function use_order(group, order)
+	for _, name in ipairs(group.lookups) do
 		replace_entries(NetworkLookup[name], base_lengths[name] + 1, order)
 	end
 
-	current_order = order
+	current_orders[group] = order
 end
 
--- Returns the keys of this player's custom levels, sorted.
-local function own_order()
+-- Returns this player's names for a group, sorted. Names the game's part of the lookup already has are left out.
+local function own_order(group)
+	local first_lookup = NetworkLookup[group.lookups[1]]
+	local base_length = base_lengths[group.lookups[1]]
 	local order = {}
 
-	for level_key in pairs(mod.levels) do
-		order[#order + 1] = level_key
+	for name in pairs(group.names()) do
+		local index = rawget(first_lookup, name)
+
+		if not (index and index <= base_length) then
+			order[#order + 1] = name
+		end
 	end
 
 	table.sort(order)
@@ -72,30 +144,39 @@ local function own_order()
 	return order
 end
 
--- Returns the order that matches a host's list: the host's levels slot by slot, with placeholders for the ones this
--- player doesn't have, then this player's other levels.
-local function host_order(host_list)
+-- Returns the order that matches a host's list: the host's names slot by slot, with placeholders for the ones this
+-- player doesn't have, then this player's other names.
+local function host_order(group, host_list)
+	local own = own_order(group)
+	local has = {}
+
+	for _, name in ipairs(own) do
+		has[name] = true
+	end
+
 	local order = {}
 	local listed = {}
 
-	for level_key in string.gmatch(host_list, "[^,]+") do
+	for name in string.gmatch(host_list, "[^,]+") do
 		local index = #order + 1
-		order[index] = mod.levels[level_key] and level_key or PLACEHOLDER_PREFIX .. index
-		listed[level_key] = true
+		order[index] = has[name] and name or PLACEHOLDER_PREFIX .. index
+		listed[name] = true
 	end
 
-	for _, level_key in ipairs(own_order()) do
-		if not listed[level_key] then
-			order[#order + 1] = level_key
+	for _, name in ipairs(own) do
+		if not listed[name] then
+			order[#order + 1] = name
 		end
 	end
 
 	return order
 end
 
--- Puts the custom levels into the lookups in this player's own order.
+-- Puts the custom levels' names into the lookups in this player's own order.
 local function use_own_order()
-	use_order(own_order())
+	for _, group in ipairs(GROUPS) do
+		use_order(group, own_order(group))
+	end
 end
 
 -- The lobby hash includes the number of level keys. The hash is made with the number from before the custom levels,
@@ -121,23 +202,26 @@ mod:hook_safe(LobbyHost, "init", function ()
 end)
 
 mod:hook(LobbyHost, "set_lobby_data", function (func, self, lobby_data_table, ...)
-	lobby_data_table[LOBBY_DATA_KEY] = table.concat(current_order, ",")
+	for _, group in ipairs(GROUPS) do
+		lobby_data_table[group.lobby_data_key] = table.concat(current_orders[group] or {}, ",")
+	end
 
 	return func(self, lobby_data_table, ...)
 end)
 
 -- A client takes the host's order when it joins the lobby, before it connects to the host's game. A host without this
--- mod lists no levels, so the client keeps its own order.
+-- mod lists no names, so the client keeps its own order.
 mod:hook(LobbyClient, "update", function (func, self, ...)
 	local old_state = self.state
 
 	func(self, ...)
 
 	if self.state == LobbyState.JOINED and old_state ~= LobbyState.JOINED then
-		local host_list = self:lobby_data(LOBBY_DATA_KEY) or ""
+		for _, group in ipairs(GROUPS) do
+			use_order(group, host_order(group, self:lobby_data(group.lobby_data_key) or ""))
+		end
 
-		use_order(host_order(host_list))
-		mod:info("Custom levels follow the host's order: %s", table.concat(current_order, ", "))
+		mod:info("Custom levels follow the host's order: %s", table.concat(current_orders[GROUPS[1]], ", "))
 	end
 end)
 

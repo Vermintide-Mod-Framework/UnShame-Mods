@@ -61,6 +61,10 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
 - `group`: the name of the map row the mission is in. Without it, the name of the level's mod.
 - `group_order`: sorts the missions in a group. Missions without it come first, then they are sorted by key.
 - `hidden`: keeps the mission off the map, which is what hub levels like the inn need.
+- `terror_events` and `weighted_random_terror_events`: the level's terror events and random chunks, the two tables a
+  game level's `terror_events_<level>.lua` returns. This mod puts them into `TerrorEventBlueprints` and
+  `WeightedRandomTerrorEvents` by the level's key and sets up the chunks' weights, as the game does for its own levels
+  (`settings/terror_event_blueprints.lua`). A level with terror events gets `no_terror_events = false`.
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
 the game's `Localize` look them up there.
@@ -72,7 +76,8 @@ For each level, this mod:
 
 - fills in the `LevelSettings` fields the level leaves out, with defaults that suit a level whose resources are in its
   mod's own package, and sets `level_id` to the key, like the game does for its own levels;
-- adds the level to `NetworkLookup.level_keys` and `NetworkLookup.mission_ids`;
+- adds the level to `NetworkLookup.level_keys` and `NetworkLookup.mission_ids`, and its other names to the network
+  lookups (see "The other names" in part 2);
 - creates the statistics the game keeps for every level in `UnlockableLevels` (`managers/backend/statistics_definitions*.lua`):
   completions per hero, per career and difficulty (`completed_career_levels`), the highest difficulty beaten, the
   collectibles, and the mission streak of the careers that have one.
@@ -111,6 +116,23 @@ the custom levels have to match between the host and each client.
 
 The client reads the lobby data when it joins the Steam lobby, before it connects to the host's game. Invites and
 friend joins also join the lobby, so they get the list too.
+
+### The other names
+
+A level brings other names that the game sends as indices in a lookup. This mod adds them to the lookups and keeps
+them in the host's order the same way, with a list in the lobby data for each lookup. It takes the names from the
+tables the game makes these lookups from (`network_lookup/network_lookup.lua`), leaving out names the game's part of
+the lookup already has:
+
+- `mission_names`: every mission in `Missions`. Missions aren't kept per level, so this counts every mission a mod
+  adds.
+- `terror_flow_events`: the flow events of the custom levels' terror events, except those with
+  `disable_network_send`. The host sends them to the clients when a terror event triggers one.
+- `locations`: the custom levels' `locations`, which the level's location volumes send between players.
+- `area_damage_templates`: every template in `AreaDamageTemplates.templates`, such as a level's poison cloud.
+
+Level mods add the missions and templates to `Missions` and `AreaDamageTemplates.templates` and leave the lookups to
+this mod. Entries a mod adds to one of these lookups itself once all mods have loaded are replaced.
 
 ### Players missing a level
 
@@ -272,6 +294,8 @@ Done:
 - Keeping and saving what the player beat.
 - Players missing a level: sharing which missions each player has, refusing votes, failing joins, and leaving a
   level the player doesn't have.
+- The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
+  damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
 
 Next, in this order:
 
@@ -297,3 +321,6 @@ To check in the game:
     Workshop item.
 - With two players who both have Test Level, and one of them has another level mod the other doesn't: the indices
   match and a test mission can be played together.
+- With a host who has Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts, and a client who has only
+  Mini-Missions: in Well Watch the client sees the objectives, the wells' health bars, the location names and a
+  destroyed well's poison cloud.

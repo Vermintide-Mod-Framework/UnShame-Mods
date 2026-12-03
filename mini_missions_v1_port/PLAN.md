@@ -183,7 +183,8 @@ Rules for every step:
     has every step they use, and `count_breed` as `TerrorEventUtils.count_breed`. Its hordes are one composition for each
     difficulty, whose weights `conflict_settings.lua` sets up at load, so the mod does that for its own. They are Lua files
     in the mod's levels folder, which editor test runs load too: `levels/mini_missions_v1_port/hordes.lua` and
-    `missions.lua`, and `well_watch/terror_events.lua`. The mod adds their names to the game's network lists.
+    `missions.lua`, and `well_watch/terror_events.lua`. The Custom Missions mod adds the terror events by the level's key,
+    and their names to the game's network lists, in the host's order.
   - [x] Grimalackt's Onslaught: two rat ogre spawns next to the event's own in `courtyard_rolling_event`, on every difficulty, so
     the event has three (from trueg/vermintide-mod-pack, `mods/commands/onslaught.lua`, lines 1248-1338). Onslaught's
     bigger `event_courtyard_extra_spice` and `_big_spice` were dropped (2026-12-02, the user's choice).
@@ -328,7 +329,8 @@ Rules for every step:
 - [x] A destroyed well's poison cloud: the game crashed when a well was destroyed (2026-12-01, "no area_damage_template
   called area_dot_damage_courtyard_well_hack"). The level flow starts the cloud of Vermintide 2's
   `units/gameplay/poison_wind/poison_wind`, whose data names that template, which Vermintide 2 no longer has. The mod
-  adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates` and to the network list of templates.
+  adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates`, and the Custom Missions mod adds it to
+  the network list of templates.
   Not yet seen in the game. Editor test runs don't load the mod, so a destroyed well still crashes them.
 - [x] The cloud's effect: the game then crashed at the cloud's start (2026-12-01, "Particle effect ... not loaded"). The
   units' data names `fx/wpnfx_poison_wind_globe_impact_bigger`, which a level package has to list, as Vermintide 2's
@@ -348,8 +350,8 @@ Rules for every step:
   test runner (`dev_tools`), which the mod adds when that mod is loaded. Run it with `/test well_watch`, or
   `dev_tools/tools/run_tests.ps1 -Suite well_watch`.
 - [x] Well Watch's three locations (`location_courtyard_leftwell`, `_rightwell`, `_courtyard`), which the flow registers:
-  in `well_watch/level_settings.lua`, from which the game makes its network list of locations in test runs, and the mod
-  adds them to it. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.
+  in `well_watch/level_settings.lua`, from which the game makes its network list of locations in test runs, and the
+  Custom Missions mod adds them to it in the game. Their names, "Tenement's Well", "Burgher's Mansion Well" and "The Courtyard", are the mod's texts.
 - [x] Left out of the flow, as they stop the game or log an error and do nothing: the two `level_mix_courtyard` Wwise
   state nodes (Vermintide 2 has no such state group) and turning on the object set `flow_leave`, which is empty in both
   games (Vermintide 2's editor leaves empty sets out of the level). A save from an editor that had the level open from

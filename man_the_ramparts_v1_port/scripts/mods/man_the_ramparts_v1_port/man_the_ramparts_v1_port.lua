@@ -65,7 +65,8 @@ ConflictDirectors[CONFLICT_DIRECTOR_NAME] = director
 -- name, description, map picture, loading screen and conflict settings are Vermintide 1's, and its settings file has
 -- the rest (pickups, locations and so on). The conflict settings are kept out of that file, as editor test runs read it
 -- and the Content doesn't have the mod's conflict director. Bosses spawn at the level's boss gizmos, and at most one
--- rat ogre, as in Vermintide 1.
+-- rat ogre, as in Vermintide 1. The terror events are a Lua file in the level's folder, which editor test runs load too.
+local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
 local settings = {
 	display_name = "level_vt1_" .. LEVEL_KEY,
 	description_text = "level_vt1_" .. LEVEL_KEY .. "_description",
@@ -73,7 +74,8 @@ local settings = {
 	level_image = "level_image_" .. LEVEL_KEY,
 	level_image_material = "materials/ui/level_images/" .. LEVEL_KEY,
 	group_order = MAP_ORDER,
-	no_terror_events = false,
+	terror_events = terror_events,
+	weighted_random_terror_events = weighted_random_terror_events,
 	conflict_settings = CONFLICT_DIRECTOR_NAME,
 	boss_spawning_method = "hand_placed",
 	boss_events = {
@@ -90,18 +92,6 @@ end
 mod.custom_levels = {
 	[LEVEL_KEY] = settings,
 }
-
--- The game sends these numbers between players, so players only agree on them if they have the same mods that add to
--- these lists, loaded in the same order.
-local function add_to_lookup(lookup, name)
-	if rawget(lookup, name) then
-		return
-	end
-
-	local index = #lookup + 1
-	lookup[index] = name
-	lookup[name] = index
-end
 
 -- The hordes. The game sets up each horde's weights when it loads its own (conflict_settings.lua), so the mod does that
 -- for every horde without weights yet. The Mini-Missions mod defines the same hordes, so whichever of the two mods
@@ -130,32 +120,9 @@ for _, composition in pairs(HordeCompositions) do
 	end
 end
 
--- The missions
-for name in pairs(mod:dofile("levels/man_the_ramparts_v1_port/missions")) do
-	add_to_lookup(NetworkLookup.mission_names, name)
-end
-
--- The terror events. The game sets up the random chunks' weights when it loads its own
--- (terror_event_blueprints.lua).
-local terror_events, weighted_random_terror_events = unpack(mod:dofile(LEVEL_FOLDER .. "/terror_events"))
-
-for _, chunk in pairs(weighted_random_terror_events) do
-	chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
-end
-
--- The flow events the terror events send to the level, which the host also sends to the clients
-for _, event in pairs(terror_events) do
-	for _, element in ipairs(event) do
-		if element.flow_event_name and not element.disable_network_send then
-			add_to_lookup(NetworkLookup.terror_flow_events, element.flow_event_name)
-		end
-	end
-end
-
--- The level's locations, which the flow's location volumes send between players
-for _, location in ipairs(settings.locations or {}) do
-	add_to_lookup(NetworkLookup.locations, location)
-end
+-- The missions. The Custom Missions mod adds them, the terror events' flow events and the locations to the game's
+-- network lists.
+mod:dofile("levels/man_the_ramparts_v1_port/missions")
 
 -- The level ends as in Vermintide 1. When every player is in an end area, the level is completed first, which sends
 -- lua_level_completed_triggered to the area's unit, and the game is won 0.4 seconds later. Vermintide 2 is won at once
@@ -192,8 +159,8 @@ mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_k
 	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
 end)
 
--- The game knows the level by the key the Custom Missions mod gives it, so the terror events and loading screen are
--- added by that key once it has loaded.
+-- The game knows the level by the key the Custom Missions mod gives it, so the end and the loading screen use that key
+-- once it has loaded.
 mod.on_all_mods_loaded = function ()
 	local custom_levels = get_mod("custom_levels")
 
@@ -203,8 +170,6 @@ mod.on_all_mods_loaded = function ()
 	end
 
 	mod_level_key = custom_levels.level_key(mod, LEVEL_KEY)
-	TerrorEventBlueprints[mod_level_key] = terror_events
-	WeightedRandomTerrorEvents[mod_level_key] = weighted_random_terror_events
 end
 
 -- The level's, mission's and locations' texts, from Vermintide 1: every text of the mod's localization file but its
