@@ -10,7 +10,11 @@ The loading screen is Vermintide 1's own 1920 by 1080 DXT1 texture, from the lev
 Vermintide 2's loading view draws (materials/ui/loading_screens/<name>, with a loading_screen material). The mod's package
 lists the material, and the mod passes its name to LoadingView.texture_resource_loaded, as the Red Moon Inn does.
 
+The lobby browser's picture is cut from the same picture, made 97 by 58 with a black edge, as Vermintide 2's small level
+pictures are (small_level_image and small_level_image_material). --small-only writes only that one.
+
   port_level_images.py <Vermintide 1 dir> <mod dir> <name> --atlas-uv U0 V0 U1 V1 --mask <png> --loading-package <package>
+  port_level_images.py <Vermintide 1 dir> <mod dir> <name> --atlas-uv U0 V0 U1 V1 --small-only
 """
 import argparse, os, struct, zlib
 
@@ -20,6 +24,10 @@ import vt1_bundles
 
 LEVEL_IMAGES_MATERIAL = 'materials/ui/ui_1080p_level_images_console'
 PICTURE_SIZE = 180
+# The size of Vermintide 2's small level pictures, which the lobby browser shows (gui_level_images_atlas), and the
+# width of their black edge
+SMALL_PICTURE_SIZE = (97, 58)
+SMALL_PICTURE_EDGE = 2
 
 
 def dds_rgba(dds, box=None):
@@ -141,17 +149,18 @@ def write_png(path, rows):
                 chunk(b'IDAT', zlib.compress(raw, 9)) + chunk(b'IEND', b''))
 
 
-def cover(pixels, size):
-    """pixels scaled to cover a size by size square, centred and cut to it, averaging the pixels each covers."""
+def cover(pixels, out_width, out_height):
+    """pixels scaled to cover an out_width by out_height rectangle, centred and cut to it, averaging the pixels each
+    covers."""
     height, width = len(pixels), len(pixels[0])
-    scale = min(width, height) / size
-    x0, y0 = (width - size * scale) / 2, (height - size * scale) / 2
+    scale = min(width / out_width, height / out_height)
+    x0, y0 = (width - out_width * scale) / 2, (height - out_height * scale) / 2
     out = []
 
-    for y in range(size):
+    for y in range(out_height):
         row = []
 
-        for x in range(size):
+        for x in range(out_width):
             xs = range(int(x0 + x * scale), max(int(x0 + x * scale) + 1, int(x0 + (x + 1) * scale)))
             ys = range(int(y0 + y * scale), max(int(y0 + y * scale) + 1, int(y0 + (y + 1) * scale)))
             covered = [pixels[min(sy, height - 1)][min(sx, width - 1)] for sy in ys for sx in xs]
@@ -192,9 +201,8 @@ def gui_material(texture):
             'textures': {'diffuse_map': texture}, 'variables': {}}
 
 
-def level_picture(vt1_dir, mod_dir, name, uv, mask_path):
-    """Writes the map picture: gui/1080p/single_textures/level_images/level_image_<name>.png and its .texture, and
-    materials/ui/level_images/<name>.material. Returns the level_image and level_image_material to declare."""
+def atlas_picture(vt1_dir, uv):
+    """The picture at uv in Vermintide 1's console atlas of level pictures, as rows of (r, g, b, a)."""
     material_type, texture_type = vt1_bundles.name_hash('material'), vt1_bundles.name_hash('texture')
     key = (material_type, vt1_bundles.name_hash(LEVEL_IMAGES_MATERIAL))
     material = port_unit.resources_anywhere(vt1_dir, {key})[key]
@@ -203,19 +211,45 @@ def level_picture(vt1_dir, mod_dir, name, uv, mask_path):
     atlas = next(iter(textures.values()))
     height, width = struct.unpack_from('<II', atlas, 12)
     u0, v0, u1, v1 = uv
-    picture = dds_rgba(atlas, (round(u0 * width), round(v0 * height), round(u1 * width), round(v1 * height)))
-    mask = read_png(mask_path)
-    picture = cover(picture, PICTURE_SIZE)
-    picture = [[(r, g, b, mask[y][x][3]) for x, (r, g, b, _) in enumerate(row)] for y, row in enumerate(picture)]
+    return dds_rgba(atlas, (round(u0 * width), round(v0 * height), round(u1 * width), round(v1 * height)))
 
-    image = 'level_image_%s' % name
+
+def write_picture(mod_dir, image, material_name, picture):
+    """Writes a picture as gui/1080p/single_textures/level_images/<image>.png with its .texture, and
+    materials/ui/level_images/<material_name>.material, which draws it by the name image. Returns the material."""
     texture = 'gui/1080p/single_textures/level_images/%s' % image
     os.makedirs(os.path.dirname(os.path.join(mod_dir, texture)), exist_ok=True)
     write_png(os.path.join(mod_dir, texture + '.png'), picture)
     write(os.path.join(mod_dir, texture + '.texture'), sjson.dumps(gui_texture(texture, True)))
-    material_resource = 'materials/ui/level_images/%s' % name
+    material_resource = 'materials/ui/level_images/%s' % material_name
     write(os.path.join(mod_dir, material_resource + '.material'), sjson.dumps({image: gui_material(texture)}))
-    return image, material_resource
+    return material_resource
+
+
+def level_picture(vt1_dir, mod_dir, name, uv, mask_path):
+    """Writes the map picture: gui/1080p/single_textures/level_images/level_image_<name>.png and its .texture, and
+    materials/ui/level_images/<name>.material. Returns the level_image and level_image_material to declare."""
+    mask = read_png(mask_path)
+    picture = cover(atlas_picture(vt1_dir, uv), PICTURE_SIZE, PICTURE_SIZE)
+    picture = [[(r, g, b, mask[y][x][3]) for x, (r, g, b, _) in enumerate(row)] for y, row in enumerate(picture)]
+
+    image = 'level_image_%s' % name
+    return image, write_picture(mod_dir, image, name, picture)
+
+
+def small_level_picture(vt1_dir, mod_dir, name, uv):
+    """Writes the lobby browser's picture, as Vermintide 2's small level pictures are: 97 by 58, with a black edge 2
+    pixels wide. Its files are level_image_<name>_small and materials/ui/level_images/<name>_small.material. Returns the
+    small_level_image and small_level_image_material to declare."""
+    picture = cover(atlas_picture(vt1_dir, uv), SMALL_PICTURE_SIZE[0] - 2 * SMALL_PICTURE_EDGE,
+                    SMALL_PICTURE_SIZE[1] - 2 * SMALL_PICTURE_EDGE)
+    black_row = [(0, 0, 0, 255)] * SMALL_PICTURE_SIZE[0]
+    edge = [(0, 0, 0, 255)] * SMALL_PICTURE_EDGE
+    picture = ([black_row] * SMALL_PICTURE_EDGE + [edge + row + edge for row in picture] +
+               [black_row] * SMALL_PICTURE_EDGE)
+
+    image = 'level_image_%s_small' % name
+    return image, write_picture(mod_dir, image, name + '_small', picture)
 
 
 def loading_screen(vt1_dir, mod_dir, name, package):
@@ -252,10 +286,21 @@ def main():
     parser.add_argument('--atlas-uv', nargs=4, type=float, required=True,
                         help='the picture\'s uv00 and uv11 in gui_level_images_console_atlas, as the game\'s compiled script has them (the '
                              'released source code\'s are for another layout)')
-    parser.add_argument('--mask', required=True, help='a 180 by 180 RGBA PNG whose alpha is the map\'s octagon')
-    parser.add_argument('--loading-package', required=True,
+    parser.add_argument('--mask', help='a 180 by 180 RGBA PNG whose alpha is the map\'s octagon')
+    parser.add_argument('--loading-package',
                         help='the level\'s loading screen package, as resource_packages/loading_screens/loading_bg_courtyard')
+    parser.add_argument('--small-only', action='store_true',
+                        help='write only the lobby browser\'s picture, for a level whose other pictures are done')
     args = parser.parse_args()
+
+    small_image, small_material = small_level_picture(args.vt1_dir, args.mod_dir, args.name, args.atlas_uv)
+    print('small_level_image = "%s"\nsmall_level_image_material = "%s"' % (small_image, small_material))
+
+    if args.small_only:
+        return
+
+    if not args.mask or not args.loading_package:
+        parser.error('--mask and --loading-package are needed without --small-only')
 
     image, material = level_picture(args.vt1_dir, args.mod_dir, args.name, args.atlas_uv, args.mask)
     loading = loading_screen(args.vt1_dir, args.mod_dir, args.name, args.loading_package)

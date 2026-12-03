@@ -23,13 +23,15 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 
 -- These fields are only read by this mod, so they are kept out of LevelSettings:
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
--- a group, and level_image_material is the material that holds the level's picture. terror_events and
--- weighted_random_terror_events are the level's terror events and random chunks.
+-- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
+-- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
+-- random chunks.
 local OWN_FIELDS = {
 	hidden = true,
 	group = true,
 	group_order = true,
 	level_image_material = true,
+	small_level_image_material = true,
 	terror_events = true,
 	weighted_random_terror_events = true,
 }
@@ -37,6 +39,10 @@ local OWN_FIELDS = {
 -- The files that create the UI renderers which draw mission pictures: the in-game UI (the map, the victory screen, the
 -- lobby browser and the mission vote) and the level end view's score screen.
 local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
+
+-- The file that creates the UI renderer which draws the small mission pictures: the in-game UI, for the lobby browser's
+-- list of games.
+local SMALL_LEVEL_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
 local vmf = get_mod("VMF")
 
@@ -174,6 +180,14 @@ local function register(owner, declared_key, declared)
 		for _, creator in ipairs(LEVEL_IMAGE_RENDERER_CREATORS) do
 			vmf.inject_materials(owner, creator, entry.level_image_material)
 		end
+	end
+
+	-- The lobby browser shows a small picture only if the game knows its texture name
+	-- (LevelHelper.get_small_level_image), and the "?" picture otherwise. A picture of the mod's own is added to the
+	-- game's textures that aren't in an atlas, which VMF's custom textures aren't counted among.
+	if entry.small_level_image_material and settings.small_level_image then
+		UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
+		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, entry.small_level_image_material)
 	end
 
 	-- The terror events are set up as the game sets up its own levels' (terror_event_blueprints.lua).

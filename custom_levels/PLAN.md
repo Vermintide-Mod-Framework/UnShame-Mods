@@ -58,6 +58,12 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   creates it: `ingame_ui` for the in-game UI, which draws the map, the victory screen, the lobby browser and the
   mission vote, and `level_end_view_base` for the score screen. A renderer without the material crashes when it
   draws the picture, so level mods don't add the picture to renderers themselves.
+- `small_level_image`: the mission's small picture (97 by 58, with a black edge 2 pixels wide, as the game's are), which
+  the lobby browser's list of games shows. Without it, or when the game doesn't know the texture's name
+  (`LevelHelper.get_small_level_image`), the list shows a "?" picture.
+- `small_level_image_material`: the material that holds a small picture of the mod's own. This mod adds the picture's
+  name to the game's textures that aren't in an atlas (`UIAtlasHelper.add_standalone_texture_by_name`), as VMF's
+  custom textures aren't counted there, and adds the material to the in-game UI's renderer.
 - `group`: the name of the map row the mission is in. Without it, the name of the level's mod.
 - `group_order`: sorts the missions in a group. Missions without it come first, then they are sorted by key.
 - `hidden`: keeps the mission off the map, which is what hub levels like the inn need.
