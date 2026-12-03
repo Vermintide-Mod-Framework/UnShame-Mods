@@ -65,13 +65,10 @@ mod.statistic_paths = statistics
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
 mod.levels = {}
 
--- The network lookups of what players carry: their items, weapons' traits, properties and skins, cosmetics, heroes and
--- equipment slots. A level never adds to them, so a level can't list names for them in network_names, and they are
--- left to the mods that add weapons and careers.
+-- The network lookups of players' loadouts: weapons' traits, properties and skins, cosmetics, heroes and equipment
+-- slots. A level never adds to them, so a level can't list names for them in network_names, and they are left to the
+-- mods that add weapons and careers. Items aren't among them, as a level can have its own, such as a torch.
 mod.loadout_network_lookups = {
-	item_names = true,
-	item_template_names = true,
-	inventory_packages = true,
 	traits = true,
 	properties = true,
 	weapon_skins = true,

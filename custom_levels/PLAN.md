@@ -143,10 +143,10 @@ custom levels' names for them from the same places:
 
 Everything else a level brings is in tables the game doesn't keep per level, such as `Missions`, so a level lists the
 names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,
-effects, pickups, buffs, hazards, objectives, and a boss with its own breed and attacks. So every lookup can be listed
-there except those of what players carry, which a level never adds to: `item_names`, `item_template_names`,
-`inventory_packages`, `traits`, `properties`, `weapon_skins`, `cosmetics`, `hero_names` and `equipment_slots`. They are
-left to the mods that add weapons and careers, and names a level lists for them are left out with an error:
+effects, pickups, items such as a torch, buffs, hazards, objectives, and a boss with its own breed and attacks. So
+every lookup can be listed there except those of players' loadouts, which a level never adds to: `traits`,
+`properties`, `weapon_skins`, `cosmetics`, `hero_names` and `equipment_slots`. They are left to the mods that add
+weapons and careers, and names a level lists for them are left out with an error:
 
 ```lua
 network_names = {
