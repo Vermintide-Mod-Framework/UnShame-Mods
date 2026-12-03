@@ -604,8 +604,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   the game: the lobby browser's list shows them.
 - [x] Loading screens: Vermintide 1's own 1920 by 1080 pictures, as they are, frame included. The game loads a loading
   screen package by name (`resource_packages/loading_screens/<loading_ui_package_name>`). Whether it finds one in a
-  mod's bundle is unknown, so, as the Red Moon Inn does, the levels keep the default package and the mod hooks
-  `LoadingView.texture_resource_loaded` to draw its own material, which the mod's package has.
+  mod's bundle is unknown, so, as the Red Moon Inn does, the levels keep the default package and draw their own
+  material, which the mod's package has. Each level names it in its `loading_screen` field, and Custom Missions hooks
+  `LoadingView.texture_resource_loaded` for it.
   - Well Watch's is the user's screenshot of the courtyard (2026-12-02), `tools/loading_screen_well_watch_source.webp`,
     with the game's dark bands at the top and the bottom: `tools/make_loading_screen.py <Content folder> well_watch`
     writes the PNG, as the Red Moon Inn's tool does for the inn.

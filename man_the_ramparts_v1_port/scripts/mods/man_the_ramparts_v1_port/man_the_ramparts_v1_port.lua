@@ -81,6 +81,7 @@ local settings = {
 	level_name = LEVEL_FOLDER .. "/world",
 	level_image = "level_image_" .. LEVEL_KEY,
 	level_image_material = "materials/ui/level_images/" .. LEVEL_KEY,
+	loading_screen = "loading_screen_" .. LEVEL_KEY,
 	group_order = MAP_ORDER,
 	terror_events = terror_events,
 	weighted_random_terror_events = weighted_random_terror_events,
@@ -135,10 +136,11 @@ end
 -- lua_level_completed_triggered to the area's unit, and the game is won 0.4 seconds later. Vermintide 2 is won at once
 -- and doesn't send the event.
 local LEVEL_COMPLETE_DELAY = 0.4
-local mod_level_key = nil
 
 mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, round_started, dt, t, ...)
-	if self._level_key ~= mod_level_key or script_data.disable_gamemode_end then
+	local custom_levels = get_mod("custom_levels")
+
+	if not (custom_levels and custom_levels.level_owner(self._level_key) == mod) or script_data.disable_gamemode_end then
 		return func(self, round_started, dt, t, ...)
 	end
 
@@ -156,43 +158,8 @@ mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, r
 	return func(self, round_started, dt, t, ...)
 end)
 
--- The loading screen's material (materials/ui/loading_screens), which the mod's package has
-mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
-		optional_loading_ui_package_name, ...)
-	if level_key == mod_level_key then
-		optional_loading_ui_package_name = "loading_screen_" .. LEVEL_KEY
-	end
-
-	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
-end)
-
--- The game knows the level by the key the Custom Missions mod gives it, so the end and the loading screen use that key
--- once it has loaded.
 mod.on_all_mods_loaded = function ()
-	local custom_levels = get_mod("custom_levels")
-
-	if not custom_levels then
+	if not get_mod("custom_levels") then
 		mod:error("Vermintide 1 Man the Ramparts needs the Custom Missions mod.")
-		return
-	end
-
-	mod_level_key = custom_levels.level_key(mod, LEVEL_KEY)
-end
-
--- The level's, mission's and locations' texts, from Vermintide 1: every text of the mod's localization file but its
--- description
-local TEXTS = {}
-
-for text_id in pairs(mod:dofile("scripts/mods/man_the_ramparts_v1_port/man_the_ramparts_v1_port_localization")) do
-	if text_id ~= "mod_description" then
-		TEXTS[text_id] = true
 	end
 end
-
-mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	if TEXTS[text_id] then
-		return mod:localize(text_id)
-	end
-
-	return func(self, text_id, ...)
-end)

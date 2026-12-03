@@ -76,7 +76,14 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   (`settings/terror_event_blueprints.lua`). A level with terror events gets `no_terror_events = false`.
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
-the game's `Localize` look them up there.
+the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too
+(`mod_name` and `mod_description` excepted, which VMF reads for each mod).
+
+- `loading_screen`: the material of the level's own loading screen, which the level mod's package has. This mod hooks
+  the loading view to show it.
+
+A level mod can ask whether a level is one of its own with `get_mod("custom_levels").level_owner(level_key)`, which
+returns the mod that declared it.
 
 A `_data.lua` field would be nicer, but VMF doesn't keep the data table after it reads it, so a separate mod can't see
 the data of mods that loaded before it. That option comes back if this moves into VMF.

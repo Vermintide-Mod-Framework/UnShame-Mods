@@ -25,9 +25,11 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks. network_names lists the level's names by network lookup.
+-- random chunks. network_names lists the level's names by network lookup. loading_screen is the material of the
+-- level's loading screen.
 local OWN_FIELDS = {
 	network_names = true,
+	loading_screen = true,
 	hidden = true,
 	group = true,
 	group_order = true,
@@ -46,9 +48,6 @@ local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
 local SMALL_LEVEL_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
 local vmf = get_mod("VMF")
-
--- These fields are text ids that the level's mod has in its localization file.
-local TEXT_FIELDS = { "display_name", "description_text", "group" }
 
 local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
 
@@ -217,6 +216,25 @@ mod.level_key = function (owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
+-- Returns the mod that declared a level, or nil for a level that isn't a custom one.
+mod.level_owner = function (level_key)
+	local entry = mod.levels[level_key]
+
+	return entry and entry.owner
+end
+
+-- The loading view shows a level's own loading screen. The level's mod package has its material.
+mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
+		game_difficulty, optional_loading_ui_package_name, ...)
+	local entry = mod.levels[level_key]
+
+	if entry and entry.loading_screen then
+		optional_loading_ui_package_name = entry.loading_screen
+	end
+
+	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
+end)
+
 -- Adds a level that a mod declared, unless its key is taken or a required field is missing.
 local function register(owner, declared_key, declared)
 	local owner_name = owner:get_name()
@@ -250,11 +268,7 @@ local function register(owner, declared_key, declared)
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
 		entry.terror_events)
 
-	for _, field in ipairs(TEXT_FIELDS) do
-		if declared[field] then
-			mod.add_text(declared[field], owner)
-		end
-	end
+	mod.add_level_mod_texts(owner)
 
 	-- A picture of the mod's own is given to every renderer that draws mission pictures. Without its material, a
 	-- renderer crashes when it draws the picture.

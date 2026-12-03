@@ -81,6 +81,7 @@ mod.custom_levels = {
 		level_image_material = "materials/ui/level_images/well_watch",
 		small_level_image = "level_image_well_watch_small",
 		small_level_image_material = "materials/ui/level_images/well_watch_small",
+		loading_screen = "loading_screen_well_watch",
 		group_order = 11,
 		conflict_settings = "vt1_well_watch",
 		terror_events = well_watch_terror_events,
@@ -106,6 +107,7 @@ mod.custom_levels = {
 		level_image_material = "materials/ui/level_images/waterfront",
 		small_level_image = "level_image_waterfront_small",
 		small_level_image_material = "materials/ui/level_images/waterfront_small",
+		loading_screen = "loading_screen_waterfront",
 		group_order = 12,
 		conflict_settings = "vt1_event_level_with_roaming",
 		terror_events = waterfront_terror_events,
@@ -130,6 +132,7 @@ mod.custom_levels = {
 		level_image_material = "materials/ui/level_images/wheat_and_chaff",
 		small_level_image = "level_image_wheat_and_chaff_small",
 		small_level_image_material = "materials/ui/level_images/wheat_and_chaff_small",
+		loading_screen = "loading_screen_wheat_and_chaff",
 		group_order = 9,
 		conflict_settings = "vt1_event_level_with_roaming",
 		terror_events = wheat_and_chaff_terror_events,
@@ -149,6 +152,7 @@ mod.custom_levels = {
 		level_image_material = "materials/ui/level_images/black_powder",
 		small_level_image = "level_image_black_powder_small",
 		small_level_image_material = "materials/ui/level_images/black_powder_small",
+		loading_screen = "loading_screen_black_powder",
 		group_order = 5,
 		conflict_settings = "vt1_event_level_with_roaming",
 		terror_events = black_powder_terror_events,
@@ -359,10 +363,11 @@ end)
 -- completed first, which sends lua_level_completed_triggered to the area's unit: the coach's "Level Finished" flow ends
 -- the escape missions. The game is won 0.4 seconds later. Vermintide 2 is won at once and doesn't send the event.
 local LEVEL_COMPLETE_DELAY = 0.4
-local mod_level_keys = {}
 
 mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, round_started, dt, t, ...)
-	if not mod_level_keys[self._level_key] or script_data.disable_gamemode_end then
+	local custom_levels = get_mod("custom_levels")
+
+	if not (custom_levels and custom_levels.level_owner(self._level_key) == mod) or script_data.disable_gamemode_end then
 		return func(self, round_started, dt, t, ...)
 	end
 
@@ -380,31 +385,12 @@ mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, r
 	return func(self, round_started, dt, t, ...)
 end)
 
--- The loading screens' materials (materials/ui/loading_screens), by level key. The mod's package has them.
-local loading_screens = {}
-
-mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
-		optional_loading_ui_package_name, ...)
-	optional_loading_ui_package_name = loading_screens[level_key] or optional_loading_ui_package_name
-
-	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
-end)
-
--- The game knows the levels by the keys the Custom Missions mod gives them, so the loading screens are added by those
--- keys once it has loaded.
 mod.on_all_mods_loaded = function ()
 	local custom_levels = get_mod("custom_levels")
 
 	if not custom_levels then
 		mod:error("Vermintide 1 Mini-Missions needs the Custom Missions mod.")
 		return
-	end
-
-	for key in pairs(mod.custom_levels) do
-		local level_key = custom_levels.level_key(mod, key)
-
-		loading_screens[level_key] = "loading_screen_" .. key
-		mod_level_keys[level_key] = true
 	end
 
 	-- Well Watch's wait log, and its in-game test for the Developer Tools mod's test runner, when that mod is loaded
@@ -415,21 +401,3 @@ mod.on_all_mods_loaded = function ()
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, custom_levels.level_key(mod, "well_watch"))
 	end
 end
-
--- The levels', missions' and locations' texts, from Vermintide 1: every text of the mod's localization file but its
--- description
-local TEXTS = {}
-
-for text_id in pairs(mod:dofile("scripts/mods/mini_missions_v1_port/mini_missions_v1_port_localization")) do
-	if text_id ~= "mod_description" then
-		TEXTS[text_id] = true
-	end
-end
-
-mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	if TEXTS[text_id] then
-		return mod:localize(text_id)
-	end
-
-	return func(self, text_id, ...)
-end)
