@@ -387,11 +387,12 @@ other names (part 2), so the host can send them to clients.
   sends `rpc_increment_stat` to the clients, as the flow node does. On a client it does nothing, so level code can call
   it everywhere.
 
-**The panel.** Under the description, one line per achievement, 30 pixels high: a checkbox, ticked once it is complete,
-and its name, with " (X/Y)" after it when its goal is above 1, as the quest book writes a count. Hovering over a line
-shows the achievement's description, with the game's `tooltip_text` pass; with a gamepad there is no hover, so the
-description isn't shown. Hidden achievements that aren't complete are left out. The checkbox is the weave window's: a
-black square in `menu_frame_06` with `matchmaking_checkbox` as the tick, both drawn by the map's renderer already.
+**The panel.** Under the description, one line per achievement, 30 pixels high: its name, with " (X/Y)" after it when
+its goal is above 1, as the quest book writes a count. A complete one is green (`online_green`) with a green
+`matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the user asked); an incomplete one
+has nothing in front. The text's shadow is 1 pixel down and right, under it, as the difficulty's is. Hovering over a
+line shows the achievement's description, with the game's `tooltip_text` pass; with a gamepad there is no hover, so the
+description isn't shown. Hidden achievements that aren't complete are left out.
 
 This list is new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a reward and a
 claim button, and the mission panel's text is about 460 pixels wide. The list takes the bottom of the description's

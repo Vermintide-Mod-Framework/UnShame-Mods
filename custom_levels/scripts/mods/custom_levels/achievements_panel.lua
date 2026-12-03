@@ -1,9 +1,9 @@
 local mod = get_mod("custom_levels")
 
--- Lists a custom mission's achievements in the mission panel, under the description. Each one is a line with a
--- checkbox, ticked once it is complete, and its name, with its count when its goal is above 1. Hovering over a line
--- shows the achievement's description. Achievements that are hidden and not complete are left out. The description
--- gives up the bottom of its space to the list, and its text shrinks to fit.
+-- Lists a custom mission's achievements in the mission panel, under the description. Each one is a line with its name,
+-- and its count when its goal is above 1. A complete one is green with a check mark in front, as the panel's completed
+-- difficulty is. Hovering over a line shows the achievement's description. Achievements that are hidden and not
+-- complete are left out. The description gives up the bottom of its space to the list, and its text shrinks to fit.
 
 local ROW_HEIGHT = 30
 
@@ -12,11 +12,9 @@ local LIST_GAP = 10
 
 local ROW_NAME_PREFIX = "custom_levels_achievement_"
 
--- The checkbox looks like the weave window's (start_game_window_weave_info_definitions.lua).
-local CHECKBOX_SIZE = { 25, 25 }
-local CHECKBOX_OFFSET = { 0, ROW_HEIGHT / 2 - CHECKBOX_SIZE[2] / 2 + 2, 3 }
-local MARKER_SIZE = { 22, 16 }
-local MARKER_OFFSET = { CHECKBOX_OFFSET[1] + 4, CHECKBOX_OFFSET[2] + MARKER_SIZE[2] / 2 - 1, CHECKBOX_OFFSET[3] + 2 }
+-- The check mark is the completed difficulty's (start_game_window_mission_selection_console_definitions.lua).
+local CHECKMARK_SIZE = { 27.75, 23.25 }
+local CHECKMARK_OFFSET = { 0, (ROW_HEIGHT - CHECKMARK_SIZE[2]) / 2, 2 }
 local TEXT_OFFSET_X = 35
 
 -- The description's own size, before the list takes part of it
@@ -42,9 +40,10 @@ local function add_scenegraph(scenegraph_definition)
 	}
 end
 
-local function text_style(color_name, offset_x, offset_y)
+-- The shadow is 1 pixel down and right, under the text, as the completed difficulty's is.
+local function text_style(color_name, offset_x, offset_y, offset_z)
 	return {
-		font_size = 22,
+		font_size = 24,
 		font_type = "hell_shark",
 		horizontal_alignment = "left",
 		vertical_alignment = "center",
@@ -52,12 +51,11 @@ local function text_style(color_name, offset_x, offset_y)
 		word_wrap = false,
 		text_color = Colors.get_color_table_with_alpha(color_name, 255),
 		size = { description_size[1] - TEXT_OFFSET_X, ROW_HEIGHT },
-		offset = { offset_x, offset_y, 3 },
+		offset = { offset_x, offset_y, offset_z },
 	}
 end
 
 local function create_row_widget(text, description, completed)
-	local frame_settings = UIFrameSettings.menu_frame_06
 	local definition = {
 		scenegraph_id = "custom_levels_achievement",
 		element = {
@@ -67,18 +65,9 @@ local function create_row_widget(text, description, completed)
 					content_id = "hotspot",
 				},
 				{
-					pass_type = "rect",
-					style_id = "checkbox_background",
-				},
-				{
-					pass_type = "texture_frame",
-					style_id = "checkbox_frame",
-					texture_id = "checkbox_frame",
-				},
-				{
 					pass_type = "texture",
-					style_id = "checkbox_marker",
-					texture_id = "checkbox_marker",
+					style_id = "checkmark",
+					texture_id = "checkmark",
 					content_check_function = function (content)
 						return content.completed
 					end,
@@ -105,32 +94,19 @@ local function create_row_widget(text, description, completed)
 		},
 		content = {
 			hotspot = {},
-			checkbox_frame = frame_settings.texture,
-			checkbox_marker = "matchmaking_checkbox",
+			checkmark = "matchmaking_checkbox",
 			completed = completed,
 			text = text,
 			description = description,
 		},
 		style = {
-			checkbox_background = {
-				size = CHECKBOX_SIZE,
-				offset = CHECKBOX_OFFSET,
-				color = { 255, 0, 0, 0 },
+			checkmark = {
+				size = CHECKMARK_SIZE,
+				offset = CHECKMARK_OFFSET,
+				color = Colors.get_color_table_with_alpha("online_green", 255),
 			},
-			checkbox_frame = {
-				size = CHECKBOX_SIZE,
-				texture_size = frame_settings.texture_size,
-				texture_sizes = frame_settings.texture_sizes,
-				offset = { CHECKBOX_OFFSET[1], CHECKBOX_OFFSET[2], CHECKBOX_OFFSET[3] + 1 },
-				color = { 255, 255, 255, 255 },
-			},
-			checkbox_marker = {
-				size = MARKER_SIZE,
-				offset = MARKER_OFFSET,
-				color = Colors.get_color_table_with_alpha("white", 255),
-			},
-			text = text_style("font_default", TEXT_OFFSET_X, 0),
-			text_shadow = text_style("black", TEXT_OFFSET_X + 2, -2),
+			text = text_style(completed and "online_green" or "font_default", TEXT_OFFSET_X, 0, 2),
+			text_shadow = text_style("black", TEXT_OFFSET_X + 1, -1, 1),
 			-- As the versus lobby's tooltips
 			tooltip_text = {
 				font_size = 18,
