@@ -1,5 +1,5 @@
-"""Makes the Custom Missions area's picture on the map: the mod's Workshop preview (item_preview.png), scaled to the
-map's 180 pixels and given the octagon of the Test Level's picture (its alpha). It is written as
+"""Makes the Custom Missions area's picture on the map: the mod's Workshop preview (item_preview.png) in the map's 180
+pixels, given the octagon of the Test Level's picture (its alpha). It is written as
 gui/1080p/single_textures/level_images/level_image_custom_levels_area.png with a .texture and the material
 materials/ui/level_images/custom_levels_area.material, as the Test Level's picture is.
 
@@ -11,6 +11,12 @@ import os, subprocess, sys
 
 SOURCE = 'item_preview.png'
 SIZE = 180
+
+# The area screen draws the picture at 168/180 of its tile, and the tile's frame (map_frame_04) over the whole tile.
+# The frame's wood is 18 of its 180 pixels deep, so it covers about 13 of the picture's 180 pixels on each side. The
+# preview is scaled to INNER pixels so that all its text shows inside the frame. Around it, its own edge is mirrored
+# out to the picture's edge.
+INNER = 150
 NAME = 'custom_levels_area'
 IMAGE = 'level_image_' + NAME
 TEXTURE = 'gui/1080p/single_textures/level_images/' + IMAGE
@@ -100,7 +106,10 @@ def write(path, text):
 
 
 def main(mask_path, mod_dir):
-    picture = bytearray(rgba(os.path.join(mod_dir, SOURCE), 'scale=%d:%d:flags=area' % (SIZE, SIZE)))
+    border = (SIZE - INNER) // 2
+    picture = bytearray(rgba(os.path.join(mod_dir, SOURCE),
+                             'scale=%d:%d:flags=area,pad=%d:%d:%d:%d,fillborders=left=%d:right=%d:top=%d:bottom=%d:mode=mirror' %
+                             (INNER, INNER, SIZE, SIZE, border, border, border, border, border, border)))
     mask = rgba(mask_path, 'scale=%d:%d' % (SIZE, SIZE))
 
     # The octagon is the mask's alpha.

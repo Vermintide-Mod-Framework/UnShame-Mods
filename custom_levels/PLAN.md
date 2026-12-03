@@ -273,7 +273,10 @@ beaten on, like the other areas' frames. Players see it named "Custom Missions",
 its description says the missions come from the Steam Workshop.
 
 The tile's picture is the mod's Workshop preview (`item_preview.png`, vmb's default one) as it is (the user chose it),
-scaled to 180 pixels and cut to the Test Level picture's octagon by `tools/make_area_picture.py`. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
+cut to the Test Level picture's octagon by `tools/make_area_picture.py`. The area screen draws the picture at 168/180
+of the tile and the frame (`map_frame_04`, wood 18 of its 180 pixels deep) over it, which covers about 13 of the
+picture's 180 pixels on each side. So the preview is scaled to 150 pixels, which keeps its text inside the frame, and
+its edge is mirrored out to the picture's 180. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
 mod's package, injected into the in-game UI's renderer.
 
 Hovering or picking an area plays its `menu_sound_event`, a music sting. This area plays Bogenhafen's
