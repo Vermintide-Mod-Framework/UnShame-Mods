@@ -15,6 +15,10 @@ local test_level = mod.levels:add("test_level", {
 	level_image_material = "materials/ui/level_images/test_level",
 	group = "level_group_campaign_4",
 	no_terror_events = true,
+	achievements = {
+		{ id = "plain", name = "test_achievement_plain", description = "test_achievement_plain_description" },
+		{ id = "counted", name = "test_achievement_counted", description = "test_achievement_counted_description", goal = 10 },
+	},
 })
 
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages. They all load the test
@@ -32,6 +36,25 @@ local TEST_GROUPS = {
 
 local NUM_GAME_PICTURES = 13
 
+-- Fake achievements for checking the mission panel's list. Each mission takes the first few, from none to all four:
+-- a plain one, one with a count, a hidden one, and one with a name too long for a line and no description.
+local TEST_ACHIEVEMENTS = {
+	{ id = "plain", name = "test_achievement_plain", description = "test_achievement_plain_description" },
+	{ id = "counted", name = "test_achievement_counted", description = "test_achievement_counted_description", goal = 10 },
+	{ id = "hidden", name = "test_achievement_hidden", description = "test_achievement_hidden_description", hidden = true },
+	{ id = "long_name", name = "test_achievement_long_name" },
+}
+
+local function test_achievements(count)
+	local achievements = {}
+
+	for i = 1, count do
+		achievements[i] = TEST_ACHIEVEMENTS[i]
+	end
+
+	return achievements
+end
+
 local mission_number = 0
 
 for _, test_group in ipairs(TEST_GROUPS) do
@@ -43,6 +66,8 @@ for _, test_group in ipairs(TEST_GROUPS) do
 			level_name = "levels/test_level/world",
 			group = test_group.group,
 			no_terror_events = true,
+			-- Missions 1, 6, 11 and so on have none, the next one has one, and so on up to four.
+			achievements = test_achievements((mission_number - 1) % (#TEST_ACHIEVEMENTS + 1)),
 		}
 
 		-- Every fifth mission has no picture and every third has no description, as a level mod might leave them out.
