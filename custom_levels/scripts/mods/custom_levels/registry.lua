@@ -25,8 +25,7 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks. network_names lists, by network lookup, the names the level brings that the game sends by index
--- (level_network_names).
+-- random chunks. network_names lists the level's names by network lookup.
 local OWN_FIELDS = {
 	network_names = true,
 	hidden = true,
@@ -65,9 +64,7 @@ mod.statistic_paths = statistics
 -- The custom levels by key. Each entry has the mod that declared the level and the fields from OWN_FIELDS.
 mod.levels = {}
 
--- The network lookups of players' loadouts: weapons' traits, properties and skins, cosmetics, heroes and equipment
--- slots. A level never adds to them, so they are left to the mods that add weapons and careers. Items aren't among
--- them, as a level can have its own, such as a torch.
+-- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {
 	traits = true,
 	properties = true,
@@ -77,10 +74,8 @@ local LOADOUT_LOOKUPS = {
 	equipment_slots = true,
 }
 
--- Returns the names a level brings that the game sends by their index in a network lookup, as lists by lookup: the
--- names the level lists in network_names, and those the game takes from a level itself (network_lookup.lua), which
--- are its terror events' flow events, its locations and its music won state. lookups.lua keeps them in the host's
--- order. Names for a loadout lookup, or a lookup the game doesn't have, are left out.
+-- Collects a level's network names by lookup: the ones it lists, plus its flow events, locations and music won state.
+-- Loadout lookups and lookups the game doesn't have are skipped.
 local function level_network_names(owner_name, level_key, declared, settings, terror_events)
 	local names = {}
 
@@ -122,9 +117,8 @@ end
 -- The names of the levels' pictures that are their mods' own, as keys.
 local own_level_images = {}
 
--- The mission vote and the game settings windows size the mission's picture by its atlas settings. A picture of a
--- mod's own isn't in an atlas, so the game found no settings and crashed. While these windows set the picture, it gets
--- the size of the game's own mission pictures.
+-- The vote and the settings windows read a mission picture's size from the atlas. A mod's own picture isn't in one, so
+-- it gets the size of the game's mission pictures while they run.
 local function with_level_image_size(func, ...)
 	local get_atlas_settings = UIAtlasHelper.get_atlas_settings_by_texture_name
 	local size = get_atlas_settings("level_image_any").size
@@ -273,15 +267,14 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	-- The lobby browser shows a small picture only if the game knows its texture name
-	-- (LevelHelper.get_small_level_image), and the "?" picture otherwise. A picture of the mod's own is added to the
-	-- game's textures that aren't in an atlas, which VMF's custom textures aren't counted among.
+	-- The lobby browser shows "?" for a small picture the game doesn't know, and VMF's custom textures don't count, so
+	-- the picture is added to the game's own textures.
 	if entry.small_level_image_material and settings.small_level_image then
 		UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
 		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, entry.small_level_image_material)
 	end
 
-	-- The terror events are set up as the game sets up its own levels' (terror_event_blueprints.lua).
+	-- Terror events are set up as the game does its own (terror_event_blueprints.lua).
 	if entry.terror_events then
 		settings.no_terror_events = false
 		TerrorEventBlueprints[level_key] = entry.terror_events

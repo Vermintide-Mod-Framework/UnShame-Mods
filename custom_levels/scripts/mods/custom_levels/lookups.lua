@@ -1,33 +1,24 @@
 local mod = get_mod("custom_levels")
 
--- Keeps the indices of the custom levels' names in the network lookups the same as the host's: the levels, and what
--- they bring that the game sends by its index in a lookup, such as missions, terror event flow events and locations.
+-- Keeps the custom levels' names at the same indices in the network lookups as the host's.
 --
--- Every player's lookups start with the same entries: the game's, then those of mods that don't use this mod. The
--- custom levels' names come after them. A host puts its own names there, sorted, and lists them in the lobby data. A
--- client copies the host's lists slot by slot when it joins.
---
--- Only the lookups that a custom level brings names for are changed. Other mods' entries in other lookups, such as
--- weapons' and careers', stay as they are.
+-- The custom levels' names go after the game's entries. The host sorts its names and puts the lists in the lobby data.
+-- A client copies them slot by slot when it joins. Only lookups that a level has names for are touched.
 
--- The levels themselves are in two lookups, which share one order. Every other lookup a level brings names for is a
--- group of its own, with the level's names for it in its network_names (registry.lua).
+-- The level keys and mission ids share one order. Every other lookup is its own group.
 local LEVELS_GROUP = { lookups = { "level_keys", "mission_ids" } }
 
--- The lobby data key that holds the host's list for a group, and the key that lists the lookups the host has names
--- for, besides the levels'.
+-- A group's lobby data key, and the key that lists the host's other lookups.
 local function lobby_data_key(group)
 	return group.lookups[1] == "level_keys" and "custom_levels" or "custom_levels_" .. group.lookups[1]
 end
 
 local HOST_LOOKUPS_KEY = "custom_levels_lookups"
 
--- The length of each lookup before the custom levels' names, saved when this mod first adds names to it. It is kept
--- through mod reloads, when the lookups still have those names in them. A lookup that has one is one this mod fills.
+-- Each lookup's length before the custom levels' names, saved when names are first added. Kept through mod reloads.
 local base_lengths = mod:persistent_table("base_lengths")
 
--- Returns the groups of lookups to fill: the levels', and one for each other lookup that a custom level brings names
--- for, that the host lists (host_lookups, a set) or that this mod has filled before.
+-- Returns the groups to fill: the levels', plus every lookup a level, the host or an earlier fill has names in.
 local function groups(host_lookups)
 	local lookup_names = {}
 
@@ -67,7 +58,7 @@ local function groups(host_lookups)
 	return result
 end
 
--- Returns the set of names this player has for a group: the level keys, or the levels' names for the group's lookup.
+-- Returns this player's names for a group, as a set.
 local function group_names(group)
 	local names = {}
 
@@ -84,17 +75,16 @@ local function group_names(group)
 	return names
 end
 
--- Fills the slot of a name the host has and this player doesn't. Nothing has this name.
+-- Fills the slot of a host's name this player doesn't have.
 local PLACEHOLDER_PREFIX = "custom_levels_missing_"
 
--- The names each group has in its lookups now, in order, by the group's lobby data key
+-- Each group's names in their lookups now, by the group's lobby data key.
 local current_orders = {}
 
 -- A table with as many entries as level_keys has before the custom levels. The lobby hash only reads its length.
 local base_level_keys
 
--- Saves the length of the level lookups before any custom level is added, which the lobby hash needs before a lobby
--- is made.
+-- Saves the level lookups' lengths before custom levels are added. The lobby hash needs them.
 local function save_base_lengths()
 	base_lengths.level_keys = base_lengths.level_keys or #NetworkLookup.level_keys
 	base_lengths.mission_ids = base_lengths.mission_ids or #NetworkLookup.mission_ids
@@ -105,8 +95,7 @@ local function save_base_lengths()
 	end
 end
 
--- The length of a lookup before the custom levels' names: the saved one, or its length now if this mod hasn't added
--- names to it yet.
+-- A lookup's length before the custom levels' names.
 local function base_length(lookup_name)
 	return base_lengths[lookup_name] or #NetworkLookup[lookup_name]
 end
@@ -125,8 +114,7 @@ local function replace_entries(lookup, first_index, names)
 	end
 end
 
--- Puts a group's names into its lookups after their base length. A lookup this mod hasn't filled before is left alone
--- while the group has no names.
+-- Puts a group's names into its lookups. An untouched lookup stays untouched while the group has no names.
 local function use_order(group, order)
 	for _, lookup_name in ipairs(group.lookups) do
 		if #order > 0 or base_lengths[lookup_name] then
@@ -138,7 +126,7 @@ local function use_order(group, order)
 	current_orders[lobby_data_key(group)] = order
 end
 
--- Returns this player's names for a group, sorted. Names the game's part of the lookup already has are left out.
+-- Returns this player's names for a group, sorted, without the ones the game already has.
 local function own_order(group)
 	local first_lookup = NetworkLookup[group.lookups[1]]
 	local first_base_length = base_length(group.lookups[1])
@@ -157,8 +145,7 @@ local function own_order(group)
 	return order
 end
 
--- Returns the order that matches a host's list: the host's names slot by slot, with placeholders for the ones this
--- player doesn't have, then this player's other names.
+-- Returns the host's names slot by slot, with placeholders for missing ones, then this player's other names.
 local function host_order(group, host_list)
 	local own = own_order(group)
 	local has = {}
@@ -194,8 +181,8 @@ local function use_own_order()
 	end
 end
 
--- The lobby hash includes the number of level keys. The hash is made with the number from before the custom levels,
--- so players find each other whatever level mods they have.
+-- The lobby hash counts the level keys. It counts them without the custom levels, so players with different level
+-- mods still find each other.
 mod:hook(LobbyAux, "create_network_hash", function (func, ...)
 	if not base_level_keys then
 		return func(...)
@@ -216,8 +203,7 @@ mod:hook_safe(LobbyHost, "init", function ()
 	use_own_order()
 end)
 
--- The host lists the custom levels, and each other lookup it has names for, with the lookups' names under
--- HOST_LOOKUPS_KEY.
+-- The host puts its lists in the lobby data.
 mod:hook(LobbyHost, "set_lobby_data", function (func, self, lobby_data_table, ...)
 	local host_lookups = {}
 
@@ -237,8 +223,7 @@ mod:hook(LobbyHost, "set_lobby_data", function (func, self, lobby_data_table, ..
 	return func(self, lobby_data_table, ...)
 end)
 
--- A client takes the host's order when it joins the lobby, before it connects to the host's game. A host without this
--- mod lists no names, so the client keeps its own order.
+-- A client takes the host's order when it joins the lobby, before it connects to the game.
 mod:hook(LobbyClient, "update", function (func, self, ...)
 	local old_state = self.state
 
