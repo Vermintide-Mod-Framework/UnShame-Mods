@@ -484,15 +484,18 @@ local DOOR_EVENT = "lua_interaction_stopped_door_SUCCESS"
 local DOOR_WAIT = 2 -- seconds
 -- How far the level's completion may be from the countdown's end
 local COUNTDOWN_MARGIN = 0.5 -- seconds
--- The missions the coach's "Level Finished" flow ends. The level flow has started both by the time the coach closes.
+-- The missions the coach's "Level Finished" flow ends. The level flow starts them through their mission units, whose flow
+-- ends a mission only once it was started with the unit: escape_wagon on the level event open_gate, which the gate opening
+-- sends at the end of the event, and well_watch_keep_wells_alive when the round starts.
 local ESCAPE_MISSIONS = { "escape_wagon", "well_watch_keep_wells_alive" }
+local ESCAPE_EVENT = "open_gate"
 
 local function game_time()
 	return Managers.time:time("game")
 end
 
--- Sets up a scenario at the closed coach: finds the coach, starts the escape missions that aren't running, and stands in for
--- the game mode manager's complete_level on the object itself. Mini-Missions hooks it for the achievements, and a mod
+-- Sets up a scenario at the closed coach: finds the coach, sends the level the event that starts escape_wagon, and stands in
+-- for the game mode manager's complete_level on the object itself. Mini-Missions hooks it for the achievements, and a mod
 -- may hook a function only once. The stand-in does what the game's does except winning the game: it sends the end areas
 -- their lua_level_completed_triggered event, once. Then it turns the coach's end area off, which stops the countdown, and
 -- notes the time. Everything is put back after the scenario. Returns the coach and the list of completion times.
@@ -513,12 +516,8 @@ local function at_the_coach(t)
 	end
 
 	t.on_main_thread(function ()
-		local mission_system = Managers.state.entity:system("mission_system")
-
-		for _, mission_name in ipairs(ESCAPE_MISSIONS) do
-			if not mission_system.active_missions[mission_name] then
-				mission_system:start_mission(mission_name)
-			end
+		if not Managers.state.entity:system("mission_system").active_missions.escape_wagon then
+			LevelHelper:flow_event(Managers.world:world("level_world"), ESCAPE_EVENT)
 		end
 
 		local game_mode_manager = Managers.state.game_mode
@@ -563,6 +562,19 @@ local function use_door(t, coach)
 	t.wait(DOOR_WAIT)
 end
 
+local function running_escape_missions()
+	local active_missions = Managers.state.entity:system("mission_system").active_missions
+	local names = {}
+
+	for _, mission_name in ipairs(ESCAPE_MISSIONS) do
+		if active_missions[mission_name] then
+			names[#names + 1] = mission_name
+		end
+	end
+
+	return names
+end
+
 -- Closes the door with the player inside, and returns when the end area turned on, or nil if it didn't
 local function close_with_player_inside(t, coach)
 	move_player_to(t, inside_coach(t, coach))
@@ -602,6 +614,19 @@ end
 local function coach_completes_level(t)
 	local start = { t.position() }
 	local coach, completions = at_the_coach(t)
+
+	-- Going into the coach starts the round if it hasn't started, and with it well_watch_keep_wells_alive
+	move_player_to(t, inside_coach(t, coach))
+
+	local missions_running = t.wait_until(function ()
+		return #running_escape_missions() == #ESCAPE_MISSIONS
+	end, 5, "the escape missions")
+
+	if not t.expect(missions_running, "the level runs only these escape missions: %s",
+		table.concat(t.on_main_thread(running_escape_missions), ", ")) then
+		return
+	end
+
 	local closed_at = close_with_player_inside(t, coach)
 
 	if not t.expect(closed_at, "closing the door with the player inside didn't turn the end area on") then
@@ -612,18 +637,7 @@ local function coach_completes_level(t)
 		t.wait(1)
 		t.expect(#completions == 1, "the level completed %d times", #completions)
 
-		local running = t.on_main_thread(function ()
-			local active_missions = Managers.state.entity:system("mission_system").active_missions
-			local names = {}
-
-			for _, mission_name in ipairs(ESCAPE_MISSIONS) do
-				if active_missions[mission_name] then
-					names[#names + 1] = mission_name
-				end
-			end
-
-			return names
-		end)
+		local running = t.on_main_thread(running_escape_missions)
 
 		t.expect(#running == 0, "the coach's flow didn't end %s", table.concat(running, ", "))
 	end

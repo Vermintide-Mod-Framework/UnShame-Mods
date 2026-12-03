@@ -562,7 +562,8 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   An invisible ramp under the door was tried first (`coach_door_ramp`) and taken out: it didn't help.
 - [ ] For the user in the game: that closing the door with everyone inside ends both levels. Well Watch's checked by the
   user (2026-12-02); Wheat and Chaff's still to check.
-- [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. Not run yet:
+- [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. First run: the countdown passed
+  (3.00 s and 3.01 s), and the missions weren't ended, which led to starting them the level's way. Not run again yet:
   - "closing the coach with the player inside completes the level after the countdown":
     the player is put in the coach's end area (around its `c_trigger_volume` node), and the door is closed the way the
     door interaction does it, with the coach's `lua_interaction_stopped_door_SUCCESS` flow event. That makes the coach's
@@ -576,9 +577,13 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
     except winning: it sends the end areas their `lua_level_completed_triggered` event, once. Then the coach's end area
     is turned off, so the countdown stops, and the stand-in is taken away. Well Watch's achievements aren't counted,
     since their hook is on the class.
-  - The level flow ends both missions without checking they are running, and Vermintide 2 stops the game on ending one
-    that isn't (`MissionSystem.end_mission`, `fassert`). So each scenario starts the two missions first when they aren't
-    running, as the level flow does by then in a real game.
+  - The missions are started the level's way (the first run started them from Lua, and the coach's flow didn't end
+    them): through their mission units, whose flow passes "End Mission" on only once the mission system has told the
+    unit it started (`lua_mission_started`, sent to the unit a mission is started with). `escape_wagon` starts on the
+    level event `open_gate`, which the test sends, as the gate does at the end of the event, and
+    `well_watch_keep_wells_alive` when the round starts, which going into the coach does if it hasn't. The first
+    scenario waits until both run. The second doesn't need them: a mission unit ignores "End Mission" for a mission
+    that isn't running.
   - Afterwards the door is opened again with the same event, and the end area is turned off.
 
 ## Volume types
