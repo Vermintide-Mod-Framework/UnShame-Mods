@@ -23,7 +23,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_generic",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -59,7 +59,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_a",
-			composition_type = "event_generic_short_level_stormvermin"
+			composition_type = "storm_vermin_small"
 		},
 		{
 			"play_stinger",
@@ -68,7 +68,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_b",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -96,7 +96,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_b",
-			composition_type = "event_generic_short_level_stormvermin"
+			composition_type = "storm_vermin_small"
 		},
 		{
 			"play_stinger",
@@ -105,7 +105,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_c",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -136,7 +136,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_c",
-			composition_type = "event_generic_short_level_stormvermin"
+			composition_type = "storm_vermin_small"
 		},
 		{
 			"play_stinger",
@@ -145,7 +145,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_d",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -176,7 +176,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_d",
-			composition_type = "event_generic_short_level_stormvermin"
+			composition_type = "storm_vermin_small"
 		},
 		{
 			"play_stinger",
@@ -185,7 +185,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_b",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -220,7 +220,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_d",
-			composition_type = "event_generic_short_level_stormvermin"
+			composition_type = "storm_vermin_small"
 		},
 		{
 			"play_stinger",
@@ -229,7 +229,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "city_wall_b",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",

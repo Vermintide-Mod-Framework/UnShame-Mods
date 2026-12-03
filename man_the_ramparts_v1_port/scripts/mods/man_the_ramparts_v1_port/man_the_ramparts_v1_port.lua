@@ -1,8 +1,8 @@
 local mod = get_mod("man_the_ramparts_v1_port")
 
 -- This mod adds Vermintide 1's Man the Ramparts to the game. It is one of the Vermintide 1 Mini-Missions mod's levels,
--- kept in a mod of its own for now, and set up the same way: its hordes, missions and terror events are Lua files in the
--- mod's levels folder, which editor test runs load too. The game has already loaded its own when the mod loads, so the
+-- kept in a mod of its own for now, and set up the same way: its missions and terror events are Lua files in the mod's
+-- levels folder, which editor test runs load too. Its hordes are Vermintide 2's own. The game has already loaded its own when the mod loads, so the
 -- mod adds the level's to the game's tables here.
 
 local LEVEL_KEY = "man_the_ramparts"
@@ -104,9 +104,6 @@ end
 mod.custom_levels = {
 	[LEVEL_KEY] = settings,
 }
-
--- The hordes. The Custom Missions mod sets up their weights.
-mod:dofile("levels/man_the_ramparts_v1_port/hordes")
 
 mod.on_all_mods_loaded = function ()
 	if not get_mod("custom_levels") then

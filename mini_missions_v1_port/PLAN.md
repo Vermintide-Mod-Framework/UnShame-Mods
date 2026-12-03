@@ -422,7 +422,8 @@ port_sounds.py apply).
   warehouses' → `ambience_riekland_river_house`. The rest are Vermintide 2's own (fires, water, birds, dogs, the barrel
   explosion, the ship's sail).
 - [x] Terror events: Vermintide 1's eleven `docks_*` events, six of them Onslaught's (more hordes, four rat ogres at the
-  end); Onslaught's hordes `event_docks_warehouse_extra_spice` and `event_generic_short_level_extra_spice`.
+  end). Their hordes are Vermintide 2's (the user asked, 2026-12-03): Onslaught's warehouse horde is
+  `event_extra_spice_medium` and the short levels' extra horde `event_extra_spice_small`, sized for each difficulty.
 - [x] Missions "Raid the Warehouses", "Raid The Next Warehouse", "Break The Support Pillars" (4), "Bomb The Skaven Tunnel"
   (5), "Leave The Warehouse", "Return To The Ship", the hidden `waterfront_speed_run`, and Vermintide 2's
   `forest_ambush_wait_for_boat`. Six locations with their names. Pickups: healing 11, 7, 6, 6; 4 ammo, 3 potions and 4
@@ -476,8 +477,10 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
   `Play_amb_helmgart_wind` (both played unpositioned, so 2D), the houses → `ambience_riekland_river_house`, the mine →
   `ambience_forrest_cave`.
 - [x] Terror events: Vermintide 1's farm events and its three random chunks, the six "larger" events and the ogre event
-  Onslaught's; Onslaught's hordes `event_farm_extra_spice` and `event_farm_extra_big_spice`, and Vermintide 1's
-  `event_generic_short_level_stormvermin`. Onslaught's hordes named `large` are Vermintide 2's `event_large`. As in
+  Onslaught's. Their hordes are Vermintide 2's (the user asked, 2026-12-03): Onslaught's farm hordes are
+  `event_extra_spice_medium` and `event_extra_spice_large`, and Vermintide 1's short-level stormvermin horde is
+  `storm_vermin_small` (3 to 4 on Champion, as Vermintide 1 had). Onslaught's hordes named `large` are Vermintide 2's
+  `event_large`. As in
   Vermintide 1: the third "larger" events use spawner id `farm_vermin_larger_third`, which no spawner has (the level's
   are `farm_larger_third`), so they spawn nothing; and the flow starts `farm_event_brutal` and `farm_event_shit`, which
   don't exist, from nodes nothing reaches.
@@ -536,8 +539,7 @@ Vermintide 1's `levels/bridge/world`, converted without the user (2026-12-01). N
 ## Man the Ramparts
 
 Moved to a mod of its own for now, `man_the_ramparts_v1_port` (the user asked, 2026-12-02): the level, its conflict
-director `vt1_city_wall`, missions, texts, pictures and a copy of the two short-level hordes it shares with Waterfront
-and Wheat and Chaff. Its plan, with what is still open, is in `man_the_ramparts_v1_port/PLAN.md`. Mentions of it below
+director `vt1_city_wall`, missions, texts and pictures. Its plan, with what is still open, is in `man_the_ramparts_v1_port/PLAN.md`. Mentions of it below
 are from before the move.
 
 ## The escape coach

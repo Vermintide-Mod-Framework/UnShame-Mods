@@ -50,7 +50,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "docks_warehouse_event",
-			composition_type = "event_docks_warehouse_extra_spice"
+			composition_type = "event_extra_spice_medium"
 		},
 		{
 			"control_pacing",
@@ -69,7 +69,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "docks_warehouse_event",
-			composition_type = "event_docks_warehouse_extra_spice"
+			composition_type = "event_extra_spice_medium"
 		},
 		{
 			"delay",
@@ -123,7 +123,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "docks_warehouse_event",
-			composition_type = "event_docks_warehouse_extra_spice"
+			composition_type = "event_extra_spice_medium"
 		},
 		{
 			"control_pacing",
@@ -196,7 +196,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "docks_warehouse_event",
-			composition_type = "event_docks_warehouse_extra_spice"
+			composition_type = "event_extra_spice_medium"
 		},
 		{
 			"control_pacing",
@@ -215,7 +215,7 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "docks_shipyard_event",
-			composition_type = "event_docks_warehouse_extra_spice"
+			composition_type = "event_extra_spice_medium"
 		},
 		{
 			"delay",
@@ -254,7 +254,7 @@ local terror_events = {
 	docks_extra_spice_event = {
 		{
 			"event_horde",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -299,7 +299,7 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			composition_type = "event_generic_short_level_extra_spice"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
