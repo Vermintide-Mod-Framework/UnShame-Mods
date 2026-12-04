@@ -8,5 +8,4 @@ end
 
 return {
 	example_level = mod.levels:add("example_level", mod:dofile("levels/example_level/example_level/level")),
-	example_level1 = mod.levels:add("example_level1", mod:dofile("levels/example_level/example_level1/level")),
 }
