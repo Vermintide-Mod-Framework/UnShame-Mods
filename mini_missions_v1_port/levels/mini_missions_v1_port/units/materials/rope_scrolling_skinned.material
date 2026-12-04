@@ -1,0 +1,22 @@
+
+material_contexts = {
+	surface_material = "cloth"
+}
+parent_material = "levels/mini_missions_v1_port/units/materials/basic_no_detail_scroll_skinned"
+textures = {
+	texture_map_aeb505ca = "units/textures/g/generic_rope_nm"
+	texture_map_b1e5220a = "units/textures/g/generic_rope_df"
+}
+variables = {
+	material_variable_8b90cf2a = {
+		type = "scalar"
+		value = 0
+	}
+	metallic_roughness = {
+		type = "vector2"
+		value = [
+			0
+			0.5
+		]
+	}
+}

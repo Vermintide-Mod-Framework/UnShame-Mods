@@ -1,0 +1,482 @@
+
+material_contexts = {
+	surface_material = ""
+}
+shader = {
+	connections = [
+		{
+			destination = {
+				connector_id = "aca690cb-6305-4a2f-bf3d-69183a493db3"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			select = [
+				"rgb"
+			]
+			source = {
+				instance_id = "d31d5e9d-c624-438e-8d2c-6106b1e5220a"
+			}
+		}
+		{
+			destination = {
+				connector_id = "242d1648-a626-445b-9534-bccec094112f"
+				instance_id = "5bd0dc5e-ecdf-459c-8acd-9fb4f82a190b"
+			}
+			select = [
+				"g"
+			]
+			source = {
+				instance_id = "3ebe99f8-dbef-4949-956a-5e97d4e45129"
+			}
+		}
+		{
+			destination = {
+				connector_id = "c5823c75-4ae5-4c71-b070-315fa4d03e8e"
+				instance_id = "5bd0dc5e-ecdf-459c-8acd-9fb4f82a190b"
+			}
+			select = [
+				"a"
+			]
+			source = {
+				instance_id = "96c319ba-108e-413a-882f-626eaeb505ca"
+			}
+		}
+		{
+			destination = {
+				connector_id = "36ba46d2-f6ea-4e60-a428-fdc17c75bc62"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			source = {
+				instance_id = "5bd0dc5e-ecdf-459c-8acd-9fb4f82a190b"
+			}
+		}
+		{
+			destination = {
+				connector_id = "e796d926-3c92-46c5-8aa4-0351529e310e"
+				instance_id = "76b24c31-33bf-4e1e-b670-0208f3860479"
+			}
+			select = [
+				"rg"
+			]
+			source = {
+				instance_id = "96c319ba-108e-413a-882f-626eaeb505ca"
+			}
+		}
+		{
+			destination = {
+				connector_id = "59fd1cf4-f736-470d-8510-1dd7c016639e"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			select = [
+				"b"
+			]
+			source = {
+				instance_id = "96c319ba-108e-413a-882f-626eaeb505ca"
+			}
+		}
+		{
+			destination = {
+				connector_id = "40a76949-e7db-47fb-9aec-3fa98dd3fa2e"
+				instance_id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			}
+			source = {
+				instance_id = "615ff45e-1d1d-4e43-90e5-e2e569a24cfa"
+			}
+		}
+		{
+			destination = {
+				connector_id = "0ce9ad0a-0b3f-43b1-9139-12176f3aad8e"
+				instance_id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			}
+			source = {
+				instance_id = "59e240ca-6d4b-430f-9e7c-d02bfa540b6a"
+			}
+		}
+		{
+			destination = {
+				connector_id = "1ee9af1f-65f2-4739-ad28-5ea6a0e68fc3"
+				instance_id = "d31d5e9d-c624-438e-8d2c-6106b1e5220a"
+			}
+			source = {
+				instance_id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			}
+		}
+		{
+			destination = {
+				connector_id = "1ee9af1f-65f2-4739-ad28-5ea6a0e68fc3"
+				instance_id = "96c319ba-108e-413a-882f-626eaeb505ca"
+			}
+			source = {
+				instance_id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			}
+		}
+		{
+			destination = {
+				connector_id = "b1c86408-aacb-4466-b754-ddcf37a3a2c8"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			source = {
+				instance_id = "76b24c31-33bf-4e1e-b670-0208f3860479"
+			}
+		}
+		{
+			destination = {
+				connector_id = "34259752-b962-4b65-92c3-903a57338519"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			select = [
+				"a"
+			]
+			source = {
+				instance_id = "d31d5e9d-c624-438e-8d2c-6106b1e5220a"
+			}
+		}
+		{
+			destination = {
+				connector_id = "7a9306c6-95ae-4cdb-9fef-0eedacce4e83"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			source = {
+				instance_id = "f41b3fcc-c9a3-4698-a976-8f86cd56287f"
+			}
+		}
+		{
+			destination = {
+				connector_id = "ad5e052f-d316-4a0f-8b79-53c38204d61b"
+				instance_id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			}
+			select = [
+				"r"
+			]
+			source = {
+				instance_id = "3ebe99f8-dbef-4949-956a-5e97d4e45129"
+			}
+		}
+		{
+			destination = {
+				connector_id = "e3419eb2-3635-4586-b58c-89ffd88d20d5"
+				instance_id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			}
+			source = {
+				instance_id = "56901a01-2d91-4465-8857-8870142f5683"
+			}
+		}
+		{
+			destination = {
+				connector_id = "9a282471-a2d2-4591-a57e-c70179bb1962"
+				instance_id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			}
+			source = {
+				instance_id = "49fcf6f5-09ff-4dd3-8a54-0d4ecdb58585"
+			}
+		}
+	]
+	constants = [
+	]
+	nodes = [
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "5bd0dc5e-ecdf-459c-8acd-9fb4f82a190b"
+			options = [
+			]
+			position = [
+				-420
+				140
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/mul"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "6c030dab-a6b8-455f-a2ed-36d7e6b522cd"
+			options = [
+			]
+			position = [
+				-920
+				-40
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/panner"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "615ff45e-1d1d-4e43-90e5-e2e569a24cfa"
+			options = [
+			]
+			position = [
+				-1220
+				-160
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/texture_coordinate0"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "59e240ca-6d4b-430f-9e7c-d02bfa540b6a"
+			options = [
+			]
+			position = [
+				-1220
+				-100
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/current_time"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+				material_variable = {
+					display_name = "Metallic/Roughness Mult"
+					name = "metallic_roughness"
+					type = "float2"
+					ui = {
+						max = [
+							1
+							2
+						]
+						min = [
+							0
+							0
+						]
+						step = [
+							0.1
+							0.1
+						]
+					}
+					value = [
+						0
+						1
+					]
+				}
+			}
+			id = "3ebe99f8-dbef-4949-956a-5e97d4e45129"
+			options = [
+			]
+			position = [
+				-680
+				120
+			]
+			samplers = {
+			}
+			title = "Metallic/Roughness Mult"
+			type = "core/shader_nodes/material_variable"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "76b24c31-33bf-4e1e-b670-0208f3860479"
+			options = [
+			]
+			position = [
+				-420
+				40
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/decode_normal"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+				material_variable = {
+					display_name = "Opacity Threshold"
+					name = "material_variable_8b90cf2a"
+					type = "float"
+					ui = {
+						max = 1
+						min = 0
+						step = 0.001
+					}
+					value = 0.5
+				}
+			}
+			id = "f41b3fcc-c9a3-4698-a976-8f86cd56287f"
+			options = [
+			]
+			position = [
+				-420
+				-100
+			]
+			samplers = {
+			}
+			title = "Opacity Threshold"
+			type = "core/shader_nodes/material_variable"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+				material_variable = {
+					display_name = "Scroll Speed U"
+					name = "scroll_speed_u"
+					type = "float"
+					ui = {
+						max = 5
+						min = -5
+						order = 1
+						step = 0.001
+					}
+					value = 0
+				}
+			}
+			id = "49fcf6f5-09ff-4dd3-8a54-0d4ecdb58585"
+			options = [
+			]
+			position = [
+				-1220
+				-40
+			]
+			samplers = {
+			}
+			title = "Scroll Speed_U"
+			type = "core/shader_nodes/material_variable"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+				material_variable = {
+					display_name = "Scroll Speed V"
+					name = "scroll_speed_v"
+					type = "float"
+					ui = {
+						max = 5
+						min = -5
+						order = 2
+						step = 0.001
+					}
+					value = 0
+				}
+			}
+			id = "56901a01-2d91-4465-8857-8870142f5683"
+			options = [
+			]
+			position = [
+				-1220
+				20
+			]
+			samplers = {
+			}
+			title = "Scroll Speed_V"
+			type = "core/shader_nodes/material_variable"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "d31d5e9d-c624-438e-8d2c-6106b1e5220a"
+			options = [
+				"5dd59b3d-1762-4a14-9930-7500230ef3db"
+				"fb3f709b-a54a-4e93-ac9f-e9fc76fb8bcd"
+				"1e067464-12d8-4826-9b72-cfd5765003e3"
+				"30a60bc5-b2d9-4a87-8107-89b6d3058ff3"
+			]
+			position = [
+				-680
+				-60
+			]
+			samplers = {
+				texture_map = {
+					display_name = "DF/A"
+					slot_name = "texture_map_b1e5220a"
+					sort_tag = -1
+				}
+			}
+			title = "DF/A"
+			type = "core/shader_nodes/sample_texture"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "96c319ba-108e-413a-882f-626eaeb505ca"
+			options = [
+				"5dd59b3d-1762-4a14-9930-7500230ef3db"
+				"1e067464-12d8-4826-9b72-cfd5765003e3"
+				"e94e53e6-49b6-4194-a747-8f064a5932e0"
+				"30a60bc5-b2d9-4a87-8107-89b6d3058ff3"
+			]
+			position = [
+				-680
+				40
+			]
+			samplers = {
+				texture_map = {
+					display_name = "NM/AO/R"
+					slot_name = "texture_map_aeb505ca"
+					sort_tag = -1
+				}
+			}
+			title = "NM/AO/R"
+			type = "core/shader_nodes/sample_texture"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "9b87dff7-917d-47aa-aec2-7f719ea4e1a1"
+			options = [
+				"524a5842-23b7-46d1-ab22-cb3a14746ce0"
+				"8df1b8f7-17c2-4ae4-8c4e-25517ec1df46"
+			]
+			position = [
+				-60
+				360
+			]
+			samplers = {
+			}
+			type = "core/stingray_renderer/output_nodes/standard_base"
+		}
+	]
+	version = 2
+}
+textures = {
+}
+variables = {
+}

@@ -1,5 +1,4 @@
 
-animation_state_machine = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
 data = {
 	door_state = 0
 	extensions = [
@@ -178,7 +177,7 @@ materials = {
 	m_ornament = "units/materials/s/sign_ornaments_copper"
 	m_planks = "units/materials/g/generic_floor_wood_planks_01"
 	m_rope = "units/materials/g/generic_rope_01"
-	m_rope_scroll = "units/materials/r/rope_scrolling"
+	m_rope_scroll = "levels/mini_missions_v1_port/units/materials/rope_scrolling_skinned"
 	m_sack = "units/weapons/player/wpn_sacks/wpn_sacks_01_3p"
 	m_shingles = "units/materials/w/worn_planks_01"
 	m_wood = "units/materials/f/fine_wood"

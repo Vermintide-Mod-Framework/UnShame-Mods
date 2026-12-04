@@ -562,29 +562,23 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
   An invisible ramp under the door was tried first (`coach_door_ramp`) and taken out: it didn't help.
 - [ ] For the user in the game: that closing the door with everyone inside ends both levels. Well Watch's checked by the
   user (2026-12-02); Wheat and Chaff's still to check.
-- [ ] The door's ropes don't move with the door (the user saw it, 2026-12-04): closed, they still hang from the winch to
-  where the open door's end was. The ropes `g_rope_01` and `_02` are skinned meshes, each to a bone under the door node
-  (`Bone003`, `Bone004`, under `rp_door`) and one at the winch (`Bone001`, `Bone005`). The flow plays the coach's
-  simple animation (frames 0 to 100), which turns `rp_door`. In the game the bones move with it (`Bone003` and
-  `Bone004` 3.22 m, from the ground up to the closed door), but the ropes are drawn as modeled. The coach has no
-  animation blender: `Unit.set_bones_lod` on it stops the game with "Unit has no animation blender" (an engine
-  assertion, which `pcall` doesn't catch). A unit gets a blender from a state machine, and the coach has none, so
-  nothing skins the ropes. The copy's compiled geometry, skin and animation are byte for byte Vermintide 2's coach
-  (its `mesh` is the original's), which no Vermintide 2 level uses.
-  The fix (the user asked, 2026-12-04) gives the copy a state machine, as Vermintide 2's Termite windlass has for the
-  chains its arms carry (`termite_windlass_01`): its flow turns the arms with a simple animation, and its state machine
-  drives only the chain bones, with a still "idle" animation of two frames. The blender sets each listed bone in its
-  parent's frame, so the chains ride on the turning arms, and the blender skins them. The copy gets the same:
-  - `prop_armoured_coach_01_enterable.bones`: the four rope bones;
-  - `prop_armoured_coach_01_enterable.state_machine`: one layer with an "idle" state that loops
-    `prop_armoured_coach_01_enterable_idle`;
-  - `prop_armoured_coach_01_enterable_idle.animation` and `.bsi`: the coach's own animation at its first frame (the
-    open door) for every node, held for two frames, with its node tree. `tools/make_coach_rope_animation.py` makes the
-    `.bsi` from the coach's geometry file in the Content;
-  - the unit names the state machine (`animation_state_machine`).
-  The door ends of the ropes (`Bone003`, `Bone004`) are children of `rp_door`, so they follow the door. The winch end
-  `Bone001` moves 9 cm in the coach's animation; the still pose holds it, which the eye can't tell.
-  To check in the game: that the ropes go up with the door as it closes, and down as it opens.
+- [x] The door's ropes didn't move with the door (the user saw it, 2026-12-04): closed, they still hung from the winch
+  to where the open door's end was. The ropes `g_rope_01` and `_02` are skinned meshes (with bone weights), each to a
+  bone under the door node (`Bone003`, `Bone004`, under `rp_door`) and one at the winch (`Bone001`, `Bone005`). The
+  flow plays the coach's simple animation (frames 0 to 100), which turns `rp_door`, and in the game the bones move
+  with it (`Bone003` and `Bone004` 3.22 m, from the ground up to the closed door). The ropes were drawn as modeled
+  because their material, `units/materials/r/rope_scrolling`, has an instanced shader (`shaders/basic_no_detail_scroll`
+  with the `INSTANCED` option), and an instanced mesh is drawn without its skin. The game's skinned version of that
+  shader (`basic_no_detail_scroll_skinned_snow`) leaves out `INSTANCED` and `DEFERRED_DECALS_GROUP_1`.
+  The copy's ropes use `levels/mini_missions_v1_port/units/materials/rope_scrolling_skinned` instead (`m_rope_scroll`
+  in its unit), whose parent `basic_no_detail_scroll_skinned`, beside it, is the game's shader without those two
+  options.
+  `tools/make_coach_rope_material.py` makes both from the Content. The copy's geometry, skin and animation are
+  Vermintide 2's coach (its `mesh` is the original's), which no Vermintide 2 level uses.
+  Checked in the game (Well Watch, 2026-12-04): the ropes go up with the door and down with it. Found on the way, and
+  not part of the fix: the coach has no animation blender (`Unit.set_bones_lod` on it stops the game with "Unit has no
+  animation blender", an engine assertion that `pcall` doesn't catch), and the ropes bend without one. A state machine,
+  tried first, changed nothing and was taken out.
 - [x] A test of the end coach (the user asked, 2026-12-04), in the `well_watch` suite. First run: the countdown passed
   (3.00 s and 3.01 s), and the missions weren't ended, which led to starting them the level's way. Not run again yet:
   - "closing the coach with the player inside completes the level after the countdown":
