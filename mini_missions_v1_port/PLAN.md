@@ -279,8 +279,9 @@ Rules for every step:
       the game needs at boot, before the level's own package is loaded
   - [x] The missions: `courtyard_defend` ("Stand Your Ground"), `courtyard_defend_well_a` ("Defend The Tenement Well"),
     `courtyard_defend_well_b` ("Defend The Burgher Mansion's Well"), all from Vermintide 1's `missions.lua` and its English
-    `localization/game`; `escape_wagon` is Vermintide 2's. `well_watch_keep_wells_alive` is a hidden goal mission for
-    Vermintide 1's challenge, kept so the flow's mission unit works.
+    `localization/game`; `escape_wagon` is Vermintide 2's. Vermintide 1's hidden `well_watch_keep_wells_alive` mission,
+    which counted its challenge, is taken out with its mission unit and flow node (the user asked, 2026-12-04): the
+    achievements look at the wells instead.
   - [x] The wells: Vermintide 2 still has Vermintide 1's poisoned-well mechanics (`gameplay_skaven_overheat` has
     `target_type = "poison_well"`, the same aggro and health). The wells have Vermintide 1's unit data (the same
     extensions, `level_object` hit and death reactions, `poison_well`, no damage from players), except
@@ -586,7 +587,7 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
     door interaction does it, with the coach's `lua_interaction_stopped_door_SUCCESS` flow event. That makes the coach's
     flow turn its end area on. The level has to complete once, 3 seconds later (`EndZoneSettings.end_zone_timer`, the
     countdown Custom Missions runs), give or take half a second. The coach's "Level Finished" flow then has to have
-    ended `escape_wagon` and `well_watch_keep_wells_alive`.
+    ended `escape_wagon`.
   - "leaving the coach before the countdown ends starts it over": the player leaves the closed coach after 2 seconds,
     stays out 2 seconds, and goes back in; the level completes 3 seconds after going back in, not before.
   - The level isn't won: for the scenario, the game mode manager's `complete_level` is replaced on the object itself
@@ -594,13 +595,11 @@ the same flow and the same collision as Vermintide 1's, and no Vermintide 2 leve
     except winning: it sends the end areas their `lua_level_completed_triggered` event, once. Then the coach's end area
     is turned off, so the countdown stops, and the stand-in is taken away. Well Watch's achievements aren't counted,
     since their hook is on the class.
-  - The missions are started the level's way (the first run started them from Lua, and the coach's flow didn't end
-    them): through their mission units, whose flow passes "End Mission" on only once the mission system has told the
-    unit it started (`lua_mission_started`, sent to the unit a mission is started with). `escape_wagon` starts on the
-    level event `open_gate`, which the test sends, as the gate does at the end of the event, and
-    `well_watch_keep_wells_alive` when the round starts, which going into the coach does if it hasn't. The first
-    scenario waits until both run. The second doesn't need them: a mission unit ignores "End Mission" for a mission
-    that isn't running.
+  - The mission is started the level's way (the first run started it from Lua, and the coach's flow didn't end it):
+    through its mission unit, whose flow passes "End Mission" on only once the mission system has told the unit it
+    started (`lua_mission_started`, sent to the unit a mission is started with). `escape_wagon` starts on the level
+    event `open_gate`, which the test sends, as the gate does at the end of the event. The first scenario waits until it
+    runs. The second doesn't need it: a mission unit ignores "End Mission" for a mission that isn't running.
   - Afterwards the door is opened again with the same event, and the end area is turned off.
 
 ## Volume types
@@ -655,8 +654,8 @@ asked for each level's name, description, icon, loading screen and other meta to
 - [x] The levels end as Vermintide 1's do (the user asked, 2026-12-02): when every player who isn't disabled is in an end
   area (Well Watch's closed coach), the level is completed, which sends `lua_level_completed_triggered` to the area's
   unit, and the game is won 0.4 seconds later (Vermintide 1's `game_mode_adventure.lua`). Vermintide 2 is won on the same
-  frame and never sends the event, so the coach's "Level Finished" flow, which ends Well Watch's `escape_wagon` and
-  `well_watch_keep_wells_alive` missions, didn't run. Since 2026-12-03 the Custom Missions mod does this for every
+  frame and never sends the event, so the coach's "Level Finished" flow, which ends Well Watch's `escape_wagon` mission,
+  didn't run. Since 2026-12-03 the Custom Missions mod does this for every
   custom level, the Vermintide 2 way (the user asked): once the coach's door closes and turns its end area on, everyone
   inside completes the level after the portal end zones' 3-second countdown, and the event is sent.
 - [x] Left out: `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1). Vermintide 2's music has no
@@ -687,7 +686,7 @@ asked for each level's name, description, icon, loading screen and other meta to
   being poisoned" (Vermintide 1's Steam achievements, whose names and description are only on Steam). Vermintide 1
   counted one when the game was won on its difficulty (`harder`, `hardest`) or higher and the hidden
   `well_watch_keep_wells_alive` mission's counter was 0 (`achievement_templates.lua`). Vermintide 2's missions have no
-  such counter (the flow node that added to it is left out), so the mod counts in Lua, from the game's own state rather
+  such counter (the flow node that added to it is left out, and the mission is taken out), so the mod counts in Lua, from the game's own state rather
   than a variable of its own (the user asked): when the level is completed, the host looks at the level's wells (the
   units with `target_type = "poison_well"`). A destroyed well stays in the level with its health dead; its death is
   what makes the flow poison it. If neither is dead, it counts each achievement whose difficulty the game is on or

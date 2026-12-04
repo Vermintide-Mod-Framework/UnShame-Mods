@@ -1,13 +1,9 @@
 -- Black Powder's missions. Their names are Vermintide 1's (its missions.lua), and so are their texts, which the mod's
 -- localization has in English. The flow also starts bridge_reach_bridge and bridge_escape, which Vermintide 2 has.
 
-local CONFIG = {
-	powder_kegs = 8, -- black powder kegs to collect
-}
-
 return {
 	bridge_gathering_event = {
-		collect_amount = CONFIG.powder_kegs,
+		collect_amount = 8,
 		mission_template_name = "collect",
 		text = "mission_objective_bridge_gathering_event",
 	},

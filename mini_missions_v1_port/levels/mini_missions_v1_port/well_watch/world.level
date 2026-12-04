@@ -1499,15 +1499,6 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "2494b958-b400-5fa6-ab78-fa79ef6d2076"
-				Id = "4d5ae587-0058-5ea2-9d0f-e966f2a651a9"
-				Priority = 0
-				ToItem = "Start Mission"
-				ToNode = "db483024-f976-5e56-b044-a21ab855aa15"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
 				FromNode = "696804c0-87d4-58aa-bb9d-b876df642012"
 				Id = "bf53fbd0-ed53-58c0-a1da-b10498fe08bb"
 				Priority = 0
@@ -1876,15 +1867,6 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Level Finished"
-				FromNode = "127ca7b1-b361-5694-9daa-c991cf94767a"
-				Id = "001d54b9-a74d-515a-8717-d3675754ce5d"
-				Priority = 0
-				ToItem = "End Mission"
-				ToNode = "db483024-f976-5e56-b044-a21ab855aa15"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "open"
 				FromNode = "127ca7b1-b361-5694-9daa-c991cf94767a"
 				Id = "89cef215-2e10-5233-b787-7acd7425fe77"
@@ -2084,7 +2066,6 @@ editor_metadata = {
 					"65c64ea1-1153-598c-95e6-57fc4d9e3eaa"
 					"127ca7b1-b361-5694-9daa-c991cf94767a"
 					"9c411423-6d66-5aae-8904-e494a43a20c5"
-					"db483024-f976-5e56-b044-a21ab855aa15"
 				]
 				Title = "Event: coop_round_started"
 			}
@@ -9653,60 +9634,6 @@ editor_metadata = {
 				ReturnValues = [
 				]
 				Width = 240
-			}
-			{
-				Class = "Stingray.Flow.LevelUnit"
-				Id = "db483024-f976-5e56-b044-a21ab855aa15"
-				InEvents = [
-					"End Mission"
-					"lua_mission_complete"
-					"lua_mission_failed"
-					"lua_mission_started"
-					"lua_reset_mission"
-					"Start Mission"
-					"Update Mission"
-				]
-				InVariableNames = [
-					"Client May Start"
-					"Mission Name"
-					"Only Once"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-						Value = "well_watch_keep_wells_alive"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-				]
-				NodeLocation = {
-					X = 840
-					Y = 9422
-				}
-				OutEvents = [
-					"Mission Complete"
-					"Mission Failed"
-					"Mission Started"
-				]
-				OutVariableNames = [
-					"Mission Is Started"
-				]
-				OutVariables = [
-					{
-						Class = "Stingray.Flow.OutVariableBoolean"
-					}
-				]
-				SetUnit = {
-					Id = "cf0ff079-cbd8-5a15-a45b-539e1bd50297"
-				}
-				Type = "units/hub_elements/mission_unit"
-				Unit = {
-				}
-				Width = 220
 			}
 		]
 	}
@@ -172479,46 +172406,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "cf0ff079-cbd8-5a15-a45b-539e1bd50297"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "mission_unit_6"
-			OverridePoses = {
-			}
-			Path = "units/hub_elements/mission_unit"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -1.34523499011993
-				Y = 5.41628217697144
-				Z = 0.489000022411346
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/hub_elements/mission_unit"
-		}
-		{
-			Cameras = {
-			}
 			Id = "5b801435-4bee-5cb9-aed8-88985334a947"
 			Layer = "Default"
 			Lights = {
@@ -180868,11 +180755,6 @@ flow = {
 						id = "f5f770d2-ad89-5bea-85f1-a75400c45d5e:0"
 						node = "f5f770d2-ad89-5bea-85f1-a75400c45d5e"
 					}
-					{
-						event = 5
-						id = "db483024-f976-5e56-b044-a21ab855aa15:5"
-						node = "db483024-f976-5e56-b044-a21ab855aa15"
-					}
 				]
 			}
 			type = "relay"
@@ -182708,11 +182590,6 @@ flow = {
 						id = "3a79d673-4969-5b65-9341-d5f5459946f5:0"
 						node = "3a79d673-4969-5b65-9341-d5f5459946f5"
 					}
-					{
-						event = 0
-						id = "db483024-f976-5e56-b044-a21ab855aa15:0"
-						node = "db483024-f976-5e56-b044-a21ab855aa15"
-					}
 				]
 				open = [
 					{
@@ -182878,45 +182755,6 @@ flow = {
 					type = "string"
 				}
 			]
-		}
-		{
-			id = "db483024-f976-5e56-b044-a21ab855aa15"
-			in_event_index = [
-				"End Mission"
-				"lua_mission_complete"
-				"lua_mission_failed"
-				"lua_mission_started"
-				"lua_reset_mission"
-				"Start Mission"
-				"Update Mission"
-			]
-			in_variables = {
-				client_may_start = {
-					type = "bool"
-				}
-				mission_name = {
-					type = "string"
-				}
-				only_once = {
-					type = "bool"
-				}
-			}
-			out_event_index = [
-				"Mission Complete"
-				"Mission Failed"
-				"Mission Started"
-			]
-			type = "level_unit"
-			variable_values = {
-				client_may_start = null
-				mission_is_started = null
-				mission_name = "well_watch_keep_wells_alive"
-				only_once = null
-				set_unit = {
-					id = "cf0ff079-cbd8-5a15-a45b-539e1bd50297"
-				}
-				unit = null
-			}
 		}
 	]
 }
@@ -318303,36 +318141,6 @@ units = [
 			1
 		]
 		type = "units/hub_elements/pickup_spawner"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "cf0ff079-cbd8-5a15-a45b-539e1bd50297"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "mission_unit_6"
-		pos = [
-			-1.34523499011993
-			5.41628217697144
-			0.489000022411346
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/hub_elements/mission_unit"
 	}
 	{
 		cameras = {

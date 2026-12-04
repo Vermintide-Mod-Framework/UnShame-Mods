@@ -17,6 +17,9 @@ local waterfront_events = mod:dofile("levels/mini_missions_v1_port/waterfront/te
 local wheat_and_chaff_events = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/terror_events")
 local black_powder_events = mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events")
 
+-- The area damage template of Well Watch's poisoned wells, added below
+local WELL_POISON_TEMPLATE = "area_dot_damage_courtyard_well_hack"
+
 -- The levels, through the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its
 -- own mod for now.
 local well_watch = mod.levels:add("well_watch", {
@@ -35,9 +38,8 @@ local well_watch = mod.levels:add("well_watch", {
 	missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
 	level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
 	network_names = {
-		-- The destroyed wells' poison cloud, added below
 		area_damage_templates = {
-			"area_dot_damage_courtyard_well_hack",
+			WELL_POISON_TEMPLATE,
 		},
 	},
 	-- Counted below
@@ -149,8 +151,6 @@ end)
 -- unit, but not the area damage template its data names, so the template is Vermintide 1's. It is Vermintide 1's poison
 -- cloud, which damages players inside it every interval, except that it never ends. Its effects use the client code of
 -- Vermintide 2's globadier cloud, which is Vermintide 1's poison cloud's.
-local WELL_POISON_TEMPLATE = "area_dot_damage_courtyard_well_hack"
-
 AreaDamageTemplates.templates[WELL_POISON_TEMPLATE] = {
 	server = {
 		update = function (damage_source, unit, radius, damage, life_time, life_timer, damage_interval, damage_timer,
