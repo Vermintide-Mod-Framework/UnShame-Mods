@@ -1,5 +1,6 @@
-"""Makes the Custom Missions area's picture on the map: the mod's Workshop preview (item_preview.png) in the map's 180
-pixels, given the octagon of the Test Level's picture (its alpha). It is written as
+"""Makes the Custom Missions area's picture on the map: the vmb template's Workshop preview (tools/area_picture_source.png,
+the mod's preview until it became a picture of the area's tile) in the map's 180 pixels, given the octagon of the Test
+Level's picture (its alpha). It is written as
 gui/1080p/single_textures/level_images/level_image_custom_levels_area.png with a .texture and the material
 materials/ui/level_images/custom_levels_area.material, as the Test Level's picture is.
 
@@ -9,7 +10,7 @@ It needs ffmpeg.
 """
 import os, subprocess, sys
 
-SOURCE = 'item_preview.png'
+SOURCE = 'tools/area_picture_source.png'
 SIZE = 180
 
 # The area screen draws the picture at 168/180 of its tile, and the tile's frame (map_frame_04) over the whole tile.

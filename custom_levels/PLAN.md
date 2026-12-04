@@ -272,8 +272,9 @@ and this mod adds the tile and its label itself. The tile's frame shows the lowe
 beaten on, like the other areas' frames. Players see it named "Custom Missions", as the mod is (the user decided);
 its description says the missions come from the Steam Workshop.
 
-The tile's picture is the mod's Workshop preview (`item_preview.png`, vmb's default one) as it is (the user chose it),
-cut to the Test Level picture's octagon by `tools/make_area_picture.py`. The area screen draws the picture at 168/180
+The tile's picture is vmb's default Workshop preview as it is (the user chose it), cut to the Test Level picture's
+octagon by `tools/make_area_picture.py`. The tool's copy is `tools/area_picture_source.png`: since 2026-12-04 the mod's
+own preview (`item_preview.png`) is a screenshot of the tile on the area screen (the user's). The area screen draws the picture at 168/180
 of the tile and the frame (`map_frame_04`, wood 18 of its 180 pixels deep) over it, which covers about 13 of the
 picture's 180 pixels on each side. So the preview is scaled to 150 pixels, which keeps its text inside the frame, and
 its edge is mirrored out to the picture's 180. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
