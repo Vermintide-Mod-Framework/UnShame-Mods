@@ -5,7 +5,7 @@ local mod = get_mod("man_the_ramparts_v1_port")
 -- levels folder, which editor test runs load too. Its hordes are Vermintide 2's own.
 
 if not mod.levels then
-	mod:error("Vermintide 1 Man the Ramparts needs the Custom Missions mod, loaded before it.")
+	mod:error("Vermintide 1 Man the Ramparts needs the Custom Missions Support mod, loaded before it.")
 	return
 end
 

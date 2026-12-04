@@ -3,7 +3,7 @@ local mod = get_mod("test_level")
 -- Adds the mod's level to the game through the Custom Missions mod, and a chat command that starts it.
 
 if not mod.levels then
-	mod:error("The Test Level needs the Custom Missions mod, loaded before it.")
+	mod:error("The Test Level needs the Custom Missions Support mod, loaded before it.")
 	return
 end
 

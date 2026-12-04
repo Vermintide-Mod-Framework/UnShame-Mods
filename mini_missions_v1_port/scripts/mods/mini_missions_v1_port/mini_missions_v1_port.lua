@@ -4,7 +4,7 @@ local mod = get_mod("mini_missions_v1_port")
 -- in the mod's levels folder, which editor test runs load too. Their hordes are Vermintide 2's own.
 
 if not mod.levels then
-	mod:error("Ubersreik: Mini-Missions needs the Custom Missions mod, loaded before it.")
+	mod:error("Ubersreik: Mini-Missions needs the Custom Missions Support mod, loaded before it.")
 	return
 end
 
