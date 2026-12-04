@@ -23,7 +23,7 @@ editor_metadata = {
 		consumeUnitsMode = "All units without gwnavgenexcluded script data"
 		entityHeight = 1.60000002384186
 		entityRadius = 0.379999995231628
-		generatedNavDataPath = ""
+		generatedNavDataPath = "navigation\\levels\\example_level\\example_level\\world"
 		minNavigableSurface = 0.5
 		rasterPrecision = 0.100000001490116
 		slopeMax = 60
@@ -89,7 +89,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 10
+			InterestPointDistance = 2.41394
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -98,24 +98,601 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0
-				Y = -10
-				Z = 3
+				X = 82.424057
+				Y = 59.369965
+				Z = 10.906239
 			}
 			ProjectionType = 1
+			Rot = {
+				W = -0.997347
+				X = 0.046425
+				Y = 0.002606
+				Z = -0.056014
+			}
+			RotationSpeed = 0.003
+			TranslationSpeed = 3.375
+		}
+	}
+	Triggers = [
+	]
+	Units = [
+		{
+			Cameras = {
+			}
+			Id = "4f79beb1-66bf-4ae9-956f-e67e017b1100"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_002"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 80.393661
+				Y = 84.768944
+				Z = 0.47
+			}
+			Rot = {
+				W = 0.248823
+				X = 0
+				Y = 0
+				Z = 0.968549
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ad8f66c2-4792-410a-85d7-7d063a07f651"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_003"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 81.555809
+				Y = 85.472366
+				Z = 0.415
+			}
+			Rot = {
+				W = 0.447452
+				X = 0
+				Y = 0
+				Z = 0.894308
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b68abbb8-8601-4162-85e7-83e87629ac80"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_004"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 82.55275
+				Y = 85.117996
+				Z = 0.503
+			}
+			Rot = {
+				W = 0.46429
+				X = 0
+				Y = 0
+				Z = 0.885683
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2b733270-109a-427b-9fa5-92b09f0c4c85"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "coop_spawnpoint_001"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 81.761063
+				Y = 83.723557
+				Z = 0.4
+			}
+			Rot = {
+				W = 0.471703
+				X = 0
+				Y = 0
+				Z = 0.881758
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "327e89e8-09e6-4cfc-9002-982c42ae4db1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "seedpoint"
+			OverridePoses = {
+			}
+			Path = "core/gwnav/units/seedpoint/seedpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 26.577477
+				Y = 44.424019
+				Z = 2.989
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "core/gwnav/units/seedpoint/seedpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ce391d4b-093e-4aed-ac77-d2c77e58865d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "end_zone_01"
+			OverridePoses = {
+			}
+			Path = "units/gameplay/end_zone/end_zone_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -53.525486
+				Y = -43.216644
+				Z = 2.781978
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/gameplay/end_zone/end_zone_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "05177486-5891-440c-b54c-9fe1ca3823de"
+			Layer = ""
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "terrain"
+			OverridePoses = {
+			}
+			Path = "levels/example_level/example_level/terrain/terrain"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
 			Rot = {
 				W = 1
 				X = 0
 				Y = 0
 				Z = 0
 			}
-			RotationSpeed = 0.003
-			TranslationSpeed = 1
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "levels/example_level/example_level/terrain/terrain"
 		}
-	}
-	Triggers = [
-	]
-	Units = [
+		{
+			Cameras = {
+			}
+			Id = "9a8d2995-4d7f-45e8-8bde-6833a8f0b773"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "umbra_view_volume_1x1"
+			OverridePoses = {
+			}
+			Path = "units/umbra/umbra_view_volume_1x1"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.686171
+				Y = -14.121483
+				Z = 4.424
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 196.126617
+				Y = 196.126617
+				Z = 196.126617
+			}
+			ScriptData = {
+			}
+			Type = "units/umbra/umbra_view_volume_1x1"
+		}
+		{
+			Cameras = {
+			}
+			Id = "dc9a75d7-7983-4257-9b75-9b1b8209a50a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker_006"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -47.911148
+				Y = -39.009029
+				Z = 2.806948
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 100
+			}
+			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "54377f10-eb52-41d3-a646-66c15385aece"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker_005"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -20.155832
+				Y = -24.350742
+				Z = 1.537003
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 90
+			}
+			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a867a108-69b4-443d-8a93-44e125496ed6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker_004"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.321859
+				Y = -10.915018
+				Z = 3.781002
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 80
+			}
+			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f9ac9b39-fd31-4cb4-9331-5709442a0d4e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker_003"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 24.868429
+				Y = 10.368887
+				Z = 2.368999
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 70
+			}
+			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "adad1c77-35f1-44c7-945f-3341eeb23fe2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker_002"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 59.975868
+				Y = 31.56451
+				Z = 4E-06
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 60
+			}
+			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3ff56b86-262f-4396-b6b6-41ada709801a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker_001"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 83.183563
+				Y = 54.187153
+				Z = 5.347996
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 50
+			}
+			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3e4af5de-487c-4b78-82b9-d14b3d632a75"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "path_marker"
+			OverridePoses = {
+			}
+			Path = "units/gamemode/path_marker"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 79.813797
+				Y = 82.577385
+				Z = 0.797001
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 40
+			}
+			Type = "units/gamemode/path_marker"
+		}
 	]
 	Volumes = [
 	]
@@ -149,6 +726,463 @@ stories = [
 triggers = [
 ]
 units = [
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4f79beb1-66bf-4ae9-956f-e67e017b1100"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_002"
+		pos = [
+			80.393661
+			84.768944
+			0.47
+		]
+		rot = [
+			0
+			0
+			0.968549
+			0.248823
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ad8f66c2-4792-410a-85d7-7d063a07f651"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_003"
+		pos = [
+			81.555809
+			85.472366
+			0.415
+		]
+		rot = [
+			0
+			0
+			0.894308
+			0.447452
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b68abbb8-8601-4162-85e7-83e87629ac80"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_004"
+		pos = [
+			82.55275
+			85.117996
+			0.503
+		]
+		rot = [
+			0
+			0
+			0.885683
+			0.46429
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "2b733270-109a-427b-9fa5-92b09f0c4c85"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "coop_spawnpoint_001"
+		pos = [
+			81.761063
+			83.723557
+			0.4
+		]
+		rot = [
+			0
+			0
+			0.881758
+			0.471703
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "327e89e8-09e6-4cfc-9002-982c42ae4db1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "seedpoint"
+		pos = [
+			26.577477
+			44.424019
+			2.989
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "core/gwnav/units/seedpoint/seedpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ce391d4b-093e-4aed-ac77-d2c77e58865d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "end_zone_01"
+		pos = [
+			-53.525486
+			-43.216644
+			2.781978
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gameplay/end_zone/end_zone_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "05177486-5891-440c-b54c-9fe1ca3823de"
+		lights = {
+		}
+		material = "core/editor_slave/terrain_default_material/terrain_basic"
+		materials = {
+		}
+		name = "terrain"
+		pos = [
+			0
+			0
+			0
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/example_level/example_level/terrain/terrain"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9a8d2995-4d7f-45e8-8bde-6833a8f0b773"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "umbra_view_volume_1x1"
+		pos = [
+			0.686171
+			-14.121483
+			4.424
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			196.126617
+			196.126617
+			196.126617
+		]
+		type = "units/umbra/umbra_view_volume_1x1"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 100
+		}
+		id = "dc9a75d7-7983-4257-9b75-9b1b8209a50a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker_006"
+		pos = [
+			-47.911148
+			-39.009029
+			2.806948
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 90
+		}
+		id = "54377f10-eb52-41d3-a646-66c15385aece"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker_005"
+		pos = [
+			-20.155832
+			-24.350742
+			1.537003
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 80
+		}
+		id = "a867a108-69b4-443d-8a93-44e125496ed6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker_004"
+		pos = [
+			0.321859
+			-10.915018
+			3.781002
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 70
+		}
+		id = "f9ac9b39-fd31-4cb4-9331-5709442a0d4e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker_003"
+		pos = [
+			24.868429
+			10.368887
+			2.368999
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 60
+		}
+		id = "adad1c77-35f1-44c7-945f-3341eeb23fe2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker_002"
+		pos = [
+			59.975868
+			31.56451
+			4E-06
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 50
+		}
+		id = "3ff56b86-262f-4396-b6b6-41ada709801a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker_001"
+		pos = [
+			83.183563
+			54.187153
+			5.347996
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 40
+		}
+		id = "3e4af5de-487c-4b78-82b9-d14b3d632a75"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "path_marker"
+		pos = [
+			79.813797
+			82.577385
+			0.797001
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/gamemode/path_marker"
+	}
 	{
 		cameras = {
 		}

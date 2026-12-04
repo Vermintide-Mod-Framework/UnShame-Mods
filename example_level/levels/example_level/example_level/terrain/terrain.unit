@@ -1,0 +1,41 @@
+
+materials = {
+	default = "core/editor_slave/terrain_default_material/terrain_basic"
+}
+terrains = {
+	terrain = {
+		base_material = "default"
+		height = [
+			0
+			1000
+		]
+		layers = [
+			{
+				file = "levels/example_level/example_level/terrain/terrain_hmap"
+				resolution = 2048
+				type = "hmap"
+			}
+			{
+				file = "levels/example_level/example_level/terrain/terrain_mat0"
+				materials = [
+				]
+				resolution = 2048
+				type = "material"
+			}
+		]
+		node = "rp"
+		size = [
+			256
+			256
+		]
+		surface_properties = {
+			surface_material = {
+				alpha = "dirt"
+				base = "dirt"
+				blue = "dirt"
+				green = "dirt"
+				red = "dirt"
+			}
+		}
+	}
+}

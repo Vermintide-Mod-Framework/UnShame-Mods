@@ -1,0 +1,16 @@
+
+actors = [
+	{
+		name = "terrain"
+		node = "rp"
+		shapes = [
+			{
+				material = "default"
+				shape = "terrain"
+				template = "default"
+				type = "height_field"
+			}
+		]
+		template = "static"
+	}
+]

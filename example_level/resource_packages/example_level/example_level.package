@@ -14,3 +14,7 @@ lua = [
 level = [
 	"levels/example_level/example_level/world"
 ]
+
+tome = [
+	"levels/example_level/example_level/world"
+]
