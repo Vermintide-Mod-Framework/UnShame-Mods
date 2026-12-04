@@ -1,0 +1,11 @@
+mod = [
+	"example_level"
+]
+
+package = [
+	"resource_packages/example_level/example_level"
+]
+
+lua = [
+	"scripts/mods/example_level/*"
+]
