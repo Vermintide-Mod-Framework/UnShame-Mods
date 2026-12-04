@@ -274,7 +274,9 @@ Rules for every step:
     the repo (made by hand; a Steam update of the Content would undo them):
     - `scripts/settings/dlcs/mod_tools/level_settings_mod_tools.lua`: Well Watch's `no_terror_events = false`
     - `scripts/settings/terror_events/terror_events_well_watch.lua`: adds the level's missions (`well_watch/missions.lua`)
-      to `Missions` and returns its terror events
+      to `Missions` and returns its terror events as `{ terror_events, weighted_random_terror_events }`, which the game
+      unpacks. Since the levels' `terror_events.lua` return their two tables by name (2026-12-04), the five levels'
+      files in the Content turn them back into that list; until then test runs got no terror events (found 2026-12-04)
     - `resource_packages/dlcs/mod_tools.package`: those three Lua files, and the mod's `well_watch/terror_events.lua`, which
       the game needs at boot, before the level's own package is loaded
   - [x] The missions: `courtyard_defend` ("Stand Your Ground"), `courtyard_defend_well_a` ("Defend The Tenement Well"),
