@@ -1,4 +1,4 @@
--- Example Level's terror events, and its random chunks of them, as a game level's terror_events_<level>.lua has them
+-- Example Level terror events
 return {
 	terror_events = {
 	},

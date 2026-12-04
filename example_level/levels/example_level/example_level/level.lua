@@ -1,6 +1,6 @@
 local mod = get_mod("example_level")
 
--- Example Level: its definition for the Custom Missions mod's mod.levels:add, which the mod's levels.lua calls
+-- Example Level level definition, passed to mod.levels:add in levels.lua
 local terror_events = mod:dofile("levels/example_level/example_level/terror_events")
 
 return {

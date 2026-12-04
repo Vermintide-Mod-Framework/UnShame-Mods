@@ -1,3 +1,3 @@
--- Example Level's missions, by name, as the game's scripts/settings/missions.lua has its own
+-- Example Level missions, keyed by name
 return {
 }
