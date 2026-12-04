@@ -8,4 +8,9 @@ package = [
 
 lua = [
 	"scripts/mods/example_level/*"
+	"levels/example_level/example_level/*"
+]
+
+level = [
+	"levels/example_level/example_level/world"
 ]
