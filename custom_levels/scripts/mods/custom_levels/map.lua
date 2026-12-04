@@ -110,6 +110,30 @@ end
 
 -- Area screen
 
+-- The area screen's black fade on the left starts at the left edge of its 1920 by 1080 frame. On a wider screen the
+-- frame doesn't reach the screen's edge, and the custom area's 3D background shows left of the fade, cut off where the
+-- fade starts. This black rectangle covers the screen from there to the left edge. The other areas' videos are black
+-- outside the frame already.
+local function create_left_cover()
+	return UIWidget.init({
+		scenegraph_id = "menu_root",
+		element = {
+			passes = {
+				{ pass_type = "rect", style_id = "rect" },
+			},
+		},
+		content = {},
+		style = {
+			-- The frame's size, moved left by its width, on the fade's layer
+			rect = {
+				color = { 255, 0, 0, 0 },
+				offset = { -1920, 0, 3 },
+			},
+		},
+		offset = { 0, 0, 0 },
+	})
+end
+
 mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_setup_area_widgets", function (self)
 	if not AreaSettings[AREA_NAME] then
 		return
@@ -151,6 +175,7 @@ mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_setup_area_widgets", func
 
 	active_area_widgets[#active_area_widgets + 1] = widget
 	self._widgets[#self._widgets + 1] = label
+	self._widgets[#self._widgets + 1] = create_left_cover()
 	self._selection_grid[#self._selection_grid + 1] = { widget }
 end)
 

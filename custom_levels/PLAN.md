@@ -288,6 +288,11 @@ fades out when a video starts) are made clear, and the area screen shows the sam
 screen (the user asked). The area screen's dark edges (`left_fade`, `window_fade`) stay on top. Presenting another
 area makes them black again.
 
+`left_fade` starts at the left edge of the screen's 1920 by 1080 frame. On a screen wider than 16:9 the frame doesn't
+reach the screen's edge, so the 3D background showed left of the fade, cut off where it starts (the user saw it,
+2026-12-04). The mod covers the screen left of the frame with a black rectangle, on the fade's layer. The other areas'
+videos are already black outside the frame.
+
 ### The mission screen
 
 The area's mission screen is the game's mission window with a different way of filling it:
