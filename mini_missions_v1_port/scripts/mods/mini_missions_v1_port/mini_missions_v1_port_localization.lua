@@ -3,28 +3,28 @@ return {
 		en = "Vermintide 1's mini-missions in Vermintide 2.",
 	},
 	-- The levels' names, and Lohner's briefings as their descriptions
-	level_vt1_well_watch = {
+	level_well_watch = {
 		en = "Well Watch",
 	},
-	level_vt1_well_watch_description = {
+	level_well_watch_description = {
 		en = "The skaven're after the water again. Cowards. They're going for the wells, but we'll be ready for them.",
 	},
-	level_vt1_waterfront = {
+	level_waterfront = {
 		en = "Waterfront",
 	},
-	level_vt1_waterfront_description = {
+	level_waterfront_description = {
 		en = "Time for a stroll along the river. Bring your guns. A fine opportunity for retaliation has presented itself.",
 	},
-	level_vt1_wheat_and_chaff = {
+	level_wheat_and_chaff = {
 		en = "Wheat and Chaff",
 	},
-	level_vt1_wheat_and_chaff_description = {
+	level_wheat_and_chaff_description = {
 		en = "Supplies are running low again. Castles are prepared for a long siege, this town isn't.",
 	},
-	level_vt1_black_powder = {
+	level_black_powder = {
 		en = "Black Powder",
 	},
-	level_vt1_black_powder_description = {
+	level_black_powder_description = {
 		en = "The resistance doesn't lack guns, but we need more gunpowder.",
 	},
 	-- The texts shown over the levels' objectives (their units' tutorial_text_id), which Vermintide 2 doesn't have

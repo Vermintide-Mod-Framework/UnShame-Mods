@@ -1,0 +1,11 @@
+level_image_mini_missions_v1_port_black_powder = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/mini_missions_v1_port/black_powder/level_image"
+	}
+	variables = {
+	}
+}

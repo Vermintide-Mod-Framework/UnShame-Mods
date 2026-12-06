@@ -6,7 +6,7 @@ android = {
 }
 common = {
 	input = {
-		filename = "gui/1080p/single_textures/level_images/level_image_well_watch"
+		filename = "levels/mini_missions_v1_port/well_watch/loading_screen"
 	}
 	output = {
 		apply_processing = true

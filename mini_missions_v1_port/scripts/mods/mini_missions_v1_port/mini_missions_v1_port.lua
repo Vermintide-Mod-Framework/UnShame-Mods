@@ -1,113 +1,22 @@
 local mod = get_mod("mini_missions_v1_port")
 
--- This mod adds Vermintide 1's mini-missions to the game. Each level's missions, terror events and settings are Lua files
--- in the mod's levels folder, which editor test runs load too. Their hordes are Vermintide 2's own.
+-- This mod adds Vermintide 1's mini-missions to the game. Each level's definition, missions, terror events and settings
+-- are Lua files in the mod's levels folder, which editor test runs load too. Their hordes are Vermintide 2's own.
 
+-- Adds the mod's levels
+local levels = mod:dofile("scripts/mods/mini_missions_v1_port/levels")
+
+-- levels.lua has already reported that the Custom Missions Support mod is missing
 if not mod.levels then
-	mod:error("Ubersreik: Mini-Missions needs the Custom Missions Support mod, loaded before it.")
 	return
 end
 
 mod:dofile("scripts/mods/mini_missions_v1_port/conflict_directors")
 
--- The levels' terror events, in the levels folder, which editor test runs load too. Each file has a level's
--- terror_events and weighted_random_terror_events.
-local well_watch_events = mod:dofile("levels/mini_missions_v1_port/well_watch/terror_events")
-local waterfront_events = mod:dofile("levels/mini_missions_v1_port/waterfront/terror_events")
-local wheat_and_chaff_events = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/terror_events")
-local black_powder_events = mod:dofile("levels/mini_missions_v1_port/black_powder/terror_events")
+local well_watch = levels.well_watch
 
--- The area damage template of Well Watch's poisoned wells, added below
+-- The area damage template of Well Watch's poisoned wells, added below. Well Watch's level.lua lists it.
 local WELL_POISON_TEMPLATE = "area_dot_damage_courtyard_well_hack"
-
--- The levels, through the Custom Missions mod. group_order is Vermintide 1's map order; Man the Ramparts (7) is in its
--- own mod for now.
-local well_watch = mod.levels:add("well_watch", {
-	display_name = "level_vt1_well_watch",
-	description_text = "level_vt1_well_watch_description",
-	level_name = "levels/mini_missions_v1_port/well_watch/world",
-	level_image = "level_image_well_watch",
-	level_image_material = "materials/ui/level_images/well_watch",
-	small_level_image = "level_image_well_watch_small",
-	small_level_image_material = "materials/ui/level_images/well_watch_small",
-	loading_screen = "loading_screen_well_watch",
-	group_order = 11,
-	conflict_settings = "vt1_well_watch",
-	terror_events = well_watch_events.terror_events,
-	weighted_random_terror_events = well_watch_events.weighted_random_terror_events,
-	missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
-	level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
-	network_names = {
-		area_damage_templates = {
-			WELL_POISON_TEMPLATE,
-		},
-	},
-	-- Counted below
-	achievements = {
-		{
-			id = "not_on_your_watch_champion",
-			name = "achievement_vt1_not_on_your_watch_champion",
-			description = "achievement_vt1_not_on_your_watch_description",
-		},
-		{
-			id = "not_on_your_watch_legend",
-			name = "achievement_vt1_not_on_your_watch_legend",
-			description = "achievement_vt1_not_on_your_watch_description",
-		},
-	},
-})
-
-mod.levels:add("waterfront", {
-	display_name = "level_vt1_waterfront",
-	description_text = "level_vt1_waterfront_description",
-	level_name = "levels/mini_missions_v1_port/waterfront/world",
-	level_image = "level_image_waterfront",
-	level_image_material = "materials/ui/level_images/waterfront",
-	small_level_image = "level_image_waterfront_small",
-	small_level_image_material = "materials/ui/level_images/waterfront_small",
-	loading_screen = "loading_screen_waterfront",
-	group_order = 12,
-	conflict_settings = "vt1_event_level_with_roaming",
-	terror_events = waterfront_events.terror_events,
-	weighted_random_terror_events = waterfront_events.weighted_random_terror_events,
-	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
-	level_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/level_settings"),
-})
-
-mod.levels:add("wheat_and_chaff", {
-	display_name = "level_vt1_wheat_and_chaff",
-	description_text = "level_vt1_wheat_and_chaff_description",
-	level_name = "levels/mini_missions_v1_port/wheat_and_chaff/world",
-	level_image = "level_image_wheat_and_chaff",
-	level_image_material = "materials/ui/level_images/wheat_and_chaff",
-	small_level_image = "level_image_wheat_and_chaff_small",
-	small_level_image_material = "materials/ui/level_images/wheat_and_chaff_small",
-	loading_screen = "loading_screen_wheat_and_chaff",
-	group_order = 9,
-	conflict_settings = "vt1_event_level_with_roaming",
-	terror_events = wheat_and_chaff_events.terror_events,
-	weighted_random_terror_events = wheat_and_chaff_events.weighted_random_terror_events,
-	missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
-	level_settings = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level_settings"),
-})
-
-mod.levels:add("black_powder", {
-	display_name = "level_vt1_black_powder",
-	description_text = "level_vt1_black_powder_description",
-	level_name = "levels/mini_missions_v1_port/black_powder/world",
-	level_image = "level_image_black_powder",
-	level_image_material = "materials/ui/level_images/black_powder",
-	small_level_image = "level_image_black_powder_small",
-	small_level_image_material = "materials/ui/level_images/black_powder_small",
-	loading_screen = "loading_screen_black_powder",
-	group_order = 5,
-	conflict_settings = "vt1_event_level_with_roaming",
-	terror_events = black_powder_events.terror_events,
-	weighted_random_terror_events = black_powder_events.weighted_random_terror_events,
-	missions = mod:dofile("levels/mini_missions_v1_port/black_powder/missions"),
-	level_settings = mod:dofile("levels/mini_missions_v1_port/black_powder/level_settings"),
-})
-
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
 -- with a breed) and is false for anything else. A well (target type poison_well, as Vermintide 1's) is seen the way the

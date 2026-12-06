@@ -8,21 +8,10 @@ package = [
 
 lua = [
 	"scripts/mods/mini_missions_v1_port/*"
-	"levels/mini_missions_v1_port/well_watch/missions"
-	"levels/mini_missions_v1_port/well_watch/terror_events"
-	"levels/mini_missions_v1_port/well_watch/level_settings"
-	"levels/mini_missions_v1_port/well_watch/world_nav_tag_volumes"
-	"levels/mini_missions_v1_port/well_watch/world_smartobjects"
-	"levels/mini_missions_v1_port/well_watch/world_spawn_zones"
-	"levels/mini_missions_v1_port/waterfront/missions"
-	"levels/mini_missions_v1_port/waterfront/terror_events"
-	"levels/mini_missions_v1_port/waterfront/level_settings"
-	"levels/mini_missions_v1_port/wheat_and_chaff/missions"
-	"levels/mini_missions_v1_port/wheat_and_chaff/terror_events"
-	"levels/mini_missions_v1_port/wheat_and_chaff/level_settings"
-	"levels/mini_missions_v1_port/black_powder/missions"
-	"levels/mini_missions_v1_port/black_powder/terror_events"
-	"levels/mini_missions_v1_port/black_powder/level_settings"
+	"levels/mini_missions_v1_port/well_watch/*"
+	"levels/mini_missions_v1_port/waterfront/*"
+	"levels/mini_missions_v1_port/wheat_and_chaff/*"
+	"levels/mini_missions_v1_port/black_powder/*"
 ]
 
 level = [
@@ -41,18 +30,18 @@ particles = [
 ]
 
 material = [
-	"materials/ui/level_images/well_watch"
-	"materials/ui/level_images/waterfront"
-	"materials/ui/level_images/wheat_and_chaff"
-	"materials/ui/level_images/black_powder"
-	"materials/ui/level_images/well_watch_small"
-	"materials/ui/level_images/waterfront_small"
-	"materials/ui/level_images/wheat_and_chaff_small"
-	"materials/ui/level_images/black_powder_small"
-	"materials/ui/loading_screens/loading_screen_well_watch"
-	"materials/ui/loading_screens/loading_screen_waterfront"
-	"materials/ui/loading_screens/loading_screen_wheat_and_chaff"
-	"materials/ui/loading_screens/loading_screen_black_powder"
+	"levels/mini_missions_v1_port/well_watch/level_image"
+	"levels/mini_missions_v1_port/well_watch/small_level_image"
+	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_well_watch"
+	"levels/mini_missions_v1_port/waterfront/level_image"
+	"levels/mini_missions_v1_port/waterfront/small_level_image"
+	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_waterfront"
+	"levels/mini_missions_v1_port/wheat_and_chaff/level_image"
+	"levels/mini_missions_v1_port/wheat_and_chaff/small_level_image"
+	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_wheat_and_chaff"
+	"levels/mini_missions_v1_port/black_powder/level_image"
+	"levels/mini_missions_v1_port/black_powder/small_level_image"
+	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_black_powder"
 ]
 
 wwise_dep = [

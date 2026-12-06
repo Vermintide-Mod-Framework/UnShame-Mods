@@ -4,7 +4,7 @@ loading_screen = {
 	}
 	shader = "gui:DIFFUSE_MAP"
 	textures = {
-		diffuse_map = "gui/1080p/single_textures/loading_screens/loading_screen_black_powder"
+		diffuse_map = "levels/mini_missions_v1_port/waterfront/loading_screen"
 	}
 	variables = {
 	}
@@ -15,7 +15,7 @@ loading_screen_point_sample = {
 	}
 	shader = "gui:DIFFUSE_MAP:POINT_SAMPLE"
 	textures = {
-		diffuse_map = "gui/1080p/single_textures/loading_screens/loading_screen_black_powder"
+		diffuse_map = "levels/mini_missions_v1_port/waterfront/loading_screen"
 	}
 	variables = {
 	}

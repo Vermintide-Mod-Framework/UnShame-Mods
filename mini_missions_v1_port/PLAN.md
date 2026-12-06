@@ -632,6 +632,10 @@ asked for each level's name, description, icon, loading screen and other meta to
 - [x] Each level is added with `mod.levels:add`, which the Custom Missions mod provides, with its settings file,
   missions and terror events. The game knows them as `<Workshop id>_<level>`, the `key` of the level it returns. Without the
   Custom Missions mod loaded before it, the mod logs an error and adds nothing.
+- [x] The levels are set up with `vmb add level` (2026-12-06, the user asked): `config.json` lists them, each level's
+  definition is its `level.lua`, and vmb writes `levels.lua`, which adds them. Their names are vmb's text ids
+  (`level_<level>`), and their pictures and loading screens are in each level's folder, where vmb puts them. The three
+  Vermintide 1 loading screens are DDS files with their own texture settings, as they were.
 - [x] Names: Vermintide 1's ("Well Watch", "Waterfront", "Wheat and Chaff", "Black Powder", "Man the Ramparts").
   Descriptions: Lohner's briefings for each level (`nik_map_brief_*` in Vermintide 1's localization).
 - [x] Map group and order: no group is given, so the map shows them under the mod's name. Their order is Vermintide 1's

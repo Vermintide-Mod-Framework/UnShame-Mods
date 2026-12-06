@@ -1,4 +1,4 @@
-"""Makes a level's loading screen picture, gui/1080p/single_textures/loading_screens/loading_screen_<level>.png, from a
+"""Makes a level's loading screen picture, levels/mini_missions_v1_port/<level>/loading_screen.png, from a
 screenshot of the level (tools/loading_screen_<level>_source.webp, 1920 by 1080).
 
 The game's loading screen pictures are dark at the top and the bottom, where the loading view writes its text: black bands
@@ -11,7 +11,7 @@ Usage: make_loading_screen.py <Modding Tools Content's content folder> <level>
 import array, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOADING_SCREENS = os.path.join(os.path.dirname(HERE), 'gui', '1080p', 'single_textures', 'loading_screens')
+LEVELS = os.path.join(os.path.dirname(HERE), 'levels', 'mini_missions_v1_port')
 KEEP = os.path.join('gui', '1080p', 'single_textures', 'loading_screens', 'loading_screen_15.png')
 
 W, H = 1920, 1080
@@ -55,7 +55,7 @@ def smoothstep(t):
 def main():
     content, level = sys.argv[1], sys.argv[2]
     source = os.path.join(HERE, 'loading_screen_%s_source.webp' % level)
-    out = os.path.join(LOADING_SCREENS, 'loading_screen_%s.png' % level)
+    out = os.path.join(LEVELS, level, 'loading_screen.png')
     keep = gray(os.path.join(content, KEEP))
     top, bottom = edges(keep)
     band = array.array('B', bytes(W * H))
