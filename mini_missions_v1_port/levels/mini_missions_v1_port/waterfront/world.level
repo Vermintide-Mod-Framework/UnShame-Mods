@@ -237295,7 +237295,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_2"
 			OverridePoses = {
 			}
-			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237321,7 +237321,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -237575,7 +237575,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_3"
 			OverridePoses = {
 			}
-			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237601,7 +237601,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -237615,7 +237615,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_4"
 			OverridePoses = {
 			}
-			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237641,7 +237641,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -237735,7 +237735,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_5"
 			OverridePoses = {
 			}
-			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237761,7 +237761,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -713461,7 +713461,7 @@ units = [
 			0.902192950248718
 			0.902192950248718
 		]
-		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -713671,7 +713671,7 @@ units = [
 			0.462783992290497
 			0.462783992290497
 		]
-		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -713701,7 +713701,7 @@ units = [
 			0.462783992290497
 			0.462783992290497
 		]
-		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -713791,7 +713791,7 @@ units = [
 			0.902192950248718
 			0.902192950248718
 		]
-		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
+		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
