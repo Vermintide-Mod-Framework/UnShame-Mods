@@ -80,8 +80,15 @@ SKYDOME = 'units/skydome/skydome_hdr'
 # smart object id of its own
 IGNORED_COPY_DATA = {'smart_object_id'}
 
-# Nodes whose poses in the level are kept. A bot jump assist's destination node is where bots land
-KEPT_NODE_POSES = {'destination'}
+# Nodes whose poses in the level are kept. A bot jump assist's destination node is where bots land. A ledge's poses
+# place its boxes
+KEPT_NODE_POSES = {
+    'destination',
+    'g_gameplay_ledge_finger_box',
+    'g_gameplay_ledge_respawn_box',
+    'g_gameplay_ledge_trigger_box',
+    'rp_gameplay_ledge_collision_box',
+}
 
 # The unit that a light Vermintide 2's unit doesn't have is added as
 LIGHT_UNIT = 'units/lights/light'
