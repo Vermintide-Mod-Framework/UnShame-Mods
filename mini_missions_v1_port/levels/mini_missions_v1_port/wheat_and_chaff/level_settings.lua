@@ -1,5 +1,4 @@
--- Wheat and Chaff's settings from Vermintide 1 (its level_settings.lua). The mod declares the level with them, and
--- editor test runs add them to the Content's LevelSettings.wheat_and_chaff (level_settings_mod_tools.lua).
+-- Wheat and Chaff's settings from Vermintide 1 (its level_settings.lua)
 
 return {
 	default_surface_material = "stone",

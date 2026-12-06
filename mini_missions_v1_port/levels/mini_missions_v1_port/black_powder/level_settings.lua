@@ -1,5 +1,4 @@
--- Black Powder's settings from Vermintide 1 (its level_settings.lua). The mod declares the level with them, and editor
--- test runs add them to the Content's LevelSettings.black_powder (level_settings_mod_tools.lua).
+-- Black Powder's settings from Vermintide 1 (its level_settings.lua)
 
 return {
 	default_surface_material = "stone",
