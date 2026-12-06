@@ -178464,6 +178464,7 @@ editor_metadata = {
 			"27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
 			"60dc25d9-3fd4-53fe-8d58-9d479c97241c"
 			"99d7ec36-2c9f-50a7-ba1e-d7ea37809bce"
+			"29b202b9-0b64-54bc-a80d-423e3804fd3a"
 		]
 		LastHiddenObjects = [
 			[
@@ -178689,6 +178690,9 @@ editor_metadata = {
 			]
 			[
 				"99d7ec36-2c9f-50a7-ba1e-d7ea37809bce"
+			]
+			[
+				"29b202b9-0b64-54bc-a80d-423e3804fd3a"
 			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/waterfront/environment/waterfront"
@@ -207206,7 +207210,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 1.849134
+			InterestPointDistance = 15.77938
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -207215,16 +207219,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -31.85792
-				Y = 16.582512
-				Z = 8.301288
+				X = -29.635515
+				Y = 20.700644
+				Z = 8.158796
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.739121
-				X = 0.143684
-				Y = -0.125577
-				Z = 0.645976
+				W = -0.448766
+				X = 0.144749
+				Y = -0.270701
+				Z = 0.839272
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.1974
@@ -445425,18 +445429,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -25.1839771270752
-				Y = 19.3142013549805
-				Z = 6.99665498733521
+				X = -25.417475
+				Y = 19.314787
+				Z = 7.016054
 			}
 			Rot = {
-				W = -0.728536009788513
+				W = -0.728536
 				X = 0
 				Y = 0
-				Z = 0.685007989406586
+				Z = 0.685008
 			}
 			Scl = {
-				X = 1.23951196670532
+				X = 1.239512
 				Y = 1
 				Z = 1
 			}
@@ -871103,18 +871107,18 @@ units = [
 		}
 		name = "climb_unit_edge_209"
 		pos = [
-			-25.1839771270752
-			19.3142013549805
-			6.99665498733521
+			-25.417475
+			19.314787
+			7.016054
 		]
 		rot = [
 			0
 			0
-			0.685007989406586
-			-0.728536009788513
+			0.685008
+			-0.728536
 		]
 		scl = [
-			1.23951196670532
+			1.239512
 			1
 			1
 		]
