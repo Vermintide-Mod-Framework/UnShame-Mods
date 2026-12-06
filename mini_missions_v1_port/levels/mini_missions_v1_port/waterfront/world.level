@@ -207210,7 +207210,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 15.77938
+			InterestPointDistance = 21.015038
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -207219,19 +207219,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -29.635515
-				Y = 20.700644
-				Z = 8.158796
+				X = -50.989685
+				Y = 28.209949
+				Z = 2.303432
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.448766
-				X = 0.144749
-				Y = -0.270701
-				Z = 0.839272
+				W = -0.352372
+				X = 0.13264
+				Y = -0.326359
+				Z = 0.867024
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.1974
+			TranslationSpeed = 0.1973
 		}
 	}
 	Triggers = [
@@ -445445,7 +445445,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "68f1135f-7b9b-4d23-9b00feac6459b1d7"
+				smart_object_id = "b0f277d5-5739-53ea-aa0f-7885367b3239"
 			}
 			StoryOverridePoses = {
 			}
@@ -472281,6 +472281,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "levels/mini_missions_v1_port/units/whitebox_cube_1x1_invis_ledges"
 		}
 	]
@@ -480804,66 +480806,6 @@ editor_metadata = {
 				4
 				2
 			]
-			Id = "5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-			Layer = "volumes"
-			Name = "volume_warehouse_tunnel_insta_kill_ai"
-			Path = "volume"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Points = [
-				{
-					X = 2.71665191650391
-					Y = -2.95828604698181
-					Z = 0
-				}
-				{
-					X = 4.55953693389893
-					Y = 1.89894795417786
-					Z = 0
-				}
-				{
-					X = -2.7036828994751
-					Y = 3.00703191757202
-					Z = 0
-				}
-				{
-					X = -3.44887709617615
-					Y = -1.99891698360443
-					Z = 0
-				}
-			]
-			Pos = {
-				X = -39.1490669250488
-				Y = 17.4537181854248
-				Z = -15.2852535247803
-			}
-			Rot = {
-				W = -0.261784071245126
-				X = 0
-				Y = 0
-				Z = 0.965126468418687
-			}
-			Scl = {
-				X = 1.78570195072897
-				Y = 2.96606408587036
-				Z = 7.46279907226563
-			}
-			Top = 1
-			Type = "default"
-		}
-		{
-			Bottom = 0
-			CapTriangulation = [
-				4
-				1
-				2
-				3
-				4
-				2
-			]
 			Id = "0d608aa5-e228-5578-aefe-cd2d11c8a798"
 			Layer = "volumes"
 			Name = "volume_88"
@@ -480913,6 +480855,66 @@ editor_metadata = {
 			}
 			Top = 2
 			Type = "volume_types/mover_blocker"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
+			Layer = "volumes"
+			Name = "volume_warehouse_tunnel_insta_kill_ai"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = 2.71665191650391
+					Y = -2.95828604698181
+					Z = 0
+				}
+				{
+					X = 4.55953693389893
+					Y = 1.89894795417786
+					Z = 0
+				}
+				{
+					X = -2.7036828994751
+					Y = 3.00703191757202
+					Z = 0
+				}
+				{
+					X = -3.44887709617615
+					Y = -1.99891698360443
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -39.1490669250488
+				Y = 17.4537181854248
+				Z = -15.2852535247803
+			}
+			Rot = {
+				W = -0.261784071245126
+				X = 0
+				Y = 0
+				Z = 0.965126468418687
+			}
+			Scl = {
+				X = 1.78570195072897
+				Y = 2.96606408587036
+				Z = 7.46279907226563
+			}
+			Top = 1
+			Type = "volume_types/damage_volume"
 		}
 	]
 }
@@ -871097,7 +871099,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "68f1135f-7b9b-4d23-9b00feac6459b1d7"
+			smart_object_id = "b0f277d5-5739-53ea-aa0f-7885367b3239"
 		}
 		id = "b0f277d5-5739-53ea-aa0f-7885367b3239"
 		lights = {
@@ -899892,59 +899894,6 @@ volumes = [
 			4
 			2
 		]
-		id = "5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-		name = "volume_warehouse_tunnel_insta_kill_ai"
-		points = [
-			[
-				2.71665191650391
-				-2.95828604698181
-				0
-			]
-			[
-				4.55953693389893
-				1.89894795417786
-				0
-			]
-			[
-				-2.7036828994751
-				3.00703191757202
-				0
-			]
-			[
-				-3.44887709617615
-				-1.99891698360443
-				0
-			]
-		]
-		pos = [
-			-39.1490669250488
-			17.4537181854248
-			-15.2852535247803
-		]
-		rot = [
-			0
-			0
-			0.965126468418687
-			-0.261784071245126
-		]
-		scl = [
-			1.78570195072897
-			2.96606408587036
-			7.46279907226563
-		]
-		top = 1
-		type = "default"
-	}
-	{
-		bottom = 0
-		cap_triangulation = [
-			4
-			1
-			2
-			3
-			4
-			2
-		]
 		id = "0d608aa5-e228-5578-aefe-cd2d11c8a798"
 		name = "volume_88"
 		points = [
@@ -899987,5 +899936,58 @@ volumes = [
 		]
 		top = 2
 		type = "volume_types/mover_blocker"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
+		name = "volume_warehouse_tunnel_insta_kill_ai"
+		points = [
+			[
+				2.71665191650391
+				-2.95828604698181
+				0
+			]
+			[
+				4.55953693389893
+				1.89894795417786
+				0
+			]
+			[
+				-2.7036828994751
+				3.00703191757202
+				0
+			]
+			[
+				-3.44887709617615
+				-1.99891698360443
+				0
+			]
+		]
+		pos = [
+			-39.1490669250488
+			17.4537181854248
+			-15.2852535247803
+		]
+		rot = [
+			0
+			0
+			0.965126468418687
+			-0.261784071245126
+		]
+		scl = [
+			1.78570195072897
+			2.96606408587036
+			7.46279907226563
+		]
+		top = 1
+		type = "volume_types/damage_volume"
 	}
 ]

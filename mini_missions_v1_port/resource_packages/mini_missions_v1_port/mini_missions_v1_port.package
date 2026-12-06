@@ -23,6 +23,7 @@ level = [
 
 tome = [
 	"levels/mini_missions_v1_port/well_watch/world"
+	"levels/mini_missions_v1_port/waterfront/world"
 ]
 
 particles = [
