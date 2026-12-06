@@ -472257,7 +472257,7 @@ editor_metadata = {
 			Name = "whitebox_cube_1x1_invis"
 			OverridePoses = {
 			}
-			Path = "units/whitebox/whitebox_cube_1x1_invis"
+			Path = "levels/mini_missions_v1_port/units/whitebox_cube_1x1_invis_ledges"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -472281,7 +472281,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
-			Type = "units/whitebox/whitebox_cube_1x1_invis"
+			Type = "levels/mini_missions_v1_port/units/whitebox_cube_1x1_invis_ledges"
 		}
 	]
 	Volumes = [
@@ -891941,7 +891941,7 @@ units = [
 			7.797575
 			1.470899
 		]
-		type = "units/whitebox/whitebox_cube_1x1_invis"
+		type = "levels/mini_missions_v1_port/units/whitebox_cube_1x1_invis_ledges"
 	}
 	{
 		cameras = {
