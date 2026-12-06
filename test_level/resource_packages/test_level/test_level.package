@@ -9,14 +9,19 @@ package = [
 lua = [
 	"scripts/mods/test_level/*"
 	"levels/test_level/test_level/*"
+	"levels/test_level/test_level_new/*"
 ]
 
 level = [
 	"levels/test_level/test_level/world"
+	"levels/test_level/test_level_new/world"
 ]
 
 material = [
 	"levels/test_level/test_level/level_image"
 	"levels/test_level/test_level/small_level_image"
 	"materials/ui/loading_screens/loading_screen_test_level_test_level"
+	"levels/test_level/test_level_new/level_image"
+	"levels/test_level/test_level_new/small_level_image"
+	"materials/ui/loading_screens/loading_screen_test_level_test_level_new"
 ]

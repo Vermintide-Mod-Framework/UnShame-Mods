@@ -1,6 +1,7 @@
 {
 	"levels": {
-		"test_level": {}
+		"test_level": {},
+		"test_level_new": {}
 	},
 	"soundbanks": {},
 	"resolve": {},

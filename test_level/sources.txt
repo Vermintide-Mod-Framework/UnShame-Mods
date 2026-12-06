@@ -55,6 +55,7 @@ shaders/fx/end_zone_bubble_01.material
 shaders/hub_element.material
 shaders/hub_element_unlit.material
 shaders/shadow.material
+shaders/skydome_tiling_clouds_hdr.material
 texture_categories/color_grading.texture_category
 texture_categories/cubemap_probes.texture_category
 texture_categories/environment_df.texture_category
@@ -91,6 +92,9 @@ units/materials/g/gameplay_waystone_01_glow.material
 units/materials/p/prototype_blocks_floor.material
 units/materials/p/prototype_blocks_walls.material
 units/materials/p/prototype_blocks_walls_out.material
+units/skydome/skydome_hdr.bsi
+units/skydome/skydome_hdr.material
+units/skydome/skydome_hdr.unit
 units/textures/c/cem_floor_plague_brew_cloud_01.png
 units/textures/c/cem_floor_plague_brew_cloud_01.texture
 units/textures/e/end_zone_bubble_01_hm.png
