@@ -1,17 +1,59 @@
--- The Red Moon Inn's LevelSettings: the keep's, since the inn replaces it. The game recognises a hub by its hub_level
--- setting, which the inn keeps, so code that checks for the keep still works.
--- Editor test runs read this file too, so it can't use the mod.
-local settings = table.clone(LevelSettings.inn_level)
-
--- level.lua sets these in the game, and vmb's settings in editor test runs
-settings.level_id = nil
-settings.level_name = nil
-settings.display_name = nil
-settings.level_image = nil
-settings.packages = nil
-
--- When players join or leave, the keep shows their paintings in three frames. The inn has no such frames and the game
--- would crash looking for them, so this is turned off.
-settings.use_keep_decorations = false
-
-return settings
+-- The Red Moon Inn's LevelSettings: the keep's (inn_level in the game's level_settings.lua), as the inn replaces it.
+-- The game recognises a hub by hub_level, so code that checks for the keep still works.
+return {
+	ambient_sound_event = "silent_default_world_sound",
+	conflict_settings = "inn_level",
+	environment_state = "interior",
+	game_mode = "inn",
+	has_multiple_loading_images = true,
+	hub_level = true,
+	knocked_down_setting = "knocked_down",
+	loading_ui_package_name = "loading_screen_15",
+	mechanism = "adventure",
+	no_bots_allowed = true,
+	no_nav_mesh = false,
+	no_terror_events = true,
+	player_aux_bus_name = "environment_reverb_outside",
+	preload_no_enemies = true,
+	skip_generate_spawns = true,
+	source_aux_bus_name = "environment_reverb_outside_source",
+	-- When players join or leave, the keep shows their paintings in three frames. The inn has no such frames and the
+	-- game would crash looking for them.
+	use_keep_decorations = false,
+	-- The keep's packages, which also have the menu preview levels, the keep's dialogue and the handbook. The keep's
+	-- tome package is left out: its occlusion data hides parts of the inn.
+	packages = {
+		"resource_packages/levels/inn_dependencies",
+		"resource_packages/levels/inn",
+	},
+	level_particle_effects = {},
+	level_screen_effects = {},
+	locations = {
+		"location_keep_armoury",
+		"location_keep_bardins_room",
+		"location_keep_waystone",
+		"location_keep_courtyard",
+		"location_keep_forge",
+		"location_keep_kerillians_room",
+		"location_keep_krubers_room",
+		"location_keep_saltzpyres_room",
+		"location_keep_siennas_room",
+		"location_keep_trophy_room",
+		"location_keep_lohners_room",
+		"location_keep_study",
+		"location_keep_mysterious_tower",
+	},
+	loot_objectives = {},
+	pickup_settings = {
+		{
+			primary = {
+				ammo = 2,
+				grenades = 5,
+				level_events = {
+					explosive_barrel = 4,
+					lamp_oil = 4,
+				},
+			},
+		},
+	},
+}

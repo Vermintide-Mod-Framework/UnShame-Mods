@@ -9,8 +9,11 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
   the keep's packages without its occlusion data. The game checks for the keep by its settings' `hub_level`, so those checks
   keep working.
 - [x] The inn is added through Custom Missions, made with `vmb add level` (2026-12-06, the user asked): a hidden level, so
-  it isn't on the map. `level_settings.lua` is the keep's settings, which editor test runs read too, and `level.lua` names
-  the level, its pictures and the keep's packages. Its key comes from Custom Missions, which also adds it to the network
+  it isn't on the map. `level_settings.lua` has the keep's settings written out, which editor test runs read too, and
+  `level.lua` names the level, its pictures and the keep's packages. It used to copy `LevelSettings.inn_level`, which
+  crashed ToolCenter test runs (2026-12-06): the game loads the DLCs' level settings before it defines its own levels.
+  The keep's packages, without its tome, are in `level_settings.lua` too, and test runs add them to the inn's package
+  in the Content. Its key comes from Custom Missions, which also adds it to the network
   lookups, shows its loading screen and picture, and looks up its texts. The mod now needs Custom Missions Support.
   The sign and the loading screen are in vmb's places in the level's folder. The lobby browser's small picture is cut
   from the loading screen with `port_level_images.py --source`. The music bank is made with `vmb add soundbank` from
