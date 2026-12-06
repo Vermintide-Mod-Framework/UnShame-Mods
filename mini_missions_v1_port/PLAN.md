@@ -435,6 +435,10 @@ port_sounds.py apply).
   false` and the level settings merged, the Lua files in `mod_tools.package`, the banks in `waterfront.package`.
 - [x] The mod builds with Waterfront. vmb's `resolve-sources` read no level over 8 MB (Waterfront's is 14.7 MB): fixed
   in vmb.
+- [x] Node poses: the converter left out the poses Vermintide 1 gives units' nodes, so the four bot jump assists landed
+  in the air and the ledge boxes sat in their default places. The converter keeps them now. The user set the jump
+  assists' landing points in the editor (within 0.22 m of Vermintide 1's), and `set_node_poses.py` gave the 134 ledges
+  theirs in place (2026-12-07).
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/waterfront/world`, generate the nav mesh and ledges,
   and save (which writes the flow the game runs); then add `world_nav_tag_volumes`, `world_smartobjects` and
   `world_spawn_zones` to the mod's package. Look at: the ported units (above), the weak points on the pillars, the
