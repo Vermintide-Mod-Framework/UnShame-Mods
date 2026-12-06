@@ -671,6 +671,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   `courtyard_defend_well`, `mission_goal_bridge_escape`, `tutorial_coach_sacks`, `generic_escape_ferry`,
   `mission_city_walls_destroy_chain`, `mission_city_walls_destroy_support` and `tutorial_escape_tower`. Vermintide 2
   has `tutorial_socket_barrel` and `tutorial_escape_wagon`.
+- [x] The `escape_wagon` mission's text: Well Watch showed `<GENERIC_ESCAPE_WAGON>` when the mission started
+  (2026-12-06). Vermintide 2 has the mission, with the text id `generic_escape_wagon`, but no text for it. The mod's
+  localization has Vermintide 1's English text, "Reach the Wagon" (from its `localization/game`). Wheat and Chaff starts
+  the same mission. No other game mission the four levels start is missing its text.
 - [x] Pickup spawners: each keeps Vermintide 1's data, a true or false for each pickup it may spawn. Vermintide 1's
   spawner unit has the same defaults as Vermintide 2's for every pickup both have, so the data means the same. Vermintide
   2's concentration potion (`cooldown_reduction_potion`, on by default) is turned off on the spawners that allow neither

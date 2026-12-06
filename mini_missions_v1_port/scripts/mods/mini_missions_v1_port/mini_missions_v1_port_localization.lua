@@ -40,6 +40,10 @@ return {
 	generic_escape_ferry = {
 		en = "Reach the Ship",
 	},
+	-- The text of the escape_wagon mission. Vermintide 2 has the mission, but not its text.
+	generic_escape_wagon = {
+		en = "Reach the Wagon",
+	},
 	-- Well Watch's missions
 	courtyard_defend_mission_text = {
 		en = "Stand Your Ground",
