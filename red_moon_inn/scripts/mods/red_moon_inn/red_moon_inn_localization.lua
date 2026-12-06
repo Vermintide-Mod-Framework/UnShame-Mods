@@ -2,10 +2,8 @@ return {
 	mod_description = {
 		en = "The Red Moon Inn description",
 	},
-	level_name = {
-		en = "The Red Moon Inn",
-	},
-	objective_portal = {
+	-- The portal needs its own objective text because the inn has no waystone
+	objective_red_moon_inn_portal = {
 		en = "Portal",
 	},
 	replace_keep = {
@@ -34,5 +32,11 @@ return {
 	},
 	players_rooms = {
 		en = "Only the players' rooms are open.",
+	},
+	level_red_moon_inn = {
+		en = "The Red Moon Inn",
+	},
+	level_red_moon_inn_description = {
+		en = "",
 	},
 }

@@ -1,15 +1,22 @@
 local mod = get_mod("red_moon_inn")
 
--- This mod adds the inn as a new hub level, based on the keep's settings. When the mod is on and Replace The Keep is
--- set, the host loads the inn whenever the game would load the keep, including the event versions of the keep. The game
--- recognises a hub by its hub_level setting, which the inn keeps, so code that checks for the keep still works.
+-- This mod adds the inn as a new hub level, based on the keep's settings (level_settings.lua). When the mod is on and
+-- Replace The Keep is set, the host loads the inn whenever the game would load the keep, including the event versions of
+-- the keep.
 --
 -- Clients always load the level the host is in, so the option only matters for the host. Every player needs the mod,
--- because it adds the inn to the game's network lists. Players without the mod don't see lobbies in the inn. Players
--- with the mod turned off don't see them either, and leave if they end up in the inn anyway.
+-- and Custom Missions Support, which adds the inn to the game's network lists. Players without the mod don't see lobbies
+-- in the inn. Players with the mod turned off don't see them either, and leave if they end up in the inn anyway.
 
-local INN_KEY = "red_moon_inn"
-local INN_LEVEL = "levels/red_moon_inn/red_moon_inn/world"
+-- Adds the mod's levels
+local levels = mod:dofile("scripts/mods/red_moon_inn/levels")
+
+-- levels.lua has already reported that the Custom Missions Support mod is missing
+if not mod.levels then
+	return
+end
+
+local INN_KEY = levels.red_moon_inn.key
 
 local KEEP_KEYS = {
 	inn_level = true,
@@ -18,78 +25,6 @@ local KEEP_KEYS = {
 	inn_level_skulls = true,
 	inn_level_sonnstill = true,
 }
-
--- These packages hold the keep's occlusion data, which hides parts of the inn, so the inn doesn't load them. It still
--- loads the keep's other packages, because they also contain the menu preview levels, the keep's dialogue and the
--- handbook.
-local TOME_PACKAGES = "^resource_packages/levels/tomes/"
-
--- The game sends these numbers between players, so players only agree on the inn's number if they have the same mods
--- that add to these lists, loaded in the same order.
-local function add_to_lookup(lookup, name)
-	if rawget(lookup, name) then
-		return
-	end
-
-	local index = #lookup + 1
-	lookup[index] = name
-	lookup[name] = index
-end
-
-local function without_tomes(packages)
-	local kept = {}
-
-	for _, package in ipairs(packages) do
-		if not package:find(TOME_PACKAGES) then
-			kept[#kept + 1] = package
-		end
-	end
-
-	return kept
-end
-
-local settings = table.clone(LevelSettings.inn_level)
-settings.level_name = INN_LEVEL
-settings.level_id = INN_KEY
-settings.packages = without_tomes(LevelSettings.inn_level.packages)
-settings.display_name = "level_name_red_moon_inn"
--- When players join or leave, the keep shows their paintings in three frames. The inn has no such frames and the game
--- would crash looking for them, so this is turned off.
-settings.use_keep_decorations = false
-LevelSettings[INN_KEY] = settings
-
--- Its texture is registered in red_moon_inn_data.lua
-settings.level_image = "level_image_red_moon_inn"
-
-add_to_lookup(NetworkLookup.level_keys, INN_KEY)
-add_to_lookup(NetworkLookup.mission_ids, INN_KEY)
-
--- The portal needs its own objective text because the inn has no waystone
-local TEXTS = {
-	[settings.display_name] = "level_name",
-	objective_red_moon_inn_portal = "objective_portal",
-}
-
-mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	local text = TEXTS[text_id]
-
-	if text then
-		return mod:localize(text)
-	end
-
-	return func(self, text_id, ...)
-end)
-
-local LOADING_SCREEN = "red_moon_inn"
-
-mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
-		optional_loading_ui_package_name, ...)
-	if level_key == INN_KEY then
-		optional_loading_ui_package_name = LOADING_SCREEN
-	end
-
-	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
-end)
 
 -- The dialogue system picks its files by level name, so the inn is given the keep's files. Some lines check whether the
 -- current level is the keep, so the dialogue system is told that it is.

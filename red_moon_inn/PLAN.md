@@ -8,16 +8,21 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
 - [x] The inn is a hub level of its own, `red_moon_inn`: a copy of the keep's settings (`inn_level`) with the inn's level, and
   the keep's packages without its occlusion data. The game checks for the keep by its settings' `hub_level`, so those checks
   keep working.
+- [x] The inn is added through Custom Missions, made with `vmb add level` (2026-12-06, the user asked): a hidden level, so
+  it isn't on the map. `level_settings.lua` is the keep's settings, which editor test runs read too, and `level.lua` names
+  the level, its pictures and the keep's packages. Its key comes from Custom Missions, which also adds it to the network
+  lookups, shows its loading screen and picture, and looks up its texts. The mod now needs Custom Missions Support.
+- [ ] For the user in the game: the inn still loads in place of the keep, with its name, sign and loading screen.
 - [x] While the mod is on and its Replace The Keep option is set (the default), the host loads the inn wherever it would load
   the keep, or one of the keeps it loads during events (`inn_level_celebrate`, `inn_level_halloween`, `inn_level_skulls`,
   `inn_level_sonnstill`), including when coming back from the Chaos Wastes and Versus hubs.
 - [x] Turning the mod or the option on or off in the keep or the inn loads the other one. Only the host can.
-- [x] Clients load the level the host tells them to, whatever their option. Everyone needs the mod, which adds the inn's key
-  to the game's lookups. The lobby browser leaves out lobbies whose level it doesn't know.
+- [x] Clients load the level the host tells them to, whatever their option. Everyone needs the mod, whose level Custom
+  Missions adds to the game's lookups. The lobby browser leaves out lobbies whose level it doesn't know.
 - [x] With the mod off, a player stays out of the inn: the lobby browser hides lobbies in it, and a client that gets there
   (a friend join, an invite, the host loading it, or turning the mod off there) leaves.
-- [x] The level's name and loading screen: its settings name it `level_name_red_moon_inn`, which the mod looks up, and the
-  loading view shows the mod's picture of the inn. The level's image, which the lobby browser shows, is the inn's sign, in the
+- [x] The level's name and loading screen: `level_red_moon_inn` in the mod's texts, and the loading view shows the mod's
+  picture of the inn. The level's image, which the lobby browser shows, is the inn's sign, in the
   shape of the keep's (`level_icon_inn_level`).
 - [x] Occlusion culling: the inn has its own Umbra tome (2026-12-02), computed by the user from one view volume around the
   inn (`umbra_view_volume_1x1`), and listed under `tome` in the mod's package. Without it, the inn was culled with another

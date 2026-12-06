@@ -156,8 +156,6 @@ fx/hit_lantern_dynamic.particle_editor
 fx/hit_lantern_dynamic.particles
 fx/hit_wood_hollow_slash.particle_editor
 fx/hit_wood_hollow_slash.particles
-fx/loot_chest_glitter_01.particle_editor
-fx/loot_chest_glitter_01.particles
 fx/luckstone_rune_device_activated_01.particle_editor
 fx/luckstone_rune_device_activated_01.particles
 fx/luckstone_rune_device_activated_01/arrow.material
@@ -288,7 +286,6 @@ fx/units/fx_god_01.bsi
 fx/units/fx_god_01.material
 fx/units/fx_god_01.unit
 fx/units/fx_god_01_event_remap.material
-fx/units/fx_god_02.material
 fx/units/fx_god_04.material
 fx/units/wizard_book_01.bsi
 fx/units/wizard_book_01.material
@@ -386,7 +383,6 @@ shaders/characters/player/skin.material
 shaders/decals/decal_blood_without_fade_over_time.material
 shaders/decals/decal_soot.material
 shaders/env_blend_parallax_tint.material
-shaders/env_carpet.material
 shaders/env_cloth_solid.material
 shaders/env_plaster.material
 shaders/env_standard.material
@@ -405,7 +401,6 @@ shaders/env_standard_skinned.material
 shaders/env_vc_r_blend.material
 shaders/env_vc_r_blend_parallax.material
 shaders/env_veg_foliage_grass.material
-shaders/env_veg_foliage_sway.material
 shaders/env_veg_undergrowth_02_sway.material
 shaders/env_window_solid.material
 shaders/env_window_solid_02.material
@@ -729,8 +724,6 @@ units/architecture/town/town_house_09.physics
 units/architecture/town/town_house_09.unit
 units/architecture/tunnels/tunnels_wood_beam_rope_binding_01.bsi
 units/architecture/tunnels/tunnels_wood_beam_rope_binding_01.unit
-units/architecture/wizard/wizard_carpet_5x3m_02.bsi
-units/architecture/wizard/wizard_carpet_5x3m_02.unit
 units/architecture/wizard/wizard_floor_2x2m_b.bsi
 units/architecture/wizard/wizard_floor_2x2m_b.physics
 units/architecture/wizard/wizard_floor_2x2m_b.unit
@@ -978,8 +971,6 @@ units/brushes/brush_shattered_glass_02.bsi
 units/brushes/brush_shattered_glass_02.unit
 units/brushes/brush_veg_undergrowth_fallen_leaves_02.bsi
 units/brushes/brush_veg_undergrowth_fallen_leaves_02.unit
-units/brushes/brush_veg_undergrowth_plant_01.bsi
-units/brushes/brush_veg_undergrowth_plant_01.unit
 units/brushes/tunnels/tunnels_brush_bone_skull_01.bsi
 units/brushes/tunnels/tunnels_brush_bone_skull_01.unit
 units/brushes/tunnels/tunnels_brush_bone_skull_02.bsi
@@ -1045,11 +1036,6 @@ units/decals/decal_explosion_impact.unit
 units/fog/black_fog_plane_01.bsi
 units/fog/black_fog_plane_01.material
 units/fog/black_fog_plane_01.unit
-units/gamemode/interactable_generic_02.bsi
-units/gamemode/interactable_generic_02.flow
-units/gamemode/interactable_generic_02.flow_editor
-units/gamemode/interactable_generic_02.physics
-units/gamemode/interactable_generic_02.unit
 units/gamemode/interactable_text_only.bsi
 units/gamemode/interactable_text_only.flow
 units/gamemode/interactable_text_only.flow_editor
@@ -1131,9 +1117,6 @@ units/gameplay/prop_inventory_chest.unit
 units/gameplay/talents_interactable.bsi
 units/gameplay/talents_interactable.physics
 units/gameplay/talents_interactable.unit
-units/generic/generic_rubble_planks_wall_01.bsi
-units/generic/generic_rubble_planks_wall_01.physics
-units/generic/generic_rubble_planks_wall_01.unit
 units/generic/spider_web_01.bsi
 units/generic/spider_web_01.unit
 units/generic/spider_web_02.bsi
@@ -1276,7 +1259,6 @@ units/materials/g/generic_metalbars_rust_01.material
 units/materials/g/generic_ornaments_wall_01.material
 units/materials/g/generic_roof_shingle_04.material
 units/materials/g/generic_rope_01.material
-units/materials/g/generic_rope_01_skinned.material
 units/materials/g/generic_stone_blocks_01.material
 units/materials/g/generic_wicker.material
 units/materials/g/generic_window_tudor_01.material
@@ -1321,7 +1303,6 @@ units/materials/p/prop_utility_sheet_01.material
 units/materials/p/prop_utility_sheet_01_chaos.material
 units/materials/p/prop_utility_sheet_01_gold.material
 units/materials/p/prop_utility_sheet_01_gold_keep.material
-units/materials/p/props_skulls_01_skinned.material
 units/materials/r/rock_flat_01.material
 units/materials/s/sign_emp_paper_01.material
 units/materials/s/sign_emp_paper_02.material
@@ -1343,14 +1324,12 @@ units/materials/u/ussingen_brick_small_01_to_plaster.material
 units/materials/v/veg_dead_twigs_01.material
 units/materials/v/veg_tree_bark_birch_02.material
 units/materials/v/veg_tree_end_01.material
-units/materials/v/veg_undergrowth_01.material
 units/materials/v/veg_undergrowth_01_grass.material
 units/materials/v/veg_undergrowth_clovers_01.material
 units/materials/w/waterpuddles_01_noop.material
 units/materials/w/weapon_keep_02.material
 units/materials/w/weapon_keep_03.material
 units/materials/w/weapon_keep_04.material
-units/materials/w/wizard_carpets_01.material
 units/materials/w/wizard_paper_01.material
 units/materials/w/wizard_scrolls_01.material
 units/materials/w/wizard_stonewall_01.material
@@ -1911,9 +1890,6 @@ units/props/lanterns/lantern_02/prop_lantern_02.statemachine_editor
 units/props/lanterns/lantern_02/prop_lantern_02.unit
 units/props/lanterns/lantern_02/prop_lantern_02_idle.animation
 units/props/lanterns/lantern_02/prop_lantern_02_idle.bsi
-units/props/library/prop_library_book_01.bsi
-units/props/library/prop_library_book_01.physics
-units/props/library/prop_library_book_01.unit
 units/props/library/prop_library_book_05.bsi
 units/props/library/prop_library_book_05.physics
 units/props/library/prop_library_book_05.unit
@@ -1929,9 +1905,6 @@ units/props/library/prop_library_book_08.unit
 units/props/library/prop_library_book_09.bsi
 units/props/library/prop_library_book_09.physics
 units/props/library/prop_library_book_09.unit
-units/props/library/prop_library_book_10.bsi
-units/props/library/prop_library_book_10.physics
-units/props/library/prop_library_book_10.unit
 units/props/library/textures/prop_books_01_df.png
 units/props/library/textures/prop_books_01_df.texture
 units/props/library/textures/prop_books_01_nm.png
@@ -2033,12 +2006,6 @@ units/props/signs/textures/sign_emp_sheet_ma.png
 units/props/signs/textures/sign_emp_sheet_ma.texture
 units/props/signs/textures/sign_emp_sheet_nm.png
 units/props/signs/textures/sign_emp_sheet_nm.texture
-units/props/skulls/prop_hanging_skulls_02.bsi
-units/props/skulls/prop_hanging_skulls_02.flow
-units/props/skulls/prop_hanging_skulls_02.flow_editor
-units/props/skulls/prop_hanging_skulls_02.physics
-units/props/skulls/prop_hanging_skulls_02.physx
-units/props/skulls/prop_hanging_skulls_02.unit
 units/props/skulls/prop_skull_01.bsi
 units/props/skulls/prop_skull_01.unit
 units/props/skulls/prop_util_skull_01.bsi
@@ -2542,10 +2509,6 @@ units/textures/w/weapon_keep_04_nm.png
 units/textures/w/weapon_keep_04_nm.texture
 units/textures/w/window_inside_room_01_df.png
 units/textures/w/window_inside_room_01_df.texture
-units/textures/w/wizard_carpet_01_df.png
-units/textures/w/wizard_carpet_01_df.texture
-units/textures/w/wizard_carpet_01_hm.png
-units/textures/w/wizard_carpet_01_hm.texture
 units/textures/w/wizard_carpet_01_nm.png
 units/textures/w/wizard_carpet_01_nm.texture
 units/textures/w/wizard_gold_tile_01_df.png
