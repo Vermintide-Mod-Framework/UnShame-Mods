@@ -1858,11 +1858,6 @@ units/architecture/tunnels/tunnels_wood_plank_03.unit
 units/architecture/tunnels/tunnels_wood_plank_04.bsi
 units/architecture/tunnels/tunnels_wood_plank_04.physics
 units/architecture/tunnels/tunnels_wood_plank_04.unit
-units/architecture/tunnels/tunnels_wood_scaffold_frame_01.bsi
-units/architecture/tunnels/tunnels_wood_scaffold_frame_01.flow
-units/architecture/tunnels/tunnels_wood_scaffold_frame_01.flow_editor
-units/architecture/tunnels/tunnels_wood_scaffold_frame_01.physics
-units/architecture/tunnels/tunnels_wood_scaffold_frame_01.unit
 units/architecture/tunnels/tunnels_wood_scaffold_frame_02.bsi
 units/architecture/tunnels/tunnels_wood_scaffold_frame_02.physics
 units/architecture/tunnels/tunnels_wood_scaffold_frame_02.unit
