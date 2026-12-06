@@ -3,7 +3,7 @@ local mod = get_mod("mini_missions_v1_port")
 
 if not mod.levels then
 	mod:error("`Ubersreik: Mini-Missions` mod must be lower than Custom Missions Support in your launcher's load order.")
-	return {}
+	return nil
 end
 
 return {

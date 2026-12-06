@@ -11,8 +11,7 @@ local mod = get_mod("red_moon_inn")
 -- Adds the mod's levels
 local levels = mod:dofile("scripts/mods/red_moon_inn/levels")
 
--- levels.lua has already reported that the Custom Missions Support mod is missing
-if not mod.levels then
+if not levels then
 	return
 end
 

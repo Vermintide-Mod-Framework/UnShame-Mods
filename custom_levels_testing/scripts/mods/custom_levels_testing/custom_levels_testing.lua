@@ -3,8 +3,7 @@ local mod = get_mod("custom_levels_testing")
 -- Adds the mod's levels
 local levels = mod:dofile("scripts/mods/custom_levels_testing/levels")
 
--- levels.lua has already reported that the Custom Missions Support mod is missing
-if not mod.levels then
+if not levels then
 	return
 end
 

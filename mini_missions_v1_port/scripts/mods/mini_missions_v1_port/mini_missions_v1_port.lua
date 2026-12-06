@@ -6,8 +6,7 @@ local mod = get_mod("mini_missions_v1_port")
 -- Adds the mod's levels
 local levels = mod:dofile("scripts/mods/mini_missions_v1_port/levels")
 
--- levels.lua has already reported that the Custom Missions Support mod is missing
-if not mod.levels then
+if not levels then
 	return
 end
 

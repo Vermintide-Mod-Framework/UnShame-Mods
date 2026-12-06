@@ -3,7 +3,7 @@ local mod = get_mod("red_moon_inn")
 
 if not mod.levels then
 	mod:error("`The Red Moon Inn` mod must be lower than Custom Missions Support in your launcher's load order.")
-	return {}
+	return nil
 end
 
 return {

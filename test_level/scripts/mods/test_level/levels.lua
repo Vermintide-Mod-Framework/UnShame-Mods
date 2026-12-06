@@ -3,7 +3,7 @@ local mod = get_mod("test_level")
 
 if not mod.levels then
 	mod:error("`Test Level` mod must be lower than Custom Missions Support in your launcher's load order.")
-	return {}
+	return nil
 end
 
 return {
