@@ -207206,7 +207206,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 13.197037
+			InterestPointDistance = 15.228454
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -207215,19 +207215,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -34.503239
-				Y = 13.652533
-				Z = 11.535233
+				X = 48.111004
+				Y = -43.448177
+				Z = 10.294845
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.985215
-				X = 0.045822
-				Y = 0.007671
-				Z = -0.164903
+				W = -0.900757
+				X = 0.403874
+				Y = 0.065361
+				Z = -0.145776
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2962
+			TranslationSpeed = 0.131644
 		}
 	}
 	Triggers = [
@@ -237295,7 +237295,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237321,7 +237321,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -237575,7 +237575,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237601,7 +237601,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -237615,7 +237615,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237641,7 +237641,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -237735,7 +237735,7 @@ editor_metadata = {
 			Name = "tunnels_wood_scaffold_frame_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -237761,7 +237761,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 		}
 		{
 			Cameras = {
@@ -458287,64 +458287,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 46.9519348144531
-				Y = -40.9557723999023
-				Z = 7.11625003814697
+				X = 46.629055
+				Y = -39.813953
+				Z = 6.804512
 			}
 			Rot = {
-				W = -0.934895992279053
-				X = -0.327267020940781
-				Y = -0.0453809984028339
-				Z = -0.129638001322746
+				W = -0.934896
+				X = -0.327267
+				Y = -0.045381
+				Z = -0.129638
 			}
 			Scl = {
-				X = 1.46604299545288
+				X = 1.466043
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				smart_object_id = "0b28fe86-d680-59a5-852c-8217c50a9cf6"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
-			Id = "b4a69ccc-c699-503c-a9b7-4490b8f8b728"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_283"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 48.3232688903809
-				Y = -39.7641105651855
-				Z = 7.03399896621704
-			}
-			Rot = {
-				W = -0.953842043876648
-				X = 0
-				Y = 0
-				Z = 0.300310015678406
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "8b550b09-878c-443f-9224-8ab430be3ad0"
 			}
 			StoryOverridePoses = {
 			}
@@ -472357,6 +472316,45 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "6f9287a8-30d9-53d3-a8ee-7c7f588e8f59"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d4d9745e-9937-4282-8854-9db087644aba"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_202"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 23.519371
+				Y = -57.514324
+				Z = 7.564
+			}
+			Rot = {
+				W = -0.693684
+				X = 0
+				Y = 0
+				Z = -0.720279
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "d4d9745e-9937-4282-8854-9db087644aba"
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -713463,7 +713461,7 @@ units = [
 			0.902192950248718
 			0.902192950248718
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -713673,7 +713671,7 @@ units = [
 			0.462783992290497
 			0.462783992290497
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -713703,7 +713701,7 @@ units = [
 			0.462783992290497
 			0.462783992290497
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -713793,7 +713791,7 @@ units = [
 			0.902192950248718
 			0.902192950248718
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_01"
 	}
 	{
 		cameras = {
@@ -881231,49 +881229,18 @@ units = [
 		}
 		name = "climb_unit_edge_149"
 		pos = [
-			46.9519348144531
-			-40.9557723999023
-			7.11625003814697
+			46.629055
+			-39.813953
+			6.804512
 		]
 		rot = [
-			-0.327267020940781
-			-0.0453809984028339
-			-0.129638001322746
-			-0.934895992279053
+			-0.327267
+			-0.045381
+			-0.129638
+			-0.934896
 		]
 		scl = [
-			1.46604299545288
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			smart_object_id = "8b550b09-878c-443f-9224-8ab430be3ad0"
-		}
-		id = "b4a69ccc-c699-503c-a9b7-4490b8f8b728"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_283"
-		pos = [
-			48.3232688903809
-			-39.7641105651855
-			7.03399896621704
-		]
-		rot = [
-			0
-			0
-			0.300310015678406
-			-0.953842043876648
-		]
-		scl = [
-			1
+			1.466043
 			1
 			1
 		]
@@ -892076,6 +892043,37 @@ units = [
 		]
 		scl = [
 			1.806201
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "d4d9745e-9937-4282-8854-9db087644aba"
+		}
+		id = "d4d9745e-9937-4282-8854-9db087644aba"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_202"
+		pos = [
+			23.519371
+			-57.514324
+			7.564
+		]
+		rot = [
+			0
+			0
+			-0.720279
+			-0.693684
+		]
+		scl = [
+			1
 			1
 			1
 		]
