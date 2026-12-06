@@ -2,10 +2,66 @@
 editor_metadata = {
 	Flow = {
 		Connections = [
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "c54955d8-e7ab-44cb-83d6-da879310a604"
+				Id = "bc5aaf0b-0fff-4cbf-a1fb-233c1d363ee2"
+				Priority = 0
+				ToItem = "activate"
+				ToNode = "c150abd8-4656-4979-bd5e-ca2fc9160783"
+			}
 		]
 		Groups = [
 		]
 		Nodes = [
+			{
+				Class = "Stingray.Flow.ExternalEvent"
+				EventName = {
+					Value = "coop_round_started"
+				}
+				Id = "c54955d8-e7ab-44cb-83d6-da879310a604"
+				NodeLocation = {
+					X = 660
+					Y = 340
+				}
+				Out = {
+				}
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "c150abd8-4656-4979-bd5e-ca2fc9160783"
+				InEvents = [
+					"activate"
+					"closing_end_zone"
+					"deactivate"
+					"opening_end_zone"
+				]
+				InVariableNames = [
+				]
+				InVariables = [
+				]
+				NodeLocation = {
+					X = 900
+					Y = 340
+				}
+				OutEvents = [
+					"end_zone_closed"
+					"end_zone_opened"
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "ce391d4b-093e-4aed-ac77-d2c77e58865d"
+				}
+				Type = "units/gameplay/end_zone/end_zone_01"
+				Unit = {
+				}
+				Width = 160
+			}
 		]
 	}
 	Groups = [
@@ -89,7 +145,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 2.41394
+			InterestPointDistance = 54.224335
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -98,19 +154,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 82.424057
-				Y = 59.369965
-				Z = 10.906239
+				X = -19.65727
+				Y = 27.104183
+				Z = 41.728779
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.997347
-				X = 0.046425
-				Y = 0.002606
-				Z = -0.056014
+				W = -0.328592
+				X = 0.136807
+				Y = -0.359194
+				Z = 0.862723
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 3.375
+			TranslationSpeed = 1
 		}
 	}
 	Triggers = [
@@ -152,6 +208,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -189,6 +247,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
@@ -228,6 +288,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
 		{
@@ -265,6 +327,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/coop_spawnpoint"
 		}
@@ -304,6 +368,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
 		{
@@ -341,6 +407,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/gameplay/end_zone/end_zone_01"
 		}
@@ -380,6 +448,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "levels/example_level/example_level/terrain/terrain"
 		}
 		{
@@ -417,6 +487,8 @@ editor_metadata = {
 				Z = 196.126617
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/umbra/umbra_view_volume_1x1"
 		}
@@ -457,6 +529,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 100
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gamemode/path_marker"
 		}
 		{
@@ -495,6 +569,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 90
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/gamemode/path_marker"
 		}
@@ -535,6 +611,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 80
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gamemode/path_marker"
 		}
 		{
@@ -573,6 +651,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 70
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/gamemode/path_marker"
 		}
@@ -613,6 +693,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 60
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gamemode/path_marker"
 		}
 		{
@@ -651,6 +733,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 50
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/gamemode/path_marker"
 		}
@@ -691,7 +775,503 @@ editor_metadata = {
 			ScriptData = {
 				order = 40
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/gamemode/path_marker"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a541efdf-4103-4955-951f-418b74abd72b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_002"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/patrol_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 26.043371
+				Y = 1.408894
+				Z = 1.852001
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				patrol_id = "roaming_2"
+			}
+			Type = "units/hub_elements/patrol_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "711a1552-153e-4cf8-8c25-1f35e607f5d1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_003"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/patrol_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 54.721161
+				Y = 0.345512
+				Z = 0
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				patrol_id = "roaming_2"
+			}
+			Type = "units/hub_elements/patrol_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a6661876-21dc-41f0-8f7b-d59559a6cc0b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_004"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/patrol_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 58.376705
+				Y = 24.896545
+				Z = 0
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				patrol_id = "roaming_2"
+			}
+			Type = "units/hub_elements/patrol_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "213eb26e-dd33-44e3-9715-0d77335e951d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_005"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/patrol_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 31.778038
+				Y = 46.101753
+				Z = 1.98
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				patrol_id = "roaming_2"
+			}
+			Type = "units/hub_elements/patrol_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c80188b9-eddb-4452-a5ef-8644d8fb4e5c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_006"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/patrol_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 13.059001
+				Y = 40.492073
+				Z = 1.769001
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				patrol_id = "roaming_2"
+			}
+			Type = "units/hub_elements/patrol_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "74e2fd26-d6f5-4647-836c-ddabe75d5dae"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -12.423218
+				Y = -2.873917
+				Z = 1.285
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 10
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d16d5b84-74cc-4e58-adbc-a3287194b5f8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint_001"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -26.82374
+				Y = -5.375093
+				Z = 1.259998
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 20
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "dcc92e92-2c0e-4a87-b52a-3bc7a2562ed0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint_002"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -27.298967
+				Y = -17.393755
+				Z = 1.709999
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 30
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f6285706-a2d5-4cf9-997f-a841d6175017"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint_003"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -10.667329
+				Y = -17.785885
+				Z = 3.172001
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 40
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e54625ad-6af5-42e3-8277-c550dd21ba84"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint_004"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.272301
+				Y = -24.704206
+				Z = 4.589001
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 50
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a2cb8b8c-3ee4-4efd-a293-195dd3559424"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint_005"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 5.726461
+				Y = -44.218193
+				Z = 4.112999
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 60
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "697a81a2-0d95-47cf-83e1-cccd10e2deb7"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_waypoint_006"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -13.881126
+				Y = -42.023029
+				Z = 3.310001
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				map_section = 1
+				one_directional = false
+				order = 70
+				patrol_id = "boss_1"
+			}
+			Type = "units/hub_elements/boss_waypoint"
 		}
 	]
 	Volumes = [
@@ -699,6 +1279,42 @@ editor_metadata = {
 }
 flow = {
 	nodes = [
+		{
+			id = "c54955d8-e7ab-44cb-83d6-da879310a604"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "c150abd8-4656-4979-bd5e-ca2fc9160783:0"
+						node = "c150abd8-4656-4979-bd5e-ca2fc9160783"
+					}
+				]
+			}
+			type = "external_event"
+			variable_values = {
+				event_name = "coop_round_started"
+			}
+		}
+		{
+			id = "c150abd8-4656-4979-bd5e-ca2fc9160783"
+			in_event_index = [
+				"activate"
+				"closing_end_zone"
+				"deactivate"
+				"opening_end_zone"
+			]
+			out_event_index = [
+				"end_zone_closed"
+				"end_zone_opened"
+			]
+			type = "level_unit"
+			variable_values = {
+				set_unit = {
+					id = "ce391d4b-093e-4aed-ac77-d2c77e58865d"
+				}
+				unit = null
+			}
+		}
 	]
 }
 level_references = [
@@ -914,7 +1530,7 @@ units = [
 		id = "05177486-5891-440c-b54c-9fe1ca3823de"
 		lights = {
 		}
-		material = "core/editor_slave/terrain_default_material/terrain_basic"
+		material = ""
 		materials = {
 		}
 		name = "terrain"
@@ -1182,6 +1798,404 @@ units = [
 			1
 		]
 		type = "units/gamemode/path_marker"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			patrol_id = "roaming_2"
+		}
+		id = "a541efdf-4103-4955-951f-418b74abd72b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_002"
+		pos = [
+			26.043371
+			1.408894
+			1.852001
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/patrol_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			patrol_id = "roaming_2"
+		}
+		id = "711a1552-153e-4cf8-8c25-1f35e607f5d1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_003"
+		pos = [
+			54.721161
+			0.345512
+			0
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/patrol_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			patrol_id = "roaming_2"
+		}
+		id = "a6661876-21dc-41f0-8f7b-d59559a6cc0b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_004"
+		pos = [
+			58.376705
+			24.896545
+			0
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/patrol_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			patrol_id = "roaming_2"
+		}
+		id = "213eb26e-dd33-44e3-9715-0d77335e951d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_005"
+		pos = [
+			31.778038
+			46.101753
+			1.98
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/patrol_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			patrol_id = "roaming_2"
+		}
+		id = "c80188b9-eddb-4452-a5ef-8644d8fb4e5c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_006"
+		pos = [
+			13.059001
+			40.492073
+			1.769001
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/patrol_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 10
+			patrol_id = "boss_1"
+		}
+		id = "74e2fd26-d6f5-4647-836c-ddabe75d5dae"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint"
+		pos = [
+			-12.423218
+			-2.873917
+			1.285
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 20
+			patrol_id = "boss_1"
+		}
+		id = "d16d5b84-74cc-4e58-adbc-a3287194b5f8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint_001"
+		pos = [
+			-26.82374
+			-5.375093
+			1.259998
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 30
+			patrol_id = "boss_1"
+		}
+		id = "dcc92e92-2c0e-4a87-b52a-3bc7a2562ed0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint_002"
+		pos = [
+			-27.298967
+			-17.393755
+			1.709999
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 40
+			patrol_id = "boss_1"
+		}
+		id = "f6285706-a2d5-4cf9-997f-a841d6175017"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint_003"
+		pos = [
+			-10.667329
+			-17.785885
+			3.172001
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 50
+			patrol_id = "boss_1"
+		}
+		id = "e54625ad-6af5-42e3-8277-c550dd21ba84"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint_004"
+		pos = [
+			3.272301
+			-24.704206
+			4.589001
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 60
+			patrol_id = "boss_1"
+		}
+		id = "a2cb8b8c-3ee4-4efd-a293-195dd3559424"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint_005"
+		pos = [
+			5.726461
+			-44.218193
+			4.112999
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			map_section = 1
+			one_directional = false
+			order = 70
+			patrol_id = "boss_1"
+		}
+		id = "697a81a2-0d95-47cf-83e1-cccd10e2deb7"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_waypoint_006"
+		pos = [
+			-13.881126
+			-42.023029
+			3.310001
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {

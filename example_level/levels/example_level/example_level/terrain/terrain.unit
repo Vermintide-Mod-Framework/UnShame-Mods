@@ -1,7 +1,8 @@
 
 materials = {
-	default = "core/editor_slave/terrain_default_material/terrain_basic"
+	default = "levels/mini_missions_v1_port/well_watch/terrain/well_watch_terrain_mat"
 }
+mesh = "levels/example_level/example_level/terrain/terrain"
 terrains = {
 	terrain = {
 		base_material = "default"
@@ -17,8 +18,6 @@ terrains = {
 			}
 			{
 				file = "levels/example_level/example_level/terrain/terrain_mat0"
-				materials = [
-				]
 				resolution = 2048
 				type = "material"
 			}
