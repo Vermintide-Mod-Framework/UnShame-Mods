@@ -1,0 +1,22 @@
+mod = [
+	"custom_levels_testing"
+]
+
+package = [
+	"resource_packages/custom_levels_testing/custom_levels_testing"
+]
+
+lua = [
+	"scripts/mods/custom_levels_testing/*"
+	"levels/custom_levels_testing/testing_level/*"
+]
+
+level = [
+	"levels/custom_levels_testing/testing_level/world"
+]
+
+material = [
+	"levels/custom_levels_testing/testing_level/level_image"
+	"levels/custom_levels_testing/testing_level/small_level_image"
+	"materials/ui/loading_screens/loading_screen_custom_levels_testing_testing_level"
+]
