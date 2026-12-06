@@ -1,0 +1,93 @@
+
+nodes = [
+	{
+		id = "63d20a17-06ee-463e-b46f-0e43c4eada9e"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "83df0ced-85f0-4838-9612-c06a8772e27b:0"
+					node = "83df0ced-85f0-4838-9612-c06a8772e27b"
+				}
+			]
+		}
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		id = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+		in_event_index = [
+			"Increase"
+			"Reset"
+		]
+		out_event_index = [
+			"Equal"
+		]
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "83df0ced-85f0-4838-9612-c06a8772e27b:0"
+					node = "83df0ced-85f0-4838-9612-c06a8772e27b"
+				}
+			]
+		}
+		type = "flow_subroutine"
+		variable_values = {
+			flow = "subflow/counter_block"
+		}
+	}
+	{
+		id = "1d2d13f2-85de-4ab1-8b5e-9237c35757ba"
+		out_events = {
+			out = [
+				{
+					event = 1
+					id = "77b501b5-d0b1-40b7-aab2-87a3123acd5e:1"
+					node = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "unit_object_set_disabled"
+		}
+	}
+	{
+		id = "2c84effe-41c4-476a-b37a-dff60a79a130"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "77b501b5-d0b1-40b7-aab2-87a3123acd5e:0"
+					node = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "unit_object_set_enabled"
+		}
+	}
+	{
+		id = "83df0ced-85f0-4838-9612-c06a8772e27b"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "63d20a17-06ee-463e-b46f-0e43c4eada9e"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			visible = false
+		}
+	}
+]

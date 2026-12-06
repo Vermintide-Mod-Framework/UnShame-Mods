@@ -1,0 +1,136 @@
+
+Connections = [
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "1d2d13f2-85de-4ab1-8b5e-9237c35757ba"
+		Id = "58c5b24e-0f19-459a-9704-8f49c7c19b39"
+		Priority = 0
+		ToItem = "Reset"
+		ToNode = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "2c84effe-41c4-476a-b37a-dff60a79a130"
+		Id = "8eb5912c-3b36-4a92-98ba-ed000423b6c4"
+		Priority = 0
+		ToItem = "Increase"
+		ToNode = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "63d20a17-06ee-463e-b46f-0e43c4eada9e"
+		Id = "916fd29b-5868-4446-afab-3adf83f597cd"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "83df0ced-85f0-4838-9612-c06a8772e27b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+		Id = "3e44fbfb-fffc-4d31-b89c-8e5bcfe85cde"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "83df0ced-85f0-4838-9612-c06a8772e27b"
+	}
+]
+Groups = [
+]
+Nodes = [
+	{
+		Class = "Stingray.Flow.UnitSpawned"
+		Id = "63d20a17-06ee-463e-b46f-0e43c4eada9e"
+		NodeLocation = {
+			X = 460
+			Y = 640
+		}
+		Out = {
+		}
+		Unit = {
+		}
+		Width = 160
+	}
+	{
+		Class = "Stingray.Flow.FlowSubroutine"
+		Disable = {
+		}
+		Enable = {
+		}
+		Flow = {
+			Value = "subflow/counter_block"
+		}
+		Id = "77b501b5-d0b1-40b7-aab2-87a3123acd5e"
+		InEvents = [
+			"Increase"
+			"Reset"
+		]
+		InVariableNames = [
+		]
+		InVariables = [
+		]
+		NodeLocation = {
+			X = 460
+			Y = 920
+		}
+		OutEvents = [
+			"Equal"
+		]
+		OutVariableNames = [
+		]
+		OutVariables = [
+		]
+		Width = 160
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "unit_object_set_disabled"
+		}
+		Id = "1d2d13f2-85de-4ab1-8b5e-9237c35757ba"
+		NodeLocation = {
+			X = 160
+			Y = 920
+		}
+		Out = {
+		}
+		Width = 260
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "unit_object_set_enabled"
+		}
+		Id = "2c84effe-41c4-476a-b37a-dff60a79a130"
+		NodeLocation = {
+			X = 160
+			Y = 840
+		}
+		Out = {
+		}
+		Width = 260
+	}
+	{
+		Class = "Stingray.Flow.SetUnitVisibility"
+		Group = {
+		}
+		Id = "83df0ced-85f0-4838-9612-c06a8772e27b"
+		In = {
+		}
+		NodeLocation = {
+			X = 760
+			Y = 240
+		}
+		Out = {
+		}
+		Unit = {
+			UseMyUnit = true
+		}
+		Width = 160
+		Visible = {
+			Value = false
+		}
+	}
+]
