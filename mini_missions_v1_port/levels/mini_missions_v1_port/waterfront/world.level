@@ -6764,15 +6764,6 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "aae8cade-2d40-5676-9f5f-fe1753cfb245"
-				Id = "060d9c23-dfff-5f21-8fb0-9415ee912603"
-				Priority = 0
-				ToItem = "Create"
-				ToNode = "9e796379-3c10-51c4-906a-ee9ecf3257fa"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
 				FromNode = "e0ede933-1569-5075-a19e-f25da135690f"
 				Id = "2af41d55-450a-534d-b7da-aaa6035ade2d"
 				Priority = 0
@@ -9551,7 +9542,6 @@ editor_metadata = {
 					"55d75e8f-d85d-5fd8-bcc5-e899fc37dfb6"
 					"03edc5ad-a915-5c6c-98c8-ea0ccbc5e405"
 					"21b92364-8035-5e0b-aebb-423b8494b986"
-					"9e796379-3c10-51c4-906a-ee9ecf3257fa"
 					"549509b6-5feb-583a-a377-e4454917214f"
 					"892cedfc-3aa9-5fc9-8c3f-c9881bde9952"
 					"d90a5aaa-973d-5e94-b136-233a2604e55b"
@@ -25376,26 +25366,6 @@ editor_metadata = {
 				Unit = {
 				}
 				Width = 220
-			}
-			{
-				Class = "Stingray.Flow.LevelParticleEffect"
-				Create = {
-				}
-				EffectId = {
-				}
-				Id = "9e796379-3c10-51c4-906a-ee9ecf3257fa"
-				Kill = {
-				}
-				NodeLocation = {
-					X = 0
-					Y = 55280
-				}
-				ParticleEffect = {
-					Id = "f383175a-7449-5ae3-8276-551200c37296"
-				}
-				StopSpawning = {
-				}
-				Width = 160
 			}
 			{
 				Class = "Stingray.Flow.LevelUnit"
@@ -495317,14 +495287,6 @@ flow = {
 			}
 		}
 		{
-			id = "9e796379-3c10-51c4-906a-ee9ecf3257fa"
-			type = "level_particle_effect"
-			variable_values = {
-				effect_id = null
-				particle_effect = null
-			}
-		}
-		{
 			id = "a9eda460-3a76-55e7-8a06-ca8169b3d9a5"
 			in_event_index = [
 			]
@@ -497723,11 +497685,6 @@ flow = {
 						event = 0
 						id = "de824b03-f80a-5864-8120-a5688e31373b:0"
 						node = "de824b03-f80a-5864-8120-a5688e31373b"
-					}
-					{
-						event = 0
-						id = "9e796379-3c10-51c4-906a-ee9ecf3257fa:0"
-						node = "9e796379-3c10-51c4-906a-ee9ecf3257fa"
 					}
 				]
 			}

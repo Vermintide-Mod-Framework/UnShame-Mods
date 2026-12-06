@@ -386,8 +386,16 @@ class FlowPort:
             self.connect_variable(k, 'Unit', 'unit', w[2])
             self.out_events[k] = (OUT_EVENTS[SET_UNIT_VISIBILITY], self.lists(k, 5, 1))
         elif node_type == PARTICLE_EFFECT:
+            effect_id = str(uuid.uuid5(ID_NAMESPACE, 'particle %d' % w[2]))
+
+            # The editor saves a node whose effect isn't in the level with no effect, and the level doesn't compile
+            if effect_id not in {p['id'] for p in self.level['particle_effects']}:
+                self.report.append('Node %d: its particle effect (Vermintide 1 effect %d) is not in the level. Left out.' % (
+                    k, w[2]))
+                return None
+
             node.update({'Class': 'Stingray.Flow.LevelParticleEffect', 'Create': {}, 'EffectId': {}, 'Kill': {},
-                         'ParticleEffect': {'Id': str(uuid.uuid5(ID_NAMESPACE, 'particle %d' % w[2]))}, 'StopSpawning': {}})
+                         'ParticleEffect': {'Id': effect_id}, 'StopSpawning': {}})
             self.out_events[k] = ([], [])
         elif node_type == STORY:
             node.update({'Class': 'Stingray.Flow.LevelStory', 'LoopEnd': {}, 'LoopMode': {}, 'LoopStart': {},

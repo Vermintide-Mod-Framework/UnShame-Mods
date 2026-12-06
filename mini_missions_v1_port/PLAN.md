@@ -443,6 +443,9 @@ port_sounds.py apply).
   building block (`unit_f645a76a`), and gave them collision. It hides them and makes them cast the shadow now, as
   Vermintide 2's units do, and `fix_shadow_meshes.py` fixed the units ported before: this one, Black Powder's three and
   Wheat and Chaff's four (2026-12-07).
+- [x] The level didn't compile: a flow node made Vermintide 1's effect `e936f0f546e41d3b` (left out, as Vermintide 2
+  doesn't have it) 0.5 s into the warehouse cave-in, at -41.09 15.83 2.45, with the ravine rumble sound. The node is
+  taken out, and `port_flow.py` leaves out such nodes now (2026-12-07). The cave-in has its sound but no effect.
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/waterfront/world`, generate the nav mesh and ledges,
   and save (which writes the flow the game runs); then add `world_nav_tag_volumes`, `world_smartobjects` and
   `world_spawn_zones` to the mod's package. Look at: the ported units (above), the weak points on the pillars, the
