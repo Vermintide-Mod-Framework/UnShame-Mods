@@ -229,13 +229,13 @@ Rules for every step:
       which were tried first). The director only spawns specials while the pacing's specials population is 1, and
       Vermintide 1's event turned the pacing off (`control_pacing`, which sets it to 0). The event leaves that step out.
       Turning the pacing on would also start the pacing's hordes, which come every 0 seconds with
-      `PacingSettings.disabled`, so Well Watch has its own director, `vt1_well_watch`: Vermintide 1's
+      `PacingSettings.disabled`, so Well Watch has its own director, in its `conflict_director.lua`: Vermintide 1's
       `event_level_with_roaming` with the default horde settings marked `disabled`, which stops pacing hordes but not
       event hordes (they only take its compositions). Vermintide 2's own `HordeSettings.disabled` crashed the first event
       horde (2026-12-02, `horde_spawner.lua`, "attempt to index a nil value"): it is a deep copy made when the game loads,
       before the mod adds its hordes, so it has no `event_courtyard_extra_spice`. The mod used a copy pointing at the
       game's live composition lists until the terror events named only the game's hordes (2026-12-03); since then
-      `vt1_well_watch` uses `HordeSettings.disabled`. To check in the game: Well Watch's first event horde spawns. Vermintide 1's `courtyard_specials_off` still pauses specials for the
+      Well Watch's director uses `HordeSettings.disabled`. To check in the game: Well Watch's first event horde spawns. Vermintide 1's `courtyard_specials_off` still pauses specials for the
       event's first 40 seconds.
     - Waits after waves: 40 seconds become 20, and 80 and 90 become 30 (the remakes wait 10 to 30). The Rat Ogres' 120
       is kept. More rats may be alive when the next wave comes (the user asked, 2026-12-02): 14 clan rats instead of 8,
@@ -681,7 +681,11 @@ asked for each level's name, description, icon, loading screen and other meta to
   Man the Ramparts with `city_wall` (its own pacing, bosses at its hand-placed boss gizmos). The mod adds them to
   `ConflictDirectors` as `vt1_event_level_with_roaming` and `vt1_city_wall`, with their breeds worked out as the game
   does for its own, and declares them with the levels. Their specials, roaming, packs and hordes are Vermintide 2's
-  defaults, as Vermintide 1's were its defaults. Choices made for the user:
+  defaults, as Vermintide 1's were its defaults. Since 2026-12-06, Well Watch's director is its own
+  `conflict_director.lua`, which Custom Missions sets up from the game's default one. The user asked to drop
+  `vt1_event_level_with_roaming` for now, so Waterfront, Wheat and Chaff and Black Powder use the game's default
+  director. To check in the game: whether it places a boss patrol in them, which crashed Well Watch. Choices made for
+  the user:
   - Man the Ramparts' boss is a rat ogre, at most one, as in Vermintide 1. Vermintide 1's other choice there, a storm
     vermin patrol, is left out: Vermintide 2's patrols need patrol routes, which the level doesn't have. Its loot rats
     (rare events) are kept, as Vermintide 1 had them.

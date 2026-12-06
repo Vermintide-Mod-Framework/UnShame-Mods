@@ -10,8 +10,6 @@ if not levels then
 	return
 end
 
-mod:dofile("scripts/mods/mini_missions_v1_port/conflict_directors")
-
 local well_watch = levels.well_watch
 
 -- The area damage template of Well Watch's poisoned wells, added below. Well Watch's level.lua lists it.

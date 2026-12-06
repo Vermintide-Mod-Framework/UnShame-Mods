@@ -17,8 +17,6 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
-	-- In conflict_directors.lua
-	conflict_settings = "vt1_event_level_with_roaming",
 
 	-- true keeps the level off the map
 	hidden = false,

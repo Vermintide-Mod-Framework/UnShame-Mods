@@ -17,8 +17,7 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
-	-- In conflict_directors.lua
-	conflict_settings = "vt1_well_watch",
+	conflict_director = mod:dofile("levels/mini_missions_v1_port/well_watch/conflict_director"),
 
 	-- true keeps the level off the map
 	hidden = false,
