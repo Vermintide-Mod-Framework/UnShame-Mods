@@ -6,7 +6,8 @@ import struct
 # Names are hashes: 64 bit for resources, unit names and ids, and 32 bit (the top half) for keys, light names and set names.
 #
 # The header is 42 numbers. The ones read here:
-#   1  units: their number. They start at 0xa8, 80 bytes each
+#   1  units: their number. They start at 0xa8, 80 bytes each. A unit ends with the number of its node poses and where
+#      they start
 #   3  units' script data: an offset for each unit (0 if it has none)
 #   4  lights: their number, and the lights
 #   14 level settings, as script data
@@ -32,6 +33,7 @@ HEADER_PARTICLE_SETS = 26
 HEADER_STORIES = 28
 
 UNIT_SIZE = 80
+NODE_POSE_SIZE = 48
 LIGHT_SIZE = 64
 PARTICLE_SIZE = 56
 LIGHT_TYPES = {0: 'omni', 1: 'spot', 2: 'box'}
@@ -75,6 +77,26 @@ class Level:
                 'rot': list(values[3:7]),
                 'scl': list(values[7:10]),
             })
+
+        return out
+
+    def node_poses(self):
+        """The poses the level gives nodes of its units, by unit index: each node's name (32 bit hash) and its position,
+        rotation and scale in the unit's space. A pose is its position, the node's name, its rotation (x, y, z, w), its
+        scale and 4 bytes that are 0."""
+        out = {}
+
+        for k in range(self.head[HEADER_UNITS]):
+            count, pos = struct.unpack_from('<2I', self.data, 0xa8 + UNIT_SIZE * k + 72)
+
+            for n in range(count):
+                values = struct.unpack_from('<3fI7f', self.data, pos + NODE_POSE_SIZE * n)
+                out.setdefault(k, []).append({
+                    'node': values[3],
+                    'pos': list(values[0:3]),
+                    'rot': list(values[4:8]),
+                    'scl': list(values[8:11]),
+                })
 
         return out
 

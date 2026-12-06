@@ -80,6 +80,9 @@ SKYDOME = 'units/skydome/skydome_hdr'
 # smart object id of its own
 IGNORED_COPY_DATA = {'smart_object_id'}
 
+# Nodes whose poses in the level are kept. A bot jump assist's destination node is where bots land
+KEPT_NODE_POSES = {'destination'}
+
 # The unit that a light Vermintide 2's unit doesn't have is added as
 LIGHT_UNIT = 'units/lights/light'
 
@@ -317,6 +320,7 @@ class Converter:
         self.lights_off = collections.Counter()
         self.stood_in = collections.Counter()
         self.stand_in_ids = set()
+        self.poses_left_out = collections.Counter()
         self.notes = []
 
     # Names
@@ -447,6 +451,8 @@ class Converter:
 
         names = self.unit_names(units, types)
         unit_data = self.level.unit_data()
+        node_poses = self.level.node_poses()
+        kept_nodes = {name_hash32(n): n for n in KEPT_NODE_POSES}
         out, index = [], {}
 
         for k, u in enumerate(units):
@@ -470,6 +476,13 @@ class Converter:
                 else:
                     data[key] = value
 
+            poses = []
+            for p in node_poses.get(k, []):
+                if p['node'] in kept_nodes:
+                    poses.append({'name': kept_nodes[p['node']], 'pos': p['pos'], 'rot': p['rot'], 'scl': p['scl']})
+                else:
+                    self.poses_left_out[types[k]] += 1
+
             index[k] = len(out)
             out.append({
                 'cameras': {},
@@ -484,6 +497,9 @@ class Converter:
                 'scl': u['scl'],
                 'type': types[k],
             })
+
+            if poses:
+                out[-1]['sub_orientations'] = poses
 
         used = {u['name'] for u in out}
 
@@ -848,6 +864,10 @@ class Converter:
             lines.append('%s has too few lights in Vermintide 2 for its light %s: the inn turns it off, so it is left out%s.' % (
                 unit_type, vt1, ' (x%d)' % count if count > 1 else ''))
 
+        for unit_type, count in sorted(self.poses_left_out.items()):
+            lines.append('%s: %d node poses left out (only the poses of %s are kept).' % (
+                unit_type, count, ', '.join(sorted(KEPT_NODE_POSES))))
+
         if getattr(self.level, 'box_lights', 0):
             lines.append('Box lights the level sets: %d, left out (where Vermintide 1 keeps the box is not known); their '
                          'units keep their own lights.' % self.level.box_lights)
@@ -975,7 +995,8 @@ def editor_metadata(level, level_resource=LEVEL_RESOURCE):
             'Lights': {name: _editor_light(light) for name, light in u['lights'].items()},
             'MaterialSlots': dict(u['materials']),
             'Name': u['name'],
-            'OverridePoses': {},
+            'OverridePoses': {p['name']: {'Pos': _vector(p['pos']), 'Rot': _rotation(p['rot']), 'Scl': _vector(p['scl'])}
+                              for p in u.get('sub_orientations', [])},
             'ScriptData': dict(u['data']),
             'StoryOverridePoses': {},
             'Type': u['type'],
