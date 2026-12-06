@@ -27,8 +27,10 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
 -- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
+-- conflict_director is the level's own conflict director: the fields it changes in the game's default one.
 local OWN_FIELDS = {
 	achievements = true,
+	conflict_director = true,
 	level_settings = true,
 	missions = true,
 	network_names = true,
@@ -509,6 +511,34 @@ local function register(owner, declared_key, declared)
 
 			chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
 		end
+	end
+
+	-- The level's own conflict director is the game's default one with the level's fields. It's named after the level
+	-- and set up as the game sets up its own (conflict_settings.lua), with the breeds it can spawn on each difficulty,
+	-- which the game loads with the level.
+	if entry.conflict_director then
+		local director = {}
+
+		for field, value in pairs(ConflictDirectors.default) do
+			director[field] = value
+		end
+
+		for field, value in pairs(entry.conflict_director) do
+			director[field] = value
+		end
+
+		director.name = level_key
+		director.contained_breeds = {}
+
+		for _, difficulty in ipairs(Difficulties) do
+			local breeds = {}
+
+			ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
+			director.contained_breeds[difficulty] = breeds
+		end
+
+		ConflictDirectors[level_key] = director
+		settings.conflict_settings = level_key
 	end
 
 	LevelSettings[level_key] = settings
