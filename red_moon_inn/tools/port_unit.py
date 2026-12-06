@@ -89,6 +89,12 @@ RENDERABLE = {
     'viewport_visible': True,
 }
 
+# A mesh whose only material is this one is a shadow mesh: it isn't drawn, it only casts the unit's shadow
+SHADOW_MATERIAL = 'units/materials/d/default_shadow'
+
+# A shadow mesh's settings, as Vermintide 2's units have them
+SHADOW_RENDERABLE = dict(RENDERABLE, shadow_caster=True, surface_queries=False, viewport_visible=False)
+
 
 def read_mesh(data, pos):
     """A mesh at pos: ({'channels': [(component, type)], 'vertices': [[floats of each channel]], 'indices': [...],
@@ -447,35 +453,46 @@ def lod_groups(names):
     } for k, n in enumerate(names)]
 
 
-def unit(name, folder, materials, count):
+def shadow_meshes(unit_data, slot_names, unit_materials):
+    """The indices of the unit's shadow meshes."""
+    return {k for k, mesh in enumerate(unit_data['meshes'])
+            if all(unit_materials.get(slot_names[mesh['slots'][material]]) == SHADOW_MATERIAL
+                   for material, _, _ in mesh['batches'])}
+
+
+def unit(name, folder, materials, count, shadows=()):
     names = [geometry_name(name, k, count) for k in range(count)]
     return {
         'lod': lod_groups(names),
         'materials': materials,
         'mesh': '%s/%s' % (folder, name),
-        'renderables': {n: dict(RENDERABLE) for n in names},
+        'renderables': {n: dict(SHADOW_RENDERABLE if k in shadows else RENDERABLE) for k, n in enumerate(names)},
     }
 
 
-def physics(name, unit_data, solid, mesh_solid=False):
+def physics(name, unit_data, solid, mesh_solid=False, shadows=()):
     """An actor of each mesh that queries and shots hit, as Vermintide 2's carpets have, and for a solid unit, an actor of
     the convex hull of its largest mesh that blocks, as Vermintide 2's walls have. A mesh-solid unit (a bridge, a large
-    building players walk on or in) is blocked by each mesh's own triangles instead, as some of Vermintide 2's are."""
+    building players walk on or in) is blocked by each mesh's own triangles instead, as some of Vermintide 2's are.
+    Shadow meshes get no actors, as in Vermintide 2's units."""
     meshes = unit_data['meshes']
     names = [geometry_name(name, k, len(meshes)) for k in range(len(meshes))]
+    drawn = [k for k in range(len(meshes)) if k not in shadows]
     actors = []
 
     if mesh_solid:
-        for k, n in enumerate(names):
+        for k in drawn:
+            n = names[k]
             actors.append({'enabled': True, 'mass': 0, 'name': 'c_mesh' if len(names) == 1 else 'c_mesh_%d' % k,
                            'node': n, 'template': 'static',
                            'shapes': [{'material': 'default', 'shape': n, 'template': 'simple', 'type': 'mesh'}]})
     elif solid:
-        largest = names[max(range(len(meshes)), key=lambda k: len(meshes[k]['vertices']))]
+        largest = names[max(drawn, key=lambda k: len(meshes[k]['vertices']))]
         actors.append({'enabled': True, 'mass': 0, 'name': 'c_simple', 'node': largest, 'template': 'static',
                        'shapes': [{'material': 'default', 'shape': largest, 'template': 'simple', 'type': 'convex_computed'}]})
 
-    for k, n in enumerate(names):
+    for k in drawn:
+        n = names[k]
         actors.append({'enabled': True, 'mass': 0, 'name': 'c_detailed' if len(names) == 1 else 'c_detailed_%d' % k,
                        'node': n, 'template': 'static',
                        'shapes': [{'material': 'default', 'shape': n, 'template': 'detailed', 'type': 'mesh'}]})
@@ -591,9 +608,11 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
     with open(os.path.join(out, name + '.bsi'), 'wb') as f:
         f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
 
-    write(os.path.join(out, name + '.unit'), sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']))))
+    shadows = shadow_meshes(unit_data, slot_names, unit_materials)
+    write(os.path.join(out, name + '.unit'),
+          sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']), shadows)))
     if collision:
-        write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid)))
+        write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid, shadows)))
     report.append('%d meshes, %d vertices, %d triangles' % (
         len(unit_data['meshes']), sum(len(m['vertices']) for m in unit_data['meshes']),
         sum(len(m['indices']) // 3 for m in unit_data['meshes'])))

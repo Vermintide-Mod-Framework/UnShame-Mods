@@ -32,21 +32,6 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_mesh_2"
-		node = "g_unit_61162855_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_61162855_2"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
 		name = "c_detailed_0"
 		node = "g_unit_61162855_0"
 		shapes = [
@@ -68,21 +53,6 @@ actors = [
 			{
 				material = "default"
 				shape = "g_unit_61162855_1"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_2"
-		node = "g_unit_61162855_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_61162855_2"
 				template = "detailed"
 				type = "mesh"
 			}

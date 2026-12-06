@@ -59,19 +59,4 @@ actors = [
 		]
 		template = "static"
 	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_3"
-		node = "g_unit_99b819ab_3"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_99b819ab_3"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
 ]

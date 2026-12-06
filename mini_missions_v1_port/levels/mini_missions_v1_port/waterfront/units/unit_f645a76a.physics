@@ -32,36 +32,6 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_mesh_2"
-		node = "g_unit_f645a76a_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_f645a76a_2"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_mesh_3"
-		node = "g_unit_f645a76a_3"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_f645a76a_3"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
 		name = "c_detailed_0"
 		node = "g_unit_f645a76a_0"
 		shapes = [
@@ -83,36 +53,6 @@ actors = [
 			{
 				material = "default"
 				shape = "g_unit_f645a76a_1"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_2"
-		node = "g_unit_f645a76a_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_f645a76a_2"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_3"
-		node = "g_unit_f645a76a_3"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_f645a76a_3"
 				template = "detailed"
 				type = "mesh"
 			}
