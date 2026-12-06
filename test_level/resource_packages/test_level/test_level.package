@@ -8,15 +8,15 @@ package = [
 
 lua = [
 	"scripts/mods/test_level/*"
-	"levels/test_level/world_nav_tag_volumes"
-	"levels/test_level/world_smartobjects"
-	"levels/test_level/world_spawn_zones"
+	"levels/test_level/test_level/*"
 ]
 
 level = [
-	"levels/test_level/world"
+	"levels/test_level/test_level/world"
 ]
 
 material = [
-	"materials/ui/level_images/test_level"
+	"levels/test_level/test_level/level_image"
+	"levels/test_level/test_level/small_level_image"
+	"materials/ui/loading_screens/loading_screen_test_level_test_level"
 ]

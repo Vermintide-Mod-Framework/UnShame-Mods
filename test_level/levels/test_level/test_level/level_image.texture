@@ -1,4 +1,3 @@
-
 android = {
 	output = {
 		format = "A8R8G8B8"
@@ -7,7 +6,7 @@ android = {
 }
 common = {
 	input = {
-		filename = "gui/1080p/single_textures/level_images/level_image_test_level"
+		filename = "levels/test_level/test_level/level_image"
 	}
 	output = {
 		apply_processing = true
