@@ -446,6 +446,9 @@ port_sounds.py apply).
 - [x] The level didn't compile: a flow node made Vermintide 1's effect `e936f0f546e41d3b` (left out, as Vermintide 2
   doesn't have it) 0.5 s into the warehouse cave-in, at -41.09 15.83 2.45, with the ravine rumble sound. The node is
   taken out, and `port_flow.py` leaves out such nodes now (2026-12-07). The cave-in has its sound but no effect.
+- [x] The wooden scaffold frames (x4) are Vermintide 1's, ported as `waterfront/units/tunnels_wood_scaffold_frame_01`
+  (`--mesh-solid`). Vermintide 2's unit of that name is another model, 2 m taller, whose collision is one convex hull
+  around the whole frame, so the nav mesh lay on top of it. Vermintide 1's collides by its beams (2026-12-07).
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/waterfront/world`, generate the nav mesh and ledges,
   and save (which writes the flow the game runs); then add `world_nav_tag_volumes`, `world_smartobjects` and
   `world_spawn_zones` to the mod's package. Look at: the ported units (above), the weak points on the pillars, the
