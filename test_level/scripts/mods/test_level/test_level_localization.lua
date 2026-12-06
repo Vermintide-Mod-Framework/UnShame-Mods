@@ -1,6 +1,6 @@
 return {
 	mod_description = {
-		en = "Test level built with the new modding tools. Type /test_level in chat to play it.",
+		en = "Test level built with the new modding tools.",
 	},
 	level_test_level = {
 		en = "Test Level",
