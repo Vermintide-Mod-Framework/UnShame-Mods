@@ -1,4 +1,4 @@
-"""Makes the inn's loading screen picture, gui/1080p/single_textures/loading_screens/red_moon_inn.png, from a screenshot of
+"""Makes the inn's loading screen picture, levels/red_moon_inn/red_moon_inn/loading_screen.png, from a screenshot of
 the inn (loading_screen_source.webp, 1920 by 1080).
 
 The game's loading screen pictures are dark at the top and the bottom, where the loading view writes its text: black bands
@@ -11,7 +11,7 @@ import array, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(HERE, 'loading_screen_source.webp')
-OUT = os.path.join(os.path.dirname(HERE), 'gui', '1080p', 'single_textures', 'loading_screens', 'red_moon_inn.png')
+OUT = os.path.join(os.path.dirname(HERE), 'levels', 'red_moon_inn', 'red_moon_inn', 'loading_screen.png')
 KEEP = os.path.join('gui', '1080p', 'single_textures', 'loading_screens', 'loading_screen_15.png')
 
 W, H = 1920, 1080

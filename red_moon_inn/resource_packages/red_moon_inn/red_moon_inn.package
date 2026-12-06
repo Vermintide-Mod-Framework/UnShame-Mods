@@ -25,8 +25,9 @@ tome = [
 ]
 
 material = [
-	"materials/ui/loading_screens/red_moon_inn"
-	"materials/ui/level_images/red_moon_inn"
+	"levels/red_moon_inn/red_moon_inn/level_image"
+	"levels/red_moon_inn/red_moon_inn/small_level_image"
+	"materials/ui/loading_screens/loading_screen_red_moon_inn_red_moon_inn"
 ]
 
 wwise_dep = [

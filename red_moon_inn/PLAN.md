@@ -12,6 +12,9 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
   it isn't on the map. `level_settings.lua` is the keep's settings, which editor test runs read too, and `level.lua` names
   the level, its pictures and the keep's packages. Its key comes from Custom Missions, which also adds it to the network
   lookups, shows its loading screen and picture, and looks up its texts. The mod now needs Custom Missions Support.
+  The sign and the loading screen are in vmb's places in the level's folder. The lobby browser's small picture is cut
+  from the loading screen with `port_level_images.py --source`. The music bank is made with `vmb add soundbank` from
+  Wwise's `red_moon_inn_music.bnk`, so its event's duration type is vmb's `"Unknown"` instead of `"Infinite"`.
 - [ ] For the user in the game: the inn still loads in place of the keep, with its name, sign and loading screen.
 - [x] While the mod is on and its Replace The Keep option is set (the default), the host loads the inn wherever it would load
   the keep, or one of the keeps it loads during events (`inn_level_celebrate`, `inn_level_halloween`, `inn_level_skulls`,

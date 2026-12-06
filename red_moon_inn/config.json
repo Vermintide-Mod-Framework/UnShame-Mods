@@ -2,7 +2,11 @@
 	"levels": {
 		"red_moon_inn": {}
 	},
-	"soundbanks": {},
+	"soundbanks": {
+		"red_moon_inn_music": {
+			"file": "tools/red_moon_inn_music/GeneratedSoundBanks/Windows/red_moon_inn_music.bnk"
+		}
+	},
 	"resolve": {},
 	"ignored_dirs": []
 }

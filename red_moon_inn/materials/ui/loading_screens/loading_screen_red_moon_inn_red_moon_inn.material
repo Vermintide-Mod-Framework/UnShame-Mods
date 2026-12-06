@@ -1,11 +1,10 @@
-
 loading_screen = {
 	material_contexts = {
 		surface_material = ""
 	}
 	shader = "gui:DIFFUSE_MAP"
 	textures = {
-		diffuse_map = "gui/1080p/single_textures/loading_screens/red_moon_inn"
+		diffuse_map = "levels/red_moon_inn/red_moon_inn/loading_screen"
 	}
 	variables = {
 	}
@@ -16,7 +15,7 @@ loading_screen_point_sample = {
 	}
 	shader = "gui:DIFFUSE_MAP:POINT_SAMPLE"
 	textures = {
-		diffuse_map = "gui/1080p/single_textures/loading_screens/red_moon_inn"
+		diffuse_map = "levels/red_moon_inn/red_moon_inn/loading_screen"
 	}
 	variables = {
 	}

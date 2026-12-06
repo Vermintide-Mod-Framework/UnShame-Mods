@@ -1,11 +1,10 @@
-
-level_image_red_moon_inn = {
+level_image_red_moon_inn_red_moon_inn = {
 	material_contexts = {
 		surface_material = ""
 	}
 	shader = "gui:DIFFUSE_MAP"
 	textures = {
-		diffuse_map = "gui/1080p/single_textures/level_images/level_image_red_moon_inn"
+		diffuse_map = "levels/red_moon_inn/red_moon_inn/level_image"
 	}
 	variables = {
 	}

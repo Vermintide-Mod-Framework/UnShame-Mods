@@ -23,7 +23,7 @@ events = {
 		attenuation_max = 0
 		duration_max = 0
 		duration_min = 0
-		duration_type = "Infinite"
+		duration_type = "Unknown"
 		positioning = "2D"
 	}
 }
