@@ -258,6 +258,45 @@ local function game_level_key(owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
+-- Returns a level's LevelSettings: the defaults, then its level_settings, then its other fields that aren't this
+-- mod's own.
+local function level_settings(level_key, declared)
+	local settings = table.clone(DEFAULT_SETTINGS)
+
+	-- A table of more LevelSettings fields, such as a settings file editor test runs read too
+	for field, value in pairs(declared.level_settings or {}) do
+		settings[field] = value
+	end
+
+	for field, value in pairs(declared) do
+		if not OWN_FIELDS[field] then
+			settings[field] = value
+		end
+	end
+
+	settings.level_id = level_key
+
+	return settings
+end
+
+-- Puts a level in LevelSettings as soon as its mod adds it, or updates it. The game reads the starting level's
+-- settings while it boots, before all mods have loaded, and a mod can make one of its levels the starting level, as the
+-- Red Moon Inn does. The level is set up fully once all mods have loaded.
+local function add_early_settings(level)
+	if rawget(LevelSettings, level.key) and not added_keys[level.key] then
+		return
+	end
+
+	for _, field in ipairs(REQUIRED_FIELDS) do
+		if level.definition[field] == nil then
+			return
+		end
+	end
+
+	LevelSettings[level.key] = level_settings(level.key, level.definition)
+	added_keys[level.key] = true
+end
+
 -- The levels mods add, in order. They are registered once all mods have loaded, and can't be changed after that.
 local added_levels = {}
 local levels_registered = false
@@ -339,6 +378,7 @@ function ModLevels:add(name, definition)
 
 	self._levels[name] = level
 	added_levels[#added_levels + 1] = level
+	add_early_settings(level)
 
 	return level
 end
@@ -356,6 +396,8 @@ function ModLevels:update(name, fields)
 		for field, value in pairs(fields) do
 			level.definition[field] = value
 		end
+
+		add_early_settings(level)
 	end
 
 	return level
@@ -368,6 +410,11 @@ function ModLevels:remove(name)
 	if level then
 		self._levels[name] = nil
 		table.remove(added_levels, table.find(added_levels, level))
+
+		if added_keys[level.key] then
+			LevelSettings[level.key] = nil
+			added_keys[level.key] = nil
+		end
 	end
 end
 
@@ -406,23 +453,14 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	local settings = table.clone(DEFAULT_SETTINGS)
+	local settings = level_settings(level_key, declared)
 	local entry = { owner = owner, name = declared_key }
-
-	-- A table of more LevelSettings fields, such as a settings file editor test runs read too
-	for field, value in pairs(declared.level_settings or {}) do
-		settings[field] = value
-	end
 
 	for field, value in pairs(declared) do
 		if OWN_FIELDS[field] then
 			entry[field] = value
-		else
-			settings[field] = value
 		end
 	end
-
-	settings.level_id = level_key
 
 	entry.achievements = declared.achievements and level_achievements(owner_name, declared_key, level_key,
 		declared.achievements)
