@@ -191,7 +191,7 @@ How it's done:
 
 Not checked in the game yet.
 
-Not handled (found 2026-12-07, to decide):
+Not handled, and left that way (the user decided, 2026-12-07: not worth handling):
 
 - A host takes players to a custom hub they don't have: it turns the hub on while they are in its game, by Red Moon
   Inn's Replace The Keep. A player with this mod leaves with the chat message. A player without it would crash.
