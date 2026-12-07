@@ -460,6 +460,28 @@ port_sounds.py apply).
   terrains' layers, the harbour water's height, and the fog.
 - [ ] For the user in the game: a test run of the whole mission.
 
+Found in the user's test run (2026-12-07, the run from 01:48, before the networked booleans got "wait for manual
+create"). Positions are the player's, from the screenshots:
+- [ ] The event texts are missing: the objectives show their keys, as `<DOCKS_DESTROY_PILLARS_MISSION_TEXT>`,
+  `<DOCKS_NEXT_WAREHOUSE_MISSION_TEXT>` and `<DOCKS_BOMB_EVENT_MISSION_TEXT>`.
+- [ ] Six of the nine "Trigger Dialogue Event" nodes have no source unit, and the game says "Calling
+  flow_callback_trigger_dialogue_event without passing unit" (four times in the run): `docks_intro`, `this_way`,
+  `docks_first_warehouse_door`, `docks_first_warehouse_inside`, `docks_second_warehouse_door`,
+  `docks_second_warehouse_inside`. In Vermintide 1 each one's source is the touching unit of a trigger (node type 35).
+  `port_flow.py` doesn't read a trigger's outputs, so the input was left unconnected. To do: read them in
+  `port_flow.py`, and connect the six in place.
+- [ ] The left event with the chains: the chains weren't destroyed or counted at zero health, and the door to the outside
+  was open from the start. To test again after the networked boolean fix, as `warehouse_exit` was one of the object
+  sets that failed to start on in that run.
+- [ ] Most ledge hanging spots are offset (one at 82.45 -11.98 3.13). To check: whether the ledge box poses
+  `set_node_poses.py` gave the ledges are in the space Vermintide 2 reads them in.
+- [ ] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, the harbour water's tiling is very wrong, and
+  the environment is very wrong.
+- [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (the crates in the warehouse loft).
+- [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
+- [ ] Culling in the parts of the level that are later blocked off: the interior or the exterior is culled depending on
+  where the player is, and from some spots inside, the rest of the interior is culled.
+
 ## Wheat and Chaff
 
 Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not yet opened in the editor.
