@@ -395,7 +395,8 @@ port_sounds.py apply).
   `fx/slow_local_fog_small_02` (x3) and `e936f0f546e41d3b`, four kinds of scatter units of unknown names (82 instances),
   and 16 volumes whose names aren't known.
 - [x] Units Vermintide 2 doesn't have, ported (`waterfront/units`): `town_walkway_ext_02` (solid), the harbour water
-  (`45fa9a6bf22a9575`: seven flat planes at -4.76, with Vermintide 2's still water `drachenfels_water_01`), two
+  (`45fa9a6bf22a9575`, ported as `harbour_water`: seven flat planes at -4.76, with Vermintide 1's material on
+  Vermintide 2's `shaders/water/basic_water_no_op`), two
   backdrop buildings (`unit_4208bc71`), quay wall pieces (`unit_4f7b2374`, solid), six flat pieces in a row at -5.00 by
   -12 to -47 (`unit_bef48e88`), and a large building block at -41.21 12.49 (`unit_f645a76a`). Their names in Vermintide 1
   aren't known. The building block collides by its meshes' own triangles (`port_unit.py --mesh-solid`), as a convex
@@ -487,8 +488,14 @@ create"). Positions are the player's, from the screenshots:
   is built as Vermintide 2's destructible doors build theirs). To test in the game.
 - [ ] Most ledge hanging spots are offset (one at 82.45 -11.98 3.13). To check: whether the ledge box poses
   `set_node_poses.py` gave the ledges are in the space Vermintide 2 reads them in.
-- [ ] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, the harbour water's tiling is very wrong, and
-  the environment is very wrong.
+- [ ] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, and the environment is very wrong.
+- [x] From the same spot, the harbour water's tiling was very wrong: small ripples repeating every half metre. Its
+  material was ported with its textures only, so it had the values of Vermintide 2's parent material: ripples 40 by 30
+  to a texture coordinate (18.4 m on this mesh), 5.46 m waves. `port_unit.py` now ports a material's variables. The
+  harbour's are 4 by 2 for the first ripples, 1 by 0.5 for the second, 1 by 1 for the far ones, and 10 m waves 0.1
+  high. Vermintide 1's `wave_params` is written as Vermintide 2's `wave_settings` (2026-12-08). Black Powder's river
+  (`unit_492f025b`) has the same parent and was ported the same way: not changed yet.
+- [ ] For the user in the game: the harbour water looks as Vermintide 1's.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.

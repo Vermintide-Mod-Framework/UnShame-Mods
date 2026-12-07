@@ -74,6 +74,15 @@ PARENT_SUBSTITUTES = {
         0xecee976f: 'texture_map_2b03a640'}),
 }
 
+# The types of a compiled material's variables, with their number of floats
+VARIABLE_TYPES = {0: ('scalar', 1), 1: ('vector2', 2), 2: ('vector3', 3), 3: ('vector4', 4)}
+
+# Variables that Vermintide 2's parent material has under another name: {parent: {Vermintide 1's name: Vermintide 2's}}
+VARIABLE_SUBSTITUTES = {
+    # The water's waves (direction, length, height, step)
+    'shaders/water/basic_water_no_op': {'wave_params': 'wave_settings'},
+}
+
 RENDERABLE = {
     'always_keep': False,
     'culling': 'bounding_volume',
@@ -205,8 +214,10 @@ def read_unit(data, unit_hash):
 
 
 def read_material(data):
-    """A compiled material: (parent hash, [(slot hash32, texture hash)], [(context key hash32, value hash32)]), or None for
-    a material that has no parent material. The parent is at 0x24, or at 0x1c when the header's second number is 1."""
+    """A compiled material: (parent hash, [(slot hash32, texture hash)], [(context key hash32, value hash32)],
+    [(variable name hash32, type, [floats])]), or None for a material that has no parent material. The parent is at 0x24,
+    or at 0x1c when the header's second number is 1. The variables follow the contexts: their number, 20 bytes for each
+    (its type, its name and where its value is among the values), the length of the values, and the values."""
     version, layout = struct.unpack_from('<II', data, 0)
 
     if version != MATERIAL_VERSION:
@@ -222,8 +233,18 @@ def read_material(data):
     textures = [struct.unpack_from('<IQ', data, pos + 12 + 12 * k) for k in range(count)]
     pos += 12 + 12 * count
     count = struct.unpack_from('<I', data, pos)[0]
-    contexts = [struct.unpack_from('<II', data, pos + 4 + 16 * k) for k in range(count)]
-    return parent, textures, contexts
+    contexts = [struct.unpack_from('<II', data, pos + 4 + 8 * k) for k in range(count)]
+    pos += 4 + 8 * count
+    count = struct.unpack_from('<I', data, pos)[0]
+    values_at = pos + 8 + 20 * count
+    variables = []
+
+    for k in range(count):
+        variable_type, _, name, offset = struct.unpack_from('<4I', data, pos + 4 + 20 * k)
+        floats = struct.unpack_from('<%df' % VARIABLE_TYPES[variable_type][1], data, values_at + offset)
+        variables.append((name, variable_type, list(floats)))
+
+    return parent, textures, contexts, variables
 
 
 def dds_size(data):
@@ -307,6 +328,18 @@ class ContentMaterials:
 
     def slots(self, parent):
         return {name_hash32(slot): slot for p, slot in self.slot_textures if p == parent}
+
+    def variables(self, parent):
+        """{Vermintide 1's name hash32: name} of the variables a parent material has."""
+        path = os.path.join(self.content_dir, parent + '.material')
+        names = sjson.loads(open(path, encoding='utf8').read()).get('variables', {})
+        variables = {name_hash32(name): name for name in names}
+
+        for old_name, name in VARIABLE_SUBSTITUTES.get(parent, {}).items():
+            if name in names:
+                variables[name_hash32(old_name)] = name
+
+        return variables
 
 
 def resources(vt1_dir, wanted, package=INN_PACKAGE):
@@ -510,7 +543,7 @@ def write(path, text):
 def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folder, texture_name):
     """A ported material: (the .material's contents, report lines). Textures are named texture_name(kind)."""
     texture_type = name_hash('texture')
-    parent_hash, textures, contexts = read_material(data)
+    parent_hash, textures, contexts, variables = read_material(data)
     parent = content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
 
     # A substitute parent whose slots have other names: (parent, {Vermintide 1's slot hash: Vermintide 2's slot})
@@ -558,6 +591,21 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
         write(os.path.join(mod_dir, resource + '.texture'), sjson.dumps(settings))
         material['textures'][texture_slot] = resource
         report.append('Texture %016x is %s' % (texture_h, resource))
+
+    # The material's own values of the parent's variables: without them it would have the parent's
+    variable_names = content.variables(parent)
+
+    for name_h, variable_type, floats in variables:
+        name = variable_names.get(name_h)
+
+        if name is None:
+            report.append('Variable %08x is left out: %s has none of that name' % (name_h, parent))
+            continue
+
+        type_name = VARIABLE_TYPES[variable_type][0]
+        floats = [float('%.6g' % v) for v in floats]
+        material.setdefault('variables', {})[name] = {'type': type_name,
+                                                      'value': floats[0] if type_name == 'scalar' else floats}
 
     return material, report
 

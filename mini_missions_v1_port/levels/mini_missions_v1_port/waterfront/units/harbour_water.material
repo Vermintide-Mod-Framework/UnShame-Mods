@@ -8,3 +8,67 @@ textures = {
 	texture_map_63fbb8ea = "units/textures/w/water_nm"
 	texture_map_c033ee2e = "units/textures/w/water_hm"
 }
+variables = {
+	material_variable = {
+		type = "vector2"
+		value = [
+			1
+			0.5
+		]
+	}
+	material_variable_117fd93b = {
+		type = "vector2"
+		value = [
+			0.03
+			0.02
+		]
+	}
+	material_variable_45f30525 = {
+		type = "vector2"
+		value = [
+			0.077
+			0.002
+		]
+	}
+	material_variable_670de370 = {
+		type = "vector2"
+		value = [
+			1
+			1
+		]
+	}
+	material_variable_98b18b01 = {
+		type = "vector2"
+		value = [
+			100
+			0.5
+		]
+	}
+	material_variable_b7f6284e = {
+		type = "vector2"
+		value = [
+			4
+			2
+		]
+	}
+	material_variable_d0168881 = {
+		type = "vector2"
+		value = [
+			-0.027
+			0.022
+		]
+	}
+	material_variable_e0d212b5 = {
+		type = "scalar"
+		value = 0.1
+	}
+	wave_settings = {
+		type = "vector4"
+		value = [
+			0.5
+			10
+			0.1
+			0.1
+		]
+	}
+}

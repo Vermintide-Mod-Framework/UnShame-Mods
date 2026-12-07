@@ -74,7 +74,7 @@ def read_material(data):
     """(parent hash, [(slot hash32, texture hash)], {variable: (type, value)} of VARIABLES). The header's fourth number is
     where the length of the material's values is, and the values follow it; each variable's 32 bit hash is followed by
     where its value is among them."""
-    parent, textures, _ = port_unit.read_material(data)
+    parent, textures, _, _ = port_unit.read_material(data)
     values_at = struct.unpack_from('<I', data, 0x0c)[0] + 4
     start = 0x30 + 12 * len(textures)
     variables = {}
