@@ -64,6 +64,9 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   choice there, a storm vermin patrol, is left out: Vermintide 2's patrols need patrol routes, which the level doesn't
   have.
 - [x] Content setup for test runs, as Waterfront's. The mod builds with it.
+- [x] The environment settings the flow blends to were named by their hash, so the game would crash blending to one:
+  renamed `lightning_01` to `_03`, `lightning_distant_01`, `lighting_distant_start_area_01` and `warp_lightning`
+  (2026-12-07).
 - [x] The five networked booleans have Vermintide 1's "wait for manual create" (four true, one false), which the flow
   port had left out. Without it, a networked boolean creates its state when it spawns, before the game has the object
   sets, and the flow's object set calls fail (2026-12-07).

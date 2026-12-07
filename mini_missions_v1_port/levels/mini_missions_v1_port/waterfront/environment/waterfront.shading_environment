@@ -1,5 +1,5 @@
 settings = {
-	"08a8604c" = {
+	shipyard_burning_2 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -242,7 +242,7 @@ settings = {
 			]
 		}
 	}
-	"12129f3c" = {
+	shipyard_burning_3 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -485,7 +485,7 @@ settings = {
 			]
 		}
 	}
-	"2c2a1fc0" = {
+	shipyard_burning_1 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -728,7 +728,7 @@ settings = {
 			]
 		}
 	}
-	afbc4042 = {
+	shipyard_burning_4 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -1671,7 +1671,7 @@ settings = {
 			]
 		}
 	}
-	e0d0e047 = {
+	deathzone_warehouse = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0

@@ -1,5 +1,6 @@
-import argparse, copy, os, struct
+import argparse, copy, os, re, struct
 
+import compiled_flow
 import sjson
 import vt1_bundles
 from vt1_bundles import name_hash, name_hash32
@@ -223,9 +224,24 @@ def apply_remake(settings, content_dir, remake, report):
                       ', '.join(sorted(NOT_REMADE)), remake, ', '.join(REMAKE_VARIABLES)))
 
 
+def flow_strings(vt1_dir, package, vt1_level):
+    """The strings a level's flow starts with: the values set on its nodes, such as the names of the environment
+    settings it blends to, which Vermintide 1's strings may not have."""
+    flow = compiled_flow.Flow(compiled_flow.level_data(vt1_dir, package, vt1_level))
+    out = set()
+
+    # A string can follow a number with no zero between them (" Ashipyard_burning_1" after 10.0), so each tail of a
+    # run of printable bytes is taken: only those whose hash is a setting's are used
+    for run in re.findall(rb'[ -~]{3,}', flow.memory):
+        out.update(run[k:].decode() for k in range(len(run) - 2))
+
+    return out
+
+
 def convert(vt1_dir, content_dir, sdk_dir, strings_path, package=INN_PACKAGE, environment=ENVIRONMENT,
-            texture_folder=TEXTURE_FOLDER, remake=None):
-    """The inn's brighter exposure and its look in the Bridge of Shadows are for the inn's package only."""
+            texture_folder=TEXTURE_FOLDER, remake=None, vt1_level=None):
+    """The inn's brighter exposure and its look in the Bridge of Shadows are for the inn's package only. vt1_level is
+    the level that uses the environment: the settings its flow blends to are named from its flow."""
     inn = package == INN_PACKAGE
     data, source = vt1_bundles.newest_resource(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package),
                                                environment, 'shading_environment')
@@ -233,6 +249,10 @@ def convert(vt1_dir, content_dir, sdk_dir, strings_path, package=INN_PACKAGE, en
     template = sjson.loads(open(os.path.join(sdk_dir, 'sdk', TEMPLATE), encoding='utf8').read())['variables']
     textures, words, strings = read_names(content_dir, sdk_dir, strings_path)
     words.update({name_hash32(n): n for n in template})
+
+    if vt1_level:
+        for s in flow_strings(vt1_dir, package, vt1_level):
+            words.setdefault(name_hash32(s), s)
 
     report = ['%s: what the conversion left out' % environment, '',
               'From %s, %s in %s.' % (environment, os.path.basename(source), package), '']
@@ -363,10 +383,12 @@ def main():
     parser.add_argument('--texture-folder', default=TEXTURE_FOLDER, help='the resource folder for textures taken from Vermintide 1')
     parser.add_argument('--remake', help='a Vermintide 2 remake\'s environment (as environment/holly_cemetery_01) to take '
                                          'the camera, fog and ambient light from')
+    parser.add_argument('--vt1-level', help='the level of the package that uses the environment (as '
+                                            'levels/docks_short_level/world), to name the settings its flow blends to')
     args = parser.parse_args()
 
     environment, dds, report = convert(args.vt1_dir, args.content_dir, args.sdk_dir, args.strings, args.package,
-                                       args.vt1_environment, args.texture_folder, args.remake)
+                                       args.vt1_environment, args.texture_folder, args.remake, args.vt1_level)
     os.makedirs(os.path.dirname(os.path.abspath(args.environment)), exist_ok=True)
 
     with open(args.environment, 'w', encoding='utf8', newline='\n') as f:

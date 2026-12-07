@@ -1,5 +1,5 @@
 settings = {
-	"1945da84" = {
+	warp_lightning = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -249,7 +249,7 @@ settings = {
 			]
 		}
 	}
-	"2b98ee81" = {
+	lightning_distant_01 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -513,7 +513,7 @@ settings = {
 			]
 		}
 	}
-	"41bc36cb" = {
+	lightning_01 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -1017,7 +1017,7 @@ settings = {
 			]
 		}
 	}
-	"9007c71a" = {
+	lightning_02 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -1273,7 +1273,7 @@ settings = {
 			]
 		}
 	}
-	be1a008c = {
+	lightning_03 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -1990,7 +1990,7 @@ settings = {
 			]
 		}
 	}
-	f159f039 = {
+	lighting_distant_start_area_01 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0

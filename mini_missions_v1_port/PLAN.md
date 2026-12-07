@@ -472,6 +472,11 @@ create"). Positions are the player's, from the screenshots:
   is missing; the six are connected in place (2026-12-07). Waterfront's flow ids are those of the mod's old name, so
   it is filled with `--level-resource levels/mini-missions-v1-port/waterfront/world`.
 - [ ] For the user in the game: the six voice lines play.
+- [x] The game crashed when the flow blended to the environment setting `shipyard_burning_1` ("Failed looking up
+  shading environment setting"): the setting was named by its hash, as Vermintide 1's strings don't have the names its
+  flow blends to. `convert_environment.py --vt1-level` now names settings from the level's flow, and the settings were
+  renamed in place: Waterfront's `shipyard_burning_1` to `_4` and `deathzone_warehouse`, Black Powder's `underwater`
+  (2026-12-07).
 - [x] The door to the outside in the left event was open from the start. Fixed by the networked boolean fix (the user's
   next run).
 - [ ] "Break The Support Pillars": the weak points reach zero health but the pillars aren't destroyed or counted. Each
