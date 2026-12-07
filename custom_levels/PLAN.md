@@ -179,16 +179,30 @@ How it's done:
 
 - The host writes `network_hash` into the lobby data when the lobby is made (`LobbyHost.update`), and it stays there.
   After each `LobbyHost.update`, this mod compares the lobby's hash with the one it should have and sets it.
-- Players with this mod read the second hash as their own, in the three places the game reads a lobby's hash: the
-  lobby finder's lobbies (`LobbyInternal.get_lobby`), a joined lobby's data (`LobbyClient.lobby_data`, checked by
-  `MatchmakingStateRequestJoinGame`) and a lobby's data by id (`LobbyInternal.get_lobby_data_from_id_by_key`, checked
-  by `StateLoading`).
+- Players with this mod read the second hash as their own, in the places the game reads a lobby's hash: the lobby
+  finder's lobbies (`LobbyInternal.get_lobby`), a joined lobby's data (`LobbyClient.lobby_data`, checked by
+  `MatchmakingStateRequestJoinGame`), a lobby's data by id (`LobbyInternal.get_lobby_data_from_id_by_key`, checked by
+  `StateLoading`) and a lobby's whole data by id (`LobbyInternal.get_lobby_data_from_id`, which invites and friend
+  joins start from, and `StateLoading` falls back on).
 - Quickplay asks Steam only for lobbies with the player's own hash (`MatchmakingManager.setup_filter_requirements`).
   Steam can't be asked for one of two values, so the hash is taken out of what Steam is asked
   (`LobbyInternal.add_filter_requirements`, the user agreed to searching both). The lobby finder still drops lobbies
   with another hash, as the lobby browser's search, which never asks Steam for the hash, relies on.
 
 Not checked in the game yet.
+
+Not handled (found 2026-12-07, to decide):
+
+- A client votes for a custom mission the host doesn't have, with a host without this mod or without that level. Any
+  player can start a vote from the map, and the vote sends the mission as an index the host can't look up
+  (`NetworkLookup.mission_ids[index]` in `vote_templates.lua` throws), so the host would crash.
+- A host takes players to a custom hub they don't have: it turns the hub on while they are in its game, by Red Moon
+  Inn's Replace The Keep. A player with this mod leaves with the chat message. A player without it would crash.
+- A player with this mod but without the host's hub joins the host during a game mission. The lobby looks like any
+  other, as both its missions are the game's. After the mission the host goes to the hub and the player leaves with the
+  chat message.
+- Quickplay can pick a host in a custom hub with a game mission selected for a player who doesn't have the hub, as the
+  lobby finder checks only the selected mission. The join then fails with the missing mission popup.
 
 ### The level indices
 

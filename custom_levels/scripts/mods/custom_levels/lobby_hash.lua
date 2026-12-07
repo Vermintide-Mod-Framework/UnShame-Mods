@@ -100,6 +100,17 @@ mod:hook(LobbyClient, "lobby_data", function (func, self, key, ...)
 	return value
 end)
 
+-- A lobby's whole data by its id, which invites and joins through the friends list start from
+mod:hook(LobbyInternal, "get_lobby_data_from_id", function (func, ...)
+	local lobby_data = func(...)
+
+	if lobby_data and lobby_data.network_hash then
+		lobby_data.network_hash = as_own_hash(lobby_data.network_hash)
+	end
+
+	return lobby_data
+end)
+
 -- A lobby's data by its id, which the loading screen checks the hash in
 mod:hook(LobbyInternal, "get_lobby_data_from_id_by_key", function (func, id, key, ...)
 	local value = func(id, key, ...)
