@@ -36,6 +36,7 @@ local lookups = mod:dofile("scripts/mods/custom_levels/lookups")
 local map = mod:dofile("scripts/mods/custom_levels/map")
 local progress = mod:dofile("scripts/mods/custom_levels/progress")
 
+mod:dofile("scripts/mods/custom_levels/lobby_hash")
 mod:dofile("scripts/mods/custom_levels/missing")
 mod:dofile("scripts/mods/custom_levels/ending")
 

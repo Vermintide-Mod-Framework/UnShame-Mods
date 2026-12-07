@@ -152,6 +152,44 @@ This mod gives the hash the number of levels from before its own levels were add
 whatever level mods they have. The game already hides lobbies on levels the player doesn't have
 (`level_exists_locally` in `network/lobby_aux.lua`).
 
+### The second hash
+
+Players without this mod see lobbies with the game's hash, and a custom level in one crashes them (2026-12-07). The
+lobby finder only checks one mission, `selected_mission_id or mission_id`. A host in a custom hub with a game mission
+selected passes it, and then the lobby browser looks the hub up in `NetworkLookup.mission_ids`, which throws
+(`LobbyBrowserConsoleUI._remove_invalid_lobbies`). An invite or a friend join would load a level they don't have.
+
+So a host publishes a second hash while it has anything to do with a custom level (the user's design), and the game's
+hash otherwise:
+
+- its current level is a custom one,
+- or its selected mission is a custom one,
+- or its hub is a custom one (the user agreed), even while it plays a game mission. Otherwise players without the hub
+  could join during the mission and be taken to the hub after it. The hub is the mechanism's starting level
+  (`Managers.mechanism:get_starting_level()`).
+
+The second hash is made from the game's hash, so everyone with this mod has the same one whatever level mods they
+have. Players without this mod don't see those lobbies in the browser or in matchmaking, and an invite or a friend join
+fails with the game's own hash mismatch popup.
+
+A host with a custom hub that is turned off, like Red Moon Inn's Replace The Keep, is in the game's keep and publishes
+the game's hash. Nothing is hidden then.
+
+How it's done:
+
+- The host writes `network_hash` into the lobby data when the lobby is made (`LobbyHost.update`), and it stays there.
+  After each `LobbyHost.update`, this mod compares the lobby's hash with the one it should have and sets it.
+- Players with this mod read the second hash as their own, in the three places the game reads a lobby's hash: the
+  lobby finder's lobbies (`LobbyInternal.get_lobby`), a joined lobby's data (`LobbyClient.lobby_data`, checked by
+  `MatchmakingStateRequestJoinGame`) and a lobby's data by id (`LobbyInternal.get_lobby_data_from_id_by_key`, checked
+  by `StateLoading`).
+- Quickplay asks Steam only for lobbies with the player's own hash (`MatchmakingManager.setup_filter_requirements`).
+  Steam can't be asked for one of two values, so the hash is taken out of what Steam is asked
+  (`LobbyInternal.add_filter_requirements`, the user agreed to searching both). The lobby finder still drops lobbies
+  with another hash, as the lobby browser's search, which never asks Steam for the hash, relies on.
+
+Not checked in the game yet.
+
 ### The level indices
 
 The level the host loads and the lobby's mission are sent by name. Some messages send a level as its index in the
@@ -508,6 +546,7 @@ Done:
 - Keeping and saving what the player beat.
 - Players missing a level: sharing which missions each player has, refusing votes, failing joins, and leaving a
   level the player doesn't have. The lobby browser lists lobbies on missing missions with their Workshop page.
+- The second hash, which hides lobbies that have to do with a custom level from players without this mod.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
 - Achievements: declaring them, their statistics, counting them from Lua or flow, and the mission panel's counter
@@ -537,6 +576,15 @@ To check in the game:
     Workshop item.
 - With two players who both have Test Level, and one of them has another level mod the other doesn't: the indices
   match and a test mission can be played together.
+- The second hash, with a host who has this mod and Red Moon Inn, and the log's "The lobby has the ... hash" lines:
+  - with Replace The Keep off, the lobby has the game's hash in the keep and during a game mission, and a player
+    without this mod sees and joins it;
+  - picking a custom mission in the keep, being on one, or turning Replace The Keep on gives it the second hash, and
+    going back gives it the game's;
+  - with Replace The Keep on, it keeps the second hash during a game mission;
+  - a player without this mod doesn't see the lobby with the second hash in the lobby browser, doesn't crash there,
+    and a friend join fails with the game's hash mismatch popup;
+  - a player with this mod sees and joins it from the lobby browser and through quickplay.
 - With a host who has Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts, and a client who has only
   Mini-Missions: in Well Watch the client sees the objectives, the wells' health bars, the location names and a
   destroyed well's poison cloud.
