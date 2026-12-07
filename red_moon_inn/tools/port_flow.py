@@ -1200,30 +1200,31 @@ def lay_out(flow, unit_names, level_resource):
         if i not in has_event_in:
             sources[i].extend(targets)
 
-    top = 0
-    groups = []
-    y_of = {}
+    groups, boxes = [], []
 
+    # Each group is laid out on its own, from its own top left corner
     for lane in lane_order:
         members = sorted((i for i in nodes if lane_of[i] == lane), key=order.get)
         shift = -min(column_of[i] for i in members)
         columns = defaultdict(list)
+        y_of = {}
 
         for i in members:
             columns[column_of[i] + shift].append(i)
 
-        # Columns left to right: a node wants the height of the placed nodes its wires come from, and keeps clear of
-        # the node above it. The second time round, value nodes (left of their takers) have their takers' heights.
+        # Columns left to right: a node wants the height of the placed nodes of its group its wires come from, and
+        # keeps clear of the node above it. The second time round, value nodes (left of their takers) have their
+        # takers' heights.
         for _ in range(2):
-            bottom = top
+            bottom = 0
             placed = dict(y_of)
 
             for column in sorted(columns):
                 def wanted(i):
                     ys = [placed[s] for s in sources[i] if s in placed and s != i]
-                    return sum(ys) / len(ys) if ys else top + order[i] * 0.001
+                    return sum(ys) / len(ys) if ys else order[i] * 0.001
 
-                free = top
+                free = 0
 
                 for i in sorted(columns[column], key=lambda i: (wanted(i), order[i])):
                     y = max(int(wanted(i)), free)
@@ -1233,10 +1234,27 @@ def lay_out(flow, unit_names, level_resource):
 
                 bottom = max(bottom, free)
 
+        width = max(nodes[i]['NodeLocation']['X'] + nodes[i].get('Width', 160) for i in members)
+        boxes.append((members, width, bottom))
         title = lane_title(nodes[starts[lane]], unit_names) if lane < len(starts) else 'Not connected'
         groups.append({'Collapsed': False, 'Groups': [], 'Id': str(uuid.uuid5(ID_NAMESPACE, 'group %s %d' % (level_resource, lane))),
                        'Nodes': members, 'Title': title})
-        top = bottom + ROW
+
+    # The groups go in rows across, in their order, each row as wide as a canvas about twice as wide as it is tall
+    area = sum((w + COLUMN) * (h + ROW) for _, w, h in boxes)
+    row_width = max([w for _, w, _ in boxes] + [int(math.sqrt(area * 2))])
+    x = y = row_height = 0
+
+    for members, width, height in boxes:
+        if x and x + width > row_width:
+            x, y, row_height = 0, y + row_height + ROW, 0
+
+        for i in members:
+            location = nodes[i]['NodeLocation']
+            nodes[i]['NodeLocation'] = {'X': location['X'] + x, 'Y': location['Y'] + y}
+
+        x += width + COLUMN
+        row_height = max(row_height, height)
 
     flow['Groups'] = groups
 
