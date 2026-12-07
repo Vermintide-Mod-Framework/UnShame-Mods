@@ -1,14 +1,21 @@
 local mod = get_mod("custom_levels")
 
 -- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
--- refuses votes for missions a player lacks. The lobby browser lists lobbies on missions the player doesn't have, with
--- a link to the Workshop page. A player can't join a lobby on a mission they don't have, and a client leaves if the
--- host loads one anyway.
+-- refuses votes for missions a player lacks. A client doesn't vote for a mission its host lacks. The lobby browser
+-- lists lobbies on missions the player doesn't have, with a link to the Workshop page. A player can't join a lobby on
+-- a mission they don't have, and a client leaves if the host loads one anyway.
 
 local JOIN_FAILED_REASON = "custom_mission_missing"
 local JOIN_FAILED_TEXT = "matchmaking_status_join_game_failed_" .. JOIN_FAILED_REASON
 
-for _, text_id in ipairs({ JOIN_FAILED_TEXT, "custom_levels_join_failed_popup", "custom_levels_vote_refused" }) do
+local TEXT_IDS = {
+	JOIN_FAILED_TEXT,
+	"custom_levels_join_failed_popup",
+	"custom_levels_vote_refused",
+	"custom_levels_host_lacks_mission",
+}
+
+for _, text_id in ipairs(TEXT_IDS) do
 	mod._add_text(text_id, mod)
 end
 
@@ -91,6 +98,30 @@ mod:hook("VoteManager", "can_start_vote", function (func, self, name, vote_data,
 
 			return false
 		end
+	end
+
+	return func(self, name, vote_data, ...)
+end)
+
+-- Returns whether this client's host has a custom mission. A host lists its custom missions in the lobby data, and a
+-- host without this mod lists none.
+local function host_has_mission(level_key)
+	local network = Managers.state.network
+	local lobby = network and network:lobby()
+	local host_missions = "," .. (lobby and lobby:lobby_data("custom_levels") or "") .. ","
+
+	return string.find(host_missions, "," .. level_key .. ",", 1, true) ~= nil
+end
+
+-- A client's vote names the mission by its index, and a host without the mission can't look the index up. So a client
+-- doesn't send a vote for a custom mission its host doesn't have, and gets the game's refused vote popup.
+mod:hook("VoteManager", "request_vote", function (func, self, name, vote_data, ...)
+	local level_key = vote_data and (vote_data.mission_id or vote_data.level_key)
+
+	if not self.is_server and level_key and mod._registered_levels[level_key] and not host_has_mission(level_key) then
+		self:rpc_requirement_failed(nil, NetworkLookup.voting_types[name], Localize("custom_levels_host_lacks_mission"))
+
+		return
 	end
 
 	return func(self, name, vote_data, ...)

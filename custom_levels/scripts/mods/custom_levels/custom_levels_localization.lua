@@ -15,6 +15,9 @@ return {
 	custom_levels_vote_refused = {
 		en = "These players don't have this mission:",
 	},
+	custom_levels_host_lacks_mission = {
+		en = "The host doesn't have this mission.",
+	},
 	matchmaking_status_join_game_failed_custom_mission_missing = {
 		en = "Couldn't join: you don't have the host's mission.",
 	},

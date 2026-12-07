@@ -193,9 +193,6 @@ Not checked in the game yet.
 
 Not handled (found 2026-12-07, to decide):
 
-- A client votes for a custom mission the host doesn't have, with a host without this mod or without that level. Any
-  player can start a vote from the map, and the vote sends the mission as an index the host can't look up
-  (`NetworkLookup.mission_ids[index]` in `vote_templates.lua` throws), so the host would crash.
 - A host takes players to a custom hub they don't have: it turns the hub on while they are in its game, by Red Moon
   Inn's Replace The Keep. A player with this mod leaves with the chat message. A player without it would crash.
 - A player with this mod but without the host's hub joins the host during a game mission. The lobby looks like any
@@ -279,6 +276,13 @@ forgets them.
 data (`mission_id`, or `level_key` for the vote for the next level). For a custom mission that one of the human
 players doesn't have, the host refuses the vote the way the game's vote templates do
 (`_trigger_can_vote_fail_reply`): the player who started it gets a popup naming the players without the mission.
+
+**A client's vote for a mission the host doesn't have** (2026-12-07). Any player can start a vote from the map. A
+client's vote sends the mission as its index, and a host without the mission can't look it up
+(`NetworkLookup.mission_ids[index]` in `vote_templates.lua` throws), so the host would crash. That goes for a host
+without this mod, and for one with it but without that level. So a client doesn't send the vote
+(`VoteManager.request_vote`) for a custom mission that isn't in the host's `custom_levels` lobby data, and gets the
+same popup as a refused vote, with "The host doesn't have this mission." Not checked in the game yet.
 
 **The lobby browser.** The game leaves out lobbies on missions the player doesn't have, in the lobby finder
 (`LobbyAux.verify_lobby_data`) and again in the browser's list (`LobbyBrowserConsoleUI._remove_invalid_lobbies`). The
@@ -599,6 +603,9 @@ To check in the game:
   - a player without this mod doesn't see the lobby with the second hash in the lobby browser, doesn't crash there,
     and a friend join fails with the game's hash mismatch popup;
   - a player with this mod sees and joins it from the lobby browser and through quickplay.
+- A client's vote for a mission the host doesn't have: as a client of a host without Test Level, or without this mod,
+  starting a test mission from the map shows the popup "The host doesn't have this mission." and the host carries on.
+  A mission the host has still goes to a vote.
 - With a host who has Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts, and a client who has only
   Mini-Missions: in Well Watch the client sees the objectives, the wells' health bars, the location names and a
   destroyed well's poison cloud.
