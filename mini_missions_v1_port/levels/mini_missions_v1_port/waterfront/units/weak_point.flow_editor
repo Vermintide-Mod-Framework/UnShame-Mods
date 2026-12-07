@@ -128,7 +128,7 @@ Nodes = [
 		Id = "5c1e9a40-3f6b-4d7a-9b2e-0a8f4c1d7e21"
 		NodeLocation = {
 			X = 0
-			Y = 0
+			Y = 640
 		}
 		Out = {
 		}
@@ -143,7 +143,7 @@ Nodes = [
 		In = {
 		}
 		NodeLocation = {
-			X = 400
+			X = 1180
 			Y = 0
 		}
 		Width = 220
@@ -156,7 +156,7 @@ Nodes = [
 		Id = "1e6b3f72-4a9d-4c2e-b5f8-6d0a7c3e1f84"
 		NodeLocation = {
 			X = 0
-			Y = 300
+			Y = 920
 		}
 		Out = {
 		}
@@ -170,7 +170,7 @@ Nodes = [
 		Id = "e8b4c2d6-5f1a-4b3e-9a7c-0d2f6e8a1b26"
 		NodeLocation = {
 			X = 0
-			Y = 440
+			Y = 780
 		}
 		Out = {
 		}
@@ -181,7 +181,7 @@ Nodes = [
 		Id = "3f7a9e15-8c2d-4e6b-a1f4-5b0c3d9e7a47"
 		NodeLocation = {
 			X = 0
-			Y = 580
+			Y = 1060
 		}
 		Out = {
 		}
@@ -220,8 +220,8 @@ Nodes = [
 		IsQuery = false
 		Name = "Show Health Bar"
 		NodeLocation = {
-			X = 400
-			Y = 300
+			X = 1180
+			Y = 920
 		}
 		OutEvents = [
 			"Out"
@@ -263,8 +263,8 @@ Nodes = [
 		IsQuery = false
 		Name = "Show Health Bar"
 		NodeLocation = {
-			X = 400
-			Y = 440
+			X = 1180
+			Y = 740
 		}
 		OutEvents = [
 			"Out"
@@ -283,7 +283,7 @@ Nodes = [
 		Id = "4b8e2c71-9d3f-4a6e-b1c5-7e0f3a9d2b14"
 		NodeLocation = {
 			X = 0
-			Y = -440
+			Y = 0
 		}
 		Out = {
 		}
@@ -296,8 +296,8 @@ Nodes = [
 			Value = "current_health"
 		}
 		NodeLocation = {
-			X = -400
-			Y = -300
+			X = 0
+			Y = 120
 		}
 		Numeric = {
 		}
@@ -341,8 +341,8 @@ Nodes = [
 		IsQuery = true
 		Name = "Query Script Data - Float"
 		NodeLocation = {
-			X = -400
-			Y = -160
+			X = 0
+			Y = 240
 		}
 		OutEvents = [
 		]
@@ -363,8 +363,8 @@ Nodes = [
 		Class = "Stingray.Flow.NumericData"
 		Id = "9f2b6d84-1a5c-4e3f-8b7d-3e0a6c4f1b58"
 		NodeLocation = {
-			X = -400
-			Y = -20
+			X = 0
+			Y = 440
 		}
 		Set = {
 			Value = 0.5
@@ -381,8 +381,8 @@ Nodes = [
 		Class = "Stingray.Flow.NumericTimesNumeric"
 		Id = "5c9e1b36-7d4a-4f2c-9e8b-2a6d0f5c3e69"
 		NodeLocation = {
-			X = 0
-			Y = -160
+			X = 440
+			Y = 340
 		}
 		Value = {
 		}
@@ -408,8 +408,8 @@ Nodes = [
 		LessOrEqual = {
 		}
 		NodeLocation = {
-			X = 240
-			Y = -440
+			X = 680
+			Y = 0
 		}
 		Width = 180
 	}
@@ -419,8 +419,8 @@ Nodes = [
 		In = {
 		}
 		NodeLocation = {
-			X = 460
-			Y = -440
+			X = 940
+			Y = 0
 		}
 		Out = {
 		}
