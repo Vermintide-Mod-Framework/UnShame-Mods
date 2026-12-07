@@ -1025,8 +1025,11 @@ def node_height(node):
 
     if node['Class'] == 'Stingray.Flow.LevelUnit':
         rows += 1
-    elif not rows:
-        rows = 3
+
+    # A node of the editor's own kinds keeps its inputs and outputs as keys (Compare has A, B, Compare, Equal, Less and
+    # so on), drawn on both sides, so about half of them make a row each
+    pins = sum(1 for k, v in node.items() if isinstance(v, dict) and k not in ('NodeLocation', 'SetUnit'))
+    rows = max(rows, (pins + 1) // 2 + 1, 3)
 
     return 40 + 22 * rows
 
@@ -1048,25 +1051,47 @@ def lane_title(node, unit_names):
 
 def lay_out(flow, unit_names, level_resource):
     """Lays the graph out to be read: a row for each node that starts a chain of events (the level's events, units' out
-    events, triggers), in a group titled after it, with the chain going right from it. A node reached from more than
-    one start is in the row of the first. Nodes that only give values (level units, queries such as Get Random Player)
-    are placed to the left of the first node that takes their values."""
+    events, triggers), in a group titled after it, with the chain going right from it.
+    - A node reached from more than one start is in the row of the nearest start (the first of those as near).
+    - In its row, a node is a column right of every node that sends it an event (but for loops), so events go right.
+    - Nodes that only give values (level units, queries such as Get Random Player) go a column left of the first node
+      that takes them.
+    - In a column, nodes sit at the height of the nodes they come from, in that order, so wires run as flat as they can.
+    - Rows that send each other events or values are put next to each other, so wires between rows are short."""
     nodes = {n['Id']: n for n in flow['Nodes']}
     order = {n['Id']: k for k, n in enumerate(flow['Nodes'])}
     events, values = defaultdict(list), defaultdict(list)
 
     for c in flow['Connections']:
-        (events if c['Class'] == 'Stingray.Flow.EventConnection' else values)[c['FromNode']].append(c['ToNode'])
+        if c['FromNode'] in nodes and c['ToNode'] in nodes:
+            (events if c['Class'] == 'Stingray.Flow.EventConnection' else values)[c['FromNode']].append(c['ToNode'])
 
-    has_event_in = {t for targets in events.values() for t in targets}
+    senders = defaultdict(list)
+
+    for i, targets in events.items():
+        for t in targets:
+            senders[t].append(i)
+
+    has_event_in = set(senders)
     rank = {'Stingray.Flow.LevelLoaded': 0, 'Stingray.Flow.ExternalEvent': 1, 'Stingray.Flow.Trigger': 2,
             'Stingray.Flow.LevelUnit': 3}
     starts = sorted((i for i in nodes if i not in has_event_in and events[i]),
                     key=lambda i: (rank.get(nodes[i]['Class'], 4), order[i]))
-    lane_of, column_of = {}, {}
+    lane_of, distance_of = {}, {}
+    lane = 0
 
-    # A node reached from more than one start goes in the row of the nearest (the first of those as near)
-    for lane, start in enumerate(starts):
+    # Each start gets a row. A chain that no start reaches (a trigger or a loop that only nodes of that chain turn on)
+    # starts a row of its own, from its first node that sends events.
+    while True:
+        if lane == len(starts):
+            unreached = [i for i in nodes if i not in lane_of and events[i]]
+
+            if not unreached:
+                break
+
+            starts.append(min(unreached, key=lambda i: (rank.get(nodes[i]['Class'], 4), order[i])))
+
+        start = starts[lane]
         distance = {start: 0}
         queue = [start]
 
@@ -1079,19 +1104,62 @@ def lay_out(flow, unit_names, level_resource):
                     queue.append(t)
 
         for i, d in distance.items():
-            if i not in lane_of or d < column_of[i]:
-                lane_of[i], column_of[i] = lane, d
+            if i not in lane_of or d < distance_of[i]:
+                lane_of[i], distance_of[i] = lane, d
 
-    # Nodes that only give values go a column to the left of the first node that takes them
-    for i in sorted(nodes, key=order.get):
-        if i in lane_of:
-            continue
+        lane += 1
 
-        takers = [t for t in values[i] if t in lane_of]
+    # Columns in a row: each node right of every node of its row that sends it an event. A loop's last event is the
+    # one that goes back, found by walking from the start.
+    column_of = {}
 
-        if takers:
-            first = min(takers, key=lambda t: (lane_of[t], column_of[t]))
-            lane_of[i], column_of[i] = lane_of[first], column_of[first] - 1
+    for lane, start in enumerate(starts):
+        members = {i for i, l in lane_of.items() if l == lane}
+        topological, state = [], {}
+
+        def visit(i):
+            state[i] = 'open'
+
+            for t in sorted(set(events[i]), key=order.get):
+                if t in members and t not in state:
+                    visit(t)
+
+            state[i] = 'done'
+            topological.append(i)
+
+        visit(start)
+
+        for i in sorted(members - set(state), key=order.get):
+            visit(i)
+
+        position = {i: k for k, i in enumerate(reversed(topological))}
+
+        for i in reversed(topological):
+            column_of.setdefault(i, 0)
+
+            for t in events[i]:
+                if t in members and position[t] > position[i]:
+                    column_of[t] = max(column_of.get(t, 0), column_of[i] + 1)
+
+    # Nodes that only give values go a column to the left of the first node that takes them, and a value node that
+    # gives to another goes left of that one
+    pending = [i for i in sorted(nodes, key=order.get) if i not in lane_of]
+
+    while pending:
+        placed = []
+
+        for i in pending:
+            takers = [t for t in values[i] if t in lane_of]
+
+            if takers:
+                first = min(takers, key=lambda t: (lane_of[t], column_of[t]))
+                lane_of[i], column_of[i] = lane_of[first], column_of[first] - 1
+                placed.append(i)
+
+        if not placed:
+            break
+
+        pending = [i for i in pending if i not in lane_of]
 
     # Anything left (nodes connected to nothing) gets a row of its own at the end
     rest = [i for i in nodes if i not in lane_of]
@@ -1099,23 +1167,76 @@ def lay_out(flow, unit_names, level_resource):
     for i in rest:
         lane_of[i], column_of[i] = len(starts), 0
 
+    lanes = list(range(len(starts) + (1 if rest else 0)))
+
+    # The order of the rows: from the first start, each next row is the one with the most wires to the rows so far
+    links = defaultdict(int)
+
+    for source in (events, values):
+        for i, targets in source.items():
+            for t in targets:
+                if lane_of[i] != lane_of[t]:
+                    links[(lane_of[i], lane_of[t])] += 1
+                    links[(lane_of[t], lane_of[i])] += 1
+
+    lane_order = [lanes[0]] if lanes else []
+
+    while len(lane_order) < len(lanes):
+        placed = set(lane_order)
+        best = max((l for l in lanes if l not in placed),
+                   key=lambda l: (sum(links[(l, p)] for p in placed), -l))
+        lane_order.append(best)
+
+    # Where each node's wires come from: the nodes that send it events or give it values, and for a value node, the
+    # nodes it gives to
+    sources = defaultdict(list)
+
+    for source in (events, values):
+        for i, targets in source.items():
+            for t in targets:
+                sources[t].append(i)
+
+    for i, targets in values.items():
+        if i not in has_event_in:
+            sources[i].extend(targets)
+
     top = 0
     groups = []
+    y_of = {}
 
-    for lane in range(len(starts) + (1 if rest else 0)):
+    for lane in lane_order:
         members = sorted((i for i in nodes if lane_of[i] == lane), key=order.get)
         shift = -min(column_of[i] for i in members)
-        heights = defaultdict(int)
+        columns = defaultdict(list)
 
         for i in members:
-            column = column_of[i] + shift
-            nodes[i]['NodeLocation'] = {'X': column * COLUMN, 'Y': top + heights[column]}
-            heights[column] += node_height(nodes[i]) + 40
+            columns[column_of[i] + shift].append(i)
+
+        # Columns left to right: a node wants the height of the placed nodes its wires come from, and keeps clear of
+        # the node above it. The second time round, value nodes (left of their takers) have their takers' heights.
+        for _ in range(2):
+            bottom = top
+            placed = dict(y_of)
+
+            for column in sorted(columns):
+                def wanted(i):
+                    ys = [placed[s] for s in sources[i] if s in placed and s != i]
+                    return sum(ys) / len(ys) if ys else top + order[i] * 0.001
+
+                free = top
+
+                for i in sorted(columns[column], key=lambda i: (wanted(i), order[i])):
+                    y = max(int(wanted(i)), free)
+                    y_of[i] = placed[i] = y
+                    nodes[i]['NodeLocation'] = {'X': column * COLUMN, 'Y': y}
+                    free = y + node_height(nodes[i]) + 40
+
+                bottom = max(bottom, free)
 
         title = lane_title(nodes[starts[lane]], unit_names) if lane < len(starts) else 'Not connected'
         groups.append({'Collapsed': False, 'Groups': [], 'Id': str(uuid.uuid5(ID_NAMESPACE, 'group %s %d' % (level_resource, lane))),
                        'Nodes': members, 'Title': title})
-        top += max(heights.values()) + ROW
+        top = bottom + ROW
 
     flow['Groups'] = groups
 
