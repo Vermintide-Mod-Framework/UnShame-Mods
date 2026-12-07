@@ -64,6 +64,9 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   choice there, a storm vermin patrol, is left out: Vermintide 2's patrols need patrol routes, which the level doesn't
   have.
 - [x] Content setup for test runs, as Waterfront's. The mod builds with it.
+- [x] The five networked booleans have Vermintide 1's "wait for manual create" (four true, one false), which the flow
+  port had left out. Without it, a networked boolean creates its state when it spawns, before the game has the object
+  sets, and the flow's object set calls fail (2026-12-07).
 - [ ] For the user in the editor: open `levels/man_the_ramparts_v1_port/man_the_ramparts/world`, generate the nav mesh
   and ledges, save, then add the three nav Lua files to the mod's package. Look at: the bell (cauldron) and its chains,
   the merged city pieces, and what the missing planes leave empty.

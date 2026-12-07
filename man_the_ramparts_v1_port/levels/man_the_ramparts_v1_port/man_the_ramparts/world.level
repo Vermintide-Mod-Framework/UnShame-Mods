@@ -9636,6 +9636,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -11157,6 +11158,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -16502,6 +16504,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -17808,6 +17811,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = false
 					}
 				]
 				NodeLocation = {
@@ -21034,6 +21038,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {

@@ -16,6 +16,7 @@ import argparse, math, os, re, struct, uuid
 from collections import defaultdict
 
 import compiled_flow, compiled_level, convert_level, sjson, vt1_bundles
+from vt1_bundles import name_hash32
 
 ID_NAMESPACE = convert_level.ID_NAMESPACE
 
@@ -538,12 +539,14 @@ class FlowPort:
         self.in_events[k] = [e if e in ins else None for e in vt1_ins]
         self.out_events[k] = ([e if e in outs else None for e in vt1_outs], self.lists(k, 11, len(vt1_outs)))
 
-        # The unit's inputs that the level sets
+        # The unit's inputs that the level sets. Vermintide 1 keeps an input's name as a hash of the name in lower case
+        # without spaces ("waitformanualcreate" for "wait for manual create"), which the strings may not have.
+        input_hashes = {name_hash32(form): name for name in inputs for form in (name, name.lower(), normal(name))}
         values = {}
 
         for n in range(w[7]):
             name_h, at, size = struct.unpack_from('<3I', self.flow.data, w[8] + 12 * n)
-            values[normal(self.name(name_h))] = (at, size)
+            values[normal(input_hashes.get(name_h) or self.name(name_h))] = (at, size)
 
         in_names, in_variables = [], []
 
@@ -868,9 +871,9 @@ class FlowPort:
 
 
 def fill_values(level, converted):
-    """Gives the script nodes of a level's flow the values of the converted flow's nodes of the same id that they are
-    missing: in the editor's graph (its arguments and enum arguments, by name) and in the flow the game runs (its
-    variable values, by the names the game uses). Returns lines saying what was filled."""
+    """Gives the script nodes and level unit nodes of a level's flow the values of the converted flow's nodes of the
+    same id that they are missing: in the editor's graph (by argument or input name) and in the flow the game runs (by
+    the names the game uses). Returns lines saying what was filled."""
     by_id = {n['Id']: n for n in converted['Nodes'] if n['Class'] == 'Stingray.Flow.CustomScriptNode'}
     runtime = {n['id']: n for n in level.get('flow', {}).get('nodes', [])}
     filled = []
@@ -905,6 +908,39 @@ def fill_values(level, converted):
 
                     if game_name in game_node.get('in_variables', {}) and 'node' not in game_node['in_variables'][game_name] \
                             and game_values.get(game_name) != value:
+                        game_values[game_name] = value
+
+    # Level unit nodes: the values of the unit's inputs, by the input's name. They are found by their unit, as a level
+    # has one node for each unit, and a node's id changes with the level's name.
+    units = {n['SetUnit']['Id']: n for n in converted['Nodes'] if n['Class'] == 'Stingray.Flow.LevelUnit'}
+
+    for node in level['editor_metadata']['Flow']['Nodes']:
+        if node.get('Class') != 'Stingray.Flow.LevelUnit':
+            continue
+
+        source = units.get(node['SetUnit']['Id'])
+
+        if source is None:
+            continue
+
+        values = {name: variable.get('Value') for name, variable in zip(source['InVariableNames'], source['InVariables'])}
+        game_node = runtime.get(node['Id'])
+
+        for name, variable in zip(node.get('InVariableNames', []), node.get('InVariables', [])):
+            value = values.get(name)
+
+            if value is None or variable.get('Value') is not None:
+                continue
+
+            variable['Value'] = value
+            filled.append('%s, %s: %s' % (node['Id'], name, value))
+
+            # The flow the game runs names the input in its own way ("waitformanualcreate", "state_name")
+            if game_node is not None:
+                game_values = game_node.setdefault('variable_values', {})
+
+                for game_name in game_values:
+                    if normal(game_name) == normal(name) and game_values[game_name] is None:
                         game_values[game_name] = value
 
     return filled
@@ -1136,7 +1172,7 @@ def main():
     parser.add_argument('level', help='the converted world.level to write the flow into')
     parser.add_argument('--level-resource', required=True, help='the converted level, as levels/mod/name/world')
     parser.add_argument('--fill-values', action='store_true',
-                        help='convert the flow again and give the level\'s script nodes the values they are missing, in '
+                        help='convert the flow again and give the level\'s script and level unit nodes the values they are missing, in '
                              'the graph and in the flow the game runs, by node; nothing else is changed')
     parser.add_argument('--layout-only', action='store_true',
                         help='only lay out the flow graph the level has, in rows and groups, after merging level unit '

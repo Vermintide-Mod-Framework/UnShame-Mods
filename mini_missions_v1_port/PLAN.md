@@ -449,6 +449,11 @@ port_sounds.py apply).
 - [x] The wooden scaffold frames (x4) are Vermintide 1's, ported as `waterfront/units/tunnels_wood_scaffold_frame_01`
   (`--mesh-solid`). Vermintide 2's unit of that name is another model, 2 m taller, whose collision is one convex hull
   around the whole frame, so the nav mesh lay on top of it. Vermintide 1's collides by its beams (2026-12-07).
+- [x] The 22 networked booleans have Vermintide 1's "wait for manual create" (17 true, created by `level_loaded`; 5
+  false), which the flow port had left out: Vermintide 1 keeps the input's name as a hash the strings didn't have.
+  Without it, each one created its state on spawn, before the game has the object sets. The flow's object set calls
+  then failed, and the sets that start on (`shipyard_exit`, `warehouse_exit`, `intro_ropeprotect`) started off
+  (2026-12-07).
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/waterfront/world`, generate the nav mesh and ledges,
   and save (which writes the flow the game runs); then add `world_nav_tag_volumes`, `world_smartobjects` and
   `world_spawn_zones` to the mod's package. Look at: the ported units (above), the weak points on the pillars, the

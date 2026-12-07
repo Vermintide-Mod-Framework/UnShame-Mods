@@ -10676,6 +10676,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = false
 					}
 				]
 				NodeLocation = {
@@ -10892,6 +10893,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -11901,6 +11903,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -13092,6 +13095,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -14548,6 +14552,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -15686,6 +15691,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -16265,6 +16271,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -18080,6 +18087,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = false
 					}
 				]
 				NodeLocation = {
@@ -18504,6 +18512,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -20448,6 +20457,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -20682,6 +20692,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -20947,6 +20958,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -21198,6 +21210,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = false
 					}
 				]
 				NodeLocation = {
@@ -21627,6 +21640,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -24791,6 +24805,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = false
 					}
 				]
 				NodeLocation = {
@@ -25337,6 +25352,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -25951,6 +25967,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -31434,6 +31451,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -33530,6 +33548,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -34037,6 +34056,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -34626,6 +34646,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = true
 					}
 				]
 				NodeLocation = {
@@ -34969,6 +34990,7 @@ editor_metadata = {
 					}
 					{
 						Class = "Stingray.Flow.InVariableBoolean"
+						Value = false
 					}
 				]
 				NodeLocation = {
@@ -481881,7 +481903,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = false
 			}
 		}
 		{
@@ -482114,7 +482136,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -483123,7 +483145,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -484152,7 +484174,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -485561,7 +485583,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -486483,7 +486505,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -486900,7 +486922,7 @@ flow = {
 				state = true
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -488584,7 +488606,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = false
 			}
 		}
 		{
@@ -488971,7 +488993,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -490655,7 +490677,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -490870,7 +490892,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -491118,7 +491140,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -491380,7 +491402,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = false
 			}
 		}
 		{
@@ -491788,7 +491810,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -494755,7 +494777,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = false
 			}
 		}
 		{
@@ -495248,7 +495270,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -495781,7 +495803,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -500539,7 +500561,7 @@ flow = {
 				state = true
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -502348,7 +502370,7 @@ flow = {
 				state = true
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -502891,7 +502913,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -503440,7 +503462,7 @@ flow = {
 				state = true
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = true
 			}
 		}
 		{
@@ -503811,7 +503833,7 @@ flow = {
 				state = false
 				state_name = null
 				unit = null
-				waitformanualcreate = null
+				waitformanualcreate = false
 			}
 		}
 		{
