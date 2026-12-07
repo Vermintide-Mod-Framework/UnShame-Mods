@@ -5311,6 +5311,663 @@ editor_metadata = {
 				ToItem = "Start Mission"
 				ToNode = "b65c6b17-67fe-512a-99ec-b1d54ec6c5bf"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "872db22d-0960-5e3e-b8aa-87c968aab2a9"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bb0f749b-e7ff-5427-8f5b-f94690f887ea"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "b74b74f0-407c-57f2-aeb8-6d7a03e5cd02"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "98445899-f3c8-5912-b025-890985077847"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "2ae1822c-543a-5ca5-be46-453b981a9429"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "341a3d8d-d043-59e0-a3d0-bebed09abcd9"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "cb015da6-9606-5014-a44b-08b229c0b243"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "f493f589-50b7-5c26-969f-a8961810a117"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "65d0671c-9505-5de3-ad95-ec66b3958c0d"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "4f47301c-0760-5fc1-a4cc-529128bd6c5e"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "3104ff9a-c1a3-5660-8662-a38052ed2928"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "62f49114-8873-5914-903b-e13c525c625e"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "7c950d6c-9656-5a28-beb0-dc8fb71140bc"
+				Priority = 0
+				ToItem = "Create"
+				ToNode = "3ce2860f-17a3-5d39-a5b7-009fa6fb0468"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "a74b60a0-3a05-5554-8da2-8cff30194560"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "e2616f79-c4ee-5ed5-a3d4-856cb88d9fee"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "b27b72ba-8d27-5545-b29c-46abf7056dcf"
+				Id = "811f0105-3c49-5e2c-9c2a-e0a2cd8a363c"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "2dd5414e-0e86-586a-a6c3-734a8cc1a95d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "strike"
+				FromNode = "90c66c79-b000-5701-a0d3-db6f836143ca"
+				Id = "d67a993a-97d1-50dd-9658-e5a384fbf029"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "52364b4d-4678-58e1-aeb1-c85f0cfc9c4a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "strike"
+				FromNode = "90c66c79-b000-5701-a0d3-db6f836143ca"
+				Id = "16e4baa3-e08d-5e64-8618-67fb4e4e8c64"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "1d369ae0-d53a-5060-94d4-fdb0d3f87904"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "strike"
+				FromNode = "90c66c79-b000-5701-a0d3-db6f836143ca"
+				Id = "3fd37412-80e4-53f9-9776-824a4d6c38b6"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "1656ccd9-b4e8-523f-ac44-6ab9c9d2d1d9"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "strike"
+				FromNode = "90c66c79-b000-5701-a0d3-db6f836143ca"
+				Id = "aa02fec0-ab42-5fdf-a496-0bbaa2cda1b3"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "917036ef-438e-508c-8dc4-f4662675b4e9"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "strike"
+				FromNode = "90c66c79-b000-5701-a0d3-db6f836143ca"
+				Id = "cd7aa9e9-bd6e-55c8-8a04-2826feba273c"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "027a1b0f-e63d-547b-8a50-2da8e9f6a706"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "2d26181d-d2ed-5384-afae-744b6a3d4ed4"
+				Id = "aca2a9f4-1b90-54d6-ae24-1fcef13b2808"
+				Priority = 0
+				ToItem = "HasPlayed"
+				ToNode = "1d6e6418-0a15-57e0-aa0f-81000d8d4884"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "2d26181d-d2ed-5384-afae-744b6a3d4ed4"
+				Id = "8066c27b-de8a-5b71-9485-4e65938ec5c9"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d8ebf2f3-ab71-54e5-9e28-e6e5f1a4dd4f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Stopped"
+				FromNode = "2d26181d-d2ed-5384-afae-744b6a3d4ed4"
+				Id = "c5bea44e-dae9-5c8e-b6eb-e68ba066f901"
+				Priority = 0
+				ToItem = "HasStopped"
+				ToNode = "1d6e6418-0a15-57e0-aa0f-81000d8d4884"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "69b015c7-c2e0-5c41-8470-d2ae3d413aaf"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "813cb47f-3f60-5b8d-9ba8-d2cb918310b4"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "91353c02-f69b-53b6-a4fe-8f58bb3fa86f"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "59c73e76-0145-5ce1-bea1-0b118aef869a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "b70af6c6-7802-5ade-b657-2b6e58f334e4"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b6d784a5-8ec2-52a1-ae75-17cf5217cff6"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "d96e90a0-3807-5b63-9d06-f66bea67020a"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "e2ca8bd2-b801-5485-a6c3-7f0ca9afd43b"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "5577c076-5652-5497-a1e1-f1a19c03db4f"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "4117f9e4-d9bd-59a7-8330-ae554961e008"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "5e29c146-21ca-5bde-83d5-d07ee226974a"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "87f382fc-6990-5b7b-970f-b4cadd6afe90"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "63d4d96a-d408-5985-8d18-ca0e97cddc03"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "2932fd3f-4f48-5fec-a0d3-adeb3b87b6ac"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash_02"
+				FromNode = "b3b3bee5-cd92-5650-b90a-548e331620dd"
+				Id = "785ab1d3-3372-58da-a06f-c445b6e99691"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "ff77b405-78ef-5fef-a4cc-8b53a7ba8bcf"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "6232f28b-aabe-5017-83dd-41b1dc79e272"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "fa9c9143-e7c8-5459-8c90-f4dc2c0cd00b"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "90e72f67-6942-58dc-8e1e-f268226c4dbe"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "8aa9424d-187b-562c-9da9-cc6686492c29"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "067e6af4-25df-5cb9-b541-f34112122c29"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "f6fcea21-9646-5070-849f-13e23353d746"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "13549b29-b62a-56be-af2a-a75c227cc451"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "fa8afbe7-cf85-51c6-9cf7-8c14fefd5483"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "ee1164e6-bd93-59e5-a930-0545a315e795"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "761285e8-183b-560d-96ee-2d185f6e976a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "118c14e0-0cfb-5a98-93ad-a1a4a61cdd71"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "066be20b-a7ab-54b5-b076-7124cf93ce3e"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "d516dede-ead6-5890-a039-60f17ade1c92"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "72eedfbc-e3fd-5cd8-a1c1-f8cb49dc1845"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "5f658a64-bbf9-5a74-854d-1ce6e33e2b52"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "623f1c8a-77cb-525a-86f4-d3767993b44d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "de84877d-1cc1-5c0f-9fd1-8364db38cb8d"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b223c934-db58-5135-85c7-82d0b7a40d97"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "70349c23-597d-5675-9663-eab6e4e408d0"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "70efd743-5571-5cd1-97a3-36faea277de8"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "da214f62-802f-59fe-8daa-fabc1c6a3f2d"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "dbf5475b-5794-5e83-8f48-d4858b0fcb5a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "0309494b-19c8-5087-bfae-e1a929c96fce"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6f77020d-0dcb-5e90-8d5a-fe1188c63c97"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "510e1d0f-a93d-5bbf-9536-adc0f6574a61"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "a5b4cd09-641d-517d-a4c1-2ae4c9730126"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "cd17f569-d29a-5132-8fab-e561aecc8e22"
+				Id = "dce65658-5037-54d9-8045-275d208f2725"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "9605aabf-34e9-553d-9805-d6db792f4aaa"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "5e414df2-bae7-52df-9fb0-657053d3a269"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "2b49e536-b15b-5ba4-a52a-ebda96e1f27d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "6c661451-53c3-53aa-808d-7a9317a7a94c"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "90b3d44f-7a6e-58e7-ae15-92e776286e8d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "b3569a7a-a15a-5299-9b48-04cc3fb0da14"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d04fe48e-7cb0-551f-8b39-b9c38f1dc74e"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "ef1a8d74-4c26-5cba-b62c-cd373a06f91d"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "76e76081-2567-5ead-ab60-01f205c9fee3"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "545eb3d7-7af9-5f6c-9292-9623d61e8165"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d2c16c5c-5aa4-553c-a30b-0a99a7fc109a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "3a537303-fc05-5586-8c80-681b04e48f47"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6b98280c-de7a-520a-9536-2a67cc76906c"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "81899fa1-a0ae-5bdd-9559-e4a4329abc1f"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "1a54329c-8c22-547d-a8a4-fb34e4f49706"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "flash_02"
+				FromNode = "40061d18-e8fe-5d41-8b8f-5ac4e6b3672d"
+				Id = "9da653e6-2385-523f-8254-3e7d465f5465"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "71b00517-9e76-5be7-ab7b-b72da2d1f0a6"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "e4035f67-11fe-55b4-b91b-ce751d8518cc"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "94417ef1-8782-5034-af7a-d841cc312639"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "3cd015d1-958a-54fa-a69a-c38ac4488d87"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bc45b1e2-fab8-57bd-9357-9211d4126afa"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "e20ab477-7ed0-5569-becf-d33ead87eb7b"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "68c4fdbd-fe71-5306-98a5-5f6a8526f40d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "359d29f3-c708-5650-bfef-d335871065cd"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "cbdeba7b-a330-5295-a451-a2bf3d7f2904"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "28e15d5f-3ecd-522d-b516-83eeb95d03fd"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "39491c17-077c-51a9-b139-bd0d5503e191"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "ac3614c4-f9b5-50e4-98eb-41cbab5b1936"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d56f863a-1600-5212-9598-b589b825f007"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "1ed5b98a-c139-5452-9769-4e7adebb31f2"
+				Id = "841c9ac5-0aa6-5698-8da2-a3d0a73991b4"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "35cd3d9e-305a-50d0-a133-fc0056085be4"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "ea92e2e1-e246-5265-921e-208999da075b"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "409b757e-d35a-527e-b954-0cf2632d318e"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "0e84ecbe-97f6-53f9-870d-38083da63a8c"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "a7247ff6-346d-51fb-a13f-86ae0fe6a352"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "278e418e-0fac-54a2-91e3-bae57cddd8ed"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "5aab52f0-a340-5dfa-ad9d-f099c76f2a17"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "1afd0503-1873-549c-b6b6-849ec3d2fa02"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "64159f86-51c2-5078-aaee-b8507c600eb9"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "end"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "714824df-b024-5a98-9c29-b76c429169fc"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "246c720a-8a62-51fa-9328-006b3e76750d"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "ef4ecd22-2161-5a89-a7d1-37aeddee0ebb"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "2560544c-446e-5c36-a294-dd072a672dad"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "1c479b01-6761-5d49-badc-7b248384dcb9"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "158e3bbb-734f-55dd-b5b0-72d88dd68bf7"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "a604700d-1f36-5cd0-8410-82929bf6ded7"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "8a2a51e1-c04a-5aba-af1a-f70b29db8e5c"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "bedbcb85-2300-5dbf-a0cd-5bf3b1f114cb"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "12cc7e15-de20-5f89-a709-6a20620d0a44"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "f6c39f7c-16d3-5698-8a58-b32eadf0888b"
+				Priority = 0
+				ToItem = "Create"
+				ToNode = "a6215673-ed39-58c4-a4b0-8650d5175b8c"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "31d875a1-c74e-51f5-9d6a-0a8d031d2812"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "34fba1d6-d6a0-552d-a952-6d0a915fa05a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "470d83de-bc0f-5bcc-949d-fec1a7a67599"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "9b1aff98-3ec8-51e0-97f2-3e3f615bd91f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "bbfaaea3-b949-53cf-86ab-d2152214835f"
+				Priority = 0
+				ToItem = "Create"
+				ToNode = "402c4b8e-8dea-5580-b805-c3dd37742f8f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "d087dbbc-f277-5641-8a20-aa89f0f0f42f"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "7ae112f8-4077-578c-8682-9f9fe16fc67c"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "10736cfb-bce9-5240-9806-bce43bb389db"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "f6f70609-accf-57c6-9792-12fb3e5f2ebb"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "c0e032e1-91c2-5411-b195-75778ef8ca86"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b91f14b0-e9b3-57a0-8db7-613571634197"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "d31bf632-77b6-5d2b-97ea-376657f5b3cd"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "70c27c97-a74c-5f50-bc4e-b9aad7badda5"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "impact"
+				FromNode = "e0905f96-ef0c-5afe-afbd-6763fd73fcde"
+				Id = "c071a469-a3b8-5420-9aa5-c766e060d3ee"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "534b23a5-59d6-5191-85fc-80801dd76851"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "event_09901fa0"
+				FromNode = "a059c14d-fcc6-54e9-b775-9fd6bee73d97"
+				Id = "0aea1dd7-8476-5f80-bf9e-4904c0411a9c"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "96bddd5d-e46a-5344-ba9a-f2bc69e3d4d4"
+			}
 		]
 		Groups = [
 			{
@@ -8136,6 +8793,8 @@ editor_metadata = {
 					Y = 33278
 				}
 				OutEvents = [
+					"end"
+					"impact"
 				]
 				Play = {
 				}
@@ -9044,6 +9703,7 @@ editor_metadata = {
 					Y = 25956
 				}
 				OutEvents = [
+					"strike"
 				]
 				Play = {
 				}
@@ -11710,6 +12370,8 @@ editor_metadata = {
 					Y = 26394
 				}
 				OutEvents = [
+					"flash"
+					"flash_02"
 				]
 				Play = {
 				}
@@ -12822,6 +13484,8 @@ editor_metadata = {
 					Y = 42522
 				}
 				OutEvents = [
+					"end"
+					"impact"
 				]
 				Play = {
 				}
@@ -15539,6 +16203,8 @@ editor_metadata = {
 					Y = 21526
 				}
 				OutEvents = [
+					"flash"
+					"flash_02"
 				]
 				Play = {
 				}
@@ -17764,6 +18430,8 @@ editor_metadata = {
 					Y = 50084
 				}
 				OutEvents = [
+					"end"
+					"impact"
 				]
 				Play = {
 				}
@@ -20947,6 +21615,8 @@ editor_metadata = {
 					Y = 56120
 				}
 				OutEvents = [
+					"end"
+					"impact"
 				]
 				Play = {
 				}
@@ -23967,6 +24637,7 @@ editor_metadata = {
 					Y = 19710
 				}
 				OutEvents = [
+					"event_09901fa0"
 				]
 				Play = {
 				}
@@ -66315,6 +66986,34 @@ editor_metadata = {
 					Value2 = 0
 					Value3 = 0
 				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "8230f74e-53d5-5b73-be03-2a5216d46f8f"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 4.5
+					TrackId = "56492641-87b0-5498-a113-edaee3196956"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "6ffcd269-f0c2-576d-94b2-18db03439cf2"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 12.533333
+					TrackId = "56492641-87b0-5498-a113-edaee3196956"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_2"
 			OnionSkinning = {
@@ -66343,6 +67042,11 @@ editor_metadata = {
 						Index = 0
 					}
 				}
+				{
+					EventName = "event_09901fa0"
+					Id = "56492641-87b0-5498-a113-edaee3196956"
+					Name = "event_09901fa0"
+				}
 			]
 		}
 		{
@@ -66351,6 +67055,34 @@ editor_metadata = {
 			End = 10
 			Id = "83c7ba3d-403a-5581-bb08-d18ec4580ca2"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "fbe4f78c-75e7-5175-a84c-73aff579c774"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0
+					TrackId = "7aa39e35-9e3f-59bc-bc77-ef5ab9275619"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "a73875c0-ca75-5a81-a253-8a1614796b7c"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.266667
+					TrackId = "8391f31a-b53c-5bb0-b4fd-df6e141e917c"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_3"
 			OnionSkinning = {
@@ -66371,6 +67103,16 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					EventName = "flash"
+					Id = "7aa39e35-9e3f-59bc-bc77-ef5ab9275619"
+					Name = "flash"
+				}
+				{
+					EventName = "flash_02"
+					Id = "8391f31a-b53c-5bb0-b4fd-df6e141e917c"
+					Name = "flash_02"
+				}
 			]
 		}
 		{
@@ -66379,6 +67121,34 @@ editor_metadata = {
 			End = 13.2
 			Id = "5b726007-c12d-5759-8c2a-2f77a738e2c5"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "fe69420b-6384-59d0-88d6-23824cb2cd2b"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.066667
+					TrackId = "7b9fb01b-9126-5997-a014-709ae492074f"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "844bfa15-9fbe-5fb1-a0d9-95005a82530f"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.666667
+					TrackId = "bed4382c-16d0-5596-9c52-0404410719e1"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_4"
 			OnionSkinning = {
@@ -66399,6 +67169,16 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					EventName = "impact"
+					Id = "7b9fb01b-9126-5997-a014-709ae492074f"
+					Name = "impact"
+				}
+				{
+					EventName = "end"
+					Id = "bed4382c-16d0-5596-9c52-0404410719e1"
+					Name = "end"
+				}
 			]
 		}
 		{
@@ -66407,6 +67187,34 @@ editor_metadata = {
 			End = 10
 			Id = "88beff78-15ad-5ac8-9174-2c6272a8e30e"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "fe689efb-bb83-50f4-a5bc-fc863e9f6f84"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0
+					TrackId = "6b981abd-e54e-5560-b730-1c70628b0008"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "1708e466-2f6b-52df-8006-185f75f8c022"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.233333
+					TrackId = "1f3e6d87-af51-58f5-bd99-f8a9bacab7c3"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_5"
 			OnionSkinning = {
@@ -66427,6 +67235,16 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					EventName = "flash"
+					Id = "6b981abd-e54e-5560-b730-1c70628b0008"
+					Name = "flash"
+				}
+				{
+					EventName = "flash_02"
+					Id = "1f3e6d87-af51-58f5-bd99-f8a9bacab7c3"
+					Name = "flash_02"
+				}
 			]
 		}
 		{
@@ -66435,6 +67253,20 @@ editor_metadata = {
 			End = 10
 			Id = "71e61512-9981-510e-a547-0156664e8b67"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "3b3f299e-10cd-573e-9759-894a90b4302d"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.033333
+					TrackId = "b3e0511a-e0c9-53b5-875d-d06b5f259917"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_6"
 			OnionSkinning = {
@@ -66455,6 +67287,11 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					EventName = "strike"
+					Id = "b3e0511a-e0c9-53b5-875d-d06b5f259917"
+					Name = "strike"
+				}
 			]
 		}
 		{
@@ -66463,6 +67300,34 @@ editor_metadata = {
 			End = 1.233333
 			Id = "bbeee913-c89a-5c37-be93-01a717aa9bf1"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "cea45e55-eb93-58d8-a52a-a74fb35daf72"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.5
+					TrackId = "ea222cb8-1b35-510a-80f5-f7445d9f5528"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "ac963efe-5b8a-574f-83b9-cfbb68a9faa9"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.033333
+					TrackId = "a4448171-708e-5afc-b388-491d9547648b"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_7"
 			OnionSkinning = {
@@ -66483,6 +67348,16 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					EventName = "end"
+					Id = "ea222cb8-1b35-510a-80f5-f7445d9f5528"
+					Name = "end"
+				}
+				{
+					EventName = "impact"
+					Id = "a4448171-708e-5afc-b388-491d9547648b"
+					Name = "impact"
+				}
 			]
 		}
 		{
@@ -67041,6 +67916,34 @@ editor_metadata = {
 					Value2 = 0
 					Value3 = 0
 				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "2cd48d6c-4f2b-556d-a191-92c930abc05a"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.033333
+					TrackId = "4188d0cd-311e-5ee1-b884-35983d01415b"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "b8c18a6c-904b-545b-8262-d0ee8f828913"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.5
+					TrackId = "6fdfc42e-ed93-520e-914c-090da9b755fe"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_8"
 			OnionSkinning = {
@@ -67069,6 +67972,16 @@ editor_metadata = {
 						Index = 0
 					}
 				}
+				{
+					EventName = "impact"
+					Id = "4188d0cd-311e-5ee1-b884-35983d01415b"
+					Name = "impact"
+				}
+				{
+					EventName = "end"
+					Id = "6fdfc42e-ed93-520e-914c-090da9b755fe"
+					Name = "end"
+				}
 			]
 		}
 		{
@@ -67077,6 +67990,34 @@ editor_metadata = {
 			End = 10
 			Id = "6287e111-79ea-5710-8c58-1a6942084ffc"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "bd693f41-734e-5578-b2b0-06c854dd3e7d"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.366667
+					TrackId = "51fedc81-95ea-57e6-85d4-cc5e125013d0"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "47641c8f-9265-56fb-a5df-2dbd6ee261cc"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0.033333
+					TrackId = "f3ad4dc7-7cfb-5bad-bfd8-363b28f178a1"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_9"
 			OnionSkinning = {
@@ -67097,6 +68038,16 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					EventName = "end"
+					Id = "51fedc81-95ea-57e6-85d4-cc5e125013d0"
+					Name = "end"
+				}
+				{
+					EventName = "impact"
+					Id = "f3ad4dc7-7cfb-5bad-bfd8-363b28f178a1"
+					Name = "impact"
+				}
 			]
 		}
 	]
@@ -474083,6 +475034,14 @@ stories = [
 		]
 		end = 16.466667
 		events = [
+			{
+				name = "event_09901fa0"
+				times = [
+					4.5
+					12.533333
+				]
+				track_id = "56492641-87b0-5498-a113-edaee3196956"
+			}
 		]
 		id = "0962eed5-c1ea-5b43-a38e-a3828a2fac16"
 		name = "story_vt1_2"
@@ -474100,6 +475059,20 @@ stories = [
 		]
 		end = 10
 		events = [
+			{
+				name = "flash"
+				times = [
+					0
+				]
+				track_id = "7aa39e35-9e3f-59bc-bc77-ef5ab9275619"
+			}
+			{
+				name = "flash_02"
+				times = [
+					0.266667
+				]
+				track_id = "8391f31a-b53c-5bb0-b4fd-df6e141e917c"
+			}
 		]
 		id = "83c7ba3d-403a-5581-bb08-d18ec4580ca2"
 		name = "story_vt1_3"
@@ -474114,6 +475087,20 @@ stories = [
 		]
 		end = 13.2
 		events = [
+			{
+				name = "impact"
+				times = [
+					0.066667
+				]
+				track_id = "7b9fb01b-9126-5997-a014-709ae492074f"
+			}
+			{
+				name = "end"
+				times = [
+					0.666667
+				]
+				track_id = "bed4382c-16d0-5596-9c52-0404410719e1"
+			}
 		]
 		id = "5b726007-c12d-5759-8c2a-2f77a738e2c5"
 		name = "story_vt1_4"
@@ -474128,6 +475115,20 @@ stories = [
 		]
 		end = 10
 		events = [
+			{
+				name = "flash"
+				times = [
+					0
+				]
+				track_id = "6b981abd-e54e-5560-b730-1c70628b0008"
+			}
+			{
+				name = "flash_02"
+				times = [
+					0.233333
+				]
+				track_id = "1f3e6d87-af51-58f5-bd99-f8a9bacab7c3"
+			}
 		]
 		id = "88beff78-15ad-5ac8-9174-2c6272a8e30e"
 		name = "story_vt1_5"
@@ -474142,6 +475143,13 @@ stories = [
 		]
 		end = 10
 		events = [
+			{
+				name = "strike"
+				times = [
+					0.033333
+				]
+				track_id = "b3e0511a-e0c9-53b5-875d-d06b5f259917"
+			}
 		]
 		id = "71e61512-9981-510e-a547-0156664e8b67"
 		name = "story_vt1_6"
@@ -474156,6 +475164,20 @@ stories = [
 		]
 		end = 1.233333
 		events = [
+			{
+				name = "end"
+				times = [
+					0.5
+				]
+				track_id = "ea222cb8-1b35-510a-80f5-f7445d9f5528"
+			}
+			{
+				name = "impact"
+				times = [
+					0.033333
+				]
+				track_id = "a4448171-708e-5afc-b388-491d9547648b"
+			}
 		]
 		id = "bbeee913-c89a-5c37-be93-01a717aa9bf1"
 		name = "story_vt1_7"
@@ -474441,6 +475463,20 @@ stories = [
 		]
 		end = 10
 		events = [
+			{
+				name = "impact"
+				times = [
+					0.033333
+				]
+				track_id = "4188d0cd-311e-5ee1-b884-35983d01415b"
+			}
+			{
+				name = "end"
+				times = [
+					0.5
+				]
+				track_id = "6fdfc42e-ed93-520e-914c-090da9b755fe"
+			}
 		]
 		id = "ba869846-cdf5-5a0e-9931-789a4acb724f"
 		name = "story_vt1_8"
@@ -474458,6 +475494,20 @@ stories = [
 		]
 		end = 10
 		events = [
+			{
+				name = "end"
+				times = [
+					0.366667
+				]
+				track_id = "51fedc81-95ea-57e6-85d4-cc5e125013d0"
+			}
+			{
+				name = "impact"
+				times = [
+					0.033333
+				]
+				track_id = "f3ad4dc7-7cfb-5bad-bfd8-363b28f178a1"
+			}
 		]
 		id = "6287e111-79ea-5710-8c58-1a6942084ffc"
 		name = "story_vt1_9"

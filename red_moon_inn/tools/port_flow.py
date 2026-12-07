@@ -83,6 +83,9 @@ OUT_EVENTS = {
     DEBUG_PRINT: ['Out'],
 }
 
+# Story event names that Vermintide 1's strings don't have, found by hashing guessed words
+STORY_EVENT_NAMES = ['beforearriving', 'bell_sound', 'explosion2', 'flash_02']
+
 # Script nodes that are left out: Vermintide 1's golden dice and its challenges, which Vermintide 2 doesn't have
 LEFT_OUT = {'flow_callback_dice_increase', 'flow_callback_increment_goal_mission_data_counter'}
 
@@ -175,6 +178,9 @@ class FlowPort:
         convert_level.read_words(os.path.join(content_dir, 'scripts'), self.names)
         compiled_flow.read_flow_strings(os.path.join(content_dir, 'units'), self.names)
 
+        for name in STORY_EVENT_NAMES:
+            self.names.setdefault(name_hash32(name), name)
+
         self.level = sjson.loads(open(level_path, encoding='utf8').read())
         self.level_units = {u['id']: u for u in self.level['units']}
 
@@ -195,6 +201,10 @@ class FlowPort:
 
     def name(self, h):
         return self.names.get(h, '%08x' % h)
+
+    def story_event_name(self, h):
+        """A story event's name. An unknown one is "event_" and its hash, so the editor shows it as an event."""
+        return self.names.get(h, 'event_%08x' % h)
 
     def level_unit(self, unit_index):
         """The converted level's unit for a Vermintide 1 unit, or the unit of the same type in the same place, which
@@ -402,11 +412,18 @@ class FlowPort:
                          'ParticleEffect': {'Id': effect_id}, 'StopSpawning': {}})
             self.out_events[k] = ([], [])
         elif node_type == STORY:
+            # Word 9 is the number of the node's named out events, and word 10 is where their names are in the flow's
+            # memory. They are the story's events, and can also be "played" and "stopped". The node's lists of
+            # connections are Played, Stopped, then one for each named out event.
+            named = [self.story_event_name(struct.unpack_from('<I', self.flow.memory, w[10] + 4 * n)[0])
+                     for n in range(w[9])]
+            outs = [{'played': 'Played', 'stopped': 'Stopped'}.get(name, name) for name in named]
             node.update({'Class': 'Stingray.Flow.LevelStory', 'LoopEnd': {}, 'LoopMode': {}, 'LoopStart': {},
-                         'OutEvents': [], 'Play': {}, 'Played': {}, 'Speed': {}, 'Stop': {}, 'Stopped': {},
+                         'OutEvents': [name for name in outs if name not in ('Played', 'Stopped')], 'Play': {},
+                         'Played': {}, 'Speed': {}, 'Stop': {}, 'Stopped': {},
                          'Story': {'Id': str(uuid.uuid5(ID_NAMESPACE, 'story %s %d' % (self.level_resource, w[2])))},
                          'StoryId': {}, 'Time': {}, 'Width': 240})
-            self.out_events[k] = ([], [])
+            self.out_events[k] = (OUT_EVENTS[STORY] + outs, self.lists(k, 11, 2 + len(outs)))
         elif node_type == DEBUG_PRINT:
             node.update({'Class': 'Stingray.Flow.DebugPrint', 'In': {}, 'Label': {}, 'Out': {},
                          'Text': {'Value': self.value('string', w[3]) or ''}})
@@ -715,11 +732,12 @@ class FlowPort:
         Found by compiling a level with stories of known keys with the Vermintide 2 SDK, which lays them out as
         Vermintide 1 does but for a longer story header. The section is the number of stories and each one's name (32
         bit hash) and place, from after that table. A story is a header (6 numbers in Vermintide 1: a 4, the number of
-        curves, the number of units, where a list after the keys is, the start and the end) and its curves, then their
-        keys. A curve is 11 numbers (the second its level unit, the fourth what it animates: position x, y, z, scale x,
-        y, z, rotation x, y, z) and 6 (2, the number of keys, its kind: 3 for cubic, how it behaves before and after its
-        keys: 0 for constant, and where its keys start, in floats). A key is its time, value and two tangents; a
-        stepped key's first tangent is the largest float."""
+        curves, the number of events, where the events are from the story's start, the start and the end) and its
+        curves, then their keys. A curve is 11 numbers (the second its level unit, the fourth what it animates: position
+        x, y, z, scale x, y, z, rotation x, y, z) and 6 (2, the number of keys, its kind: 3 for cubic, how it behaves
+        before and after its keys: 0 for constant, and where its keys start, in floats). A key is its time, value and
+        two tangents; a stepped key's first tangent is the largest float. An event is its name (32 bit hash), a 0, the
+        number of times it fires and those times."""
         played = {self.flow.words(k)[2] for k, (start, _) in enumerate(self.flow.nodes) if self.flow._u32(start) == STORY}
         base = self.vt1.head[compiled_level.HEADER_STORIES]
         data = self.vt1.data
@@ -736,7 +754,7 @@ class FlowPort:
                 continue
 
             start = first + offset
-            _, curve_count, _, _, story_start, story_end = struct.unpack_from('<4I2f', data, start)
+            _, curve_count, event_count, events_at, story_start, story_end = struct.unpack_from('<4I2f', data, start)
             pos, curves = start + 24, []
 
             for _ in range(curve_count):
@@ -797,12 +815,34 @@ class FlowPort:
                                          'Parameter': parameter, 'RightBehavior': 'Constant', 'TrackId': tracks[unit['id']],
                                          'Type': 'UnitNodeCurveModel'})
 
+            # Each event is a track of its own, with a key at each time it fires. The story node has an out event of
+            # the same name.
+            pos = start + events_at
+
+            for e in range(event_count):
+                event_h, _, time_count = struct.unpack_from('<3I', data, pos)
+                times = [round(t, 6) for t in struct.unpack_from('<%df' % time_count, data, pos + 12)]
+                pos += 12 + 4 * time_count
+                event = self.story_event_name(event_h)
+                track_id = str(uuid.uuid5(ID_NAMESPACE, 'event track %s %d %s' % (self.level_resource, n, event)))
+                source['events'].append({'name': event, 'times': times, 'track_id': track_id})
+                editor['Tracks'].append({'EventName': event, 'Id': track_id, 'Name': event})
+
+                for t, time in enumerate(times):
+                    editor['Keys'].append({'AnimationId': '', 'BlendSet': '', 'Duration': 0,
+                                           'Id': str(uuid.uuid5(ID_NAMESPACE, 'event key %s %d %s %d' % (
+                                               self.level_resource, n, event, t))),
+                                           'KeyType': 'NoCurve', 'Step': False, 'Time': time, 'TrackId': track_id,
+                                           'Value0': 0, 'Value1': 0, 'Value2': 0, 'Value3': 0})
+
             sources.append(source)
             editors.append(editor)
 
         return sources, editors
 
     def connect_events(self):
+        made = set()
+
         for k, (names, lists) in self.out_events.items():
             for n, targets in enumerate(lists):
                 from_item = names[n] if n < len(names) else None
@@ -827,6 +867,13 @@ class FlowPort:
                     if isinstance(to_item, tuple):
                         to_node, to_item = to_item
 
+                    # A story node can have the same connection twice: in its Played list and in its "played" one
+                    link = (self.ids[k], from_item, to_node, to_item)
+
+                    if link in made:
+                        continue
+
+                    made.add(link)
                     self.connections.append({
                         'Class': 'Stingray.Flow.EventConnection',
                         'FromItem': from_item,
@@ -988,6 +1035,65 @@ def fill_values(level, converted):
         game_to['in_variables'][inputs[0]] = {'node': c['FromNode'], 'type': variable_type, 'variable': outputs[0]}
 
     return filled
+
+
+def add_story_events(level, converted, stories, editor_stories):
+    """Gives a level's stories and story nodes the converted flow's story events: each story's event tracks and keys
+    (in the editor's stories and the level's), each story node's out events, and their connections. Nodes and stories
+    are found by id, so the flow has to be converted under the name the level's flow was converted under. The flow the
+    game runs is not changed: the editor writes it when the level is saved. Returns lines saying what was added."""
+    flow = level['editor_metadata']['Flow']
+    nodes = {n['Id']: n for n in flow['Nodes']}
+    added = []
+
+    story_nodes = {n['Id']: n for n in converted['Nodes'] if n['Class'] == 'Stingray.Flow.LevelStory'}
+
+    for node_id_, source in story_nodes.items():
+        node = nodes.get(node_id_)
+
+        if node is not None and source['OutEvents'] and not node.get('OutEvents'):
+            node['OutEvents'] = source['OutEvents']
+            added.append('Story node %s: out events %s' % (node_id_, ', '.join(source['OutEvents'])))
+
+    links = {(c['FromNode'], c['FromItem'], c['ToNode'], c['ToItem']) for c in flow['Connections']
+             if c['Class'] == 'Stingray.Flow.EventConnection'}
+
+    for c in converted['Connections']:
+        link = (c.get('FromNode'), c.get('FromItem'), c.get('ToNode'), c.get('ToItem'))
+
+        if c['Class'] != 'Stingray.Flow.EventConnection' or c['FromNode'] not in story_nodes or link in links:
+            continue
+
+        if c['FromNode'] not in nodes or c['ToNode'] not in nodes:
+            continue
+
+        flow['Connections'].append(dict(c))
+        links.add(link)
+        added.append('Connection: %s %s to %s %s' % link)
+
+    for editor_story in editor_stories:
+        story = next((s for s in level['editor_metadata']['Stories'] if s['Id'] == editor_story['Id']), None)
+
+        if story is None:
+            continue
+
+        have = {t.get('EventName') for t in story['Tracks']}
+
+        for track in editor_story['Tracks']:
+            if 'EventName' not in track or track['EventName'] in have:
+                continue
+
+            story['Tracks'].append(track)
+            story['Keys'] += [k for k in editor_story['Keys'] if k.get('TrackId') == track['Id']]
+            added.append('Story %s: event %s' % (story['Name'], track['EventName']))
+
+    for source in stories:
+        story = next((s for s in level.get('stories', []) if s['id'] == source['id']), None)
+
+        if story is not None and source['events'] and not story.get('events'):
+            story['events'] = source['events']
+
+    return added
 
 
 def merge_level_units(flow):
@@ -1357,6 +1463,9 @@ def main():
     parser.add_argument('--fill-values', action='store_true',
                         help='convert the flow again and give the level\'s script and level unit nodes the values they are missing, in '
                              'the graph and in the flow the game runs, by node; nothing else is changed')
+    parser.add_argument('--story-events', action='store_true',
+                        help='convert the flow again and give the level\'s stories and story nodes their events and the '
+                             'events\' connections; nothing else is changed')
     parser.add_argument('--layout-only', action='store_true',
                         help='only lay out the flow graph the level has, in rows and groups, after merging level unit '
                              'nodes of the same unit (Vermintide 1 is not read)')
@@ -1397,6 +1506,22 @@ def main():
             print(line)
 
         print('%d values filled.' % len(filled))
+        return
+
+    if args.story_events:
+        level = sjson.loads(text)
+        added = add_story_events(level, flow, stories, editor_stories)
+        text = replace_block(text, '\tFlow = {\n', '\n\t}\n',
+                             indented(sjson.dumps({'Flow': level['editor_metadata']['Flow']}).rstrip('\n'), 1) + '\n')
+        text = replace_block(text, '\tStories = [\n', '\n\t]\n',
+                             indented(sjson.dumps({'Stories': level['editor_metadata']['Stories']}).rstrip('\n'), 1) + '\n')
+        text = replace_block(text, '\nstories = [\n', '\n]\n', '\n' + sjson.dumps({'stories': level['stories']}))
+        open(args.level, 'w', encoding='utf8', newline='').write(text)
+
+        for line in added:
+            print(line)
+
+        print('%d story events and connections added.' % len(added))
         return
 
     # Each part is written only into a level that doesn't have it yet, so that what was done in the editor is kept

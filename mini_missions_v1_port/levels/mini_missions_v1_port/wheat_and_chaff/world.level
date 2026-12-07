@@ -3592,6 +3592,15 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "208c3853-14ab-59e2-92d2-31fc0932a82d"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "crow"
+				FromNode = "09fbce53-3e1a-5ab2-8d07-be12a10619c6"
+				Id = "e8535546-5bf4-5a6e-a6f5-e908152ec955"
+				Priority = 0
+				ToItem = "fly_away"
+				ToNode = "c315b008-7006-50ef-99d6-c334a6d6b0e5"
+			}
 		]
 		Groups = [
 			{
@@ -13809,6 +13818,7 @@ editor_metadata = {
 					Y = 5042
 				}
 				OutEvents = [
+					"crow"
 				]
 				Play = {
 				}
@@ -202429,6 +202439,20 @@ editor_metadata = {
 					Value2 = 0
 					Value3 = 0
 				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "4143c765-cd94-535a-a12c-96c6d978f7c0"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 5.966667
+					TrackId = "b56a6385-faf9-5223-8aa8-308f4ec9bf8c"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_0"
 			OnionSkinning = {
@@ -202456,6 +202480,11 @@ editor_metadata = {
 						Id = "b0d9182b-a836-5281-8525-4fdc29fee44b"
 						Index = 0
 					}
+				}
+				{
+					EventName = "crow"
+					Id = "b56a6385-faf9-5223-8aa8-308f4ec9bf8c"
+					Name = "crow"
 				}
 			]
 		}
@@ -560458,6 +560487,13 @@ stories = [
 		]
 		end = 15.133333
 		events = [
+			{
+				name = "crow"
+				times = [
+					5.966667
+				]
+				track_id = "b56a6385-faf9-5223-8aa8-308f4ec9bf8c"
+			}
 		]
 		id = "d83db9b5-ad5a-5a00-aa85-6ff2240b2902"
 		name = "story_vt1_0"

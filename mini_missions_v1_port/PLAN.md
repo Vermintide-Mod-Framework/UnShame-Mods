@@ -495,6 +495,17 @@ create"). Positions are the player's, from the screenshots:
 - [ ] Culling in the parts of the level that are later blocked off: the interior or the exterior is culled depending on
   where the player is, and from some spots inside, the rest of the interior is culled.
 
+Found in the user's test run (2026-12-07, the run from 23:46):
+- [x] The ferry came with no boss, and boarding it didn't end the level. The ferry's trip is the story `ferry`, and
+  its timed events drive the ending. `halfway` (60 s) starts `docks_end_ogre_event`. `beforearriving` (113.6 s)
+  starts the boarding mission and turns on the ferry's ledges and collision. `arrived` (120 s) sends the boat
+  `enable_level_end`. `port_flow.py` wrote no story events, so none of this happened. It converts them now, and
+  `--story-events` added them in place, with their connections and the stories' Played and Stopped connections
+  (2026-12-08). Two names aren't in Vermintide 1's strings and were found by guessing: `beforearriving` and
+  `bell_sound`.
+- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [ ] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
+
 ## Wheat and Chaff
 
 Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not yet opened in the editor.
@@ -544,6 +555,8 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
 - [x] Missions: "Grain Sacks Collected" (6), the hidden `farm_dont_drop_sacks`, and Vermintide 2's `escape_wagon`. Three
   locations with their names. Pickups: healing 12, 9, 7, 7; 5 ammo, 4 potions, 6 grenades; surface `stone`.
 - [x] Content setup for test runs, as Waterfront's. The mod builds with it.
+- [x] The crow story's event `crow` was left out by the flow port, so the crows never flew away. Added in place with
+  `port_flow.py --story-events` (2026-12-08).
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/wheat_and_chaff/world`, generate the nav mesh and
   ledges, save, then add the three nav Lua files to the mod's package. Look at: the fences, the terrain, the backdrop
   foliage, the substituted trees and rocks.

@@ -8606,6 +8606,240 @@ editor_metadata = {
 				ToNode = "86659aaf-ceae-5ba8-b57f-5da6493354f3"
 				Type = "Unit"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "8531bbbf-1f80-5567-8342-3b0d930e509e"
+				Id = "827e5633-4d51-575f-8b53-6eb55d14efd8"
+				Priority = 0
+				ToItem = "HasPlayed"
+				ToNode = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Stopped"
+				FromNode = "8531bbbf-1f80-5567-8342-3b0d930e509e"
+				Id = "d990af70-1ae7-5427-a666-62638d9c4766"
+				Priority = 0
+				ToItem = "HasStopped"
+				ToNode = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "sound_start"
+				FromNode = "8531bbbf-1f80-5567-8342-3b0d930e509e"
+				Id = "8ae2be8a-69d5-52e6-b9b2-5b098d7ed566"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "892cedfc-3aa9-5fc9-8c3f-c9881bde9952"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "sound_stop"
+				FromNode = "8531bbbf-1f80-5567-8342-3b0d930e509e"
+				Id = "ae601062-58da-5da9-89ff-81fcc17332f6"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d90a5aaa-973d-5e94-b136-233a2604e55b"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "e064fba7-ec50-556e-a043-aa12f0b1c298"
+				Priority = 0
+				ToItem = "HasPlayed"
+				ToNode = "b111477b-8e83-520b-b830-89a3fdfef484"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Stopped"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "b3af9cdf-3fba-59fb-b4aa-c69c4522f926"
+				Priority = 0
+				ToItem = "HasStopped"
+				ToNode = "b111477b-8e83-520b-b830-89a3fdfef484"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "arrived"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "c67c0f43-d6b3-5f47-a951-63eb6401c89d"
+				Priority = 0
+				ToItem = "enable_level_end"
+				ToNode = "f6642d16-b670-567d-9aaf-c457f4b1fdfb"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "arrived"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "45069d99-ef37-50b4-9067-f252df21ea67"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "0b7bf137-c1d2-55b8-aef0-deac6ff588d7"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "arrived"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "b7348be8-ea2d-58c0-a464-04606c56c865"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "247a1623-e38c-592c-b598-6de240ebb04b"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "beforearriving"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "c23c5892-3906-58be-ad26-6515cdcb91f2"
+				Priority = 0
+				ToItem = "End Mission"
+				ToNode = "0f11b2dd-71b4-566e-b13f-e3f76d8a8550"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "beforearriving"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "babb02ee-0992-5616-b5b3-10eb0771bbcf"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "c9c85711-acfe-5f36-b60a-7dacc290e531"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "beforearriving"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "1faa0b1e-3dc0-5cab-a6d7-b7b7dbe8b27e"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "4c98103e-e42f-51ff-a195-69af009bc132"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "beforearriving"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "e9df9265-7f6d-55e4-85f5-5a5f2be45aea"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "d0fe6ae5-c88c-562b-934f-bf88dc10c369"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "beforearriving"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "f5de4f24-400c-5560-9224-43f2994b8754"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "e172628e-b149-5da3-84ff-2e5260b1b593"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "beforearriving"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "bd2cf072-9743-522e-bedd-3f929a3f6232"
+				Priority = 0
+				ToItem = "Set True"
+				ToNode = "d783e26f-e62e-545e-8d54-425c0b480589"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "bell_sound"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "d34de7fb-5e0f-593a-a6c2-17644b26a92b"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bb391415-031f-5026-8fb1-5daf0184ab93"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "halfway"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "11b0819c-0153-5b91-918b-5605775e8b15"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "1c1c6fef-8766-5cd2-baa4-ee47c76b853b"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "halfway"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "9866c26a-565e-5bdb-b60c-90c6017c3728"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "399ae6e8-e82d-58fc-8986-b4e217fb1d76"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "sound_start"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "f3dfa0f3-fecf-53c1-87c3-606c8794f76a"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "9384aa4f-0c63-5e34-a6d8-63a4bca79548"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "sound_stop"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "bf2d8beb-ed12-5373-9a61-31915c028a35"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "ca56e410-ad5e-5517-a7f2-7558af997d1e"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "925a4468-21a4-5ab5-8155-8d28b348ee95"
+				Id = "29ed88aa-4312-5ce8-9dcf-f342b511cbc2"
+				Priority = 0
+				ToItem = "HasPlayed"
+				ToNode = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Stopped"
+				FromNode = "925a4468-21a4-5ab5-8155-8d28b348ee95"
+				Id = "58f50735-d4ee-5646-abf9-2880e2db6dba"
+				Priority = 0
+				ToItem = "HasStopped"
+				ToNode = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "c2d71fe4-04e9-5a34-af76-9ede9ff35ca8"
+				Id = "dba59d34-1001-584f-9d6b-1fa994ff8dcd"
+				Priority = 0
+				ToItem = "HasPlayed"
+				ToNode = "55e5921f-de91-5b8f-a333-75bf76575bc5"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Stopped"
+				FromNode = "c2d71fe4-04e9-5a34-af76-9ede9ff35ca8"
+				Id = "410b7764-9484-5b9c-90c0-fedd8dd49e23"
+				Priority = 0
+				ToItem = "HasStopped"
+				ToNode = "55e5921f-de91-5b8f-a333-75bf76575bc5"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Played"
+				FromNode = "1536e184-624c-5a6b-94ad-1bbfcdaf9e3d"
+				Id = "d9b0dadc-6616-5513-8369-b7d1881ad995"
+				Priority = 0
+				ToItem = "HasPlayed"
+				ToNode = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Stopped"
+				FromNode = "1536e184-624c-5a6b-94ad-1bbfcdaf9e3d"
+				Id = "b49d2f12-ec93-52ca-bc8a-9a013ffcfe9a"
+				Priority = 0
+				ToItem = "HasStopped"
+				ToNode = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635"
+			}
 		]
 		Groups = [
 			{
@@ -10234,6 +10468,8 @@ editor_metadata = {
 					Y = 5748
 				}
 				OutEvents = [
+					"sound_start"
+					"sound_stop"
 				]
 				Play = {
 				}
@@ -12286,6 +12522,12 @@ editor_metadata = {
 					Y = 17907
 				}
 				OutEvents = [
+					"arrived"
+					"beforearriving"
+					"bell_sound"
+					"halfway"
+					"sound_start"
+					"sound_stop"
 				]
 				Play = {
 				}
@@ -179293,9 +179535,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180100,6 +180342,118 @@ editor_metadata = {
 					Value2 = 0
 					Value3 = 0
 				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "fe9d3444-82c9-5038-b968-8050a81d3c56"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 120
+					TrackId = "761efe82-035c-578e-87a3-372223c268d7"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "e4150a49-9596-583b-a8be-ab7327906237"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 113.633331
+					TrackId = "add85e96-a950-510a-9cf9-91f059cbc122"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "7ced6663-b631-590a-bd4e-1d4291b8b827"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 60.033333
+					TrackId = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "c12eb373-f1bf-51c2-a117-766396e37013"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 1
+					TrackId = "47994e27-f069-5a17-b7b7-275e8b5bd591"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "289b1f84-6762-5631-a16b-dfd9ce3e013f"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 74.199997
+					TrackId = "47994e27-f069-5a17-b7b7-275e8b5bd591"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "d7eb6cd0-5574-51c3-bdc7-c42d380fb5fc"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 118.666664
+					TrackId = "47994e27-f069-5a17-b7b7-275e8b5bd591"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "8ee16cf9-4106-586e-a065-5dbc50cee760"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0
+					TrackId = "9f6e4f2c-de96-5986-99e5-87b53507eafe"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "5bdb437a-4d0e-5262-8b80-b314ee56bbb2"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 118.633331
+					TrackId = "6aa3609d-d913-5052-bb18-4ccd56435f4a"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "ferry"
 			OnionSkinning = {
@@ -180110,9 +180464,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180128,6 +180482,36 @@ editor_metadata = {
 						Id = "6d86c2e6-aba3-5082-ad0f-754762f26eb8"
 						Index = 0
 					}
+				}
+				{
+					EventName = "arrived"
+					Id = "761efe82-035c-578e-87a3-372223c268d7"
+					Name = "arrived"
+				}
+				{
+					EventName = "beforearriving"
+					Id = "add85e96-a950-510a-9cf9-91f059cbc122"
+					Name = "beforearriving"
+				}
+				{
+					EventName = "halfway"
+					Id = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
+					Name = "halfway"
+				}
+				{
+					EventName = "bell_sound"
+					Id = "47994e27-f069-5a17-b7b7-275e8b5bd591"
+					Name = "bell_sound"
+				}
+				{
+					EventName = "sound_start"
+					Id = "9f6e4f2c-de96-5986-99e5-87b53507eafe"
+					Name = "sound_start"
+				}
+				{
+					EventName = "sound_stop"
+					Id = "6aa3609d-d913-5052-bb18-4ccd56435f4a"
+					Name = "sound_stop"
 				}
 			]
 		}
@@ -180557,6 +180941,34 @@ editor_metadata = {
 					Value2 = 0
 					Value3 = 0
 				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "f9c812f0-e475-55f7-9b51-c882c20c0134"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 0
+					TrackId = "2c76b3b3-a77c-5611-9ab3-12c5b423eb99"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					Duration = 0
+					Id = "3e72e90a-32f0-5322-842e-60ecd603a245"
+					KeyType = "NoCurve"
+					Step = false
+					Time = 68.566666
+					TrackId = "5d05a828-6552-5c26-b634-8549a8d1d914"
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 			]
 			Name = "story_vt1_2"
 			OnionSkinning = {
@@ -180567,9 +180979,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180585,6 +180997,16 @@ editor_metadata = {
 						Id = "6d86c2e6-aba3-5082-ad0f-754762f26eb8"
 						Index = 0
 					}
+				}
+				{
+					EventName = "sound_start"
+					Id = "2c76b3b3-a77c-5611-9ab3-12c5b423eb99"
+					Name = "sound_start"
+				}
+				{
+					EventName = "sound_stop"
+					Id = "5d05a828-6552-5c26-b634-8549a8d1d914"
+					Name = "sound_stop"
 				}
 			]
 		}
@@ -183514,9 +183936,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -185382,8 +185804,8 @@ editor_metadata = {
 					Time = 1.166667
 					TrackId = null
 					Value0 = -12.061432
-					Value1 = 1E-06
-					Value2 = 1E-06
+					Value1 = 1e-06
+					Value2 = 1e-06
 					Value3 = 0
 				}
 				{
@@ -186086,7 +186508,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186131,7 +186553,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186146,9 +186568,9 @@ editor_metadata = {
 					Step = false
 					Time = 0.9
 					TrackId = null
-					Value0 = 2E-06
-					Value1 = 1E-06
-					Value2 = 1E-06
+					Value0 = 2e-06
+					Value1 = 1e-06
+					Value2 = 1e-06
 					Value3 = 0
 				}
 				{
@@ -186161,8 +186583,8 @@ editor_metadata = {
 					Step = false
 					Time = 1.866667
 					TrackId = null
-					Value0 = 2E-06
-					Value1 = 1E-06
+					Value0 = 2e-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -186312,8 +186734,8 @@ editor_metadata = {
 					Time = 1.1
 					TrackId = null
 					Value0 = -16.839699
-					Value1 = -2E-06
-					Value2 = -2E-06
+					Value1 = -2e-06
+					Value2 = -2e-06
 					Value3 = 0
 				}
 				{
@@ -186446,7 +186868,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186521,7 +186943,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186928,7 +187350,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = 0
 					Value1 = 0
-					Value2 = -3E-06
+					Value2 = -3e-06
 					Value3 = 0
 				}
 				{
@@ -186988,7 +187410,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = -1.393228
 					Value1 = 0
-					Value2 = 3E-06
+					Value2 = 3e-06
 					Value3 = 0
 				}
 				{
@@ -187301,7 +187723,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187331,7 +187753,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187437,7 +187859,7 @@ editor_metadata = {
 					Time = 1.233333
 					TrackId = null
 					Value0 = -13.666862
-					Value1 = -3E-06
+					Value1 = -3e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -187481,7 +187903,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187511,7 +187933,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187661,7 +188083,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187691,7 +188113,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187886,7 +188308,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187901,7 +188323,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.866667
 					TrackId = null
-					Value0 = -3E-06
+					Value0 = -3e-06
 					Value1 = -0.471862
 					Value2 = -0.471862
 					Value3 = 0
@@ -187931,7 +188353,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188156,7 +188578,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188201,7 +188623,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188426,7 +188848,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188471,7 +188893,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188741,7 +189163,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188801,7 +189223,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -191801,9 +192223,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -201772,7 +202194,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = 1.056005
-					Value1 = 2E-06
+					Value1 = 2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -201817,7 +202239,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = -0.807447
-					Value1 = -1E-06
+					Value1 = -1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202327,7 +202749,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.022023
-					Value1 = 3E-06
+					Value1 = 3e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202372,7 +202794,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -1.05854
-					Value1 = -2E-06
+					Value1 = -2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202417,7 +202839,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 2.772435
-					Value1 = 1E-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202987,7 +203409,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.045317
-					Value1 = -1E-06
+					Value1 = -1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203047,7 +203469,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.227256
-					Value1 = 1E-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203422,7 +203844,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.887697
-					Value1 = -1E-06
+					Value1 = -1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203497,7 +203919,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.742152
-					Value1 = -3E-06
+					Value1 = -3e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204307,7 +204729,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.776628
-					Value1 = 2E-06
+					Value1 = 2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204607,7 +205029,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.010908
-					Value1 = 1E-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204667,7 +205089,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.173392
-					Value1 = -2E-06
+					Value1 = -2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -206946,9 +207368,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -675211,6 +675633,50 @@ stories = [
 		]
 		end = 120.566666
 		events = [
+			{
+				name = "arrived"
+				times = [
+					120
+				]
+				track_id = "761efe82-035c-578e-87a3-372223c268d7"
+			}
+			{
+				name = "beforearriving"
+				times = [
+					113.633331
+				]
+				track_id = "add85e96-a950-510a-9cf9-91f059cbc122"
+			}
+			{
+				name = "halfway"
+				times = [
+					60.033333
+				]
+				track_id = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
+			}
+			{
+				name = "bell_sound"
+				times = [
+					1
+					74.199997
+					118.666664
+				]
+				track_id = "47994e27-f069-5a17-b7b7-275e8b5bd591"
+			}
+			{
+				name = "sound_start"
+				times = [
+					0
+				]
+				track_id = "9f6e4f2c-de96-5986-99e5-87b53507eafe"
+			}
+			{
+				name = "sound_stop"
+				times = [
+					118.633331
+				]
+				track_id = "6aa3609d-d913-5052-bb18-4ccd56435f4a"
+			}
 		]
 		id = "f6937e3b-f2c8-556c-b572-5e9d397b15eb"
 		name = "ferry"
@@ -675444,6 +675910,20 @@ stories = [
 		]
 		end = 69.099998
 		events = [
+			{
+				name = "sound_start"
+				times = [
+					0
+				]
+				track_id = "2c76b3b3-a77c-5611-9ab3-12c5b423eb99"
+			}
+			{
+				name = "sound_stop"
+				times = [
+					68.566666
+				]
+				track_id = "5d05a828-6552-5c26-b634-8549a8d1d914"
+			}
 		]
 		id = "2cdb93fe-0e9d-5e07-ba6c-1f2db1a277fa"
 		name = "story_vt1_2"
@@ -677366,8 +677846,8 @@ stories = [
 					0
 					0
 					-12.061432
-					1E-06
-					1E-06
+					1e-06
+					1e-06
 					-12.061432
 					0
 					0
@@ -677922,7 +678402,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.502747
@@ -677953,14 +678433,14 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
-					2E-06
-					1E-06
-					1E-06
-					2E-06
-					1E-06
+					2e-06
+					1e-06
+					1e-06
+					2e-06
+					1e-06
 					0
 				]
 			}
@@ -678064,8 +678544,8 @@ stories = [
 					0
 					0
 					-16.839699
-					-2E-06
-					-2E-06
+					-2e-06
+					-2e-06
 					-16.839699
 					0
 					-3.799005
@@ -678142,7 +678622,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					-0.687643
@@ -678183,7 +678663,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					-0.638165
@@ -678412,7 +678892,7 @@ stories = [
 					0
 					0
 					0
-					-3E-06
+					-3e-06
 					0.216865
 					1.985836
 					1.985836
@@ -678448,7 +678928,7 @@ stories = [
 					0
 					-1.393228
 					0
-					3E-06
+					3e-06
 					-1.278705
 					0.861883
 					0.861883
@@ -678709,7 +679189,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					1.056231
@@ -678735,7 +679215,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					-0.779107
@@ -678817,7 +679297,7 @@ stories = [
 					0
 					0
 					-13.666862
-					-3E-06
+					-3e-06
 					0
 				]
 			}
@@ -678865,7 +679345,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					-0.032567
@@ -678891,7 +679371,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					-0.474957
@@ -679021,7 +679501,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					-0.032567
@@ -679047,7 +679527,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					-0.474957
@@ -679194,10 +679674,10 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
-					-3E-06
+					-3e-06
 					-0.471862
 					-0.471862
 					-0.588249
@@ -679225,7 +679705,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					0.576356
@@ -679380,7 +679860,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.140016
@@ -679411,7 +679891,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					0.094507
@@ -679566,7 +680046,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.140016
@@ -679597,7 +680077,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					0.094507
@@ -679769,7 +680249,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.140016
@@ -679805,7 +680285,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					0.094507
@@ -687186,7 +687666,7 @@ stories = [
 					0
 					0
 					1.056005
-					2E-06
+					2e-06
 					0
 					1.056005
 					0
@@ -687217,7 +687697,7 @@ stories = [
 					0
 					0
 					-0.807447
-					-1E-06
+					-1e-06
 					0
 					-0.807447
 					0
@@ -687561,7 +688041,7 @@ stories = [
 					-0.119224
 					0
 					1.022023
-					3E-06
+					3e-06
 					0
 				]
 			}
@@ -687592,7 +688072,7 @@ stories = [
 					0.037246
 					0
 					-1.05854
-					-2E-06
+					-2e-06
 					0
 				]
 			}
@@ -687623,7 +688103,7 @@ stories = [
 					0.895268
 					0
 					2.772435
-					1E-06
+					1e-06
 					0
 				]
 			}
@@ -687989,7 +688469,7 @@ stories = [
 					0.83624
 					0
 					-0.045317
-					-1E-06
+					-1e-06
 					0
 				]
 			}
@@ -688025,7 +688505,7 @@ stories = [
 					0.91785
 					0
 					1.227256
-					1E-06
+					1e-06
 					0
 				]
 			}
@@ -688230,7 +688710,7 @@ stories = [
 					-0.23084
 					-0.23084
 					-0.887697
-					-1E-06
+					-1e-06
 					0
 				]
 			}
@@ -688271,7 +688751,7 @@ stories = [
 					0.78519
 					0.78519
 					0.742152
-					-3E-06
+					-3e-06
 					0
 				]
 			}
@@ -688733,7 +689213,7 @@ stories = [
 					-0.808921
 					-0.808921
 					-0.776628
-					2E-06
+					2e-06
 					0
 				]
 			}
@@ -688913,7 +689393,7 @@ stories = [
 					0.843985
 					0
 					0.010908
-					1E-06
+					1e-06
 					0
 				]
 			}
@@ -688949,7 +689429,7 @@ stories = [
 					0.903939
 					0
 					1.173392
-					-2E-06
+					-2e-06
 					0
 				]
 			}

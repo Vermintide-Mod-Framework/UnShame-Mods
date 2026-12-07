@@ -70,6 +70,10 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
 - [x] The five networked booleans have Vermintide 1's "wait for manual create" (four true, one false), which the flow
   port had left out. Without it, a networked boolean creates its state when it spawns, before the game has the object
   sets, and the flow's object set calls fail (2026-12-07).
+- [x] The flow port left out the stories' timed events (`impact`, `end`, `flash`, `flash_02`, `strike`, and one
+  whose name isn't known, `event_09901fa0`), so nothing the flow hangs on them happened. Added in place with
+  `port_flow.py --story-events`, with their connections and the stories' Played and Stopped connections (2026-12-08).
+  Reload the level in the editor and save it, which writes the flow the game runs.
 - [ ] For the user in the editor: open `levels/man_the_ramparts_v1_port/man_the_ramparts/world`, generate the nav mesh
   and ledges, save, then add the three nav Lua files to the mod's package. Look at: the bell (cauldron) and its chains,
   the merged city pieces, and what the missing planes leave empty.
