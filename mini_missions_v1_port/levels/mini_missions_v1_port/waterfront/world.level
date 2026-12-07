@@ -8552,6 +8552,60 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "fc98d198-f366-5cfc-abea-761784ec8abe"
 			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "30db97dd-cb9c-53cc-aab9-dec2848f114a"
+				Id = "a3a013f2-ab35-5878-a6b8-31c443aaebe1"
+				ToItem = "Source"
+				ToNode = "ed0c9475-c4c7-5de9-9828-837f9c64ac51"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
+				Id = "62830858-6529-5bd8-bb7f-cfe7b9fb58b6"
+				ToItem = "Source"
+				ToNode = "48fbf012-7000-5426-add0-c3150b5fb2e0"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "f28f87f0-359d-5f7f-b02e-181954945e28"
+				Id = "ef2a3b50-7e10-50f0-ac4a-25a4dab18684"
+				ToItem = "Source"
+				ToNode = "7ede9e32-c6d5-590e-8dfe-0749e3285789"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "b1183483-cd69-5231-825d-cb50aede92d0"
+				Id = "c154659e-01c4-5626-993a-7545876d0403"
+				ToItem = "Source"
+				ToNode = "7c8fa529-a559-5567-82b8-f77f43c1630f"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "3db0b70a-60f0-5a6f-9e66-4b232a2fe369"
+				Id = "a368b8e1-ceb1-5ade-9487-5a207ce2ab35"
+				ToItem = "Source"
+				ToNode = "ed9b2e07-afed-5ecb-99b9-480acd5fc474"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "2e39fbdc-2334-550b-a7ce-ece665378031"
+				Id = "3ac778c6-527f-5b1d-8b9a-841ddceaf925"
+				ToItem = "Source"
+				ToNode = "86659aaf-ceae-5ba8-b57f-5da6493354f3"
+				Type = "Unit"
+			}
 		]
 		Groups = [
 			{
@@ -481079,7 +481133,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "30db97dd-cb9c-53cc-aab9-dec2848f114a"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -484865,6 +484921,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
+			}
 			type = "trigger"
 			variable_values = {
 				shape = {
@@ -485327,7 +485388,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -486646,6 +486709,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
+			}
 			type = "trigger"
 			variable_values = {
 				shape = {
@@ -487329,7 +487397,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "f28f87f0-359d-5f7f-b02e-181954945e28"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -490289,7 +490359,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "b1183483-cd69-5231-825d-cb50aede92d0"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -492729,7 +492801,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "3db0b70a-60f0-5a6f-9e66-4b232a2fe369"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -496308,6 +496382,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
+			}
 			type = "trigger"
 			variable_values = {
 				shape = {
@@ -496380,6 +496459,11 @@ flow = {
 						node = "f28f87f0-359d-5f7f-b02e-181954945e28"
 					}
 				]
+			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
 			}
 			type = "trigger"
 			variable_values = {
@@ -500722,6 +500806,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
+			}
 			type = "trigger"
 			variable_values = {
 				shape = {
@@ -500858,7 +500947,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "2e39fbdc-2334-550b-a7ce-ece665378031"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -503860,6 +503951,11 @@ flow = {
 						node = "0e387dc8-abeb-51ee-951e-058ea92f126a"
 					}
 				]
+			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
 			}
 			type = "trigger"
 			variable_values = {

@@ -289,6 +289,9 @@ class FlowPort:
                 self.outputs[w[4]] = (k, 'Value', 'float')
             elif node_type == RANDOM_NUMERIC:
                 self.outputs[w[4]] = (k, 'Value', 'float')
+            elif node_type == TRIGGER:
+                # The unit that touched the trigger, as a dialogue's source: at the start of the trigger's memory
+                self.outputs[w[2]] = (k, 'TouchingUnit', 'unit')
             elif node_type == SCRIPT:
                 function, _, outs, _ = self.flow.script_node(k)
                 found = self.script_definition(function)
@@ -899,7 +902,8 @@ def fill_values(level, converted):
                     argument['Variable']['Value'] = value
                     filled.append('%s, %s: %s' % (node['Name'], argument['Name'], value))
 
-                # The flow the game runs keeps the value under the game's name for the argument
+                # The flow the game runs keeps the value under the game's name for the argument. A value it has is
+                # kept, as the editor's is: it can be one set since (a sound's stand-in).
                 game_node = runtime.get(node['Id'])
 
                 if value is not None and game_node is not None:
@@ -907,7 +911,7 @@ def fill_values(level, converted):
                     game_values = game_node.setdefault('variable_values', {})
 
                     if game_name in game_node.get('in_variables', {}) and 'node' not in game_node['in_variables'][game_name] \
-                            and game_values.get(game_name) != value:
+                            and game_values.get(game_name) is None:
                         game_values[game_name] = value
 
     # Level unit nodes: the values of the unit's inputs, by the input's name. They are found by their unit, as a level
@@ -942,6 +946,46 @@ def fill_values(level, converted):
                 for game_name in game_values:
                     if normal(game_name) == normal(name) and game_values[game_name] is None:
                         game_values[game_name] = value
+
+    # Inputs that take another node's output and have no connection in the level (a dialogue's source from a trigger):
+    # the converted flow's connection, when both of its nodes are in the level. Nodes are found by id, so the flow has
+    # to be converted under the name the level's flow was converted under.
+    flow = level['editor_metadata']['Flow']
+    in_level = {n['Id'] for n in flow['Nodes']}
+    connected = {(c['ToNode'], c['ToItem']) for c in flow['Connections'] if c['Class'] == 'Stingray.Flow.VariableConnection'}
+
+    for c in converted['Connections']:
+        if c['Class'] != 'Stingray.Flow.VariableConnection' or (c['ToNode'], c['ToItem']) in connected:
+            continue
+
+        if c['FromNode'] not in in_level or c['ToNode'] not in in_level:
+            continue
+
+        flow['Connections'].append(dict(c))
+        connected.add((c['ToNode'], c['ToItem']))
+        filled.append('%s, %s: from %s, %s' % (c['ToNode'], c['ToItem'], c['FromNode'], c['FromItem']))
+
+        # The flow the game runs keeps the connection in the taking node's input, under the game's names
+        game_from, game_to = runtime.get(c['FromNode']), runtime.get(c['ToNode'])
+
+        if game_from is None or game_to is None:
+            continue
+
+        inputs = [name for name in game_to.get('in_variables', {}) if normal(name) == normal(c['ToItem'])]
+
+        if not inputs:
+            continue
+
+        variable_type = game_to['in_variables'][inputs[0]]['type']
+        outputs = [name for name in game_from.get('out_variables', {}) if normal(name) == normal(c['FromItem'])]
+
+        # A node's output that nothing took when the editor saved isn't in the flow the game runs (a trigger's
+        # touching_unit), so it is added under the game's name
+        if not outputs:
+            outputs = [source_name(c['FromItem'])]
+            game_from.setdefault('out_variables', {})[outputs[0]] = {'type': variable_type}
+
+        game_to['in_variables'][inputs[0]] = {'node': c['FromNode'], 'type': variable_type, 'variable': outputs[0]}
 
     return filled
 

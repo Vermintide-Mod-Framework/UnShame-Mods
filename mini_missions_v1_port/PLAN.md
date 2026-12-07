@@ -464,12 +464,14 @@ Found in the user's test run (2026-12-07, the run from 01:48, before the network
 create"). Positions are the player's, from the screenshots:
 - [ ] The event texts are missing: the objectives show their keys, as `<DOCKS_DESTROY_PILLARS_MISSION_TEXT>`,
   `<DOCKS_NEXT_WAREHOUSE_MISSION_TEXT>` and `<DOCKS_BOMB_EVENT_MISSION_TEXT>`.
-- [ ] Six of the nine "Trigger Dialogue Event" nodes have no source unit, and the game says "Calling
+- [x] Six of the nine "Trigger Dialogue Event" nodes had no source unit, and the game said "Calling
   flow_callback_trigger_dialogue_event without passing unit" (four times in the run): `docks_intro`, `this_way`,
   `docks_first_warehouse_door`, `docks_first_warehouse_inside`, `docks_second_warehouse_door`,
-  `docks_second_warehouse_inside`. In Vermintide 1 each one's source is the touching unit of a trigger (node type 35).
-  `port_flow.py` doesn't read a trigger's outputs, so the input was left unconnected. To do: read them in
-  `port_flow.py`, and connect the six in place.
+  `docks_second_warehouse_inside`. In Vermintide 1 each one's source is the touching unit of a trigger (node type 35,
+  at the start of the trigger's memory). `port_flow.py` reads it now, and `--fill-values` adds the connections a level
+  is missing; the six are connected in place (2026-12-07). Waterfront's flow ids are those of the mod's old name, so
+  it is filled with `--level-resource levels/mini-missions-v1-port/waterfront/world`.
+- [ ] For the user in the game: the six voice lines play.
 - [x] The door to the outside in the left event was open from the start. Fixed by the networked boolean fix (the user's
   next run).
 - [ ] "Break The Support Pillars": the weak points reach zero health but the pillars aren't destroyed or counted. Each
