@@ -475,7 +475,9 @@ create"). Positions are the player's, from the screenshots:
 - [ ] "Break The Support Pillars": the weak points reach zero health but the pillars aren't destroyed or counted. Each
   weak point's `broken` sends its pillar one `break`. Vermintide 2's `prop_destructible_pillar_01` and `_02` count their
   `break` events: the first plays the crack and the second destroys the pillar and sends `destroyed`, which the
-  level's flow counts. So the pillars only crack.
+  level's flow counts. So the pillars only crack. Vermintide 1's weak point sends `broken` twice: once when a hit takes
+  it to half its health or below, and again when it dies. `weak_point.flow` now does the same (the half-health check
+  is built as Vermintide 2's destructible doors build theirs). To test in the game.
 - [ ] Most ledge hanging spots are offset (one at 82.45 -11.98 3.13). To check: whether the ledge box poses
   `set_node_poses.py` gave the ledges are in the space Vermintide 2 reads them in.
 - [ ] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, the harbour water's tiling is very wrong, and

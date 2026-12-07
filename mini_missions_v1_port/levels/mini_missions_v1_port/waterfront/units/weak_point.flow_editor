@@ -53,6 +53,69 @@ Connections = [
 		ToNode = "c4f81b23-9e5a-4d6c-a7b0-3e2f1d8c9b63"
 		Type = "Unit"
 	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "4b8e2c71-9d3f-4a6e-b1c5-7e0f3a9d2b14"
+		Id = "0c5f8a23-4e7b-4d1a-b6c9-8f2e5a1d7c81"
+		Priority = 0
+		ToItem = "Compare"
+		ToNode = "6e1a9c42-3b7d-4f8e-a2c6-9d4b1e7f3a25"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "LessOrEqual"
+		FromNode = "6e1a9c42-3b7d-4f8e-a2c6-9d4b1e7f3a25"
+		Id = "1d6a9b34-5f8c-4e2b-a7d0-9a3f6b2e8d92"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "7b4d2f58-8e6a-4c1b-a9d3-4f1e7b2c6a70"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "7b4d2f58-8e6a-4c1b-a9d3-4f1e7b2c6a70"
+		Id = "2e7bac45-6a9d-4f3c-b8e1-0b4a7c3f9ea3"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Numeric"
+		FromNode = "8d3f5a17-2c9e-4b1d-a7f4-0e6b2c8d5a36"
+		Id = "3f8cbd56-7bae-4a4d-89f2-1c5b8d4a0fb4"
+		ToItem = "A"
+		ToNode = "6e1a9c42-3b7d-4f8e-a2c6-9d4b1e7f3a25"
+		Type = "Float"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "5c9e1b36-7d4a-4f2c-9e8b-2a6d0f5c3e69"
+		Id = "4a9dce67-8cbf-4b5e-9a03-2d6c9e5b1ac5"
+		ToItem = "B"
+		ToNode = "6e1a9c42-3b7d-4f8e-a2c6-9d4b1e7f3a25"
+		Type = "Float"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "9f2b6d84-1a5c-4e3f-8b7d-3e0a6c4f1b58"
+		Id = "5baedf78-9dc0-4c6f-8b14-3e7daf6c2bd6"
+		ToItem = "A"
+		ToNode = "5c9e1b36-7d4a-4f2c-9e8b-2a6d0f5c3e69"
+		Type = "Float"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "2a7c4e93-6f1b-4d8a-b3e5-1c9f7a2d4e47"
+		Id = "6cbfe089-aed1-4d7a-9c25-4f8eba7d3ce7"
+		ToItem = "B"
+		ToNode = "5c9e1b36-7d4a-4f2c-9e8b-2a6d0f5c3e69"
+		Type = "Float"
+	}
 ]
 Groups = [
 ]
@@ -211,5 +274,156 @@ Nodes = [
 		ReturnValues = [
 		]
 		Width = 220
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "lua_on_damage_taken"
+		}
+		Id = "4b8e2c71-9d3f-4a6e-b1c5-7e0f3a9d2b14"
+		NodeLocation = {
+			X = 0
+			Y = -440
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.ExternalInputNumeric"
+		Id = "8d3f5a17-2c9e-4b1d-a7f4-0e6b2c8d5a36"
+		Name = {
+			Value = "current_health"
+		}
+		NodeLocation = {
+			X = -400
+			Y = -300
+		}
+		Numeric = {
+		}
+		Width = 360
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Scriptdata"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "health"
+				}
+			}
+			{
+				Name = "Table"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Foundation/Script Data"
+		EnumArguments = [
+		]
+		FlowNodesResource = "script_flow_nodes/foundation/script_data_query_float"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "2a7c4e93-6f1b-4d8a-b3e5-1c9f7a2d4e47"
+		InEvents = [
+		]
+		IsQuery = true
+		Name = "Query Script Data - Float"
+		NodeLocation = {
+			X = -400
+			Y = -160
+		}
+		OutEvents = [
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "Value"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 360
+	}
+	{
+		Class = "Stingray.Flow.NumericData"
+		Id = "9f2b6d84-1a5c-4e3f-8b7d-3e0a6c4f1b58"
+		NodeLocation = {
+			X = -400
+			Y = -20
+		}
+		Set = {
+			Value = 0.5
+		}
+		Value = {
+		}
+		Width = 180
+	}
+	{
+		A = {
+		}
+		B = {
+		}
+		Class = "Stingray.Flow.NumericTimesNumeric"
+		Id = "5c9e1b36-7d4a-4f2c-9e8b-2a6d0f5c3e69"
+		NodeLocation = {
+			X = 0
+			Y = -160
+		}
+		Value = {
+		}
+		Width = 160
+	}
+	{
+		A = {
+		}
+		B = {
+		}
+		Class = "Stingray.Flow.CompareNode"
+		Compare = {
+		}
+		Equal = {
+		}
+		Greater = {
+		}
+		GreaterOrEqual = {
+		}
+		Id = "6e1a9c42-3b7d-4f8e-a2c6-9d4b1e7f3a25"
+		Less = {
+		}
+		LessOrEqual = {
+		}
+		NodeLocation = {
+			X = 240
+			Y = -440
+		}
+		Width = 180
+	}
+	{
+		Class = "Stingray.Flow.Once"
+		Id = "7b4d2f58-8e6a-4c1b-a9d3-4f1e7b2c6a70"
+		In = {
+		}
+		NodeLocation = {
+			X = 460
+			Y = -440
+		}
+		Out = {
+		}
+		Width = 160
 	}
 ]
