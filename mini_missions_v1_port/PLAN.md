@@ -477,7 +477,7 @@ create"). Positions are the player's, from the screenshots:
   `set_node_poses.py` gave the ledges are in the space Vermintide 2 reads them in.
 - [ ] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, the harbour water's tiling is very wrong, and
   the environment is very wrong.
-- [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (the crates in the warehouse loft).
+- [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
 - [ ] Culling in the parts of the level that are later blocked off: the interior or the exterior is culled depending on
   where the player is, and from some spots inside, the rest of the interior is culled.
