@@ -1,0 +1,33 @@
+
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+		node = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "g_merchant_house_medium_roof_segment_8x4_02_LOD0001"
+		node = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]

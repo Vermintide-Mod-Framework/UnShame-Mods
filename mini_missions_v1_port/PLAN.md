@@ -510,10 +510,16 @@ create"). Positions are the player's, from the screenshots:
   - `warehouse_blockade`: nine `generic_rubble_pile_large_01`, scaled up to boxes of about 5 by 5 by 5 m, around
     -33 7 12 and -25 18 9.
   - `warehouse_cave_in`: `tunnels_segment_end_01` (11 by 14 by 10 m) at -40 17 -2.
-  The other units of those sets, and of the exit, ramp and no-entry sets, are not occluders. Not fixed yet.
+  The other units of those sets, and of the exit, ramp and no-entry sets, are not occluders.
   Vermintide 1's rubble pile and roof segment have no `occ_mesh`: four meshes each (three LODs and the shadow mesh).
   Vermintide 2 added the box to both. The tunnel end is one visible mesh in both games. Whether Vermintide 1's visible
   meshes occluded isn't known: its compiled units' renderable flags show no bit for it.
+  The user asked to match Vermintide 1 only (2026-12-08): the 14 rubble piles and 2 roof segments of the two blockade
+  sets are now the mod's copies, `waterfront/units/generic_rubble_pile_large_01_no_occluder` and
+  `merchant_house_medium_roof_segment_8x4_02_no_occluder`. Each is Vermintide 2's unit with its mesh, whose `occ_mesh`
+  is `not_occluder`. The tunnel end is left as it is.
+- [ ] For the user in the editor: reload the level, bake Umbra again and save.
+- [ ] For the user in the game: nothing is culled around the two blockades before they fall.
 
 Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] The ferry came with no boss, and boarding it didn't end the level. The ferry's trip is the story `ferry`, and

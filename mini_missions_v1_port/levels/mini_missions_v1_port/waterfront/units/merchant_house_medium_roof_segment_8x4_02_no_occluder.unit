@@ -1,0 +1,99 @@
+
+data = {
+	ledge_enabled = true
+	unit_template = "navgraphconnector"
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 10.3968
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			7.49608
+			-5.66448
+			3.11994
+		]
+		projection_type = "perspective"
+		rotation = [
+			0.115162
+			0.057862
+			-0.445212
+			-0.886102
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.05
+	}
+}
+lod = [
+	{
+		bounding_volume = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+		name = "lod_obj_g_merchant_house_medium_roof_segment_8x4_02"
+		orientation = "g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+		steps = [
+			{
+				renderables = [
+					"g_merchant_house_medium_roof_segment_8x4_02_LOD000"
+					"gs_merchant_house_medium_roof_segment_8x4_02_LOD000"
+				]
+				visible_height_range = [
+					1
+					0.05
+				]
+			}
+		]
+	}
+]
+materials = {
+	default_shadow = "shaders/shadow"
+	generic_stone_trims_01_parallax = "units/materials/g/generic_stone_trims_01_parallax"
+	generic_wood_beams_02 = "units/materials/g/generic_wood_beams_02"
+	town_wood_wall_02 = "units/materials/t/town_wood_wall_02"
+}
+mesh = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
+renderables = {
+	g_merchant_house_medium_roof_segment_8x4_02_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	gs_merchant_house_medium_roof_segment_8x4_02_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	occ_mesh = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = true
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}

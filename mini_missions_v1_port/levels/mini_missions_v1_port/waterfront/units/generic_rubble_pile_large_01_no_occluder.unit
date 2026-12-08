@@ -1,0 +1,179 @@
+
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 9.44404
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			-8.85754
+			1.00748
+			3.09407
+		]
+		projection_type = "perspective"
+		rotation = [
+			0.104726
+			-0.115087
+			0.730604
+			-0.664835
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.05
+	}
+}
+lod = [
+	{
+		bounding_volume = "g_generic_rubble_pile_large_01"
+		name = "lod"
+		orientation = "g_generic_rubble_pile_large_01"
+		steps = [
+			{
+				renderables = [
+					"g_generic_rubble_pile_large_01"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_generic_rubble_pile_large_01_LOD001"
+				]
+				visible_height_range = [
+					0.5
+					0.25
+				]
+			}
+			{
+				renderables = [
+					"g_generic_rubble_pile_large_01_LOD002"
+				]
+				visible_height_range = [
+					0.25
+					0.04
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "gs_generic_rubble_pile_large_01"
+		name = "lod1"
+		orientation = "gs_generic_rubble_pile_large_01"
+		steps = [
+			{
+				renderables = [
+					"gs_generic_rubble_pile_large_01"
+				]
+				visible_height_range = [
+					1
+					0.22
+				]
+			}
+		]
+	}
+]
+materials = {
+	beams = "units/materials/g/generic_wood_beams_02"
+	default_shadow = "shaders/shadow"
+	rubble_01 = "units/materials/g/generic_rubble_01"
+}
+mesh = "units/generic/generic_rubble_pile_large_01"
+renderables = {
+	c_generic_rubble_pile_large_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_generic_rubble_pile_large_03 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_generic_rubble_pile_large_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_generic_rubble_pile_large_01_LOD001 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_generic_rubble_pile_large_01_LOD002 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	gs_generic_rubble_pile_large_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	occ_mesh = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = true
+		not_target = true
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}

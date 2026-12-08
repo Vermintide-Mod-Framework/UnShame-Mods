@@ -1,0 +1,39 @@
+
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_generic_rubble_pile_large_01_LOD001"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_generic_rubble_pile_large_01_LOD001"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "rp_generic_rubble_pile_large_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_generic_rubble_pile_large_01"
+				template = "simple"
+				type = "convex"
+			}
+			{
+				material = "default"
+				shape = "c_generic_rubble_pile_large_03"
+				template = "simple"
+				type = "convex"
+			}
+		]
+		template = "static"
+	}
+]
