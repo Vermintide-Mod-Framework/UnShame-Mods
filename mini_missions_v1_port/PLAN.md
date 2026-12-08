@@ -511,6 +511,9 @@ create"). Positions are the player's, from the screenshots:
     -33 7 12 and -25 18 9.
   - `warehouse_cave_in`: `tunnels_segment_end_01` (11 by 14 by 10 m) at -40 17 -2.
   The other units of those sets, and of the exit, ramp and no-entry sets, are not occluders. Not fixed yet.
+  Vermintide 1's rubble pile and roof segment have no `occ_mesh`: four meshes each (three LODs and the shadow mesh).
+  Vermintide 2 added the box to both. The tunnel end is one visible mesh in both games. Whether Vermintide 1's visible
+  meshes occluded isn't known: its compiled units' renderable flags show no bit for it.
 
 Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] The ferry came with no boss, and boarding it didn't end the level. The ferry's trip is the story `ferry`, and
