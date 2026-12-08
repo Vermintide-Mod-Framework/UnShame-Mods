@@ -494,13 +494,23 @@ create"). Positions are the player's, from the screenshots:
   to a texture coordinate (18.4 m on this mesh), 5.46 m waves. `port_unit.py` now ports a material's variables. The
   harbour's are 4 by 2 for the first ripples, 1 by 0.5 for the second, 1 by 1 for the far ones, and 10 m waves 0.1
   high. Vermintide 1's `wave_params` is written as Vermintide 2's `wave_settings` (2026-12-08). Black Powder's river
-  (`unit_492f025b`) has the same parent and was ported the same way: not changed yet.
+  (`unit_492f025b`) has the same parent, but its Vermintide 1 values are the parent's own, so it needs no change.
 - [ ] For the user in the game: the harbour water looks as Vermintide 1's.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
 - [ ] Culling in the parts of the level that are later blocked off: the interior or the exterior is culled depending on
   where the player is, and from some spots inside, the rest of the interior is culled.
+  Checked in `world.umbrascene`, the scene the editor exported for the bake of 2026-12-07 (12,899 objects, 2,063 of
+  them occluders): the units of the sets the flow turns on during the events are in it as occluders, as if they were
+  there from the start. The editor's bake (`core/plugins/umbra_culling.lua`) gets the visible object sets and doesn't
+  use them: it exports every unit of the world.
+  - `shipyard_blockade`: five `generic_rubble_pile_large_01` (their `occ_mesh`, boxes of about 3 by 3 by 2 m) and two
+    `merchant_house_medium_roof_segment_8x4_02` (8 by 6 by 3.5 m), around 71 -18 12 and 88 14 9.
+  - `warehouse_blockade`: nine `generic_rubble_pile_large_01`, scaled up to boxes of about 5 by 5 by 5 m, around
+    -33 7 12 and -25 18 9.
+  - `warehouse_cave_in`: `tunnels_segment_end_01` (11 by 14 by 10 m) at -40 17 -2.
+  The other units of those sets, and of the exit, ramp and no-entry sets, are not occluders. Not fixed yet.
 
 Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] The ferry came with no boss, and boarding it didn't end the level. The ferry's trip is the story `ferry`, and
