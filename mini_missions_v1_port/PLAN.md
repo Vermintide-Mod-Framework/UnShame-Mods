@@ -529,7 +529,8 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   `--story-events` added them in place, with their connections and the stories' Played and Stopped connections
   (2026-12-08). Two names aren't in Vermintide 1's strings and were found by guessing: `beforearriving` and
   `bell_sound`.
-- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [x] For the user in the editor: reload the level and save it, which writes the flow the game runs. Saved by the
+  user (2026-12-09). The ferry's story node in the game flow has all six events and its Played and Stopped connections.
 - [ ] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
 
 ## Wheat and Chaff

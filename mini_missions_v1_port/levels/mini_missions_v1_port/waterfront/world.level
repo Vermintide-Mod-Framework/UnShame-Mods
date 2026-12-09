@@ -10076,7 +10076,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 14400
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Out"
@@ -10109,7 +10109,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13340
-					Y = 1134
+					Y = 1140
 				}
 				Out = {
 				}
@@ -10150,7 +10150,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 2290
+					Y = 2280
 				}
 				ParticleEffect = {
 					Id = "c86b1bdc-ecca-5f8c-accd-03ac89cdd5d3"
@@ -10170,7 +10170,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9820
-					Y = 1374
+					Y = 1380
 				}
 				ParticleEffect = {
 					Id = "9cd0e873-aa99-5b43-a4ed-df6ffc258075"
@@ -10186,7 +10186,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12900
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -10241,7 +10241,7 @@ editor_metadata = {
 				Name = "Cutscene FX - Fade"
 				NodeLocation = {
 					X = 10560
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 					"Out"
@@ -10303,7 +10303,7 @@ editor_metadata = {
 				Name = "Networked Story"
 				NodeLocation = {
 					X = 9540
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"PlayOut"
@@ -10346,7 +10346,7 @@ editor_metadata = {
 				Name = "Wwise Stop Event"
 				NodeLocation = {
 					X = 8140
-					Y = 504
+					Y = 500
 				}
 				OutEvents = [
 					"Out"
@@ -10366,7 +10366,7 @@ editor_metadata = {
 				Id = "fea00f9b-50ee-5c00-b5ea-5640e027528b"
 				NodeLocation = {
 					X = 16180
-					Y = 17907
+					Y = 17900
 				}
 				Shape = {
 					Id = "46a04d6c-0d86-5063-8faf-10b45fa24b27"
@@ -10389,7 +10389,7 @@ editor_metadata = {
 				Id = "a18fb7e6-ce2e-5966-89e6-648afb9add2f"
 				NodeLocation = {
 					X = 14400
-					Y = 12848
+					Y = 12840
 				}
 				Out = {
 				}
@@ -10465,7 +10465,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9960
-					Y = 5748
+					Y = 5740
 				}
 				OutEvents = [
 					"sound_start"
@@ -10499,7 +10499,7 @@ editor_metadata = {
 				Id = "05a647ff-97d3-5f43-a288-82decb66866e"
 				NodeLocation = {
 					X = 14140
-					Y = 18825
+					Y = 18820
 				}
 				Shape = {
 					Id = "10a4a138-2460-57ef-ae23-8415a1548dfc"
@@ -10536,7 +10536,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12920
-					Y = 365
+					Y = 360
 				}
 				OutEvents = [
 				]
@@ -10561,7 +10561,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 14931
+					Y = 14940
 				}
 				Out = {
 				}
@@ -10586,7 +10586,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12480
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -10612,7 +10612,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 17640
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 				]
@@ -10636,7 +10636,7 @@ editor_metadata = {
 				Id = "db7f12d8-96e6-5fe9-8a2d-33bab5ad4d6a"
 				NodeLocation = {
 					X = 3400
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -10675,7 +10675,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 9400
-					Y = 2346
+					Y = 2340
 				}
 				OutEvents = [
 					"Out"
@@ -10693,7 +10693,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16660
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -10808,7 +10808,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1680
-					Y = 5616
+					Y = 5620
 				}
 				ParticleEffect = {
 					Id = "025bd810-9b85-56c8-b2e4-e617d61cae46"
@@ -10850,7 +10850,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 7200
-					Y = 12892
+					Y = 12900
 				}
 				OutEvents = [
 					"Out"
@@ -10943,7 +10943,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 11194
+					Y = 11200
 				}
 				OutEvents = [
 					"Out"
@@ -11036,7 +11036,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 8980
-					Y = 1206
+					Y = 1200
 				}
 				OutEvents = [
 					"Out"
@@ -11079,7 +11079,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 15140
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 					"Changed"
@@ -11160,7 +11160,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 16041
+					Y = 16040
 				}
 				ParticleEffect = {
 					Id = "6ac34ac3-5446-54bb-af6c-1d4fd8e6ae8a"
@@ -11176,7 +11176,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 2038
+					Y = 2040
 				}
 				Out1 = {
 				}
@@ -11203,7 +11203,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14820
-					Y = 6011
+					Y = 6020
 				}
 				Out = {
 				}
@@ -11219,7 +11219,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 13695
+					Y = 13700
 				}
 				Out1 = {
 				}
@@ -11253,7 +11253,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 1454
+					Y = 1460
 				}
 				Reset = {
 				}
@@ -11335,7 +11335,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11240
-					Y = 190
+					Y = 200
 				}
 				Out = {
 				}
@@ -11359,7 +11359,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 840
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -11377,7 +11377,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12500
-					Y = 725
+					Y = 720
 				}
 				Out = {
 				}
@@ -11437,7 +11437,7 @@ editor_metadata = {
 				Name = "Networked Story"
 				NodeLocation = {
 					X = 9540
-					Y = 5748
+					Y = 5740
 				}
 				OutEvents = [
 					"PlayOut"
@@ -11463,7 +11463,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 6070
+					Y = 6080
 				}
 				Out = {
 				}
@@ -11492,7 +11492,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 0
-					Y = 12833
+					Y = 12840
 				}
 				OutEvents = [
 					"all_sockets_occupied"
@@ -11520,7 +11520,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1900
-					Y = 18053
+					Y = 18060
 				}
 				OutEvents = [
 				]
@@ -11543,7 +11543,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 2038
+					Y = 2040
 				}
 				Out = {
 				}
@@ -11562,7 +11562,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 6252
+					Y = 6260
 				}
 				Out = {
 				}
@@ -11580,7 +11580,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 13505
+					Y = 13500
 				}
 				Out = {
 				}
@@ -11596,7 +11596,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8700
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -11636,7 +11636,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 17080
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -11744,7 +11744,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 11880
-					Y = 6062
+					Y = 6060
 				}
 				OutEvents = [
 					"Out"
@@ -11762,7 +11762,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2860
-					Y = 146
+					Y = 140
 				}
 				Out = {
 				}
@@ -11781,7 +11781,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6800
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -11817,7 +11817,7 @@ editor_metadata = {
 				Name = "Enable Climb Unit"
 				NodeLocation = {
 					X = 4200
-					Y = 15942
+					Y = 15940
 				}
 				OutEvents = [
 					"Out"
@@ -11841,7 +11841,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 6011
+					Y = 6020
 				}
 				Out = {
 				}
@@ -11913,7 +11913,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 5700
-					Y = 6211
+					Y = 6220
 				}
 				OutEvents = [
 					"Out"
@@ -11945,7 +11945,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8920
-					Y = 18230
+					Y = 18240
 				}
 				Out = {
 				}
@@ -11961,7 +11961,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1260
-					Y = 5616
+					Y = 5620
 				}
 				Out = {
 				}
@@ -11983,7 +11983,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8700
-					Y = 12694
+					Y = 12700
 				}
 				Out = {
 				}
@@ -12003,7 +12003,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6540
-					Y = 6942
+					Y = 6940
 				}
 				Out = {
 				}
@@ -12078,7 +12078,7 @@ editor_metadata = {
 				Name = "Register Environment Volume"
 				NodeLocation = {
 					X = 4540
-					Y = 2330
+					Y = 2320
 				}
 				OutEvents = [
 					"Out"
@@ -12097,7 +12097,7 @@ editor_metadata = {
 				Id = "3d8b500b-f778-5065-94cd-47bcb2ac9610"
 				NodeLocation = {
 					X = 4900
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -12117,7 +12117,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12300
-					Y = 5572
+					Y = 5580
 				}
 				Reset = {
 				}
@@ -12141,7 +12141,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 6216
+					Y = 6220
 				}
 				Out = {
 				}
@@ -12239,7 +12239,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 8204
+					Y = 8200
 				}
 				OutEvents = [
 					"Out"
@@ -12263,7 +12263,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 0
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -12306,7 +12306,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5280
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Changed"
@@ -12348,7 +12348,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4020
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"destroyed"
@@ -12375,7 +12375,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16760
-					Y = 146
+					Y = 140
 				}
 				Out = {
 				}
@@ -12457,7 +12457,7 @@ editor_metadata = {
 				Name = "Register Sound Environment"
 				NodeLocation = {
 					X = 9960
-					Y = 6508
+					Y = 6500
 				}
 				OutEvents = [
 					"Out"
@@ -12479,7 +12479,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 849
+					Y = 840
 				}
 				ParticleEffect = {
 					Id = "e70ae0dd-2277-5380-a96a-9527b83cb937"
@@ -12519,7 +12519,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13600
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"arrived"
@@ -12562,7 +12562,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 840
-					Y = 6390
+					Y = 6400
 				}
 				OutEvents = [
 				]
@@ -12585,7 +12585,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 17220
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -12598,7 +12598,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11440
-					Y = 13206
+					Y = 13200
 				}
 				Out = {
 				}
@@ -12614,7 +12614,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 16209
+					Y = 16200
 				}
 				Out = {
 				}
@@ -12630,7 +12630,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16600
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -12648,7 +12648,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 12994
+					Y = 13000
 				}
 				Out = {
 				}
@@ -12670,7 +12670,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 526
+					Y = 520
 				}
 				Out = {
 				}
@@ -12693,7 +12693,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4960
-					Y = 1096
+					Y = 1100
 				}
 				OutEvents = [
 					"destroyed"
@@ -12797,7 +12797,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 10162
+					Y = 10160
 				}
 				OutEvents = [
 					"Out"
@@ -12815,7 +12815,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4860
-					Y = 5572
+					Y = 5580
 				}
 				Out = {
 				}
@@ -12831,7 +12831,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 14438
+					Y = 14440
 				}
 				Out = {
 				}
@@ -12850,7 +12850,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6120
-					Y = 7007
+					Y = 7000
 				}
 				OutEvents = [
 				]
@@ -12926,7 +12926,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 6540
-					Y = 6664
+					Y = 6660
 				}
 				OutEvents = [
 					"Out"
@@ -12964,7 +12964,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 146
+					Y = 140
 				}
 				Out = {
 				}
@@ -12988,7 +12988,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2100
-					Y = 13505
+					Y = 13500
 				}
 				Out = {
 				}
@@ -13007,7 +13007,7 @@ editor_metadata = {
 				Id = "7b7e134c-a399-592d-a8ac-4638860da324"
 				NodeLocation = {
 					X = 6400
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -13036,7 +13036,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2940
-					Y = 14053
+					Y = 14060
 				}
 				OutEvents = [
 					"all_sockets_occupied"
@@ -13062,7 +13062,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8980
-					Y = 1842
+					Y = 1840
 				}
 				Out = {
 				}
@@ -13125,7 +13125,7 @@ editor_metadata = {
 				Name = "Register Despawn Volume"
 				NodeLocation = {
 					X = 9120
-					Y = 13754
+					Y = 13760
 				}
 				OutEvents = [
 					"Out"
@@ -13147,7 +13147,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1260
-					Y = 5762
+					Y = 5760
 				}
 				ParticleEffect = {
 					Id = "4d070d5f-251d-5c51-aaa3-852a29115638"
@@ -13218,7 +13218,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 8460
-					Y = 5572
+					Y = 5580
 				}
 				OutEvents = [
 					"Out"
@@ -13276,7 +13276,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 12720
-					Y = 6288
+					Y = 6280
 				}
 				OutEvents = [
 					"Out"
@@ -13369,7 +13369,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 11362
+					Y = 11360
 				}
 				OutEvents = [
 					"Out"
@@ -13387,7 +13387,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8140
-					Y = 1206
+					Y = 1200
 				}
 				Out1 = {
 				}
@@ -13461,7 +13461,7 @@ editor_metadata = {
 				Name = "Register Location Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 8788
+					Y = 8780
 				}
 				OutEvents = [
 					"Out"
@@ -13504,7 +13504,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 15480
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Changed"
@@ -13535,7 +13535,7 @@ editor_metadata = {
 				Id = "479896e9-c449-506f-bbb9-03763ed27fd9"
 				NodeLocation = {
 					X = 9120
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -13548,7 +13548,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 840
-					Y = 5616
+					Y = 5620
 				}
 				Out = {
 				}
@@ -13564,7 +13564,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16660
-					Y = 5572
+					Y = 5580
 				}
 				Out = {
 				}
@@ -13660,7 +13660,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 6216
+					Y = 6220
 				}
 				OutEvents = [
 					"Out"
@@ -13678,7 +13678,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16640
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -13746,7 +13746,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 8140
-					Y = 650
+					Y = 640
 				}
 				OutEvents = [
 					"Out"
@@ -13778,7 +13778,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 840
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -13794,7 +13794,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12080
-					Y = 1048
+					Y = 1040
 				}
 				Out = {
 				}
@@ -13885,7 +13885,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 11530
+					Y = 11520
 				}
 				OutEvents = [
 					"Out"
@@ -13905,7 +13905,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 15099
+					Y = 15100
 				}
 				Out = {
 				}
@@ -13925,7 +13925,7 @@ editor_metadata = {
 				Id = "288b7ee6-4f27-5564-9f50-21c7e506be97"
 				NodeLocation = {
 					X = 2060
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -13942,7 +13942,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 7720
-					Y = 884
+					Y = 880
 				}
 				OutEvents = [
 				]
@@ -13969,7 +13969,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 7720
-					Y = 1030
+					Y = 1040
 				}
 				OutEvents = [
 				]
@@ -13992,7 +13992,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 1490
+					Y = 1480
 				}
 				Out = {
 				}
@@ -14012,7 +14012,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1000
-					Y = 146
+					Y = 140
 				}
 				OutEvents = [
 				]
@@ -14035,7 +14035,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11020
-					Y = 12548
+					Y = 12540
 				}
 				Out1 = {
 				}
@@ -14064,7 +14064,7 @@ editor_metadata = {
 				Id = "2e39fbdc-2334-550b-a7ce-ece665378031"
 				NodeLocation = {
 					X = 0
-					Y = 20063
+					Y = 20060
 				}
 				Shape = {
 					Id = "790099fd-1902-5dcb-ab90-3888d46ff4b5"
@@ -14112,7 +14112,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 344
+					Y = 340
 				}
 				OutEvents = [
 					"Out"
@@ -14130,7 +14130,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 1388
+					Y = 1380
 				}
 				Out = {
 				}
@@ -14150,7 +14150,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12080
-					Y = 1194
+					Y = 1200
 				}
 				ParticleEffect = {
 					Id = "d5bfd991-f245-53de-bbe1-df7fa03dfbaf"
@@ -14166,7 +14166,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9120
-					Y = 13228
+					Y = 13220
 				}
 				Out = {
 				}
@@ -14215,7 +14215,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 4500
-					Y = 20063
+					Y = 20060
 				}
 				OutEvents = [
 					"Out"
@@ -14294,7 +14294,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 4120
-					Y = 1324
+					Y = 1320
 				}
 				OutEvents = [
 					"Out"
@@ -14326,7 +14326,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9340
-					Y = 18479
+					Y = 18480
 				}
 				Out = {
 				}
@@ -14348,7 +14348,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 15517
+					Y = 15520
 				}
 				Out = {
 				}
@@ -14367,7 +14367,7 @@ editor_metadata = {
 				Id = "5b44c8c3-f073-5a98-b823-d794860eab63"
 				NodeLocation = {
 					X = 3140
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -14386,7 +14386,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4540
-					Y = 3236
+					Y = 3240
 				}
 				OutEvents = [
 				]
@@ -14514,7 +14514,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 1602
+					Y = 1600
 				}
 				ParticleEffect = {
 					Id = "76555230-3e4c-5d26-a747-55cb1146ef0d"
@@ -14641,7 +14641,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 526
+					Y = 520
 				}
 				Width = 160
 			}
@@ -14779,7 +14779,7 @@ editor_metadata = {
 				Name = "Register Location Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 8978
+					Y = 8980
 				}
 				OutEvents = [
 					"Out"
@@ -14804,7 +14804,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 1644
+					Y = 1640
 				}
 				Reset = {
 				}
@@ -14902,7 +14902,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 7912
+					Y = 7920
 				}
 				OutEvents = [
 					"Out"
@@ -14920,7 +14920,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8560
-					Y = 1206
+					Y = 1200
 				}
 				Out = {
 				}
@@ -14961,7 +14961,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5280
-					Y = 12892
+					Y = 12900
 				}
 				OutEvents = [
 					"Changed"
@@ -15000,7 +15000,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8700
-					Y = 12884
+					Y = 12880
 				}
 				Out = {
 				}
@@ -15044,7 +15044,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 8980
-					Y = 1374
+					Y = 1380
 				}
 				OutEvents = [
 					"Out"
@@ -15095,7 +15095,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 9400
-					Y = 2134
+					Y = 2140
 				}
 				OutEvents = [
 					"Out"
@@ -15125,7 +15125,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4960
-					Y = 146
+					Y = 140
 				}
 				OutEvents = [
 					"destroyed"
@@ -15153,7 +15153,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6120
-					Y = 6423
+					Y = 6420
 				}
 				OutEvents = [
 				]
@@ -15278,7 +15278,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12480
-					Y = 19563
+					Y = 19560
 				}
 				OutEvents = [
 				]
@@ -15327,7 +15327,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 11400
-					Y = 19015
+					Y = 19020
 				}
 				OutEvents = [
 					"Out"
@@ -15378,7 +15378,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 3780
-					Y = 15895
+					Y = 15900
 				}
 				OutEvents = [
 					"Out"
@@ -15405,7 +15405,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13340
-					Y = 461
+					Y = 460
 				}
 				Out = {
 				}
@@ -15424,7 +15424,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 6025
+					Y = 6020
 				}
 				Out = {
 				}
@@ -15440,7 +15440,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4440
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -15459,7 +15459,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 420
-					Y = 190
+					Y = 200
 				}
 				Out = {
 				}
@@ -15492,7 +15492,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 716
+					Y = 720
 				}
 				Width = 160
 			}
@@ -15532,7 +15532,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4960
-					Y = 694
+					Y = 700
 				}
 				OutEvents = [
 					"destroyed"
@@ -15556,7 +15556,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 15707
+					Y = 15700
 				}
 				Out = {
 				}
@@ -15605,7 +15605,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 15100
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Out"
@@ -15634,7 +15634,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4860
-					Y = 5718
+					Y = 5720
 				}
 				ParticleEffect = {
 					Id = "b576c955-c576-56ca-bdd7-4b38306f5424"
@@ -15654,7 +15654,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 3108
+					Y = 3100
 				}
 				ParticleEffect = {
 					Id = "4892c698-5db7-522e-94f2-f2ab3376355a"
@@ -15676,7 +15676,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4540
-					Y = 3382
+					Y = 3380
 				}
 				OutEvents = [
 				]
@@ -15752,7 +15752,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 4960
-					Y = 4398
+					Y = 4400
 				}
 				OutEvents = [
 					"Out"
@@ -15789,7 +15789,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 8040
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"destroyed"
@@ -15879,7 +15879,7 @@ editor_metadata = {
 				Name = "Register Sound Environment"
 				NodeLocation = {
 					X = 9960
-					Y = 6742
+					Y = 6740
 				}
 				OutEvents = [
 					"Out"
@@ -15904,7 +15904,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 840
-					Y = 13505
+					Y = 13500
 				}
 				Reset = {
 				}
@@ -15926,7 +15926,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 15560
-					Y = 18825
+					Y = 18820
 				}
 				ParticleEffect = {
 					Id = "da0bd6f7-4303-5fa4-9f2a-e2370656709a"
@@ -15948,7 +15948,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 336
+					Y = 340
 				}
 				Out = {
 				}
@@ -15992,7 +15992,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 490
+					Y = 480
 				}
 				OutEvents = [
 					"Out"
@@ -16012,7 +16012,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 2878
+					Y = 2880
 				}
 				Out = {
 				}
@@ -16057,7 +16057,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 13236
+					Y = 13240
 				}
 				OutEvents = [
 					"Out"
@@ -16100,7 +16100,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5280
-					Y = 13236
+					Y = 13240
 				}
 				OutEvents = [
 					"Changed"
@@ -16137,7 +16137,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2520
-					Y = 6171
+					Y = 6180
 				}
 				OutEvents = [
 				]
@@ -16162,7 +16162,7 @@ editor_metadata = {
 				Id = "b1183483-cd69-5231-825d-cb50aede92d0"
 				NodeLocation = {
 					X = 1500
-					Y = 20063
+					Y = 20060
 				}
 				Shape = {
 					Id = "29b202b9-0b64-54bc-a80d-423e3804fd3a"
@@ -16210,7 +16210,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 7200
-					Y = 13038
+					Y = 13040
 				}
 				OutEvents = [
 					"Out"
@@ -16230,7 +16230,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 3784
+					Y = 3780
 				}
 				Out = {
 				}
@@ -16329,7 +16329,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 12300
-					Y = 5762
+					Y = 5760
 				}
 				OutEvents = [
 					"Out"
@@ -16351,7 +16351,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3780
-					Y = 16209
+					Y = 16200
 				}
 				ParticleEffect = {
 					Id = "86099d14-2eac-56ee-baab-e800b918ec1c"
@@ -16375,7 +16375,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 17640
-					Y = 19015
+					Y = 19020
 				}
 				OutEvents = [
 				]
@@ -16404,7 +16404,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12920
-					Y = 1857
+					Y = 1860
 				}
 				OutEvents = [
 				]
@@ -16480,7 +16480,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 13340
-					Y = 1521
+					Y = 1520
 				}
 				OutEvents = [
 					"Out"
@@ -16518,7 +16518,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13980
-					Y = 6011
+					Y = 6020
 				}
 				Out = {
 				}
@@ -16538,7 +16538,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 6434
+					Y = 6440
 				}
 				Out = {
 				}
@@ -16637,7 +16637,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 840
-					Y = 5762
+					Y = 5760
 				}
 				OutEvents = [
 					"Out"
@@ -16680,7 +16680,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2320
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Changed"
@@ -16719,7 +16719,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8980
-					Y = 292
+					Y = 300
 				}
 				Out = {
 				}
@@ -16737,7 +16737,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7720
-					Y = 146
+					Y = 140
 				}
 				Out = {
 				}
@@ -16770,7 +16770,7 @@ editor_metadata = {
 				Name = "Wwise Stop Event"
 				NodeLocation = {
 					X = 2940
-					Y = 15853
+					Y = 15860
 				}
 				OutEvents = [
 					"Out"
@@ -16808,7 +16808,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 628
+					Y = 620
 				}
 				Out = {
 				}
@@ -16831,7 +16831,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4440
-					Y = 6390
+					Y = 6400
 				}
 				OutEvents = [
 				]
@@ -16862,7 +16862,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 17640
-					Y = 19205
+					Y = 19200
 				}
 				OutEvents = [
 				]
@@ -16918,7 +16918,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 4240
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Out"
@@ -16943,7 +16943,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 336
+					Y = 340
 				}
 				Out = {
 				}
@@ -16965,7 +16965,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 6406
+					Y = 6400
 				}
 				Out = {
 				}
@@ -17061,7 +17061,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 3420
-					Y = 20063
+					Y = 20060
 				}
 				OutEvents = [
 					"Out"
@@ -17083,7 +17083,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6120
-					Y = 6715
+					Y = 6720
 				}
 				OutEvents = [
 				]
@@ -17121,7 +17121,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 1790
+					Y = 1800
 				}
 				Width = 160
 			}
@@ -17137,7 +17137,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 3444
+					Y = 3440
 				}
 				OutEvents = [
 					"destroyed"
@@ -17255,7 +17255,7 @@ editor_metadata = {
 				Name = "Register Trigger Volume"
 				NodeLocation = {
 					X = 4960
-					Y = 1826
+					Y = 1820
 				}
 				OutEvents = [
 					"Out"
@@ -17277,7 +17277,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14400
-					Y = 13286
+					Y = 13280
 				}
 				OutEvents = [
 				]
@@ -17326,7 +17326,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 12892
+					Y = 12900
 				}
 				OutEvents = [
 					"Out"
@@ -17348,7 +17348,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 5689
+					Y = 5680
 				}
 				ParticleEffect = {
 					Id = "b2d38e11-19fa-5419-a4a7-ffe2668e2bb3"
@@ -17368,7 +17368,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 15140
-					Y = 19169
+					Y = 19160
 				}
 				OutEvents = [
 				]
@@ -17447,7 +17447,7 @@ editor_metadata = {
 				Name = "Register Environment Volume"
 				NodeLocation = {
 					X = 4540
-					Y = 2710
+					Y = 2720
 				}
 				OutEvents = [
 					"Out"
@@ -17469,7 +17469,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5700
-					Y = 14268
+					Y = 14260
 				}
 				OutEvents = [
 				]
@@ -17501,7 +17501,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 2382
+					Y = 2380
 				}
 				Out = {
 				}
@@ -17520,7 +17520,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 15760
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -17540,7 +17540,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 146
+					Y = 140
 				}
 				Reset = {
 				}
@@ -17602,7 +17602,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14820
-					Y = 6303
+					Y = 6300
 				}
 				Out = {
 				}
@@ -17622,7 +17622,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4540
-					Y = 2564
+					Y = 2560
 				}
 				OutEvents = [
 				]
@@ -17671,7 +17671,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 7200
-					Y = 13236
+					Y = 13240
 				}
 				OutEvents = [
 					"Out"
@@ -17704,7 +17704,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 2141
+					Y = 2140
 				}
 				Width = 160
 			}
@@ -17733,7 +17733,7 @@ editor_metadata = {
 				Name = "Unregister Volume"
 				NodeLocation = {
 					X = 6820
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Out"
@@ -17798,7 +17798,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 17500
-					Y = 5916
+					Y = 5920
 				}
 				Object = {
 				}
@@ -17820,7 +17820,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8080
-					Y = 18262
+					Y = 18260
 				}
 				Out1 = {
 				}
@@ -17847,7 +17847,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11240
-					Y = 526
+					Y = 520
 				}
 				Out = {
 				}
@@ -17886,7 +17886,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 2740
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Out"
@@ -17906,7 +17906,7 @@ editor_metadata = {
 				Id = "b5537eb8-df45-5c55-bf28-e0aabb59f065"
 				NodeLocation = {
 					X = 10420
-					Y = 17907
+					Y = 17900
 				}
 				Shape = {
 					Id = "3b6a4f3d-4798-534e-a8b6-3536b0cdc051"
@@ -17929,7 +17929,7 @@ editor_metadata = {
 				Id = "14613459-3f0f-5b98-be80-e01c17682612"
 				NodeLocation = {
 					X = 10620
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -17944,7 +17944,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 15581
+					Y = 15580
 				}
 				Out = {
 				}
@@ -17967,7 +17967,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9820
-					Y = 1542
+					Y = 1540
 				}
 				ParticleEffect = {
 					Id = "ff4073a3-3c39-54fd-963a-c3ae6e2af35a"
@@ -17984,7 +17984,7 @@ editor_metadata = {
 				Id = "1f37fc8e-d906-521f-b10b-a11ce436edc9"
 				NodeLocation = {
 					X = 3720
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -17997,7 +17997,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 1308
+					Y = 1300
 				}
 				Out = {
 				}
@@ -18019,7 +18019,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12300
-					Y = 5908
+					Y = 5900
 				}
 				Out = {
 				}
@@ -18043,7 +18043,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12300
-					Y = 6098
+					Y = 6100
 				}
 				Out = {
 				}
@@ -18087,7 +18087,7 @@ editor_metadata = {
 				Name = "Limited Item Spawner Group - Activate"
 				NodeLocation = {
 					X = 9120
-					Y = 12694
+					Y = 12700
 				}
 				OutEvents = [
 					"Out"
@@ -18123,7 +18123,7 @@ editor_metadata = {
 				Name = "Limited Item Spawner Group - Deactivate"
 				NodeLocation = {
 					X = 12720
-					Y = 6142
+					Y = 6140
 				}
 				OutEvents = [
 					"Out"
@@ -18159,7 +18159,7 @@ editor_metadata = {
 				Name = "Limited Item Spawner Group - Decrease Pool Size"
 				NodeLocation = {
 					X = 3780
-					Y = 14275
+					Y = 14280
 				}
 				OutEvents = [
 					"Out"
@@ -18195,7 +18195,7 @@ editor_metadata = {
 				Name = "Limited Item Spawner Group - Deactivate"
 				NodeLocation = {
 					X = 14400
-					Y = 13432
+					Y = 13440
 				}
 				OutEvents = [
 					"Out"
@@ -18239,7 +18239,7 @@ editor_metadata = {
 				Name = "Limited Item Spawner Group - Register"
 				NodeLocation = {
 					X = 9540
-					Y = 6596
+					Y = 6600
 				}
 				OutEvents = [
 					"Out"
@@ -18261,7 +18261,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 3276
+					Y = 3280
 				}
 				ParticleEffect = {
 					Id = "df8d75ed-df6a-59cf-803b-825cf2d10f27"
@@ -18277,7 +18277,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 2448
+					Y = 2440
 				}
 				Out1 = {
 				}
@@ -18330,7 +18330,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 13382
+					Y = 13380
 				}
 				OutEvents = [
 					"Out"
@@ -18352,7 +18352,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5800
-					Y = 2974
+					Y = 2980
 				}
 				OutEvents = [
 				]
@@ -18377,7 +18377,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2100
-					Y = 6098
+					Y = 6100
 				}
 				Out = {
 				}
@@ -18396,7 +18396,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11460
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -18414,7 +18414,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1420
-					Y = 73
+					Y = 80
 				}
 				Out = {
 				}
@@ -18434,7 +18434,7 @@ editor_metadata = {
 				Id = "5e750d91-95f0-5dde-984b-0effb041a4c0"
 				NodeLocation = {
 					X = 12760
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -18453,7 +18453,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 6742
+					Y = 6740
 				}
 				Out = {
 				}
@@ -18496,7 +18496,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5800
-					Y = 2038
+					Y = 2040
 				}
 				OutEvents = [
 					"Changed"
@@ -18535,7 +18535,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9340
-					Y = 18289
+					Y = 18280
 				}
 				Out = {
 				}
@@ -18557,7 +18557,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9820
-					Y = 1710
+					Y = 1720
 				}
 				ParticleEffect = {
 					Id = "fcbf0ece-736d-5794-adc0-72151bec2611"
@@ -18589,7 +18589,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2940
-					Y = 14419
+					Y = 14420
 				}
 				OutEvents = [
 					"all_sockets_occupied"
@@ -18613,7 +18613,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11460
-					Y = 5974
+					Y = 5980
 				}
 				Out1 = {
 				}
@@ -18646,7 +18646,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4080
-					Y = 20063
+					Y = 20060
 				}
 				Out = {
 				}
@@ -18697,7 +18697,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 8060
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 					"Out"
@@ -18728,7 +18728,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13340
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -18802,7 +18802,7 @@ editor_metadata = {
 				Name = "Register Environment Volume"
 				NodeLocation = {
 					X = 4540
-					Y = 1256
+					Y = 1260
 				}
 				OutEvents = [
 					"Out"
@@ -18822,7 +18822,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6540
-					Y = 7110
+					Y = 7120
 				}
 				Out = {
 				}
@@ -18867,7 +18867,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 9960
-					Y = 12202
+					Y = 12200
 				}
 				OutEvents = [
 					"Out"
@@ -18883,7 +18883,7 @@ editor_metadata = {
 				Id = "e0d3b6c9-742a-57bd-8599-a7715c0a7977"
 				NodeLocation = {
 					X = 15060
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -18956,7 +18956,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 13578
+					Y = 13580
 				}
 				Out = {
 				}
@@ -18972,7 +18972,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11460
-					Y = 5572
+					Y = 5580
 				}
 				Out = {
 				}
@@ -19050,7 +19050,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 4960
-					Y = 2184
+					Y = 2180
 				}
 				OutEvents = [
 					"Out"
@@ -19148,7 +19148,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 8058
+					Y = 8060
 				}
 				OutEvents = [
 					"Out"
@@ -19184,7 +19184,7 @@ editor_metadata = {
 				Id = "e384f564-a782-5fae-b5db-0dab095ca8f0"
 				NodeLocation = {
 					X = 17180
-					Y = 17907
+					Y = 17900
 				}
 				Shape = {
 					Id = "363d2276-710b-5e21-a4c9-e26bec151c01"
@@ -19212,7 +19212,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 10840
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -19305,7 +19305,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 12720
-					Y = 6632
+					Y = 6640
 				}
 				OutEvents = [
 					"Out"
@@ -19329,7 +19329,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 3736
+					Y = 3740
 				}
 				Out = {
 				}
@@ -19373,7 +19373,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 13924
+					Y = 13920
 				}
 				OutEvents = [
 					"Out"
@@ -19466,7 +19466,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 11698
+					Y = 11700
 				}
 				OutEvents = [
 					"Out"
@@ -19550,7 +19550,7 @@ editor_metadata = {
 				Name = "Register Sound Environment"
 				NodeLocation = {
 					X = 9960
-					Y = 6976
+					Y = 6980
 				}
 				OutEvents = [
 					"Out"
@@ -19568,7 +19568,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14820
-					Y = 6157
+					Y = 6160
 				}
 				Out = {
 				}
@@ -19610,7 +19610,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 16660
-					Y = 5718
+					Y = 5720
 				}
 				OutEvents = [
 					"Out"
@@ -19628,7 +19628,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4440
-					Y = 5572
+					Y = 5580
 				}
 				Out = {
 				}
@@ -19644,7 +19644,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11660
-					Y = 836
+					Y = 840
 				}
 				Out = {
 				}
@@ -19666,7 +19666,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 6932
+					Y = 6940
 				}
 				Out = {
 				}
@@ -19738,7 +19738,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 4860
-					Y = 6222
+					Y = 6220
 				}
 				OutEvents = [
 					"Out"
@@ -19776,7 +19776,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3820
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -19794,7 +19794,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11240
-					Y = 672
+					Y = 680
 				}
 				Out = {
 				}
@@ -19811,7 +19811,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1000
-					Y = 292
+					Y = 300
 				}
 				OutEvents = [
 				]
@@ -19841,7 +19841,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4860
-					Y = 5886
+					Y = 5880
 				}
 				OutEvents = [
 				]
@@ -19864,7 +19864,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 17080
-					Y = 5770
+					Y = 5760
 				}
 				Out = {
 				}
@@ -19927,7 +19927,7 @@ editor_metadata = {
 				Name = "Register Despawn Volume"
 				NodeLocation = {
 					X = 9120
-					Y = 13944
+					Y = 13940
 				}
 				OutEvents = [
 					"Out"
@@ -19947,7 +19947,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1420
-					Y = 241
+					Y = 240
 				}
 				Out = {
 				}
@@ -19972,7 +19972,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14400
-					Y = 15156
+					Y = 15160
 				}
 				OutEvents = [
 				]
@@ -20048,7 +20048,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 14400
-					Y = 14878
+					Y = 14880
 				}
 				OutEvents = [
 					"Out"
@@ -20106,7 +20106,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Out"
@@ -20131,7 +20131,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 3700
-					Y = 928
+					Y = 920
 				}
 				OutEvents = [
 				]
@@ -20154,7 +20154,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3780
-					Y = 17393
+					Y = 17400
 				}
 				Out1 = {
 				}
@@ -20198,7 +20198,7 @@ editor_metadata = {
 				Name = "Wwise Stop Event"
 				NodeLocation = {
 					X = 11880
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"Out"
@@ -20261,7 +20261,7 @@ editor_metadata = {
 				Name = "Get Random Player"
 				NodeLocation = {
 					X = 11460
-					Y = 6186
+					Y = 6180
 				}
 				OutEvents = [
 				]
@@ -20341,7 +20341,7 @@ editor_metadata = {
 				Name = "Register Environment Volume"
 				NodeLocation = {
 					X = 4960
-					Y = 3382
+					Y = 3380
 				}
 				OutEvents = [
 					"Out"
@@ -20437,7 +20437,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 2340
-					Y = 20063
+					Y = 20060
 				}
 				OutEvents = [
 					"Out"
@@ -20461,7 +20461,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2860
-					Y = 292
+					Y = 300
 				}
 				Out = {
 				}
@@ -20485,7 +20485,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9400
-					Y = 1374
+					Y = 1380
 				}
 				Out = {
 				}
@@ -20507,7 +20507,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4540
-					Y = 2944
+					Y = 2940
 				}
 				OutEvents = [
 				]
@@ -20584,7 +20584,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 12500
-					Y = 871
+					Y = 880
 				}
 				OutEvents = [
 					"Out"
@@ -20618,7 +20618,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1680
-					Y = 5930
+					Y = 5920
 				}
 				Out = {
 				}
@@ -20635,7 +20635,7 @@ editor_metadata = {
 				Id = "3a4db60d-679b-5d53-8514-aefd0937e7e0"
 				NodeLocation = {
 					X = 0
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -20654,7 +20654,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4440
-					Y = 5718
+					Y = 5720
 				}
 				Out = {
 				}
@@ -20673,7 +20673,7 @@ editor_metadata = {
 				Id = "0d3855da-c4d4-583f-9ea4-6330796805ad"
 				NodeLocation = {
 					X = 5220
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -20692,7 +20692,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 16355
+					Y = 16360
 				}
 				Out = {
 				}
@@ -20734,7 +20734,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 9120
-					Y = 12884
+					Y = 12880
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -20768,7 +20768,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 16545
+					Y = 16540
 				}
 				ParticleEffect = {
 					Id = "f2319208-9db9-5648-9d4b-2b7433997c8b"
@@ -20791,7 +20791,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 336
+					Y = 340
 				}
 				Reset = {
 				}
@@ -20822,7 +20822,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11660
-					Y = 668
+					Y = 660
 				}
 				Out = {
 				}
@@ -20866,7 +20866,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14420
-					Y = 344
+					Y = 340
 				}
 				OutEvents = [
 					"Changed"
@@ -20899,7 +20899,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 420
-					Y = 12833
+					Y = 12840
 				}
 				Out = {
 				}
@@ -20938,7 +20938,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 7200
-					Y = 13382
+					Y = 13380
 				}
 				OutEvents = [
 					"Out"
@@ -21022,7 +21022,7 @@ editor_metadata = {
 				Name = "Register Sound Environment"
 				NodeLocation = {
 					X = 9960
-					Y = 7210
+					Y = 7200
 				}
 				OutEvents = [
 					"Out"
@@ -21044,7 +21044,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6120
-					Y = 5729
+					Y = 5720
 				}
 				ParticleEffect = {
 					Id = "3edf0e94-84ee-5aa5-9972-c68be02fa8e8"
@@ -21060,7 +21060,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8560
-					Y = 292
+					Y = 300
 				}
 				Out = {
 				}
@@ -21101,7 +21101,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6780
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Changed"
@@ -21160,7 +21160,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 2940
-					Y = 13907
+					Y = 13900
 				}
 				OutEvents = [
 					"Out"
@@ -21183,7 +21183,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4960
-					Y = 1534
+					Y = 1540
 				}
 				OutEvents = [
 					"destroyed"
@@ -21209,7 +21209,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5280
-					Y = 5886
+					Y = 5880
 				}
 				Out = {
 				}
@@ -21283,7 +21283,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 11880
-					Y = 5784
+					Y = 5780
 				}
 				OutEvents = [
 					"Out"
@@ -21313,7 +21313,7 @@ editor_metadata = {
 				Id = "85bacc38-899b-5751-8d7a-0f947275bbd6"
 				NodeLocation = {
 					X = 1000
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -21326,7 +21326,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14820
-					Y = 6449
+					Y = 6440
 				}
 				Out = {
 				}
@@ -21367,7 +21367,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14420
-					Y = 688
+					Y = 680
 				}
 				OutEvents = [
 					"Changed"
@@ -21406,7 +21406,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 7122
+					Y = 7120
 				}
 				Out = {
 				}
@@ -21424,7 +21424,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1920
-					Y = 20063
+					Y = 20060
 				}
 				Out = {
 				}
@@ -21499,7 +21499,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 12720
-					Y = 7136
+					Y = 7140
 				}
 				OutEvents = [
 					"Out"
@@ -21523,7 +21523,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8700
-					Y = 13074
+					Y = 13080
 				}
 				Out = {
 				}
@@ -21571,7 +21571,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6120
-					Y = 6861
+					Y = 6860
 				}
 				OutEvents = [
 				]
@@ -21619,7 +21619,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 8560
-					Y = 1352
+					Y = 1360
 				}
 				OutEvents = [
 					"Changed"
@@ -21667,7 +21667,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12720
-					Y = 5572
+					Y = 5580
 				}
 				Width = 160
 			}
@@ -21740,7 +21740,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 4960
-					Y = 292
+					Y = 300
 				}
 				OutEvents = [
 					"Out"
@@ -21798,7 +21798,7 @@ editor_metadata = {
 				Name = "Cutscene Logic"
 				NodeLocation = {
 					X = 12900
-					Y = 18971
+					Y = 18980
 				}
 				OutEvents = [
 					"Out"
@@ -21831,7 +21831,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 146
+					Y = 140
 				}
 				Width = 160
 			}
@@ -21848,7 +21848,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2520
-					Y = 6799
+					Y = 6800
 				}
 				OutEvents = [
 				]
@@ -21924,7 +21924,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 2940
-					Y = 6602
+					Y = 6600
 				}
 				OutEvents = [
 					"Out"
@@ -21962,7 +21962,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14560
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -21986,7 +21986,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12300
-					Y = 6778
+					Y = 6780
 				}
 				Out = {
 				}
@@ -22008,7 +22008,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6120
-					Y = 5897
+					Y = 5900
 				}
 				ParticleEffect = {
 					Id = "a81def70-d593-5862-a3fc-c8ece53db5c3"
@@ -22049,7 +22049,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5280
-					Y = 13924
+					Y = 13920
 				}
 				OutEvents = [
 					"Changed"
@@ -22082,7 +22082,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 2586
+					Y = 2580
 				}
 				Out = {
 				}
@@ -22102,7 +22102,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 1636
+					Y = 1640
 				}
 				ParticleEffect = {
 					Id = "c9aaa7cc-3759-5ce7-8650-f78119d3fb81"
@@ -22133,7 +22133,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11680
-					Y = 17907
+					Y = 17900
 				}
 				Width = 160
 			}
@@ -22148,7 +22148,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9960
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 				]
@@ -22185,7 +22185,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11260
-					Y = 17907
+					Y = 17900
 				}
 				Reset = {
 				}
@@ -22229,7 +22229,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 6220
-					Y = 2038
+					Y = 2040
 				}
 				OutEvents = [
 					"Out"
@@ -22252,7 +22252,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14400
-					Y = 13724
+					Y = 13720
 				}
 				OutEvents = [
 					"destroyed"
@@ -22302,7 +22302,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 688
+					Y = 680
 				}
 				OutEvents = [
 					"Out"
@@ -22346,7 +22346,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 12900
-					Y = 19183
+					Y = 19180
 				}
 				OutEvents = [
 					"Out"
@@ -22418,7 +22418,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 8140
-					Y = 1418
+					Y = 1420
 				}
 				OutEvents = [
 					"Out"
@@ -22465,7 +22465,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 336
+					Y = 340
 				}
 				Width = 160
 			}
@@ -22476,7 +22476,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8560
-					Y = 438
+					Y = 440
 				}
 				Out = {
 				}
@@ -22494,7 +22494,7 @@ editor_metadata = {
 				Id = "6abfef2f-bd5c-5fd5-9acc-a1370c17d935"
 				NodeLocation = {
 					X = 9120
-					Y = 13374
+					Y = 13380
 				}
 				Shape = {
 					Id = "c6d1134e-ad1e-5999-ad16-60db3ab2475d"
@@ -22518,7 +22518,7 @@ editor_metadata = {
 				Id = "1c4e8d63-45ce-50a0-8473-33d1d882f314"
 				NodeLocation = {
 					X = 420
-					Y = 17907
+					Y = 17900
 				}
 				Shape = {
 					Id = "123cbc5a-021a-5096-9b1f-64bc556001b9"
@@ -22555,7 +22555,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11680
-					Y = 18097
+					Y = 18100
 				}
 				Width = 160
 			}
@@ -22576,7 +22576,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 13760
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 				]
@@ -22603,7 +22603,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 2458
+					Y = 2460
 				}
 				OutEvents = [
 				]
@@ -22626,7 +22626,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2860
-					Y = 482
+					Y = 480
 				}
 				Out = {
 				}
@@ -22642,7 +22642,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 13870
+					Y = 13880
 				}
 				Out = {
 				}
@@ -22659,7 +22659,7 @@ editor_metadata = {
 				Id = "7d714144-8c49-5c27-9f8a-a9ababdaad3d"
 				NodeLocation = {
 					X = 5800
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -22819,7 +22819,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 12720
-					Y = 7392
+					Y = 7400
 				}
 				OutEvents = [
 					"Out"
@@ -22851,7 +22851,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1260
-					Y = 13505
+					Y = 13500
 				}
 				Out1 = {
 				}
@@ -22896,7 +22896,7 @@ editor_metadata = {
 				Name = "Enable Climb Unit"
 				NodeLocation = {
 					X = 5800
-					Y = 2828
+					Y = 2820
 				}
 				OutEvents = [
 					"Out"
@@ -22992,7 +22992,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 9960
-					Y = 10894
+					Y = 10900
 				}
 				OutEvents = [
 					"Out"
@@ -23010,7 +23010,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13560
-					Y = 6011
+					Y = 6020
 				}
 				Out = {
 				}
@@ -23032,7 +23032,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 1804
+					Y = 1800
 				}
 				Out = {
 				}
@@ -23057,7 +23057,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 17080
-					Y = 5916
+					Y = 5920
 				}
 				Parent = {
 					UseMyUnit = false
@@ -23083,7 +23083,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 10140
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -23126,7 +23126,7 @@ editor_metadata = {
 				Name = "Output Ingame Debug Console Text"
 				NodeLocation = {
 					X = 8980
-					Y = 1988
+					Y = 1980
 				}
 				OutEvents = [
 					"Out"
@@ -23150,7 +23150,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13980
-					Y = 6201
+					Y = 6200
 				}
 				Out = {
 				}
@@ -23235,7 +23235,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7300
-					Y = 146
+					Y = 140
 				}
 				Out = {
 				}
@@ -23246,7 +23246,7 @@ editor_metadata = {
 				Id = "994da43e-9f02-56d4-9a15-42cf7d49c89c"
 				NodeLocation = {
 					X = 6360
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -23263,7 +23263,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3780
-					Y = 16377
+					Y = 16380
 				}
 				ParticleEffect = {
 					Id = "a300d1fd-f518-551f-a081-a9f872e192b6"
@@ -23278,11 +23278,16 @@ editor_metadata = {
 				InEvents = [
 					"disable"
 					"enable"
+					"lua_on_damage_taken"
 					"lua_on_death"
 				]
 				InVariableNames = [
+					"current_health"
 				]
 				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+					}
 				]
 				NodeLocation = {
 					X = 2020
@@ -23312,7 +23317,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6540
-					Y = 6496
+					Y = 6500
 				}
 				Out = {
 				}
@@ -23337,7 +23342,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7660
-					Y = 18262
+					Y = 18260
 				}
 				Out = {
 				}
@@ -23437,7 +23442,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 14400
-					Y = 15302
+					Y = 15300
 				}
 				OutEvents = [
 					"Out"
@@ -23473,7 +23478,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 15240
-					Y = 6084
+					Y = 6080
 				}
 				ParticleEffect = {
 					Id = "9fb77e48-8b3d-5f70-ac24-550ef63562c6"
@@ -23495,7 +23500,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 13695
+					Y = 13700
 				}
 				Out = {
 				}
@@ -23515,7 +23520,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 14270
+					Y = 14280
 				}
 				Out = {
 				}
@@ -23534,7 +23539,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8980
-					Y = 2134
+					Y = 2140
 				}
 				Out1 = {
 				}
@@ -23561,7 +23566,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 774
+					Y = 780
 				}
 				Out = {
 				}
@@ -23580,7 +23585,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2100
-					Y = 13695
+					Y = 13700
 				}
 				Out = {
 				}
@@ -23607,7 +23612,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 420
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"destroyed"
@@ -23631,11 +23636,16 @@ editor_metadata = {
 				InEvents = [
 					"disable"
 					"enable"
+					"lua_on_damage_taken"
 					"lua_on_death"
 				]
 				InVariableNames = [
+					"current_health"
 				]
 				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+					}
 				]
 				NodeLocation = {
 					X = 10400
@@ -23743,7 +23753,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 8560
-					Y = 1696
+					Y = 1700
 				}
 				OutEvents = [
 					"Out"
@@ -23767,7 +23777,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6820
-					Y = 18053
+					Y = 18060
 				}
 				Out = {
 				}
@@ -23790,7 +23800,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 1388
+					Y = 1380
 				}
 				OutEvents = [
 					"destroyed"
@@ -23812,7 +23822,7 @@ editor_metadata = {
 				Id = "2a6cb1fe-e6b1-5a01-b819-064b675c4981"
 				NodeLocation = {
 					X = 16220
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -23831,7 +23841,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 4218
+					Y = 4220
 				}
 				OutEvents = [
 				]
@@ -23907,7 +23917,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 5800
-					Y = 3977
+					Y = 3980
 				}
 				OutEvents = [
 					"Out"
@@ -23939,7 +23949,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 14785
+					Y = 14780
 				}
 				Out = {
 				}
@@ -23950,7 +23960,7 @@ editor_metadata = {
 				Id = "240d755f-585d-555b-b330-82457e8be733"
 				NodeLocation = {
 					X = 1900
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -23963,7 +23973,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 146
+					Y = 140
 				}
 				Out = {
 				}
@@ -24003,7 +24013,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1260
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -24039,7 +24049,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14400
-					Y = 16004
+					Y = 16000
 				}
 				OutEvents = [
 				]
@@ -24115,7 +24125,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 14400
-					Y = 15726
+					Y = 15720
 				}
 				OutEvents = [
 					"Out"
@@ -24147,7 +24157,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8140
-					Y = 292
+					Y = 300
 				}
 				Out1 = {
 				}
@@ -24180,7 +24190,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12920
-					Y = 2003
+					Y = 2000
 				}
 				OutEvents = [
 				]
@@ -24256,7 +24266,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 13340
-					Y = 1799
+					Y = 1800
 				}
 				OutEvents = [
 					"Out"
@@ -24358,7 +24368,7 @@ editor_metadata = {
 				Name = "Register Trigger Volume"
 				NodeLocation = {
 					X = 2520
-					Y = 14031
+					Y = 14040
 				}
 				OutEvents = [
 					"Out"
@@ -24376,7 +24386,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11240
-					Y = 818
+					Y = 820
 				}
 				Out = {
 				}
@@ -24472,7 +24482,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 4440
-					Y = 5908
+					Y = 5900
 				}
 				OutEvents = [
 					"Out"
@@ -24496,7 +24506,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2520
-					Y = 6945
+					Y = 6940
 				}
 				OutEvents = [
 				]
@@ -24608,7 +24618,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11660
-					Y = 982
+					Y = 980
 				}
 				ParticleEffect = {
 					Id = "ad280a10-70f7-5e8a-b279-599f12a9ce86"
@@ -24623,15 +24633,20 @@ editor_metadata = {
 				InEvents = [
 					"disable"
 					"enable"
+					"lua_on_damage_taken"
 					"lua_on_death"
 				]
 				InVariableNames = [
+					"current_health"
 				]
 				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+					}
 				]
 				NodeLocation = {
 					X = 0
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"broken"
@@ -24709,7 +24724,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 11880
-					Y = 6362
+					Y = 6360
 				}
 				OutEvents = [
 					"Out"
@@ -24741,7 +24756,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 14053
+					Y = 14060
 				}
 				Out = {
 				}
@@ -24754,7 +24769,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 13885
+					Y = 13880
 				}
 				Out = {
 				}
@@ -24772,7 +24787,7 @@ editor_metadata = {
 				Id = "a7ad155d-2ee1-5d81-9075-37c935035b17"
 				NodeLocation = {
 					X = 9120
-					Y = 13564
+					Y = 13560
 				}
 				Shape = {
 					Id = "fc0c4264-6316-5d3d-a3af-7e6a964c3df4"
@@ -24869,7 +24884,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 12720
-					Y = 6968
+					Y = 6960
 				}
 				OutEvents = [
 					"Out"
@@ -24907,7 +24922,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7720
-					Y = 292
+					Y = 300
 				}
 				Out = {
 				}
@@ -24931,7 +24946,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5320
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -24951,7 +24966,7 @@ editor_metadata = {
 				Id = "ed896b5f-2522-5e95-af1c-21c9d143ce65"
 				NodeLocation = {
 					X = 7620
-					Y = 5426
+					Y = 5420
 				}
 				Shape = {
 					Id = "60dc25d9-3fd4-53fe-8d58-9d479c97241c"
@@ -24978,7 +24993,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4960
-					Y = 1242
+					Y = 1240
 				}
 				OutEvents = [
 					"destroyed"
@@ -25028,7 +25043,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 12694
+					Y = 12700
 				}
 				OutEvents = [
 					"Out"
@@ -25052,7 +25067,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 17600
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -25074,7 +25089,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12500
-					Y = 1149
+					Y = 1140
 				}
 				ParticleEffect = {
 					Id = "e7266e7a-9a13-5f47-9b95-578440e30e9a"
@@ -25144,7 +25159,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 15560
-					Y = 19139
+					Y = 19140
 				}
 				OutEvents = [
 					"Out"
@@ -25176,7 +25191,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11040
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -25214,7 +25229,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12300
-					Y = 6288
+					Y = 6280
 				}
 				OutEvents = [
 					"Changed"
@@ -25257,7 +25272,7 @@ editor_metadata = {
 				Name = "Deactivate Cutscene Cameras"
 				NodeLocation = {
 					X = 10980
-					Y = 19015
+					Y = 19020
 				}
 				OutEvents = [
 					"Out"
@@ -25279,7 +25294,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 2604
+					Y = 2600
 				}
 				ParticleEffect = {
 					Id = "4e891f25-52e3-58c6-ab8d-e2a213d06065"
@@ -25321,7 +25336,7 @@ editor_metadata = {
 				Name = "Wwise Set State"
 				NodeLocation = {
 					X = 9120
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Out"
@@ -25339,7 +25354,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11880
-					Y = 5572
+					Y = 5580
 				}
 				Out1 = {
 				}
@@ -25436,7 +25451,7 @@ editor_metadata = {
 				Name = "Register Trigger Volume"
 				NodeLocation = {
 					X = 12100
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Out"
@@ -25460,7 +25475,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6120
-					Y = 7299
+					Y = 7300
 				}
 				OutEvents = [
 				]
@@ -25536,7 +25551,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 6540
-					Y = 7278
+					Y = 7280
 				}
 				OutEvents = [
 					"Out"
@@ -25572,7 +25587,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 1017
+					Y = 1020
 				}
 				ParticleEffect = {
 					Id = "5460ff74-d4c1-56e0-8f14-39a5feb64ced"
@@ -25621,7 +25636,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 4560
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 					"Out"
@@ -25646,7 +25661,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12300
-					Y = 6632
+					Y = 6640
 				}
 				Out = {
 				}
@@ -25718,7 +25733,7 @@ editor_metadata = {
 				Name = "Register Environment Volume"
 				NodeLocation = {
 					X = 9540
-					Y = 7312
+					Y = 7320
 				}
 				OutEvents = [
 					"Out"
@@ -25761,7 +25776,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14420
-					Y = 1032
+					Y = 1040
 				}
 				OutEvents = [
 					"Changed"
@@ -25798,7 +25813,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12920
-					Y = 703
+					Y = 700
 				}
 				OutEvents = [
 				]
@@ -25827,7 +25842,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9720
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -25920,7 +25935,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 11866
+					Y = 11860
 				}
 				OutEvents = [
 					"Out"
@@ -25936,7 +25951,7 @@ editor_metadata = {
 				Id = "a61bcdb7-302a-57d1-a384-8fb88f777249"
 				NodeLocation = {
 					X = 7200
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -25953,7 +25968,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 1308
+					Y = 1300
 				}
 				ParticleEffect = {
 					Id = "2e795fc9-34ea-5063-bcb6-4e2ee1743bd5"
@@ -26013,7 +26028,7 @@ editor_metadata = {
 				Name = "Networked Story"
 				NodeLocation = {
 					X = 9540
-					Y = 7546
+					Y = 7540
 				}
 				OutEvents = [
 					"PlayOut"
@@ -26039,7 +26054,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16760
-					Y = 628
+					Y = 620
 				}
 				Out = {
 				}
@@ -26099,7 +26114,7 @@ editor_metadata = {
 				Name = "Networked Story"
 				NodeLocation = {
 					X = 5280
-					Y = 14268
+					Y = 14260
 				}
 				OutEvents = [
 					"PlayOut"
@@ -26157,7 +26172,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2860
-					Y = 628
+					Y = 620
 				}
 				Out = {
 				}
@@ -26211,7 +26226,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16240
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -26253,7 +26268,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 8700
-					Y = 13264
+					Y = 13260
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -26289,7 +26304,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 7868
+					Y = 7860
 				}
 				Out = {
 				}
@@ -26333,7 +26348,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 2740
-					Y = 18053
+					Y = 18060
 				}
 				OutEvents = [
 					"Out"
@@ -26376,7 +26391,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6780
-					Y = 12892
+					Y = 12900
 				}
 				OutEvents = [
 					"Changed"
@@ -26409,7 +26424,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 1476
+					Y = 1480
 				}
 				Out = {
 				}
@@ -26429,7 +26444,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5280
-					Y = 5572
+					Y = 5580
 				}
 				ParticleEffect = {
 					Id = "b498a018-988e-5411-a7d8-d1ff83033ca5"
@@ -26477,7 +26492,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 9960
-					Y = 10308
+					Y = 10300
 				}
 				OutEvents = [
 					"all_sockets_occupied"
@@ -26508,7 +26523,7 @@ editor_metadata = {
 				Id = "16347db1-1138-5f1a-abd7-639a121851d9"
 				NodeLocation = {
 					X = 14260
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -26545,7 +26560,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 11860
-					Y = 13206
+					Y = 13200
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -26593,7 +26608,7 @@ editor_metadata = {
 				Name = "Unregister Volume"
 				NodeLocation = {
 					X = 2480
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 					"Out"
@@ -26615,7 +26630,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 1994
+					Y = 2000
 				}
 				ParticleEffect = {
 					Id = "ff069700-7614-58e7-8fb1-1103000c3089"
@@ -26631,7 +26646,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16340
-					Y = 190
+					Y = 200
 				}
 				Out = {
 				}
@@ -26694,7 +26709,7 @@ editor_metadata = {
 				Name = "Register Despawn Volume"
 				NodeLocation = {
 					X = 9120
-					Y = 14134
+					Y = 14140
 				}
 				OutEvents = [
 					"Out"
@@ -26719,7 +26734,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1680
-					Y = 6376
+					Y = 6380
 				}
 				OutEvents = [
 				]
@@ -26749,7 +26764,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5280
-					Y = 6332
+					Y = 6340
 				}
 				OutEvents = [
 				]
@@ -26826,7 +26841,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 14400
-					Y = 16296
+					Y = 16300
 				}
 				OutEvents = [
 					"Out"
@@ -26860,7 +26875,7 @@ editor_metadata = {
 				Id = "3db0b70a-60f0-5a6f-9e66-4b232a2fe369"
 				NodeLocation = {
 					X = 9540
-					Y = 8058
+					Y = 8060
 				}
 				Shape = {
 					Id = "5d9013d9-b523-568b-8fd2-5673daa360a3"
@@ -26899,7 +26914,7 @@ editor_metadata = {
 				Name = "Wwise Stop Event"
 				NodeLocation = {
 					X = 14400
-					Y = 16150
+					Y = 16160
 				}
 				OutEvents = [
 					"Out"
@@ -26919,7 +26934,7 @@ editor_metadata = {
 				Id = "f28f87f0-359d-5f7f-b02e-181954945e28"
 				NodeLocation = {
 					X = 3000
-					Y = 20063
+					Y = 20060
 				}
 				Shape = {
 					Id = "6b95c409-daae-55d5-9816-0d5a9c02dae9"
@@ -26947,7 +26962,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 1185
+					Y = 1180
 				}
 				Out = {
 				}
@@ -26970,7 +26985,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14400
-					Y = 14016
+					Y = 14020
 				}
 				OutEvents = [
 					"destroyed"
@@ -27018,7 +27033,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 9540
-					Y = 13228
+					Y = 13220
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -27064,7 +27079,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2940
-					Y = 14785
+					Y = 14780
 				}
 				OutEvents = [
 					"all_sockets_occupied"
@@ -27144,7 +27159,7 @@ editor_metadata = {
 				Name = "Register Environment Volume"
 				NodeLocation = {
 					X = 9540
-					Y = 8248
+					Y = 8240
 				}
 				OutEvents = [
 					"Out"
@@ -27186,7 +27201,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 840
-					Y = 18053
+					Y = 18060
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -27249,7 +27264,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 5740
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"Out"
@@ -27278,7 +27293,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6120
-					Y = 6065
+					Y = 6060
 				}
 				ParticleEffect = {
 					Id = "3205d273-dd16-5c49-818f-d48660412214"
@@ -27348,7 +27363,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 8140
-					Y = 928
+					Y = 920
 				}
 				OutEvents = [
 					"Out"
@@ -27384,7 +27399,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13560
-					Y = 6434
+					Y = 6440
 				}
 				ParticleEffect = {
 					Id = "babbf395-e7f9-5cec-a760-30a8b9ca11d3"
@@ -27400,7 +27415,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8280
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -27468,7 +27483,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 3360
-					Y = 16713
+					Y = 16720
 				}
 				OutEvents = [
 					"Out"
@@ -27502,7 +27517,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 3952
+					Y = 3960
 				}
 				Out = {
 				}
@@ -27583,7 +27598,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 7720
-					Y = 482
+					Y = 480
 				}
 				OutEvents = [
 					"Out"
@@ -27605,7 +27620,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 3780
-					Y = 14492
+					Y = 14500
 				}
 				OutEvents = [
 				]
@@ -27703,7 +27718,7 @@ editor_metadata = {
 				Name = "Register Damage Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 12034
+					Y = 12040
 				}
 				OutEvents = [
 					"Out"
@@ -27755,7 +27770,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6120
-					Y = 6569
+					Y = 6560
 				}
 				Out = {
 				}
@@ -27818,7 +27833,7 @@ editor_metadata = {
 				Name = "Register Location Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 9168
+					Y = 9160
 				}
 				OutEvents = [
 					"Out"
@@ -27854,7 +27869,7 @@ editor_metadata = {
 				Name = "Unregister Volume"
 				NodeLocation = {
 					X = 11040
-					Y = 5572
+					Y = 5580
 				}
 				OutEvents = [
 					"Out"
@@ -27872,7 +27887,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 482
+					Y = 480
 				}
 				Out = {
 				}
@@ -27892,7 +27907,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2520
-					Y = 6507
+					Y = 6500
 				}
 				OutEvents = [
 				]
@@ -27917,7 +27932,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4860
-					Y = 6054
+					Y = 6060
 				}
 				Out = {
 				}
@@ -27990,7 +28005,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 12080
-					Y = 770
+					Y = 760
 				}
 				OutEvents = [
 					"Out"
@@ -28021,15 +28036,20 @@ editor_metadata = {
 				InEvents = [
 					"disable"
 					"enable"
+					"lua_on_damage_taken"
 					"lua_on_death"
 				]
 				InVariableNames = [
+					"current_health"
 				]
 				InVariables = [
+					{
+						Class = "Stingray.Flow.InVariableFloat"
+					}
 				]
 				NodeLocation = {
 					X = 3600
-					Y = 5426
+					Y = 5420
 				}
 				OutEvents = [
 					"broken"
@@ -28054,7 +28074,7 @@ editor_metadata = {
 				Id = "c2e11270-2c53-5f7d-9b7f-d5487bcbc042"
 				NodeLocation = {
 					X = 6380
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -28166,7 +28186,7 @@ editor_metadata = {
 				Name = "Register Sound Environment"
 				NodeLocation = {
 					X = 9960
-					Y = 7444
+					Y = 7440
 				}
 				OutEvents = [
 					"Out"
@@ -28246,7 +28266,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 3360
-					Y = 16991
+					Y = 17000
 				}
 				OutEvents = [
 					"Out"
@@ -28268,7 +28288,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6220
-					Y = 2184
+					Y = 2180
 				}
 				ParticleEffect = {
 					Id = "509ee4b7-cab9-5f62-93cd-bb0ca01ed479"
@@ -28288,7 +28308,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9960
-					Y = 9928
+					Y = 9920
 				}
 				OutEvents = [
 				]
@@ -28398,7 +28418,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 5800
-					Y = 2382
+					Y = 2380
 				}
 				OutEvents = [
 					"Out"
@@ -28422,7 +28442,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 420
-					Y = 570
+					Y = 560
 				}
 				Out = {
 				}
@@ -28447,7 +28467,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12080
-					Y = 434
+					Y = 440
 				}
 				OutEvents = [
 				]
@@ -28476,7 +28496,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 8482
+					Y = 8480
 				}
 				Out = {
 				}
@@ -28500,7 +28520,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8700
-					Y = 13608
+					Y = 13600
 				}
 				Out = {
 				}
@@ -28518,7 +28538,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 15749
+					Y = 15740
 				}
 				Out = {
 				}
@@ -28538,7 +28558,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12900
-					Y = 19329
+					Y = 19320
 				}
 				OutEvents = [
 				]
@@ -28648,7 +28668,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 6362
+					Y = 6360
 				}
 				OutEvents = [
 					"Out"
@@ -28672,7 +28692,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 6317
+					Y = 6320
 				}
 				Out = {
 				}
@@ -28690,7 +28710,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 17247
+					Y = 17240
 				}
 				Out = {
 				}
@@ -28786,7 +28806,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 8350
+					Y = 8360
 				}
 				OutEvents = [
 					"Out"
@@ -28814,7 +28834,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 3280
-					Y = 906
+					Y = 900
 				}
 				OutEvents = [
 				]
@@ -28866,7 +28886,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 17393
+					Y = 17400
 				}
 				Out = {
 				}
@@ -28883,7 +28903,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 1375
+					Y = 1380
 				}
 				ParticleEffect = {
 					Id = "c7b09456-039f-5275-95e9-973c14c11fda"
@@ -28925,7 +28945,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 834
+					Y = 840
 				}
 				OutEvents = [
 					"Out"
@@ -28944,7 +28964,7 @@ editor_metadata = {
 				Id = "3a6823f1-50aa-5d08-b9e8-976a68bea779"
 				NodeLocation = {
 					X = 8720
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -28957,7 +28977,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7720
-					Y = 738
+					Y = 740
 				}
 				Out = {
 				}
@@ -28983,7 +29003,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1260
-					Y = 6544
+					Y = 6540
 				}
 				OutEvents = [
 				]
@@ -29008,7 +29028,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12080
-					Y = 602
+					Y = 600
 				}
 				Out = {
 				}
@@ -29136,7 +29156,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 3280
-					Y = 2214
+					Y = 2220
 				}
 				OutEvents = [
 				]
@@ -29221,7 +29241,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 8040
-					Y = 5572
+					Y = 5580
 				}
 				OutEvents = [
 					"Out"
@@ -29265,7 +29285,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 13038
+					Y = 13040
 				}
 				OutEvents = [
 					"Out"
@@ -29337,7 +29357,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 5380
-					Y = 4364
+					Y = 4360
 				}
 				OutEvents = [
 					"Out"
@@ -29447,7 +29467,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 5800
-					Y = 2528
+					Y = 2520
 				}
 				OutEvents = [
 					"Out"
@@ -29465,7 +29485,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11400
-					Y = 19161
+					Y = 19160
 				}
 				Out = {
 				}
@@ -29498,7 +29518,7 @@ editor_metadata = {
 				Name = "Wwise Stop Event"
 				NodeLocation = {
 					X = 14400
-					Y = 16574
+					Y = 16580
 				}
 				OutEvents = [
 					"Out"
@@ -29542,7 +29562,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 13726
+					Y = 13720
 				}
 				OutEvents = [
 					"Out"
@@ -29560,7 +29580,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2100
-					Y = 13885
+					Y = 13880
 				}
 				Out = {
 				}
@@ -29579,7 +29599,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 4934
+					Y = 4940
 				}
 				OutEvents = [
 				]
@@ -29655,7 +29675,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 5800
-					Y = 4335
+					Y = 4340
 				}
 				OutEvents = [
 					"Out"
@@ -29705,7 +29725,7 @@ editor_metadata = {
 				Name = "Set Start of Game Safe Area"
 				NodeLocation = {
 					X = 9540
-					Y = 8672
+					Y = 8680
 				}
 				OutEvents = [
 					"Out"
@@ -29724,7 +29744,7 @@ editor_metadata = {
 				Id = "711e5f4f-f762-5fe2-9dfd-c5e9185cedc6"
 				NodeLocation = {
 					X = 14400
-					Y = 14162
+					Y = 14160
 				}
 				Out = {
 				}
@@ -29737,7 +29757,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13140
-					Y = 6434
+					Y = 6440
 				}
 				Out = {
 				}
@@ -29771,7 +29791,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 6098
+					Y = 6100
 				}
 				Out = {
 				}
@@ -29792,7 +29812,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13340
-					Y = 630
+					Y = 640
 				}
 				Out = {
 				}
@@ -29811,7 +29831,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 10560
-					Y = 19015
+					Y = 19020
 				}
 				Out = {
 				}
@@ -29889,7 +29909,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 11460
-					Y = 5718
+					Y = 5720
 				}
 				OutEvents = [
 					"Out"
@@ -29954,7 +29974,7 @@ editor_metadata = {
 				Name = "Register Location Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 9358
+					Y = 9360
 				}
 				OutEvents = [
 					"Out"
@@ -29974,7 +29994,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 15413
+					Y = 15420
 				}
 				Out = {
 				}
@@ -29995,7 +30015,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 6266
+					Y = 6260
 				}
 				Out = {
 				}
@@ -30068,7 +30088,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 9540
-					Y = 8818
+					Y = 8820
 				}
 				OutEvents = [
 					"Out"
@@ -30101,7 +30121,7 @@ editor_metadata = {
 				Id = "dd02cac6-dbec-5d40-9543-101f414540b8"
 				NodeLocation = {
 					X = 9300
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -30116,7 +30136,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1420
-					Y = 409
+					Y = 400
 				}
 				Out = {
 				}
@@ -30135,7 +30155,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 716
+					Y = 720
 				}
 				Out1 = {
 				}
@@ -30244,7 +30264,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 5800
-					Y = 4613
+					Y = 4620
 				}
 				OutEvents = [
 					"Out"
@@ -30299,7 +30319,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 1834
+					Y = 1840
 				}
 				Reset = {
 				}
@@ -30323,7 +30343,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 9540
-					Y = 9096
+					Y = 9100
 				}
 				Out = {
 				}
@@ -30341,7 +30361,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 15267
+					Y = 15260
 				}
 				Out = {
 				}
@@ -30359,7 +30379,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 3926
+					Y = 3920
 				}
 				OutEvents = [
 					"destroyed"
@@ -30437,7 +30457,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 2100
-					Y = 6266
+					Y = 6260
 				}
 				OutEvents = [
 					"Out"
@@ -30475,7 +30495,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12500
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -30497,7 +30517,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2100
-					Y = 5784
+					Y = 5780
 				}
 				ParticleEffect = {
 					Id = "41c60fa6-c6a8-59cf-856a-393848e603d2"
@@ -30531,7 +30551,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 2024
+					Y = 2020
 				}
 				Reset = {
 				}
@@ -30629,7 +30649,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 8496
+					Y = 8500
 				}
 				OutEvents = [
 					"Out"
@@ -30647,7 +30667,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 1178
+					Y = 1180
 				}
 				Out = {
 				}
@@ -30665,7 +30685,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5700
-					Y = 6043
+					Y = 6040
 				}
 				Out = {
 				}
@@ -30728,7 +30748,7 @@ editor_metadata = {
 				Name = "Networked Story"
 				NodeLocation = {
 					X = 13180
-					Y = 17907
+					Y = 17900
 				}
 				OutEvents = [
 					"PlayOut"
@@ -30758,7 +30778,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 3360
-					Y = 13670
+					Y = 13680
 				}
 				OutEvents = [
 				]
@@ -30785,7 +30805,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5700
-					Y = 5875
+					Y = 5880
 				}
 				ParticleEffect = {
 					Id = "8f63d15a-ce3b-5793-b664-fdf0a729a7cf"
@@ -30801,7 +30821,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 2732
+					Y = 2740
 				}
 				Out = {
 				}
@@ -30843,7 +30863,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 16340
-					Y = 336
+					Y = 340
 				}
 				OutEvents = [
 					"Out"
@@ -30908,7 +30928,7 @@ editor_metadata = {
 				Name = "Register Despawn Volume"
 				NodeLocation = {
 					X = 9120
-					Y = 14324
+					Y = 14320
 				}
 				OutEvents = [
 					"Out"
@@ -30930,7 +30950,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 17539
+					Y = 17540
 				}
 				ParticleEffect = {
 					Id = "246b191f-3790-5a4e-b82a-e25e83d81267"
@@ -30947,7 +30967,7 @@ editor_metadata = {
 				Id = "b9ab6ab5-295d-5b40-9c60-51e3f4e5a999"
 				NodeLocation = {
 					X = 13560
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -30964,7 +30984,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 1543
+					Y = 1540
 				}
 				ParticleEffect = {
 					Id = "f22dce4d-455d-5463-adc8-5fadd662e1e7"
@@ -30980,7 +31000,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 420
-					Y = 20063
+					Y = 20060
 				}
 				Out = {
 				}
@@ -30997,7 +31017,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1000
-					Y = 438
+					Y = 440
 				}
 				OutEvents = [
 				]
@@ -31053,7 +31073,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 3360
-					Y = 13816
+					Y = 13820
 				}
 				OutEvents = [
 					"Out"
@@ -31104,7 +31124,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 1032
+					Y = 1040
 				}
 				OutEvents = [
 					"Out"
@@ -31148,7 +31168,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 7200
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Out"
@@ -31192,7 +31212,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 1178
+					Y = 1180
 				}
 				OutEvents = [
 					"Out"
@@ -31216,7 +31236,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14680
-					Y = 17907
+					Y = 17900
 				}
 				Out = {
 				}
@@ -31267,7 +31287,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 9760
-					Y = 18259
+					Y = 18260
 				}
 				OutEvents = [
 					"Out"
@@ -31370,7 +31390,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 16660
-					Y = 5864
+					Y = 5860
 				}
 				OutEvents = [
 					"Out"
@@ -31394,7 +31414,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 1066
+					Y = 1060
 				}
 				Out = {
 				}
@@ -31438,7 +31458,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 16340
-					Y = 482
+					Y = 480
 				}
 				OutEvents = [
 					"Out"
@@ -31510,7 +31530,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 14400
-					Y = 14308
+					Y = 14300
 				}
 				OutEvents = [
 					"Out"
@@ -31604,7 +31624,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 9400
-					Y = 292
+					Y = 300
 				}
 				OutEvents = [
 					"Out"
@@ -31628,7 +31648,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 14400
-					Y = 17276
+					Y = 17280
 				}
 				OutEvents = [
 				]
@@ -31704,7 +31724,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 14400
-					Y = 16998
+					Y = 17000
 				}
 				OutEvents = [
 					"Out"
@@ -31762,7 +31782,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 7200
-					Y = 12694
+					Y = 12700
 				}
 				OutEvents = [
 					"Out"
@@ -31785,7 +31805,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4960
-					Y = 548
+					Y = 540
 				}
 				OutEvents = [
 					"destroyed"
@@ -31824,7 +31844,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12720
-					Y = 5762
+					Y = 5760
 				}
 				Width = 160
 			}
@@ -31893,7 +31913,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 14586
+					Y = 14580
 				}
 				Out = {
 				}
@@ -31911,7 +31931,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 3616
+					Y = 3620
 				}
 				Out = {
 				}
@@ -31932,7 +31952,7 @@ editor_metadata = {
 				Id = "30db97dd-cb9c-53cc-aab9-dec2848f114a"
 				NodeLocation = {
 					X = 7860
-					Y = 12548
+					Y = 12540
 				}
 				Shape = {
 					Id = "99d7ec36-2c9f-50a7-ba1e-d7ea37809bce"
@@ -32008,7 +32028,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 1680
-					Y = 6098
+					Y = 6100
 				}
 				OutEvents = [
 					"Out"
@@ -32118,7 +32138,7 @@ editor_metadata = {
 				Name = "Trigger Dialogue Event"
 				NodeLocation = {
 					X = 840
-					Y = 20063
+					Y = 20060
 				}
 				OutEvents = [
 					"Out"
@@ -32198,7 +32218,7 @@ editor_metadata = {
 				Name = "Camera Shake"
 				NodeLocation = {
 					X = 5380
-					Y = 1008
+					Y = 1000
 				}
 				OutEvents = [
 					"Out"
@@ -32216,7 +32236,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 840
-					Y = 5908
+					Y = 5900
 				}
 				Out = {
 				}
@@ -32313,7 +32333,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 6220
-					Y = 2506
+					Y = 2500
 				}
 				OutEvents = [
 					"Out"
@@ -32345,7 +32365,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3360
-					Y = 15895
+					Y = 15900
 				}
 				Out = {
 				}
@@ -32367,7 +32387,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4440
-					Y = 6054
+					Y = 6060
 				}
 				Out = {
 				}
@@ -32467,7 +32487,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 4960
-					Y = 4676
+					Y = 4680
 				}
 				OutEvents = [
 					"Out"
@@ -32553,7 +32573,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 3700
-					Y = 2170
+					Y = 2160
 				}
 				OutEvents = [
 					"Out"
@@ -32589,7 +32609,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4540
-					Y = 2162
+					Y = 2160
 				}
 				ParticleEffect = {
 					Id = "b5ea6f05-7c11-5f21-a3e0-57a8499a9f48"
@@ -32685,7 +32705,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 16180
-					Y = 18097
+					Y = 18100
 				}
 				OutEvents = [
 					"Out"
@@ -32707,7 +32727,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2520
-					Y = 6653
+					Y = 6660
 				}
 				OutEvents = [
 				]
@@ -32761,7 +32781,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8500
-					Y = 18230
+					Y = 18240
 				}
 				Width = 160
 			}
@@ -32798,7 +32818,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 12720
-					Y = 6434
+					Y = 6440
 				}
 				OutEvents = [
 					"Out"
@@ -32886,7 +32906,7 @@ editor_metadata = {
 				Name = "Register Trigger Volume"
 				NodeLocation = {
 					X = 12100
-					Y = 18119
+					Y = 18120
 				}
 				OutEvents = [
 					"Out"
@@ -32909,7 +32929,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 4642
+					Y = 4640
 				}
 				OutEvents = [
 					"destroyed"
@@ -32937,7 +32957,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 12920
-					Y = 1711
+					Y = 1720
 				}
 				OutEvents = [
 				]
@@ -32967,7 +32987,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1260
-					Y = 5930
+					Y = 5920
 				}
 				OutEvents = [
 				]
@@ -32995,7 +33015,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 4788
+					Y = 4780
 				}
 				OutEvents = [
 					"destroyed"
@@ -33025,7 +33045,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13560
-					Y = 6157
+					Y = 6160
 				}
 				Out = {
 				}
@@ -33097,7 +33117,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 11660
-					Y = 1150
+					Y = 1160
 				}
 				OutEvents = [
 					"Out"
@@ -33209,7 +33229,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 4200
-					Y = 17393
+					Y = 17400
 				}
 				OutEvents = [
 					"Out"
@@ -33225,7 +33245,7 @@ editor_metadata = {
 				Id = "52aad46a-f6e9-501d-ab18-36631d59351a"
 				NodeLocation = {
 					X = 4860
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -33238,7 +33258,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8920
-					Y = 18376
+					Y = 18380
 				}
 				Out = {
 				}
@@ -33308,7 +33328,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 1260
-					Y = 6266
+					Y = 6260
 				}
 				OutEvents = [
 					"Out"
@@ -33340,7 +33360,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 557
+					Y = 560
 				}
 				Out = {
 				}
@@ -33410,7 +33430,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 3280
-					Y = 2550
+					Y = 2560
 				}
 				OutEvents = [
 					"Out"
@@ -33444,7 +33464,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3700
-					Y = 1622
+					Y = 1620
 				}
 				Out = {
 				}
@@ -33464,7 +33484,7 @@ editor_metadata = {
 				Id = "93f00ac9-f97c-55db-8ffd-d95a4dba984c"
 				NodeLocation = {
 					X = 15820
-					Y = 5426
+					Y = 5420
 				}
 				Out = {
 				}
@@ -33483,7 +33503,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 420
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -33505,7 +33525,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 4540
-					Y = 3090
+					Y = 3080
 				}
 				OutEvents = [
 				]
@@ -33534,7 +33554,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2940
-					Y = 15999
+					Y = 16000
 				}
 				Out = {
 				}
@@ -33578,7 +33598,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 15900
-					Y = 12548
+					Y = 12540
 				}
 				OutEvents = [
 					"Out"
@@ -33611,7 +33631,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7640
-					Y = 18825
+					Y = 18820
 				}
 				Width = 160
 			}
@@ -33626,7 +33646,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5380
-					Y = 2772
+					Y = 2780
 				}
 				ParticleEffect = {
 					Id = "356027f8-394c-56ec-9d61-4ea2aa3959d4"
@@ -33692,7 +33712,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 15560
-					Y = 18993
+					Y = 19000
 				}
 				OutEvents = [
 					"Out"
@@ -33714,7 +33734,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3780
-					Y = 16545
+					Y = 16540
 				}
 				ParticleEffect = {
 					Id = "2ab8370b-5d81-529a-9fa9-b803380a6ad3"
@@ -33756,7 +33776,7 @@ editor_metadata = {
 				Name = "Set Flow Object Set Enabled"
 				NodeLocation = {
 					X = 5700
-					Y = 14070
+					Y = 14080
 				}
 				OutEvents = [
 					"Out"
@@ -33778,7 +33798,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2520
-					Y = 5857
+					Y = 5860
 				}
 				ParticleEffect = {
 					Id = "7dea986a-e370-5679-9409-f9d72fe4d5b6"
@@ -33874,7 +33894,7 @@ editor_metadata = {
 				Name = "Set Allowed Nav Tag Volume Layer"
 				NodeLocation = {
 					X = 9960
-					Y = 8642
+					Y = 8640
 				}
 				OutEvents = [
 					"Out"
@@ -33898,7 +33918,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6120
-					Y = 6233
+					Y = 6240
 				}
 				Out = {
 				}
@@ -33916,7 +33936,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1680
-					Y = 5784
+					Y = 5780
 				}
 				Out = {
 				}
@@ -33957,7 +33977,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6780
-					Y = 13236
+					Y = 13240
 				}
 				OutEvents = [
 					"Changed"
@@ -33994,7 +34014,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 15240
-					Y = 6350
+					Y = 6360
 				}
 				ParticleEffect = {
 					Id = "3d619da1-ad8c-5c1c-a878-768dc693d12e"
@@ -34010,7 +34030,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 17180
-					Y = 409
+					Y = 400
 				}
 				Out = {
 				}
@@ -34028,7 +34048,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 8040
-					Y = 5828
+					Y = 5820
 				}
 				OutEvents = [
 					"destroyed"
@@ -34054,7 +34074,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 3046
+					Y = 3040
 				}
 				Out = {
 				}
@@ -34080,7 +34100,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7240
-					Y = 18199
+					Y = 18200
 				}
 				Reset = {
 				}
@@ -34098,7 +34118,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 840
-					Y = 6054
+					Y = 6060
 				}
 				Out = {
 				}
@@ -34116,7 +34136,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 4072
+					Y = 4080
 				}
 				OutEvents = [
 					"destroyed"
@@ -34144,7 +34164,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 6120
-					Y = 7153
+					Y = 7160
 				}
 				OutEvents = [
 				]
@@ -34167,7 +34187,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4440
-					Y = 6244
+					Y = 6240
 				}
 				Out = {
 				}
@@ -34196,7 +34216,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 2940
-					Y = 15151
+					Y = 15160
 				}
 				OutEvents = [
 					"all_sockets_occupied"
@@ -34220,7 +34240,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 5700
-					Y = 5729
+					Y = 5720
 				}
 				Out = {
 				}
@@ -34238,7 +34258,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12500
-					Y = 557
+					Y = 560
 				}
 				Out = {
 				}
@@ -34257,7 +34277,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2860
-					Y = 818
+					Y = 820
 				}
 				Out = {
 				}
@@ -34272,7 +34292,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4120
-					Y = 1010
+					Y = 1000
 				}
 				Out = {
 				}
@@ -34357,7 +34377,7 @@ editor_metadata = {
 				Name = "Register Sound Environment"
 				NodeLocation = {
 					X = 9960
-					Y = 7678
+					Y = 7680
 				}
 				OutEvents = [
 					"Out"
@@ -34422,7 +34442,7 @@ editor_metadata = {
 				Name = "Register Location Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 9548
+					Y = 9540
 				}
 				OutEvents = [
 					"Out"
@@ -34465,7 +34485,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 9540
-					Y = 9286
+					Y = 9280
 				}
 				OutEvents = [
 					"Changed"
@@ -34553,7 +34573,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 2320
-					Y = 18251
+					Y = 18260
 				}
 				OutEvents = [
 					"Out"
@@ -34590,7 +34610,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 5380
-					Y = 3590
+					Y = 3600
 				}
 				OutEvents = [
 					"destroyed"
@@ -34614,7 +34634,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 10600
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -34681,7 +34701,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 3780
-					Y = 14709
+					Y = 14700
 				}
 				OutEvents = [
 					"Out"
@@ -34760,7 +34780,7 @@ editor_metadata = {
 				Name = "Register Location Volume"
 				NodeLocation = {
 					X = 9960
-					Y = 9738
+					Y = 9740
 				}
 				OutEvents = [
 					"Out"
@@ -34780,7 +34800,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1260
-					Y = 6098
+					Y = 6100
 				}
 				Out = {
 				}
@@ -34801,7 +34821,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 6540
-					Y = 7556
+					Y = 7560
 				}
 				Out = {
 				}
@@ -34824,7 +34844,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 11460
-					Y = 6362
+					Y = 6360
 				}
 				OutEvents = [
 				]
@@ -34847,7 +34867,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8700
-					Y = 13798
+					Y = 13800
 				}
 				Out1 = {
 				}
@@ -34881,7 +34901,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 11240
-					Y = 964
+					Y = 960
 				}
 				OutEvents = [
 				]
@@ -34904,7 +34924,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2100
-					Y = 5952
+					Y = 5960
 				}
 				Out = {
 				}
@@ -34974,7 +34994,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 9400
-					Y = 548
+					Y = 540
 				}
 				OutEvents = [
 					"Out"
@@ -35055,7 +35075,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 15480
-					Y = 12892
+					Y = 12900
 				}
 				OutEvents = [
 					"Changed"
@@ -35175,7 +35195,7 @@ editor_metadata = {
 				Name = "Activate Cutscene Camera"
 				NodeLocation = {
 					X = 12900
-					Y = 19563
+					Y = 19560
 				}
 				OutEvents = [
 					"Out"
@@ -35193,7 +35213,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 16340
-					Y = 628
+					Y = 620
 				}
 				Out = {
 				}
@@ -35213,7 +35233,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 7220
-					Y = 18825
+					Y = 18820
 				}
 				Reset = {
 				}
@@ -35257,7 +35277,7 @@ editor_metadata = {
 				Name = "Show Health Bar"
 				NodeLocation = {
 					X = 14840
-					Y = 146
+					Y = 140
 				}
 				OutEvents = [
 					"Out"
@@ -35281,7 +35301,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 8560
-					Y = 1842
+					Y = 1840
 				}
 				Out = {
 				}
@@ -35299,7 +35319,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11880
-					Y = 6786
+					Y = 6780
 				}
 				Out = {
 				}
@@ -35317,7 +35337,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4960
-					Y = 3214
+					Y = 3220
 				}
 				Out = {
 				}
@@ -35337,7 +35357,7 @@ editor_metadata = {
 				Id = "d93017e0-fea2-55ed-85b3-cb50bf081234"
 				NodeLocation = {
 					X = 12060
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -35352,7 +35372,7 @@ editor_metadata = {
 				Id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
 				NodeLocation = {
 					X = 10180
-					Y = 12548
+					Y = 12540
 				}
 				Shape = {
 					Id = "27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
@@ -35399,7 +35419,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 8980
-					Y = 2346
+					Y = 2340
 				}
 				OutEvents = [
 					"Changed"
@@ -35438,7 +35458,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 4140
-					Y = 18825
+					Y = 18820
 				}
 				Out = {
 				}
@@ -35463,7 +35483,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 526
+					Y = 520
 				}
 				Reset = {
 				}
@@ -35487,7 +35507,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11040
-					Y = 5718
+					Y = 5720
 				}
 				Out = {
 				}
@@ -35538,7 +35558,7 @@ editor_metadata = {
 				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 12720
-					Y = 5952
+					Y = 5960
 				}
 				OutEvents = [
 					"Out"
@@ -35572,7 +35592,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 1420
-					Y = 18825
+					Y = 18820
 				}
 				OutEvents = [
 				]
@@ -35649,7 +35669,7 @@ editor_metadata = {
 				Name = "Wwise Trigger Event"
 				NodeLocation = {
 					X = 5280
-					Y = 6054
+					Y = 6060
 				}
 				OutEvents = [
 					"Out"
@@ -35683,7 +35703,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 14400
-					Y = 14732
+					Y = 14740
 				}
 				Out = {
 				}
@@ -35705,7 +35725,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 11020
-					Y = 13206
+					Y = 13200
 				}
 				Out = {
 				}
@@ -35729,7 +35749,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 12920
-					Y = 12548
+					Y = 12540
 				}
 				Out = {
 				}
@@ -35747,7 +35767,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 13140
-					Y = 6011
+					Y = 6020
 				}
 				Out = {
 				}
@@ -35767,7 +35787,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 3280
-					Y = 716
+					Y = 720
 				}
 				Reset = {
 				}
@@ -35800,7 +35820,7 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 1680
-					Y = 13505
+					Y = 13500
 				}
 				Width = 160
 			}
@@ -35835,7 +35855,7 @@ editor_metadata = {
 				]
 				NodeLocation = {
 					X = 13140
-					Y = 5667
+					Y = 5660
 				}
 				OutEvents = [
 					"Mission Complete"
@@ -179535,9 +179555,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180345,6 +180365,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "fe9d3444-82c9-5038-b968-8050a81d3c56"
 					KeyType = "NoCurve"
@@ -180359,6 +180380,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "e4150a49-9596-583b-a8be-ab7327906237"
 					KeyType = "NoCurve"
@@ -180373,6 +180395,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "7ced6663-b631-590a-bd4e-1d4291b8b827"
 					KeyType = "NoCurve"
@@ -180387,6 +180410,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "c12eb373-f1bf-51c2-a117-766396e37013"
 					KeyType = "NoCurve"
@@ -180401,6 +180425,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "289b1f84-6762-5631-a16b-dfd9ce3e013f"
 					KeyType = "NoCurve"
@@ -180415,6 +180440,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "d7eb6cd0-5574-51c3-bdc7-c42d380fb5fc"
 					KeyType = "NoCurve"
@@ -180429,6 +180455,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "8ee16cf9-4106-586e-a065-5dbc50cee760"
 					KeyType = "NoCurve"
@@ -180443,6 +180470,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "5bdb437a-4d0e-5262-8b80-b314ee56bbb2"
 					KeyType = "NoCurve"
@@ -180464,9 +180492,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180487,31 +180515,37 @@ editor_metadata = {
 					EventName = "arrived"
 					Id = "761efe82-035c-578e-87a3-372223c268d7"
 					Name = "arrived"
+					Unit = null
 				}
 				{
 					EventName = "beforearriving"
 					Id = "add85e96-a950-510a-9cf9-91f059cbc122"
 					Name = "beforearriving"
+					Unit = null
 				}
 				{
 					EventName = "halfway"
 					Id = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
 					Name = "halfway"
+					Unit = null
 				}
 				{
 					EventName = "bell_sound"
 					Id = "47994e27-f069-5a17-b7b7-275e8b5bd591"
 					Name = "bell_sound"
+					Unit = null
 				}
 				{
 					EventName = "sound_start"
 					Id = "9f6e4f2c-de96-5986-99e5-87b53507eafe"
 					Name = "sound_start"
+					Unit = null
 				}
 				{
 					EventName = "sound_stop"
 					Id = "6aa3609d-d913-5052-bb18-4ccd56435f4a"
 					Name = "sound_stop"
+					Unit = null
 				}
 			]
 		}
@@ -180944,6 +180978,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "f9c812f0-e475-55f7-9b51-c882c20c0134"
 					KeyType = "NoCurve"
@@ -180958,6 +180993,7 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = null
 					Duration = 0
 					Id = "3e72e90a-32f0-5322-842e-60ecd603a245"
 					KeyType = "NoCurve"
@@ -180979,9 +181015,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -181002,11 +181038,13 @@ editor_metadata = {
 					EventName = "sound_start"
 					Id = "2c76b3b3-a77c-5611-9ab3-12c5b423eb99"
 					Name = "sound_start"
+					Unit = null
 				}
 				{
 					EventName = "sound_stop"
 					Id = "5d05a828-6552-5c26-b634-8549a8d1d914"
 					Name = "sound_stop"
+					Unit = null
 				}
 			]
 		}
@@ -183936,9 +183974,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -185804,8 +185842,8 @@ editor_metadata = {
 					Time = 1.166667
 					TrackId = null
 					Value0 = -12.061432
-					Value1 = 1e-06
-					Value2 = 1e-06
+					Value1 = 1E-06
+					Value2 = 1E-06
 					Value3 = 0
 				}
 				{
@@ -186508,7 +186546,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186553,7 +186591,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186568,9 +186606,9 @@ editor_metadata = {
 					Step = false
 					Time = 0.9
 					TrackId = null
-					Value0 = 2e-06
-					Value1 = 1e-06
-					Value2 = 1e-06
+					Value0 = 2E-06
+					Value1 = 1E-06
+					Value2 = 1E-06
 					Value3 = 0
 				}
 				{
@@ -186583,8 +186621,8 @@ editor_metadata = {
 					Step = false
 					Time = 1.866667
 					TrackId = null
-					Value0 = 2e-06
-					Value1 = 1e-06
+					Value0 = 2E-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -186734,8 +186772,8 @@ editor_metadata = {
 					Time = 1.1
 					TrackId = null
 					Value0 = -16.839699
-					Value1 = -2e-06
-					Value2 = -2e-06
+					Value1 = -2E-06
+					Value2 = -2E-06
 					Value3 = 0
 				}
 				{
@@ -186868,7 +186906,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186943,7 +186981,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187350,7 +187388,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = 0
 					Value1 = 0
-					Value2 = -3e-06
+					Value2 = -3E-06
 					Value3 = 0
 				}
 				{
@@ -187410,7 +187448,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = -1.393228
 					Value1 = 0
-					Value2 = 3e-06
+					Value2 = 3E-06
 					Value3 = 0
 				}
 				{
@@ -187723,7 +187761,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187753,7 +187791,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187859,7 +187897,7 @@ editor_metadata = {
 					Time = 1.233333
 					TrackId = null
 					Value0 = -13.666862
-					Value1 = -3e-06
+					Value1 = -3E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -187903,7 +187941,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187933,7 +187971,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188083,7 +188121,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188113,7 +188151,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188308,7 +188346,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188323,7 +188361,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.866667
 					TrackId = null
-					Value0 = -3e-06
+					Value0 = -3E-06
 					Value1 = -0.471862
 					Value2 = -0.471862
 					Value3 = 0
@@ -188353,7 +188391,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188578,7 +188616,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188623,7 +188661,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188848,7 +188886,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188893,7 +188931,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -189163,7 +189201,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -189223,7 +189261,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -192223,9 +192261,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -202194,7 +202232,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = 1.056005
-					Value1 = 2e-06
+					Value1 = 2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202239,7 +202277,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = -0.807447
-					Value1 = -1e-06
+					Value1 = -1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202749,7 +202787,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.022023
-					Value1 = 3e-06
+					Value1 = 3E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202794,7 +202832,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -1.05854
-					Value1 = -2e-06
+					Value1 = -2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202839,7 +202877,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 2.772435
-					Value1 = 1e-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203409,7 +203447,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.045317
-					Value1 = -1e-06
+					Value1 = -1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203469,7 +203507,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.227256
-					Value1 = 1e-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203844,7 +203882,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.887697
-					Value1 = -1e-06
+					Value1 = -1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203919,7 +203957,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.742152
-					Value1 = -3e-06
+					Value1 = -3E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204729,7 +204767,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.776628
-					Value1 = 2e-06
+					Value1 = 2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -205029,7 +205067,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.010908
-					Value1 = 1e-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -205089,7 +205127,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.173392
-					Value1 = -2e-06
+					Value1 = -2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -207368,9 +207406,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -482017,6 +482055,36 @@ flow = {
 					type = "float"
 				}
 			}
+			out_events = {
+				played = [
+					{
+						event = 3
+						id = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f:3"
+						node = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f"
+					}
+				]
+				sound_start = [
+					{
+						event = 0
+						id = "892cedfc-3aa9-5fc9-8c3f-c9881bde9952:0"
+						node = "892cedfc-3aa9-5fc9-8c3f-c9881bde9952"
+					}
+				]
+				sound_stop = [
+					{
+						event = 0
+						id = "d90a5aaa-973d-5e94-b136-233a2604e55b:0"
+						node = "d90a5aaa-973d-5e94-b136-233a2604e55b"
+					}
+				]
+				stopped = [
+					{
+						event = 2
+						id = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f:2"
+						node = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f"
+					}
+				]
+			}
 			type = "level_story"
 			variable_values = {
 				loop_end = null
@@ -483918,6 +483986,104 @@ flow = {
 				time = {
 					type = "float"
 				}
+			}
+			out_events = {
+				arrived = [
+					{
+						event = 1
+						id = "f6642d16-b670-567d-9aaf-c457f4b1fdfb:1"
+						node = "f6642d16-b670-567d-9aaf-c457f4b1fdfb"
+					}
+					{
+						event = 0
+						id = "0b7bf137-c1d2-55b8-aef0-deac6ff588d7:0"
+						node = "0b7bf137-c1d2-55b8-aef0-deac6ff588d7"
+					}
+					{
+						event = 0
+						id = "247a1623-e38c-592c-b598-6de240ebb04b:0"
+						node = "247a1623-e38c-592c-b598-6de240ebb04b"
+					}
+				]
+				beforearriving = [
+					{
+						event = 0
+						id = "0f11b2dd-71b4-566e-b13f-e3f76d8a8550:0"
+						node = "0f11b2dd-71b4-566e-b13f-e3f76d8a8550"
+					}
+					{
+						event = 0
+						id = "c9c85711-acfe-5f36-b60a-7dacc290e531:0"
+						node = "c9c85711-acfe-5f36-b60a-7dacc290e531"
+					}
+					{
+						event = 0
+						id = "4c98103e-e42f-51ff-a195-69af009bc132:0"
+						node = "4c98103e-e42f-51ff-a195-69af009bc132"
+					}
+					{
+						event = 0
+						id = "d0fe6ae5-c88c-562b-934f-bf88dc10c369:0"
+						node = "d0fe6ae5-c88c-562b-934f-bf88dc10c369"
+					}
+					{
+						event = 0
+						id = "e172628e-b149-5da3-84ff-2e5260b1b593:0"
+						node = "e172628e-b149-5da3-84ff-2e5260b1b593"
+					}
+					{
+						event = 6
+						id = "d783e26f-e62e-545e-8d54-425c0b480589:6"
+						node = "d783e26f-e62e-545e-8d54-425c0b480589"
+					}
+				]
+				bell_sound = [
+					{
+						event = 0
+						id = "bb391415-031f-5026-8fb1-5daf0184ab93:0"
+						node = "bb391415-031f-5026-8fb1-5daf0184ab93"
+					}
+				]
+				halfway = [
+					{
+						event = 0
+						id = "1c1c6fef-8766-5cd2-baa4-ee47c76b853b:0"
+						node = "1c1c6fef-8766-5cd2-baa4-ee47c76b853b"
+					}
+					{
+						event = 0
+						id = "399ae6e8-e82d-58fc-8986-b4e217fb1d76:0"
+						node = "399ae6e8-e82d-58fc-8986-b4e217fb1d76"
+					}
+				]
+				played = [
+					{
+						event = 3
+						id = "b111477b-8e83-520b-b830-89a3fdfef484:3"
+						node = "b111477b-8e83-520b-b830-89a3fdfef484"
+					}
+				]
+				sound_start = [
+					{
+						event = 0
+						id = "9384aa4f-0c63-5e34-a6d8-63a4bca79548:0"
+						node = "9384aa4f-0c63-5e34-a6d8-63a4bca79548"
+					}
+				]
+				sound_stop = [
+					{
+						event = 0
+						id = "ca56e410-ad5e-5517-a7f2-7558af997d1e:0"
+						node = "ca56e410-ad5e-5517-a7f2-7558af997d1e"
+					}
+				]
+				stopped = [
+					{
+						event = 2
+						id = "b111477b-8e83-520b-b830-89a3fdfef484:2"
+						node = "b111477b-8e83-520b-b830-89a3fdfef484"
+					}
+				]
 			}
 			type = "level_story"
 			variable_values = {
@@ -488193,6 +488359,22 @@ flow = {
 				time = {
 					type = "float"
 				}
+			}
+			out_events = {
+				played = [
+					{
+						event = 3
+						id = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7:3"
+						node = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7"
+					}
+				]
+				stopped = [
+					{
+						event = 2
+						id = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7:2"
+						node = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7"
+					}
+				]
 			}
 			type = "level_story"
 			variable_values = {
@@ -492522,6 +492704,22 @@ flow = {
 					type = "float"
 				}
 			}
+			out_events = {
+				played = [
+					{
+						event = 3
+						id = "55e5921f-de91-5b8f-a333-75bf76575bc5:3"
+						node = "55e5921f-de91-5b8f-a333-75bf76575bc5"
+					}
+				]
+				stopped = [
+					{
+						event = 2
+						id = "55e5921f-de91-5b8f-a333-75bf76575bc5:2"
+						node = "55e5921f-de91-5b8f-a333-75bf76575bc5"
+					}
+				]
+			}
 			type = "level_story"
 			variable_values = {
 				loop_end = null
@@ -493616,8 +493814,14 @@ flow = {
 			in_event_index = [
 				"disable"
 				"enable"
+				"lua_on_damage_taken"
 				"lua_on_death"
 			]
+			in_variables = {
+				current_health = {
+					type = "float"
+				}
+			}
 			out_event_index = [
 				"broken"
 			]
@@ -493637,6 +493841,7 @@ flow = {
 			}
 			type = "level_unit"
 			variable_values = {
+				current_health = null
 				set_unit = {
 					id = "5f0de434-d288-57f2-b81e-43e53ca1adcc"
 				}
@@ -494001,8 +494206,14 @@ flow = {
 			in_event_index = [
 				"disable"
 				"enable"
+				"lua_on_damage_taken"
 				"lua_on_death"
 			]
+			in_variables = {
+				current_health = {
+					type = "float"
+				}
+			}
 			out_event_index = [
 				"broken"
 			]
@@ -494022,6 +494233,7 @@ flow = {
 			}
 			type = "level_unit"
 			variable_values = {
+				current_health = null
 				set_unit = {
 					id = "31366adb-5da5-5989-bce6-2cdb71263f9a"
 				}
@@ -494757,8 +494969,14 @@ flow = {
 			in_event_index = [
 				"disable"
 				"enable"
+				"lua_on_damage_taken"
 				"lua_on_death"
 			]
+			in_variables = {
+				current_health = {
+					type = "float"
+				}
+			}
 			out_event_index = [
 				"broken"
 			]
@@ -494778,6 +494996,7 @@ flow = {
 			}
 			type = "level_unit"
 			variable_values = {
+				current_health = null
 				set_unit = {
 					id = "387bffc9-1ab7-56ef-96e2-1e3380ac1c14"
 				}
@@ -497899,8 +498118,14 @@ flow = {
 			in_event_index = [
 				"disable"
 				"enable"
+				"lua_on_damage_taken"
 				"lua_on_death"
 			]
+			in_variables = {
+				current_health = {
+					type = "float"
+				}
+			}
 			out_event_index = [
 				"broken"
 			]
@@ -497920,6 +498145,7 @@ flow = {
 			}
 			type = "level_unit"
 			variable_values = {
+				current_health = null
 				set_unit = {
 					id = "4af2caa4-d6aa-596c-9747-b78e0ed614a2"
 				}
@@ -498124,6 +498350,22 @@ flow = {
 				time = {
 					type = "float"
 				}
+			}
+			out_events = {
+				played = [
+					{
+						event = 3
+						id = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635:3"
+						node = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635"
+					}
+				]
+				stopped = [
+					{
+						event = 2
+						id = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635:2"
+						node = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635"
+					}
+				]
 			}
 			type = "level_story"
 			variable_values = {
@@ -677846,8 +678088,8 @@ stories = [
 					0
 					0
 					-12.061432
-					1e-06
-					1e-06
+					1E-06
+					1E-06
 					-12.061432
 					0
 					0
@@ -678402,7 +678644,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.502747
@@ -678433,14 +678675,14 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
-					2e-06
-					1e-06
-					1e-06
-					2e-06
-					1e-06
+					2E-06
+					1E-06
+					1E-06
+					2E-06
+					1E-06
 					0
 				]
 			}
@@ -678544,8 +678786,8 @@ stories = [
 					0
 					0
 					-16.839699
-					-2e-06
-					-2e-06
+					-2E-06
+					-2E-06
 					-16.839699
 					0
 					-3.799005
@@ -678622,7 +678864,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					-0.687643
@@ -678663,7 +678905,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					-0.638165
@@ -678892,7 +679134,7 @@ stories = [
 					0
 					0
 					0
-					-3e-06
+					-3E-06
 					0.216865
 					1.985836
 					1.985836
@@ -678928,7 +679170,7 @@ stories = [
 					0
 					-1.393228
 					0
-					3e-06
+					3E-06
 					-1.278705
 					0.861883
 					0.861883
@@ -679189,7 +679431,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					1.056231
@@ -679215,7 +679457,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					-0.779107
@@ -679297,7 +679539,7 @@ stories = [
 					0
 					0
 					-13.666862
-					-3e-06
+					-3E-06
 					0
 				]
 			}
@@ -679345,7 +679587,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					-0.032567
@@ -679371,7 +679613,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					-0.474957
@@ -679501,7 +679743,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					-0.032567
@@ -679527,7 +679769,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					-0.474957
@@ -679674,10 +679916,10 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
-					-3e-06
+					-3E-06
 					-0.471862
 					-0.471862
 					-0.588249
@@ -679705,7 +679947,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					0.576356
@@ -679860,7 +680102,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.140016
@@ -679891,7 +680133,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					0.094507
@@ -680046,7 +680288,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.140016
@@ -680077,7 +680319,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					0.094507
@@ -680249,7 +680491,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.140016
@@ -680285,7 +680527,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					0.094507
@@ -687666,7 +687908,7 @@ stories = [
 					0
 					0
 					1.056005
-					2e-06
+					2E-06
 					0
 					1.056005
 					0
@@ -687697,7 +687939,7 @@ stories = [
 					0
 					0
 					-0.807447
-					-1e-06
+					-1E-06
 					0
 					-0.807447
 					0
@@ -688041,7 +688283,7 @@ stories = [
 					-0.119224
 					0
 					1.022023
-					3e-06
+					3E-06
 					0
 				]
 			}
@@ -688072,7 +688314,7 @@ stories = [
 					0.037246
 					0
 					-1.05854
-					-2e-06
+					-2E-06
 					0
 				]
 			}
@@ -688103,7 +688345,7 @@ stories = [
 					0.895268
 					0
 					2.772435
-					1e-06
+					1E-06
 					0
 				]
 			}
@@ -688469,7 +688711,7 @@ stories = [
 					0.83624
 					0
 					-0.045317
-					-1e-06
+					-1E-06
 					0
 				]
 			}
@@ -688505,7 +688747,7 @@ stories = [
 					0.91785
 					0
 					1.227256
-					1e-06
+					1E-06
 					0
 				]
 			}
@@ -688710,7 +688952,7 @@ stories = [
 					-0.23084
 					-0.23084
 					-0.887697
-					-1e-06
+					-1E-06
 					0
 				]
 			}
@@ -688751,7 +688993,7 @@ stories = [
 					0.78519
 					0.78519
 					0.742152
-					-3e-06
+					-3E-06
 					0
 				]
 			}
@@ -689213,7 +689455,7 @@ stories = [
 					-0.808921
 					-0.808921
 					-0.776628
-					2e-06
+					2E-06
 					0
 				]
 			}
@@ -689393,7 +689635,7 @@ stories = [
 					0.843985
 					0
 					0.010908
-					1e-06
+					1E-06
 					0
 				]
 			}
@@ -689429,7 +689671,7 @@ stories = [
 					0.903939
 					0
 					1.173392
-					-2e-06
+					-2E-06
 					0
 				]
 			}
