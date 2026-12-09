@@ -71,6 +71,9 @@ end)
 
 -- Players with this mod
 
+-- The game makes LobbyInternal when the network starts, after mods load. So its functions are hooked by its name, and
+-- VMF hooks them once it exists.
+
 -- Returns a lobby's hash, or this player's own hash if the lobby has the second hash made from it.
 local function as_own_hash(hash)
 	local own_hash = LobbySetup.network_hash()
@@ -79,7 +82,7 @@ local function as_own_hash(hash)
 end
 
 -- The lobbies the lobby finder gets from Steam
-mod:hook(LobbyInternal, "get_lobby", function (func, ...)
+mod:hook("LobbyInternal", "get_lobby", function (func, ...)
 	local lobby_data = func(...)
 
 	if lobby_data.network_hash then
@@ -101,7 +104,7 @@ mod:hook(LobbyClient, "lobby_data", function (func, self, key, ...)
 end)
 
 -- A lobby's whole data by its id, which invites and joins through the friends list start from
-mod:hook(LobbyInternal, "get_lobby_data_from_id", function (func, ...)
+mod:hook("LobbyInternal", "get_lobby_data_from_id", function (func, ...)
 	local lobby_data = func(...)
 
 	if lobby_data and lobby_data.network_hash then
@@ -112,7 +115,7 @@ mod:hook(LobbyInternal, "get_lobby_data_from_id", function (func, ...)
 end)
 
 -- A lobby's data by its id, which the loading screen checks the hash in
-mod:hook(LobbyInternal, "get_lobby_data_from_id_by_key", function (func, id, key, ...)
+mod:hook("LobbyInternal", "get_lobby_data_from_id_by_key", function (func, id, key, ...)
 	local value = func(id, key, ...)
 
 	if key == "network_hash" and value then
@@ -124,7 +127,7 @@ end)
 
 -- Quickplay asks Steam for lobbies with this player's hash only, and Steam can't be asked for one of two hashes. So
 -- Steam isn't asked for the hash. The lobby finder still drops the lobbies with another hash.
-mod:hook(LobbyInternal, "add_filter_requirements", function (func, requirements, ...)
+mod:hook("LobbyInternal", "add_filter_requirements", function (func, requirements, ...)
 	requirements.filters.network_hash = nil
 
 	return func(requirements, ...)
