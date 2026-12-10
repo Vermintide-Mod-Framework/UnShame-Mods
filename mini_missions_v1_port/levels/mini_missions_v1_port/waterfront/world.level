@@ -178804,341 +178804,63 @@ editor_metadata = {
 		HiddenLayers = [
 		]
 		HiddenObjects = [
-			"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
-			"b40adc48-67cb-46ab-a989-f6cb947a2dff"
-			"231223d6-86e6-51d2-beec-6ea304d36a5a"
-			"d7ed9af3-c603-5a10-8e43-36195b8f56a7"
-			"c724e821-3c9f-5aee-a1e5-f74e675b2e15"
-			"66caa9dc-377a-5743-8bd4-2b50efce6c9f"
 			"2a1112f6-cbd1-5028-b597-8fe5c3db7830"
-			"54d3626e-f6ca-5f01-b34a-b65387d886df"
-			"0693b9b7-a5b0-50d6-a670-7e9e03b457e8"
-			"7cc48ce0-fdf8-5f5d-bdaf-47a7ecfdb2f2"
-			"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
-			"30883526-c62f-5946-9f62-f77c58cb2b94"
-			"13cb2441-6f88-5832-9ed4-0f7972090dc3"
-			"4a395f71-49f5-57e7-951e-47533dcee9ff"
-			"f5aee883-8c1f-5493-a279-f288d3ce70ad"
-			"9c22417c-57c2-5032-86b0-10b49903d277"
-			"ee0e6285-0db9-5b13-8040-ab58f4efef82"
-			"a399b1e9-1180-54e5-8ddb-8d2c0d1f033c"
-			"9e2d3e89-f13e-56fd-9999-2e2769fb8c07"
-			"84341933-0760-53ff-a736-0762830149eb"
-			"d265bd43-ac22-5831-bc8a-50722802c258"
-			"e54303bf-d441-5f0d-a625-578c94355d03"
-			"7b67dfff-15b7-5d82-a706-c0207993ac55"
-			"f39248d9-946d-5d65-8f4c-cbd70f02ba89"
-			"e28e1e65-9bb1-5fdf-8d42-016809e1b85f"
-			"a469d6c0-7b56-50fc-b9e7-954b55c44a18"
-			"de212fe8-55a7-5d4b-b0d7-062d12621e83"
-			"5d191a72-59d5-5ebf-a824-74a41f2227c4"
-			"092d29c0-3f7a-5806-9074-8dff5628a95d"
-			"fb163067-dd93-56bc-9151-85a7a1ab758c"
-			"2bf0a90b-5783-5c34-9409-d341d1de840d"
-			"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
-			"0720060c-624a-5607-b20a-f954549abc0a"
-			"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
-			"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
-			"6cf1bb23-627d-58d9-87b8-7ace74c12611"
-			"4f29b47a-e712-525c-b3d7-2f771de4559a"
-			"0cb400fa-6b16-5381-9fd9-f08f6641e817"
-			"4c280074-b492-5d35-b7b3-622cedb2f1c5"
-			"1ed55f3a-0eb8-55c1-8796-5daa60c38ca8"
-			"5a4f650d-6d38-5a89-b38d-5a39bca4eb84"
-			"b183d71d-7ea5-5546-b925-af88e7999936"
-			"9944862a-525d-5cd3-bb3e-42ca75bd829e"
-			"3c7fc220-3ff4-5ef3-8456-4f3da5ee0dbf"
-			"5a4a767c-be90-5da8-b56a-39365a77b23b"
-			"ba5f0a05-bb65-5b19-962e-afcb06c2fbfb"
-			"f279d1f5-e671-5892-9b39-29c0793b68a0"
-			"fc8194c2-72a2-5882-800f-b96b1cfff988"
-			"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
-			"163f9d50-c17b-52bf-bc7d-591b13dcdbbb"
-			"f3113dec-b516-55dd-b522-fb0abe984e99"
-			"9da523bf-c86e-572c-99e3-6425d47d2aab"
-			"cd6e839e-c5f1-524c-b8a1-7a8115adca2d"
-			"b5506642-e051-51e1-9d05-5fec47fe1892"
-			"4d29147c-6bfa-5f1a-b5ff-d1e0a5106113"
-			"bbe6df97-fe14-59e1-b3af-75c593db8f63"
-			"cb811f68-b7d7-5159-baae-28c896f29232"
-			"c8ebe0a1-4970-54d3-83e3-247f81a22d13"
-			"8e7196de-aa0a-569a-b3b8-181c0d6bf955"
-			"7ae08dba-6678-593f-a401-8f50bdafb346"
-			"4e6c9830-d988-5567-8c8c-e5a58f891797"
-			"0d608aa5-e228-5578-aefe-cd2d11c8a798"
-			"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
-			"6350cf8e-7649-52d3-bdb2-e80de88b684d"
-			"51317489-a0ed-5188-868b-830c6c7443f6"
-			"33940349-d54b-50c5-b489-80daa34a86c9"
-			"b7447923-4b9d-5a42-942b-cd3bd72283eb"
-			"411d68c6-bc38-5002-9690-4574213f3674"
-			"46cf1158-e636-5d4d-962a-1b08107d0cd4"
-			"85beb887-41be-5016-9b65-038888951048"
-			"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
-			"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
-			"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
-			"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
-			"870d9924-1a74-52c2-a1e7-b4271749ea2f"
-			"4727a011-7221-5a39-ae40-ad331e022ebe"
-			"4cefec04-644b-5a84-9713-88ab66b40efd"
-			"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
+			"790099fd-1902-5dcb-ab90-3888d46ff4b5"
 			"598c276b-b6a7-5e8d-940b-37f731c58889"
 			"f0a3a98c-5535-52e4-9524-39b7e87d0979"
-			"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
-			"5e967ec0-c16b-53fc-8b12-2aa284452626"
-			"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
-			"af25b389-06f7-5287-923b-c56799fea339"
-			"794da1cc-4e9a-54de-900f-8bc200915c7c"
-			"d329890e-767e-525c-b057-1fa1352fd95f"
-			"f01c926d-29ab-5252-a371-63b21919be2c"
-			"5b0b773d-7775-5540-8248-b303621364df"
-			"b5b678cc-c73b-56b1-8dd0-166fdb30c9c8"
-			"a38230fc-2b96-50ea-9311-25016d8f116a"
-			"18829426-84d4-5bb4-9b8d-680bed90ae97"
-			"b9967d33-93e4-5bfe-b008-42e6ddc7fa8b"
-			"8764f4de-414e-5674-8cc2-2f20ba36e313"
-			"7b0662e6-ea6a-55d2-8d85-d9eccd20f78f"
-			"1c695302-c35c-5636-b9a6-c4bc40981086"
-			"d611af3f-4405-5fb8-a21e-7b614be26577"
-			"38122633-14f4-5994-8c46-fda4e5608480"
-			"5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-			"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
-			"901057a7-5a86-57ac-b135-cee83f3bdc7b"
-			"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
-			"e63b198e-391d-5af1-bffe-32cb993f72b5"
-			"fc0c4264-6316-5d3d-a3af-7e6a964c3df4"
-			"27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
-			"60dc25d9-3fd4-53fe-8d58-9d479c97241c"
-			"99d7ec36-2c9f-50a7-ba1e-d7ea37809bce"
-			"29b202b9-0b64-54bc-a80d-423e3804fd3a"
+			"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
+			"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
+			"24f35684-da89-5d51-8753-02e1c1fb7ddf"
+			"0720060c-624a-5607-b20a-f954549abc0a"
+			"54d3626e-f6ca-5f01-b34a-b65387d886df"
+			"7314cb57-c4fc-5f8a-8278-1adefea522a2"
+			"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
+			"ee0e6285-0db9-5b13-8040-ab58f4efef82"
+			"10a4a138-2460-57ef-ae23-8415a1548dfc"
+			"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
 		]
 		LastHiddenObjects = [
 			[
-				"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
-			]
-			[
-				"b40adc48-67cb-46ab-a989-f6cb947a2dff"
-			]
-			[
-				"231223d6-86e6-51d2-beec-6ea304d36a5a"
-				"d7ed9af3-c603-5a10-8e43-36195b8f56a7"
-				"c724e821-3c9f-5aee-a1e5-f74e675b2e15"
-			]
-			[
-				"66caa9dc-377a-5743-8bd4-2b50efce6c9f"
-			]
-			[
 				"2a1112f6-cbd1-5028-b597-8fe5c3db7830"
-				"54d3626e-f6ca-5f01-b34a-b65387d886df"
-				"0693b9b7-a5b0-50d6-a670-7e9e03b457e8"
-				"7cc48ce0-fdf8-5f5d-bdaf-47a7ecfdb2f2"
-				"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
-				"30883526-c62f-5946-9f62-f77c58cb2b94"
-				"13cb2441-6f88-5832-9ed4-0f7972090dc3"
-				"4a395f71-49f5-57e7-951e-47533dcee9ff"
-				"f5aee883-8c1f-5493-a279-f288d3ce70ad"
-				"9c22417c-57c2-5032-86b0-10b49903d277"
-				"ee0e6285-0db9-5b13-8040-ab58f4efef82"
-				"a399b1e9-1180-54e5-8ddb-8d2c0d1f033c"
-				"9e2d3e89-f13e-56fd-9999-2e2769fb8c07"
-				"84341933-0760-53ff-a736-0762830149eb"
-				"d265bd43-ac22-5831-bc8a-50722802c258"
-				"e54303bf-d441-5f0d-a625-578c94355d03"
-				"7b67dfff-15b7-5d82-a706-c0207993ac55"
-				"f39248d9-946d-5d65-8f4c-cbd70f02ba89"
-				"e28e1e65-9bb1-5fdf-8d42-016809e1b85f"
-				"a469d6c0-7b56-50fc-b9e7-954b55c44a18"
-				"de212fe8-55a7-5d4b-b0d7-062d12621e83"
-				"5d191a72-59d5-5ebf-a824-74a41f2227c4"
-				"092d29c0-3f7a-5806-9074-8dff5628a95d"
-				"fb163067-dd93-56bc-9151-85a7a1ab758c"
-				"2bf0a90b-5783-5c34-9409-d341d1de840d"
-				"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
-				"0720060c-624a-5607-b20a-f954549abc0a"
-				"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
-				"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
-				"6cf1bb23-627d-58d9-87b8-7ace74c12611"
-				"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
-				"4f29b47a-e712-525c-b3d7-2f771de4559a"
-				"0cb400fa-6b16-5381-9fd9-f08f6641e817"
-				"4c280074-b492-5d35-b7b3-622cedb2f1c5"
-				"1ed55f3a-0eb8-55c1-8796-5daa60c38ca8"
-				"5a4f650d-6d38-5a89-b38d-5a39bca4eb84"
-				"b183d71d-7ea5-5546-b925-af88e7999936"
-				"9944862a-525d-5cd3-bb3e-42ca75bd829e"
-				"3c7fc220-3ff4-5ef3-8456-4f3da5ee0dbf"
-				"5a4a767c-be90-5da8-b56a-39365a77b23b"
-				"ba5f0a05-bb65-5b19-962e-afcb06c2fbfb"
-				"f279d1f5-e671-5892-9b39-29c0793b68a0"
-				"fc8194c2-72a2-5882-800f-b96b1cfff988"
-				"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
-				"163f9d50-c17b-52bf-bc7d-591b13dcdbbb"
-				"f3113dec-b516-55dd-b522-fb0abe984e99"
-				"9da523bf-c86e-572c-99e3-6425d47d2aab"
-				"cd6e839e-c5f1-524c-b8a1-7a8115adca2d"
-				"b5506642-e051-51e1-9d05-5fec47fe1892"
-				"4d29147c-6bfa-5f1a-b5ff-d1e0a5106113"
-				"bbe6df97-fe14-59e1-b3af-75c593db8f63"
-				"cb811f68-b7d7-5159-baae-28c896f29232"
-				"c8ebe0a1-4970-54d3-83e3-247f81a22d13"
-				"8e7196de-aa0a-569a-b3b8-181c0d6bf955"
-				"7ae08dba-6678-593f-a401-8f50bdafb346"
-				"4e6c9830-d988-5567-8c8c-e5a58f891797"
-				"0d608aa5-e228-5578-aefe-cd2d11c8a798"
-				"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
-				"6350cf8e-7649-52d3-bdb2-e80de88b684d"
-				"51317489-a0ed-5188-868b-830c6c7443f6"
-				"33940349-d54b-50c5-b489-80daa34a86c9"
-				"b7447923-4b9d-5a42-942b-cd3bd72283eb"
-				"411d68c6-bc38-5002-9690-4574213f3674"
-				"46cf1158-e636-5d4d-962a-1b08107d0cd4"
-				"85beb887-41be-5016-9b65-038888951048"
-				"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
-				"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
-				"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
-				"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
-				"870d9924-1a74-52c2-a1e7-b4271749ea2f"
-				"4727a011-7221-5a39-ae40-ad331e022ebe"
-				"4cefec04-644b-5a84-9713-88ab66b40efd"
-				"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
+			]
+			[
+				"790099fd-1902-5dcb-ab90-3888d46ff4b5"
+			]
+			[
 				"598c276b-b6a7-5e8d-940b-37f731c58889"
-				"f0a3a98c-5535-52e4-9524-39b7e87d0979"
-				"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
-				"5e967ec0-c16b-53fc-8b12-2aa284452626"
-				"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
-				"af25b389-06f7-5287-923b-c56799fea339"
-				"794da1cc-4e9a-54de-900f-8bc200915c7c"
-				"d329890e-767e-525c-b057-1fa1352fd95f"
-				"f01c926d-29ab-5252-a371-63b21919be2c"
-				"5b0b773d-7775-5540-8248-b303621364df"
-				"b5b678cc-c73b-56b1-8dd0-166fdb30c9c8"
-				"a38230fc-2b96-50ea-9311-25016d8f116a"
-				"18829426-84d4-5bb4-9b8d-680bed90ae97"
-				"b9967d33-93e4-5bfe-b008-42e6ddc7fa8b"
-				"8764f4de-414e-5674-8cc2-2f20ba36e313"
-				"7b0662e6-ea6a-55d2-8d85-d9eccd20f78f"
-				"1c695302-c35c-5636-b9a6-c4bc40981086"
-				"d611af3f-4405-5fb8-a21e-7b614be26577"
-				"38122633-14f4-5994-8c46-fda4e5608480"
-				"5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-				"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
-				"901057a7-5a86-57ac-b135-cee83f3bdc7b"
-				"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
-				"e63b198e-391d-5af1-bffe-32cb993f72b5"
 			]
 			[
-				"2a1112f6-cbd1-5028-b597-8fe5c3db7830"
-				"54d3626e-f6ca-5f01-b34a-b65387d886df"
-				"0693b9b7-a5b0-50d6-a670-7e9e03b457e8"
-				"7cc48ce0-fdf8-5f5d-bdaf-47a7ecfdb2f2"
-				"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
-				"30883526-c62f-5946-9f62-f77c58cb2b94"
-				"13cb2441-6f88-5832-9ed4-0f7972090dc3"
-				"4a395f71-49f5-57e7-951e-47533dcee9ff"
-				"f5aee883-8c1f-5493-a279-f288d3ce70ad"
-				"9c22417c-57c2-5032-86b0-10b49903d277"
-				"ee0e6285-0db9-5b13-8040-ab58f4efef82"
-				"a399b1e9-1180-54e5-8ddb-8d2c0d1f033c"
-				"9e2d3e89-f13e-56fd-9999-2e2769fb8c07"
-				"84341933-0760-53ff-a736-0762830149eb"
-				"d265bd43-ac22-5831-bc8a-50722802c258"
-				"e54303bf-d441-5f0d-a625-578c94355d03"
-				"7b67dfff-15b7-5d82-a706-c0207993ac55"
-				"f39248d9-946d-5d65-8f4c-cbd70f02ba89"
-				"e28e1e65-9bb1-5fdf-8d42-016809e1b85f"
-				"a469d6c0-7b56-50fc-b9e7-954b55c44a18"
-				"de212fe8-55a7-5d4b-b0d7-062d12621e83"
-				"5d191a72-59d5-5ebf-a824-74a41f2227c4"
-				"092d29c0-3f7a-5806-9074-8dff5628a95d"
-				"fb163067-dd93-56bc-9151-85a7a1ab758c"
-				"2bf0a90b-5783-5c34-9409-d341d1de840d"
-				"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
-				"0720060c-624a-5607-b20a-f954549abc0a"
-				"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
-				"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
-				"6cf1bb23-627d-58d9-87b8-7ace74c12611"
-				"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
-				"4f29b47a-e712-525c-b3d7-2f771de4559a"
-				"0cb400fa-6b16-5381-9fd9-f08f6641e817"
-				"4c280074-b492-5d35-b7b3-622cedb2f1c5"
-				"1ed55f3a-0eb8-55c1-8796-5daa60c38ca8"
-				"5a4f650d-6d38-5a89-b38d-5a39bca4eb84"
-				"b183d71d-7ea5-5546-b925-af88e7999936"
-				"9944862a-525d-5cd3-bb3e-42ca75bd829e"
-				"3c7fc220-3ff4-5ef3-8456-4f3da5ee0dbf"
-				"5a4a767c-be90-5da8-b56a-39365a77b23b"
-				"ba5f0a05-bb65-5b19-962e-afcb06c2fbfb"
-				"f279d1f5-e671-5892-9b39-29c0793b68a0"
-				"fc8194c2-72a2-5882-800f-b96b1cfff988"
+				"f0a3a98c-5535-52e4-9524-39b7e87d0979"
+			]
+			[
 				"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
-				"163f9d50-c17b-52bf-bc7d-591b13dcdbbb"
-				"f3113dec-b516-55dd-b522-fb0abe984e99"
-				"9da523bf-c86e-572c-99e3-6425d47d2aab"
-				"cd6e839e-c5f1-524c-b8a1-7a8115adca2d"
-				"b5506642-e051-51e1-9d05-5fec47fe1892"
-				"4d29147c-6bfa-5f1a-b5ff-d1e0a5106113"
-				"bbe6df97-fe14-59e1-b3af-75c593db8f63"
-				"cb811f68-b7d7-5159-baae-28c896f29232"
-				"c8ebe0a1-4970-54d3-83e3-247f81a22d13"
-				"8e7196de-aa0a-569a-b3b8-181c0d6bf955"
-				"7ae08dba-6678-593f-a401-8f50bdafb346"
-				"4e6c9830-d988-5567-8c8c-e5a58f891797"
-				"0d608aa5-e228-5578-aefe-cd2d11c8a798"
-				"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
-				"6350cf8e-7649-52d3-bdb2-e80de88b684d"
-				"51317489-a0ed-5188-868b-830c6c7443f6"
-				"33940349-d54b-50c5-b489-80daa34a86c9"
-				"b7447923-4b9d-5a42-942b-cd3bd72283eb"
-				"411d68c6-bc38-5002-9690-4574213f3674"
-				"46cf1158-e636-5d4d-962a-1b08107d0cd4"
-				"85beb887-41be-5016-9b65-038888951048"
-				"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
-				"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
-				"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
+			]
+			[
+				"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
+			]
+			[
+				"24f35684-da89-5d51-8753-02e1c1fb7ddf"
+			]
+			[
+				"0720060c-624a-5607-b20a-f954549abc0a"
+			]
+			[
+				"54d3626e-f6ca-5f01-b34a-b65387d886df"
+			]
+			[
+				"7314cb57-c4fc-5f8a-8278-1adefea522a2"
+			]
+			[
+				"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
+			]
+			[
+				"ee0e6285-0db9-5b13-8040-ab58f4efef82"
+			]
+			[
+				"10a4a138-2460-57ef-ae23-8415a1548dfc"
+			]
+			[
 				"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
-				"870d9924-1a74-52c2-a1e7-b4271749ea2f"
-				"4727a011-7221-5a39-ae40-ad331e022ebe"
-				"4cefec04-644b-5a84-9713-88ab66b40efd"
-				"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
-				"598c276b-b6a7-5e8d-940b-37f731c58889"
-				"f0a3a98c-5535-52e4-9524-39b7e87d0979"
-				"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
-				"5e967ec0-c16b-53fc-8b12-2aa284452626"
-				"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
-				"af25b389-06f7-5287-923b-c56799fea339"
-				"794da1cc-4e9a-54de-900f-8bc200915c7c"
-				"d329890e-767e-525c-b057-1fa1352fd95f"
-				"f01c926d-29ab-5252-a371-63b21919be2c"
-				"5b0b773d-7775-5540-8248-b303621364df"
-				"b5b678cc-c73b-56b1-8dd0-166fdb30c9c8"
-				"a38230fc-2b96-50ea-9311-25016d8f116a"
-				"18829426-84d4-5bb4-9b8d-680bed90ae97"
-				"b9967d33-93e4-5bfe-b008-42e6ddc7fa8b"
-				"8764f4de-414e-5674-8cc2-2f20ba36e313"
-				"7b0662e6-ea6a-55d2-8d85-d9eccd20f78f"
-				"1c695302-c35c-5636-b9a6-c4bc40981086"
-				"d611af3f-4405-5fb8-a21e-7b614be26577"
-				"38122633-14f4-5994-8c46-fda4e5608480"
-				"5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-				"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
-				"901057a7-5a86-57ac-b135-cee83f3bdc7b"
-				"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
-				"e63b198e-391d-5af1-bffe-32cb993f72b5"
-			]
-			[
-				"fc0c4264-6316-5d3d-a3af-7e6a964c3df4"
-			]
-			[
-				"27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
-			]
-			[
-				"60dc25d9-3fd4-53fe-8d58-9d479c97241c"
-			]
-			[
-				"99d7ec36-2c9f-50a7-ba1e-d7ea37809bce"
-			]
-			[
-				"29b202b9-0b64-54bc-a80d-423e3804fd3a"
 			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/waterfront/environment/waterfront"
@@ -207854,7 +207576,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 21.015038
+			InterestPointDistance = 16.224516
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -207863,19 +207585,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -50.989685
-				Y = 28.209949
-				Z = 2.303432
+				X = 15.266665
+				Y = -12.473783
+				Z = 8.288607
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.352372
-				X = 0.13264
-				Y = -0.326359
-				Z = 0.867024
+				W = 0.108443
+				X = -0.014066
+				Y = -0.127883
+				Z = 0.985742
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.1973
+			TranslationSpeed = 0.44385
 		}
 	}
 	Triggers = [
@@ -354660,7 +354382,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 406.352203
+				distance_through_level = 406.352142
 			}
 			StoryOverridePoses = {
 			}
@@ -354701,7 +354423,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 409.263184
+				distance_through_level = 409.263123
 			}
 			StoryOverridePoses = {
 			}
@@ -355102,7 +354824,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 409.263184
+				distance_through_level = 409.263123
 			}
 			StoryOverridePoses = {
 			}
@@ -408347,7 +408069,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 404.549469
+				distance_through_level = 404.549377
 			}
 			StoryOverridePoses = {
 			}
@@ -408470,7 +408192,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 409.263184
+				distance_through_level = 409.263123
 			}
 			StoryOverridePoses = {
 			}
@@ -408593,7 +408315,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 409.263184
+				distance_through_level = 409.263123
 			}
 			StoryOverridePoses = {
 			}
@@ -410661,47 +410383,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "a13b1596-cafd-544a-9b83-3d2cadecb025"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_door_01_3"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/doors/generic_door_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -34.4989624023438
-				Y = 3.92240595817566
-				Z = 3.38528299331665
-			}
-			Rot = {
-				W = -0.167447000741959
-				X = 0
-				Y = 0
-				Z = 0.985880970954895
-			}
-			Scl = {
-				X = 1.5
-				Y = 1.5
-				Z = 1.5
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/doors/generic_door_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "472386f9-acd6-51ac-b02e-37f430f3d3ba"
 			Layer = "Default"
 			Lights = {
@@ -411957,48 +411638,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "7314cb57-c4fc-5f8a-8278-1adefea522a2"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "merchant_house_medium_roof_segment_8x4_02_87"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 87.5660552978516
-				Y = 14.7627763748169
-				Z = 8.87765026092529
-			}
-			Rot = {
-				W = -0.750646948814392
-				X = -0.235825002193451
-				Y = -0.346688002347946
-				Z = 0.510610997676849
-			}
-			Scl = {
-				X = 0.914292931556702
-				Y = 0.914292931556702
-				Z = 0.914292931556702
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				smart_object_id = "1d12ad3a-14c4-4dd3-a629-b21c43b82764"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
-		}
-		{
-			Cameras = {
-			}
 			Id = "1cc6c403-eae1-58f9-8d61-dd68c2ce2be8"
 			Layer = "Default"
 			Lights = {
@@ -412077,47 +411716,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/rubble/rubble_05"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a7c211ef-876b-534f-a7de-7afa189bae50"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_door_01_1"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/doors/generic_door_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 68.8536529541016
-				Y = -17.2302780151367
-				Z = 0.538356006145477
-			}
-			Rot = {
-				W = -0.56343799829483
-				X = 0
-				Y = 0
-				Z = -0.826157987117767
-			}
-			Scl = {
-				X = 1.5
-				Y = 1.5
-				Z = 1.5
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/doors/generic_door_01"
 		}
 		{
 			Cameras = {
@@ -449384,47 +448982,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_02_38"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -23.4377994537354
-				Y = 18.2411880493164
-				Z = 9.1059398651123
-			}
-			Rot = {
-				W = 0.137924998998642
-				X = 0.906314969062805
-				Y = -0.186927005648613
-				Z = -0.353027015924454
-			}
-			Scl = {
-				X = 0.959536969661713
-				Y = 0.959536969661713
-				Z = 0.959536969661713
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_02"
-		}
-		{
-			Cameras = {
-			}
 			Id = "d655374e-62db-5221-ba77-e7a6fa0d7cdd"
 			Layer = "Default"
 			Lights = {
@@ -449463,129 +449020,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/docks/docks_wood_scaffold_02"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_40"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -24.1158809661865
-				Y = 20.1266670227051
-				Z = 7.86236000061035
-			}
-			Rot = {
-				W = -0.438088983297348
-				X = 0.45754000544548
-				Y = -0.209232002496719
-				Z = 0.744955003261566
-			}
-			Scl = {
-				X = 1.45939898490906
-				Y = 1.45939898490906
-				Z = 1.45939898490906
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_42"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -24.4483547210693
-				Y = 16.2499866485596
-				Z = 10.3660001754761
-			}
-			Rot = {
-				W = -0.806339979171753
-				X = 0.261853009462357
-				Y = -0.513504028320313
-				Z = 0.132519990205765
-			}
-			Scl = {
-				X = 1.6057550907135
-				Y = 1.6057550907135
-				Z = 1.6057550907135
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-		}
-		{
-			Cameras = {
-			}
-			Id = "f079f9fa-cc7a-5879-adea-3d76eb8b1899"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_43"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -25.1719493865967
-				Y = 17.0804748535156
-				Z = 7.33208894729614
-			}
-			Rot = {
-				W = -0.578193008899689
-				X = 0.522332906723022
-				Y = 0.25457301735878
-				Z = 0.572759985923767
-			}
-			Scl = {
-				X = 1.6057550907135
-				Y = 1.6057550907135
-				Z = 1.6057550907135
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
 		}
 		{
 			Cameras = {
@@ -449702,47 +449136,6 @@ editor_metadata = {
 				X = 2.00444102287292
 				Y = 2.00444102287292
 				Z = 2.00444102287292
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-		}
-		{
-			Cameras = {
-			}
-			Id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_vt1_5916"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -23.1618061065674
-				Y = 18.955774307251
-				Z = 6.31803894042969
-			}
-			Rot = {
-				W = -0.794122040271759
-				X = 0.205651983618736
-				Y = -0.505308985710144
-				Z = 0.267841994762421
-			}
-			Scl = {
-				X = 1.45939898490906
-				Y = 1.45939898490906
-				Z = 1.45939898490906
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
@@ -452461,7 +451854,7 @@ editor_metadata = {
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				speed_boost_potion = false
 			}
 			StoryOverridePoses = {
@@ -452645,7 +452038,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -453105,7 +452498,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -453151,7 +452544,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 			}
 			StoryOverridePoses = {
 			}
@@ -453469,7 +452862,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo_small = true
-				percentage_through_level = 0.544062
+				percentage_through_level = 0.544063
 			}
 			StoryOverridePoses = {
 			}
@@ -453515,7 +452908,7 @@ editor_metadata = {
 				fire_grenade_t2 = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 			}
@@ -453708,7 +453101,7 @@ editor_metadata = {
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				speed_boost_potion = false
 			}
 			StoryOverridePoses = {
@@ -453756,7 +453149,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 			}
@@ -454090,7 +453483,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.345875
+				percentage_through_level = 0.345876
 			}
 			StoryOverridePoses = {
 			}
@@ -454262,7 +453655,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 			}
 			StoryOverridePoses = {
 			}
@@ -454305,7 +453698,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 			}
 			StoryOverridePoses = {
 			}
@@ -454907,7 +454300,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.675767
+				percentage_through_level = 0.675768
 			}
 			StoryOverridePoses = {
 			}
@@ -455035,7 +454428,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.621574
+				percentage_through_level = 0.621575
 			}
 			StoryOverridePoses = {
 			}
@@ -455121,7 +454514,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 			}
 			StoryOverridePoses = {
 			}
@@ -455164,7 +454557,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 			}
 			StoryOverridePoses = {
 			}
@@ -455320,7 +454713,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 0.496524
+				percentage_through_level = 0.496525
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -455650,7 +455043,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
-				percentage_through_level = 0.496524
+				percentage_through_level = 0.496525
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -455699,7 +455092,7 @@ editor_metadata = {
 				fire_grenade_t2 = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 			}
@@ -455748,7 +455141,7 @@ editor_metadata = {
 				damage_boost_potion = false
 				first_aid_kit = false
 				healing_draught = false
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				speed_boost_potion = false
 			}
 			StoryOverridePoses = {
@@ -471745,7 +471138,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
-				percentage_through_level = 1.16684
+				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -472550,47 +471943,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "b40adc48-67cb-46ab-a989-f6cb947a2dff"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_01_vt1_001"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -52.483505
-				Y = 20.457193
-				Z = 13.11937
-			}
-			Rot = {
-				W = -0.167449
-				X = 0
-				Y = 0
-				Z = 0.985881
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "b40adc48-67cb-46ab-a989-f6cb947a2dff"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "b0749f32-ca9c-4370-a55a-66a2a0a6e141"
 			Layer = "Default"
 			Lights = {
@@ -472928,6 +472280,342 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "levels/mini_missions_v1_port/units/whitebox_cube_1x1_invis_ledges"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_vt1_5916"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -23.1618061065674
+				Y = 18.955774307251
+				Z = 6.31803894042969
+			}
+			Rot = {
+				W = -0.794122040271759
+				X = 0.205651983618736
+				Y = -0.505308985710144
+				Z = 0.267841994762421
+			}
+			Scl = {
+				X = 1.45939898490906
+				Y = 1.45939898490906
+				Z = 1.45939898490906
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_42"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -24.4483547210693
+				Y = 16.2499866485596
+				Z = 10.3660001754761
+			}
+			Rot = {
+				W = -0.806339979171753
+				X = 0.261853009462357
+				Y = -0.513504028320313
+				Z = 0.132519990205765
+			}
+			Scl = {
+				X = 1.6057550907135
+				Y = 1.6057550907135
+				Z = 1.6057550907135
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "docks_wood_scaffold_02_38"
+			OverridePoses = {
+			}
+			Path = "units/architecture/docks/docks_wood_scaffold_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -23.4377994537354
+				Y = 18.2411880493164
+				Z = 9.1059398651123
+			}
+			Rot = {
+				W = 0.137924998998642
+				X = 0.906314969062805
+				Y = -0.186927005648613
+				Z = -0.353027015924454
+			}
+			Scl = {
+				X = 0.959536969661713
+				Y = 0.959536969661713
+				Z = 0.959536969661713
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/docks/docks_wood_scaffold_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_40"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -24.1158809661865
+				Y = 20.1266670227051
+				Z = 7.86236000061035
+			}
+			Rot = {
+				W = -0.438088983297348
+				X = 0.45754000544548
+				Y = -0.209232002496719
+				Z = 0.744955003261566
+			}
+			Scl = {
+				X = 1.45939898490906
+				Y = 1.45939898490906
+				Z = 1.45939898490906
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		}
+		{
+			Cameras = {
+			}
+			Id = "f079f9fa-cc7a-5879-adea-3d76eb8b1899"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_43"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -25.1719493865967
+				Y = 17.0804748535156
+				Z = 7.33208894729614
+			}
+			Rot = {
+				W = -0.578193008899689
+				X = 0.522332906723022
+				Y = 0.25457301735878
+				Z = 0.572759985923767
+			}
+			Scl = {
+				X = 1.6057550907135
+				Y = 1.6057550907135
+				Z = 1.6057550907135
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a13b1596-cafd-544a-9b83-3d2cadecb025"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_door_01_3"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/doors/generic_door_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -34.4989624023438
+				Y = 3.92240595817566
+				Z = 3.38528299331665
+			}
+			Rot = {
+				W = -0.167447000741959
+				X = 0
+				Y = 0
+				Z = 0.985880970954895
+			}
+			Scl = {
+				X = 1.5
+				Y = 1.5
+				Z = 1.5
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/generic/doors/generic_door_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7314cb57-c4fc-5f8a-8278-1adefea522a2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "merchant_house_medium_roof_segment_8x4_02_87"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 87.5660552978516
+				Y = 14.7627763748169
+				Z = 8.87765026092529
+			}
+			Rot = {
+				W = -0.750646948814392
+				X = -0.235825002193451
+				Y = -0.346688002347946
+				Z = 0.510610997676849
+			}
+			Scl = {
+				X = 0.914292931556702
+				Y = 0.914292931556702
+				Z = 0.914292931556702
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				smart_object_id = "1d12ad3a-14c4-4dd3-a629-b21c43b82764"
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a7c211ef-876b-534f-a7de-7afa189bae50"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_door_01_1"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/doors/generic_door_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 68.8536529541016
+				Y = -17.2302780151367
+				Z = 0.538356006145477
+			}
+			Rot = {
+				W = -0.56343799829483
+				X = 0
+				Y = 0
+				Z = -0.826157987117767
+			}
+			Scl = {
+				X = 1.5
+				Y = 1.5
+				Z = 1.5
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/generic/doors/generic_door_01"
 		}
 	]
 	Volumes = [
@@ -802865,7 +802553,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 406.352203
+			distance_through_level = 406.352142
 		}
 		id = "42cc8e06-8ace-5358-a133-e7d514e4863b"
 		lights = {
@@ -802896,7 +802584,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 409.263184
+			distance_through_level = 409.263123
 		}
 		id = "64924bae-a31d-5486-b2a5-081a2211717b"
 		lights = {
@@ -803197,7 +802885,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 409.263184
+			distance_through_level = 409.263123
 		}
 		id = "ad6941eb-499d-5c82-919f-8eea58262d9a"
 		lights = {
@@ -843245,7 +842933,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 404.549469
+			distance_through_level = 404.549377
 		}
 		id = "98aab01d-700d-5dd0-bdca-0055c90846bb"
 		lights = {
@@ -843338,7 +843026,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 409.263184
+			distance_through_level = 409.263123
 		}
 		id = "3ef9efa8-d6f9-5280-b8d8-61a853a9b9f1"
 		lights = {
@@ -843431,7 +843119,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 409.263184
+			distance_through_level = 409.263123
 		}
 		id = "0e3c45d8-ef09-5122-b836-993bc6e9867b"
 		lights = {
@@ -845013,37 +844701,6 @@ units = [
 		data = {
 			gwnavgenexcluded = true
 		}
-		id = "a13b1596-cafd-544a-9b83-3d2cadecb025"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_door_01_3"
-		pos = [
-			-34.4989624023438
-			3.92240595817566
-			3.38528299331665
-		]
-		rot = [
-			0
-			0
-			0.985880970954895
-			-0.167447000741959
-		]
-		scl = [
-			1.5
-			1.5
-			1.5
-		]
-		type = "units/architecture/generic/doors/generic_door_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
 		id = "472386f9-acd6-51ac-b02e-37f430f3d3ba"
 		lights = {
 		}
@@ -845988,38 +845645,6 @@ units = [
 		}
 		data = {
 			gwnavgenexcluded = true
-			smart_object_id = "1d12ad3a-14c4-4dd3-a629-b21c43b82764"
-		}
-		id = "7314cb57-c4fc-5f8a-8278-1adefea522a2"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "merchant_house_medium_roof_segment_8x4_02_87"
-		pos = [
-			87.5660552978516
-			14.7627763748169
-			8.87765026092529
-		]
-		rot = [
-			-0.235825002193451
-			-0.346688002347946
-			0.510610997676849
-			-0.750646948814392
-		]
-		scl = [
-			0.914292931556702
-			0.914292931556702
-			0.914292931556702
-		]
-		type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
 		}
 		id = "1cc6c403-eae1-58f9-8d61-dd68c2ce2be8"
 		lights = {
@@ -846076,37 +845701,6 @@ units = [
 			1
 		]
 		type = "units/props/rubble/rubble_05"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
-		id = "a7c211ef-876b-534f-a7de-7afa189bae50"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_door_01_1"
-		pos = [
-			68.8536529541016
-			-17.2302780151367
-			0.538356006145477
-		]
-		rot = [
-			0
-			0
-			-0.826157987117767
-			-0.56343799829483
-		]
-		scl = [
-			1.5
-			1.5
-			1.5
-		]
-		type = "units/architecture/generic/doors/generic_door_01"
 	}
 	{
 		cameras = {
@@ -874585,37 +874179,6 @@ units = [
 		}
 		data = {
 			gwnavgenexcluded = true
-		}
-		id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_02_38"
-		pos = [
-			-23.4377994537354
-			18.2411880493164
-			9.1059398651123
-		]
-		rot = [
-			0.906314969062805
-			-0.186927005648613
-			-0.353027015924454
-			0.137924998998642
-		]
-		scl = [
-			0.959536969661713
-			0.959536969661713
-			0.959536969661713
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
 			smart_object_id = "d655374e-62db-5221-ba77-e7a6fa0d7cdd"
 		}
 		id = "d655374e-62db-5221-ba77-e7a6fa0d7cdd"
@@ -874642,99 +874205,6 @@ units = [
 			1
 		]
 		type = "units/architecture/docks/docks_wood_scaffold_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
-		id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_40"
-		pos = [
-			-24.1158809661865
-			20.1266670227051
-			7.86236000061035
-		]
-		rot = [
-			0.45754000544548
-			-0.209232002496719
-			0.744955003261566
-			-0.438088983297348
-		]
-		scl = [
-			1.45939898490906
-			1.45939898490906
-			1.45939898490906
-		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
-		id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_42"
-		pos = [
-			-24.4483547210693
-			16.2499866485596
-			10.3660001754761
-		]
-		rot = [
-			0.261853009462357
-			-0.513504028320313
-			0.132519990205765
-			-0.806339979171753
-		]
-		scl = [
-			1.6057550907135
-			1.6057550907135
-			1.6057550907135
-		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
-		id = "f079f9fa-cc7a-5879-adea-3d76eb8b1899"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_43"
-		pos = [
-			-25.1719493865967
-			17.0804748535156
-			7.33208894729614
-		]
-		rot = [
-			0.522332906723022
-			0.25457301735878
-			0.572759985923767
-			-0.578193008899689
-		]
-		scl = [
-			1.6057550907135
-			1.6057550907135
-			1.6057550907135
-		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
 	}
 	{
 		cameras = {
@@ -874826,37 +874296,6 @@ units = [
 			2.00444102287292
 			2.00444102287292
 			2.00444102287292
-		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
-		id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_vt1_5916"
-		pos = [
-			-23.1618061065674
-			18.955774307251
-			6.31803894042969
-		]
-		rot = [
-			0.205651983618736
-			-0.505308985710144
-			0.267841994762421
-			-0.794122040271759
-		]
-		scl = [
-			1.45939898490906
-			1.45939898490906
-			1.45939898490906
 		]
 		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
 	}
@@ -876911,7 +876350,7 @@ units = [
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			speed_boost_potion = false
 		}
 		id = "3f796f90-fa75-5fe8-a240-7266b18c07df"
@@ -877055,7 +876494,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -877415,7 +876854,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -877451,7 +876890,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 		}
 		id = "fa0593b7-ef69-5e61-bfba-0bec5428c4ee"
 		lights = {
@@ -877699,7 +877138,7 @@ units = [
 		}
 		data = {
 			all_ammo_small = true
-			percentage_through_level = 0.544062
+			percentage_through_level = 0.544063
 		}
 		id = "7ab4b571-10a8-54f0-bb07-c7ef0bd49b85"
 		lights = {
@@ -877735,7 +877174,7 @@ units = [
 			fire_grenade_t2 = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 		}
@@ -877888,7 +877327,7 @@ units = [
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			speed_boost_potion = false
 		}
 		id = "4af953f2-01b6-5a5c-80d5-c60f51cb1f86"
@@ -877926,7 +877365,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 		}
@@ -878190,7 +877629,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.345875
+			percentage_through_level = 0.345876
 		}
 		id = "b98a53e4-c19a-57ad-8885-44d1e7a050fb"
 		lights = {
@@ -878322,7 +877761,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 		}
 		id = "9df11cae-127c-56de-858d-16332ad33809"
 		lights = {
@@ -878355,7 +877794,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 		}
 		id = "7285b230-dcbf-599e-8fab-3e348317b2a0"
 		lights = {
@@ -878817,7 +878256,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.675767
+			percentage_through_level = 0.675768
 		}
 		id = "98ae9df4-b9a9-5dc5-a754-64e07549536e"
 		lights = {
@@ -878915,7 +878354,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.621574
+			percentage_through_level = 0.621575
 		}
 		id = "768629b2-b24d-5f9d-b9f0-39619e81b1e9"
 		lights = {
@@ -878981,7 +878420,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 		}
 		id = "07830c65-b32b-5bd8-a236-6d71e4bd0612"
 		lights = {
@@ -879014,7 +878453,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 		}
 		id = "d7ba6b25-454b-5a33-8b91-e9e6073c216e"
 		lights = {
@@ -879140,7 +878579,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 0.496524
+			percentage_through_level = 0.496525
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -879400,7 +878839,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
-			percentage_through_level = 0.496524
+			percentage_through_level = 0.496525
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -879439,7 +878878,7 @@ units = [
 			fire_grenade_t2 = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 		}
@@ -879478,7 +878917,7 @@ units = [
 			damage_boost_potion = false
 			first_aid_kit = false
 			healing_draught = false
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			speed_boost_potion = false
 		}
 		id = "4f04aa8f-0875-5b87-aa1d-d439154d0619"
@@ -891947,7 +891386,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
-			percentage_through_level = 1.16684
+			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -892602,37 +892041,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b40adc48-67cb-46ab-a989-f6cb947a2dff"
-		}
-		id = "b40adc48-67cb-46ab-a989-f6cb947a2dff"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_01_vt1_001"
-		pos = [
-			-52.483505
-			20.457193
-			13.11937
-		]
-		rot = [
-			0
-			0
-			0.985881
-			-0.167449
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			smart_object_id = "dd5149e8-60a0-588f-b069-2f7ed335c54f"
 		}
 		id = "b0749f32-ca9c-4370-a55a-66a2a0a6e141"
@@ -892892,6 +892300,262 @@ units = [
 			1.470899
 		]
 		type = "levels/mini_missions_v1_port/units/whitebox_cube_1x1_invis_ledges"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_vt1_5916"
+		pos = [
+			-23.1618061065674
+			18.955774307251
+			6.31803894042969
+		]
+		rot = [
+			0.205651983618736
+			-0.505308985710144
+			0.267841994762421
+			-0.794122040271759
+		]
+		scl = [
+			1.45939898490906
+			1.45939898490906
+			1.45939898490906
+		]
+		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_42"
+		pos = [
+			-24.4483547210693
+			16.2499866485596
+			10.3660001754761
+		]
+		rot = [
+			0.261853009462357
+			-0.513504028320313
+			0.132519990205765
+			-0.806339979171753
+		]
+		scl = [
+			1.6057550907135
+			1.6057550907135
+			1.6057550907135
+		]
+		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+		}
+		id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "docks_wood_scaffold_02_38"
+		pos = [
+			-23.4377994537354
+			18.2411880493164
+			9.1059398651123
+		]
+		rot = [
+			0.906314969062805
+			-0.186927005648613
+			-0.353027015924454
+			0.137924998998642
+		]
+		scl = [
+			0.959536969661713
+			0.959536969661713
+			0.959536969661713
+		]
+		type = "units/architecture/docks/docks_wood_scaffold_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_40"
+		pos = [
+			-24.1158809661865
+			20.1266670227051
+			7.86236000061035
+		]
+		rot = [
+			0.45754000544548
+			-0.209232002496719
+			0.744955003261566
+			-0.438088983297348
+		]
+		scl = [
+			1.45939898490906
+			1.45939898490906
+			1.45939898490906
+		]
+		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "f079f9fa-cc7a-5879-adea-3d76eb8b1899"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_43"
+		pos = [
+			-25.1719493865967
+			17.0804748535156
+			7.33208894729614
+		]
+		rot = [
+			0.522332906723022
+			0.25457301735878
+			0.572759985923767
+			-0.578193008899689
+		]
+		scl = [
+			1.6057550907135
+			1.6057550907135
+			1.6057550907135
+		]
+		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "a13b1596-cafd-544a-9b83-3d2cadecb025"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_door_01_3"
+		pos = [
+			-34.4989624023438
+			3.92240595817566
+			3.38528299331665
+		]
+		rot = [
+			0
+			0
+			0.985880970954895
+			-0.167447000741959
+		]
+		scl = [
+			1.5
+			1.5
+			1.5
+		]
+		type = "units/architecture/generic/doors/generic_door_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			smart_object_id = "1d12ad3a-14c4-4dd3-a629-b21c43b82764"
+			umbra_no_occ = true
+		}
+		id = "7314cb57-c4fc-5f8a-8278-1adefea522a2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "merchant_house_medium_roof_segment_8x4_02_87"
+		pos = [
+			87.5660552978516
+			14.7627763748169
+			8.87765026092529
+		]
+		rot = [
+			-0.235825002193451
+			-0.346688002347946
+			0.510610997676849
+			-0.750646948814392
+		]
+		scl = [
+			0.914292931556702
+			0.914292931556702
+			0.914292931556702
+		]
+		type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "a7c211ef-876b-534f-a7de-7afa189bae50"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_door_01_1"
+		pos = [
+			68.8536529541016
+			-17.2302780151367
+			0.538356006145477
+		]
+		rot = [
+			0
+			0
+			-0.826157987117767
+			-0.56343799829483
+		]
+		scl = [
+			1.5
+			1.5
+			1.5
+		]
+		type = "units/architecture/generic/doors/generic_door_01"
 	}
 	{
 		cameras = {
