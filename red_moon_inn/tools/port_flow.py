@@ -91,11 +91,13 @@ LEFT_OUT = {'flow_callback_dice_increase', 'flow_callback_increment_goal_mission
 
 # Vermintide 1's types of flow variables, and Vermintide 2's names for them
 VARIABLE_TYPES = {1: 'unit', 4: 'vector3', 5: 'float', 6: 'bool', 7: 'string'}
-EDITOR_TYPES = {'unit': 'Unit', 'vector3': 'Vector3', 'float': 'Float', 'bool': 'Bool', 'string': 'String'}
+EDITOR_TYPES = {'unit': 'Unit', 'vector3': 'Vector3', 'float': 'Float', 'bool': 'Bool', 'string': 'String',
+                'instance_id': 'InstanceId'}
 IN_VARIABLE_CLASSES = {'unit': 'InVariableUnit', 'vector3': 'InVariableVector3', 'float': 'InVariableFloat',
-                       'bool': 'InVariableBoolean', 'string': 'InVariableString'}
+                       'bool': 'InVariableBoolean', 'string': 'InVariableString', 'instance_id': 'InVariableInstanceId'}
 OUT_VARIABLE_CLASSES = {'unit': 'OutVariableUnit', 'vector3': 'OutVariableVector3', 'float': 'OutVariableFloat',
-                        'bool': 'OutVariableBoolean', 'string': 'OutVariableString'}
+                        'bool': 'OutVariableBoolean', 'string': 'OutVariableString',
+                        'instance_id': 'OutVariableInstanceId'}
 # A unit flow's external inputs, by their node type
 EXTERNAL_INPUTS = {'external_input_string': 'string', 'external_input_numeric': 'float',
                    'external_input_boolean': 'bool', 'external_input_unit': 'unit'}
@@ -295,6 +297,9 @@ class FlowPort:
 
             if node_type == LEVEL_UNIT:
                 self.outputs[w[2]] = (k, 'Unit', 'unit')
+            elif node_type == STORY:
+                # The id of the story the node plays, which the networked story nodes are given
+                self.outputs[w[8]] = (k, 'StoryId', 'instance_id')
             elif node_type == COUNTER:
                 self.outputs[w[4]] = (k, 'Value', 'float')
             elif node_type == RANDOM_NUMERIC:
@@ -1039,7 +1044,8 @@ def fill_values(level, converted):
 
 def add_story_events(level, converted, stories, editor_stories):
     """Gives a level's stories and story nodes the converted flow's story events: each story's event tracks and keys
-    (in the editor's stories and the level's), each story node's out events, and their connections. Nodes and stories
+    (in the editor's stories and the level's), each story node's out events, and their connections, with the
+    connections of each story node's story id. Nodes and stories
     are found by id, so the flow has to be converted under the name the level's flow was converted under. The flow the
     game runs is not changed: the editor writes it when the level is saved. Returns lines saying what was added."""
     flow = level['editor_metadata']['Flow']
@@ -1057,18 +1063,28 @@ def add_story_events(level, converted, stories, editor_stories):
 
     links = {(c['FromNode'], c['FromItem'], c['ToNode'], c['ToItem']) for c in flow['Connections']
              if c['Class'] == 'Stingray.Flow.EventConnection'}
+    # An input takes one variable connection, so an input that has one already is left as it is
+    connected_inputs = {(c['ToNode'], c['ToItem']) for c in flow['Connections']
+                        if c['Class'] == 'Stingray.Flow.VariableConnection'}
 
     for c in converted['Connections']:
         link = (c.get('FromNode'), c.get('FromItem'), c.get('ToNode'), c.get('ToItem'))
 
-        if c['Class'] != 'Stingray.Flow.EventConnection' or c['FromNode'] not in story_nodes or link in links:
+        if c.get('FromNode') not in story_nodes or c['FromNode'] not in nodes or c['ToNode'] not in nodes:
             continue
 
-        if c['FromNode'] not in nodes or c['ToNode'] not in nodes:
+        if c['Class'] == 'Stingray.Flow.EventConnection':
+            if link in links:
+                continue
+            links.add(link)
+        elif c['Class'] == 'Stingray.Flow.VariableConnection':
+            if (c['ToNode'], c['ToItem']) in connected_inputs:
+                continue
+            connected_inputs.add((c['ToNode'], c['ToItem']))
+        else:
             continue
 
         flow['Connections'].append(dict(c))
-        links.add(link)
         added.append('Connection: %s %s to %s %s' % link)
 
     for editor_story in editor_stories:

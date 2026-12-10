@@ -97,7 +97,7 @@ has to be saved in the editor afterwards. Script nodes become Vermintide 2's nod
 2 doesn't have is left out and listed. The graph is laid out in a row for each event that starts something, in a group titled
 after it. Each part is only written into a level that doesn't have it yet; `--layout-only` lays out the graph a level already
 has, and changes nothing else. `--story-events` gives a level's stories and story nodes their timed events and connections,
-for a level converted before the port wrote them:
+and each story node's story id link to its networked story node, for a level converted before the port wrote them:
 
     python port_flow.py "<Vermintide 1>" "<Modding Tools Content>/content" "<Vermintide 2 SDK>" vt1_strings.txt <package> <level> <world.level> --level-resource levels/<mod>/<name>/world
 

@@ -534,6 +534,12 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   `bell_sound`.
 - [x] For the user in the editor: reload the level and save it, which writes the flow the game runs. Saved by the
   user (2026-12-09). The ferry's story node in the game flow has all six events and its Played and Stopped connections.
+- [x] The next run crashed as the level started (2026-12-10): "bad argument #1 to 'length'" in
+  `NetworkedFlowStateManager.flow_cb_has_played_networked_story`. Each Networked Story node is now told its story has
+  played, and it reads the story's id from its StoryId input. That input had no connection: the port didn't know a
+  story node's story id output (word 8 of a Vermintide 1 story node) or Vermintide 1's instance id type (10). It knows
+  both now, and `--story-events` linked the five story nodes' StoryId to their Networked Story nodes, as stock levels do.
+- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
 - [ ] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
 
 ## Wheat and Chaff

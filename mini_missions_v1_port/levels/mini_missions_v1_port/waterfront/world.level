@@ -8840,6 +8840,51 @@ editor_metadata = {
 				ToItem = "HasStopped"
 				ToNode = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635"
 			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "StoryId"
+				FromNode = "c2d71fe4-04e9-5a34-af76-9ede9ff35ca8"
+				Id = "c5da8e38-7c1d-53d9-a46b-660ddae5c2a5"
+				ToItem = "StoryId"
+				ToNode = "55e5921f-de91-5b8f-a333-75bf76575bc5"
+				Type = "InstanceId"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "StoryId"
+				FromNode = "8531bbbf-1f80-5567-8342-3b0d930e509e"
+				Id = "30870ef3-9983-5bee-b325-4d5ef58ab884"
+				ToItem = "StoryId"
+				ToNode = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f"
+				Type = "InstanceId"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "StoryId"
+				FromNode = "1536e184-624c-5a6b-94ad-1bbfcdaf9e3d"
+				Id = "41d52641-1d4b-5607-99b9-b720cd84f968"
+				ToItem = "StoryId"
+				ToNode = "1bd71e6f-a02b-54bd-a5d4-bc3378f19635"
+				Type = "InstanceId"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "StoryId"
+				FromNode = "925a4468-21a4-5ab5-8155-8d28b348ee95"
+				Id = "78664175-2b60-52bf-a518-60a112cb5435"
+				ToItem = "StoryId"
+				ToNode = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7"
+				Type = "InstanceId"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "StoryId"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "d839f43a-ecb8-5335-8d82-592184c81388"
+				ToItem = "StoryId"
+				ToNode = "b111477b-8e83-520b-b830-89a3fdfef484"
+				Type = "InstanceId"
+			}
 		]
 		Groups = [
 			{
@@ -179277,9 +179322,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180214,9 +180259,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180737,9 +180782,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -183696,9 +183741,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -185564,8 +185609,8 @@ editor_metadata = {
 					Time = 1.166667
 					TrackId = null
 					Value0 = -12.061432
-					Value1 = 1E-06
-					Value2 = 1E-06
+					Value1 = 1e-06
+					Value2 = 1e-06
 					Value3 = 0
 				}
 				{
@@ -186268,7 +186313,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186313,7 +186358,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186328,9 +186373,9 @@ editor_metadata = {
 					Step = false
 					Time = 0.9
 					TrackId = null
-					Value0 = 2E-06
-					Value1 = 1E-06
-					Value2 = 1E-06
+					Value0 = 2e-06
+					Value1 = 1e-06
+					Value2 = 1e-06
 					Value3 = 0
 				}
 				{
@@ -186343,8 +186388,8 @@ editor_metadata = {
 					Step = false
 					Time = 1.866667
 					TrackId = null
-					Value0 = 2E-06
-					Value1 = 1E-06
+					Value0 = 2e-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -186494,8 +186539,8 @@ editor_metadata = {
 					Time = 1.1
 					TrackId = null
 					Value0 = -16.839699
-					Value1 = -2E-06
-					Value2 = -2E-06
+					Value1 = -2e-06
+					Value2 = -2e-06
 					Value3 = 0
 				}
 				{
@@ -186628,7 +186673,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186703,7 +186748,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187110,7 +187155,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = 0
 					Value1 = 0
-					Value2 = -3E-06
+					Value2 = -3e-06
 					Value3 = 0
 				}
 				{
@@ -187170,7 +187215,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = -1.393228
 					Value1 = 0
-					Value2 = 3E-06
+					Value2 = 3e-06
 					Value3 = 0
 				}
 				{
@@ -187483,7 +187528,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187513,7 +187558,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187619,7 +187664,7 @@ editor_metadata = {
 					Time = 1.233333
 					TrackId = null
 					Value0 = -13.666862
-					Value1 = -3E-06
+					Value1 = -3e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -187663,7 +187708,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187693,7 +187738,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187843,7 +187888,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187873,7 +187918,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188068,7 +188113,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188083,7 +188128,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.866667
 					TrackId = null
-					Value0 = -3E-06
+					Value0 = -3e-06
 					Value1 = -0.471862
 					Value2 = -0.471862
 					Value3 = 0
@@ -188113,7 +188158,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1E-06
+					Value0 = 1e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188338,7 +188383,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188383,7 +188428,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188608,7 +188653,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188653,7 +188698,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188923,7 +188968,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2E-06
+					Value0 = -2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188983,7 +189028,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2E-06
+					Value0 = 2e-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -191983,9 +192028,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -201954,7 +201999,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = 1.056005
-					Value1 = 2E-06
+					Value1 = 2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -201999,7 +202044,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = -0.807447
-					Value1 = -1E-06
+					Value1 = -1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202509,7 +202554,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.022023
-					Value1 = 3E-06
+					Value1 = 3e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202554,7 +202599,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -1.05854
-					Value1 = -2E-06
+					Value1 = -2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202599,7 +202644,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 2.772435
-					Value1 = 1E-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203169,7 +203214,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.045317
-					Value1 = -1E-06
+					Value1 = -1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203229,7 +203274,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.227256
-					Value1 = 1E-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203604,7 +203649,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.887697
-					Value1 = -1E-06
+					Value1 = -1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203679,7 +203724,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.742152
-					Value1 = -3E-06
+					Value1 = -3e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204489,7 +204534,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.776628
-					Value1 = 2E-06
+					Value1 = 2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204789,7 +204834,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.010908
-					Value1 = 1E-06
+					Value1 = 1e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204849,7 +204894,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.173392
-					Value1 = -2E-06
+					Value1 = -2e-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -207128,9 +207173,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
+				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
-				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -207585,19 +207630,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 15.266665
-				Y = -12.473783
-				Z = 8.288607
+				X = 91.079742
+				Y = 33.910233
+				Z = 7.359807
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.108443
-				X = -0.014066
-				Y = -0.127883
-				Z = 0.985742
+				W = 0.269608
+				X = 0.006875
+				Y = 0.024538
+				Z = 0.962633
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.44385
+			TranslationSpeed = 0.197244
 		}
 	}
 	Triggers = [
@@ -677787,8 +677832,8 @@ stories = [
 					0
 					0
 					-12.061432
-					1E-06
-					1E-06
+					1e-06
+					1e-06
 					-12.061432
 					0
 					0
@@ -678343,7 +678388,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.502747
@@ -678374,14 +678419,14 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
-					2E-06
-					1E-06
-					1E-06
-					2E-06
-					1E-06
+					2e-06
+					1e-06
+					1e-06
+					2e-06
+					1e-06
 					0
 				]
 			}
@@ -678485,8 +678530,8 @@ stories = [
 					0
 					0
 					-16.839699
-					-2E-06
-					-2E-06
+					-2e-06
+					-2e-06
 					-16.839699
 					0
 					-3.799005
@@ -678563,7 +678608,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					-0.687643
@@ -678604,7 +678649,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					-0.638165
@@ -678833,7 +678878,7 @@ stories = [
 					0
 					0
 					0
-					-3E-06
+					-3e-06
 					0.216865
 					1.985836
 					1.985836
@@ -678869,7 +678914,7 @@ stories = [
 					0
 					-1.393228
 					0
-					3E-06
+					3e-06
 					-1.278705
 					0.861883
 					0.861883
@@ -679130,7 +679175,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					1.056231
@@ -679156,7 +679201,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					-0.779107
@@ -679238,7 +679283,7 @@ stories = [
 					0
 					0
 					-13.666862
-					-3E-06
+					-3e-06
 					0
 				]
 			}
@@ -679286,7 +679331,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					-0.032567
@@ -679312,7 +679357,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					-0.474957
@@ -679442,7 +679487,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					-0.032567
@@ -679468,7 +679513,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					-0.474957
@@ -679615,10 +679660,10 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
-					-3E-06
+					-3e-06
 					-0.471862
 					-0.471862
 					-0.588249
@@ -679646,7 +679691,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					1E-06
+					1e-06
 					0
 					0
 					0.576356
@@ -679801,7 +679846,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.140016
@@ -679832,7 +679877,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					0.094507
@@ -679987,7 +680032,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.140016
@@ -680018,7 +680063,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					0.094507
@@ -680190,7 +680235,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					-2E-06
+					-2e-06
 					0
 					0
 					0.140016
@@ -680226,7 +680271,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					2E-06
+					2e-06
 					0
 					0
 					0.094507
@@ -687607,7 +687652,7 @@ stories = [
 					0
 					0
 					1.056005
-					2E-06
+					2e-06
 					0
 					1.056005
 					0
@@ -687638,7 +687683,7 @@ stories = [
 					0
 					0
 					-0.807447
-					-1E-06
+					-1e-06
 					0
 					-0.807447
 					0
@@ -687982,7 +688027,7 @@ stories = [
 					-0.119224
 					0
 					1.022023
-					3E-06
+					3e-06
 					0
 				]
 			}
@@ -688013,7 +688058,7 @@ stories = [
 					0.037246
 					0
 					-1.05854
-					-2E-06
+					-2e-06
 					0
 				]
 			}
@@ -688044,7 +688089,7 @@ stories = [
 					0.895268
 					0
 					2.772435
-					1E-06
+					1e-06
 					0
 				]
 			}
@@ -688410,7 +688455,7 @@ stories = [
 					0.83624
 					0
 					-0.045317
-					-1E-06
+					-1e-06
 					0
 				]
 			}
@@ -688446,7 +688491,7 @@ stories = [
 					0.91785
 					0
 					1.227256
-					1E-06
+					1e-06
 					0
 				]
 			}
@@ -688651,7 +688696,7 @@ stories = [
 					-0.23084
 					-0.23084
 					-0.887697
-					-1E-06
+					-1e-06
 					0
 				]
 			}
@@ -688692,7 +688737,7 @@ stories = [
 					0.78519
 					0.78519
 					0.742152
-					-3E-06
+					-3e-06
 					0
 				]
 			}
@@ -689154,7 +689199,7 @@ stories = [
 					-0.808921
 					-0.808921
 					-0.776628
-					2E-06
+					2e-06
 					0
 				]
 			}
@@ -689334,7 +689379,7 @@ stories = [
 					0.843985
 					0
 					0.010908
-					1E-06
+					1e-06
 					0
 				]
 			}
@@ -689370,7 +689415,7 @@ stories = [
 					0.903939
 					0
 					1.173392
-					-2E-06
+					-2e-06
 					0
 				]
 			}

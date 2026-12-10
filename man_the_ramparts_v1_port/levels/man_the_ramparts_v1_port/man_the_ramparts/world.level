@@ -5968,6 +5968,15 @@ editor_metadata = {
 				ToItem = "In"
 				ToNode = "96bddd5d-e46a-5344-ba9a-f2bc69e3d4d4"
 			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "StoryId"
+				FromNode = "2d26181d-d2ed-5384-afae-744b6a3d4ed4"
+				Id = "cb62dbba-1ec3-5387-be08-ce4ba89ba5ef"
+				ToItem = "StoryId"
+				ToNode = "1d6e6418-0a15-57e0-aa0f-81000d8d4884"
+				Type = "InstanceId"
+			}
 		]
 		Groups = [
 			{

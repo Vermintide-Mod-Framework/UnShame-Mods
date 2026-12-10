@@ -71,7 +71,7 @@ def read_types():
 TYPES = read_types()
 
 # The types of variables
-VARIABLE_TYPES = {1: 'unit', 4: 'vector3', 5: 'float', 6: 'bool', 7: 'string'}
+VARIABLE_TYPES = {1: 'unit', 4: 'vector3', 5: 'float', 6: 'bool', 7: 'string', 10: 'instance_id'}
 
 
 def target(value):

@@ -74,6 +74,9 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   whose name isn't known, `event_09901fa0`), so nothing the flow hangs on them happened. Added in place with
   `port_flow.py --story-events`, with their connections and the stories' Played and Stopped connections (2026-12-08).
   Reload the level in the editor and save it, which writes the flow the game runs.
+- [x] The Played connection to the Networked Story node would crash the level: the node reads the story's id from its
+  StoryId input, which had no connection. `--story-events` linked the story node's StoryId to it, as stock levels do
+  (2026-12-10). This comes in with the same reload and save.
 - [x] Four ported units drew their shadow meshes, untextured, and had collision on them: `unit_304ea682`,
   `unit_86997603`, `unit_de017030` and `unit_e7e33e2c`. Vermintide 1 gives those meshes `shaders/shadow`, which the
   tools didn't know as a shadow material. They're hidden and cast the shadow now (2026-12-10).
