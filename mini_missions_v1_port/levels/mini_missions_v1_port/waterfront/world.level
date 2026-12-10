@@ -411318,7 +411318,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_41"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -411342,10 +411342,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -411359,7 +411360,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5005"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -411383,10 +411384,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -411400,7 +411402,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5006"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -411424,10 +411426,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -411441,7 +411444,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5007"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -411465,10 +411468,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -411482,7 +411486,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5008"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -411506,10 +411510,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -411605,7 +411610,7 @@ editor_metadata = {
 			Name = "merchant_house_medium_roof_segment_8x4_02_vt1_5011"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+			Path = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -411630,10 +411635,11 @@ editor_metadata = {
 			ScriptData = {
 				gwnavgenexcluded = true
 				smart_object_id = "73d9e7ca-02e2-491c-923f5756400963c5"
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+			Type = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
 		}
 		{
 			Cameras = {
@@ -449033,7 +449039,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_66"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -449057,10 +449063,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -449074,7 +449081,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_67"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -449098,10 +449105,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -449115,7 +449123,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_68"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -449139,10 +449147,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -449156,7 +449165,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5917"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -449180,10 +449189,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -449197,7 +449207,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5918"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -449221,10 +449231,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
+				umbra_no_occ = true
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -472293,7 +472304,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_vt1_5916"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -472321,7 +472332,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -472335,7 +472346,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_42"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -472363,7 +472374,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -472418,7 +472429,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_40"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -472446,7 +472457,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -472460,7 +472471,7 @@ editor_metadata = {
 			Name = "generic_rubble_pile_large_01_43"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Path = "units/generic/generic_rubble_pile_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -472488,7 +472499,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
 			Cameras = {
@@ -472544,7 +472555,7 @@ editor_metadata = {
 			Name = "merchant_house_medium_roof_segment_8x4_02_87"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+			Path = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -472573,7 +472584,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+			Type = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
 		}
 		{
 			Cameras = {
@@ -845396,6 +845407,7 @@ units = [
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "2962ab23-8976-57c6-a9d9-f29ddd557d72"
 		lights = {
@@ -845420,13 +845432,14 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "62975030-5a43-5522-84b4-97c406e6795d"
 		lights = {
@@ -845451,13 +845464,14 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "5a345112-3560-5de6-bd80-258f81245dfe"
 		lights = {
@@ -845482,13 +845496,14 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "22169f5b-8b64-5d64-8859-697067b0a6fe"
 		lights = {
@@ -845513,13 +845528,14 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "9d4d3266-9b8e-5711-9259-d78686cac074"
 		lights = {
@@ -845544,7 +845560,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
@@ -845614,6 +845630,7 @@ units = [
 		data = {
 			gwnavgenexcluded = true
 			smart_object_id = "73d9e7ca-02e2-491c-923f5756400963c5"
+			umbra_no_occ = true
 		}
 		id = "86837dcd-3cbf-5a3d-9318-b61f7aae679a"
 		lights = {
@@ -845638,7 +845655,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+		type = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
 	}
 	{
 		cameras = {
@@ -874211,6 +874228,7 @@ units = [
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "59f1246f-e61c-59d1-8929-ed6d45a74af0"
 		lights = {
@@ -874235,13 +874253,14 @@ units = [
 			2.00444102287292
 			2.00444102287292
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "21366dd3-b22b-546e-9d1f-71bea8c53fb6"
 		lights = {
@@ -874266,13 +874285,14 @@ units = [
 			2.00444102287292
 			2.00444102287292
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "716e1778-a33f-585d-8fa9-62f02d3dd96d"
 		lights = {
@@ -874297,13 +874317,14 @@ units = [
 			2.00444102287292
 			2.00444102287292
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "84626733-6ff9-5102-9ec3-a21ac12df524"
 		lights = {
@@ -874328,13 +874349,14 @@ units = [
 			1.28833901882172
 			1.28833901882172
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			gwnavgenexcluded = true
+			umbra_no_occ = true
 		}
 		id = "1a8ba05c-5fea-51fc-b563-2dbe52e0d688"
 		lights = {
@@ -874359,7 +874381,7 @@ units = [
 			1.53047096729279
 			1.53047096729279
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
@@ -892331,7 +892353,7 @@ units = [
 			1.45939898490906
 			1.45939898490906
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
@@ -892363,7 +892385,7 @@ units = [
 			1.6057550907135
 			1.6057550907135
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
@@ -892426,7 +892448,7 @@ units = [
 			1.45939898490906
 			1.45939898490906
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
@@ -892458,7 +892480,7 @@ units = [
 			1.6057550907135
 			1.6057550907135
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/generic_rubble_pile_large_01_no_occluder"
+		type = "units/generic/generic_rubble_pile_large_01"
 	}
 	{
 		cameras = {
@@ -892523,7 +892545,7 @@ units = [
 			0.914292931556702
 			0.914292931556702
 		]
-		type = "levels/mini_missions_v1_port/waterfront/units/merchant_house_medium_roof_segment_8x4_02_no_occluder"
+		type = "units/architecture/merchant/merchant_house_medium_roof_segment_8x4_02"
 	}
 	{
 		cameras = {

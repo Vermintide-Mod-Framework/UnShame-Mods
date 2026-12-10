@@ -518,9 +518,9 @@ create"). Positions are the player's, from the screenshots:
   Vermintide 2 added the box to both. The tunnel end is one visible mesh in both games. Whether Vermintide 1's visible
   meshes occluded isn't known: its compiled units' renderable flags show no bit for it.
   The user asked to match Vermintide 1 only (2026-12-08): the 14 rubble piles and 2 roof segments of the two blockade
-  sets are now the mod's copies, `waterfront/units/generic_rubble_pile_large_01_no_occluder` and
-  `merchant_house_medium_roof_segment_8x4_02_no_occluder`. Each is Vermintide 2's unit with its mesh, whose `occ_mesh`
-  is `not_occluder`. The tunnel end is left as it is.
+  sets don't occlude. The tunnel end is left as it is. They were the mod's copies of the two units first. Since
+  2026-12-10 they are Vermintide 2's units with the script data `umbra_no_occ`, which the engine reads and stock levels
+  set on single units, and the copies are deleted.
 - [ ] For the user in the editor: reload the level, bake Umbra again and save.
 - [ ] For the user in the game: nothing is culled around the two blockades before they fall.
 
