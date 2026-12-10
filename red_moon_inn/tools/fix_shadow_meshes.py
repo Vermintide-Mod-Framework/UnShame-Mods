@@ -1,5 +1,5 @@
 """Gives units that port_unit.py ported before it knew shadow meshes the settings it gives them now: a mesh whose only
-material is default_shadow is hidden and casts the unit's shadow, and has no physics actors. The .unit and .physics are
+material is a shadow material is hidden and casts the unit's shadow, and has no physics actors. The .unit and .physics are
 changed in place; the .bsi is only read.
 
   fix_shadow_meshes.py <unit file> [<unit file> ...]
@@ -7,7 +7,7 @@ changed in place; the .bsi is only read.
 import argparse, os, zlib
 
 import sjson
-from port_unit import SHADOW_MATERIAL, SHADOW_RENDERABLE
+from port_unit import SHADOW_MATERIALS, SHADOW_RENDERABLE
 
 
 def geometry_materials(bsi_path):
@@ -20,7 +20,7 @@ def geometry_materials(bsi_path):
 def fix(unit_path):
     """Fixes one unit. Returns its shadow meshes and the physics actors taken off them."""
     unit = sjson.loads(open(unit_path, encoding='utf8').read())
-    shadow_slots = {slot for slot, material in unit['materials'].items() if material == SHADOW_MATERIAL}
+    shadow_slots = {slot for slot, material in unit['materials'].items() if material in SHADOW_MATERIALS}
     shadows = sorted(name for name, slots in geometry_materials(unit_path[:-len('.unit')] + '.bsi').items()
                      if slots and slots <= shadow_slots)
 

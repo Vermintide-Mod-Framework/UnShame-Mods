@@ -67,9 +67,9 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = false
-		surface_queries = true
+		shadow_caster = true
+		surface_queries = false
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 }

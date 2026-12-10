@@ -74,6 +74,9 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   whose name isn't known, `event_09901fa0`), so nothing the flow hangs on them happened. Added in place with
   `port_flow.py --story-events`, with their connections and the stories' Played and Stopped connections (2026-12-08).
   Reload the level in the editor and save it, which writes the flow the game runs.
+- [x] Four ported units drew their shadow meshes, untextured, and had collision on them: `unit_304ea682`,
+  `unit_86997603`, `unit_de017030` and `unit_e7e33e2c`. Vermintide 1 gives those meshes `shaders/shadow`, which the
+  tools didn't know as a shadow material. They're hidden and cast the shadow now (2026-12-10).
 - [ ] For the user in the editor: open `levels/man_the_ramparts_v1_port/man_the_ramparts/world`, generate the nav mesh
   and ledges, save, then add the three nav Lua files to the mod's package. Look at: the bell (cauldron) and its chains,
   the merged city pieces, and what the missing planes leave empty.

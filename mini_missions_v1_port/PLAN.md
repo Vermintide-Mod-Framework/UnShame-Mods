@@ -444,6 +444,9 @@ port_sounds.py apply).
   building block (`unit_f645a76a`), and gave them collision. It hides them and makes them cast the shadow now, as
   Vermintide 2's units do, and `fix_shadow_meshes.py` fixed the units ported before: this one, Black Powder's three and
   Wheat and Chaff's four (2026-12-07).
+- [x] The ship by the docks (`unit_4208bc71`) still drew its two shadow meshes. Vermintide 1 gives them
+  `shaders/shadow`, the shadow material Vermintide 2's own ferry uses, and the tools only knew `default_shadow`. They
+  know both now, and `fix_shadow_meshes.py` fixed the ship and Man the Ramparts' four units (2026-12-10).
 - [x] The level didn't compile: a flow node made Vermintide 1's effect `e936f0f546e41d3b` (left out, as Vermintide 2
   doesn't have it) 0.5 s into the warehouse cave-in, at -41.09 15.83 2.45, with the ravine rumble sound. The node is
   taken out, and `port_flow.py` leaves out such nodes now (2026-12-07). The cave-in has its sound but no effect.

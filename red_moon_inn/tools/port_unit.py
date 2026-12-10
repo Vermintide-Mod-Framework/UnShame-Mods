@@ -98,8 +98,8 @@ RENDERABLE = {
     'viewport_visible': True,
 }
 
-# A mesh whose only material is this one is a shadow mesh: it isn't drawn, it only casts the unit's shadow
-SHADOW_MATERIAL = 'units/materials/d/default_shadow'
+# A mesh whose only materials are these is a shadow mesh: it isn't drawn, it only casts the unit's shadow
+SHADOW_MATERIALS = {'units/materials/d/default_shadow', 'shaders/shadow'}
 
 # A shadow mesh's settings, as Vermintide 2's units have them
 SHADOW_RENDERABLE = dict(RENDERABLE, shadow_caster=True, surface_queries=False, viewport_visible=False)
@@ -489,7 +489,7 @@ def lod_groups(names):
 def shadow_meshes(unit_data, slot_names, unit_materials):
     """The indices of the unit's shadow meshes."""
     return {k for k, mesh in enumerate(unit_data['meshes'])
-            if all(unit_materials.get(slot_names[mesh['slots'][material]]) == SHADOW_MATERIAL
+            if all(unit_materials.get(slot_names[mesh['slots'][material]]) in SHADOW_MATERIALS
                    for material, _, _ in mesh['batches'])}
 
 

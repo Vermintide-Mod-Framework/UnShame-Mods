@@ -144,10 +144,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = false
-		surface_queries = true
+		shadow_caster = true
+		surface_queries = false
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_de017030_3 = {
 		always_keep = false
@@ -158,10 +158,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = false
-		surface_queries = true
+		shadow_caster = true
+		surface_queries = false
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_de017030_4 = {
 		always_keep = false
@@ -172,10 +172,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = false
-		surface_queries = true
+		shadow_caster = true
+		surface_queries = false
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_de017030_5 = {
 		always_keep = false
@@ -186,9 +186,9 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = false
-		surface_queries = true
+		shadow_caster = true
+		surface_queries = false
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 }

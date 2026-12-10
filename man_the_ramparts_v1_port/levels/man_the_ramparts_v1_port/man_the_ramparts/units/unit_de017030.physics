@@ -32,66 +32,6 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_mesh_2"
-		node = "g_unit_de017030_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_2"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_mesh_3"
-		node = "g_unit_de017030_3"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_3"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_mesh_4"
-		node = "g_unit_de017030_4"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_4"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_mesh_5"
-		node = "g_unit_de017030_5"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_5"
-				template = "simple"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
 		name = "c_detailed_0"
 		node = "g_unit_de017030_0"
 		shapes = [
@@ -113,66 +53,6 @@ actors = [
 			{
 				material = "default"
 				shape = "g_unit_de017030_1"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_2"
-		node = "g_unit_de017030_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_2"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_3"
-		node = "g_unit_de017030_3"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_3"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_4"
-		node = "g_unit_de017030_4"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_4"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_5"
-		node = "g_unit_de017030_5"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_unit_de017030_5"
 				template = "detailed"
 				type = "mesh"
 			}
