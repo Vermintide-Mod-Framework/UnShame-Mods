@@ -519,7 +519,8 @@ create"). Positions are the player's, from the screenshots:
   at the start of the trigger's memory). `port_flow.py` reads it now, and `--fill-values` adds the connections a level
   is missing; the six are connected in place (2026-12-07). Waterfront's flow ids are those of the mod's old name, so
   it is filled with `--level-resource levels/mini-missions-v1-port/waterfront/world`.
-- [ ] For the user in the game: the six voice lines play.
+- [x] For the user in the game: the six voice lines play. They don't (2026-12-13). Porting the sounds is a separate
+  effort, once all levels are done, as the user decided.
 - [x] The game crashed when the flow blended to the environment setting `shipyard_burning_1` ("Failed looking up
   shading environment setting"): the setting was named by its hash, as Vermintide 1's strings don't have the names its
   flow blends to. `convert_environment.py --vt1-level` now names settings from the level's flow, and the settings were
