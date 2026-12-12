@@ -80,9 +80,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.276854
-				0.2006126
-				0.1389704
+				0.1208969
+				0.08760376
+				0.06068576
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
@@ -323,9 +323,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.278319
-				0.1984126
-				0.1397054
+				0.1215367
+				0.08664306
+				0.06100672
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
@@ -566,9 +566,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.1482799
-				0.2257752
-				0.2423819
+				0.06475105
+				0.09859179
+				0.1058436
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
@@ -808,9 +808,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.3014389
-				0.176691
-				0.138307
+				0.1316327
+				0.07715764
+				0.06039607
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
@@ -1049,9 +1049,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.1373268
-				0.1823448
-				0.2967654
+				0.05996803
+				0.07962655
+				0.1295919
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
@@ -1509,9 +1509,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.1513624
-				0.2223233
-				0.2427513
+				0.06609712
+				0.09708441
+				0.1060049
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
@@ -1751,9 +1751,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.1209807
-				0.2317799
-				0.2636764
+				0.05283
+				0.1012139
+				0.1151425
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"

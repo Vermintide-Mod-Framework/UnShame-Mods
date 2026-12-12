@@ -398,6 +398,12 @@ port_sounds.py apply).
   exposure / 0.352: `default` and `shipyard_burning_1` to `_3` 0.0258, `shipyard_burning_4` and `deathzone_warehouse`
   0.0604, `bombdust` 0.0232. `death_zone`, the fade to black, keeps 0.001. Vermintide 1's own exposures don't work in
   Vermintide 2 (found on the inn), so only the ratio is carried over. To check in the game against the loading screen.
+- [x] The sky and the haze stayed pale (2026-12-12). Vermintide 1's `fog_color` is the colour the fog shows (a dark navy
+  in the docks); Vermintide 2's is the fog's albedo, lit by the sun and ambient light. The converter made it as bright
+  as the remake's, and Waterfront's moonlight is about twice the remake's (0.0687 against 0.0300), so its fog came out
+  pale over the distance and the lower sky. Vermintide 1 fogs its sky about as much as the cemetery, so the sky fog is
+  left as it is. As a start for the user to adjust in the editor, every setting's fog albedo but the death zone's is
+  scaled by 0.0300 / 0.0687: `default` is 0.066 0.097 0.106. There is no Vermintide 1 value to carry over here.
 - [x] Terrains: two, `5201a6e809d9e22e` (128 m, 256 samples, at 52.18 -17.03) and `59e02a0e17a42887` (64 m, at -18.78
   -13.38), ported as `waterfront/terrain/waterfront_terrain` and `waterfront_terrain_02`. Most of the level's scatter
   (brick, pebble and hay brushes) stands on them.
