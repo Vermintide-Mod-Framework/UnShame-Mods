@@ -552,6 +552,12 @@ create"). Positions are the player's, from the screenshots:
   own patrol event. A Once node in the flow starts it from both sequences that start `docks_shipyard_stop_event` and
   `docks_warehouse_stop_event`, so it comes with whichever is first. For the user in the editor: reload the level and
   save it, which writes the flow the game runs.
+- [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
+  `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
+  a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is
+  an event route now, as the game's own terror events use (`terror_events_dlc_termite_3.lua`): its 16 waypoints are
+  `event_waypoint` units with `patrol_id = "event_1"`, and the terror event names `event_1` with `spline_type = "event"`.
+  For the user in the editor: generate the paths again, which writes the route into `event_waypoints`.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
