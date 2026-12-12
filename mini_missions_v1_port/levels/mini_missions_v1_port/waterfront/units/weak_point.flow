@@ -5,6 +5,11 @@ nodes = [
 			out = [
 				{
 					event = 0
+					id = "7b4d2f58-8e6a-4c1b-a9d3-4f1e7b2c6a70:0"
+					node = "7b4d2f58-8e6a-4c1b-a9d3-4f1e7b2c6a70"
+				}
+				{
+					event = 0
 					id = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42:0"
 					node = "7a2d4e10-6c8b-4f3a-8e1d-2b9c5f0a3d42"
 				}
