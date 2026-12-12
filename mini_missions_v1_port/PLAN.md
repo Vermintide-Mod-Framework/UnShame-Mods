@@ -996,7 +996,8 @@ asked for each level's name, description, icon, loading screen and other meta to
     writes the PNG, as the Red Moon Inn's tool does for the inn.
   - Waterfront's is the user's screenshot of the port's crane and harbour (2026-12-13),
     `tools/loading_screen_waterfront_source.webp`, made the same way (`make_loading_screen.py <Content folder>
-    waterfront`), with Well Watch's texture settings. Vermintide 1's `loading_screen.dds` is deleted.
+    waterfront`), with Well Watch's texture settings. Vermintide 1's `loading_screen.dds` is deleted. Its lobby
+    browser picture (`small_level_image.png`) is cut from the same screenshot, as Well Watch's is.
 - [x] The levels end as Vermintide 1's do (the user asked, 2026-12-02): when every player who isn't disabled is in an end
   area (Well Watch's closed coach), the level is completed, which sends `lua_level_completed_triggered` to the area's
   unit, and the game is won 0.4 seconds later (Vermintide 1's `game_mode_adventure.lua`). Vermintide 2 is won on the same
