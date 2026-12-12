@@ -512,6 +512,8 @@ create"). Positions are the player's, from the screenshots:
   origin. `weld_unit_meshes.py` moved the 94 corners onto each other. It also splits an edge where another mesh's corner
   sits partway along it, but the water had none once the corners met.
 - [ ] For the user in the game: the harbour water looks as Vermintide 1's.
+- [x] The user's patrol route `roaming_1` is a boss route now, as the user asked (2026-12-12): its 16 waypoints are
+  `boss_waypoint` units with `patrol_id = "boss_1"` and `map_section = 1`, as stock levels have them.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.

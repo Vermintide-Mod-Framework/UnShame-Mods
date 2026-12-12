@@ -475975,10 +475975,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_001"
+			Name = "boss_waypoint_001"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476001,10 +476001,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 10
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476015,10 +476017,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_002"
+			Name = "boss_waypoint_002"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476041,10 +476043,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 20
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476055,10 +476059,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_003"
+			Name = "boss_waypoint_003"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476081,10 +476085,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 30
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476095,10 +476101,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_004"
+			Name = "boss_waypoint_004"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476121,10 +476127,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 40
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476135,10 +476143,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_005"
+			Name = "boss_waypoint_005"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476161,10 +476169,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 50
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476175,10 +476185,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_006"
+			Name = "boss_waypoint_006"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476201,10 +476211,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 60
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476215,10 +476227,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_007"
+			Name = "boss_waypoint_007"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476241,10 +476253,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 70
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476255,10 +476269,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_008"
+			Name = "boss_waypoint_008"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476281,10 +476295,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 80
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476295,10 +476311,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_009"
+			Name = "boss_waypoint_009"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476321,10 +476337,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 90
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476335,10 +476353,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_010"
+			Name = "boss_waypoint_010"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476361,10 +476379,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 100
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476375,10 +476395,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_011"
+			Name = "boss_waypoint_011"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476401,10 +476421,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 110
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476415,10 +476437,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_012"
+			Name = "boss_waypoint_012"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476441,10 +476463,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 120
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476455,10 +476479,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_013"
+			Name = "boss_waypoint_013"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476481,10 +476505,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 130
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476495,10 +476521,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_014"
+			Name = "boss_waypoint_014"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476521,10 +476547,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 140
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476535,10 +476563,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_015"
+			Name = "boss_waypoint_015"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476561,10 +476589,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 150
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
 			Cameras = {
@@ -476575,10 +476605,10 @@ editor_metadata = {
 			}
 			MaterialSlots = {
 			}
-			Name = "patrol_waypoint_016"
+			Name = "boss_waypoint_016"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/boss_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -476601,10 +476631,12 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
+				one_directional = false
 				order = 160
-				patrol_id = "roaming_1"
+				patrol_id = "boss_1"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			Type = "units/hub_elements/boss_waypoint"
 		}
 	]
 	Volumes = [
@@ -899905,8 +899937,10 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 10
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "3f2e0474-dccb-4ff5-b722-1ca7ef412298"
 		lights = {
@@ -899914,7 +899948,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_001"
+		name = "boss_waypoint_001"
 		pos = [
 			87
 			18
@@ -899931,14 +899965,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 20
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "5288a204-94e8-40f7-9774-17741d1c3685"
 		lights = {
@@ -899946,7 +899982,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_002"
+		name = "boss_waypoint_002"
 		pos = [
 			93
 			21
@@ -899963,14 +899999,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 30
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "9981f1a0-34a8-41f5-987f-a1a66b706a97"
 		lights = {
@@ -899978,7 +900016,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_003"
+		name = "boss_waypoint_003"
 		pos = [
 			97
 			12
@@ -899995,14 +900033,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 40
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "73311656-d0a1-42c0-bedb-6aeb5a2ec889"
 		lights = {
@@ -900010,7 +900050,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_004"
+		name = "boss_waypoint_004"
 		pos = [
 			100
 			13
@@ -900027,14 +900067,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 50
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "10070dcc-a925-4b88-9f7f-568b01de5a82"
 		lights = {
@@ -900042,7 +900084,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_005"
+		name = "boss_waypoint_005"
 		pos = [
 			94
 			26
@@ -900059,14 +900101,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 60
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "c27638fc-3ea6-4778-9bdf-bb70fe21ecc1"
 		lights = {
@@ -900074,7 +900118,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_006"
+		name = "boss_waypoint_006"
 		pos = [
 			79
 			17
@@ -900091,14 +900135,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 70
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "1e0f3711-712f-4703-aa99-2ef8ec7431f5"
 		lights = {
@@ -900106,7 +900152,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_007"
+		name = "boss_waypoint_007"
 		pos = [
 			60
 			8
@@ -900123,14 +900169,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 80
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "b7649fd4-e936-4aa2-9dc6-27cc62359ccb"
 		lights = {
@@ -900138,7 +900186,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_008"
+		name = "boss_waypoint_008"
 		pos = [
 			43
 			12
@@ -900155,14 +900203,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 90
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "0dcf26ba-c93d-4399-869f-52244e11f60e"
 		lights = {
@@ -900170,7 +900220,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_009"
+		name = "boss_waypoint_009"
 		pos = [
 			27
 			14
@@ -900187,14 +900237,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 100
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "25c8646e-fe0d-40b8-ad7b-b01ddfec81a7"
 		lights = {
@@ -900202,7 +900254,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_010"
+		name = "boss_waypoint_010"
 		pos = [
 			13
 			13
@@ -900219,14 +900271,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 110
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "50276121-1224-447d-bad3-da44a43ecf88"
 		lights = {
@@ -900234,7 +900288,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_011"
+		name = "boss_waypoint_011"
 		pos = [
 			-4
 			15
@@ -900251,14 +900305,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 120
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "a8468f95-2018-4d17-a134-1b9ad9272ba9"
 		lights = {
@@ -900266,7 +900322,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_012"
+		name = "boss_waypoint_012"
 		pos = [
 			-11
 			34
@@ -900283,14 +900339,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 130
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "31624001-32b4-4e12-ae3a-3df186e52d48"
 		lights = {
@@ -900298,7 +900356,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_013"
+		name = "boss_waypoint_013"
 		pos = [
 			-15
 			45
@@ -900315,14 +900373,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 140
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "dcae90f3-55ad-4c56-8bfa-c969ff46dcdb"
 		lights = {
@@ -900330,7 +900390,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_014"
+		name = "boss_waypoint_014"
 		pos = [
 			-21
 			44
@@ -900347,14 +900407,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 150
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "912c747b-b232-4272-bcaa-616ea953c4ea"
 		lights = {
@@ -900362,7 +900424,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_015"
+		name = "boss_waypoint_015"
 		pos = [
 			-15
 			31
@@ -900379,14 +900441,16 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
+			map_section = 1
+			one_directional = false
 			order = 160
-			patrol_id = "roaming_1"
+			patrol_id = "boss_1"
 		}
 		id = "f9baccb7-1374-429c-8148-f8bd384a6f6f"
 		lights = {
@@ -900394,7 +900458,7 @@ units = [
 		material = ""
 		materials = {
 		}
-		name = "patrol_waypoint_016"
+		name = "boss_waypoint_016"
 		pos = [
 			-13
 			22
@@ -900411,7 +900475,7 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/boss_waypoint"
 	}
 	{
 		cameras = {
