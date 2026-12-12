@@ -408,6 +408,12 @@ port_sounds.py apply).
   The death zone keeps 0. The local lights (the tunnel lantern lights the arch less than in Vermintide 1) are not checked.
 - [x] The user asked for a bit less fog after the ambient change (2026-12-13): both densities are two thirds of what
   they were, 0.055 and 0.23, about 0.0137 per metre at the water.
+- [x] The level was too bright overall with the ambient tint at 6.64 (2026-12-13). The ratio left out the ambient
+  cubemaps (`global_diffuse_map`), which the tint multiplies. Their average brightness, RGBM decoded as
+  `(6 * rgb * a)^2`: Vermintide 1's cemetery 0.00467, its docks (Waterfront's) 0.00323, the remake's baked one (16 bit
+  floats) 0.00313. The ambient on screen is cubemap × tint × exposure; Waterfront's is to the remake's as Vermintide 1's
+  docks' (0.00323 × 2.0 × 0.2015) is to its cemetery's (0.00467 × 0.5 × 0.352), so `default` is
+  0.00313 × 1.66 × 0.045 × 1.584 / (0.00323 × 0.0258) = 4.44, and the other settings half that, 2.22.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1

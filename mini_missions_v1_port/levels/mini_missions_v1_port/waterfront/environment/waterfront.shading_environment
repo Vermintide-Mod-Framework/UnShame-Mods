@@ -26,9 +26,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				3.32
-				3.32
-				3.32
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
@@ -269,9 +269,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				3.32
-				3.32
-				3.32
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
@@ -512,9 +512,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				3.32
-				3.32
-				3.32
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
@@ -754,9 +754,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				3.32
-				3.32
-				3.32
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
@@ -995,9 +995,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				3.32
-				3.32
-				3.32
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
@@ -1455,9 +1455,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				6.64
-				6.64
-				6.64
+				4.44
+				4.44
+				4.44
 			]
 			ambient_tint_top = [
 				0.945706
@@ -1697,9 +1697,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				3.32
-				3.32
-				3.32
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
