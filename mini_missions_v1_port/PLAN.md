@@ -570,6 +570,12 @@ create"). Positions are the player's, from the screenshots:
   `level.lua`. Waterfront uses random conflict directors, and the game's set has beastmen ones (`beastmen`,
   `skaven_beastmen`, `chaos_beastmen`), which the `beastmen` lock otherwise keeps out unless the host owns Winds of
   Magic and has finished its first level.
+- [x] The patrols are northlanders or beastmen, of those the level loaded for its own enemies, as the user asked
+  (2026-12-12): the patrol terror event is a `run_func` step that, for each route, keeps `chaos_warrior_default` and
+  `beastmen_standard` if every breed of theirs is loaded (`is_breed_processed`), picks one at random and spawns it with
+  the game's own `spawn_patrol`. Nothing is loaded for the patrols. With neither loaded (the random directors can be
+  skaven only), the patrols are storm vermin, as the user chose. Custom code: the game's `spawn_patrol` step only takes
+  a fixed list of formations. To check in the game.
 - [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
   `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
   a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is

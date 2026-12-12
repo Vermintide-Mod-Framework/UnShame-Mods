@@ -6,6 +6,66 @@
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
+-- The patrols are northlanders or beastmen, of those the level has loaded for its own enemies. With neither loaded,
+-- they are storm vermin.
+local PATROL_FORMATIONS = {
+	"chaos_warrior_default",
+	"beastmen_standard",
+}
+local FALLBACK_PATROL_FORMATIONS = {
+	"storm_vermin_shields_infront",
+	"storm_vermin_two_column",
+}
+
+-- Whether every breed of a patrol formation, on every difficulty, is loaded for the level. Names that aren't breeds
+-- are left out, as the game leaves them out when it spawns the formation.
+local function formation_is_loaded(formation_name)
+	local enemy_package_loader = Managers.level_transition_handler.enemy_package_loader
+	local formation = PatrolFormationSettings[formation_name]
+
+	if not formation then
+		return false
+	end
+
+	for key, rows in pairs(formation) do
+		if key ~= "settings" and type(rows) == "table" then
+			for _, row in ipairs(rows) do
+				for _, breed_name in ipairs(row) do
+					if Breeds[breed_name] and not enemy_package_loader:is_breed_processed(breed_name) then
+						return false
+					end
+				end
+			end
+		end
+	end
+
+	return true
+end
+
+-- Sends a patrol along an event route, as the game's spawn_patrol step does, with a formation the level has loaded
+local function spawn_route_patrol(route)
+	local formations = {}
+
+	for _, formation_name in ipairs(PATROL_FORMATIONS) do
+		if formation_is_loaded(formation_name) then
+			formations[#formations + 1] = formation_name
+		end
+	end
+
+	if #formations == 0 then
+		formations = FALLBACK_PATROL_FORMATIONS
+	end
+
+	local element = {
+		patrol_template = "spline_patrol",
+		formations = formations,
+		splines = { route },
+		spline_type = "event",
+	}
+
+	TerrorEventMixer.run_functions.spawn_patrol({ data = {} }, element, 0, 0)
+end
+
 local terror_events = {
 	-- Onslaught's
 	docks_warehouse_event = {
@@ -421,36 +481,17 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Not Vermintide 1's: a patrol on each of the level's event routes, event_1 and event_2. The flow starts it when the
-	-- level starts, when the first of the shipyard and the warehouse is done, and when the second is. Its formations are
-	-- those of the game's own patrol event. The game makes event routes ready when the level starts, which a terror
-	-- event's patrol needs.
+	-- Not Vermintide 1's: a patrol on each of the level's event routes, event_1 and event_2, northlanders or beastmen as
+	-- the level has them loaded (see spawn_route_patrol). The flow starts it when the level starts, when the first of the
+	-- shipyard and the warehouse is done, and when the second is. The game makes event routes ready when the level
+	-- starts, which a terror event's patrol needs.
 	waterfront_boss_route_patrol = {
 		{
-			"spawn_patrol",
-			patrol_template = "spline_patrol",
-			formations = {
-				"storm_vermin_shields_infront",
-				"storm_vermin_two_column",
-				"chaos_warrior_default",
-			},
-			splines = {
-				"event_1",
-			},
-			spline_type = "event",
-		},
-		{
-			"spawn_patrol",
-			patrol_template = "spline_patrol",
-			formations = {
-				"storm_vermin_shields_infront",
-				"storm_vermin_two_column",
-				"chaos_warrior_default",
-			},
-			splines = {
-				"event_2",
-			},
-			spline_type = "event",
+			"run_func",
+			func = function ()
+				spawn_route_patrol("event_1")
+				spawn_route_patrol("event_2")
+			end,
 		},
 	},
 }
