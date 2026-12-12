@@ -4,6 +4,30 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out3"
+				FromNode = "0e343152-787d-51f9-af6a-52bcb05be9cf"
+				Id = "2f8196d8-43e8-5bbb-9056-65d65aa084ab"
+				ToItem = "In"
+				ToNode = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out3"
+				FromNode = "2dac1425-f61c-57bc-aec7-5b843cd21afd"
+				Id = "631e497a-2415-5dde-b8d9-1dfe2ce2a358"
+				ToItem = "In"
+				ToNode = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
+				Id = "574618dc-3dc1-54f6-ba49-d95a5defc11c"
+				ToItem = "In"
+				ToNode = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "arrived"
 				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
 				Id = "1a7ead85-4303-5e1c-b391-63c3eb6a5c70"
@@ -10061,6 +10085,77 @@ editor_metadata = {
 			}
 		]
 		Nodes = [
+			{
+				Class = "Stingray.Flow.Once"
+				Id = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
+				In = {
+				}
+				NodeLocation = {
+					X = 9400
+					Y = 2340
+				}
+				Out = {
+				}
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "waterfront_boss_route_patrol"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 9620
+					Y = 2340
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
 			{
 				Arguments = [
 					{

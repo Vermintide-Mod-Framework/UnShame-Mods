@@ -523,6 +523,11 @@ create"). Positions are the player's, from the screenshots:
   the time. The user added two more gizmos, at 28 14 0.54 and -13 22 3.1. All three are in map section 1, and a
   section gets one event, so they don't add patrols. For the user in the editor: generate the paths, which sets the two
   new gizmos' `travel_dist`.
+- [x] A patrol always comes once the first area is done, as the user asked (2026-12-12): the terror event
+  `waterfront_boss_route_patrol` (not Vermintide 1's) sends a patrol along `boss_1`, with the formations of the game's
+  own patrol event. A Once node in the flow starts it from both sequences that start `docks_shipyard_stop_event` and
+  `docks_warehouse_stop_event`, so it comes with whichever is first. For the user in the editor: reload the level and
+  save it, which writes the flow the game runs.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.

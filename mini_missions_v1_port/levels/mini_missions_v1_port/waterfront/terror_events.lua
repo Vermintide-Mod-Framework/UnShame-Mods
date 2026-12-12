@@ -421,6 +421,23 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
+	-- Not Vermintide 1's: a patrol on the level's boss route boss_1. The flow starts it once, when the shipyard or the
+	-- warehouse is done, whichever is first. Its formations are those of the game's own patrol event.
+	waterfront_boss_route_patrol = {
+		{
+			"spawn_patrol",
+			patrol_template = "spline_patrol",
+			formations = {
+				"storm_vermin_shields_infront",
+				"storm_vermin_two_column",
+				"chaos_warrior_default",
+			},
+			splines = {
+				"boss_1",
+			},
+			spline_type = "patrol",
+		},
+	},
 }
 
 return {
