@@ -428,6 +428,18 @@ game's own code then records it, into the statistics from part 1. Keeping custom
 the rest of the time matters: the game sends a mission's index in that list to the backend as the last played mission,
 and quests and achievements count the missions in it.
 
+Painting scraps are recorded when one is picked up, not when the mission is won
+(`InteractionDefinitions.pickup_object.client.stop`, `unit_extensions/generic/interactions.lua`). Every scrap counts
+toward the weekly quests (`collected_painting_scraps_unlimited`). It counts toward the level's scraps
+(`collected_painting_scraps`, which the mission panel's scrap counter shows) and toward all scraps
+(`collected_painting_scraps_generic`, which the painting achievements `gecko_scraps_generic_*` count) only on a level
+in `UnlockableLevels`. This mod puts the custom mission there while the pickup is recorded, as it does for a won
+mission, so a custom level's scraps unlock paintings as the game's own do (the user asked, 2026-12-13). The level's
+own scrap achievements (`gecko_scraps_<level>_*`) are only made for the game's levels, so a custom level's counter
+shows how many were found, without a total. A level spawns scraps with `painting_scrap` in its `pickup_settings` and a
+pickup spawner that allows them, and shows the counter with `loot_objectives` (`{}` for none of the others). Whether
+the modded backend gives the achievements' rewards is to check in the game.
+
 ### Keeping it
 
 The game rebuilds the player's statistics every time a level loads: `StateIngame` removes the local player when it
@@ -504,8 +516,9 @@ are complete the count is green with the check mark, as a complete tome count is
 complete are neither counted nor listed, and a level with nothing to list has no entry.
 
 The grid holds two entries per row. On a custom mission without loot objectives the completed difficulty is the first
-entry, and the counter goes under it, in the row the panel otherwise leaves empty. On one with loot objectives it takes
-the painting scraps' place: custom missions have none, so the game shows "x0" there.
+entry, and the counter goes under it, in the row the panel otherwise leaves empty. On one with loot objectives that
+spawns painting scraps, it goes in the grid's next free place, after the loot counters and the completed difficulty.
+On one with loot objectives and no scraps it takes the painting scraps' place, where the game would show "x0".
 
 **The list.** The description's 200-pixel box switches between the mission's description and the list on its own
 (the user asked, so that it works with any input, a gamepad included): the description shows for 4 seconds, then the

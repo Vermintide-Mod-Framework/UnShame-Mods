@@ -54186,19 +54186,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 27.158253
-				Y = 0.093517
-				Z = 4.084118
+				X = 11.96208
+				Y = 6.855003
+				Z = 3.780144
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.241241
-				X = -0.006773
-				Y = 0.027123
-				Z = 0.970062
+				W = -0.696265
+				X = 0.008751
+				Y = 0.008982
+				Z = -0.717676
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2955
+			TranslationSpeed = 0.2954
 		}
 	}
 	Triggers = [
@@ -173061,6 +173061,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
 		}

@@ -418,14 +418,54 @@ local function update_list(window)
 	end
 end
 
--- Returns the grid position of the counter: the painting scraps' on a mission with loot objectives, since custom
--- missions have none, and otherwise under the completed difficulty, which is the grid's first entry.
+-- The game's loot counters, in the order the window puts them in its grid
+local LOOT_COUNTERS = { "tome_counter", "painting_scrap_counter", "grimoire_counter" }
+
+-- The gap between the grid's two columns, after a counter's text (_setup_mission_data in the mission window)
+local GRID_COLUMN_GAP = 25
+
+-- Whether a level's pickups include painting scraps, on any difficulty
+local function spawns_painting_scraps(level_settings)
+	for _, settings in pairs(level_settings.pickup_settings or {}) do
+		if type(settings) == "table" then
+			for _, pickups in ipairs({ settings, settings.primary or {}, settings.secondary or {} }) do
+				if (tonumber(pickups.painting_scrap) or 0) > 0 then
+					return true
+				end
+			end
+		end
+	end
+
+	return false
+end
+
+-- Returns the grid position of the counter. On a mission without loot objectives, it is under the completed
+-- difficulty, which is the grid's first entry. On a mission with loot objectives that spawns painting scraps, it is
+-- in the grid's next free place, after the loot counters and the completed difficulty. Otherwise it takes the
+-- painting scraps' place, as such a mission has none.
 local function counter_offset(window, level_key)
-	if not LevelSettings[level_key].loot_objectives then
+	local level_settings = LevelSettings[level_key]
+
+	if not level_settings.loot_objectives then
 		return { 0, 0 }
 	end
 
 	local widgets = window._loot_object_widgets
+
+	if spawns_painting_scraps(level_settings) then
+		-- The completed difficulty always has its place after the loot counters, even before it is shown.
+		local place = 1
+
+		for _, name in ipairs(LOOT_COUNTERS) do
+			place = place + (widgets[name] and 1 or 0)
+		end
+
+		local column = place % 2
+		local row = math.floor(place / 2)
+
+		return { column * (SLOT_SIZE[1] + SLOT_TEXT_WIDTH + GRID_COLUMN_GAP), -(row - 1) * SLOT_SIZE[2] }
+	end
+
 	local painting_scraps = widgets.painting_scrap_counter
 
 	if not painting_scraps then

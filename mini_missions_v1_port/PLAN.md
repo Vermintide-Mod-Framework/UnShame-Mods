@@ -961,9 +961,13 @@ asked for each level's name, description, icon, loading screen and other meta to
   (`painting_scrap = true`, in the editor's and the game's script data), and each level's settings spawn 3 a run on
   every difficulty, as Vermintide 2's maps do. `convert_level.py` does the same for a level converted again. A scrap
   always counts toward the "collect painting scraps" quests. The per-map and overall counts, which unlock the
-  paintings, only count on the game's own maps (`UnlockableLevels`), so the scraps unlock no painting.
+  paintings, only count on the game's own maps (`UnlockableLevels`).
+  Since 2026-12-13 they count here too, as the user asked: the Custom Missions mod puts a custom level in
+  `UnlockableLevels` while a scrap pickup is recorded, so the scraps count toward the painting achievements. Each
+  level's settings have `loot_objectives = {}`, so the mission panel shows its scrap counter (how many were found).
 - [ ] For the user in the editor: reload each level and save.
-- [ ] For the user in the game: 3 painting scraps spawn on each level, and picking one up counts.
+- [ ] For the user in the game: 3 painting scraps spawn on each level, picking one up counts on the mission panel's
+  counter and toward the painting achievements in the quest book, and their rewards can be claimed.
 
 - [x] Each level is added with `mod.levels:add`, which the Custom Missions mod provides, with its settings file,
   missions and terror events. The game knows them as `<Workshop id>_<level>`, the `key` of the level it returns. Without the

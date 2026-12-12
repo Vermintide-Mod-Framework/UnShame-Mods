@@ -150,6 +150,29 @@ mod:hook(StatisticsUtil, "register_complete_level", function (func, statistics_d
 	keep(statistics_db)
 end)
 
+-- A painting scrap picked up counts toward the level's scraps and all scraps only on a level in UnlockableLevels, so
+-- the custom mission is put there while the game records the pickup. All scraps are what the painting achievements
+-- count.
+local pickup_client = InteractionDefinitions.pickup_object.client
+
+mod:hook(pickup_client, "stop", function (func, world, interactor_unit, interactable_unit, ...)
+	local level_key = Managers.state.game_mode:level_key()
+	local pickup_extension = ScriptUnit.has_extension(interactable_unit, "pickup_system")
+	local pickup_settings = pickup_extension and pickup_extension:get_pickup_settings()
+
+	if not mod._registered_levels[level_key] or not pickup_settings or pickup_settings.type ~= "painting_scrap" then
+		return func(world, interactor_unit, interactable_unit, ...)
+	end
+
+	UnlockableLevels[#UnlockableLevels + 1] = level_key
+
+	func(world, interactor_unit, interactable_unit, ...)
+
+	table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
+
+	keep(Managers.player:statistics_db())
+end)
+
 -- The local player's statistics are unregistered when a level ends, and registered again in the next one.
 mod:hook(StatisticsDatabase, "unregister", function (func, self, id, ...)
 	if id == local_stats_id() then
