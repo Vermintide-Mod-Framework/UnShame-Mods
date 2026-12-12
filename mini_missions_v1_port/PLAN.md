@@ -414,11 +414,6 @@ port_sounds.py apply).
   floats) 0.00313. The ambient on screen is cubemap × tint × exposure; Waterfront's is to the remake's as Vermintide 1's
   docks' (0.00323 × 2.0 × 0.2015) is to its cemetery's (0.00467 × 0.5 × 0.352), so `default` is
   0.00313 × 1.66 × 0.045 × 1.584 / (0.00323 × 0.0258) = 4.44, and the other settings half that, 2.22.
-- [x] Still a bit too bright (2026-12-13). The fog is lit by the ambient light too (cubemap × `ambient_tint` ×
-  `volumetric_ambient_multiplier`, `volumetric_lighting_common.shader_source`), so the new tint made the haze brighter
-  than when its albedo was set: 4.44 / 1.65 (the old tint's average) times in `default`. The multiplier is scaled back by
-  the same: 2 × 1.65 / 4.44 = 0.743 in `default`, 2 × 1.65 / 2.22 = 1.486 in the others. The fog's ambient light is as
-  before the tint change; only the surfaces get the new ambient light.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1
