@@ -970,8 +970,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   Custom Missions mod loaded before it, the mod logs an error and adds nothing.
 - [x] The levels are set up with `vmb add level` (2026-12-06, the user asked): `config.json` lists them, each level's
   definition is its `level.lua`, and vmb writes `levels.lua`, which adds them. Their names are vmb's text ids
-  (`level_<level>`), and their pictures and loading screens are in each level's folder, where vmb puts them. The three
-  Vermintide 1 loading screens are DDS files with their own texture settings, as they were.
+  (`level_<level>`), and their pictures and loading screens are in each level's folder, where vmb puts them. The
+  Vermintide 1 loading screens are DDS files with their own texture settings, as they were. Waterfront's has been a
+  screenshot since 2026-12-13, so two are left.
 - [x] Names: Vermintide 1's ("Well Watch", "Waterfront", "Wheat and Chaff", "Black Powder", "Man the Ramparts").
   Descriptions: Lohner's briefings for each level (`nik_map_brief_*` in Vermintide 1's localization).
 - [x] Map group and order: no group is given, so the map shows them under the mod's name. Their order is Vermintide 1's
@@ -993,6 +994,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   - Well Watch's is the user's screenshot of the courtyard (2026-12-02), `tools/loading_screen_well_watch_source.webp`,
     with the game's dark bands at the top and the bottom: `tools/make_loading_screen.py <Content folder> well_watch`
     writes the PNG, as the Red Moon Inn's tool does for the inn.
+  - Waterfront's is the user's screenshot of the port's crane and harbour (2026-12-13),
+    `tools/loading_screen_waterfront_source.webp`, made the same way (`make_loading_screen.py <Content folder>
+    waterfront`), with Well Watch's texture settings. Vermintide 1's `loading_screen.dds` is deleted.
 - [x] The levels end as Vermintide 1's do (the user asked, 2026-12-02): when every player who isn't disabled is in an end
   area (Well Watch's closed coach), the level is completed, which sends `lua_level_completed_triggered` to the area's
   unit, and the game is won 0.4 seconds later (Vermintide 1's `game_mode_adventure.lua`). Vermintide 2 is won on the same
