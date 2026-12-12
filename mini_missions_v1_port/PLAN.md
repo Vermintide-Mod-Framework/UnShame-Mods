@@ -394,6 +394,12 @@ port_sounds.py apply).
   falloff. Set from the user's screenshot of Vermintide 1; to check in the editor.
   The user asked for a bit more fog (2026-12-13): both densities are half again as much, 0.036 and 0.15, in every
   setting that has the height fogs.
+- [x] The fog closer, as Vermintide 1's (2026-12-13, from the user's screenshots of both). Vermintide 1's `default` fog
+  is linear and full by 146.34 m (`fog_depth_range` 0 146.34, read from its bundle). The densities are now 0.083 and
+  0.345, so the fog at the water (-4.76) is 3 / 146.34 = 0.0205 per metre, 95% thick at 146 m, the rule
+  `convert_environment.py` uses for the inn. It still thins with height. Every setting has the same fog. Vermintide 1's
+  other settings have their own ranges: `shipyard_burning_1` 97.56, `shipyard_burning_4` 15, `deathzone_warehouse` 111,
+  `bombdust` 4 to 219.51, and two unnamed ones 60 and 35.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1
