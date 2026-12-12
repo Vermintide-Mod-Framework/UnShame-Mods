@@ -405,7 +405,8 @@ port_sounds.py apply).
   purple-blue), made for Vermintide 1's cemetery, whose ambient tint is 0.5. Vermintide 1's docks have 2.0 in `default`
   and 1.0 in every other setting but the death zone (read from its bundle), all neutral white. The remake's tint is
   about 3.32 times the cemetery's (its average, 1.66, / 0.5), so `default` is now 6.64 and the others 3.32, neutral.
-  The death zone keeps 0. The local lights (the tunnel lantern lights the arch less than in Vermintide 1) are not checked.
+  The death zone keeps 0. The local lights (the tunnel lantern lights the arch less than in Vermintide 1) are not checked: not an issue, the
+  user said (2026-12-13), nor the other settings' fog colours.
 - [x] The user asked for a bit less fog after the ambient change (2026-12-13): both densities are two thirds of what
   they were, 0.055 and 0.23, about 0.0137 per metre at the water.
 - [x] The level was too bright overall with the ambient tint at 6.64 (2026-12-13). The ratio left out the ambient
@@ -509,7 +510,7 @@ port_sounds.py apply).
 
 Found in the user's test run (2026-12-07, the run from 01:48, before the networked booleans got "wait for manual
 create"). Positions are the player's, from the screenshots:
-- [ ] The event texts are missing: the objectives show their keys, as `<DOCKS_DESTROY_PILLARS_MISSION_TEXT>`,
+- [x] The event texts are missing (not missing, the user said on 2026-12-13): the objectives show their keys, as `<DOCKS_DESTROY_PILLARS_MISSION_TEXT>`,
   `<DOCKS_NEXT_WAREHOUSE_MISSION_TEXT>` and `<DOCKS_BOMB_EVENT_MISSION_TEXT>`.
 - [x] Six of the nine "Trigger Dialogue Event" nodes had no source unit, and the game said "Calling
   flow_callback_trigger_dialogue_event without passing unit" (four times in the run): `docks_intro`, `this_way`,
@@ -546,7 +547,8 @@ create"). Positions are the player's, from the screenshots:
   filled in the 116 ledges (2026-12-12). Black Powder's 119 and Man the Ramparts' 170 ledges had no poses at all, so
   they got Vermintide 1's poses and the same defaults. For the user in the editor: reload the three levels, generate
   the nav mesh and ledges, and save.
-- [ ] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, and the environment is very wrong.
+- [x] Looking from 92.28 31.85 1.88: the shipwreck z-fights with itself, and the environment is very wrong. Not an
+  issue anymore (the user, 2026-12-13).
 - [x] From the same spot, the harbour water's tiling was very wrong: small ripples repeating every half metre. Its
   material was ported with its textures only, so it had the values of Vermintide 2's parent material: ripples 40 by 30
   to a texture coordinate (18.4 m on this mesh), 5.46 m waves. `port_unit.py` now ports a material's variables. The
@@ -591,7 +593,7 @@ create"). Positions are the player's, from the screenshots:
   taken out, as the user asked (2026-12-12): the relay after the drop-in starts the mission straight away.
 - [x] The user wired `trigger_vt1_014` into the flow and saved (2026-12-12). Its Touched goes into the same Once node.
   The drop-in's dialogue line still takes its speaker from `trigger_vt1_1`, so it doesn't play when the new trigger
-  fires first.
+  fires first. Not an issue, the user said (2026-12-13).
 - [x] A second patrol route, as the user asked (2026-12-12): the user's route `roaming_1` (15 waypoints, from -11 22
   to 85.5 17.7) is an event route like the first, `event_waypoint` units with `patrol_id = "event_2"`. The terror event
   `waterfront_boss_route_patrol` sends a patrol along each route. The flow starts it at level start (the relay after
@@ -644,10 +646,11 @@ create"). Positions are the player's, from the screenshots:
   an event route now, as the game's own terror events use (`terror_events_dlc_termite_3.lua`): its 16 waypoints are
   `event_waypoint` units with `patrol_id = "event_1"`, and the terror event names `event_1` with `spline_type = "event"`.
   For the user in the editor: generate the paths again, which writes the route into `event_waypoints`.
-- [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
+- [x] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks). Not an issue anymore (the user,
+  2026-12-13).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
-- [ ] Culling in the parts of the level that are later blocked off: the interior or the exterior is culled depending on
+- [x] Culling in the parts of the level that are later blocked off (not an issue anymore, the user, 2026-12-13): the interior or the exterior is culled depending on
   where the player is, and from some spots inside, the rest of the interior is culled.
   Checked in `world.umbrascene`, the scene the editor exported for the bake of 2026-12-07 (12,899 objects, 2,063 of
   them occluders): the units of the sets the flow turns on during the events are in it as occluders, as if they were
@@ -666,8 +669,8 @@ create"). Positions are the player's, from the screenshots:
   sets don't occlude. The tunnel end is left as it is. They were the mod's copies of the two units first. Since
   2026-12-10 they are Vermintide 2's units with the script data `umbra_no_occ`, which the engine reads and stock levels
   set on single units, and the copies are deleted.
-- [ ] For the user in the editor: reload the level, bake Umbra again and save.
-- [ ] For the user in the game: nothing is culled around the two blockades before they fall.
+- [x] For the user in the editor: reload the level, bake Umbra again and save.
+- [x] For the user in the game: nothing is culled around the two blockades before they fall.
 
 Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] The ferry came with no boss, and boarding it didn't end the level. The ferry's trip is the story `ferry`, and
