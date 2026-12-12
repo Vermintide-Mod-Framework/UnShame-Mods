@@ -6,7 +6,7 @@ local mod = get_mod("custom_content")
 -- backend has no values for custom mission statistics, so they would start at 0 in every level. This mod keeps the
 -- local player's values itself, puts them back whenever the statistics are created, and saves them to a file.
 
-local FILE_NAME = "custom_missions"
+local FILE_NAME = "custom_content"
 local FILE_VERSION = 1
 
 -- values: the kept saved values of the local player's custom mission statistics, by path.

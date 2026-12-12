@@ -451,7 +451,7 @@ Level keys hold the Workshop id, so the values stay with the mission whatever el
 ### Saving it
 
 `Managers.save:auto_save(file, data, cb, force_local)` saves through Steam Cloud when `Cloud.enabled()`, and to a local
-file otherwise. Other mods already save their own files this way. This mod saves to the file `custom_missions`,
+file otherwise. Other mods already save their own files this way. This mod saves to the file `custom_content`,
 wherever the game saves its own data. A save that is asked for while one is running is made after it.
 
 **To check in the game:** whether `Cloud.enabled()` is true. The game's own save is in AppData and not in Steam's
@@ -592,7 +592,7 @@ To check in the game:
 - How the long group name is laid out: moved left, split into lines, cut short on the third.
 - Winning a custom mission: the end screen shows the mission and its group, the score screen draws the mission's own
   picture without crashing, and back in the keep the mission panel shows the completed difficulty and the career.
-- The win is still there after restarting the game, from the `custom_missions` file. Whether the file is in AppData
+- The win is still there after restarting the game, from the `custom_content` file. Whether the file is in AppData
   or Steam Cloud tells whether `Cloud.enabled()` is true.
 - The tile uses the game's `level_image_any` until it has a picture of its own.
 - With two players, one of them without Test Level:
