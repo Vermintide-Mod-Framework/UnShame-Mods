@@ -3060,6 +3060,10 @@ units/hub_elements/objective_unit.bsi
 units/hub_elements/objective_unit.flow
 units/hub_elements/objective_unit.flow_editor
 units/hub_elements/objective_unit.unit
+units/hub_elements/patrol_waypoint.bsi
+units/hub_elements/patrol_waypoint.flow
+units/hub_elements/patrol_waypoint.flow_editor
+units/hub_elements/patrol_waypoint.unit
 units/hub_elements/pickup_spawner.bsi
 units/hub_elements/pickup_spawner.flow
 units/hub_elements/pickup_spawner.flow_editor
