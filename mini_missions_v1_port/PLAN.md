@@ -523,6 +523,9 @@ create"). Positions are the player's, from the screenshots:
   the time. The user added two more gizmos, at 28 14 0.54 and -13 22 3.1. All three are in map section 1, and a
   section gets one event, so they don't add patrols. For the user in the editor: generate the paths, which sets the two
   new gizmos' `travel_dist`.
+- [x] Since the forced patrol below, the level has no boss events at all, as the user asked (2026-12-12):
+  `boss_spawning_method = "bypassed"`, the game's setting for that, replaces the hand-placed setting. The boss gizmos do
+  nothing now, and the user can delete them. Loot rats (rare events) are still placed.
 - [x] A patrol always comes once the first area is done, as the user asked (2026-12-12): the terror event
   `waterfront_boss_route_patrol` (not Vermintide 1's) sends a patrol along `boss_1`, with the formations of the game's
   own patrol event. A Once node in the flow starts it from both sequences that start `docks_shipyard_stop_event` and

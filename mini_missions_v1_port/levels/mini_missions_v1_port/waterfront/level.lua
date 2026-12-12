@@ -17,13 +17,8 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
-	-- Patrols walk the level's boss routes. The level's boss gizmo marks its map section, and no bosses spawn at it.
-	boss_spawning_method = "hand_placed",
-	boss_events = {
-		max_events_of_this_kind = {
-			event_boss = 0,
-		},
-	},
+	-- No boss events: the ferry's ogres and the patrol after the first area come from the level's own terror events
+	boss_spawning_method = "bypassed",
 
 	-- true keeps the level off the map
 	hidden = false,
