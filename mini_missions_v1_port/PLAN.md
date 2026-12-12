@@ -509,6 +509,9 @@ create"). Positions are the player's, from the screenshots:
   `lua_on_damage_taken`, only while the unit is alive (`GenericHitReactionExtension`), so the killing blow never
   reached the half-health check. Its death now also goes through the half-health check's Once node, so a weak point
   that never got to half health sends both `broken` events when it dies.
+  Vermintide 1 gives the weak point 10 health on every difficulty, and so does the mod. At the user's request
+  (2026-12-12) a hit takes at most 5 off (`damage_cap_per_hit` in `weak_point.unit`), so a support always takes at
+  least two hits, and the half-health `broken` comes from a hit, as Vermintide 1 meant it to. Not Vermintide 1's.
 - [x] Most ledge hanging spots were offset (one at 82.45 -11.98 3.13). The poses were in the right space. But
   Vermintide 1's ledge unit has its boxes about 1 m further forward than Vermintide 2's when the level doesn't pose
   them, and only 25 of the 141 ledges posed all three boxes. The others' unposed boxes sat in Vermintide 2's places.

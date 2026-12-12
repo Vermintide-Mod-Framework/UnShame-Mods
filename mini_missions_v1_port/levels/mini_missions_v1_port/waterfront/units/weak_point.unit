@@ -1,4 +1,5 @@
 data = {
+	damage_cap_per_hit = 5
 	death_reaction = "level_object"
 	extensions = [
 		"GenericHealthExtension"
