@@ -263,18 +263,29 @@ local function game_level_key(owner, declared_key)
 end
 
 -- Returns a level's LevelSettings: the defaults, then its level_settings, then its other fields that aren't this
--- mod's own.
+-- mod's own. The packages in level_settings and in the definition are all loaded: one list doesn't replace the other.
 local function level_settings(level_key, declared)
 	local settings = table.clone(DEFAULT_SETTINGS)
 
 	-- A table of more LevelSettings fields, such as a settings file editor test runs read too
-	for field, value in pairs(declared.level_settings or {}) do
+	local more_settings = declared.level_settings or {}
+
+	for field, value in pairs(more_settings) do
 		settings[field] = value
 	end
 
 	for field, value in pairs(declared) do
 		if not OWN_FIELDS[field] then
 			settings[field] = value
+		end
+	end
+
+	-- The game loads each package once, however many times it's listed
+	settings.packages = {}
+
+	for _, packages in ipairs({ more_settings.packages or {}, declared.packages or {} }) do
+		for _, package_name in ipairs(packages) do
+			settings.packages[#settings.packages + 1] = package_name
 		end
 	end
 

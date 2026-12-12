@@ -91,7 +91,8 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   stops on a random chunk that names an event the level doesn't have, this mod logs an error. `no_terror_events` is
   left alone: the game only reads it at boot, to pick which levels' terror event files to load.
 - `level_settings`: a table of more `LevelSettings` fields, such as a settings file that editor test runs read too.
-  The level's own fields win over it.
+  The level's own fields win over it, apart from `packages`. The level loads the packages of both lists. A package
+  listed twice is loaded once, since the game counts references to it.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
   (`settings/missions.lua`).
 
