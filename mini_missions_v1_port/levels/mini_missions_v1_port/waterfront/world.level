@@ -179322,9 +179322,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180259,9 +180259,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -180782,9 +180782,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -183741,9 +183741,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -185609,8 +185609,8 @@ editor_metadata = {
 					Time = 1.166667
 					TrackId = null
 					Value0 = -12.061432
-					Value1 = 1e-06
-					Value2 = 1e-06
+					Value1 = 1E-06
+					Value2 = 1E-06
 					Value3 = 0
 				}
 				{
@@ -186313,7 +186313,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186358,7 +186358,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.4
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186373,9 +186373,9 @@ editor_metadata = {
 					Step = false
 					Time = 0.9
 					TrackId = null
-					Value0 = 2e-06
-					Value1 = 1e-06
-					Value2 = 1e-06
+					Value0 = 2E-06
+					Value1 = 1E-06
+					Value2 = 1E-06
 					Value3 = 0
 				}
 				{
@@ -186388,8 +186388,8 @@ editor_metadata = {
 					Step = false
 					Time = 1.866667
 					TrackId = null
-					Value0 = 2e-06
-					Value1 = 1e-06
+					Value0 = 2E-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -186539,8 +186539,8 @@ editor_metadata = {
 					Time = 1.1
 					TrackId = null
 					Value0 = -16.839699
-					Value1 = -2e-06
-					Value2 = -2e-06
+					Value1 = -2E-06
+					Value2 = -2E-06
 					Value3 = 0
 				}
 				{
@@ -186673,7 +186673,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -186748,7 +186748,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.2
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187155,7 +187155,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = 0
 					Value1 = 0
-					Value2 = -3e-06
+					Value2 = -3E-06
 					Value3 = 0
 				}
 				{
@@ -187215,7 +187215,7 @@ editor_metadata = {
 					TrackId = null
 					Value0 = -1.393228
 					Value1 = 0
-					Value2 = 3e-06
+					Value2 = 3E-06
 					Value3 = 0
 				}
 				{
@@ -187528,7 +187528,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187558,7 +187558,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187664,7 +187664,7 @@ editor_metadata = {
 					Time = 1.233333
 					TrackId = null
 					Value0 = -13.666862
-					Value1 = -3e-06
+					Value1 = -3E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -187708,7 +187708,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187738,7 +187738,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187888,7 +187888,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -187918,7 +187918,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188113,7 +188113,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188128,7 +188128,7 @@ editor_metadata = {
 					Step = false
 					Time = 0.866667
 					TrackId = null
-					Value0 = -3e-06
+					Value0 = -3E-06
 					Value1 = -0.471862
 					Value2 = -0.471862
 					Value3 = 0
@@ -188158,7 +188158,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 1e-06
+					Value0 = 1E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188383,7 +188383,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188428,7 +188428,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188653,7 +188653,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188698,7 +188698,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -188968,7 +188968,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = -2e-06
+					Value0 = -2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -189028,7 +189028,7 @@ editor_metadata = {
 					Step = false
 					Time = 0
 					TrackId = null
-					Value0 = 2e-06
+					Value0 = 2E-06
 					Value1 = 0
 					Value2 = 0
 					Value3 = 0
@@ -192028,9 +192028,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -201999,7 +201999,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = 1.056005
-					Value1 = 2e-06
+					Value1 = 2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202044,7 +202044,7 @@ editor_metadata = {
 					Time = 0.458333
 					TrackId = null
 					Value0 = -0.807447
-					Value1 = -1e-06
+					Value1 = -1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202554,7 +202554,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.022023
-					Value1 = 3e-06
+					Value1 = 3E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202599,7 +202599,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -1.05854
-					Value1 = -2e-06
+					Value1 = -2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -202644,7 +202644,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 2.772435
-					Value1 = 1e-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203214,7 +203214,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.045317
-					Value1 = -1e-06
+					Value1 = -1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203274,7 +203274,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.227256
-					Value1 = 1e-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203649,7 +203649,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.887697
-					Value1 = -1e-06
+					Value1 = -1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -203724,7 +203724,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.742152
-					Value1 = -3e-06
+					Value1 = -3E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204534,7 +204534,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = -0.776628
-					Value1 = 2e-06
+					Value1 = 2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204834,7 +204834,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 0.010908
-					Value1 = 1e-06
+					Value1 = 1E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -204894,7 +204894,7 @@ editor_metadata = {
 					Time = 0.9
 					TrackId = null
 					Value0 = 1.173392
-					Value1 = -2e-06
+					Value1 = -2E-06
 					Value2 = 0
 					Value3 = 0
 				}
@@ -207173,9 +207173,9 @@ editor_metadata = {
 					R = 0
 				}
 				Enabled = false
-				SkinStep = 4
 				SkinsAfter = 10
 				SkinsBefore = 10
+				SkinStep = 4
 			}
 			Start = 0
 			StorySettings = {
@@ -207630,19 +207630,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 91.079742
-				Y = 33.910233
-				Z = 7.359807
+				X = 27.571367
+				Y = 35.832542
+				Z = -0.894334
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.269608
-				X = 0.006875
-				Y = 0.024538
-				Z = 0.962633
+				W = -0.98833
+				X = 0.150903
+				Y = -0.003134
+				Z = 0.020542
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.197244
+			TranslationSpeed = 0.2958
 		}
 	}
 	Triggers = [
@@ -314075,7 +314075,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.0933799967169762
-						Y = 1.49999996210681e-05
+						Y = 1.49999996210681E-05
 						Z = -1.00584197044373
 					}
 					Rot = {
@@ -315910,8 +315910,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -3.99999998990097e-06
-						Y = -3.99999998990097e-06
+						X = -3.99999998990097E-06
+						Y = -3.99999998990097E-06
 						Z = -1.03784704208374
 					}
 					Rot = {
@@ -316005,7 +316005,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.0498669967055321
-						Y = 3.0999999580672e-05
+						Y = 3.0999999580672E-05
 						Z = -0.5
 					}
 					Rot = {
@@ -316099,7 +316099,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0
-						Y = -3.99999998990097e-06
+						Y = -3.99999998990097E-06
 						Z = -0.821612954139709
 					}
 					Rot = {
@@ -316174,7 +316174,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 3.99999998990097e-06
+						X = 3.99999998990097E-06
 						Y = 1.5
 						Z = 0.403421014547348
 					}
@@ -316362,7 +316362,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -9.99999997475243e-07
+						X = -9.99999997475243E-07
 						Y = 1.70001196861267
 						Z = 0.550000011920929
 					}
@@ -316381,7 +316381,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.0766680017113686
-						Y = 1.49999996210681e-05
+						Y = 1.49999996210681E-05
 						Z = -0.5
 					}
 					Rot = {
@@ -316456,7 +316456,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -1.99999999495049e-06
+						X = -1.99999999495049E-06
 						Y = 1.69998908042908
 						Z = 0.550000011920929
 					}
@@ -316550,7 +316550,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = 1.69999694824219
 						Z = 0.550000011920929
 					}
@@ -316738,7 +316738,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 3.99999998990097e-06
+						X = 3.99999998990097E-06
 						Y = 1.69999694824219
 						Z = 0.289981991052628
 					}
@@ -316757,7 +316757,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.0657419934868813
-						Y = -7.99999997980194e-06
+						Y = -7.99999997980194E-06
 						Z = -0.4999940097332
 					}
 					Rot = {
@@ -316945,7 +316945,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.300807029008865
-						Y = -7.99999997980194e-06
+						Y = -7.99999997980194E-06
 						Z = -0.765851020812988
 					}
 					Rot = {
@@ -317133,7 +317133,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.0104829994961619
-						Y = 9.99999974737875e-06
+						Y = 9.99999974737875E-06
 						Z = -0.745732009410858
 					}
 					Rot = {
@@ -341257,7 +341257,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -3.99999998990097e-06
+						X = -3.99999998990097E-06
 						Y = 0
 						Z = -0.97876501083374
 					}
@@ -341540,7 +341540,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.248877018690109
-						Y = 3.99999998990097e-06
+						Y = 3.99999998990097E-06
 						Z = -0.622866034507751
 					}
 					Rot = {
@@ -341633,8 +341633,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = 1.49999996210681e-05
-						Y = 3.00000010611257e-06
+						X = 1.49999996210681E-05
+						Y = 3.00000010611257E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -350375,7 +350375,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.80000400543213
 						Z = 0.550000011920929
 					}
@@ -350394,7 +350394,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0
-						Y = 3.99999998990097e-06
+						Y = 3.99999998990097E-06
 						Z = -1.09094595909119
 					}
 					Rot = {
@@ -350469,7 +350469,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 3.0999999580672e-05
+						X = 3.0999999580672E-05
 						Y = 2.09999704360962
 						Z = 0.550000011920929
 					}
@@ -350582,7 +350582,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0
-						Y = -1.99999999495049e-06
+						Y = -1.99999999495049E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -350751,7 +350751,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 3.00000010611257e-06
+						X = 3.00000010611257E-06
 						Y = 1.60472106933594
 						Z = 0.390650033950806
 					}
@@ -350770,7 +350770,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.0648899972438812
-						Y = 7.99999997980194e-06
+						Y = 7.99999997980194E-06
 						Z = -1.37568700313568
 					}
 					Rot = {
@@ -350845,7 +350845,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -1.99999999495049e-06
+						X = -1.99999999495049E-06
 						Y = 1.59999799728394
 						Z = 0.361071020364761
 					}
@@ -350939,7 +350939,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -3.99999998990097e-06
+						X = -3.99999998990097E-06
 						Y = 1.69435501098633
 						Z = 0.372083008289337
 					}
@@ -351033,7 +351033,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 7.99999997980194e-06
+						X = 7.99999997980194E-06
 						Y = 1.9999920129776
 						Z = 0.550000011920929
 					}
@@ -351051,8 +351051,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -7.99999997980194e-06
-						Y = 3.99999998990097e-06
+						X = -7.99999997980194E-06
+						Y = 3.99999998990097E-06
 						Z = -0.720928966999054
 					}
 					Rot = {
@@ -351239,7 +351239,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = -0.200000002980232
 						Z = -0.5
 					}
@@ -351427,8 +351427,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = 1.10000000859145e-05
-						Y = -9.99999974737875e-06
+						X = 1.10000000859145E-05
+						Y = -9.99999974737875E-06
 						Z = -1.00965094566345
 					}
 					Rot = {
@@ -351522,7 +351522,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.186294004321098
-						Y = -1.49999996210681e-05
+						Y = -1.49999996210681E-05
 						Z = -0.981049954891205
 					}
 					Rot = {
@@ -351615,8 +351615,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = 1.99999999495049e-06
-						Y = 1.49999996210681e-05
+						X = 1.99999999495049E-06
+						Y = 1.49999996210681E-05
 						Z = -1.12445902824402
 					}
 					Rot = {
@@ -352297,8 +352297,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = 1.99999999495049e-06
-						Y = -6.00000021222513e-06
+						X = 1.99999999495049E-06
+						Y = -6.00000021222513E-06
 						Z = -0.872920989990234
 					}
 					Rot = {
@@ -352467,7 +352467,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.9000049829483
 						Z = 0.550000011920929
 					}
@@ -352655,7 +352655,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.49999996210681e-05
+						X = 1.49999996210681E-05
 						Y = 1.76188898086548
 						Z = 0.432712018489838
 					}
@@ -352767,7 +352767,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -3.99999998990097e-06
+						X = -3.99999998990097E-06
 						Y = 0
 						Z = -0.83753502368927
 					}
@@ -352862,7 +352862,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0
-						Y = -1.99999999495049e-06
+						Y = -1.99999999495049E-06
 						Z = -1.16459894180298
 					}
 					Rot = {
@@ -352956,7 +352956,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.0391759984195232
-						Y = 9.99999997475243e-07
+						Y = 9.99999997475243E-07
 						Z = -1.07065606117249
 					}
 					Rot = {
@@ -353050,7 +353050,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.66127997636795
-						Y = -3.99999998990097e-06
+						Y = -3.99999998990097E-06
 						Z = -1.62769508361816
 					}
 					Rot = {
@@ -353144,7 +353144,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.216692999005318
-						Y = 7.99999997980194e-06
+						Y = 7.99999997980194E-06
 						Z = -1.95606100559235
 					}
 					Rot = {
@@ -353332,7 +353332,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.0689930021762848
-						Y = -3.00000010611257e-06
+						Y = -3.00000010611257E-06
 						Z = -0.338514000177383
 					}
 					Rot = {
@@ -353519,7 +353519,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -6.00000021222513e-06
+						X = -6.00000021222513E-06
 						Y = 0
 						Z = -0.325758010149002
 					}
@@ -353614,7 +353614,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.52594393491745
-						Y = -3.99999998990097e-06
+						Y = -3.99999998990097E-06
 						Z = -0.32014200091362
 					}
 					Rot = {
@@ -353990,7 +353990,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.632792949676514
-						Y = 3.99999998990097e-06
+						Y = 3.99999998990097E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -354083,7 +354083,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -9.99999997475243e-07
+						X = -9.99999997475243E-07
 						Y = 1.70937693119049
 						Z = 0.550000011920929
 					}
@@ -354101,8 +354101,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -9.99999997475243e-07
-						Y = 1.99999999495049e-06
+						X = -9.99999997475243E-07
+						Y = 1.99999999495049E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -355511,8 +355511,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -1.99999999495049e-06
-						Y = 3.99999998990097e-06
+						X = -1.99999999495049E-06
+						Y = 3.99999998990097E-06
 						Z = -1.39999997615814
 					}
 					Rot = {
@@ -355775,7 +355775,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.60000205039978
 						Z = 0.550000011920929
 					}
@@ -355963,7 +355963,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 3.99999998990097e-06
+						X = 3.99999998990097E-06
 						Y = 1.60000205039978
 						Z = 0.550000011920929
 					}
@@ -364791,7 +364791,7 @@ editor_metadata = {
 			OverridePoses = {
 				g_gameplay_ledge_finger_box = {
 					Pos = {
-						X = 9.99999997475243e-07
+						X = 9.99999997475243E-07
 						Y = 0.956382930278778
 						Z = -0.0273169986903667
 					}
@@ -364809,7 +364809,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.5
 						Z = 0.38222798705101
 					}
@@ -364922,7 +364922,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.703006982803345
-						Y = 7.99999997980194e-06
+						Y = 7.99999997980194E-06
 						Z = -0.873725056648254
 					}
 					Rot = {
@@ -375445,46 +375445,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/hangers/hanger_pole_emp_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "0aa55785-4d20-577b-a386-cded7d99c0cc"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_inventory_chest_1"
-			OverridePoses = {
-			}
-			Path = "units/gameplay/prop_inventory_chest"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 27.7815322875977
-				Y = 37.5707054138184
-				Z = -1.94103288650513
-			}
-			Rot = {
-				W = -0.735844969749451
-				X = 0
-				Y = 0
-				Z = -0.677150070667267
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/gameplay/prop_inventory_chest"
 		}
 		{
 			Cameras = {
@@ -422610,8 +422570,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -1.99999999495049e-06
-						Y = -7.99999997980194e-06
+						X = -1.99999999495049E-06
+						Y = -7.99999997980194E-06
 						Z = -1.50000202655792
 					}
 					Rot = {
@@ -425508,7 +425468,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -1.99999999495049e-06
+						X = -1.99999999495049E-06
 						Y = 1.8035740852356
 						Z = 0.550000011920929
 					}
@@ -445859,7 +445819,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0
-						Y = 2.29999986913754e-05
+						Y = 2.29999986913754E-05
 						Z = -0.946404993534088
 					}
 					Rot = {
@@ -445953,7 +445913,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.301025003194809
-						Y = 3.0999999580672e-05
+						Y = 3.0999999580672E-05
 						Z = -0.315939992666245
 					}
 					Rot = {
@@ -446046,7 +446006,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = 0
 						Z = -0.5
 					}
@@ -446122,7 +446082,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.5
 						Z = 0.550000011920929
 					}
@@ -446216,7 +446176,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.5
 						Z = 0.550000011920929
 					}
@@ -446234,8 +446194,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -7.99999997980194e-06
-						Y = -7.99999997980194e-06
+						X = -7.99999997980194E-06
+						Y = -7.99999997980194E-06
 						Z = -0.981049954891205
 					}
 					Rot = {
@@ -446310,7 +446270,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 1.99999999495049e-06
+						X = 1.99999999495049E-06
 						Y = 1.5
 						Z = 0.550000011920929
 					}
@@ -446328,8 +446288,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -7.99999997980194e-06
-						Y = -7.99999997980194e-06
+						X = -7.99999997980194E-06
+						Y = -7.99999997980194E-06
 						Z = -1.24151599407196
 					}
 					Rot = {
@@ -446422,8 +446382,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -9.99999997475243e-07
-						Y = -1.49999996210681e-05
+						X = -9.99999997475243E-07
+						Y = -1.49999996210681E-05
 						Z = -0.981049954891205
 					}
 					Rot = {
@@ -446517,7 +446477,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.263635009527206
-						Y = -1.49999996210681e-05
+						Y = -1.49999996210681E-05
 						Z = -0.981049954891205
 					}
 					Rot = {
@@ -446704,7 +446664,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = 0
 						Z = -1.36079001426697
 					}
@@ -452839,7 +452799,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = 3.0999999580672e-05
+						X = 3.0999999580672E-05
 						Y = 1.1346549987793
 						Z = -1.13237798213959
 					}
@@ -453027,7 +452987,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -3.99999998990097e-06
+						X = -3.99999998990097E-06
 						Y = 0.346075028181076
 						Z = -1.03784704208374
 					}
@@ -459552,7 +459512,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = 1.64377999305725
 						Z = 0.418040990829468
 					}
@@ -459646,7 +459606,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 9.99999997475243e-07
+						X = 9.99999997475243E-07
 						Y = 1.80000495910645
 						Z = 0.550000011920929
 					}
@@ -459759,7 +459719,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.235022991895676
-						Y = 4.99999987368938e-06
+						Y = 4.99999987368938E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -459852,8 +459812,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -1.10000000859145e-05
-						Y = 3.99999998990097e-06
+						X = -1.10000000859145E-05
+						Y = 3.99999998990097E-06
 						Z = -0.720928966999054
 					}
 					Rot = {
@@ -459947,7 +459907,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.323265016078949
-						Y = 1.99999999495049e-06
+						Y = 1.99999999495049E-06
 						Z = -0.740971982479095
 					}
 					Rot = {
@@ -460134,7 +460094,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -1.99999999495049e-06
+						X = -1.99999999495049E-06
 						Y = 0
 						Z = -2.94525504112244
 					}
@@ -460304,7 +460264,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -3.99999998990097e-06
+						X = -3.99999998990097E-06
 						Y = 1.6064760684967
 						Z = 0.550000011920929
 					}
@@ -460511,7 +460471,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.342270016670227
-						Y = -3.99999998990097e-06
+						Y = -3.99999998990097E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -460605,7 +460565,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = 0.884590029716492
-						Y = 7.99999997980194e-06
+						Y = 7.99999997980194E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -460680,7 +460640,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = 1.49999594688416
 						Z = 0.550000011920929
 					}
@@ -460774,7 +460734,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = -7.99999997980194e-06
+						X = -7.99999997980194E-06
 						Y = 1.49999594688416
 						Z = 0.550000011920929
 					}
@@ -460792,8 +460752,8 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
-						X = -3.99999998990097e-06
-						Y = 7.99999997980194e-06
+						X = -3.99999998990097E-06
+						Y = 7.99999997980194E-06
 						Z = -0.5
 					}
 					Rot = {
@@ -461010,7 +460970,7 @@ editor_metadata = {
 				g_gameplay_ledge_trigger_box = {
 					Pos = {
 						X = -0.834755003452301
-						Y = 9.99999997475243e-07
+						Y = 9.99999997475243E-07
 						Z = -0.899999976158142
 					}
 					Rot = {
@@ -470252,7 +470212,7 @@ editor_metadata = {
 				}
 				g_gameplay_ledge_respawn_box = {
 					Pos = {
-						X = 3.0999999580672e-05
+						X = 3.0999999580672E-05
 						Y = 2.29266405105591
 						Z = 0.550002992153168
 					}
@@ -484732,7 +484692,9 @@ flow = {
 					type = "bool"
 				}
 				story_id = {
+					node = "c2d71fe4-04e9-5a34-af76-9ede9ff35ca8"
 					type = "instance_id"
+					variable = "story_id"
 				}
 				time = {
 					type = "float"
@@ -484978,6 +484940,11 @@ flow = {
 						node = "3e0849ce-0fdf-5347-8ae0-c1d3de94e67f"
 					}
 				]
+			}
+			out_variables = {
+				story_id = {
+					type = "instance_id"
+				}
 			}
 			type = "level_story"
 			variable_values = {
@@ -485813,7 +485780,9 @@ flow = {
 					type = "bool"
 				}
 				story_id = {
+					node = "8531bbbf-1f80-5567-8342-3b0d930e509e"
 					type = "instance_id"
+					variable = "story_id"
 				}
 				time = {
 					type = "float"
@@ -486978,6 +486947,11 @@ flow = {
 						node = "b111477b-8e83-520b-b830-89a3fdfef484"
 					}
 				]
+			}
+			out_variables = {
+				story_id = {
+					type = "instance_id"
+				}
 			}
 			type = "level_story"
 			variable_values = {
@@ -491269,6 +491243,11 @@ flow = {
 						node = "bef64dbb-ccbf-59cb-bf37-b306e0824cf7"
 					}
 				]
+			}
+			out_variables = {
+				story_id = {
+					type = "instance_id"
+				}
 			}
 			type = "level_story"
 			variable_values = {
@@ -495614,6 +495593,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				story_id = {
+					type = "instance_id"
+				}
+			}
 			type = "level_story"
 			variable_values = {
 				loop_end = null
@@ -499109,7 +499093,9 @@ flow = {
 					type = "bool"
 				}
 				story_id = {
+					node = "1536e184-624c-5a6b-94ad-1bbfcdaf9e3d"
 					type = "instance_id"
+					variable = "story_id"
 				}
 				time = {
 					type = "float"
@@ -499191,7 +499177,9 @@ flow = {
 					type = "bool"
 				}
 				story_id = {
+					node = "925a4468-21a4-5ab5-8155-8d28b348ee95"
 					type = "instance_id"
+					variable = "story_id"
 				}
 				time = {
 					type = "float"
@@ -501261,6 +501249,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				story_id = {
+					type = "instance_id"
+				}
+			}
 			type = "level_story"
 			variable_values = {
 				loop_end = null
@@ -503256,7 +503249,9 @@ flow = {
 					type = "bool"
 				}
 				story_id = {
+					node = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
 					type = "instance_id"
+					variable = "story_id"
 				}
 				time = {
 					type = "float"
@@ -680982,8 +680977,8 @@ stories = [
 					0
 					0
 					-12.061432
-					1e-06
-					1e-06
+					1E-06
+					1E-06
 					-12.061432
 					0
 					0
@@ -681538,7 +681533,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.502747
@@ -681569,14 +681564,14 @@ stories = [
 				type = "unit_node"
 				unit_id = "80055ff6-5866-508a-b6b2-4db94b5894e6"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
-					2e-06
-					1e-06
-					1e-06
-					2e-06
-					1e-06
+					2E-06
+					1E-06
+					1E-06
+					2E-06
+					1E-06
 					0
 				]
 			}
@@ -681680,8 +681675,8 @@ stories = [
 					0
 					0
 					-16.839699
-					-2e-06
-					-2e-06
+					-2E-06
+					-2E-06
 					-16.839699
 					0
 					-3.799005
@@ -681758,7 +681753,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					-0.687643
@@ -681799,7 +681794,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "4f5ea8fb-0ee2-5bae-9682-3116e8d7364b"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					-0.638165
@@ -682028,7 +682023,7 @@ stories = [
 					0
 					0
 					0
-					-3e-06
+					-3E-06
 					0.216865
 					1.985836
 					1.985836
@@ -682064,7 +682059,7 @@ stories = [
 					0
 					-1.393228
 					0
-					3e-06
+					3E-06
 					-1.278705
 					0.861883
 					0.861883
@@ -682325,7 +682320,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					1.056231
@@ -682351,7 +682346,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "72530ff7-f06f-576f-b5ce-df0ccac5b9f6"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					-0.779107
@@ -682433,7 +682428,7 @@ stories = [
 					0
 					0
 					-13.666862
-					-3e-06
+					-3E-06
 					0
 				]
 			}
@@ -682481,7 +682476,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					-0.032567
@@ -682507,7 +682502,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5f0ce976-4c7d-52a4-aefb-4bb9bda5f593"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					-0.474957
@@ -682637,7 +682632,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					-0.032567
@@ -682663,7 +682658,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "134590ae-5efb-52d0-baf7-2d3b94a5f992"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					-0.474957
@@ -682810,10 +682805,10 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
-					-3e-06
+					-3E-06
 					-0.471862
 					-0.471862
 					-0.588249
@@ -682841,7 +682836,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "f54d60a0-52d1-5636-bef4-7d5732166022"
 				values = [
-					1e-06
+					1E-06
 					0
 					0
 					0.576356
@@ -682996,7 +682991,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.140016
@@ -683027,7 +683022,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "16696564-0586-5824-87df-9447bd4556b9"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					0.094507
@@ -683182,7 +683177,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.140016
@@ -683213,7 +683208,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "5a434bd4-30a6-525f-a369-852708043cf5"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					0.094507
@@ -683385,7 +683380,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					-2e-06
+					-2E-06
 					0
 					0
 					0.140016
@@ -683421,7 +683416,7 @@ stories = [
 				type = "unit_node"
 				unit_id = "eda014aa-d513-5d0f-92a5-fc4e77442fc7"
 				values = [
-					2e-06
+					2E-06
 					0
 					0
 					0.094507
@@ -690802,7 +690797,7 @@ stories = [
 					0
 					0
 					1.056005
-					2e-06
+					2E-06
 					0
 					1.056005
 					0
@@ -690833,7 +690828,7 @@ stories = [
 					0
 					0
 					-0.807447
-					-1e-06
+					-1E-06
 					0
 					-0.807447
 					0
@@ -691177,7 +691172,7 @@ stories = [
 					-0.119224
 					0
 					1.022023
-					3e-06
+					3E-06
 					0
 				]
 			}
@@ -691208,7 +691203,7 @@ stories = [
 					0.037246
 					0
 					-1.05854
-					-2e-06
+					-2E-06
 					0
 				]
 			}
@@ -691239,7 +691234,7 @@ stories = [
 					0.895268
 					0
 					2.772435
-					1e-06
+					1E-06
 					0
 				]
 			}
@@ -691605,7 +691600,7 @@ stories = [
 					0.83624
 					0
 					-0.045317
-					-1e-06
+					-1E-06
 					0
 				]
 			}
@@ -691641,7 +691636,7 @@ stories = [
 					0.91785
 					0
 					1.227256
-					1e-06
+					1E-06
 					0
 				]
 			}
@@ -691846,7 +691841,7 @@ stories = [
 					-0.23084
 					-0.23084
 					-0.887697
-					-1e-06
+					-1E-06
 					0
 				]
 			}
@@ -691887,7 +691882,7 @@ stories = [
 					0.78519
 					0.78519
 					0.742152
-					-3e-06
+					-3E-06
 					0
 				]
 			}
@@ -692349,7 +692344,7 @@ stories = [
 					-0.808921
 					-0.808921
 					-0.776628
-					2e-06
+					2E-06
 					0
 				]
 			}
@@ -692529,7 +692524,7 @@ stories = [
 					0.843985
 					0
 					0.010908
-					1e-06
+					1E-06
 					0
 				]
 			}
@@ -692565,7 +692560,7 @@ stories = [
 					0.903939
 					0
 					1.173392
-					-2e-06
+					-2E-06
 					0
 				]
 			}
@@ -774565,25 +774560,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-0.0933799967169762
-					1.49999996210681e-05
-					-1.00584197044373
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.29246604442596
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -774617,6 +774593,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-0.0933799967169762
+					1.49999996210681E-05
+					-1.00584197044373
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.29246604442596
 					1
 					1
 				]
@@ -775966,6 +775961,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -775987,28 +776001,9 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-3.99999998990097e-06
-					-3.99999998990097e-06
+					-3.99999998990097E-06
+					-3.99999998990097E-06
 					-1.03784704208374
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
 				]
 				rot = [
 					1
@@ -776055,6 +776050,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -776077,7 +776091,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.0498669967055321
-					3.0999999580672e-05
+					3.0999999580672E-05
 					-0.5
 				]
 				rot = [
@@ -776088,25 +776102,6 @@ units = [
 				]
 				scl = [
 					1.31120800971985
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -776144,25 +776139,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					-3.99999998990097e-06
-					-0.821612954139709
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.28516292572021
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -776196,6 +776172,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					-3.99999998990097E-06
+					-0.821612954139709
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.28516292572021
 					1
 					1
 				]
@@ -776254,7 +776249,7 @@ units = [
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					3.99999998990097e-06
+					3.99999998990097E-06
 					1.5
 					0.403421014547348
 				]
@@ -776411,9 +776406,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-9.99999997475243e-07
+					-9.99999997475243E-07
 					1.70001196861267
 					0.550000011920929
 				]
@@ -776433,7 +776447,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.0766680017113686
-					1.49999996210681e-05
+					1.49999996210681E-05
 					-0.5
 				]
 				rot = [
@@ -776444,25 +776458,6 @@ units = [
 				]
 				scl = [
 					1.12267005443573
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -776500,11 +776495,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					-1.99999999495049e-06
-					1.69998908042908
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -776519,11 +776514,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					-1.99999999495049E-06
+					1.69998908042908
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -776589,11 +776584,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					-7.99999997980194e-06
-					1.69999694824219
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -776608,11 +776603,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					-7.99999997980194E-06
+					1.69999694824219
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -776678,6 +776673,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-0.0322589986026287
@@ -776715,25 +776729,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -776767,9 +776762,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					3.99999998990097e-06
+					3.99999998990097E-06
 					1.69999694824219
 					0.289981991052628
 				]
@@ -776789,7 +776803,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.0657419934868813
-					-7.99999997980194e-06
+					-7.99999997980194E-06
 					-0.4999940097332
 				]
 				rot = [
@@ -776800,25 +776814,6 @@ units = [
 				]
 				scl = [
 					1.96285700798035
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -776945,6 +776940,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -776967,7 +776981,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.300807029008865
-					-7.99999997980194e-06
+					-7.99999997980194E-06
 					-0.765851020812988
 				]
 				rot = [
@@ -776978,25 +776992,6 @@ units = [
 				]
 				scl = [
 					1.2094349861145
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -777033,6 +777028,25 @@ units = [
 			1
 		]
 		sub_orientations = [
+			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
@@ -777071,25 +777085,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -777122,25 +777117,6 @@ units = [
 			1
 		]
 		sub_orientations = [
-			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-0.0104829994961619
-					9.99999974737875e-06
-					-0.745732009410858
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					3.05529689788818
-					1
-					1
-				]
-			}
 			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
@@ -777175,6 +777151,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-0.0104829994961619
+					9.99999974737875E-06
+					-0.745732009410858
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					3.05529689788818
 					1
 					1
 				]
@@ -795308,25 +795303,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-3.99999998990097e-06
-					0
-					-0.97876501083374
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -795351,6 +795327,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-3.99999998990097E-06
+					0
+					-0.97876501083374
 				]
 				rot = [
 					1
@@ -795575,6 +795570,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.0851730033755302
@@ -795597,7 +795611,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.248877018690109
-					3.99999998990097e-06
+					3.99999998990097E-06
 					-0.622866034507751
 				]
 				rot = [
@@ -795608,25 +795622,6 @@ units = [
 				]
 				scl = [
 					1.29061603546143
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -795664,25 +795659,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					1.49999996210681e-05
-					3.00000010611257e-06
-					-0.5
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.63506507873535
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -795716,6 +795692,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					1.49999996210681E-05
+					3.00000010611257E-06
+					-0.5
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.63506507873535
 					1
 					1
 				]
@@ -802274,9 +802269,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					1.99999999495049e-06
+					1.99999999495049E-06
 					1.80000400543213
 					0.550000011920929
 				]
@@ -802296,7 +802310,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0
-					3.99999998990097e-06
+					3.99999998990097E-06
 					-1.09094595909119
 				]
 				rot = [
@@ -802307,25 +802321,6 @@ units = [
 				]
 				scl = [
 					1.1470650434494
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -802363,9 +802358,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					3.0999999580672e-05
+					3.0999999580672E-05
 					2.09999704360962
 					0.550000011920929
 				]
@@ -802396,25 +802410,6 @@ units = [
 				]
 				scl = [
 					1.98344600200653
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -802452,6 +802447,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -802474,7 +802488,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0
-					-1.99999999495049e-06
+					-1.99999999495049E-06
 					-0.5
 				]
 				rot = [
@@ -802485,25 +802499,6 @@ units = [
 				]
 				scl = [
 					2.32516288757324
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -802630,9 +802625,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					3.00000010611257e-06
+					3.00000010611257E-06
 					1.60472106933594
 					0.390650033950806
 				]
@@ -802652,7 +802666,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.0648899972438812
-					7.99999997980194e-06
+					7.99999997980194E-06
 					-1.37568700313568
 				]
 				rot = [
@@ -802663,25 +802677,6 @@ units = [
 				]
 				scl = [
 					1.55416905879974
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -802719,9 +802714,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-1.99999999495049e-06
+					-1.99999999495049E-06
 					1.59999799728394
 					0.361071020364761
 				]
@@ -802752,25 +802766,6 @@ units = [
 				]
 				scl = [
 					1.39746403694153
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -802808,9 +802803,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-3.99999998990097e-06
+					-3.99999998990097E-06
 					1.69435501098633
 					0.372083008289337
 				]
@@ -802841,25 +802855,6 @@ units = [
 				]
 				scl = [
 					1.34697306156158
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -802897,9 +802892,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					7.99999997980194e-06
+					7.99999997980194E-06
 					1.9999920129776
 					0.550000011920929
 				]
@@ -802918,28 +802932,9 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-7.99999997980194e-06
-					3.99999998990097e-06
+					-7.99999997980194E-06
+					3.99999998990097E-06
 					-0.720928966999054
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
 				]
 				rot = [
 					1
@@ -802986,6 +802981,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					1.07584404945374
@@ -803023,25 +803037,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -803075,6 +803070,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -803096,7 +803110,7 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-7.99999997980194e-06
+					-7.99999997980194E-06
 					-0.200000002980232
 					-0.5
 				]
@@ -803108,25 +803122,6 @@ units = [
 				]
 				scl = [
 					1.87319207191467
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -803253,25 +803248,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					1.10000000859145e-05
-					-9.99999974737875e-06
-					-1.00965094566345
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.29999899864197
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -803305,6 +803281,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					1.10000000859145E-05
+					-9.99999974737875E-06
+					-1.00965094566345
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.29999899864197
 					1
 					1
 				]
@@ -803342,25 +803337,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-0.186294004321098
-					-1.49999996210681e-05
-					-0.981049954891205
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.36727905273438
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -803394,6 +803370,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-0.186294004321098
+					-1.49999996210681E-05
+					-0.981049954891205
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.36727905273438
 					1
 					1
 				]
@@ -803431,25 +803426,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					1.99999999495049e-06
-					1.49999996210681e-05
-					-1.12445902824402
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.31525504589081
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -803483,6 +803459,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					1.99999999495049E-06
+					1.49999996210681E-05
+					-1.12445902824402
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.31525504589081
 					1
 					1
 				]
@@ -803520,25 +803515,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0.0440660007297993
-					0
-					-0.802129030227661
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.19309198856354
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -803572,6 +803548,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0.0440660007297993
+					0
+					-0.802129030227661
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.19309198856354
 					1
 					1
 				]
@@ -803998,6 +803993,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.0633770003914833
@@ -804019,8 +804033,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					1.99999999495049e-06
-					-6.00000021222513e-06
+					1.99999999495049E-06
+					-6.00000021222513E-06
 					-0.872920989990234
 				]
 				rot = [
@@ -804031,25 +804045,6 @@ units = [
 				]
 				scl = [
 					1.06589603424072
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -804086,25 +804081,6 @@ units = [
 			1
 		]
 		sub_orientations = [
-			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0
-					-0.740971982479095
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.74421000480652
-					1
-					1
-				]
-			}
 			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
@@ -804143,6 +804119,25 @@ units = [
 					1
 				]
 			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0
+					-0.740971982479095
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.74421000480652
+					1
+					1
+				]
+			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -804176,11 +804171,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					1.99999999495049e-06
-					1.9000049829483
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -804195,11 +804190,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					1.99999999495049E-06
+					1.9000049829483
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -804265,25 +804260,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0
-					-0.80405205488205
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -804308,6 +804284,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0
+					-0.80405205488205
 				]
 				rot = [
 					1
@@ -804354,11 +804349,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					1.49999996210681e-05
-					1.76188898086548
-					0.432712018489838
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -804373,11 +804368,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					1.49999996210681E-05
+					1.76188898086548
+					0.432712018489838
 				]
 				rot = [
 					1
@@ -804443,6 +804438,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.123024001717567
@@ -804464,28 +804478,9 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-3.99999998990097e-06
+					-3.99999998990097E-06
 					0
 					-0.83753502368927
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
 				]
 				rot = [
 					1
@@ -804532,6 +804527,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.147685006260872
@@ -804554,27 +804568,8 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0
-					-1.99999999495049e-06
+					-1.99999999495049E-06
 					-1.16459894180298
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
 				]
 				rot = [
 					1
@@ -804621,6 +804616,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -804643,7 +804657,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.0391759984195232
-					9.99999997475243e-07
+					9.99999997475243E-07
 					-1.07065606117249
 				]
 				rot = [
@@ -804654,25 +804668,6 @@ units = [
 				]
 				scl = [
 					1.16706395149231
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -804710,6 +804705,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-0.582831978797913
@@ -804732,7 +804746,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.66127997636795
-					-3.99999998990097e-06
+					-3.99999998990097E-06
 					-1.62769508361816
 				]
 				rot = [
@@ -804743,25 +804757,6 @@ units = [
 				]
 				scl = [
 					1.5712149143219
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -804799,25 +804794,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0.216692999005318
-					7.99999997980194e-06
-					-1.95606100559235
-				]
-				rot = [
-					0.968189001083374
-					0
-					0.250219017267227
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -804847,6 +804823,25 @@ units = [
 					1
 					0
 					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0.216692999005318
+					7.99999997980194E-06
+					-1.95606100559235
+				]
+				rot = [
+					0.968189001083374
+					0
+					0.250219017267227
 					0
 				]
 				scl = [
@@ -804977,6 +804972,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.309692025184631
@@ -804999,7 +805013,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.0689930021762848
-					-3.00000010611257e-06
+					-3.00000010611257E-06
 					-0.338514000177383
 				]
 				rot = [
@@ -805010,25 +805024,6 @@ units = [
 				]
 				scl = [
 					1.49071598052979
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -805065,6 +805060,25 @@ units = [
 			1
 		]
 		sub_orientations = [
+			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
@@ -805103,25 +805117,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -805155,6 +805150,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.075592003762722
@@ -805176,7 +805190,7 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-6.00000021222513e-06
+					-6.00000021222513E-06
 					0
 					-0.325758010149002
 				]
@@ -805188,25 +805202,6 @@ units = [
 				]
 				scl = [
 					1.44233703613281
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -805244,6 +805239,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.492805033922195
@@ -805266,7 +805280,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.52594393491745
-					-3.99999998990097e-06
+					-3.99999998990097E-06
 					-0.32014200091362
 				]
 				rot = [
@@ -805277,25 +805291,6 @@ units = [
 				]
 				scl = [
 					2.50727105140686
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -805333,25 +805328,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
-				pos = [
-					0
-					1.65636396408081
-					0.550000011920929
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					0.862753987312317
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -805366,6 +805342,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_respawn_box"
+				pos = [
+					0
+					1.65636396408081
+					0.550000011920929
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					0.862753987312317
 					1
 					1
 				]
@@ -805422,11 +805417,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
-					1.66702306270599
-					0.550000011920929
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -805441,11 +805436,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
-					1
-					0.05
+					1.66702306270599
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -805600,6 +805595,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -805622,7 +805636,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.632792949676514
-					3.99999998990097e-06
+					3.99999998990097E-06
 					-0.5
 				]
 				rot = [
@@ -805652,25 +805666,6 @@ units = [
 				]
 				scl = [
 					1.26424098014832
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -805708,9 +805703,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-9.99999997475243e-07
+					-9.99999997475243E-07
 					1.70937693119049
 					0.550000011920929
 				]
@@ -805729,8 +805743,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-9.99999997475243e-07
-					1.99999999495049e-06
+					-9.99999997475243E-07
+					1.99999999495049E-06
 					-0.5
 				]
 				rot = [
@@ -805741,25 +805755,6 @@ units = [
 				]
 				scl = [
 					1.99809503555298
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -805797,25 +805792,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
-				pos = [
-					-0.659377992153168
-					1.70000004768372
-					0.550000011920929
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					0.720694959163666
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -805830,6 +805806,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_respawn_box"
+				pos = [
+					-0.659377992153168
+					1.70000004768372
+					0.550000011920929
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					0.720694959163666
 					1
 					1
 				]
@@ -805886,6 +805881,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.0775320008397102
@@ -805923,25 +805937,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -805975,15 +805970,15 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
-					1.90000200271606
-					0.550000011920929
+					1
+					0.05
 				]
 				rot = [
-					0.99861204624176
-					0.0526609979569912
+					1
+					0
 					0
 					0
 				]
@@ -805994,15 +805989,15 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
-					1
-					0.05
+					1.90000200271606
+					0.550000011920929
 				]
 				rot = [
-					1
-					0
+					0.99861204624176
+					0.0526609979569912
 					0
 					0
 				]
@@ -806331,25 +806326,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
-				pos = [
-					-0.400001019239426
-					1.50000202655792
-					0.549998998641968
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					0.762079954147339
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -806364,6 +806340,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_respawn_box"
+				pos = [
+					-0.400001019239426
+					1.50000202655792
+					0.549998998641968
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					0.762079954147339
 					1
 					1
 				]
@@ -806509,6 +806504,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-0.0886040031909943
@@ -806542,25 +806556,6 @@ units = [
 				]
 				scl = [
 					1.6046450138092
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -806687,25 +806682,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					-0.565774977207184
-					-1.57396996021271
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1.65204501152039
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -806740,6 +806716,25 @@ units = [
 				scl = [
 					1
 					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					-0.565774977207184
+					-1.57396996021271
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1.65204501152039
 					1
 				]
 			}
@@ -806954,25 +806949,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0
-					-1.18754696846008
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.57074594497681
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -807010,6 +806986,25 @@ units = [
 					1
 				]
 			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0
+					-1.18754696846008
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.57074594497681
+					1
+					1
+				]
+			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -807043,6 +807038,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -807064,28 +807078,9 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-1.99999999495049e-06
-					3.99999998990097e-06
+					-1.99999999495049E-06
+					3.99999998990097E-06
 					-1.39999997615814
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
 				]
 				rot = [
 					1
@@ -807221,11 +807216,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
-					1.60000002384186
-					0.550000011920929
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -807240,11 +807235,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
-					1
-					0.05
+					1.60000002384186
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -807310,11 +807305,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					1.99999999495049e-06
-					1.60000205039978
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -807329,11 +807324,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					1.99999999495049E-06
+					1.60000205039978
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -807488,11 +807483,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					3.99999998990097e-06
-					1.60000205039978
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -807507,11 +807502,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					3.99999998990097E-06
+					1.60000205039978
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -807577,11 +807572,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
-					1.60000002384186
-					0.550000011920929
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -807596,11 +807591,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
-					1
-					0.05
+					1.60000002384186
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -807666,11 +807661,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
-					1.60000002384186
-					0.550000011920929
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -807685,11 +807680,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
-					1
-					0.05
+					1.60000002384186
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -807755,25 +807750,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
-				pos = [
-					-0.294000029563904
-					1.60000002384186
-					0.550000011920929
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					0.657204031944275
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -807788,6 +807764,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_respawn_box"
+				pos = [
+					-0.294000029563904
+					1.60000002384186
+					0.550000011920929
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					0.657204031944275
 					1
 					1
 				]
@@ -814070,25 +814065,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0
-					-0.937224984169006
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.62259006500244
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -814122,6 +814098,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0
+					-0.937224984169006
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.62259006500244
 					1
 					1
 				]
@@ -814221,7 +814216,7 @@ units = [
 			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					9.99999997475243e-07
+					9.99999997475243E-07
 					0.956382930278778
 					-0.0273169986903667
 				]
@@ -814240,7 +814235,7 @@ units = [
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					1.99999999495049e-06
+					1.99999999495049E-06
 					1.5
 					0.38222798705101
 				]
@@ -814308,6 +814303,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -814330,7 +814344,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.703006982803345
-					7.99999997980194e-06
+					7.99999997980194E-06
 					-0.873725056648254
 				]
 				rot = [
@@ -814341,25 +814355,6 @@ units = [
 				]
 				scl = [
 					1.3550500869751
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -814397,6 +814392,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -814421,25 +814435,6 @@ units = [
 					0
 					0
 					-0.635002970695496
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
 				]
 				rot = [
 					1
@@ -822271,36 +822266,6 @@ units = [
 			1
 		]
 		type = "units/props/hangers/hanger_pole_emp_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "0aa55785-4d20-577b-a386-cded7d99c0cc"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_inventory_chest_1"
-		pos = [
-			27.7815322875977
-			37.5707054138184
-			-1.94103288650513
-		]
-		rot = [
-			0
-			0
-			-0.677150070667267
-			-0.735844969749451
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/gameplay/prop_inventory_chest"
 	}
 	{
 		cameras = {
@@ -857703,25 +857668,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-1.99999999495049e-06
-					-7.99999997980194e-06
-					-1.50000202655792
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -857746,6 +857692,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-1.99999999495049E-06
+					-7.99999997980194E-06
+					-1.50000202655792
 				]
 				rot = [
 					1
@@ -859568,25 +859533,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
-				pos = [
-					0.287639021873474
-					1.60000610351563
-					0.549998998641968
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					0.693427085876465
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -859601,6 +859547,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_respawn_box"
+				pos = [
+					0.287639021873474
+					1.60000610351563
+					0.549998998641968
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					0.693427085876465
 					1
 					1
 				]
@@ -859984,11 +859949,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					-1.99999999495049e-06
-					1.8035740852356
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -860003,11 +859968,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					-1.99999999495049E-06
+					1.8035740852356
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -860073,11 +860038,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
-					2.00000596046448
-					0.550000011920929
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -860092,11 +860057,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
-					1
-					0.05
+					2.00000596046448
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -875060,6 +875025,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -875097,25 +875081,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -875148,6 +875113,25 @@ units = [
 			1
 		]
 		sub_orientations = [
+			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
@@ -875183,25 +875167,6 @@ units = [
 				scl = [
 					3.36724495887756
 					1.89469504356384
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
 					1
 				]
 			}
@@ -875268,15 +875233,15 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					-1.07975995540619
-					1.05862200260162
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
-					0.97235894203186
-					0.233490020036697
+					1
+					0
 					0
 					0
 				]
@@ -875287,15 +875252,15 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					-1.07975995540619
+					1.05862200260162
+					0.550000011920929
 				]
 				rot = [
-					1
-					0
+					0.97235894203186
+					0.233490020036697
 					0
 					0
 				]
@@ -875357,25 +875322,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0
-					-0.740971982479095
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -875400,6 +875346,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0
+					-0.740971982479095
 				]
 				rot = [
 					1
@@ -875476,6 +875441,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-1.00009894371033
@@ -875509,25 +875493,6 @@ units = [
 				]
 				scl = [
 					1.53513693809509
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -875596,6 +875561,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -875618,7 +875602,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0
-					2.29999986913754e-05
+					2.29999986913754E-05
 					-0.946404993534088
 				]
 				rot = [
@@ -875629,25 +875613,6 @@ units = [
 				]
 				scl = [
 					1.31525504589081
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -875685,25 +875650,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0.301025003194809
-					3.0999999580672e-05
-					-0.315939992666245
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.31525504589081
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -875737,6 +875683,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0.301025003194809
+					3.0999999580672E-05
+					-0.315939992666245
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.31525504589081
 					1
 					1
 				]
@@ -875774,25 +875739,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-7.99999997980194e-06
-					0
-					-0.5
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.80487608909607
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -875830,6 +875776,25 @@ units = [
 					1
 				]
 			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-7.99999997980194E-06
+					0
+					-0.5
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.80487608909607
+					1
+					1
+				]
+			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -875863,9 +875828,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					1.99999999495049e-06
+					1.99999999495049E-06
 					1.5
 					0.550000011920929
 				]
@@ -875897,25 +875881,6 @@ units = [
 				scl = [
 					1.31384599208832
 					1.63106894493103
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
 					1
 				]
 			}
@@ -875952,9 +875917,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					1.99999999495049e-06
+					1.99999999495049E-06
 					1.5
 					0.550000011920929
 				]
@@ -875973,8 +875957,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-7.99999997980194e-06
-					-7.99999997980194e-06
+					-7.99999997980194E-06
+					-7.99999997980194E-06
 					-0.981049954891205
 				]
 				rot = [
@@ -875985,25 +875969,6 @@ units = [
 				]
 				scl = [
 					1.8263828754425
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -876041,9 +876006,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					1.99999999495049e-06
+					1.99999999495049E-06
 					1.5
 					0.550000011920929
 				]
@@ -876062,8 +876046,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-7.99999997980194e-06
-					-7.99999997980194e-06
+					-7.99999997980194E-06
+					-7.99999997980194E-06
 					-1.24151599407196
 				]
 				rot = [
@@ -876075,25 +876059,6 @@ units = [
 				scl = [
 					1.8263828754425
 					1.30232203006744
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
 					1
 				]
 			}
@@ -876130,6 +876095,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -876151,8 +876135,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-9.99999997475243e-07
-					-1.49999996210681e-05
+					-9.99999997475243E-07
+					-1.49999996210681E-05
 					-0.981049954891205
 				]
 				rot = [
@@ -876163,25 +876147,6 @@ units = [
 				]
 				scl = [
 					1.2804069519043
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -876219,6 +876184,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -876241,7 +876225,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.263635009527206
-					-1.49999996210681e-05
+					-1.49999996210681E-05
 					-0.981049954891205
 				]
 				rot = [
@@ -876252,25 +876236,6 @@ units = [
 				]
 				scl = [
 					1.39544606208801
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -876307,6 +876272,25 @@ units = [
 			1
 		]
 		sub_orientations = [
+			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
@@ -876345,25 +876329,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -876396,25 +876361,6 @@ units = [
 			1
 		]
 		sub_orientations = [
-			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-7.99999997980194e-06
-					0
-					-1.36079001426697
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.71802401542664
-					1
-					1
-				]
-			}
 			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
@@ -876449,6 +876395,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-7.99999997980194E-06
+					0
+					-1.36079001426697
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.71802401542664
 					1
 					1
 				]
@@ -880993,25 +880958,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0.408959984779358
-					-1.18145596981049
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1.05051696300507
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -881045,6 +880991,25 @@ units = [
 				]
 				scl = [
 					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0.408959984779358
+					-1.18145596981049
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1.05051696300507
 					1
 					1
 				]
@@ -881082,25 +881047,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					3.0999999580672e-05
-					1.1346549987793
-					-1.13237798213959
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -881125,6 +881071,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					3.0999999580672E-05
+					1.1346549987793
+					-1.13237798213959
 				]
 				rot = [
 					1
@@ -881171,25 +881136,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					0
-					0.955322027206421
-					-0.998619019985199
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -881214,6 +881160,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					0
+					0.955322027206421
+					-0.998619019985199
 				]
 				rot = [
 					1
@@ -881260,25 +881225,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-3.99999998990097e-06
-					0.346075028181076
-					-1.03784704208374
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -881303,6 +881249,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-3.99999998990097E-06
+					0.346075028181076
+					-1.03784704208374
 				]
 				rot = [
 					1
@@ -886323,9 +886288,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-7.99999997980194e-06
+					-7.99999997980194E-06
 					1.64377999305725
 					0.418040990829468
 				]
@@ -886356,25 +886340,6 @@ units = [
 				]
 				scl = [
 					1.29696404933929
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -886412,11 +886377,11 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_respawn_box"
+				name = "g_gameplay_ledge_finger_box"
 				pos = [
-					9.99999997475243e-07
-					1.80000495910645
-					0.550000011920929
+					0
+					1
+					0.05
 				]
 				rot = [
 					1
@@ -886431,11 +886396,11 @@ units = [
 				]
 			}
 			{
-				name = "g_gameplay_ledge_finger_box"
+				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					0
-					1
-					0.05
+					9.99999997475243E-07
+					1.80000495910645
+					0.550000011920929
 				]
 				rot = [
 					1
@@ -886501,6 +886466,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-0.0886050015687943
@@ -886523,7 +886507,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.235022991895676
-					4.99999987368938e-06
+					4.99999987368938E-06
 					-0.5
 				]
 				rot = [
@@ -886534,25 +886518,6 @@ units = [
 				]
 				scl = [
 					1.31600594520569
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -886590,6 +886555,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.942292928695679
@@ -886611,8 +886595,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-1.10000000859145e-05
-					3.99999998990097e-06
+					-1.10000000859145E-05
+					3.99999998990097E-06
 					-0.720928966999054
 				]
 				rot = [
@@ -886623,25 +886607,6 @@ units = [
 				]
 				scl = [
 					2.70520496368408
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -886679,6 +886644,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -886701,7 +886685,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.323265016078949
-					1.99999999495049e-06
+					1.99999999495049E-06
 					-0.740971982479095
 				]
 				rot = [
@@ -886712,25 +886696,6 @@ units = [
 				]
 				scl = [
 					1.74421000480652
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -886767,6 +886732,25 @@ units = [
 			1
 		]
 		sub_orientations = [
+			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
@@ -886805,25 +886789,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -886857,25 +886822,6 @@ units = [
 		]
 		sub_orientations = [
 			{
-				name = "g_gameplay_ledge_trigger_box"
-				pos = [
-					-1.99999999495049e-06
-					0
-					-2.94525504112244
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
-			{
 				name = "g_gameplay_ledge_finger_box"
 				pos = [
 					0
@@ -886900,6 +886846,25 @@ units = [
 					0
 					1.5
 					0.55
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
+				name = "g_gameplay_ledge_trigger_box"
+				pos = [
+					-1.99999999495049E-06
+					0
+					-2.94525504112244
 				]
 				rot = [
 					1
@@ -886946,6 +886911,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -886983,25 +886967,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -887035,9 +887000,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-3.99999998990097e-06
+					-3.99999998990097E-06
 					1.6064760684967
 					0.550000011920929
 				]
@@ -887068,25 +887052,6 @@ units = [
 				]
 				scl = [
 					1.28444695472717
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -887123,6 +887088,25 @@ units = [
 			1
 		]
 		sub_orientations = [
+			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
 			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
@@ -887161,25 +887145,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01"
 	}
@@ -887213,6 +887178,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-0.231543987989426
@@ -887235,7 +887219,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.342270016670227
-					-3.99999998990097e-06
+					-3.99999998990097E-06
 					-0.5
 				]
 				rot = [
@@ -887246,25 +887230,6 @@ units = [
 				]
 				scl = [
 					1.40007603168488
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -887302,6 +887267,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					-0.530768990516663
@@ -887324,7 +887308,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					0.884590029716492
-					7.99999997980194e-06
+					7.99999997980194E-06
 					-0.5
 				]
 				rot = [
@@ -887335,25 +887319,6 @@ units = [
 				]
 				scl = [
 					2.29988598823547
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -887391,9 +887356,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-7.99999997980194e-06
+					-7.99999997980194E-06
 					1.49999594688416
 					0.550000011920929
 				]
@@ -887424,25 +887408,6 @@ units = [
 				]
 				scl = [
 					1.84214806556702
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -887480,9 +887445,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					-7.99999997980194e-06
+					-7.99999997980194E-06
 					1.49999594688416
 					0.550000011920929
 				]
@@ -887501,8 +887485,8 @@ units = [
 			{
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
-					-3.99999998990097e-06
-					7.99999997980194e-06
+					-3.99999998990097E-06
+					7.99999997980194E-06
 					-0.5
 				]
 				rot = [
@@ -887513,25 +887497,6 @@ units = [
 				]
 				scl = [
 					2.99349904060364
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -887662,6 +887627,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0.564208984375
@@ -887684,7 +887668,7 @@ units = [
 				name = "g_gameplay_ledge_trigger_box"
 				pos = [
 					-0.834755003452301
-					9.99999997475243e-07
+					9.99999997475243E-07
 					-0.899999976158142
 				]
 				rot = [
@@ -887695,25 +887679,6 @@ units = [
 				]
 				scl = [
 					2.04434394836426
-					1
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
 					1
 					1
 				]
@@ -894732,6 +894697,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -894769,25 +894753,6 @@ units = [
 					1
 				]
 			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
-					1
-				]
-			}
 		]
 		type = "units/gameplay/ledges/gameplay_ledge_collision_box_01_toggleble"
 	}
@@ -894821,9 +894786,28 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
-					3.0999999580672e-05
+					3.0999999580672E-05
 					2.29266405105591
 					0.550002992153168
 				]
@@ -894855,25 +894839,6 @@ units = [
 				scl = [
 					4.24196004867554
 					2.012864112854
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
 					1
 				]
 			}
@@ -894910,6 +894875,25 @@ units = [
 		]
 		sub_orientations = [
 			{
+				name = "g_gameplay_ledge_finger_box"
+				pos = [
+					0
+					1
+					0.05
+				]
+				rot = [
+					1
+					0
+					0
+					0
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+			{
 				name = "g_gameplay_ledge_respawn_box"
 				pos = [
 					0
@@ -894944,25 +894928,6 @@ units = [
 				scl = [
 					3.3278820514679
 					2.05770993232727
-					1
-				]
-			}
-			{
-				name = "g_gameplay_ledge_finger_box"
-				pos = [
-					0
-					1
-					0.05
-				]
-				rot = [
-					1
-					0
-					0
-					0
-				]
-				scl = [
-					1
-					1
 					1
 				]
 			}
