@@ -595,6 +595,8 @@ create"). Positions are the player's, from the screenshots:
 - [x] The user wired `trigger_vt1_014` into the flow and saved (2026-12-12). Its Touched goes into the same Once node.
   The drop-in's dialogue line still takes its speaker from `trigger_vt1_1`, so it doesn't play when the new trigger
   fires first. Not an issue, the user said (2026-12-13).
+- [x] Movement abilities: the user found that players using them to get where they aren't supposed to be no longer
+  break any of the events (2026-12-13).
 - [x] A second patrol route, as the user asked (2026-12-12): the user's route `roaming_1` (15 waypoints, from -11 22
   to 85.5 17.7) is an event route like the first, `event_waypoint` units with `patrol_id = "event_2"`. The terror event
   `waterfront_boss_route_patrol` sends a patrol along each route. The flow starts it at level start (the relay after
