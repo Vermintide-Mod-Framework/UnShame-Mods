@@ -32,27 +32,3 @@ material = [
 	"levels/mini_missions_v1_port/black_powder/small_level_image"
 	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_black_powder"
 ]
-
-wwise_dep = [
-	"wwise/battle_music"
-	"wwise/birds"
-	"wwise/dogs"
-	"wwise/enemy_grey_seer"
-	"wwise/insects"
-	"wwise/level_bell"
-	"wwise/level_cemetary"
-	"wwise/level_dlc_dwarf_ext"
-	"wwise/level_dlc_reikwald_river"
-	"wwise/level_forest_ambush"
-	"wwise/level_generic_docks"
-	"wwise/level_helmgart_military"
-	"wwise/level_magnus_tower"
-	"wwise/level_morris_snare"
-	"wwise/level_morris_town"
-	"wwise/level_shared_pvp"
-	"wwise/level_sound_share"
-	"wwise/props_ship"
-	"wwise/props_torches"
-	"wwise/props_trees"
-	"wwise/sewer_water"
-]

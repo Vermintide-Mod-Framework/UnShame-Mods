@@ -443,3 +443,29 @@ unit = [
 	"units/weapons/player/wpn_we_dagger_01_t1/wpn_we_dagger_01_t1_3p"
 	"units/weapons/player/wpn_we_quiver_t1/wpn_we_quiver_t1"
 ]
+
+wwise_bank = [
+	"wwise/bow"
+	"wwise/crossbow"
+	"wwise/handgun"
+	"wwise/one_handed_daggers"
+	"wwise/one_handed_swords"
+	"wwise/pistol"
+	"wwise/red_moon_inn/red_moon_inn_music"
+	"wwise/repeating_handgun_pistol"
+]
+
+wwise_dep = [
+	"wwise/bow"
+	"wwise/crossbow"
+	"wwise/handgun"
+	"wwise/one_handed_daggers"
+	"wwise/one_handed_swords"
+	"wwise/pistol"
+	"wwise/red_moon_inn/red_moon_inn_music"
+	"wwise/repeating_handgun_pistol"
+]
+
+wwise_metadata = [
+	"wwise/red_moon_inn/red_moon_inn_music"
+]

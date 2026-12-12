@@ -16,7 +16,3 @@ material = [
 	"levels/red_moon_inn/red_moon_inn/small_level_image"
 	"materials/ui/loading_screens/loading_screen_red_moon_inn_red_moon_inn"
 ]
-
-wwise_dep = [
-	"wwise/red_moon_inn/red_moon_inn_music"
-]
