@@ -3,6 +3,31 @@ editor_metadata = {
 	Flow = {
 		Connections = [
 			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "arrived"
+				FromNode = "7a60219f-9ce1-58b5-a4d6-7669dfcdd726"
+				Id = "1a7ead85-4303-5e1c-b391-63c3eb6a5c70"
+				ToItem = "Enable"
+				ToNode = "6767ce79-81ee-4386-906d-011f89a27611"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "cb72bdfe-f8d9-5632-94be-1b81bcbb8080"
+				Id = "5d2c9f6f-dad8-57d5-a81a-786f9162dcf3"
+				ToItem = "Disable"
+				ToNode = "6767ce79-81ee-4386-906d-011f89a27611"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "f6642d16-b670-567d-9aaf-c457f4b1fdfb"
+				Id = "1c728677-620e-5044-bfdf-e45cd309d8f6"
+				ToItem = "Unit"
+				ToNode = "6767ce79-81ee-4386-906d-011f89a27611"
+				Type = "Unit"
+			}
+			{
 				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "Unit"
 				FromNode = "0cbeb4ba-3153-5b04-8c4d-0739c3379b30"
@@ -10036,6 +10061,67 @@ editor_metadata = {
 			}
 		]
 		Nodes = [
+			{
+				Arguments = [
+					{
+						Name = "LeftBackDownExtents"
+						Type = "vector3"
+						Variable = {
+							Class = "Stingray.Flow.InVariableVector3"
+							Value = "4 9.5 -0.5"
+						}
+					}
+					{
+						Name = "Object"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "c_ferry_lady_boat"
+						}
+					}
+					{
+						Name = "RightForwardUpExtents"
+						Type = "vector3"
+						Variable = {
+							Class = "Stingray.Flow.InVariableVector3"
+							Value = "5 -5 3"
+						}
+					}
+					{
+						Name = "Unit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "6767ce79-81ee-4386-906d-011f89a27611"
+				InEvents = [
+					"Enable"
+					"Disable"
+					"Debug"
+				]
+				IsQuery = false
+				Name = "End of Level Area"
+				NodeLocation = {
+					X = 10380
+					Y = 10300
+				}
+				OutEvents = [
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
+			}
 			{
 				Arguments = [
 					{
@@ -207804,7 +207890,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 228.379395
+			InterestPointDistance = 250.909042
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -207813,19 +207899,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -13.088226
-				Y = 38.452633
-				Z = 3.684454
+				X = 75.111488
+				Y = 24.850164
+				Z = 5.547301
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.223409
-				X = -0.006037
-				Y = -0.026333
-				Z = 0.97435
+				W = 0.413524
+				X = -0.007452
+				Y = -0.016406
+				Z = 0.910315
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2958
+			TranslationSpeed = 0.4437
 		}
 	}
 	Triggers = [
@@ -476006,6 +476092,8 @@ editor_metadata = {
 				order = 10
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476047,6 +476135,8 @@ editor_metadata = {
 				one_directional = false
 				order = 20
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476090,6 +476180,8 @@ editor_metadata = {
 				order = 30
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476131,6 +476223,8 @@ editor_metadata = {
 				one_directional = false
 				order = 40
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476174,6 +476268,8 @@ editor_metadata = {
 				order = 50
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476215,6 +476311,8 @@ editor_metadata = {
 				one_directional = false
 				order = 60
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476258,6 +476356,8 @@ editor_metadata = {
 				order = 70
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476299,6 +476399,8 @@ editor_metadata = {
 				one_directional = false
 				order = 80
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476342,6 +476444,8 @@ editor_metadata = {
 				order = 90
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476383,6 +476487,8 @@ editor_metadata = {
 				one_directional = false
 				order = 100
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476426,6 +476532,8 @@ editor_metadata = {
 				order = 110
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476467,6 +476575,8 @@ editor_metadata = {
 				one_directional = false
 				order = 120
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476510,6 +476620,8 @@ editor_metadata = {
 				order = 130
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476551,6 +476663,8 @@ editor_metadata = {
 				one_directional = false
 				order = 140
 				patrol_id = "boss_1"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
@@ -476594,6 +476708,8 @@ editor_metadata = {
 				order = 150
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
 		}
 		{
@@ -476636,7 +476752,126 @@ editor_metadata = {
 				order = 160
 				patrol_id = "boss_1"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/boss_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "678ba4a7-dba3-4f15-97c8-e94dbde06162"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_spawner_gizmo_1"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_spawner_gizmo"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 87
+				Y = 18
+				Z = 7.292
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				travel_dist = 104.773582
+			}
+			Type = "units/hub_elements/boss_spawner_gizmo"
+		}
+		{
+			Cameras = {
+			}
+			Id = "12dc7f93-8631-48e9-a4b4-791101199f27"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_spawner_gizmo"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_spawner_gizmo"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 28
+				Y = 14
+				Z = 0.536
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				travel_dist = 19.287094
+			}
+			Type = "units/hub_elements/boss_spawner_gizmo"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7e14eedc-51fb-4403-b463-0756c66cec79"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "boss_spawner_gizmo_002"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/boss_spawner_gizmo"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -13
+				Y = 22
+				Z = 3.096
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				travel_dist = 291.14035
+			}
+			Type = "units/hub_elements/boss_spawner_gizmo"
 		}
 	]
 	Volumes = [
@@ -900476,6 +900711,99 @@ units = [
 			1
 		]
 		type = "units/hub_elements/boss_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			travel_dist = 104.773582
+		}
+		id = "678ba4a7-dba3-4f15-97c8-e94dbde06162"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_spawner_gizmo_1"
+		pos = [
+			87
+			18
+			7.292
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_spawner_gizmo"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			travel_dist = 19.287094
+		}
+		id = "12dc7f93-8631-48e9-a4b4-791101199f27"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_spawner_gizmo"
+		pos = [
+			28
+			14
+			0.536
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_spawner_gizmo"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			travel_dist = 291.14035
+		}
+		id = "7e14eedc-51fb-4403-b463-0756c66cec79"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "boss_spawner_gizmo_002"
+		pos = [
+			-13
+			22
+			3.096
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/boss_spawner_gizmo"
 	}
 	{
 		cameras = {

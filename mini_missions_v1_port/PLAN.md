@@ -564,6 +564,13 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   story node's story id output (word 8 of a Vermintide 1 story node) or Vermintide 1's instance id type (10). It knows
   both now, and `--story-events` linked the five story nodes' StoryId to their Networked Story nodes, as stock levels do.
 - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [x] In the user's run of 2026-12-12 the story events fired, but boarding the ferry didn't end the level. Vermintide
+  1's ferry unit turned on an end level area in its own flow when it got `enable_level_end`. Vermintide 2's copy of the
+  unit has the event with nothing connected to it. The level flow now has an "End of Level Area" node: the ferry story's
+  `arrived` enables it and the relay that sends `disable_level_end` disables it, on the ferry's unit. Its values are
+  Vermintide 1's ferry's: the node `c_ferry_lady_boat`, `left_back_down_extents` 4 9.5 -0.5 and
+  `right_forward_up_extents` 5 -5 3, a box 9 by 4.5 by 2.5 m. The node's Debug event draws the box.
+- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
 - [ ] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
 
 ## Wheat and Chaff
