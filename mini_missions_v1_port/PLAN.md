@@ -392,6 +392,8 @@ port_sounds.py apply).
   of Well Watch's (0.024 and 0.1), which makes the fog at the water about 0.006 per metre, a little over a third of the
   far shore's light getting through at 200 m. A height fog's thickness is its density × (its top − the height) / its
   falloff. Set from the user's screenshot of Vermintide 1; to check in the editor.
+  The user asked for a bit more fog (2026-12-13): both densities are half again as much, 0.036 and 0.15, in every
+  setting that has the height fogs.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1
