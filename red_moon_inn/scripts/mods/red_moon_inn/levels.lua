@@ -6,13 +6,19 @@ if not mod.levels then
 	return nil
 end
 
--- The mod's levels package, with its levels. Custom Missions Support loads it with any of them, after the game has
--- loaded the level's packages.
-local function with_levels_package(definition)
+-- Each level gets the mod's levels package, and the packages config.json lists for it. Custom Missions Support loads
+-- those packages with the level, on top of its own. It loads the levels package after them.
+local function with_packages(definition, packages)
 	definition.package = "resource_packages/red_moon_inn/levels"
+	definition.packages = definition.packages or {}
+
+	for _, package_name in ipairs(packages) do
+		table.insert(definition.packages, package_name)
+	end
+
 	return definition
 end
 
 return {
-	["red_moon_inn"] = mod.levels:add("red_moon_inn", with_levels_package(mod:dofile("levels/red_moon_inn/red_moon_inn/level"))),
+	["red_moon_inn"] = mod.levels:add("red_moon_inn", with_packages(mod:dofile("levels/red_moon_inn/red_moon_inn/level"), { "resource_packages/levels/inn_dependencies", "resource_packages/levels/inn" })),
 }

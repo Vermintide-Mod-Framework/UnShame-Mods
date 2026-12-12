@@ -1,6 +1,11 @@
 {
 	"levels": {
-		"red_moon_inn": {}
+		"red_moon_inn": {
+			"packages": [
+				"resource_packages/levels/inn_dependencies",
+				"resource_packages/levels/inn"
+			]
+		}
 	},
 	"soundbanks": {
 		"red_moon_inn_music": {
