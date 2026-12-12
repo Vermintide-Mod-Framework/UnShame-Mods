@@ -16,6 +16,7 @@
 			"resource_packages/levels/inn"
 		],
 		"levels_package": [],
-		"externalize_dependencies": true
+		"externalize_dependencies": true,
+		"bundle_dependencies": true
 	}
 }

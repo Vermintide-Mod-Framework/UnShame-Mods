@@ -15,6 +15,7 @@
 			"resource_packages/levels/dlcs/holly/magnus"
 		],
 		"levels_package": [],
-		"externalize_dependencies": true
+		"externalize_dependencies": true,
+		"bundle_dependencies": true
 	}
 }

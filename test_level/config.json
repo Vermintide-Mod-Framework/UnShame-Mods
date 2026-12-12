@@ -10,6 +10,7 @@
 		"ignore": [],
 		"packages": [],
 		"levels_package": [],
-		"externalize_dependencies": false
+		"externalize_dependencies": false,
+		"bundle_dependencies": true
 	}
 }
