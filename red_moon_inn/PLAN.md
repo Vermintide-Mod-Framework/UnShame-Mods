@@ -96,6 +96,10 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
       So the flow turns the set on when the level loads ("Set Flow Object Set Enabled"), with no condition. A first
       version asked the backend for an active live event first ("Get Current Active Special Event"), and the stand
       didn't show in modded play. The Content's keep and the Lua source (6.12.1) are older than the Tome of Triumph.
+      The node's set is `event_interaction`, without `flow_`: the game adds the prefix itself
+      (`GameModeManager.flow_cb_set_flow_object_set_enabled`), as the keep's nodes name `weather_sunny_day` for the set
+      `flow_weather_sunny_day`. With the full name the inn crashed on load ("Object set flow_event_interaction does not
+      exist", 2026-12-13).
     - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
     - [ ] For the user in the game: the stand shows, and using it opens the Tome of Triumph.
 

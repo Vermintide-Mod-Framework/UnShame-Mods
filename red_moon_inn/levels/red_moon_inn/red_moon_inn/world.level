@@ -7143,7 +7143,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "flow_event_interaction"
+							Value = "event_interaction"
 						}
 					}
 					{
@@ -63640,8 +63640,8 @@ flow = {
 					}
 					{
 						event = 0
-						id = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11:0"
-						node = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
+						id = "0cf770d3-c81c-445b-bf1b-8575083297a8:0"
+						node = "0cf770d3-c81c-445b-bf1b-8575083297a8"
 					}
 					{
 						event = 0
@@ -68765,29 +68765,6 @@ flow = {
 		}
 		{
 			flow_nodes_resource = "global"
-			id = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
-			name = "Get Current Active Special Event"
-			out_variables = {
-				is_event_active = {
-					type = "bool"
-				}
-			}
-			query = true
-			return_values = [
-				{
-					name = "is_event_active"
-					type = "bool"
-				}
-			]
-			type = "custom_script_node"
-			variable_values = {
-				is_event_active = null
-			}
-			variables = [
-			]
-		}
-		{
-			flow_nodes_resource = "global"
 			id = "0cf770d3-c81c-445b-bf1b-8575083297a8"
 			in_variables = {
 				enabled = {
@@ -68804,7 +68781,7 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				enabled = true
-				set = "flow_event_interaction"
+				set = "event_interaction"
 			}
 			variables = [
 				{
@@ -69216,29 +69193,6 @@ flow = {
 				loop_count = null
 				max_time = 40
 				min_time = 5
-			}
-		}
-		{
-			id = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
-			in_variables = {
-				condition = {
-					node = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
-					type = "bool"
-					variable = "is_event_active"
-				}
-			}
-			out_events = {
-				true = [
-					{
-						event = 0
-						id = "0cf770d3-c81c-445b-bf1b-8575083297a8:0"
-						node = "0cf770d3-c81c-445b-bf1b-8575083297a8"
-					}
-				]
-			}
-			type = "branch"
-			variable_values = {
-				condition = null
 			}
 		}
 	]
