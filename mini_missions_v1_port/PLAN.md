@@ -514,6 +514,12 @@ create"). Positions are the player's, from the screenshots:
 - [ ] For the user in the game: the harbour water looks as Vermintide 1's.
 - [x] The user's patrol route `roaming_1` is a boss route now, as the user asked (2026-12-12): its 16 waypoints are
   `boss_waypoint` units with `patrol_id = "boss_1"` and `map_section = 1`, as stock levels have them.
+- [x] Boss events are hand placed (`boss_spawning_method = "hand_placed"` in `level.lua`), as the user asked: only
+  hand-placed events give a patrol its route, and automatic placement crashed when it picked a patrol ("Missing spline:
+  nil"). Hand placed takes its map sections from the level's boss gizmos, and Waterfront had none, so
+  `boss_spawner_gizmo_1` is at the route's start (87 18 7.29, 104.8 m along the main path). Bosses spawn there, and
+  patrols walk `boss_1`. For the user in the editor: reload the level and generate the paths, which sets the gizmo's
+  `travel_dist`.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
