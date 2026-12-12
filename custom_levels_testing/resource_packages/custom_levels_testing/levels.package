@@ -1,0 +1,9 @@
+// Written by vmb sync. Don't edit it. The next sync replaces it.
+
+package = [
+	"resource_packages/custom_levels_testing/levels"
+]
+
+level = [
+	"levels/custom_levels_testing/testing_level/world"
+]

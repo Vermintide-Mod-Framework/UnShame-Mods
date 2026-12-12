@@ -12,11 +12,6 @@ lua = [
 	"levels/test_level/test_level_new/*"
 ]
 
-level = [
-	"levels/test_level/test_level/world"
-	"levels/test_level/test_level_new/world"
-]
-
 material = [
 	"levels/test_level/test_level/level_image"
 	"levels/test_level/test_level/small_level_image"

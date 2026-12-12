@@ -8,5 +8,6 @@
 		}
 	},
 	"resolve": {},
-	"ignored_dirs": []
+	"ignored_dirs": [],
+	"externalize_dependencies": true
 }

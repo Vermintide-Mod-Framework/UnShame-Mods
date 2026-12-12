@@ -14,18 +14,6 @@ lua = [
 	"levels/mini_missions_v1_port/black_powder/*"
 ]
 
-level = [
-	"levels/mini_missions_v1_port/well_watch/world"
-	"levels/mini_missions_v1_port/waterfront/world"
-	"levels/mini_missions_v1_port/wheat_and_chaff/world"
-	"levels/mini_missions_v1_port/black_powder/world"
-]
-
-tome = [
-	"levels/mini_missions_v1_port/well_watch/world"
-	"levels/mini_missions_v1_port/waterfront/world"
-]
-
 particles = [
 	"fx/wpnfx_poison_wind_globe_impact_bigger"
 ]

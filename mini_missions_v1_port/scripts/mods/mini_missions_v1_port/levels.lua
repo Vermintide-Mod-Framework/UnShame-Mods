@@ -6,9 +6,16 @@ if not mod.levels then
 	return nil
 end
 
+-- The mod's levels package, with its levels. Custom Missions Support loads it with any of them, after the game has
+-- loaded the level's packages.
+local function with_levels_package(definition)
+	definition.package = "resource_packages/mini_missions_v1_port/levels"
+	return definition
+end
+
 return {
-	["well_watch"] = mod.levels:add("well_watch", mod:dofile("levels/mini_missions_v1_port/well_watch/level")),
-	["waterfront"] = mod.levels:add("waterfront", mod:dofile("levels/mini_missions_v1_port/waterfront/level")),
-	["wheat_and_chaff"] = mod.levels:add("wheat_and_chaff", mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level")),
-	["black_powder"] = mod.levels:add("black_powder", mod:dofile("levels/mini_missions_v1_port/black_powder/level")),
+	["well_watch"] = mod.levels:add("well_watch", with_levels_package(mod:dofile("levels/mini_missions_v1_port/well_watch/level"))),
+	["waterfront"] = mod.levels:add("waterfront", with_levels_package(mod:dofile("levels/mini_missions_v1_port/waterfront/level"))),
+	["wheat_and_chaff"] = mod.levels:add("wheat_and_chaff", with_levels_package(mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level"))),
+	["black_powder"] = mod.levels:add("black_powder", with_levels_package(mod:dofile("levels/mini_missions_v1_port/black_powder/level"))),
 }

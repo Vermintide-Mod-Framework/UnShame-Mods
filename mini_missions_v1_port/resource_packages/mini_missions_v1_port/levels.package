@@ -1,0 +1,17 @@
+// Written by vmb sync. Don't edit it. The next sync replaces it.
+
+package = [
+	"resource_packages/mini_missions_v1_port/levels"
+]
+
+level = [
+	"levels/mini_missions_v1_port/black_powder/world"
+	"levels/mini_missions_v1_port/waterfront/world"
+	"levels/mini_missions_v1_port/well_watch/world"
+	"levels/mini_missions_v1_port/wheat_and_chaff/world"
+]
+
+tome = [
+	"levels/mini_missions_v1_port/waterfront/world"
+	"levels/mini_missions_v1_port/well_watch/world"
+]
