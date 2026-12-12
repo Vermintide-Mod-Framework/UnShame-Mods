@@ -8485,19 +8485,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 1.780643
-				Y = 2.723773
-				Z = 3.83776
+				X = -4.471271
+				Y = 0.431155
+				Z = 6.091241
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.524299
-				X = 0.056076
-				Y = 0.090365
-				Z = -0.844867
+				W = -0.913649
+				X = 0.002789
+				Y = -0.001239
+				Z = 0.406492
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 1.281319
+			TranslationSpeed = 0.253096
 		}
 	}
 	Triggers = [
@@ -17376,126 +17376,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "aaa9ded2-6f65-59b2-9047-d8e84508a8e2"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_door_01_2"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/doors/generic_wood_door_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -2.92583
-				Y = 8.66769
-				Z = 3.661
-			}
-			Rot = {
-				W = 0.00248305
-				X = 0
-				Y = 0
-				Z = -0.999997
-			}
-			Scl = {
-				X = 1.03428
-				Y = 1.03428
-				Z = 1.03428
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/doors/generic_wood_door_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "2999b642-fb76-55e5-878b-9391b8386aff"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_door_01_3"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/doors/generic_wood_door_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 1.83866
-				Y = 8.30418
-				Z = 4.01728
-			}
-			Rot = {
-				W = 0.277423
-				X = 0
-				Y = 0
-				Z = 0.960748
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/doors/generic_wood_door_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "9bbe8c84-c15c-56c9-b779-b47cd33efaeb"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_door_01_4"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/doors/generic_wood_door_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 3.35632
-				Y = 4.05773
-				Z = 4.29414
-			}
-			Rot = {
-				W = -0.705349
-				X = 0
-				Y = 0
-				Z = -0.708861
-			}
-			Scl = {
-				X = 1.05178
-				Y = 1.05178
-				Z = 1.05178
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/doors/generic_wood_door_01"
 		}
 		{
 			Cameras = {
@@ -40398,46 +40278,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "3fa1bca4-dfc7-5267-a60c-bd4b37becf3c"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_door_01_vt1_846"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/doors/generic_wood_door_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -7.38341
-				Y = 6.88325
-				Z = 3.661
-			}
-			Rot = {
-				W = 0.309216
-				X = 0
-				Y = 0
-				Z = -0.950992
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/doors/generic_wood_door_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "526d86b0-714e-5957-a28f-4410f2b88678"
 			Layer = "Default"
 			Lights = {
@@ -63160,7 +63000,165 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/umbra/umbra_view_volume_1x1"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3fa1bca4-dfc7-5267-a60c-bd4b37becf3c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_door_01_vt1_846"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/doors/generic_wood_door_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -7.38341
+				Y = 6.88325
+				Z = 3.661
+			}
+			Rot = {
+				W = 0.309216
+				X = 0
+				Y = 0
+				Z = -0.950992
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				umbra_no_occ = true
+			}
+			Type = "units/architecture/generic/doors/generic_wood_door_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "aaa9ded2-6f65-59b2-9047-d8e84508a8e2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_door_01_2"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/doors/generic_wood_door_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -2.92583
+				Y = 8.66769
+				Z = 3.661
+			}
+			Rot = {
+				W = 0.00248305
+				X = 0
+				Y = 0
+				Z = -0.999997
+			}
+			Scl = {
+				X = 1.03428
+				Y = 1.03428
+				Z = 1.03428
+			}
+			ScriptData = {
+				umbra_no_occ = true
+			}
+			Type = "units/architecture/generic/doors/generic_wood_door_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2999b642-fb76-55e5-878b-9391b8386aff"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_door_01_3"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/doors/generic_wood_door_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 1.83866
+				Y = 8.30418
+				Z = 4.01728
+			}
+			Rot = {
+				W = 0.277423
+				X = 0
+				Y = 0
+				Z = 0.960748
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				umbra_no_occ = true
+			}
+			Type = "units/architecture/generic/doors/generic_wood_door_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9bbe8c84-c15c-56c9-b779-b47cd33efaeb"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_wood_door_01_4"
+			OverridePoses = {
+			}
+			Path = "units/architecture/generic/doors/generic_wood_door_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 3.35632
+				Y = 4.05773
+				Z = 4.29414
+			}
+			Rot = {
+				W = -0.705349
+				X = 0
+				Y = 0
+				Z = -0.708861
+			}
+			Scl = {
+				X = 1.05178
+				Y = 1.05178
+				Z = 1.05178
+			}
+			ScriptData = {
+				umbra_no_occ = true
+			}
+			Type = "units/architecture/generic/doors/generic_wood_door_01"
 		}
 	]
 	Volumes = [
@@ -76331,96 +76329,6 @@ units = [
 			1
 		]
 		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "aaa9ded2-6f65-59b2-9047-d8e84508a8e2"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_door_01_2"
-		pos = [
-			-2.92583
-			8.66769
-			3.661
-		]
-		rot = [
-			0
-			0
-			-0.999997
-			0.00248305
-		]
-		scl = [
-			1.03428
-			1.03428
-			1.03428
-		]
-		type = "units/architecture/generic/doors/generic_wood_door_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "2999b642-fb76-55e5-878b-9391b8386aff"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_door_01_3"
-		pos = [
-			1.83866
-			8.30418
-			4.01728
-		]
-		rot = [
-			0
-			0
-			0.960748
-			0.277423
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/generic/doors/generic_wood_door_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "9bbe8c84-c15c-56c9-b779-b47cd33efaeb"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_door_01_4"
-		pos = [
-			3.35632
-			4.05773
-			4.29414
-		]
-		rot = [
-			0
-			0
-			-0.708861
-			-0.705349
-		]
-		scl = [
-			1.05178
-			1.05178
-			1.05178
-		]
-		type = "units/architecture/generic/doors/generic_wood_door_01"
 	}
 	{
 		cameras = {
@@ -93605,36 +93513,6 @@ units = [
 			1
 		]
 		type = "units/architecture/inn/modular_assets/inn_floor_wood_4x4m_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "3fa1bca4-dfc7-5267-a60c-bd4b37becf3c"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_door_01_vt1_846"
-		pos = [
-			-7.38341
-			6.88325
-			3.661
-		]
-		rot = [
-			0
-			0
-			-0.950992
-			0.309216
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/generic/doors/generic_wood_door_01"
 	}
 	{
 		cameras = {
@@ -111174,6 +111052,130 @@ units = [
 			30.756371
 		]
 		type = "units/umbra/umbra_view_volume_1x1"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			umbra_no_occ = true
+		}
+		id = "3fa1bca4-dfc7-5267-a60c-bd4b37becf3c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_door_01_vt1_846"
+		pos = [
+			-7.38341
+			6.88325
+			3.661
+		]
+		rot = [
+			0
+			0
+			-0.950992
+			0.309216
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/generic/doors/generic_wood_door_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			umbra_no_occ = true
+		}
+		id = "aaa9ded2-6f65-59b2-9047-d8e84508a8e2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_door_01_2"
+		pos = [
+			-2.92583
+			8.66769
+			3.661
+		]
+		rot = [
+			0
+			0
+			-0.999997
+			0.00248305
+		]
+		scl = [
+			1.03428
+			1.03428
+			1.03428
+		]
+		type = "units/architecture/generic/doors/generic_wood_door_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			umbra_no_occ = true
+		}
+		id = "2999b642-fb76-55e5-878b-9391b8386aff"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_door_01_3"
+		pos = [
+			1.83866
+			8.30418
+			4.01728
+		]
+		rot = [
+			0
+			0
+			0.960748
+			0.277423
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/generic/doors/generic_wood_door_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			umbra_no_occ = true
+		}
+		id = "9bbe8c84-c15c-56c9-b779-b47cd33efaeb"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_wood_door_01_4"
+		pos = [
+			3.35632
+			4.05773
+			4.29414
+		]
+		rot = [
+			0
+			0
+			-0.708861
+			-0.705349
+		]
+		scl = [
+			1.05178
+			1.05178
+			1.05178
+		]
+		type = "units/architecture/generic/doors/generic_wood_door_01"
 	}
 	{
 		cameras = {
