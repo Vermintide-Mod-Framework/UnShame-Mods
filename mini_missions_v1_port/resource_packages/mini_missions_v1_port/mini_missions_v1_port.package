@@ -12,6 +12,7 @@ lua = [
 	"levels/mini_missions_v1_port/waterfront/*"
 	"levels/mini_missions_v1_port/wheat_and_chaff/*"
 	"levels/mini_missions_v1_port/black_powder/*"
+	"levels/mini_missions_v1_port/man_the_ramparts/*"
 ]
 
 particles = [
@@ -31,4 +32,7 @@ material = [
 	"levels/mini_missions_v1_port/black_powder/level_image"
 	"levels/mini_missions_v1_port/black_powder/small_level_image"
 	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_black_powder"
+	"levels/mini_missions_v1_port/man_the_ramparts/level_image"
+	"levels/mini_missions_v1_port/man_the_ramparts/small_level_image"
+	"materials/ui/loading_screens/loading_screen_mini_missions_v1_port_man_the_ramparts"
 ]

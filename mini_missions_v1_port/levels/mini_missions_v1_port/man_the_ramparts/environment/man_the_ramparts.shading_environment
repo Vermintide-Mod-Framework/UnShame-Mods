@@ -92,10 +92,10 @@ settings = {
 				0.262958
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -166,7 +166,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.397286
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.3705882
 				0.5
@@ -356,10 +356,10 @@ settings = {
 				0.2971739
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.673
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -430,7 +430,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.146156
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				1.147713
 				1.458679
@@ -613,10 +613,10 @@ settings = {
 				0.2702028
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.673
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -687,7 +687,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 2
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.4625487
 				0.504528
@@ -860,10 +860,10 @@ settings = {
 				0.262958
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.75
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -934,7 +934,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.397286
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.6268874
 				0.8458005
@@ -1116,10 +1116,10 @@ settings = {
 				0.2702028
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.673
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -1190,7 +1190,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.5
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.8235295
 				0.9480969
@@ -1373,10 +1373,10 @@ settings = {
 				0.2702028
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.673
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -1447,7 +1447,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.507784
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.4625487
 				0.504528
@@ -1605,10 +1605,10 @@ settings = {
 				0
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 2
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -1679,7 +1679,7 @@ settings = {
 				-0.24
 			]
 			skydome_intensity = 0.001
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0
 				0
@@ -1833,10 +1833,10 @@ settings = {
 				0.262958
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.6
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -1907,7 +1907,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.337015
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.1835782
 				0.2288299
@@ -2091,10 +2091,10 @@ settings = {
 				0.262958
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.8
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -2165,7 +2165,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.53792
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.6268874
 				0.8458005
@@ -2338,10 +2338,10 @@ settings = {
 				0.2500454
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1.2
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -2412,7 +2412,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.337015
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.1835782
 				0.2476848
@@ -2585,10 +2585,10 @@ settings = {
 				0.2546988
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -2659,7 +2659,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.337015
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.1835782
 				0.2476848
@@ -2835,10 +2835,10 @@ settings = {
 				0.262958
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 0.8
-			global_specular_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -2909,7 +2909,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.5
-			skydome_map = "levels/man_the_ramparts_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/man_the_ramparts/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.1852941
 				0.25

@@ -20,7 +20,7 @@ materials = {
 	m_0497ce39 = "units/materials/c/city_wall_wall_01_BD"
 	m_7185ff2b = "units/materials/s/sewer_ground_stones_03_BD"
 }
-mesh = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
+mesh = "levels/mini_missions_v1_port/man_the_ramparts/units/city_wall_backdrop_addon_02"
 renderables = {
 	g_city_wall_backdrop_addon_02 = {
 		always_keep = false

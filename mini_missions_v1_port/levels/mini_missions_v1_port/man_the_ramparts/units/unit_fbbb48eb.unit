@@ -1,12 +1,12 @@
 lod = [
 	{
-		bounding_volume = "g_unit_86997603_0"
+		bounding_volume = "g_unit_fbbb48eb_0"
 		name = "lod_0"
-		orientation = "g_unit_86997603_0"
+		orientation = "g_unit_fbbb48eb_0"
 		steps = [
 			{
 				renderables = [
-					"g_unit_86997603_0"
+					"g_unit_fbbb48eb_0"
 				]
 				visible_height_range = [
 					1
@@ -16,13 +16,13 @@ lod = [
 		]
 	}
 	{
-		bounding_volume = "g_unit_86997603_1"
+		bounding_volume = "g_unit_fbbb48eb_1"
 		name = "lod_1"
-		orientation = "g_unit_86997603_1"
+		orientation = "g_unit_fbbb48eb_1"
 		steps = [
 			{
 				renderables = [
-					"g_unit_86997603_1"
+					"g_unit_fbbb48eb_1"
 				]
 				visible_height_range = [
 					1
@@ -32,13 +32,13 @@ lod = [
 		]
 	}
 	{
-		bounding_volume = "g_unit_86997603_2"
+		bounding_volume = "g_unit_fbbb48eb_2"
 		name = "lod_2"
-		orientation = "g_unit_86997603_2"
+		orientation = "g_unit_fbbb48eb_2"
 		steps = [
 			{
 				renderables = [
-					"g_unit_86997603_2"
+					"g_unit_fbbb48eb_2"
 				]
 				visible_height_range = [
 					1
@@ -48,13 +48,13 @@ lod = [
 		]
 	}
 	{
-		bounding_volume = "g_unit_86997603_3"
+		bounding_volume = "g_unit_fbbb48eb_3"
 		name = "lod_3"
-		orientation = "g_unit_86997603_3"
+		orientation = "g_unit_fbbb48eb_3"
 		steps = [
 			{
 				renderables = [
-					"g_unit_86997603_3"
+					"g_unit_fbbb48eb_3"
 				]
 				visible_height_range = [
 					1
@@ -66,18 +66,15 @@ lod = [
 ]
 materials = {
 	m_02d26441 = "units/materials/b/blend_generic_brick_rough_01_to_cem_brick_wall_01"
-	m_66808e28 = "units/materials/s/sewer_cornerstone_01_unique"
-	m_6ce34a87 = "units/materials/c/city_wall_cornerstone_01"
-	m_7d7ac34d = "units/materials/c/city_wall_wall_01"
-	m_830103ba = "units/materials/g/generic_wood_beams_01_rotten"
+	m_24a38a43 = "units/materials/c/city_wall_wall_01"
 	m_c70235a3 = "units/materials/b/brush_bricks_rough_01"
-	m_cee1d68c = "shaders/shadow"
+	m_cee1d68c = "units/materials/d/default_shadow"
 	m_e49bfe5b = "units/materials/c/city_wall_wall_02"
 	m_fe215231 = "units/materials/c/city_wall_stairs_01"
 }
-mesh = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/unit_86997603"
+mesh = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fbbb48eb"
 renderables = {
-	g_unit_86997603_0 = {
+	g_unit_fbbb48eb_0 = {
 		always_keep = false
 		culling = "bounding_volume"
 		double_sided = false
@@ -91,7 +88,7 @@ renderables = {
 		umbra_updated = true
 		viewport_visible = true
 	}
-	g_unit_86997603_1 = {
+	g_unit_fbbb48eb_1 = {
 		always_keep = false
 		culling = "bounding_volume"
 		double_sided = false
@@ -105,7 +102,7 @@ renderables = {
 		umbra_updated = true
 		viewport_visible = true
 	}
-	g_unit_86997603_2 = {
+	g_unit_fbbb48eb_2 = {
 		always_keep = false
 		culling = "bounding_volume"
 		double_sided = false
@@ -114,12 +111,12 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
-		surface_queries = false
+		shadow_caster = false
+		surface_queries = true
 		umbra_updated = true
-		viewport_visible = false
+		viewport_visible = true
 	}
-	g_unit_86997603_3 = {
+	g_unit_fbbb48eb_3 = {
 		always_keep = false
 		culling = "bounding_volume"
 		double_sided = false

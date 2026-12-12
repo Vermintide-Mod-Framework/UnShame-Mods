@@ -27,4 +27,5 @@ return {
 	["waterfront"] = mod.levels:add("waterfront", with_packages(mod:dofile("levels/mini_missions_v1_port/waterfront/level"))),
 	["wheat_and_chaff"] = mod.levels:add("wheat_and_chaff", with_packages(mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level"))),
 	["black_powder"] = mod.levels:add("black_powder", with_packages(mod:dofile("levels/mini_missions_v1_port/black_powder/level"))),
+	["man_the_ramparts"] = mod.levels:add("man_the_ramparts", with_packages(mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/level"))),
 }

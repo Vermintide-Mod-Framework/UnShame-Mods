@@ -1,0 +1,55 @@
+android = {
+	output = {
+		format = "DXT1"
+		mipmap_keep_original = false
+	}
+}
+common = {
+	input = {
+		filename = "levels/mini_missions_v1_port/man_the_ramparts/loading_screen"
+	}
+	output = {
+		apply_processing = false
+		category = "texture_categories/gui"
+		cut_alpha_threshold = 0.5
+		enable_cut_alpha_threshold = false
+		format = "DXT1"
+		mipmap_filter = "kaiser"
+		mipmap_filter_wrap_mode = "mirror"
+		mipmap_num_largest_steps_to_discard = 0
+		mipmap_num_smallest_steps_to_discard = 0
+		srgb = true
+		streamable = false
+		streamable_mips = 0
+	}
+}
+ios = {
+	output = {
+		format = "DXT1"
+		mipmap_keep_original = false
+	}
+}
+ps4 = {
+	output = {
+		format = "DXT1"
+		mipmap_keep_original = true
+	}
+}
+win32 = {
+	output = {
+		format = "DXT1"
+		mipmap_keep_original = true
+	}
+}
+xb1 = {
+	output = {
+		format = "DXT1"
+		mipmap_keep_original = true
+	}
+}
+xb12 = {
+	output = {
+		format = "DXT1"
+		mipmap_keep_original = true
+	}
+}

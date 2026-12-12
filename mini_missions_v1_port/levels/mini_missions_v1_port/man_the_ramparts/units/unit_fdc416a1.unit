@@ -1,12 +1,12 @@
 lod = [
 	{
-		bounding_volume = "g_city_wall_ground_interior_c_04"
+		bounding_volume = "g_unit_fdc416a1"
 		name = "lod"
-		orientation = "g_city_wall_ground_interior_c_04"
+		orientation = "g_unit_fdc416a1"
 		steps = [
 			{
 				renderables = [
-					"g_city_wall_ground_interior_c_04"
+					"g_unit_fdc416a1"
 				]
 				visible_height_range = [
 					1
@@ -17,11 +17,11 @@ lod = [
 	}
 ]
 materials = {
-	city_wall_ground_interior_c_04 = "units/materials/c/city_wall_wood_floor_01"
+	unit_fdc416a1 = "units/materials/c/cem_brick_wall_01"
 }
-mesh = "levels/man_the_ramparts_v1_port/man_the_ramparts/units/city_wall_ground_interior_c_04"
+mesh = "levels/mini_missions_v1_port/man_the_ramparts/units/unit_fdc416a1"
 renderables = {
-	g_city_wall_ground_interior_c_04 = {
+	g_unit_fdc416a1 = {
 		always_keep = false
 		culling = "bounding_volume"
 		double_sided = false

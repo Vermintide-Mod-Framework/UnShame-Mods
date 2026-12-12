@@ -3,7 +3,8 @@
 		"well_watch": {},
 		"waterfront": {},
 		"wheat_and_chaff": {},
-		"black_powder": {}
+		"black_powder": {},
+		"man_the_ramparts": {}
 	},
 	"packages": [
 		"resource_packages/levels/dlcs/holly/magnus"
