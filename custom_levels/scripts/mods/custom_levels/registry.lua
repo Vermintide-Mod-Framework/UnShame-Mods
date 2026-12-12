@@ -28,9 +28,11 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 -- conflict_director is the level's own conflict director: the fields it changes in the game's default one.
+-- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
 local OWN_FIELDS = {
 	achievements = true,
 	conflict_director = true,
+	package = true,
 	level_settings = true,
 	missions = true,
 	network_names = true,

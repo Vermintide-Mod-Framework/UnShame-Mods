@@ -101,6 +101,15 @@ the game's `Localize` look up every text of a level mod's file, so its missions'
 
 - `loading_screen`: the material of the level's own loading screen, which the level mod's package has. This mod hooks
   the loading view to show it.
+- `package`: a package of the level mod that holds the level. vmb puts every level mod's levels in one package,
+  `resource_packages/<mod>/levels`, and `levels.lua` sets this field. This mod loads it when one of those levels loads,
+  and unloads it when the level is left (`level_packages.lua`).
+  - It's loaded after the game's packages for the level and the game's global packages. With
+    `externalize_dependencies`, vmb leaves the game's resources out of the package. The game crashes when a package
+    uses a resource that isn't loaded yet.
+  - The game calls `LevelTransitionHandler._level_packages_loaded` every frame while it loads a level, and waits until
+    it returns true. The package is loaded from there, so the game waits for it too.
+  - It's unloaded before the game's packages, since it uses them.
 
 Level mods add their hordes to `HordeCompositions`, and this mod sets up their weights once all mods have loaded, as the
 game does for its own (`settings/conflict_settings.lua`). A horde two mods both add is set up once.
