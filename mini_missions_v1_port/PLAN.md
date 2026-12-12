@@ -406,6 +406,8 @@ port_sounds.py apply).
   and 1.0 in every other setting but the death zone (read from its bundle), all neutral white. The remake's tint is
   about 3.32 times the cemetery's (its average, 1.66, / 0.5), so `default` is now 6.64 and the others 3.32, neutral.
   The death zone keeps 0. The local lights (the tunnel lantern lights the arch less than in Vermintide 1) are not checked.
+- [x] The user asked for a bit less fog after the ambient change (2026-12-13): both densities are two thirds of what
+  they were, 0.055 and 0.23, about 0.0137 per metre at the water.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1
