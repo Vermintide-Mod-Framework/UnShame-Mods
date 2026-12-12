@@ -101,6 +101,37 @@ hook_always_on(LevelTransitionHandler, "deregister_network_state", function (fun
 	level_data.level_key = redirect(level_data.level_key)
 end)
 
+-- The inn's level is in a package of its own, which leaves out everything the keep's packages have. The engine only
+-- loads it once those are loaded, so it's loaded after the game's packages for the inn are.
+local LEVEL_PACKAGE = "resource_packages/red_moon_inn/red_moon_inn_level"
+
+hook_always_on(LevelTransitionHandler, "_level_packages_loaded", function (func, self, level_key)
+	local loaded = func(self, level_key)
+
+	if not loaded or level_key ~= INN_KEY then
+		return loaded
+	end
+
+	local status = mod:package_status(LEVEL_PACKAGE)
+
+	if not status then
+		mod:load_package(LEVEL_PACKAGE)
+
+		return false
+	end
+
+	return status == "loaded"
+end)
+
+-- Unloaded before the keep's packages, which it uses
+hook_always_on(LevelTransitionHandler, "_unload_level_packages", function (func, self, level_key)
+	if level_key == INN_KEY and mod:package_status(LEVEL_PACKAGE) then
+		mod:unload_package(LEVEL_PACKAGE)
+	end
+
+	return func(self, level_key)
+end)
+
 hook_always_on(StartGameWindowLobbyBrowser, "_valid_lobby", function (func, self, lobby_data, ...)
 	if not mod:is_enabled() and lobby_data.mission_id == INN_KEY then
 		return false

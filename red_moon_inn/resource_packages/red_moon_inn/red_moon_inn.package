@@ -11,25 +11,8 @@ lua = [
 	"levels/red_moon_inn/red_moon_inn/*"
 ]
 
-level = [
-	"levels/red_moon_inn/red_moon_inn/world"
-	"levels/red_moon_inn/rooms/bright_wizard/world"
-	"levels/red_moon_inn/rooms/dwarf_ranger/world"
-	"levels/red_moon_inn/rooms/empire_soldier/world"
-	"levels/red_moon_inn/rooms/witch_hunter/world"
-	"levels/red_moon_inn/rooms/wood_elf/world"
-]
-
-tome = [
-	"levels/red_moon_inn/red_moon_inn/world"
-]
-
 material = [
 	"levels/red_moon_inn/red_moon_inn/level_image"
 	"levels/red_moon_inn/red_moon_inn/small_level_image"
 	"materials/ui/loading_screens/loading_screen_red_moon_inn_red_moon_inn"
-]
-
-wwise_dep = [
-	"wwise/red_moon_inn/red_moon_inn_music"
 ]
