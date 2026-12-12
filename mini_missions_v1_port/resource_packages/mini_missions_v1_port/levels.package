@@ -898,6 +898,7 @@ unit = [
 	"units/generic/generic_rubble_planks_wall_02"
 	"units/generic/spider_web_01"
 	"units/hub_elements/bot_jump_assist"
+	"units/hub_elements/event_waypoint"
 	"units/hub_elements/interest_points/stand/ai_interest_point_stand_talk"
 	"units/ladders/ladder_skaven_12m"
 	"units/lights/animated_fireplace_light"

@@ -2974,6 +2974,10 @@ units/hub_elements/cutscene_camera/cutscene_camera.bsi
 units/hub_elements/cutscene_camera/cutscene_camera.flow
 units/hub_elements/cutscene_camera/cutscene_camera.flow_editor
 units/hub_elements/cutscene_camera/cutscene_camera.unit
+units/hub_elements/event_waypoint.bsi
+units/hub_elements/event_waypoint.flow
+units/hub_elements/event_waypoint.flow_editor
+units/hub_elements/event_waypoint.unit
 units/hub_elements/hub_element.material
 units/hub_elements/hub_element_blue.material
 units/hub_elements/hub_element_green.material
@@ -3060,10 +3064,6 @@ units/hub_elements/objective_unit.bsi
 units/hub_elements/objective_unit.flow
 units/hub_elements/objective_unit.flow_editor
 units/hub_elements/objective_unit.unit
-units/hub_elements/patrol_waypoint.bsi
-units/hub_elements/patrol_waypoint.flow
-units/hub_elements/patrol_waypoint.flow_editor
-units/hub_elements/patrol_waypoint.unit
 units/hub_elements/pickup_spawner.bsi
 units/hub_elements/pickup_spawner.flow
 units/hub_elements/pickup_spawner.flow_editor
