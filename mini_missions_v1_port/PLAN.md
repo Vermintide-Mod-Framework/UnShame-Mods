@@ -598,6 +598,13 @@ create"). Positions are the player's, from the screenshots:
   game's own patrols (2026-12-12). The patrols now pick from `storm_vermin_shields_infront`, `storm_vermin_two_column`,
   `chaos_warrior_default` and `beastmen_standard`, of those loaded. A run with only the default director had six chaos
   patrols, as beastmen weren't loaded and the storm vermin weren't a choice.
+- [x] The patrols and the end monsters go by the factions of the conflict directors the game picked, as the user asked
+  (2026-12-12): the starting director's (`initial_conflict_settings`, the default one) and those of
+  `random_director_list()`. Going by what is loaded didn't work: the game always loads every monster (the `bosses`
+  category isn't loaded on demand, and the Steak DLC adds the minotaur to it) and the beastmen standard bearer, so a run
+  with only the default director (skaven and chaos) sent minotaurs, which the game's own boss events only send with a
+  beastmen director. Skaven: storm vermin patrols, rat ogre and stormfiend. Chaos: `chaos_warrior_default`, troll and
+  chaos spawn. Beastmen: `beastmen_standard` and minotaur. Patrols still need their breeds loaded.
 - [x] The ferry's end event sends a random monster of the loaded factions in place of each of Onslaught's four rat
   ogres, as the user asked (2026-12-12): each spawn is a `run_func` step that picks among the rat ogre, stormfiend,
   troll, chaos spawn and minotaur those that are loaded, and spawns it with the game's own `spawn`. With none loaded,

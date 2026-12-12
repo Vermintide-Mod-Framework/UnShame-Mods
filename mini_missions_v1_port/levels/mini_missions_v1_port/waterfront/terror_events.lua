@@ -6,18 +6,49 @@
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
--- The patrols are storm vermin, northlanders or beastmen, of those the level has loaded for its own enemies: the game's
--- own patrol formations, and its beastmen one. With none of them loaded, they are storm vermin.
+-- The factions in the order the patrols and monsters below list them
+local FACTIONS = {
+	"skaven",
+	"chaos",
+	"beastmen",
+}
+
+-- The factions of the conflict directors the game picked for the level: its starting director (the game's default
+-- here) and those it added at random. A faction can only show up in the level's enemies through one of them.
+local function picked_factions()
+	local conflict_director = Managers.state.conflict
+	local factions = {}
+
+	local function add(director)
+		for _, faction in ipairs(director and director.factions or {}) do
+			factions[faction] = true
+		end
+	end
+
+	add(ConflictDirectors[conflict_director.initial_conflict_settings])
+
+	for _, director in ipairs(conflict_director.enemy_package_loader:random_director_list() or {}) do
+		add(director)
+	end
+
+	return factions
+end
+
+-- The patrols of each faction: the game's own patrol formations, and its beastmen one. With none of the level's
+-- factions having a patrol loaded, they are storm vermin.
 local PATROL_FORMATIONS = {
-	"storm_vermin_shields_infront",
-	"storm_vermin_two_column",
-	"chaos_warrior_default",
-	"beastmen_standard",
+	skaven = {
+		"storm_vermin_shields_infront",
+		"storm_vermin_two_column",
+	},
+	chaos = {
+		"chaos_warrior_default",
+	},
+	beastmen = {
+		"beastmen_standard",
+	},
 }
-local FALLBACK_PATROL_FORMATIONS = {
-	"storm_vermin_shields_infront",
-	"storm_vermin_two_column",
-}
+local FALLBACK_PATROL_FORMATIONS = PATROL_FORMATIONS.skaven
 
 -- Whether every breed of a patrol formation, on every difficulty, is loaded for the level. Names that aren't breeds
 -- are left out, as the game leaves them out when it spawns the formation.
@@ -44,13 +75,19 @@ local function formation_is_loaded(formation_name)
 	return true
 end
 
--- Sends a patrol along an event route, as the game's spawn_patrol step does, with a formation the level has loaded
+-- Sends a patrol along an event route, as the game's spawn_patrol step does, with a formation of one of the level's
+-- factions whose breeds are loaded
 local function spawn_route_patrol(route)
+	local factions = picked_factions()
 	local formations = {}
 
-	for _, formation_name in ipairs(PATROL_FORMATIONS) do
-		if formation_is_loaded(formation_name) then
-			formations[#formations + 1] = formation_name
+	for _, faction in ipairs(FACTIONS) do
+		if factions[faction] then
+			for _, formation_name in ipairs(PATROL_FORMATIONS[faction]) do
+				if formation_is_loaded(formation_name) then
+					formations[#formations + 1] = formation_name
+				end
+			end
 		end
 	end
 
@@ -68,30 +105,38 @@ local function spawn_route_patrol(route)
 	TerrorEventMixer.run_functions.spawn_patrol({ data = {} }, element, 0, 0)
 end
 
--- The monsters the ferry's end event can send, of each faction
+-- The monsters the ferry's end event can send, of each faction, as the game's boss events of each faction send them.
+-- The game always loads every monster, so the level's factions decide, not what is loaded.
 local MONSTERS = {
-	"skaven_rat_ogre",
-	"skaven_stormfiend",
-	"chaos_troll",
-	"chaos_spawn",
-	"beastmen_minotaur",
+	skaven = {
+		"skaven_rat_ogre",
+		"skaven_stormfiend",
+	},
+	chaos = {
+		"chaos_troll",
+		"chaos_spawn",
+	},
+	beastmen = {
+		"beastmen_minotaur",
+	},
 }
 
--- Spawns one monster of the factions the level has loaded, at random, as the game's spawn step does. With none
--- loaded, Vermintide 1's rat ogre, loaded now.
+-- Spawns one monster of the level's factions, at random, as the game's spawn step does. With none of the factions
+-- picked, Vermintide 1's rat ogre.
 local function spawn_end_monster()
-	local enemy_package_loader = Managers.level_transition_handler.enemy_package_loader
+	local factions = picked_factions()
 	local monsters = {}
 
-	for _, breed_name in ipairs(MONSTERS) do
-		if enemy_package_loader:is_breed_processed(breed_name) then
-			monsters[#monsters + 1] = breed_name
+	for _, faction in ipairs(FACTIONS) do
+		if factions[faction] then
+			for _, breed_name in ipairs(MONSTERS[faction]) do
+				monsters[#monsters + 1] = breed_name
+			end
 		end
 	end
 
 	if #monsters == 0 then
 		monsters[1] = "skaven_rat_ogre"
-		enemy_package_loader:request_breed("skaven_rat_ogre", true)
 	end
 
 	TerrorEventMixer.run_functions.spawn({ data = {} }, { breed_name = monsters }, 0, 0)
@@ -100,8 +145,10 @@ end
 local function count_monsters()
 	local count = 0
 
-	for _, breed_name in ipairs(MONSTERS) do
-		count = count + count_breed(breed_name)
+	for _, faction in ipairs(FACTIONS) do
+		for _, breed_name in ipairs(MONSTERS[faction]) do
+			count = count + count_breed(breed_name)
+		end
 	end
 
 	return count
