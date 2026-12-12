@@ -576,6 +576,12 @@ create"). Positions are the player's, from the screenshots:
   the game's own `spawn_patrol`. Nothing is loaded for the patrols. With neither loaded (the random directors can be
   skaven only), the patrols are storm vermin, as the user chose. Custom code: the game's `spawn_patrol` step only takes
   a fixed list of formations. To check in the game.
+- [x] The ferry's end event sends a random monster of the loaded factions in place of each of Onslaught's four rat
+  ogres, as the user asked (2026-12-12): each spawn is a `run_func` step that picks among the rat ogre, stormfiend,
+  troll, chaos spawn and minotaur those that are loaded, and spawns it with the game's own `spawn`. With none loaded,
+  it's a rat ogre, loaded then. The waits count any of these monsters. The steps work out the list each time: a list
+  kept in the file would carry one run's monsters into the next run's loading, as the game loads the breeds a level's
+  terror events name. To check in the game.
 - [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
   `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
   a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is

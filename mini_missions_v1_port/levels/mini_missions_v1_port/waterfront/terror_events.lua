@@ -66,6 +66,45 @@ local function spawn_route_patrol(route)
 	TerrorEventMixer.run_functions.spawn_patrol({ data = {} }, element, 0, 0)
 end
 
+-- The monsters the ferry's end event can send, of each faction
+local MONSTERS = {
+	"skaven_rat_ogre",
+	"skaven_stormfiend",
+	"chaos_troll",
+	"chaos_spawn",
+	"beastmen_minotaur",
+}
+
+-- Spawns one monster of the factions the level has loaded, at random, as the game's spawn step does. With none
+-- loaded, Vermintide 1's rat ogre, loaded now.
+local function spawn_end_monster()
+	local enemy_package_loader = Managers.level_transition_handler.enemy_package_loader
+	local monsters = {}
+
+	for _, breed_name in ipairs(MONSTERS) do
+		if enemy_package_loader:is_breed_processed(breed_name) then
+			monsters[#monsters + 1] = breed_name
+		end
+	end
+
+	if #monsters == 0 then
+		monsters[1] = "skaven_rat_ogre"
+		enemy_package_loader:request_breed("skaven_rat_ogre", true)
+	end
+
+	TerrorEventMixer.run_functions.spawn({ data = {} }, { breed_name = monsters }, 0, 0)
+end
+
+local function count_monsters()
+	local count = 0
+
+	for _, breed_name in ipairs(MONSTERS) do
+		count = count + count_breed(breed_name)
+	end
+
+	return count
+end
+
 local terror_events = {
 	-- Onslaught's
 	docks_warehouse_event = {
@@ -388,7 +427,8 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Onslaught's: four rat ogres, one at a time, instead of one
+	-- Onslaught's four monsters, one at a time, instead of Vermintide 1's one rat ogre. Each is a monster of the
+	-- factions the level has loaded, at random (see spawn_end_monster).
 	docks_end_ogre_event = {
 		{
 			"control_pacing",
@@ -398,11 +438,8 @@ local terror_events = {
 			"disable_kick"
 		},
 		{
-			"spawn",
-			{
-				1
-			},
-			breed_name = "skaven_rat_ogre"
+			"run_func",
+			func = spawn_end_monster,
 		},
 		{
 			"delay",
@@ -412,15 +449,12 @@ local terror_events = {
 			"continue_when",
 			duration = 25,
 			condition = function (t)
-				return count_breed("skaven_rat_ogre") < 2
+				return count_monsters() < 2
 			end
 		},
 		{
-			"spawn",
-			{
-				1
-			},
-			breed_name = "skaven_rat_ogre"
+			"run_func",
+			func = spawn_end_monster,
 		},
 		{
 			"delay",
@@ -430,15 +464,12 @@ local terror_events = {
 			"continue_when",
 			duration = 25,
 			condition = function (t)
-				return count_breed("skaven_rat_ogre") < 2
+				return count_monsters() < 2
 			end
 		},
 		{
-			"spawn",
-			{
-				1
-			},
-			breed_name = "skaven_rat_ogre"
+			"run_func",
+			func = spawn_end_monster,
 		},
 		{
 			"delay",
@@ -448,15 +479,12 @@ local terror_events = {
 			"continue_when",
 			duration = 25,
 			condition = function (t)
-				return count_breed("skaven_rat_ogre") < 2
+				return count_monsters() < 2
 			end
 		},
 		{
-			"spawn",
-			{
-				1
-			},
-			breed_name = "skaven_rat_ogre"
+			"run_func",
+			func = spawn_end_monster,
 		},
 		{
 			"delay",
@@ -466,7 +494,7 @@ local terror_events = {
 			"continue_when",
 			duration = 25,
 			condition = function (t)
-				return count_breed("skaven_rat_ogre") < 2 and count_breed("skaven_slave") < 8
+				return count_monsters() < 2 and count_breed("skaven_slave") < 8
 			end
 		},
 		{
