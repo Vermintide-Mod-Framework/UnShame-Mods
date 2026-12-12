@@ -6,9 +6,11 @@
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
--- The patrols are northlanders or beastmen, of those the level has loaded for its own enemies. With neither loaded,
--- they are storm vermin.
+-- The patrols are storm vermin, northlanders or beastmen, of those the level has loaded for its own enemies: the game's
+-- own patrol formations, and its beastmen one. With none of them loaded, they are storm vermin.
 local PATROL_FORMATIONS = {
+	"storm_vermin_shields_infront",
+	"storm_vermin_two_column",
 	"chaos_warrior_default",
 	"beastmen_standard",
 }
@@ -509,10 +511,10 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2, northlanders or beastmen as the level
-	-- has them loaded (see spawn_route_patrol). The flow starts it when the level starts and when the first of the
-	-- shipyard and the warehouse is done. The game makes event routes ready when the level starts, which a terror
-	-- event's patrol needs.
+	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2, storm vermin, northlanders or
+	-- beastmen as the level has them loaded (see spawn_route_patrol). The flow starts it when the level starts and when
+	-- the first of the shipyard and the warehouse is done. The game makes event routes ready when the level starts,
+	-- which a terror event's patrol needs.
 	waterfront_boss_route_patrol = {
 		{
 			"run_func",

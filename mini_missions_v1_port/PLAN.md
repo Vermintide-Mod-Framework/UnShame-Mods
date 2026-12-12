@@ -594,6 +594,10 @@ create"). Positions are the player's, from the screenshots:
   the game's own `spawn_patrol`. Nothing is loaded for the patrols. With neither loaded (the random directors can be
   skaven only), the patrols are storm vermin, as the user chose. Custom code: the game's `spawn_patrol` step only takes
   a fixed list of formations. To check in the game.
+  The storm vermin formations were wrongly taken out of the choice: the user meant to allow beastmen as well as the
+  game's own patrols (2026-12-12). The patrols now pick from `storm_vermin_shields_infront`, `storm_vermin_two_column`,
+  `chaos_warrior_default` and `beastmen_standard`, of those loaded. A run with only the default director had six chaos
+  patrols, as beastmen weren't loaded and the storm vermin weren't a choice.
 - [x] The ferry's end event sends a random monster of the loaded factions in place of each of Onslaught's four rat
   ogres, as the user asked (2026-12-12): each spawn is a `run_func` step that picks among the rat ogre, stormfiend,
   troll, chaos spawn and minotaur those that are loaded, and spawns it with the game's own `spawn`. With none loaded,
