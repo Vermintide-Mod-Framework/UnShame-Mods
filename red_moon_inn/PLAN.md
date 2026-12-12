@@ -89,6 +89,14 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
 10. - [x] Talents: the keep's table in the courtyard (`talents_interactable`, `talents_access`, which opens the talents in the
       hero menu) in place of the inn's table on the far side.
 11. - [x] Cosmetics: `interactive_cosmetic` (`cosmetics_access`).
+12. - [x] The event stand (`keep_event_interaction`), in the object set `flow_event_interaction`. The game hides every
+      `flow_` set when a level starts, and the inn's flow never turned this one on, so the stand never showed
+      (2026-12-13). When the level loads, the flow now asks the backend whether a live event is active ("Get Current
+      Active Special Event") and, if one is, turns the set on ("Set Flow Object Set Enabled"). The stand's own code also
+      asks the backend: with an event, it lights up and can be used. The Content's keep has no such flow, so the
+      shipped keep must be newer than the Content's copy.
+    - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+    - [ ] For the user in the game: the stand shows while the backend has a live event.
 
 Left out:
 

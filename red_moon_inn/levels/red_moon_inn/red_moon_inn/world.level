@@ -1851,6 +1851,33 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
+				Id = "cfe371f4-6e20-4c57-933a-72868d8921ad"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "is_event_active"
+				FromNode = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
+				Id = "40f0ac20-1592-4a1c-a2a5-197555a8cd1d"
+				ToItem = "Condition"
+				ToNode = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
+				Type = "Bool"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "True"
+				FromNode = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
+				Id = "7ea785f1-1741-45bc-8328-6db78fd396f6"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "0cf770d3-c81c-445b-bf1b-8575083297a8"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e5b7be3b-06e7-4905-a665-4a722d5c573c"
 				Id = "db0bcdad-d3bf-49fa-b735-31825f49cc60"
 				Priority = 0
 				ToItem = "Start"
@@ -7126,6 +7153,100 @@ editor_metadata = {
 				True = {
 				}
 				Width = 160
+			}
+			{
+				Arguments = [
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer/Live Events"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
+				InEvents = [
+				]
+				IsQuery = true
+				Name = "Get Current Active Special Event"
+				NodeLocation = {
+					X = 300
+					Y = 9300
+				}
+				OutEvents = [
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "is_event_active"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableBoolean"
+						}
+					}
+				]
+				Width = 280
+			}
+			{
+				Class = "Stingray.Flow.Branch"
+				Condition = {
+				}
+				False = {
+				}
+				Id = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
+				In = {
+				}
+				NodeLocation = {
+					X = 640
+					Y = 9240
+				}
+				True = {
+				}
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "Set"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "flow_event_interaction"
+						}
+					}
+					{
+						Name = "Enabled"
+						Type = "bool"
+						Variable = {
+							Class = "Stingray.Flow.InVariableBoolean"
+							Value = true
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode/Object Set"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "0cf770d3-c81c-445b-bf1b-8575083297a8"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Set Flow Object Set Enabled"
+				NodeLocation = {
+					X = 880
+					Y = 9240
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
 			}
 			{
 				Class = "Stingray.Flow.Relay"
