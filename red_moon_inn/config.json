@@ -2,16 +2,20 @@
 	"levels": {
 		"red_moon_inn": {}
 	},
-	"packages": [
-		"resource_packages/levels/inn_dependencies",
-		"resource_packages/levels/inn"
-	],
 	"soundbanks": {
 		"red_moon_inn_music": {
 			"file": "tools/red_moon_inn_music/GeneratedSoundBanks/Windows/red_moon_inn_music.bnk"
 		}
 	},
-	"resolve": {},
 	"ignored_dirs": [],
-	"externalize_dependencies": true
+	"sync": {
+		"include": [],
+		"ignore": [],
+		"packages": [
+			"resource_packages/levels/inn_dependencies",
+			"resource_packages/levels/inn"
+		],
+		"levels_package": [],
+		"externalize_dependencies": true
+	}
 }

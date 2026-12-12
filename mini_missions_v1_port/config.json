@@ -6,11 +6,15 @@
 		"black_powder": {},
 		"man_the_ramparts": {}
 	},
-	"packages": [
-		"resource_packages/levels/dlcs/holly/magnus"
-	],
 	"soundbanks": {},
-	"resolve": {},
 	"ignored_dirs": [],
-	"externalize_dependencies": true
+	"sync": {
+		"include": [],
+		"ignore": [],
+		"packages": [
+			"resource_packages/levels/dlcs/holly/magnus"
+		],
+		"levels_package": [],
+		"externalize_dependencies": true
+	}
 }

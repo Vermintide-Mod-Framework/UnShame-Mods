@@ -3,6 +3,12 @@
 		"testing_level": {}
 	},
 	"soundbanks": {},
-	"resolve": {},
-	"ignored_dirs": []
+	"ignored_dirs": [],
+	"sync": {
+		"include": [],
+		"ignore": [],
+		"packages": [],
+		"levels_package": [],
+		"externalize_dependencies": false
+	}
 }
