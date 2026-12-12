@@ -5,7 +5,7 @@
 	},
 	"soundbanks": {},
 	"ignored_dirs": [],
-	"sync": {
+	"generate": {
 		"include": [],
 		"ignore": [],
 		"packages": [],

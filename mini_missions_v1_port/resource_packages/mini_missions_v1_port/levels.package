@@ -1,4 +1,4 @@
-// Written by vmb sync. Don't edit it. The next sync replaces it.
+// Written by vmb generate. Don't edit it. The next generate replaces it.
 // externalize_dependencies is on. Only what's listed here goes in the bundle.
 
 IGNORE_DEPENDENCIES = true

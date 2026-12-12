@@ -94,7 +94,7 @@ Rules for every step:
    `scripts/settings/terror_events/terror_events_<level>.lua`, and the Lua files in `mod_tools.package`. The merge loads
    the file with `require`, not the game's `local_require`: the editor loads the level settings too when it generates
    the nav mesh, and its Lua doesn't have `local_require` (2026-12-01: "attempt to call global 'local_require'").
-10. **Check without the game.** `vmb sync mini_missions_v1_port` (the files the mod uses from the Content),
+10. **Check without the game.** `vmb generate mini_missions_v1_port` (the files the mod uses from the Content),
     then build the mod with vmb and read the whole output: every compile error and warning about the level is fixed
     before going on. Then check the Lua files load: every breed, horde, mission, flow event and location name they use
     exists in Vermintide 2's source or the mod.
@@ -678,7 +678,7 @@ Vermintide 1's `levels/city_wall_01/world`, converted without the user (2026-12-
   `Play_emitter_grey_seer_lightning_bolt`, the war horn → `Play_emitter_magnus_enemy_war_horn`, the skaven army →
   `Play_ambience_magnus_distant_explosions`, falling stone → `Play_magnus_tower_stones_floor_collapse`, falling wood
   and the door → `Play_emitter_scaffold_collapse`, the bell's wood creak → `Play_ambience_tree_construction_creak`,
-  the music cue → `play_calm_city_docks`; the interior-exterior crossfade emitters are cleared. `vmb sync` puts the
+  the music cue → `play_calm_city_docks`; the interior-exterior crossfade emitters are cleared. `vmb generate` puts the
   banks of the events the level plays in `levels.package`.
 - [x] Terror events: Vermintide 1's `city_wall_running_event` and `walls_attachment_guards`, Onslaught's `city_wall_a`
   to `_d`, `city_wall_end` and `walls_gate_guards_a` (and `_b`, the same, as Onslaught has it), and Vermintide 1's six
