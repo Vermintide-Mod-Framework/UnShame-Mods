@@ -400,6 +400,12 @@ port_sounds.py apply).
   `convert_environment.py` uses for the inn. It still thins with height. Every setting has the same fog. Vermintide 1's
   other settings have their own ranges: `shipyard_burning_1` 97.56, `shipyard_burning_4` 15, `deathzone_warehouse` 111,
   `bombdust` 4 to 219.51, and two unnamed ones 60 and 35.
+- [x] The ambient light was much dimmer than Vermintide 1's, with harder shadows and darker dark spots, and a different
+  colour (2026-12-13, from the user's screenshots). Every setting had the cemetery remake's ambient tint (1.66 1.47 1.85,
+  purple-blue), made for Vermintide 1's cemetery, whose ambient tint is 0.5. Vermintide 1's docks have 2.0 in `default`
+  and 1.0 in every other setting but the death zone (read from its bundle), all neutral white. The remake's tint is
+  about 3.32 times the cemetery's (its average, 1.66, / 0.5), so `default` is now 6.64 and the others 3.32, neutral.
+  The death zone keeps 0. The local lights (the tunnel lantern lights the arch less than in Vermintide 1) are not checked.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1
