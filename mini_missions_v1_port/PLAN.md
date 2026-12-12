@@ -507,6 +507,10 @@ create"). Positions are the player's, from the screenshots:
   harbour's are 4 by 2 for the first ripples, 1 by 0.5 for the second, 1 by 1 for the far ones, and 10 m waves 0.1
   high. Vermintide 1's `wave_params` is written as Vermintide 2's `wave_settings` (2026-12-08). Black Powder's river
   (`unit_492f025b`) has the same parent, but its Vermintide 1 values are the parent's own, so it needs no change.
+- [x] The harbour water had thin bright seams (seen 2026-12-12). It is seven meshes, and where they meet, their corners
+  missed each other by 0.1 to 0.8 mm: Vermintide 1 keeps each mesh's vertices relative to its own node, far from the
+  origin. `weld_unit_meshes.py` moved the 94 corners onto each other. It also splits an edge where another mesh's corner
+  sits partway along it, but the water had none once the corners met.
 - [ ] For the user in the game: the harbour water looks as Vermintide 1's.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
