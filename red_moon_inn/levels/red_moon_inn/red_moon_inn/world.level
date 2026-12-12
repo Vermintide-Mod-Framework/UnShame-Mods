@@ -1854,24 +1854,6 @@ editor_metadata = {
 				Id = "cfe371f4-6e20-4c57-933a-72868d8921ad"
 				Priority = 0
 				ToItem = "In"
-				ToNode = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "is_event_active"
-				FromNode = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
-				Id = "40f0ac20-1592-4a1c-a2a5-197555a8cd1d"
-				ToItem = "Condition"
-				ToNode = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
-				Type = "Bool"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "True"
-				FromNode = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
-				Id = "7ea785f1-1741-45bc-8328-6db78fd396f6"
-				Priority = 0
-				ToItem = "In"
 				ToNode = "0cf770d3-c81c-445b-bf1b-8575083297a8"
 			}
 			{
@@ -7156,56 +7138,6 @@ editor_metadata = {
 			}
 			{
 				Arguments = [
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Bulldozer/Live Events"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
-				InEvents = [
-				]
-				IsQuery = true
-				Name = "Get Current Active Special Event"
-				NodeLocation = {
-					X = 300
-					Y = 9300
-				}
-				OutEvents = [
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "is_event_active"
-						Type = "bool"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableBoolean"
-						}
-					}
-				]
-				Width = 280
-			}
-			{
-				Class = "Stingray.Flow.Branch"
-				Condition = {
-				}
-				False = {
-				}
-				Id = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
-				In = {
-				}
-				NodeLocation = {
-					X = 640
-					Y = 9240
-				}
-				True = {
-				}
-				Width = 160
-			}
-			{
-				Arguments = [
 					{
 						Name = "Set"
 						Type = "string"
@@ -7620,7 +7552,7 @@ editor_metadata = {
 				Name = "Destroy Actor"
 				NodeLocation = {
 					X = 1600
-					Y = 7910
+					Y = 7920
 				}
 				OutEvents = [
 					"Out"
@@ -63162,6 +63094,8 @@ editor_metadata = {
 			ScriptData = {
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/generic/doors/generic_wood_door_01"
 		}
 		{
@@ -63200,6 +63134,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/generic/doors/generic_wood_door_01"
 		}
@@ -63240,6 +63176,8 @@ editor_metadata = {
 			ScriptData = {
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/generic/doors/generic_wood_door_01"
 		}
 		{
@@ -63278,6 +63216,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/generic/doors/generic_wood_door_01"
 		}
@@ -63697,6 +63637,11 @@ flow = {
 						event = 0
 						id = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c:0"
 						node = "7cb5b8aa-bdca-4b58-b460-4f2ea1555f1c"
+					}
+					{
+						event = 0
+						id = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11:0"
+						node = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
 					}
 					{
 						event = 0
@@ -68819,6 +68764,60 @@ flow = {
 			}
 		}
 		{
+			flow_nodes_resource = "global"
+			id = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
+			name = "Get Current Active Special Event"
+			out_variables = {
+				is_event_active = {
+					type = "bool"
+				}
+			}
+			query = true
+			return_values = [
+				{
+					name = "is_event_active"
+					type = "bool"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				is_event_active = null
+			}
+			variables = [
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "0cf770d3-c81c-445b-bf1b-8575083297a8"
+			in_variables = {
+				enabled = {
+					type = "bool"
+				}
+				set = {
+					type = "string"
+				}
+			}
+			name = "Set Flow Object Set Enabled"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				enabled = true
+				set = "flow_event_interaction"
+			}
+			variables = [
+				{
+					name = "set"
+					type = "string"
+				}
+				{
+					name = "enabled"
+					type = "bool"
+				}
+			]
+		}
+		{
 			id = "0efda7fc-d4be-4b4a-b584-a479db18ef62"
 			out_events = {
 				out = [
@@ -69217,6 +69216,29 @@ flow = {
 				loop_count = null
 				max_time = 40
 				min_time = 5
+			}
+		}
+		{
+			id = "1b972aae-9f6a-4a07-8015-ca13fb4e4d11"
+			in_variables = {
+				condition = {
+					node = "a97d865f-ffb4-40d3-9556-a74c3ea8eacc"
+					type = "bool"
+					variable = "is_event_active"
+				}
+			}
+			out_events = {
+				true = [
+					{
+						event = 0
+						id = "0cf770d3-c81c-445b-bf1b-8575083297a8:0"
+						node = "0cf770d3-c81c-445b-bf1b-8575083297a8"
+					}
+				]
+			}
+			type = "branch"
+			variable_values = {
+				condition = null
 			}
 		}
 	]

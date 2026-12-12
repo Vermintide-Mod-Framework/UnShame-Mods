@@ -91,12 +91,13 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
 11. - [x] Cosmetics: `interactive_cosmetic` (`cosmetics_access`).
 12. - [x] The event stand (`keep_event_interaction`), in the object set `flow_event_interaction`. The game hides every
       `flow_` set when a level starts, and the inn's flow never turned this one on, so the stand never showed
-      (2026-12-13). When the level loads, the flow now asks the backend whether a live event is active ("Get Current
-      Active Special Event") and, if one is, turns the set on ("Set Flow Object Set Enabled"). The stand's own code also
-      asks the backend: with an event, it lights up and can be used. The Content's keep has no such flow, so the
-      shipped keep must be newer than the Content's copy.
+      (2026-12-13). In the game it is now the Tome of Triumph, which stays when no live event is active and then
+      points players to the Weekly Challenges and the week's Weekly Event (the user, from the latest release's notes).
+      So the flow turns the set on when the level loads ("Set Flow Object Set Enabled"), with no condition. A first
+      version asked the backend for an active live event first ("Get Current Active Special Event"), and the stand
+      didn't show in modded play. The Content's keep and the Lua source (6.12.1) are older than the Tome of Triumph.
     - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
-    - [ ] For the user in the game: the stand shows while the backend has a live event.
+    - [ ] For the user in the game: the stand shows, and using it opens the Tome of Triumph.
 
 Left out:
 
