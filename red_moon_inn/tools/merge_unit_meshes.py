@@ -1,9 +1,11 @@
 """Merges the meshes of a unit that port_unit.py ported into one mesh, in the unit's own space. The .bsi, .unit and
 .physics are changed in place.
 
-Each mesh of a ported unit is drawn on its own, from its own node. Where two of them meet, the game can show a seam even
-when their borders meet in the .bsi: Waterfront's harbour water, seven meshes hundreds of metres across, had thin bright
-seams along those borders. One mesh has no borders inside it to show.
+The compiler stores a mesh's positions as half floats, relative to the mesh's own node. Half floats have steps of 6 cm
+from 64 to 128 m and 12 cm from 128 to 256 m, so where two meshes meet far from their nodes, the two sides are rounded
+differently and a gap opens between them, even when their borders meet in the .bsi. Waterfront's harbour water, seven
+meshes hundreds of metres across, had gaps like that along its borders. In one mesh, both sides of a border are the
+same vertices: the compiler merges vertices that are the same.
 
 The merged mesh is named after the unit, as port_unit.py names a unit's only mesh. It takes the renderable settings and
 the physics actor of the first mesh, so the meshes should be alike, as the water's are.

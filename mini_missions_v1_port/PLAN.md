@@ -512,9 +512,12 @@ create"). Positions are the player's, from the screenshots:
   origin. `weld_unit_meshes.py` moved the 94 corners onto each other. It also splits an edge where another mesh's corner
   sits partway along it, but the water had none once the corners met.
 - [x] The seams were still there (2026-12-12), along the borders between the big open-water meshes, though in the
-  `.bsi` the meshes meet without gaps, overlaps or holes. Each mesh was drawn on its own, from its own node.
+  `.bsi` the meshes meet without gaps, overlaps or holes. The compiled unit shows why: the compiler stores positions as
+  half floats, relative to each mesh's node. The borders were 100 to 220 m from their meshes' nodes, where a half float
+  has 6 to 12 cm steps, so each side was rounded differently and the borders came apart by a few centimetres.
   `merge_unit_meshes.py` merged the seven into one mesh, `g_harbour_water`, in the unit's own space, with one LOD
-  group and one physics actor. There are no borders between meshes left to show. For the user: bake Umbra again, and
+  group and one physics actor. The compiler merges vertices that are the same, so both sides of an old border are the
+  same vertices: the compiled mesh (2721 vertices) has no two vertices within 30 cm of each other. For the user: bake Umbra again, and
   check the seams in the game. A gap of about 0.2 by 0.5 m is left at 90.2 10.0, between the shipyard's two water
   pieces, if it shows.
 - [ ] For the user in the game: the harbour water looks as Vermintide 1's.
