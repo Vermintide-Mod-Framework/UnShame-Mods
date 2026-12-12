@@ -54450,7 +54450,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_1"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -54476,7 +54476,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -59991,7 +59991,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_1"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -60017,7 +60017,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -60031,7 +60031,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_2"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -60057,7 +60057,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -60071,7 +60071,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_3"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -60097,7 +60097,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -60111,7 +60111,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_4"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -60137,7 +60137,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -63798,7 +63798,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_1"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -63824,7 +63824,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -63838,7 +63838,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_2"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -63864,7 +63864,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -63878,7 +63878,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_3"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -63904,7 +63904,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -63918,7 +63918,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_4"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -63944,7 +63944,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -69412,7 +69412,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_6"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -69438,7 +69438,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -69452,7 +69452,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_7"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -69478,7 +69478,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -72343,7 +72343,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_5"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -72369,7 +72369,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -72743,7 +72743,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_9"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -72769,7 +72769,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -72783,7 +72783,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_10"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -72809,7 +72809,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -72823,7 +72823,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_6"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -72849,7 +72849,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -72863,7 +72863,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_7"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -72889,7 +72889,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -73103,7 +73103,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_8"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -73129,7 +73129,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -73143,7 +73143,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_9"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -73169,7 +73169,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -106153,7 +106153,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_vt1_1298"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -106179,7 +106179,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -106193,7 +106193,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_11"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -106219,7 +106219,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -106273,7 +106273,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_12"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -106299,7 +106299,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -106313,7 +106313,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_13"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -106339,7 +106339,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -106353,7 +106353,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_14"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -106379,7 +106379,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -106393,7 +106393,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_15"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -106419,7 +106419,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -109789,7 +109789,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_16"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -109815,7 +109815,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -109829,7 +109829,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_17"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -109855,7 +109855,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -109869,7 +109869,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_18"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -109895,7 +109895,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -113312,7 +113312,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_10"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113338,7 +113338,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -113352,7 +113352,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_11"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113378,7 +113378,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -113392,7 +113392,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_12"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113418,7 +113418,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -113432,7 +113432,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_13"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113458,7 +113458,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -113472,7 +113472,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_7"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113498,7 +113498,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -113512,7 +113512,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_8"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113538,7 +113538,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -113552,7 +113552,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_9"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113578,7 +113578,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -113632,7 +113632,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_10"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113658,7 +113658,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -113672,7 +113672,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_11"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113698,7 +113698,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -113712,7 +113712,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_14"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113738,7 +113738,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -113752,7 +113752,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_15"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113778,7 +113778,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -113792,7 +113792,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_12"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -113818,7 +113818,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -115681,7 +115681,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_19"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -115707,7 +115707,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -115721,7 +115721,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_20"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -115747,7 +115747,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -115761,7 +115761,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_21"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -115787,7 +115787,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -118970,7 +118970,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_vt1_1623"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -118996,7 +118996,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -119010,7 +119010,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_vt1_1624"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119036,7 +119036,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -119050,7 +119050,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_vt1_1625"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119076,7 +119076,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -119090,7 +119090,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_vt1_1626"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119116,7 +119116,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -119130,7 +119130,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_vt1_1627"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119156,7 +119156,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -119330,7 +119330,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_16"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119356,7 +119356,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -119370,7 +119370,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_02_13"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_02"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119396,7 +119396,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_02"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 		}
 		{
 			Cameras = {
@@ -119410,7 +119410,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_17"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -119436,7 +119436,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -153560,7 +153560,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_03_18"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_03"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -153586,7 +153586,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_03"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 		}
 		{
 			Cameras = {
@@ -171616,7 +171616,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_8"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_wood_beam_4m_01"
+			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -171643,7 +171643,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_wood_beam_4m_01"
+			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -229165,7 +229165,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -233356,7 +233356,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -233386,7 +233386,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -233416,7 +233416,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -233446,7 +233446,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -236213,7 +236213,7 @@ units = [
 			1.15908896923065
 			1.15908896923065
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -236243,7 +236243,7 @@ units = [
 			1.15908896923065
 			1.15908896923065
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -236273,7 +236273,7 @@ units = [
 			1.15908896923065
 			1.15908896923065
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -236303,7 +236303,7 @@ units = [
 			1.3953959941864
 			1.35572004318237
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -240427,7 +240427,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -240457,7 +240457,7 @@ units = [
 			1.02416896820068
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -242628,7 +242628,7 @@ units = [
 			0.680646955966949
 			0.680646955966949
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -242928,7 +242928,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -242958,7 +242958,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -242988,7 +242988,7 @@ units = [
 			1.23813796043396
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -243018,7 +243018,7 @@ units = [
 			1.23813796043396
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -243198,7 +243198,7 @@ units = [
 			1.23813796043396
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -243228,7 +243228,7 @@ units = [
 			1.23813796043396
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -268008,7 +268008,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -268038,7 +268038,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -268098,7 +268098,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -268128,7 +268128,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -268158,7 +268158,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -268188,7 +268188,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -270744,7 +270744,7 @@ units = [
 			1.10860097408295
 			1.10860097408295
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -270774,7 +270774,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -270804,7 +270804,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -273387,7 +273387,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -273417,7 +273417,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -273447,7 +273447,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -273477,7 +273477,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -273507,7 +273507,7 @@ units = [
 			1.12741601467133
 			1.12741601467133
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -273537,7 +273537,7 @@ units = [
 			1.12741601467133
 			1.12741696834564
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -273567,7 +273567,7 @@ units = [
 			1.12741601467133
 			1.12741696834564
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -273627,7 +273627,7 @@ units = [
 			1.12741601467133
 			1.12741696834564
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -273657,7 +273657,7 @@ units = [
 			1.12741601467133
 			1.12741696834564
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -273687,7 +273687,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -273717,7 +273717,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -273747,7 +273747,7 @@ units = [
 			1.12741601467133
 			1.12741696834564
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -275166,7 +275166,7 @@ units = [
 			0.867884039878845
 			0.867884039878845
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -275196,7 +275196,7 @@ units = [
 			0.867884039878845
 			0.867884039878845
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -275226,7 +275226,7 @@ units = [
 			0.867884039878845
 			0.867884039878845
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -277635,7 +277635,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -277665,7 +277665,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -277695,7 +277695,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -277725,7 +277725,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -277755,7 +277755,7 @@ units = [
 			0.954171001911163
 			0.954171001911163
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -277905,7 +277905,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -277935,7 +277935,7 @@ units = [
 			1.12741601467133
 			1.12741601467133
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_02"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_02"
 	}
 	{
 		cameras = {
@@ -277965,7 +277965,7 @@ units = [
 			1.12772703170776
 			1.12772703170776
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -303757,7 +303757,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_03"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_03"
 	}
 	{
 		cameras = {
@@ -317532,7 +317532,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_wood_beam_4m_01"
+		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
 	}
 	{
 		cameras = {

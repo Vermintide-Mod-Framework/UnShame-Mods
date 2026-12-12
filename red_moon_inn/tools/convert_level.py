@@ -99,26 +99,29 @@ SUBSTITUTES = {
     'units/skydome/skydome': SKYDOME,
 }
 
-# The inn's own: these and REPLACEMENTS, EFFECT_REPLACEMENTS and STAND_INS are used for the inn's package only
+# The inn's own: these and INN_REPLACEMENTS, EFFECT_REPLACEMENTS and STAND_INS are used for the inn's package only
 INN_SUBSTITUTES = {
     # The fur rug by the fireplace, which has no name in either game's strings. The mod has it, made by port_unit.py.
     '33e8fd23dbc55619': 'levels/red_moon_inn/units/bear_rug',
 }
 
-# Units Vermintide 2 has under the inn's names but made again in another shape, and the unit of Vermintide 2 that has the inn's
-# shape, with the materials to give it. Vermintide 2's 4 m beams are thicker uneven logs of other lengths, so what was put
-# against the inn's straight beams doesn't meet them; the wizard tower's beams are the inn's, square and 4 m long, with the
-# same origin. They keep their own material: given the inn's beams' material, Vermintide 2's texture of it shows carvings.
+# Units Vermintide 2 has under Vermintide 1's names but made again in another shape, and the unit of Vermintide 2 that has
+# Vermintide 1's shape, with the materials to give it. They are replaced in every level. Vermintide 2's 4 m beams are
+# thicker uneven logs of other lengths, so what was put against Vermintide 1's straight beams doesn't meet them. The wizard
+# tower's beams are Vermintide 1's, square and 4 m long, with the same origin. They keep their own material: given the
+# inn's beams' material, Vermintide 2's texture of it shows carvings.
 REPLACEMENTS = {
     'units/architecture/generic/generic_wood_beam_4m_%02d' % n: ('units/architecture/wizard/wizard_wood_beam_4m_%02d' % n, {})
     for n in (1, 2, 3)
 }
 
+# Units of Vermintide 2 that the inn has its own copies of.
 # Vermintide 2's chandelier has one light, the dim omni2 at the top. The inn's has a second, omni, which casts the shadows
 # and sits at the centre of the rim. The mod's copy of the chandelier has both, so they swing with it: omni is at the
 # mesh's omni_bottom node, and flickers.
-REPLACEMENTS['units/props/inn/props_generic_chandelier_inn_01'] = (
-    'levels/red_moon_inn/units/props_generic_chandelier_inn_01', {})
+INN_REPLACEMENTS = {
+    'units/props/inn/props_generic_chandelier_inn_01': ('levels/red_moon_inn/units/props_generic_chandelier_inn_01', {}),
+}
 
 # Effects of Vermintide 2 that the mod has its own copy of. The fireplace's copy keeps animating and showing at any distance:
 # Vermintide 2's stops animating 5 m from the camera and hides at 35 m.
@@ -290,7 +293,8 @@ class Converter:
         self.shading_environment = shading_environment
         inn = package == INN_PACKAGE
         self.substitutes = dict(SUBSTITUTES, **(INN_SUBSTITUTES if inn else {}), **(substitutes or {}))
-        self.replacements = dict(REPLACEMENTS if inn else {}, **{old: (new, {}) for old, new in (replacements or {}).items()})
+        self.replacements = dict(REPLACEMENTS, **(INN_REPLACEMENTS if inn else {}),
+                                 **{old: (new, {}) for old, new in (replacements or {}).items()})
         self.effect_replacements = EFFECT_REPLACEMENTS if inn else {}
         self.stand_ins = STAND_INS if inn else {}
         self.content_dir = content_dir

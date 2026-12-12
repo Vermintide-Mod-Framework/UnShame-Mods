@@ -42,6 +42,10 @@ Rules for every step:
   materials of red units (step 5) stay hand work for each level.
 - [x] Vermintide 1's Lua source, for the settings each level has there: `Aussiemon/Vermintide-1-Source-Code`, cloned
   (Well Watch's were read from it file by file).
+- [x] Vermintide 2 made the 4 m beams `generic_wood_beam_4m_01/02/03` again as uneven logs, so they don't match
+  Vermintide 1's. Every level uses the wizard tower's square beams `wizard_wood_beam_4m_01/02/03` instead, as the inn
+  does. `convert_level.py` swaps them in every conversion now. In the five levels they were swapped in place: 2,200
+  beams (2026-12-12). For the user in the editor: reload each level, generate its nav mesh, bake Umbra and save.
 
 ### Steps for one level
 
