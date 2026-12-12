@@ -5,6 +5,9 @@
 		"wheat_and_chaff": {},
 		"black_powder": {}
 	},
+	"packages": [
+		"resource_packages/levels/dlcs/holly/magnus"
+	],
 	"soundbanks": {},
 	"resolve": {},
 	"ignored_dirs": [],

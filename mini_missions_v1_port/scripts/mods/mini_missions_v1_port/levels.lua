@@ -7,7 +7,7 @@ if not mod.levels then
 end
 
 -- The game packages config.json lists for the mod's levels package
-local packages = {}
+local packages = { "resource_packages/levels/dlcs/holly/magnus" }
 
 -- Each level gets the mod's levels package, and those game packages on top of its own. Custom Missions Support loads
 -- the levels package after them.
