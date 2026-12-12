@@ -2120,7 +2120,7 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
+				FromNode = "affebd9d-af87-54d7-ab17-797d45193da5"
 				Id = "f289e91c-e7be-5a9c-b015-101cc5df963a"
 				Priority = 0
 				ToItem = "Start Mission"
@@ -2129,7 +2129,7 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
+				FromNode = "affebd9d-af87-54d7-ab17-797d45193da5"
 				Id = "f3db99fc-a3e4-5277-b391-8443e220c41c"
 				Priority = 0
 				ToItem = "Set True"
@@ -8484,15 +8484,6 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "affebd9d-af87-54d7-ab17-797d45193da5"
-				Id = "bc412292-a1dc-5d30-afde-b9de3b9c8c93"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "affebd9d-af87-54d7-ab17-797d45193da5"
 				Id = "a6a35179-7d6d-5ced-a0ef-0c711c14d157"
 				Priority = 0
 				ToItem = "End Mission"
@@ -9638,7 +9629,6 @@ editor_metadata = {
 				]
 				Id = "eaf1e9d5-1b44-50ac-9699-807536733f69"
 				Nodes = [
-					"78cf8d46-7367-5d50-a16a-e4b973b1fde3"
 					"f5578ca2-b3a3-582a-ba3b-00526409c317"
 					"48fbf012-7000-5426-add0-c3150b5fb2e0"
 					"784bada5-1c02-5a06-a3a3-fadc5bda6c25"
@@ -12820,22 +12810,6 @@ editor_metadata = {
 					Y = 18820
 				}
 				Out = {
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Delay"
-				Id = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
-				In = {
-				}
-				NodeLocation = {
-					X = 11440
-					Y = 13200
-				}
-				Out = {
-				}
-				Time = {
-					Value = 1
 				}
 				Width = 160
 			}
@@ -208278,19 +208252,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 82.860588
-				Y = 27.23896
-				Z = 10.076383
+				X = 93.424011
+				Y = 7.810782
+				Z = 9.436088
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.137572
-				X = 0.011184
-				Y = -0.080234
-				Z = 0.987173
+				W = -0.844509
+				X = 0.007683
+				Y = 0.004875
+				Z = -0.535464
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.4436
+			TranslationSpeed = 0.197156
 		}
 	}
 	Triggers = [
@@ -208767,6 +208741,40 @@ editor_metadata = {
 				X = 1
 				Y = 1
 				Z = 1
+			}
+			ShapeTemplate = "player_and_husk_trigger"
+		}
+		{
+			ActorTemplate = "static"
+			Id = "0c3bb440-bac3-4324-8f10-7b1f3afa0165"
+			Layer = "Default"
+			Name = "trigger_vt1_014"
+			Path = "trigger"
+			Pivot = {
+				X = -16.875
+				Y = -17.2293
+				Z = -4.729475
+			}
+			Pos = {
+				X = 86.272392
+				Y = -14.049438
+				Z = 10.2202
+			}
+			Radius = {
+				X = 16.875
+				Y = 17.2293
+				Z = 4.729475
+			}
+			Rot = {
+				W = -0.185771
+				X = 0
+				Y = 0
+				Z = 0.982593
+			}
+			Scl = {
+				X = 1
+				Y = 0.51878
+				Z = 0.643102
 			}
 			ShapeTemplate = "player_and_husk_trigger"
 		}
@@ -697218,6 +697226,32 @@ triggers = [
 			1
 			1
 			1
+		]
+		shape_template = "player_and_husk_trigger"
+	}
+	{
+		actor_template = "static"
+		id = "0c3bb440-bac3-4324-8f10-7b1f3afa0165"
+		pos = [
+			86.272392
+			-14.049438
+			10.2202
+		]
+		radius = [
+			16.875
+			17.2293
+			4.729475
+		]
+		rot = [
+			0
+			0
+			0.982593
+			-0.185771
+		]
+		scl = [
+			1
+			0.51878
+			0.643102
 		]
 		shape_template = "player_and_husk_trigger"
 	}

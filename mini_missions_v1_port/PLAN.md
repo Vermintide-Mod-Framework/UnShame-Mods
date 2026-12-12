@@ -552,6 +552,11 @@ create"). Positions are the player's, from the screenshots:
   own patrol event. A Once node in the flow starts it from both sequences that start `docks_shipyard_stop_event` and
   `docks_warehouse_stop_event`, so it comes with whichever is first. For the user in the editor: reload the level and
   save it, which writes the flow the game runs.
+- [x] A support broken before the shipyard started wasn't counted by its mission. The user added a second drop-in
+  trigger, `trigger_vt1_014`, over the spot players can jump to, and the 1 s delay before the support mission starts is
+  taken out, as the user asked (2026-12-12): the relay after the drop-in starts the mission straight away.
+- [ ] For the user in the editor: wire `trigger_vt1_014` into the flow, a Trigger node whose Touched goes into the
+  Once node that `trigger_vt1_1` starts, and save. In the saved level it isn't in the flow yet.
 - [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
   `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
   a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is
