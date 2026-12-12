@@ -6,9 +6,12 @@ if not mod.levels then
 	return nil
 end
 
--- Each level gets the mod's levels package, and the packages config.json lists for it. Custom Missions Support loads
--- those packages with the level, on top of its own. It loads the levels package after them.
-local function with_packages(definition, packages)
+-- The game packages config.json lists for the mod's levels package
+local packages = {}
+
+-- Each level gets the mod's levels package, and those game packages on top of its own. Custom Missions Support loads
+-- the levels package after them.
+local function with_packages(definition)
 	definition.package = "resource_packages/mini_missions_v1_port/levels"
 	definition.packages = definition.packages or {}
 
@@ -20,8 +23,8 @@ local function with_packages(definition, packages)
 end
 
 return {
-	["well_watch"] = mod.levels:add("well_watch", with_packages(mod:dofile("levels/mini_missions_v1_port/well_watch/level"), {})),
-	["waterfront"] = mod.levels:add("waterfront", with_packages(mod:dofile("levels/mini_missions_v1_port/waterfront/level"), {})),
-	["wheat_and_chaff"] = mod.levels:add("wheat_and_chaff", with_packages(mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level"), {})),
-	["black_powder"] = mod.levels:add("black_powder", with_packages(mod:dofile("levels/mini_missions_v1_port/black_powder/level"), {})),
+	["well_watch"] = mod.levels:add("well_watch", with_packages(mod:dofile("levels/mini_missions_v1_port/well_watch/level"))),
+	["waterfront"] = mod.levels:add("waterfront", with_packages(mod:dofile("levels/mini_missions_v1_port/waterfront/level"))),
+	["wheat_and_chaff"] = mod.levels:add("wheat_and_chaff", with_packages(mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/level"))),
+	["black_powder"] = mod.levels:add("black_powder", with_packages(mod:dofile("levels/mini_missions_v1_port/black_powder/level"))),
 }
