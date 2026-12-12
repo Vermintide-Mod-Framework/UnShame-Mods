@@ -566,6 +566,10 @@ create"). Positions are the player's, from the screenshots:
   and the game doesn't despawn terror event patrols for being far from players: surviving patrols add up, to three on
   each route by the end. For the user in the editor: reload the level, generate the paths (which writes `event_2`),
   and save.
+- [x] Beastmen may appear, as the user asked (2026-12-12): `allowed_locked_director_functions.beastmen` in
+  `level.lua`. Waterfront uses random conflict directors, and the game's set has beastmen ones (`beastmen`,
+  `skaven_beastmen`, `chaos_beastmen`), which the `beastmen` lock otherwise keeps out unless the host owns Winds of
+  Magic and has finished its first level.
 - [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
   `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
   a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is
