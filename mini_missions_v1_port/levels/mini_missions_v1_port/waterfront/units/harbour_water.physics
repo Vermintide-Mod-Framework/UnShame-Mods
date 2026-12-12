@@ -2,102 +2,12 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_detailed_0"
-		node = "g_harbour_water_0"
+		name = "c_detailed"
+		node = "g_harbour_water"
 		shapes = [
 			{
 				material = "default"
-				shape = "g_harbour_water_0"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_1"
-		node = "g_harbour_water_1"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_harbour_water_1"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_2"
-		node = "g_harbour_water_2"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_harbour_water_2"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_3"
-		node = "g_harbour_water_3"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_harbour_water_3"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_4"
-		node = "g_harbour_water_4"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_harbour_water_4"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_5"
-		node = "g_harbour_water_5"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_harbour_water_5"
-				template = "detailed"
-				type = "mesh"
-			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_6"
-		node = "g_harbour_water_6"
-		shapes = [
-			{
-				material = "default"
-				shape = "g_harbour_water_6"
+				shape = "g_harbour_water"
 				template = "detailed"
 				type = "mesh"
 			}

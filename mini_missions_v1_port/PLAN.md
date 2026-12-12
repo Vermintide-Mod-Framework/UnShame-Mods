@@ -511,6 +511,12 @@ create"). Positions are the player's, from the screenshots:
   missed each other by 0.1 to 0.8 mm: Vermintide 1 keeps each mesh's vertices relative to its own node, far from the
   origin. `weld_unit_meshes.py` moved the 94 corners onto each other. It also splits an edge where another mesh's corner
   sits partway along it, but the water had none once the corners met.
+- [x] The seams were still there (2026-12-12), along the borders between the big open-water meshes, though in the
+  `.bsi` the meshes meet without gaps, overlaps or holes. Each mesh was drawn on its own, from its own node.
+  `merge_unit_meshes.py` merged the seven into one mesh, `g_harbour_water`, in the unit's own space, with one LOD
+  group and one physics actor. There are no borders between meshes left to show. For the user: bake Umbra again, and
+  check the seams in the game. A gap of about 0.2 by 0.5 m is left at 90.2 10.0, between the shipyard's two water
+  pieces, if it shows.
 - [ ] For the user in the game: the harbour water looks as Vermintide 1's.
 - [x] The user's patrol route `roaming_1` is a boss route now, as the user asked (2026-12-12): its 16 waypoints are
   `boss_waypoint` units with `patrol_id = "boss_1"` and `map_section = 1`, as stock levels have them.
