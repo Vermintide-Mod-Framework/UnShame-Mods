@@ -552,13 +552,6 @@ create"). Positions are the player's, from the screenshots:
   own patrol event. A Once node in the flow starts it from both sequences that start `docks_shipyard_stop_event` and
   `docks_warehouse_stop_event`, so it comes with whichever is first. For the user in the editor: reload the level and
   save it, which writes the flow the game runs.
-- [x] A support broken before dropping into the shipyard wasn't counted by the mission (2026-12-12): the mission
-  "Break The Support Pillars" started 1 s after the drop-in trigger (`trigger_vt1_1`), so the early support's Update
-  Mission came before it. A Once node now starts the mission from the drop-in or from the support counter's first
-  output, whichever comes first, before the counter's Update Mission.
-- [ ] For the user in the game: a support broken early leaves its objective marker and its weak point's health bar
-  (0 hp) showing, as the drop-in turns them all on. Later supports were reported not counting in the same run; not
-  explained by the flow.
 - [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
   `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
   a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is

@@ -4,22 +4,6 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out1"
-				FromNode = "94ae9d1d-8fc6-5324-9dda-47ea5963141a"
-				Id = "5ac7798b-d2da-5fbe-8077-d2c5c91daeeb"
-				ToItem = "In"
-				ToNode = "7b5a5aec-dcf7-5510-807d-4a0b527de183"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "7b5a5aec-dcf7-5510-807d-4a0b527de183"
-				Id = "7ad51bc9-4e3f-56b6-9235-8a7615e1c602"
-				ToItem = "Start Mission"
-				ToNode = "3a0e634f-d9c1-536f-baf9-8f88590b24c7"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out3"
 				FromNode = "0e343152-787d-51f9-af6a-52bcb05be9cf"
 				Id = "2f8196d8-43e8-5bbb-9056-65d65aa084ab"
@@ -2139,8 +2123,8 @@ editor_metadata = {
 				FromNode = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
 				Id = "f289e91c-e7be-5a9c-b015-101cc5df963a"
 				Priority = 0
-				ToItem = "In"
-				ToNode = "7b5a5aec-dcf7-5510-807d-4a0b527de183"
+				ToItem = "Start Mission"
+				ToNode = "3a0e634f-d9c1-536f-baf9-8f88590b24c7"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -10106,19 +10090,6 @@ editor_metadata = {
 			}
 		]
 		Nodes = [
-			{
-				Class = "Stingray.Flow.Once"
-				Id = "7b5a5aec-dcf7-5510-807d-4a0b527de183"
-				In = {
-				}
-				NodeLocation = {
-					X = 3700
-					Y = 560
-				}
-				Out = {
-				}
-				Width = 160
-			}
 			{
 				Class = "Stingray.Flow.Once"
 				Id = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
