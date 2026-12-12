@@ -571,6 +571,12 @@ create"). Positions are the player's, from the screenshots:
   routes `event_3` and `event_4`. The terror event `waterfront_second_area_patrol` sends a patrol along each, and the
   counter at 2 starts it instead of `waterfront_boss_route_patrol`. For the user in the editor: reload the level,
   generate the paths (which writes `event_3` and `event_4`), and save.
+- [x] Heroes left in a caved-in area die, as the user asked (2026-12-12). 4 s after each cave-in the flow registers
+  `generic_insta_kill` volumes over it (`docks_shipyard_insta_kill`, `docks_warehouse_insta_kill`, `_2`, `_3`), but
+  the game's kill volumes never kill bots (a bot only asks to die when it is a local player, and `die` with
+  `volume_insta_kill` moves a bot to the other players), and a downed player already inside isn't seen walking in.
+  When one of these volumes is registered in Waterfront, the host now kills every hero inside it with `die("forced")`
+  (`mini_missions_v1_port.lua`). Custom code. To check in the game.
 - [x] Beastmen may appear, as the user asked (2026-12-12): `allowed_locked_director_functions.beastmen` in
   `level.lua`. Waterfront uses random conflict directors, and the game's set has beastmen ones (`beastmen`,
   `skaven_beastmen`, `chaos_beastmen`), which the `beastmen` lock otherwise keeps out unless the host owns Winds of

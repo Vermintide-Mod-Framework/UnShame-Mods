@@ -151,6 +151,38 @@ mod:hook_safe("GameModeManager", "complete_level", function (self)
 	end
 end)
 
+-- When Waterfront's shipyard or warehouse caves in, the level's flow registers kill volumes over it. The game's kill
+-- volumes kill a player who walks in, but not a bot, and a downed player already lying inside isn't seen walking in.
+-- So when one of these volumes is registered, the host kills every hero inside it, bots and downed players too.
+local WATERFRONT_COLLAPSE_KILL_VOLUMES = {
+	docks_shipyard_insta_kill = true,
+	docks_warehouse_insta_kill = true,
+	docks_warehouse_insta_kill_2 = true,
+	docks_warehouse_insta_kill_3 = true,
+}
+
+mod:hook_safe("VolumeSystem", "register_volume", function (self, volume_name, volume_type)
+	if volume_type ~= "damage_volume" or not WATERFRONT_COLLAPSE_KILL_VOLUMES[volume_name] then
+		return
+	end
+
+	if not Managers.player.is_server or Managers.state.game_mode:level_key() ~= levels.waterfront.key then
+		return
+	end
+
+	local level = LevelHelper:current_level(self.world)
+	local heroes = Managers.state.side:get_side_from_name("heroes")
+
+	for _, unit in ipairs(table.clone(heroes.PLAYER_AND_BOT_UNITS)) do
+		local health_extension = ScriptUnit.has_extension(unit, "health_system")
+
+		if health_extension and health_extension:is_alive() and Level.is_point_inside_volume(level, volume_name, POSITION_LOOKUP[unit]) then
+			-- "forced", as the game's kill volume damage type moves a bot to the other players instead of killing it
+			health_extension:die("forced")
+		end
+	end
+end)
+
 mod.on_all_mods_loaded = function ()
 	-- Well Watch's in-game test, for the Developer Tools mod's test runner when that mod is loaded
 	local dev_tools = get_mod("dev_tools")
