@@ -392,6 +392,12 @@ port_sounds.py apply).
   of Well Watch's (0.024 and 0.1), which makes the fog at the water about 0.006 per metre, a little over a third of the
   far shore's light getting through at 200 m. A height fog's thickness is its density × (its top − the height) / its
   falloff. Set from the user's screenshot of Vermintide 1; to check in the editor.
+- [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
+  exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
+  cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1
+  exposure / 0.352: `default` and `shipyard_burning_1` to `_3` 0.0258, `shipyard_burning_4` and `deathzone_warehouse`
+  0.0604, `bombdust` 0.0232. `death_zone`, the fade to black, keeps 0.001. Vermintide 1's own exposures don't work in
+  Vermintide 2 (found on the inn), so only the ratio is carried over. To check in the game against the loading screen.
 - [x] Terrains: two, `5201a6e809d9e22e` (128 m, 256 samples, at 52.18 -17.03) and `59e02a0e17a42887` (64 m, at -18.78
   -13.38), ported as `waterfront/terrain/waterfront_terrain` and `waterfront_terrain_02`. Most of the level's scatter
   (brick, pebble and hay brushes) stands on them.
