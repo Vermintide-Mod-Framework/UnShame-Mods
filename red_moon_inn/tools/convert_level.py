@@ -90,6 +90,25 @@ KEPT_NODE_POSES = {
     'rp_gameplay_ledge_collision_box',
 }
 
+# Where Vermintide 1's ledge units have their boxes when the level doesn't pose them, from its compiled units. Vermintide
+# 2's ledge units have them about 1 m further back. So a box the level doesn't pose gets Vermintide 1's place as a pose,
+# or the character hangs away from the ledge.
+_VT1_LEDGE_BOXES = [
+    {'name': 'g_gameplay_ledge_finger_box', 'pos': [0, 1, 0.05], 'rot': [1, 0, 0, 0], 'scl': [1, 1, 1]},
+    {'name': 'g_gameplay_ledge_respawn_box', 'pos': [0, 1.5, 0.55], 'rot': [1, 0, 0, 0], 'scl': [1, 1, 1]},
+    {'name': 'g_gameplay_ledge_trigger_box', 'pos': [0, 0, -0.5], 'rot': [1, 0, 0, 0], 'scl': [1, 1, 1]},
+]
+VT1_DEFAULT_POSES = {
+    'units/gameplay/ledges/gameplay_ledge_collision_box_01': _VT1_LEDGE_BOXES,
+    'units/gameplay/ledges/gameplay_ledge_collision_box_01_toggleble': _VT1_LEDGE_BOXES,
+}
+
+
+def with_vt1_default_poses(unit_type, poses):
+    """The poses with Vermintide 1's place for each node of VT1_DEFAULT_POSES that they don't pose."""
+    posed = {p['name'] for p in poses}
+    return poses + [dict(p) for p in VT1_DEFAULT_POSES.get(unit_type, []) if p['name'] not in posed]
+
 # The unit that a light Vermintide 2's unit doesn't have is added as
 LIGHT_UNIT = 'units/lights/light'
 
@@ -494,6 +513,7 @@ class Converter:
                 else:
                     self.poses_left_out[types[k]] += 1
 
+            poses = with_vt1_default_poses(types[k], poses)
             index[k] = len(out)
             out.append({
                 'cameras': {},
