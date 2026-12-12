@@ -1,0 +1,134 @@
+local mod = get_mod("custom_content")
+
+-- Keeps players without this mod out of lobbies that have to do with a custom level, which would crash them.
+--
+-- A host publishes a second hash while its level, its selected mission or its hub is a custom one, and the game's hash
+-- otherwise. Players without this mod never see a lobby with the second hash. Players with this mod read it as their
+-- own hash.
+
+-- The second hash made from each game hash.
+local second_hashes = {}
+
+local function second_hash(hash)
+	second_hashes[hash] = second_hashes[hash] or Application.make_hash(hash, "custom_content")
+
+	return second_hashes[hash]
+end
+
+local function is_custom_level(level_key)
+	return level_key ~= nil and mod._registered_levels[level_key] ~= nil
+end
+
+-- The host
+
+-- The game decodes the backend's data each time the hub is read, so the hub is read once a second.
+local HUB_READ_INTERVAL = 1
+local next_hub_read = 0
+local hub_is_custom = false
+
+local function has_custom_hub()
+	if os.clock() >= next_hub_read then
+		local mechanism = Managers.mechanism
+
+		next_hub_read = os.clock() + HUB_READ_INTERVAL
+		hub_is_custom = is_custom_level(mechanism and mechanism:get_starting_level())
+	end
+
+	return hub_is_custom
+end
+
+-- Returns whether the host's level, its selected mission or its hub is a custom one.
+local function has_custom_level(lobby_host)
+	local lobby_data = lobby_host.lobby_data_table or {}
+	local level_transition_handler = Managers.level_transition_handler
+
+	return is_custom_level(lobby_data.mission_id)
+		or is_custom_level(lobby_data.selected_mission_id)
+		or is_custom_level(level_transition_handler and level_transition_handler:get_current_level_key())
+		or has_custom_hub()
+end
+
+-- The game writes the hash into the lobby's data once, when the lobby is made. This sets it whenever it should be the
+-- other one.
+mod:hook_safe(LobbyHost, "update", function (self)
+	if self.state ~= LobbyState.JOINED then
+		return
+	end
+
+	local hash = has_custom_level(self) and second_hash(self.network_hash) or self.network_hash
+
+	if self:lobby_data("network_hash") ~= hash then
+		self.lobby:set_data("network_hash", hash)
+
+		-- The game sets the lobby's data from this table again
+		if self.lobby_data_table then
+			self.lobby_data_table.network_hash = hash
+		end
+
+		mod:info("The lobby has the %s hash", hash == self.network_hash and "game's" or "second")
+	end
+end)
+
+-- Players with this mod
+
+-- The game makes LobbyInternal when the network starts, after mods load. So its functions are hooked by its name, and
+-- VMF hooks them once it exists.
+
+-- Returns a lobby's hash, or this player's own hash if the lobby has the second hash made from it.
+local function as_own_hash(hash)
+	local own_hash = LobbySetup.network_hash()
+
+	return hash == second_hash(own_hash) and own_hash or hash
+end
+
+-- The lobbies the lobby finder gets from Steam
+mod:hook("LobbyInternal", "get_lobby", function (func, ...)
+	local lobby_data = func(...)
+
+	if lobby_data.network_hash then
+		lobby_data.network_hash = as_own_hash(lobby_data.network_hash)
+	end
+
+	return lobby_data
+end)
+
+-- The data of the lobby a player is joining, which the join checks the hash in
+mod:hook(LobbyClient, "lobby_data", function (func, self, key, ...)
+	local value = func(self, key, ...)
+
+	if key == "network_hash" and value then
+		return as_own_hash(value)
+	end
+
+	return value
+end)
+
+-- A lobby's whole data by its id, which invites and joins through the friends list start from
+mod:hook("LobbyInternal", "get_lobby_data_from_id", function (func, ...)
+	local lobby_data = func(...)
+
+	if lobby_data and lobby_data.network_hash then
+		lobby_data.network_hash = as_own_hash(lobby_data.network_hash)
+	end
+
+	return lobby_data
+end)
+
+-- A lobby's data by its id, which the loading screen checks the hash in
+mod:hook("LobbyInternal", "get_lobby_data_from_id_by_key", function (func, id, key, ...)
+	local value = func(id, key, ...)
+
+	if key == "network_hash" and value then
+		return as_own_hash(value)
+	end
+
+	return value
+end)
+
+-- Quickplay asks Steam for lobbies with this player's hash only, and Steam can't be asked for one of two hashes. So
+-- Steam isn't asked for the hash. The lobby finder still drops the lobbies with another hash.
+mod:hook("LobbyInternal", "add_filter_requirements", function (func, requirements, ...)
+	requirements.filters.network_hash = nil
+
+	return func(requirements, ...)
+end)

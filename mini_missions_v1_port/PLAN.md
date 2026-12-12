@@ -729,7 +729,7 @@ Well Watch's `volume_20` should stop them). `volume_types.py` (red_moon_inn/tool
 
 ## In the game
 
-The Custom Missions mod (`custom_levels`, merged into this branch) adds the levels to the game and its map. The user
+The Custom Missions mod (`custom_content`, merged into this branch) adds the levels to the game and its map. The user
 asked for each level's name, description, icon, loading screen and other meta to be converted (2026-12-01).
 
 - [x] Each level is added with `mod.levels:add`, which the Custom Missions mod provides, with its settings file,

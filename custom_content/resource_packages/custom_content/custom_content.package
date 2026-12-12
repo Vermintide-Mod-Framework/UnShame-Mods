@@ -1,0 +1,15 @@
+mod = [
+	"custom_content"
+]
+
+package = [
+	"resource_packages/custom_content/custom_content"
+]
+
+lua = [
+	"scripts/mods/custom_content/*"
+]
+
+material = [
+	"materials/ui/level_images/custom_content_area"
+]

@@ -1,0 +1,57 @@
+local mod = get_mod("custom_content")
+
+-- Adds the levels that other mods declare to the game and the map, and keeps their network indices the same as the
+-- host's.
+--
+-- Every mod gets mod.levels, so this mod has to load before the mods that add levels:
+--
+--   local my_level = mod.levels:add("my_level", {
+--     display_name = "my_level_name",
+--     level_name = "levels/my_level/world",
+--     group = "my_group_name",
+--   })
+--
+-- add returns the level, whose key is the one the game knows it by: the mod's Workshop id and the given name, for
+-- example "3846702734_my_level". mod.levels:get, update and remove find and change a level. The text ids are looked up
+-- in the level mod's localization file. The levels are registered once all mods have loaded.
+--
+-- A level can have achievements. The mission panel counts them, and lists them while the count is hovered:
+--
+--   achievements = {
+--     { id = "no_deaths", name = "my_achievement_name", description = "my_achievement_description" },
+--     { id = "kill_ogres", name = "...", description = "...", goal = 10 },
+--     { id = "secret", name = "...", description = "...", hidden = true },
+--   },
+--
+-- An achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the panel shows
+-- the count. A hidden one is shown only once it is complete. The host counts one for every player in the game with
+-- my_level:increment_achievement("no_deaths"), or from the level's flow with the game's "increment all players stats"
+-- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths". For testing, with the Developer
+-- Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the local player.
+
+mod:dofile("scripts/mods/custom_content/texts")
+
+local registry = mod:dofile("scripts/mods/custom_content/registry")
+local lookups = mod:dofile("scripts/mods/custom_content/lookups")
+local map = mod:dofile("scripts/mods/custom_content/map")
+local progress = mod:dofile("scripts/mods/custom_content/progress")
+
+mod:dofile("scripts/mods/custom_content/lobby_hash")
+mod:dofile("scripts/mods/custom_content/missing")
+mod:dofile("scripts/mods/custom_content/ending")
+mod:dofile("scripts/mods/custom_content/level_packages")
+
+mod.on_all_mods_loaded = function ()
+	progress.load()
+	lookups.save_base_lengths()
+	registry.register_all()
+	lookups.use_own_order()
+	map.setup()
+	progress.add_test_commands()
+end
+
+-- Menus can be opened while the mods reload, before the levels are added again.
+mod.on_unload = function ()
+	registry.use_game_pictures()
+	map.remove_area()
+end
