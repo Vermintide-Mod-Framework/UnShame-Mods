@@ -555,8 +555,17 @@ create"). Positions are the player's, from the screenshots:
 - [x] A support broken before the shipyard started wasn't counted by its mission. The user added a second drop-in
   trigger, `trigger_vt1_014`, over the spot players can jump to, and the 1 s delay before the support mission starts is
   taken out, as the user asked (2026-12-12): the relay after the drop-in starts the mission straight away.
-- [ ] For the user in the editor: wire `trigger_vt1_014` into the flow, a Trigger node whose Touched goes into the
-  Once node that `trigger_vt1_1` starts, and save. In the saved level it isn't in the flow yet.
+- [x] The user wired `trigger_vt1_014` into the flow and saved (2026-12-12). Its Touched goes into the same Once node.
+  The drop-in's dialogue line still takes its speaker from `trigger_vt1_1`, so it doesn't play when the new trigger
+  fires first.
+- [x] A second patrol route, as the user asked (2026-12-12): the user's route `roaming_1` (15 waypoints, from -11 22
+  to 85.5 17.7) is an event route like the first, `event_waypoint` units with `patrol_id = "event_2"`. The terror event
+  `waterfront_boss_route_patrol` sends a patrol along each route. The flow starts it at level start (the relay after
+  `level_start_local_player_spawned`), when the first area is done (the Once node), and when the second is (a counter
+  both areas' end sequences add to, at 2). The routes aren't one-way, so a patrol walks back and forth until killed,
+  and the game doesn't despawn terror event patrols for being far from players: surviving patrols add up, to three on
+  each route by the end. For the user in the editor: reload the level, generate the paths (which writes `event_2`),
+  and save.
 - [x] The patrol crashed the game when it spawned (2026-12-12): "attempt to call method 'unbox'" in
   `PatrolAnalysis.run`. The game makes event and roaming routes ready when the level starts, but not boss routes. For
   a boss route, `spawn_spline_group` builds the route from the raw waypoints, which it then reads as boxed. The route is

@@ -4,6 +4,60 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "215c4d00-6cce-5994-9e4e-f9f11adef032"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a01"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out3"
+				FromNode = "0e343152-787d-51f9-af6a-52bcb05be9cf"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a02"
+				Priority = 0
+				ToItem = "Increase"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out3"
+				FromNode = "2dac1425-f61c-57bc-aec7-5b843cd21afd"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a03"
+				Priority = 0
+				ToItem = "Increase"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Changed"
+				FromNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a04"
+				Priority = 0
+				ToItem = "Compare"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Value"
+				FromNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a05"
+				ToItem = "A"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a06"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out3"
 				FromNode = "0e343152-787d-51f9-af6a-52bcb05be9cf"
 				Id = "2f8196d8-43e8-5bbb-9056-65d65aa084ab"
@@ -8609,15 +8663,6 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "TouchingUnit"
-				FromNode = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
-				Id = "62830858-6529-5bd8-bb7f-cfe7b9fb58b6"
-				ToItem = "Source"
-				ToNode = "48fbf012-7000-5426-add0-c3150b5fb2e0"
-				Type = "Unit"
-			}
-			{
-				Class = "Stingray.Flow.VariableConnection"
-				FromItem = "TouchingUnit"
 				FromNode = "f28f87f0-359d-5f7f-b02e-181954945e28"
 				Id = "ef2a3b50-7e10-50f0-ac4a-25a4dab18684"
 				ToItem = "Source"
@@ -8929,6 +8974,33 @@ editor_metadata = {
 				ToItem = "StoryId"
 				ToNode = "b111477b-8e83-520b-b830-89a3fdfef484"
 				Type = "InstanceId"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Touched"
+				FromNode = "c5546186-fee9-4954-bc6d-4b60fdc05593"
+				Id = "7742e6a4-c1fa-4308-8614-43265cc709bf"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "0e387dc8-abeb-51ee-951e-058ea92f126a"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "0e387dc8-abeb-51ee-951e-058ea92f126a"
+				Id = "7937b04a-9f93-49c7-9ec8-679f74fcc859"
+				Priority = 0
+				ToItem = "Disable"
+				ToNode = "c5546186-fee9-4954-bc6d-4b60fdc05593"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
+				Id = "431ef0a6-2d4c-4ade-af9c-eb38b931e499"
+				ToItem = "Source"
+				ToNode = "48fbf012-7000-5426-add0-c3150b5fb2e0"
+				Type = "Unit"
 			}
 		]
 		Groups = [
@@ -10080,6 +10152,57 @@ editor_metadata = {
 			}
 		]
 		Nodes = [
+			{
+				Changed = {
+				}
+				Class = "Stingray.Flow.Counter"
+				Decrease = {
+				}
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+				Increase = {
+				}
+				Increment = {
+					Value = 1
+				}
+				NodeLocation = {
+					X = 9400
+					Y = 2540
+				}
+				Reset = {
+				}
+				StartValue = {
+					Value = 0
+				}
+				Value = {
+				}
+				Width = 160
+			}
+			{
+				A = {
+				}
+				B = {
+					Value = 2
+				}
+				Class = "Stingray.Flow.CompareNode"
+				Compare = {
+				}
+				Equal = {
+				}
+				Greater = {
+				}
+				GreaterOrEqual = {
+				}
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11"
+				Less = {
+				}
+				LessOrEqual = {
+				}
+				NodeLocation = {
+					X = 9620
+					Y = 2540
+				}
+				Width = 160
+			}
 			{
 				Class = "Stingray.Flow.Once"
 				Id = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
@@ -14728,102 +14851,6 @@ editor_metadata = {
 				StopSpawning = {
 				}
 				Width = 160
-			}
-			{
-				Arguments = [
-					{
-						Name = "Argument1"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "docks_second_warehouse_inside"
-						}
-					}
-					{
-						Name = "Argument1Name"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "item_tag"
-						}
-					}
-					{
-						Name = "Argument2"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Argument2Name"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Argument3"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Argument3Name"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Concept"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "seen_item"
-						}
-					}
-					{
-						Name = "Identifier"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-						}
-					}
-					{
-						Name = "Source"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "Bulldozer"
-				CustomColor = "SoundDialog"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "48fbf012-7000-5426-add0-c3150b5fb2e0"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Trigger Dialogue Event"
-				NodeLocation = {
-					X = 11020
-					Y = 12760
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-				]
-				Width = 240
 			}
 			{
 				A = {
@@ -34834,19 +34861,6 @@ editor_metadata = {
 				Width = 220
 			}
 			{
-				Class = "Stingray.Flow.Once"
-				Id = "0e387dc8-abeb-51ee-951e-058ea92f126a"
-				In = {
-				}
-				NodeLocation = {
-					X = 10600
-					Y = 12540
-				}
-				Out = {
-				}
-				Width = 160
-			}
-			{
 				Arguments = [
 					{
 						Name = "ExistingSourceId"
@@ -35570,30 +35584,6 @@ editor_metadata = {
 				Width = 160
 			}
 			{
-				Class = "Stingray.Flow.Trigger"
-				Disable = {
-				}
-				Enable = {
-				}
-				Id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
-				NodeLocation = {
-					X = 10180
-					Y = 12540
-				}
-				Shape = {
-					Id = "27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
-				}
-				Touched = {
-				}
-				TouchingActor = {
-				}
-				TouchingUnit = {
-				}
-				Untouched = {
-				}
-				Width = 160
-			}
-			{
 				Class = "Stingray.Flow.LevelUnit"
 				Id = "4bc8a5bd-50f8-5a04-9c54-1078fe5d2001"
 				InEvents = [
@@ -36083,6 +36073,187 @@ editor_metadata = {
 				Unit = {
 				}
 				Width = 220
+			}
+			{
+				Class = "Stingray.Flow.Trigger"
+				Disable = {
+				}
+				Enable = {
+				}
+				Id = "b34ca041-8d63-46b5-ad00-26e588f2137f"
+				NodeLocation = {
+					X = 440
+					Y = 320
+				}
+				Shape = {
+					Id = "d511f17d-07bd-4c20-b80e-ae41fba97822"
+				}
+				Touched = {
+				}
+				TouchingActor = {
+				}
+				TouchingUnit = {
+				}
+				Untouched = {
+				}
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.Trigger"
+				Disable = {
+				}
+				Enable = {
+				}
+				Id = "c5546186-fee9-4954-bc6d-4b60fdc05593"
+				NodeLocation = {
+					X = 10180
+					Y = 12740
+				}
+				Shape = {
+					Id = "0c3bb440-bac3-4324-8f10-7b1f3afa0165"
+				}
+				Touched = {
+				}
+				TouchingActor = {
+				}
+				TouchingUnit = {
+				}
+				Untouched = {
+				}
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "docks_second_warehouse_inside"
+						}
+					}
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "item_tag"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "seen_item"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "48fbf012-7000-5426-add0-c3150b5fb2e0"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 11000
+					Y = 12920
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
+			}
+			{
+				Class = "Stingray.Flow.Trigger"
+				Disable = {
+				}
+				Enable = {
+				}
+				Id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
+				NodeLocation = {
+					X = 10200
+					Y = 12540
+				}
+				Shape = {
+					Id = "27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
+				}
+				Touched = {
+				}
+				TouchingActor = {
+				}
+				TouchingUnit = {
+				}
+				Untouched = {
+				}
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.Once"
+				Id = "0e387dc8-abeb-51ee-951e-058ea92f126a"
+				In = {
+				}
+				NodeLocation = {
+					X = 10660
+					Y = 12580
+				}
+				Out = {
+				}
+				Width = 160
 			}
 		]
 	}
@@ -208252,19 +208423,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 93.424011
-				Y = 7.810782
-				Z = 9.436088
+				X = 97.061172
+				Y = 2.939553
+				Z = 9.853461
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.844509
-				X = 0.007683
-				Y = 0.004875
-				Z = -0.535464
+				W = -0.140415
+				X = -0.000826
+				Y = 0.005841
+				Z = 0.990075
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.197156
+			TranslationSpeed = 0.1971
 		}
 	}
 	Triggers = [
@@ -208777,6 +208948,40 @@ editor_metadata = {
 				Z = 0.643102
 			}
 			ShapeTemplate = "player_and_husk_trigger"
+		}
+		{
+			ActorTemplate = "static"
+			Id = "d511f17d-07bd-4c20-b80e-ae41fba97822"
+			Layer = "Default"
+			Name = "trigger"
+			Path = "trigger"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = -1.194427
+			}
+			Pos = {
+				X = 95.587936
+				Y = -0.797731
+				Z = 8.805427
+			}
+			Radius = {
+				X = 0
+				Y = 0
+				Z = 1.194427
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ShapeTemplate = "trigger"
 		}
 	]
 	Units = [
@@ -477299,7 +477504,7 @@ editor_metadata = {
 			Name = "patrol_waypoint"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477323,9 +477528,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 10
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477339,7 +477546,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_001"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477363,9 +477570,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 20
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477379,7 +477588,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_002"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477403,9 +477612,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 30
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477419,7 +477630,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_003"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477443,9 +477654,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 40
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477459,7 +477672,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_004"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477483,9 +477696,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 50
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477499,7 +477714,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_005"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477523,9 +477738,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 60
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477539,7 +477756,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_006"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477563,9 +477780,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 70
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477579,7 +477798,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_007"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477603,9 +477822,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 80
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477619,7 +477840,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_008"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477643,9 +477864,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 90
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477659,7 +477882,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_009"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477683,9 +477906,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 100
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477699,7 +477924,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_010"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477723,9 +477948,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 110
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477739,7 +477966,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_011"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477763,9 +477990,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 120
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477779,7 +478008,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_012"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477803,9 +478032,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 130
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477819,7 +478050,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_013"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477843,9 +478074,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 140
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 		{
 			Cameras = {
@@ -477859,7 +478092,7 @@ editor_metadata = {
 			Name = "patrol_waypoint_014"
 			OverridePoses = {
 			}
-			Path = "units/hub_elements/patrol_waypoint"
+			Path = "units/hub_elements/event_waypoint"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -477883,9 +478116,11 @@ editor_metadata = {
 			}
 			ScriptData = {
 				order = 150
-				patrol_id = "roaming_1"
+				patrol_id = "event_2"
 			}
-			Type = "units/hub_elements/patrol_waypoint"
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
 		}
 	]
 	Volumes = [
@@ -489240,32 +489475,6 @@ flow = {
 			type = "once"
 		}
 		{
-			id = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
-					{
-						event = 5
-						id = "3a0e634f-d9c1-536f-baf9-8f88590b24c7:5"
-						node = "3a0e634f-d9c1-536f-baf9-8f88590b24c7"
-					}
-					{
-						event = 6
-						id = "2f71a9e0-dd4a-5335-805b-135c6c6960ba:6"
-						node = "2f71a9e0-dd4a-5335-805b-135c6c6960ba"
-					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 1
-			}
-		}
-		{
 			id = "29d0dc4d-96bd-5dd8-b9ea-da1119589ceb"
 			in_variables = {
 				time = {
@@ -491042,95 +491251,6 @@ flow = {
 					id = "76555230-3e4c-5d26-a747-55cb1146ef0d"
 				}
 			}
-		}
-		{
-			flow_nodes_resource = "global"
-			id = "48fbf012-7000-5426-add0-c3150b5fb2e0"
-			in_variables = {
-				argument1 = {
-					type = "string"
-				}
-				argument1_name = {
-					type = "string"
-				}
-				argument2 = {
-					type = "string"
-				}
-				argument2_name = {
-					type = "string"
-				}
-				argument3 = {
-					type = "string"
-				}
-				argument3_name = {
-					type = "string"
-				}
-				concept = {
-					type = "string"
-				}
-				identifier = {
-					type = "string"
-				}
-				source = {
-					node = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
-					type = "unit"
-					variable = "touching_unit"
-				}
-			}
-			name = "Trigger Dialogue Event"
-			query = false
-			return_values = [
-			]
-			type = "custom_script_node"
-			variable_values = {
-				argument1 = "docks_second_warehouse_inside"
-				argument1_name = "item_tag"
-				argument2 = null
-				argument2_name = null
-				argument3 = null
-				argument3_name = null
-				concept = "seen_item"
-				identifier = null
-				source = null
-			}
-			variables = [
-				{
-					name = "argument1"
-					type = "string"
-				}
-				{
-					name = "argument1_name"
-					type = "string"
-				}
-				{
-					name = "argument2"
-					type = "string"
-				}
-				{
-					name = "argument2_name"
-					type = "string"
-				}
-				{
-					name = "argument3"
-					type = "string"
-				}
-				{
-					name = "argument3_name"
-					type = "string"
-				}
-				{
-					name = "concept"
-					type = "string"
-				}
-				{
-					name = "identifier"
-					type = "string"
-				}
-				{
-					name = "source"
-					type = "unit"
-				}
-			]
 		}
 		{
 			id = "e5adedb1-d73d-514e-aa11-635e368986b6"
@@ -509003,54 +509123,6 @@ flow = {
 			}
 		}
 		{
-			id = "0e387dc8-abeb-51ee-951e-058ea92f126a"
-			out_events = {
-				out = [
-					{
-						event = 0
-						id = "4ab7785f-7820-50f2-b62f-1e34474f4b60:0"
-						node = "4ab7785f-7820-50f2-b62f-1e34474f4b60"
-					}
-					{
-						event = 0
-						id = "974a73df-ac8b-546f-90c1-54941a7569df:0"
-						node = "974a73df-ac8b-546f-90c1-54941a7569df"
-					}
-					{
-						event = 1
-						id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2:1"
-						node = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
-					}
-					{
-						event = 0
-						id = "a82f3e68-f592-5e5d-bce3-8aac9dfe7215:0"
-						node = "a82f3e68-f592-5e5d-bce3-8aac9dfe7215"
-					}
-					{
-						event = 0
-						id = "affebd9d-af87-54d7-ab17-797d45193da5:0"
-						node = "affebd9d-af87-54d7-ab17-797d45193da5"
-					}
-					{
-						event = 0
-						id = "d244d6b9-a6e1-5711-b89a-b392429be2c8:0"
-						node = "d244d6b9-a6e1-5711-b89a-b392429be2c8"
-					}
-					{
-						event = 0
-						id = "f5578ca2-b3a3-582a-ba3b-00526409c317:0"
-						node = "f5578ca2-b3a3-582a-ba3b-00526409c317"
-					}
-					{
-						event = 0
-						id = "48fbf012-7000-5426-add0-c3150b5fb2e0:0"
-						node = "48fbf012-7000-5426-add0-c3150b5fb2e0"
-					}
-				]
-			}
-			type = "once"
-		}
-		{
 			flow_nodes_resource = "core/wwise/wwise"
 			id = "de824b03-f80a-5864-8120-a5688e31373b"
 			in_variables = {
@@ -509733,54 +509805,6 @@ flow = {
 			}
 		}
 		{
-			id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
-			out_events = {
-				touched = [
-					{
-						event = 0
-						id = "0e387dc8-abeb-51ee-951e-058ea92f126a:0"
-						node = "0e387dc8-abeb-51ee-951e-058ea92f126a"
-					}
-				]
-			}
-			out_variables = {
-				touching_unit = {
-					type = "unit"
-				}
-			}
-			type = "trigger"
-			variable_values = {
-				shape = {
-					actor_template = "static"
-					id = "27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
-					pos = [
-						83.710991
-						-7.517591
-						2.544428
-					]
-					radius = [
-						16.875
-						17.2293
-						4.729475
-					]
-					rot = [
-						0
-						0
-						0.982593
-						-0.185771
-					]
-					scale = [
-						1
-						1
-						1
-					]
-					shape_template = "player_and_husk_trigger"
-				}
-				touching_actor = null
-				touching_unit = null
-			}
-		}
-		{
 			id = "4bc8a5bd-50f8-5a04-9c54-1078fe5d2001"
 			in_event_index = [
 				"Create"
@@ -510055,14 +510079,19 @@ flow = {
 			out_events = {
 				out = [
 					{
+						event = 5
+						id = "3a0e634f-d9c1-536f-baf9-8f88590b24c7:5"
+						node = "3a0e634f-d9c1-536f-baf9-8f88590b24c7"
+					}
+					{
+						event = 6
+						id = "2f71a9e0-dd4a-5335-805b-135c6c6960ba:6"
+						node = "2f71a9e0-dd4a-5335-805b-135c6c6960ba"
+					}
+					{
 						event = 1
 						id = "6abfef2f-bd5c-5fd5-9acc-a1370c17d935:1"
 						node = "6abfef2f-bd5c-5fd5-9acc-a1370c17d935"
-					}
-					{
-						event = 0
-						id = "78cf8d46-7367-5d50-a16a-e4b973b1fde3:0"
-						node = "78cf8d46-7367-5d50-a16a-e4b973b1fde3"
 					}
 					{
 						event = 0
@@ -510243,6 +510272,273 @@ flow = {
 				}
 				unit = null
 			}
+		}
+		{
+			id = "b34ca041-8d63-46b5-ad00-26e588f2137f"
+			type = "trigger"
+			variable_values = {
+				shape = {
+					actor_template = "static"
+					id = "d511f17d-07bd-4c20-b80e-ae41fba97822"
+					pos = [
+						95.587936
+						-0.797731
+						8.805427
+					]
+					radius = [
+						0
+						0
+						1.194427
+					]
+					rot = [
+						0
+						0
+						0
+						1
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "trigger"
+				}
+				touching_actor = null
+				touching_unit = null
+			}
+		}
+		{
+			id = "c5546186-fee9-4954-bc6d-4b60fdc05593"
+			out_events = {
+				touched = [
+					{
+						event = 0
+						id = "0e387dc8-abeb-51ee-951e-058ea92f126a:0"
+						node = "0e387dc8-abeb-51ee-951e-058ea92f126a"
+					}
+				]
+			}
+			type = "trigger"
+			variable_values = {
+				shape = {
+					actor_template = "static"
+					id = "0c3bb440-bac3-4324-8f10-7b1f3afa0165"
+					pos = [
+						86.272392
+						-14.049438
+						10.2202
+					]
+					radius = [
+						16.875
+						17.2293
+						4.729475
+					]
+					rot = [
+						0
+						0
+						0.982593
+						-0.185771
+					]
+					scale = [
+						1
+						0.51878
+						0.643102
+					]
+					shape_template = "player_and_husk_trigger"
+				}
+				touching_actor = null
+				touching_unit = null
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "48fbf012-7000-5426-add0-c3150b5fb2e0"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
+					type = "unit"
+					variable = "touching_unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = "docks_second_warehouse_inside"
+				argument1_name = "item_tag"
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "seen_item"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+			]
+		}
+		{
+			id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
+			out_events = {
+				touched = [
+					{
+						event = 0
+						id = "0e387dc8-abeb-51ee-951e-058ea92f126a:0"
+						node = "0e387dc8-abeb-51ee-951e-058ea92f126a"
+					}
+				]
+			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
+			}
+			type = "trigger"
+			variable_values = {
+				shape = {
+					actor_template = "static"
+					id = "27cfbb4f-e32c-5e77-8d84-ac5c6adbd6ea"
+					pos = [
+						83.710991
+						-7.517591
+						2.544428
+					]
+					radius = [
+						16.875
+						17.2293
+						4.729475
+					]
+					rot = [
+						0
+						0
+						0.982593
+						-0.185771
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "player_and_husk_trigger"
+				}
+				touching_actor = null
+				touching_unit = null
+			}
+		}
+		{
+			id = "0e387dc8-abeb-51ee-951e-058ea92f126a"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "4ab7785f-7820-50f2-b62f-1e34474f4b60:0"
+						node = "4ab7785f-7820-50f2-b62f-1e34474f4b60"
+					}
+					{
+						event = 0
+						id = "974a73df-ac8b-546f-90c1-54941a7569df:0"
+						node = "974a73df-ac8b-546f-90c1-54941a7569df"
+					}
+					{
+						event = 1
+						id = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2:1"
+						node = "22b5ce7c-7d7a-5bce-97db-d6e3af55ffa2"
+					}
+					{
+						event = 0
+						id = "a82f3e68-f592-5e5d-bce3-8aac9dfe7215:0"
+						node = "a82f3e68-f592-5e5d-bce3-8aac9dfe7215"
+					}
+					{
+						event = 0
+						id = "affebd9d-af87-54d7-ab17-797d45193da5:0"
+						node = "affebd9d-af87-54d7-ab17-797d45193da5"
+					}
+					{
+						event = 0
+						id = "d244d6b9-a6e1-5711-b89a-b392429be2c8:0"
+						node = "d244d6b9-a6e1-5711-b89a-b392429be2c8"
+					}
+					{
+						event = 0
+						id = "f5578ca2-b3a3-582a-ba3b-00526409c317:0"
+						node = "f5578ca2-b3a3-582a-ba3b-00526409c317"
+					}
+					{
+						event = 0
+						id = "48fbf012-7000-5426-add0-c3150b5fb2e0:0"
+						node = "48fbf012-7000-5426-add0-c3150b5fb2e0"
+					}
+					{
+						event = 1
+						id = "c5546186-fee9-4954-bc6d-4b60fdc05593:1"
+						node = "c5546186-fee9-4954-bc6d-4b60fdc05593"
+					}
+				]
+			}
+			type = "once"
 		}
 	]
 }
@@ -697254,6 +697550,32 @@ triggers = [
 			0.643102
 		]
 		shape_template = "player_and_husk_trigger"
+	}
+	{
+		actor_template = "static"
+		id = "d511f17d-07bd-4c20-b80e-ae41fba97822"
+		pos = [
+			95.587936
+			-0.797731
+			8.805427
+		]
+		radius = [
+			0
+			0
+			1.194427
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		shape_template = "trigger"
 	}
 ]
 units = [
@@ -901995,7 +902317,7 @@ units = [
 		}
 		data = {
 			order = 10
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "77c9b6ef-fec4-4249-834a-aed14f324092"
 		lights = {
@@ -902020,14 +902342,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 20
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "d730cb05-5a8c-44a1-b2d4-eaa35325b76e"
 		lights = {
@@ -902052,14 +902374,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 30
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "5c5f101c-c823-418d-91e3-d11f4238768c"
 		lights = {
@@ -902084,14 +902406,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 40
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "2bddb12c-8782-4fe4-827c-81721822034c"
 		lights = {
@@ -902116,14 +902438,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 50
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "fe7a6244-79fb-4482-86da-21516564140f"
 		lights = {
@@ -902148,14 +902470,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 60
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "d88e30e4-6c2a-46b1-ac5f-f4b7d1848319"
 		lights = {
@@ -902180,14 +902502,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 70
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "8483725e-b415-419a-a278-58d50bd6319e"
 		lights = {
@@ -902212,14 +902534,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 80
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "833ace98-9158-4fce-acfa-d338caf6d65d"
 		lights = {
@@ -902244,14 +902566,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 90
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "f531b8f8-7618-4c3a-8934-fcc34dea65f2"
 		lights = {
@@ -902276,14 +902598,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 100
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "d7297940-f360-4817-8ed4-57ad89868ef8"
 		lights = {
@@ -902308,14 +902630,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 110
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "6ba46eda-fe85-473e-aeac-94d06c005f59"
 		lights = {
@@ -902340,14 +902662,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 120
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "9624554b-c4ac-483e-b1ef-e3c18e89c607"
 		lights = {
@@ -902372,14 +902694,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 130
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "7f80276b-96eb-4cf2-b31f-d26a8b345161"
 		lights = {
@@ -902404,14 +902726,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 140
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "a3ae340c-7f5c-469f-b8bb-2ef1b032f9cc"
 		lights = {
@@ -902436,14 +902758,14 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
 		}
 		data = {
 			order = 150
-			patrol_id = "roaming_1"
+			patrol_id = "event_2"
 		}
 		id = "8db4d2a6-6e8c-4e73-a89c-0ec64b570a2c"
 		lights = {
@@ -902468,7 +902790,7 @@ units = [
 			1
 			1
 		]
-		type = "units/hub_elements/patrol_waypoint"
+		type = "units/hub_elements/event_waypoint"
 	}
 	{
 		cameras = {
