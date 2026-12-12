@@ -506,6 +506,10 @@ class Converter:
                 else:
                     data[key] = value
 
+            # Vermintide 2 has no lorebook pages, so a spawner of them can spawn painting scraps instead
+            if data.get('lorebook_page') is True:
+                data['painting_scrap'] = True
+
             poses = []
             for p in node_poses.get(k, []):
                 if p['node'] in kept_nodes:

@@ -955,6 +955,16 @@ Well Watch's `volume_20` should stop them). `volume_types.py` (red_moon_inn/tool
 The Custom Missions mod (`custom_content`, merged into this branch) adds the levels to the game and its map. The user
 asked for each level's name, description, icon, loading screen and other meta to be converted (2026-12-01).
 
+- [x] Painting scraps on all five levels, as the user asked (2026-12-13), now that modded play has its own save and
+  backend. Vermintide 1's only secrets on these maps were lorebook pages (2 a run, from 10 to 34 spawners a level),
+  which Vermintide 2 doesn't have. Every lorebook page spawner can now spawn a painting scraps pickup
+  (`painting_scrap = true`, in the editor's and the game's script data), and each level's settings spawn 3 a run on
+  every difficulty, as Vermintide 2's maps do. `convert_level.py` does the same for a level converted again. A scrap
+  always counts toward the "collect painting scraps" quests. The per-map and overall counts, which unlock the
+  paintings, only count on the game's own maps (`UnlockableLevels`), so the scraps unlock no painting.
+- [ ] For the user in the editor: reload each level and save.
+- [ ] For the user in the game: 3 painting scraps spawn on each level, and picking one up counts.
+
 - [x] Each level is added with `mod.levels:add`, which the Custom Missions mod provides, with its settings file,
   missions and terror events. The game knows them as `<Workshop id>_<level>`, the `key` of the level it returns. Without the
   Custom Missions mod loaded before it, the mod logs an error and adds nothing.

@@ -10,37 +10,43 @@ return {
 		"location_farm_right",
 	},
 	-- Vermintide 1's pickups for each difficulty, by Vermintide 2's difficulty names. Other difficulties take default.
-	-- Vermintide 1's lorebook pages are left out: Vermintide 2 has no such pickup.
+	-- Vermintide 2 has no lorebook pages. Instead, 3 painting scraps spawn at the lorebook pages' spawners, as many as on
+	-- Vermintide 2's own maps.
 	pickup_settings = {
 		default = {
 			ammo = 5,
 			grenades = 6,
 			healing = 7,
-			potions = 4,
+			painting_scrap = 3,
+			potions =4,
 		},
 		normal = {
 			ammo = 5,
 			grenades = 6,
 			healing = 12,
-			potions = 4,
+			painting_scrap = 3,
+			potions =4,
 		},
 		hard = {
 			ammo = 5,
 			grenades = 6,
 			healing = 9,
-			potions = 4,
+			painting_scrap = 3,
+			potions =4,
 		},
 		harder = {
 			ammo = 5,
 			grenades = 6,
 			healing = 7,
-			potions = 4,
+			painting_scrap = 3,
+			potions =4,
 		},
 		hardest = {
 			ammo = 5,
 			grenades = 6,
 			healing = 7,
-			potions = 4,
+			painting_scrap = 3,
+			potions =4,
 		},
 	},
 }

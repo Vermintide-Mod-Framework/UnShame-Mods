@@ -179239,529 +179239,8 @@ editor_metadata = {
 		HiddenLayers = [
 		]
 		HiddenObjects = [
-			"2a1112f6-cbd1-5028-b597-8fe5c3db7830"
-			"790099fd-1902-5dcb-ab90-3888d46ff4b5"
-			"598c276b-b6a7-5e8d-940b-37f731c58889"
-			"f0a3a98c-5535-52e4-9524-39b7e87d0979"
-			"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
-			"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
-			"24f35684-da89-5d51-8753-02e1c1fb7ddf"
-			"0720060c-624a-5607-b20a-f954549abc0a"
-			"54d3626e-f6ca-5f01-b34a-b65387d886df"
-			"7314cb57-c4fc-5f8a-8278-1adefea522a2"
-			"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
-			"ee0e6285-0db9-5b13-8040-ab58f4efef82"
-			"10a4a138-2460-57ef-ae23-8415a1548dfc"
-			"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
-			"9c22417c-57c2-5032-86b0-10b49903d277"
-			"a399b1e9-1180-54e5-8ddb-8d2c0d1f033c"
-			"9e2d3e89-f13e-56fd-9999-2e2769fb8c07"
-			"84341933-0760-53ff-a736-0762830149eb"
-			"d265bd43-ac22-5831-bc8a-50722802c258"
-			"e54303bf-d441-5f0d-a625-578c94355d03"
-			"7b67dfff-15b7-5d82-a706-c0207993ac55"
-			"f39248d9-946d-5d65-8f4c-cbd70f02ba89"
-			"e28e1e65-9bb1-5fdf-8d42-016809e1b85f"
-			"a469d6c0-7b56-50fc-b9e7-954b55c44a18"
-			"de212fe8-55a7-5d4b-b0d7-062d12621e83"
-			"5d191a72-59d5-5ebf-a824-74a41f2227c4"
-			"092d29c0-3f7a-5806-9074-8dff5628a95d"
-			"fb163067-dd93-56bc-9151-85a7a1ab758c"
-			"2bf0a90b-5783-5c34-9409-d341d1de840d"
-			"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
-			"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
-			"6cf1bb23-627d-58d9-87b8-7ace74c12611"
-			"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
-			"4f29b47a-e712-525c-b3d7-2f771de4559a"
-			"0cb400fa-6b16-5381-9fd9-f08f6641e817"
-			"4c280074-b492-5d35-b7b3-622cedb2f1c5"
-			"1ed55f3a-0eb8-55c1-8796-5daa60c38ca8"
-			"5a4f650d-6d38-5a89-b38d-5a39bca4eb84"
-			"b183d71d-7ea5-5546-b925-af88e7999936"
-			"9944862a-525d-5cd3-bb3e-42ca75bd829e"
-			"3c7fc220-3ff4-5ef3-8456-4f3da5ee0dbf"
-			"5a4a767c-be90-5da8-b56a-39365a77b23b"
-			"ba5f0a05-bb65-5b19-962e-afcb06c2fbfb"
-			"f279d1f5-e671-5892-9b39-29c0793b68a0"
-			"fc8194c2-72a2-5882-800f-b96b1cfff988"
-			"163f9d50-c17b-52bf-bc7d-591b13dcdbbb"
-			"f3113dec-b516-55dd-b522-fb0abe984e99"
-			"9da523bf-c86e-572c-99e3-6425d47d2aab"
-			"cd6e839e-c5f1-524c-b8a1-7a8115adca2d"
-			"b5506642-e051-51e1-9d05-5fec47fe1892"
-			"4d29147c-6bfa-5f1a-b5ff-d1e0a5106113"
-			"bbe6df97-fe14-59e1-b3af-75c593db8f63"
-			"cb811f68-b7d7-5159-baae-28c896f29232"
-			"c8ebe0a1-4970-54d3-83e3-247f81a22d13"
-			"8e7196de-aa0a-569a-b3b8-181c0d6bf955"
-			"7ae08dba-6678-593f-a401-8f50bdafb346"
-			"4e6c9830-d988-5567-8c8c-e5a58f891797"
-			"0d608aa5-e228-5578-aefe-cd2d11c8a798"
-			"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
-			"6350cf8e-7649-52d3-bdb2-e80de88b684d"
-			"51317489-a0ed-5188-868b-830c6c7443f6"
-			"33940349-d54b-50c5-b489-80daa34a86c9"
-			"b7447923-4b9d-5a42-942b-cd3bd72283eb"
-			"411d68c6-bc38-5002-9690-4574213f3674"
-			"46cf1158-e636-5d4d-962a-1b08107d0cd4"
-			"85beb887-41be-5016-9b65-038888951048"
-			"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
-			"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
-			"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
-			"870d9924-1a74-52c2-a1e7-b4271749ea2f"
-			"4727a011-7221-5a39-ae40-ad331e022ebe"
-			"4cefec04-644b-5a84-9713-88ab66b40efd"
-			"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
-			"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
-			"5e967ec0-c16b-53fc-8b12-2aa284452626"
-			"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
-			"af25b389-06f7-5287-923b-c56799fea339"
-			"794da1cc-4e9a-54de-900f-8bc200915c7c"
-			"d329890e-767e-525c-b057-1fa1352fd95f"
-			"f01c926d-29ab-5252-a371-63b21919be2c"
-			"5b0b773d-7775-5540-8248-b303621364df"
-			"b5b678cc-c73b-56b1-8dd0-166fdb30c9c8"
-			"a38230fc-2b96-50ea-9311-25016d8f116a"
-			"18829426-84d4-5bb4-9b8d-680bed90ae97"
-			"b9967d33-93e4-5bfe-b008-42e6ddc7fa8b"
-			"8764f4de-414e-5674-8cc2-2f20ba36e313"
-			"7b0662e6-ea6a-55d2-8d85-d9eccd20f78f"
-			"1c695302-c35c-5636-b9a6-c4bc40981086"
-			"d611af3f-4405-5fb8-a21e-7b614be26577"
-			"38122633-14f4-5994-8c46-fda4e5608480"
-			"5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-			"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
-			"901057a7-5a86-57ac-b135-cee83f3bdc7b"
-			"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
-			"e63b198e-391d-5af1-bffe-32cb993f72b5"
-			"fc0c4264-6316-5d3d-a3af-7e6a964c3df4"
-			"123cbc5a-021a-5096-9b1f-64bc556001b9"
-			"c6d1134e-ad1e-5999-ad16-60db3ab2475d"
-			"30ed0715-9dc3-5c2a-a2b9-802400a8c71e"
-			"77a174fa-c2fe-591e-b92b-4c4ff9878bd6"
-			"cef475e7-542d-537a-bde1-4184ed232c51"
-			"5194f2ab-8ce3-5b34-be42-7ec8c69db6f2"
-			"5dc64d26-f03f-59a7-bbba-c9f2867f1943"
-			"b46a8427-c129-5220-9e00-3177a21af373"
-			"22a49bfc-281e-50f1-ac2b-79a933a08e15"
-			"5f1e78c0-8c5d-5743-ad66-1ddaae000cf2"
-			"d818ad35-4ab6-55bb-b0ac-886054e88ce1"
-			"e30f420a-f5a7-53f2-9505-5a2c1f72ddbf"
-			"ffe20a40-3269-5ae4-bab1-9b64e530aecd"
-			"6f69b6ad-d445-54e7-948f-3b9fd24a5b50"
-			"07f91651-81ad-5278-93a2-10a9068a8f40"
-			"2a1b6575-3173-5c82-8cb5-eff63f8dc3a8"
-			"a03b6041-9b70-5f3d-ac3d-4782fd49813b"
-			"ae52e223-8c45-5d93-a4bb-79841b6c7ff9"
-			"1df6f3f4-5eec-5ec2-a722-df3a028f4588"
-			"39dc602b-974b-5e2a-9954-aeb8a4410317"
-			"0c3fd29c-0117-5de2-b01a-aa2ad639e542"
-			"db008173-85c5-542f-938e-e1d339a4ef6a"
-			"4b121561-780c-57dc-b83d-a9102a4d4bb0"
-			"6d043c76-4b12-5460-8d84-d2e993de9b57"
-			"73c66efb-7ed9-58c8-8b53-c9a28f8fec42"
-			"154eeb31-8f9f-5d92-a4c8-c9e77df64312"
-			"35ef9a54-f382-5fbe-880a-01d764f636b1"
-			"edf41ccc-b931-530e-8e6d-412edacc8925"
-			"fadd9232-075a-546c-93f8-5af4544eb617"
-			"ed248f85-c21f-53a4-b1d3-a46a42a91507"
-			"d8aac6e8-b459-5c72-8f28-2f4fb281e7a0"
-			"34421147-26d1-5372-b038-3668a654ec3d"
-			"f4284a61-6d11-5e42-8180-34ac828066a9"
-			"81409956-d2e8-5728-be36-15963c402fe8"
-			"67a9b7aa-3de5-53f8-bd5d-a87dd4a21d06"
-			"a79cd121-5c8a-5c09-860a-04d7b42d8db7"
-			"5fd80f6c-fc99-5e71-8eb4-981cdb5f0dbf"
-			"00c5ca6f-5cac-5701-a4a9-e6e165685262"
-			"4b539269-559d-5f73-959a-a156f9cb3201"
-			"a51dc9b9-cf43-5df6-b2f1-53a10af27ff7"
-			"f562f41c-36f8-571b-a45e-e4e136cb88c3"
-			"b6985aaa-8e4b-5cdb-a185-22522baba51b"
-			"4580d723-5df0-514c-b3b3-479c2ce3b2fe"
-			"f719652d-ed09-5038-a8c0-fd95ca4a1f78"
-			"94cf333c-e33a-5ee2-b08d-d68659aa06ef"
-			"f607558e-d75b-5f0b-bfe4-87a764bda5a9"
-			"202d9d10-0263-5eda-b425-0f1d074854e7"
-			"7978e748-35f9-57d1-a5fc-7916c2c01e16"
-			"ddeaf7e6-b83a-5082-8b38-60e9361cd069"
-			"36c6eafd-01c0-51b0-9b0f-a0dd329468e4"
-			"6765b504-ede3-558f-8115-e95c914eeb58"
-			"dadf8255-7c8d-5ae9-a13f-41e23d9d9651"
-			"9f17dee2-ee03-56e5-94cc-91e00f6c28a3"
-			"f33bd64f-f4f3-55fa-a560-cdb16ace598a"
-			"8a7d630f-bc44-560e-a246-f4a86dcfbddd"
-			"60a466bc-693d-56c8-9ef6-d1699a855f93"
-			"87e192f0-c2fc-56b1-aee2-78c0148ab62c"
-			"c97be918-6141-5f1d-99f3-b59df55ebcf0"
-			"4fe6c100-a718-548c-8499-7d8817e3c632"
-			"1cd179f8-9a54-5087-bf82-04cbf309efb2"
-			"2b8c2cb8-bfe5-57e7-be94-622a9aba2dec"
-			"f0bc9396-9abe-5f84-8634-dd6763946129"
-			"0eb63d56-c7f9-5563-aede-31f0e059b309"
-			"0753dfb2-39b0-5a21-bf7a-066b01275c75"
-			"81ae1603-e90a-5f80-9cb4-3d7f680f8ea7"
-			"a538ac21-06a7-53fd-b373-b7f163371e18"
-			"877fc5af-0210-598f-b7f7-02f265e0c157"
-			"004679de-bcdf-5a1a-8576-1dc195db5810"
-			"827ee971-0bd9-5b01-ad92-25dbaa1366e7"
-			"e06929c1-31e6-5f01-9dc2-914c34de34b6"
-			"f80b6f17-167f-5990-b179-876ac47cb37d"
-			"f87c2e17-001a-52a6-8075-bb67a4791e2f"
-			"2d571eb8-2cde-558f-a15d-9d567f6a0c90"
-			"5ce1be1c-d4f9-5c9d-a4a1-e0ac90e1873d"
-			"cf74e6c4-de8e-537a-9938-f72ad5443ce1"
-			"69d4243c-8328-5190-ab37-91fdd4c295be"
-			"41896146-0682-5fc2-b1d3-a5f6ac68afbe"
-			"8eb96095-45f7-5064-8819-0fbe03ee4709"
-			"c8b1a300-966a-5388-8243-0ba1385e31a9"
-			"2bd9a4a8-9fb0-5ce1-a241-e4728be6ebcc"
-			"ccb1fd7e-626f-5e04-abaa-876539c9c564"
-			"58ba27d9-331c-5018-a0cc-192001babc2f"
-			"ac41d6e2-5808-588e-9648-f4ebee371cdf"
-			"63353357-50f2-51bc-ac92-214f1f2058f6"
-			"47fbf47e-2328-5814-8d54-8818fb0e593d"
-			"d92f04f2-ffa9-54d1-b8c5-5125449af764"
-			"483936f2-0fbd-5249-9934-7630162dddfa"
-			"1cf16f36-ba7b-5284-bff4-3800ff44022b"
-			"ea9a10de-4546-5e3f-bcb8-392b3c2d6eea"
-			"ca890828-e78a-500e-86b1-25ef3db087dc"
-			"866f8c97-1883-569e-90d5-60be6012da59"
-			"51f1e788-2dac-5eb9-98d1-8cbd723b236c"
-			"99829207-183c-5651-b4d5-cff0c6a848fe"
-			"cecde0e4-ad87-54c5-8164-229198542d9d"
-			"2e8a2b89-202f-53e9-bc59-f3c38cc3dfa1"
-			"1d13b8a3-c9db-5ad7-98cd-b34a9c576e5a"
-			"583d7c48-f4b0-551a-b9be-4e0f93ad120b"
-			"a311a807-9194-5f3e-957c-a0d5bc42c845"
-			"21717c95-afde-5af9-9d8b-b9138cf4dcd7"
-			"28582707-2f79-5d92-9916-1607841a9020"
-			"764dfff7-6288-564e-92db-aa2cf620ad64"
-			"e4f12d88-c0d0-55fe-81f9-8998e7c3a5b3"
-			"3661ece7-261a-5ecd-b0a7-4513552375ad"
-			"a44aacf6-8b19-5274-a035-70446ec12151"
-			"03ea11eb-a80b-524c-b53e-eeac592b4d23"
-			"172af8c0-9581-5761-9934-e1a9372f742c"
-			"46a9d411-6c14-520e-a036-6e5e0b4e7673"
-			"48564656-fbbd-5482-aabf-cd8716e36655"
-			"ddfc4163-ba2c-5794-b7f4-78cc36fca2e8"
-			"f898cd85-cc57-5f9e-af77-8d692f49897e"
-			"f07ff25b-a7ea-5efa-9ca8-854c8fd13aef"
-			"c3ef366b-0a72-5cda-9f3f-62c4874843e5"
-			"4e39652e-b2bf-5352-aa34-a2d18abdf4ac"
-			"00ff7b0e-13d9-58c6-8f4b-4105e3050b43"
-			"8118e957-c12e-52e9-927c-e0bd3a94cfe9"
-			"08c4c88f-11ca-53b0-8a42-8fa77cfff01a"
-			"a7ee765d-9446-5fcd-bdc6-44600ffadf43"
-			"2727a7fb-3828-5c85-a6dd-2475b1be0743"
-			"7a207af8-4ccf-54fb-9053-69b0b6631a43"
-			"9fbb33c8-bdfe-501e-8255-18aeb433d031"
-			"ee4427d0-203f-541a-96cf-201fa120946c"
-			"582dc7d8-e039-5dd7-a648-f97a1f632644"
-			"e1cdec60-1531-5ca9-bb63-aea50995636d"
-			"00cecac5-a436-5204-8ea6-3af75acb2d8f"
-			"d1aaeae7-a691-5830-9dd2-cb17bb43e67a"
-			"486b3ea4-8b4b-51ef-b4a3-7a080706c37d"
-			"7e8c7312-da7c-57a0-b611-921bda5fb171"
-			"f25a281c-55e8-5c9a-9a33-b66ff1b91cb4"
-			"0c5a78fa-66be-5bd6-9712-83f4ba4b8447"
-			"58252a12-700d-57d2-97bc-4b750c0c85a6"
-			"282f80c8-b9c4-5024-baf3-4645b2258fcc"
-			"128e7358-4398-5076-b72d-9c96a0d1dfc1"
-			"09c5b8e4-ed89-5fc6-aae3-f45746da6d8f"
-			"a44d822e-4ea9-5588-8879-f0150f7cd72b"
-			"69415e8e-aba0-53fd-88a0-7881504fee1b"
-			"66e10b69-6039-5e9d-a30b-4154534971a2"
-			"3bf3a5bb-44c3-5cf4-95f4-7899f22d28b4"
-			"207c85de-c8ef-5ac7-af69-9da4218ea02a"
-			"737a565d-92e1-5428-9f7f-2090673db0e1"
-			"818388cf-2966-500a-a05f-82ec8e3406c5"
-			"363d2276-710b-5e21-a4c9-e26bec151c01"
 		]
 		LastHiddenObjects = [
-			[
-				"2a1112f6-cbd1-5028-b597-8fe5c3db7830"
-			]
-			[
-				"790099fd-1902-5dcb-ab90-3888d46ff4b5"
-			]
-			[
-				"598c276b-b6a7-5e8d-940b-37f731c58889"
-			]
-			[
-				"f0a3a98c-5535-52e4-9524-39b7e87d0979"
-			]
-			[
-				"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
-			]
-			[
-				"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
-			]
-			[
-				"24f35684-da89-5d51-8753-02e1c1fb7ddf"
-			]
-			[
-				"0720060c-624a-5607-b20a-f954549abc0a"
-			]
-			[
-				"54d3626e-f6ca-5f01-b34a-b65387d886df"
-			]
-			[
-				"7314cb57-c4fc-5f8a-8278-1adefea522a2"
-			]
-			[
-				"2dc0190b-1b53-53b4-a0c2-b449b0807fc7"
-			]
-			[
-				"ee0e6285-0db9-5b13-8040-ab58f4efef82"
-			]
-			[
-				"10a4a138-2460-57ef-ae23-8415a1548dfc"
-			]
-			[
-				"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
-			]
-			[
-				"9c22417c-57c2-5032-86b0-10b49903d277"
-				"ee0e6285-0db9-5b13-8040-ab58f4efef82"
-				"a399b1e9-1180-54e5-8ddb-8d2c0d1f033c"
-				"9e2d3e89-f13e-56fd-9999-2e2769fb8c07"
-				"84341933-0760-53ff-a736-0762830149eb"
-				"d265bd43-ac22-5831-bc8a-50722802c258"
-				"e54303bf-d441-5f0d-a625-578c94355d03"
-				"7b67dfff-15b7-5d82-a706-c0207993ac55"
-				"f39248d9-946d-5d65-8f4c-cbd70f02ba89"
-				"e28e1e65-9bb1-5fdf-8d42-016809e1b85f"
-				"a469d6c0-7b56-50fc-b9e7-954b55c44a18"
-				"de212fe8-55a7-5d4b-b0d7-062d12621e83"
-				"5d191a72-59d5-5ebf-a824-74a41f2227c4"
-				"092d29c0-3f7a-5806-9074-8dff5628a95d"
-				"fb163067-dd93-56bc-9151-85a7a1ab758c"
-				"2bf0a90b-5783-5c34-9409-d341d1de840d"
-				"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
-				"0720060c-624a-5607-b20a-f954549abc0a"
-				"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
-				"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
-				"6cf1bb23-627d-58d9-87b8-7ace74c12611"
-				"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
-				"4f29b47a-e712-525c-b3d7-2f771de4559a"
-				"0cb400fa-6b16-5381-9fd9-f08f6641e817"
-				"4c280074-b492-5d35-b7b3-622cedb2f1c5"
-				"1ed55f3a-0eb8-55c1-8796-5daa60c38ca8"
-				"5a4f650d-6d38-5a89-b38d-5a39bca4eb84"
-				"b183d71d-7ea5-5546-b925-af88e7999936"
-				"9944862a-525d-5cd3-bb3e-42ca75bd829e"
-				"3c7fc220-3ff4-5ef3-8456-4f3da5ee0dbf"
-				"5a4a767c-be90-5da8-b56a-39365a77b23b"
-				"ba5f0a05-bb65-5b19-962e-afcb06c2fbfb"
-				"f279d1f5-e671-5892-9b39-29c0793b68a0"
-				"fc8194c2-72a2-5882-800f-b96b1cfff988"
-				"1cb35e7a-9910-58c7-a8f6-7f478ae9b656"
-				"163f9d50-c17b-52bf-bc7d-591b13dcdbbb"
-				"f3113dec-b516-55dd-b522-fb0abe984e99"
-				"9da523bf-c86e-572c-99e3-6425d47d2aab"
-				"cd6e839e-c5f1-524c-b8a1-7a8115adca2d"
-				"b5506642-e051-51e1-9d05-5fec47fe1892"
-				"4d29147c-6bfa-5f1a-b5ff-d1e0a5106113"
-				"bbe6df97-fe14-59e1-b3af-75c593db8f63"
-				"cb811f68-b7d7-5159-baae-28c896f29232"
-				"c8ebe0a1-4970-54d3-83e3-247f81a22d13"
-				"8e7196de-aa0a-569a-b3b8-181c0d6bf955"
-				"7ae08dba-6678-593f-a401-8f50bdafb346"
-				"4e6c9830-d988-5567-8c8c-e5a58f891797"
-				"0d608aa5-e228-5578-aefe-cd2d11c8a798"
-				"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
-				"6350cf8e-7649-52d3-bdb2-e80de88b684d"
-				"51317489-a0ed-5188-868b-830c6c7443f6"
-				"33940349-d54b-50c5-b489-80daa34a86c9"
-				"b7447923-4b9d-5a42-942b-cd3bd72283eb"
-				"411d68c6-bc38-5002-9690-4574213f3674"
-				"46cf1158-e636-5d4d-962a-1b08107d0cd4"
-				"85beb887-41be-5016-9b65-038888951048"
-				"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
-				"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
-				"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
-				"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
-				"870d9924-1a74-52c2-a1e7-b4271749ea2f"
-				"4727a011-7221-5a39-ae40-ad331e022ebe"
-				"4cefec04-644b-5a84-9713-88ab66b40efd"
-				"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
-				"598c276b-b6a7-5e8d-940b-37f731c58889"
-				"f0a3a98c-5535-52e4-9524-39b7e87d0979"
-				"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
-				"5e967ec0-c16b-53fc-8b12-2aa284452626"
-				"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
-				"af25b389-06f7-5287-923b-c56799fea339"
-				"794da1cc-4e9a-54de-900f-8bc200915c7c"
-				"d329890e-767e-525c-b057-1fa1352fd95f"
-				"f01c926d-29ab-5252-a371-63b21919be2c"
-				"5b0b773d-7775-5540-8248-b303621364df"
-				"b5b678cc-c73b-56b1-8dd0-166fdb30c9c8"
-				"a38230fc-2b96-50ea-9311-25016d8f116a"
-				"18829426-84d4-5bb4-9b8d-680bed90ae97"
-				"b9967d33-93e4-5bfe-b008-42e6ddc7fa8b"
-				"8764f4de-414e-5674-8cc2-2f20ba36e313"
-				"7b0662e6-ea6a-55d2-8d85-d9eccd20f78f"
-				"1c695302-c35c-5636-b9a6-c4bc40981086"
-				"d611af3f-4405-5fb8-a21e-7b614be26577"
-				"38122633-14f4-5994-8c46-fda4e5608480"
-				"5e65403b-ac93-5a98-97d5-2db0c35c6a7a"
-				"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
-				"901057a7-5a86-57ac-b135-cee83f3bdc7b"
-				"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
-				"e63b198e-391d-5af1-bffe-32cb993f72b5"
-			]
-			[
-				"fc0c4264-6316-5d3d-a3af-7e6a964c3df4"
-			]
-			[
-				"123cbc5a-021a-5096-9b1f-64bc556001b9"
-			]
-			[
-				"c6d1134e-ad1e-5999-ad16-60db3ab2475d"
-			]
-			[
-				"30ed0715-9dc3-5c2a-a2b9-802400a8c71e"
-				"77a174fa-c2fe-591e-b92b-4c4ff9878bd6"
-				"cef475e7-542d-537a-bde1-4184ed232c51"
-				"5194f2ab-8ce3-5b34-be42-7ec8c69db6f2"
-				"5dc64d26-f03f-59a7-bbba-c9f2867f1943"
-				"b46a8427-c129-5220-9e00-3177a21af373"
-				"22a49bfc-281e-50f1-ac2b-79a933a08e15"
-				"5f1e78c0-8c5d-5743-ad66-1ddaae000cf2"
-				"d818ad35-4ab6-55bb-b0ac-886054e88ce1"
-				"e30f420a-f5a7-53f2-9505-5a2c1f72ddbf"
-				"ffe20a40-3269-5ae4-bab1-9b64e530aecd"
-				"6f69b6ad-d445-54e7-948f-3b9fd24a5b50"
-				"07f91651-81ad-5278-93a2-10a9068a8f40"
-				"2a1b6575-3173-5c82-8cb5-eff63f8dc3a8"
-				"a03b6041-9b70-5f3d-ac3d-4782fd49813b"
-				"ae52e223-8c45-5d93-a4bb-79841b6c7ff9"
-				"1df6f3f4-5eec-5ec2-a722-df3a028f4588"
-				"39dc602b-974b-5e2a-9954-aeb8a4410317"
-				"0c3fd29c-0117-5de2-b01a-aa2ad639e542"
-				"db008173-85c5-542f-938e-e1d339a4ef6a"
-				"4b121561-780c-57dc-b83d-a9102a4d4bb0"
-				"6d043c76-4b12-5460-8d84-d2e993de9b57"
-				"73c66efb-7ed9-58c8-8b53-c9a28f8fec42"
-				"154eeb31-8f9f-5d92-a4c8-c9e77df64312"
-				"35ef9a54-f382-5fbe-880a-01d764f636b1"
-				"edf41ccc-b931-530e-8e6d-412edacc8925"
-				"fadd9232-075a-546c-93f8-5af4544eb617"
-				"ed248f85-c21f-53a4-b1d3-a46a42a91507"
-				"d8aac6e8-b459-5c72-8f28-2f4fb281e7a0"
-				"34421147-26d1-5372-b038-3668a654ec3d"
-				"f4284a61-6d11-5e42-8180-34ac828066a9"
-				"81409956-d2e8-5728-be36-15963c402fe8"
-				"67a9b7aa-3de5-53f8-bd5d-a87dd4a21d06"
-				"a79cd121-5c8a-5c09-860a-04d7b42d8db7"
-				"5fd80f6c-fc99-5e71-8eb4-981cdb5f0dbf"
-				"00c5ca6f-5cac-5701-a4a9-e6e165685262"
-				"4b539269-559d-5f73-959a-a156f9cb3201"
-				"a51dc9b9-cf43-5df6-b2f1-53a10af27ff7"
-				"f562f41c-36f8-571b-a45e-e4e136cb88c3"
-				"b6985aaa-8e4b-5cdb-a185-22522baba51b"
-				"4580d723-5df0-514c-b3b3-479c2ce3b2fe"
-				"f719652d-ed09-5038-a8c0-fd95ca4a1f78"
-				"94cf333c-e33a-5ee2-b08d-d68659aa06ef"
-				"f607558e-d75b-5f0b-bfe4-87a764bda5a9"
-				"202d9d10-0263-5eda-b425-0f1d074854e7"
-				"7978e748-35f9-57d1-a5fc-7916c2c01e16"
-				"ddeaf7e6-b83a-5082-8b38-60e9361cd069"
-				"36c6eafd-01c0-51b0-9b0f-a0dd329468e4"
-				"6765b504-ede3-558f-8115-e95c914eeb58"
-				"dadf8255-7c8d-5ae9-a13f-41e23d9d9651"
-				"9f17dee2-ee03-56e5-94cc-91e00f6c28a3"
-				"f33bd64f-f4f3-55fa-a560-cdb16ace598a"
-				"8a7d630f-bc44-560e-a246-f4a86dcfbddd"
-				"60a466bc-693d-56c8-9ef6-d1699a855f93"
-				"87e192f0-c2fc-56b1-aee2-78c0148ab62c"
-				"c97be918-6141-5f1d-99f3-b59df55ebcf0"
-				"4fe6c100-a718-548c-8499-7d8817e3c632"
-				"1cd179f8-9a54-5087-bf82-04cbf309efb2"
-				"2b8c2cb8-bfe5-57e7-be94-622a9aba2dec"
-				"f0bc9396-9abe-5f84-8634-dd6763946129"
-				"0eb63d56-c7f9-5563-aede-31f0e059b309"
-				"0753dfb2-39b0-5a21-bf7a-066b01275c75"
-				"81ae1603-e90a-5f80-9cb4-3d7f680f8ea7"
-				"a538ac21-06a7-53fd-b373-b7f163371e18"
-				"877fc5af-0210-598f-b7f7-02f265e0c157"
-				"004679de-bcdf-5a1a-8576-1dc195db5810"
-				"827ee971-0bd9-5b01-ad92-25dbaa1366e7"
-				"e06929c1-31e6-5f01-9dc2-914c34de34b6"
-				"f80b6f17-167f-5990-b179-876ac47cb37d"
-				"f87c2e17-001a-52a6-8075-bb67a4791e2f"
-				"2d571eb8-2cde-558f-a15d-9d567f6a0c90"
-				"5ce1be1c-d4f9-5c9d-a4a1-e0ac90e1873d"
-				"cf74e6c4-de8e-537a-9938-f72ad5443ce1"
-				"69d4243c-8328-5190-ab37-91fdd4c295be"
-				"41896146-0682-5fc2-b1d3-a5f6ac68afbe"
-				"8eb96095-45f7-5064-8819-0fbe03ee4709"
-				"c8b1a300-966a-5388-8243-0ba1385e31a9"
-				"2bd9a4a8-9fb0-5ce1-a241-e4728be6ebcc"
-				"ccb1fd7e-626f-5e04-abaa-876539c9c564"
-				"58ba27d9-331c-5018-a0cc-192001babc2f"
-				"ac41d6e2-5808-588e-9648-f4ebee371cdf"
-				"63353357-50f2-51bc-ac92-214f1f2058f6"
-				"47fbf47e-2328-5814-8d54-8818fb0e593d"
-				"d92f04f2-ffa9-54d1-b8c5-5125449af764"
-				"483936f2-0fbd-5249-9934-7630162dddfa"
-				"1cf16f36-ba7b-5284-bff4-3800ff44022b"
-				"ea9a10de-4546-5e3f-bcb8-392b3c2d6eea"
-				"ca890828-e78a-500e-86b1-25ef3db087dc"
-				"866f8c97-1883-569e-90d5-60be6012da59"
-				"51f1e788-2dac-5eb9-98d1-8cbd723b236c"
-				"99829207-183c-5651-b4d5-cff0c6a848fe"
-				"cecde0e4-ad87-54c5-8164-229198542d9d"
-				"2e8a2b89-202f-53e9-bc59-f3c38cc3dfa1"
-				"1d13b8a3-c9db-5ad7-98cd-b34a9c576e5a"
-				"583d7c48-f4b0-551a-b9be-4e0f93ad120b"
-				"a311a807-9194-5f3e-957c-a0d5bc42c845"
-				"21717c95-afde-5af9-9d8b-b9138cf4dcd7"
-				"28582707-2f79-5d92-9916-1607841a9020"
-				"764dfff7-6288-564e-92db-aa2cf620ad64"
-				"e4f12d88-c0d0-55fe-81f9-8998e7c3a5b3"
-				"3661ece7-261a-5ecd-b0a7-4513552375ad"
-				"a44aacf6-8b19-5274-a035-70446ec12151"
-				"03ea11eb-a80b-524c-b53e-eeac592b4d23"
-				"172af8c0-9581-5761-9934-e1a9372f742c"
-				"46a9d411-6c14-520e-a036-6e5e0b4e7673"
-				"48564656-fbbd-5482-aabf-cd8716e36655"
-				"ddfc4163-ba2c-5794-b7f4-78cc36fca2e8"
-				"f898cd85-cc57-5f9e-af77-8d692f49897e"
-				"f07ff25b-a7ea-5efa-9ca8-854c8fd13aef"
-				"c3ef366b-0a72-5cda-9f3f-62c4874843e5"
-				"4e39652e-b2bf-5352-aa34-a2d18abdf4ac"
-				"00ff7b0e-13d9-58c6-8f4b-4105e3050b43"
-				"8118e957-c12e-52e9-927c-e0bd3a94cfe9"
-				"08c4c88f-11ca-53b0-8a42-8fa77cfff01a"
-				"a7ee765d-9446-5fcd-bdc6-44600ffadf43"
-				"2727a7fb-3828-5c85-a6dd-2475b1be0743"
-				"7a207af8-4ccf-54fb-9053-69b0b6631a43"
-				"9fbb33c8-bdfe-501e-8255-18aeb433d031"
-				"ee4427d0-203f-541a-96cf-201fa120946c"
-				"582dc7d8-e039-5dd7-a648-f97a1f632644"
-				"e1cdec60-1531-5ca9-bb63-aea50995636d"
-				"00cecac5-a436-5204-8ea6-3af75acb2d8f"
-				"d1aaeae7-a691-5830-9dd2-cb17bb43e67a"
-				"486b3ea4-8b4b-51ef-b4a3-7a080706c37d"
-				"7e8c7312-da7c-57a0-b611-921bda5fb171"
-				"f25a281c-55e8-5c9a-9a33-b66ff1b91cb4"
-				"0c5a78fa-66be-5bd6-9712-83f4ba4b8447"
-				"58252a12-700d-57d2-97bc-4b750c0c85a6"
-				"282f80c8-b9c4-5024-baf3-4645b2258fcc"
-				"128e7358-4398-5076-b72d-9c96a0d1dfc1"
-				"09c5b8e4-ed89-5fc6-aae3-f45746da6d8f"
-				"a44d822e-4ea9-5588-8879-f0150f7cd72b"
-				"69415e8e-aba0-53fd-88a0-7881504fee1b"
-				"66e10b69-6039-5e9d-a30b-4154534971a2"
-				"3bf3a5bb-44c3-5cf4-95f4-7899f22d28b4"
-				"207c85de-c8ef-5ac7-af69-9da4218ea02a"
-				"737a565d-92e1-5428-9f7f-2090673db0e1"
-				"818388cf-2966-500a-a05f-82ec8e3406c5"
-			]
-			[
-				"363d2276-710b-5e21-a4c9-e26bec151c01"
-			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/waterfront/environment/waterfront"
 		SkydomeUnit = "units/skydome/skydome_hdr"
@@ -208476,7 +207955,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 15.827008
+			InterestPointDistance = 13.905613
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -208485,19 +207964,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 6.453334
-				Y = -36.332733
-				Z = 4.558015
+				X = 103.79966
+				Y = -4.055883
+				Z = 9.61828
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.980952
-				X = 0.032489
-				Y = -0.006335
-				Z = 0.191407
+				W = -0.777511
+				X = -0.048959
+				Y = -0.039396
+				Z = -0.625722
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.44325
+			TranslationSpeed = 0.4432
 		}
 	}
 	Triggers = [
@@ -252626,126 +252105,6 @@ editor_metadata = {
 			Scl = {
 				X = 0.619635999202728
 				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "f0783c6d-f5fb-5e1d-a666-e55c8ab83746"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_plank_01_154"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_plank_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -39.3009376525879
-				Y = 27.8165607452393
-				Z = 13.2135009765625
-			}
-			Rot = {
-				W = -0.0161949973553419
-				X = -0.156650990247726
-				Y = 0.982285916805267
-				Z = 0.101549006998539
-			}
-			Scl = {
-				X = 0.619635999202728
-				Y = 0.371895998716354
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ecb07f8d-c55c-5e69-ac25-23810d600cb2"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_plank_01_155"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_plank_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -40.0781707763672
-				Y = 27.6522979736328
-				Z = 13.199857711792
-			}
-			Rot = {
-				W = -0.101960003376007
-				X = 0.977546036243439
-				Y = 0.1839300096035
-				Z = -0.0133610013872385
-			}
-			Scl = {
-				X = 0.619635999202728
-				Y = 0.349729001522064
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ad9b26e3-c1eb-5af9-ade5-5857a33b3622"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_plank_01_156"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_plank_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -40.5532684326172
-				Y = 27.7603950500488
-				Z = 13.2926979064941
-			}
-			Rot = {
-				W = -2.99999992421363E-05
-				X = -0.18639300763607
-				Y = 0.981922924518585
-				Z = 0.0329319983720779
-			}
-			Scl = {
-				X = 0.619635999202728
-				Y = 0.262867987155914
 				Z = 1
 			}
 			ScriptData = {
@@ -475025,6 +474384,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 0.777843
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475079,6 +474439,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 0.224659
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475133,6 +474494,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 1.095842
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475187,6 +474549,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 1.166841
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475241,6 +474604,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 0.441257
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475295,6 +474659,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 0.067975
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475349,6 +474714,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 0.512574
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475403,6 +474769,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 1.143482
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475457,6 +474824,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 1.147013
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -475511,6 +474879,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				healing_draught = false
 				lorebook_page = true
+				painting_scrap = true
 				percentage_through_level = 0.244649
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
@@ -478237,6 +477606,8 @@ editor_metadata = {
 				order = 10
 				patrol_id = "event_3"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/event_waypoint"
 		}
 		{
@@ -478276,6 +477647,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 20
 				patrol_id = "event_3"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -478317,6 +477690,8 @@ editor_metadata = {
 				order = 30
 				patrol_id = "event_3"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/event_waypoint"
 		}
 		{
@@ -478356,6 +477731,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 40
 				patrol_id = "event_3"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -478397,6 +477774,8 @@ editor_metadata = {
 				order = 50
 				patrol_id = "event_3"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/event_waypoint"
 		}
 		{
@@ -478436,6 +477815,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 10
 				patrol_id = "event_4"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -478477,6 +477858,8 @@ editor_metadata = {
 				order = 20
 				patrol_id = "event_4"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/event_waypoint"
 		}
 		{
@@ -478516,6 +477899,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 30
 				patrol_id = "event_4"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -478557,6 +477942,8 @@ editor_metadata = {
 				order = 40
 				patrol_id = "event_4"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/event_waypoint"
 		}
 		{
@@ -478596,6 +477983,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 50
 				patrol_id = "event_4"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -478637,6 +478026,8 @@ editor_metadata = {
 				order = 60
 				patrol_id = "event_4"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/event_waypoint"
 		}
 		{
@@ -478676,6 +478067,8 @@ editor_metadata = {
 			ScriptData = {
 				order = 70
 				patrol_id = "event_4"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -487361,8 +486754,8 @@ flow = {
 				equal = [
 					{
 						event = 0
-						id = "32025191-9005-4be9-b7f5-771c3ae42a3f:0"
-						node = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a12:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a12"
 					}
 				]
 			}
@@ -487410,6 +486803,50 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				event_type = "waterfront_boss_route_patrol"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a12"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "waterfront_second_area_patrol"
 				new_seed = null
 				origin_unit = null
 				seed = null
@@ -730931,96 +730368,6 @@ units = [
 		}
 		data = {
 		}
-		id = "f0783c6d-f5fb-5e1d-a666-e55c8ab83746"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_plank_01_154"
-		pos = [
-			-39.3009376525879
-			27.8165607452393
-			13.2135009765625
-		]
-		rot = [
-			-0.156650990247726
-			0.982285916805267
-			0.101549006998539
-			-0.0161949973553419
-		]
-		scl = [
-			0.619635999202728
-			0.371895998716354
-			1
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "ecb07f8d-c55c-5e69-ac25-23810d600cb2"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_plank_01_155"
-		pos = [
-			-40.0781707763672
-			27.6522979736328
-			13.199857711792
-		]
-		rot = [
-			0.977546036243439
-			0.1839300096035
-			-0.0133610013872385
-			-0.101960003376007
-		]
-		scl = [
-			0.619635999202728
-			0.349729001522064
-			1
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "ad9b26e3-c1eb-5af9-ade5-5857a33b3622"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_plank_01_156"
-		pos = [
-			-40.5532684326172
-			27.7603950500488
-			13.2926979064941
-		]
-		rot = [
-			-0.18639300763607
-			0.981922924518585
-			0.0329319983720779
-			-2.99999992421363E-05
-		]
-		scl = [
-			0.619635999202728
-			0.262867987155914
-			1
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_plank_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "ebcc7dce-6ea4-5067-bc2e-a92827fb95cb"
 		lights = {
 		}
@@ -900961,6 +900308,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 0.777843
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901005,6 +900353,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 0.224659
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901049,6 +900398,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 1.095842
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901093,6 +900443,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 1.166841
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901137,6 +900488,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 0.441257
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901181,6 +900533,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 0.067975
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901225,6 +900578,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 0.512574
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901269,6 +900623,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 1.143482
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901313,6 +900668,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 1.147013
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
@@ -901357,6 +900713,7 @@ units = [
 			frag_grenade_t2 = false
 			healing_draught = false
 			lorebook_page = true
+			painting_scrap = true
 			percentage_through_level = 0.244649
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
