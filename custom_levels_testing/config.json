@@ -4,12 +4,12 @@
 	},
 	"soundbanks": {},
 	"ignored_dirs": [],
-	"generate": {
+	"dependencies": {
+		"bundle": true,
+		"externalize": false,
 		"include": [],
-		"ignore": [],
-		"packages": [],
-		"levels_package": [],
-		"externalize_dependencies": false,
-		"bundle_dependencies": true
+		"include_with_levels": [],
+		"exclude": [],
+		"packages": []
 	}
 }

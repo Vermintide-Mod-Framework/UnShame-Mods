@@ -8,15 +8,15 @@
 		}
 	},
 	"ignored_dirs": [],
-	"generate": {
+	"dependencies": {
+		"bundle": true,
+		"externalize": true,
 		"include": [],
-		"ignore": [],
+		"include_with_levels": [],
+		"exclude": [],
 		"packages": [
 			"resource_packages/levels/inn_dependencies",
 			"resource_packages/levels/inn"
-		],
-		"levels_package": [],
-		"externalize_dependencies": true,
-		"bundle_dependencies": true
+		]
 	}
 }
