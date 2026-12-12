@@ -2,8 +2,8 @@ local mod = get_mod("custom_content")
 
 -- Adds declared levels to LevelSettings and creates the statistics the game keeps for every level.
 
--- These defaults suit a level whose resources are in its mod's own package. The mod manager loads that package with
--- the mod, so the level has no packages for the level transition to load.
+-- These defaults suit a level whose resources come with its mod, in the mod's own package or in its package field. So
+-- the level loads no game packages unless it lists them.
 local DEFAULT_SETTINGS = {
 	packages = {},
 	level_particle_effects = {},

@@ -126,7 +126,7 @@ own copy of a door unit, with the interaction and an outline:
 - [ ] The fur rug by the fireplace, which Vermintide 2 doesn't have: ported from Vermintide 1's bundle by
   `tools/port_unit.py`, as Fatshark allows Vermintide 1's assets in mods, and placed where Vermintide 1 has it, in place of the
   wizard carpet that stood in for it. Built; to check in the game.
-- [x] Building the mod: `vmb resolve-sources` lists the game files the mod uses, and `vmb build` builds it with them.
+- [x] Building the mod: `vmb sync` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order
 

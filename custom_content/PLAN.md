@@ -129,8 +129,9 @@ the data of mods that loaded before it. That option comes back if this moves int
 
 For each level, this mod:
 
-- fills in the `LevelSettings` fields the level leaves out, with defaults that suit a level whose resources are in its
-  mod's own package, and sets `level_id` to the key, like the game does for its own levels;
+- fills in the `LevelSettings` fields the level leaves out, with defaults that suit a level whose resources come with
+  its mod, in the mod's own package or in its `package` field, and sets `level_id` to the key, like the game does for
+  its own levels;
 - adds the level to `NetworkLookup.level_keys` and `NetworkLookup.mission_ids`, and its other names to the network
   lookups (see "The other names" in part 2);
 - creates the statistics the game keeps for every level in `UnlockableLevels` (`managers/backend/statistics_definitions*.lua`):

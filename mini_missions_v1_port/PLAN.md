@@ -94,7 +94,7 @@ Rules for every step:
    `scripts/settings/terror_events/terror_events_<level>.lua`, and the Lua files in `mod_tools.package`. The merge loads
    the file with `require`, not the game's `local_require`: the editor loads the level settings too when it generates
    the nav mesh, and its Lua doesn't have `local_require` (2026-12-01: "attempt to call global 'local_require'").
-10. **Check without the game.** `vmb resolve-sources mini_missions_v1_port` (the files the mod uses from the Content),
+10. **Check without the game.** `vmb sync mini_missions_v1_port` (the files the mod uses from the Content),
     then build the mod with vmb and read the whole output: every compile error and warning about the level is fixed
     before going on. Then check the Lua files load: every breed, horde, mission, flow event and location name they use
     exists in Vermintide 2's source or the mod.
