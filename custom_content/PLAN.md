@@ -435,8 +435,10 @@ toward the weekly quests (`collected_painting_scraps_unlimited`). It counts towa
 (`collected_painting_scraps_generic`, which the painting achievements `gecko_scraps_generic_*` count) only on a level
 in `UnlockableLevels`. This mod puts the custom mission there while the pickup is recorded, as it does for a won
 mission, so a custom level's scraps unlock paintings as the game's own do (the user asked, 2026-12-13). The level's
-own scrap achievements (`gecko_scraps_<level>_*`) are only made for the game's levels, so a custom level's counter
-shows how many were found, without a total. A level spawns scraps with `painting_scrap` in its `pickup_settings` and a
+own scrap achievements (`gecko_scraps_<level>_*`) are only made for the game's levels, and the counter takes its
+total from them, so a custom level's counter had none and showed "x0" in green with the check mark, as if complete. A
+custom level that spawns scraps gets the total the game's levels show, the most scraps a level counts (the last of
+`QuestSettings.scrap_count_level`, 30), so it reads "0/30". A level spawns scraps with `painting_scrap` in its `pickup_settings` and a
 pickup spawner that allows them, and shows the counter with `loot_objectives` (`{}` for none of the others). Whether
 the modded backend gives the achievements' rewards is to check in the game.
 

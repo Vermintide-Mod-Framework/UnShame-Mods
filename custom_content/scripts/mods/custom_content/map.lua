@@ -476,6 +476,19 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function
 	self:_sync_hero_completion(level_settings)
 end)
 
+-- The painting scraps counter's total comes from the level's scrap achievements, which the game only makes for its own
+-- levels, so a custom level's counter has none and shows "x0" as complete. A custom level that spawns scraps gets the
+-- total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level).
+mod:hook(StartGameWindowMissionSelectionConsole, "_calculate_paint_scrap_amount", function (func, self, level_settings)
+	local custom = mod._registered_levels[level_settings.level_id]
+
+	if not custom or not achievements_panel.spawns_painting_scraps(level_settings) then
+		return func(self, level_settings)
+	end
+
+	return QuestSettings.scrap_count_level[#QuestSettings.scrap_count_level]
+end)
+
 -- The achievements are shown once the window has set up the panel and the description for the picked mission.
 mod:hook_safe(StartGameWindowMissionSelectionConsole, "_set_presentation_info", function (self, level_id)
 	achievements_panel.show(self, level_id)

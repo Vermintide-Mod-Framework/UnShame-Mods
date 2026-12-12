@@ -694,4 +694,5 @@ return {
 	add_scenegraph = add_scenegraph,
 	show = show,
 	handle_input = handle_input,
+	spawns_painting_scraps = spawns_painting_scraps,
 }
