@@ -566,6 +566,11 @@ create"). Positions are the player's, from the screenshots:
   and the game doesn't despawn terror event patrols for being far from players: surviving patrols add up, to three on
   each route by the end. For the user in the editor: reload the level, generate the paths (which writes `event_2`),
   and save.
+- [x] Two more patrol routes, for the patrols after the second area, as the user asked (2026-12-12): the user's
+  `roaming_1` (5 waypoints, 10.8 -49.9 to 20.6 8.1) and `roaming_2` (7 waypoints, 16.8 8.5 to 2.2 -51.1) are event
+  routes `event_3` and `event_4`. The terror event `waterfront_second_area_patrol` sends a patrol along each, and the
+  counter at 2 starts it instead of `waterfront_boss_route_patrol`. For the user in the editor: reload the level,
+  generate the paths (which writes `event_3` and `event_4`), and save.
 - [x] Beastmen may appear, as the user asked (2026-12-12): `allowed_locked_director_functions.beastmen` in
   `level.lua`. Waterfront uses random conflict directors, and the game's set has beastmen ones (`beastmen`,
   `skaven_beastmen`, `chaos_beastmen`), which the `beastmen` lock otherwise keeps out unless the host owns Winds of

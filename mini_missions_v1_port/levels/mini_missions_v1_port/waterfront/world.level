@@ -54,7 +54,7 @@ editor_metadata = {
 				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a06"
 				Priority = 0
 				ToItem = "In"
-				ToNode = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a12"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -10257,6 +10257,64 @@ editor_metadata = {
 				NodeLocation = {
 					X = 9620
 					Y = 2340
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "waterfront_second_area_patrol"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a12"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 9840
+					Y = 2540
 				}
 				OutEvents = [
 					"Out"
@@ -179417,6 +179475,7 @@ editor_metadata = {
 			"207c85de-c8ef-5ac7-af69-9da4218ea02a"
 			"737a565d-92e1-5428-9f7f-2090673db0e1"
 			"818388cf-2966-500a-a05f-82ec8e3406c5"
+			"363d2276-710b-5e21-a4c9-e26bec151c01"
 		]
 		LastHiddenObjects = [
 			[
@@ -179699,6 +179758,9 @@ editor_metadata = {
 				"207c85de-c8ef-5ac7-af69-9da4218ea02a"
 				"737a565d-92e1-5428-9f7f-2090673db0e1"
 				"818388cf-2966-500a-a05f-82ec8e3406c5"
+			]
+			[
+				"363d2276-710b-5e21-a4c9-e26bec151c01"
 			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/waterfront/environment/waterfront"
@@ -208423,19 +208485,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 97.061172
-				Y = 2.939553
-				Z = 9.853461
+				X = 6.453334
+				Y = -36.332733
+				Z = 4.558015
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.140415
-				X = -0.000826
-				Y = 0.005841
-				Z = 0.990075
+				W = -0.980952
+				X = 0.032489
+				Y = -0.006335
+				Z = 0.191407
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.1971
+			TranslationSpeed = 0.44325
 		}
 	}
 	Triggers = [
@@ -477527,6 +477589,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 10
 				patrol_id = "event_2"
 			}
@@ -477569,6 +477632,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 20
 				patrol_id = "event_2"
 			}
@@ -477611,6 +477675,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 30
 				patrol_id = "event_2"
 			}
@@ -477653,6 +477718,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 40
 				patrol_id = "event_2"
 			}
@@ -477695,6 +477761,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 50
 				patrol_id = "event_2"
 			}
@@ -477737,6 +477804,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 60
 				patrol_id = "event_2"
 			}
@@ -477779,6 +477847,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 70
 				patrol_id = "event_2"
 			}
@@ -477821,6 +477890,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 80
 				patrol_id = "event_2"
 			}
@@ -477863,6 +477933,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 90
 				patrol_id = "event_2"
 			}
@@ -477905,6 +477976,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 100
 				patrol_id = "event_2"
 			}
@@ -477947,6 +478019,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 110
 				patrol_id = "event_2"
 			}
@@ -477989,6 +478062,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 120
 				patrol_id = "event_2"
 			}
@@ -478031,6 +478105,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 130
 				patrol_id = "event_2"
 			}
@@ -478073,6 +478148,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 140
 				patrol_id = "event_2"
 			}
@@ -478115,10 +478191,491 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				map_section = 1
 				order = 150
 				patrol_id = "event_2"
 			}
 			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5dc292bf-c0ea-4fb5-b246-3d49692a1ab4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_015"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 10.818013
+				Y = -49.887081
+				Z = -0.915
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 10
+				patrol_id = "event_3"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "54250897-355c-473c-8ffc-7b8ed6f0c73d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_016"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 11.35464
+				Y = -37.361572
+				Z = -1.234
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 20
+				patrol_id = "event_3"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e452dbef-a18f-4b4a-8b08-8145efdf8e88"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_017"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 17.527603
+				Y = -25.01223
+				Z = -1.112
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 30
+				patrol_id = "event_3"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e7e4f99a-8f46-478d-ba11-8d4f93e212c7"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_018"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 19.333002
+				Y = -6.945564
+				Z = -1.232
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 40
+				patrol_id = "event_3"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b8d2c91c-7dd4-4548-9803-4013d7de7517"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_019"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 20.591658
+				Y = 8.118525
+				Z = 0.315
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 50
+				patrol_id = "event_3"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "941379d1-2d3f-4724-b8e5-f0690448497d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_020"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 16.789398
+				Y = 8.458779
+				Z = 0.381
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 10
+				patrol_id = "event_4"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "90fb9b82-96b5-430a-8329-c25d20107d92"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_021"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 16.403847
+				Y = -2.833427
+				Z = -1.197
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 20
+				patrol_id = "event_4"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4ece3eeb-c80f-499e-87b3-ce15a420602f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_022"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 12.591736
+				Y = -17.08009
+				Z = -1.179
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 30
+				patrol_id = "event_4"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3ea557ca-e3e2-431c-865a-7edc6209fca4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_023"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 4.407301
+				Y = -18.453308
+				Z = -1.308
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 40
+				patrol_id = "event_4"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a549f88b-cd97-4d4a-85d1-73dc1fc4eadc"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_024"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 5.662736
+				Y = -28.850214
+				Z = -1.177
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 50
+				patrol_id = "event_4"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "78c57451-e8b8-4c8c-adde-8a0333c618c8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_025"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 5.163126
+				Y = -38.579365
+				Z = -1.271
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 60
+				patrol_id = "event_4"
+			}
+			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "47fddf25-6039-4bdc-9c17-5849f68ed55e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "patrol_waypoint_026"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/event_waypoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 2.184908
+				Y = -51.103493
+				Z = -0.931
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				order = 70
+				patrol_id = "event_4"
 			}
 			Type = "units/hub_elements/event_waypoint"
 		}
@@ -486758,6 +487315,64 @@ editor_metadata = {
 flow = {
 	nodes = [
 		{
+			id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+			in_variables = {
+				increment = {
+					type = "float"
+				}
+				start_value = {
+					type = "float"
+				}
+			}
+			out_events = {
+				changed = [
+					{
+						event = 0
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11"
+					}
+				]
+			}
+			out_variables = {
+				value = {
+					type = "float"
+				}
+			}
+			type = "counter"
+			variable_values = {
+				increment = 1
+				start_value = 0
+				value = null
+			}
+		}
+		{
+			id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a11"
+			in_variables = {
+				a = {
+					node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+					type = "float"
+					variable = "value"
+				}
+				b = {
+					type = "float"
+				}
+			}
+			out_events = {
+				equal = [
+					{
+						event = 0
+						id = "32025191-9005-4be9-b7f5-771c3ae42a3f:0"
+						node = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+					}
+				]
+			}
+			type = "compare_node"
+			variable_values = {
+				a = null
+				b = 2
+			}
+		}
+		{
 			id = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2"
 			out_events = {
 				out = [
@@ -487532,6 +488147,11 @@ flow = {
 				out = [
 					{
 						event = 0
+						id = "32025191-9005-4be9-b7f5-771c3ae42a3f:0"
+						node = "32025191-9005-4be9-b7f5-771c3ae42a3f"
+					}
+					{
+						event = 0
 						id = "b32b82cb-c3e8-53ad-a4a9-420f5fcd54db:0"
 						node = "b32b82cb-c3e8-53ad-a4a9-420f5fcd54db"
 					}
@@ -487995,6 +488615,11 @@ flow = {
 					}
 				]
 				out3 = [
+					{
+						event = 0
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+					}
 					{
 						event = 0
 						id = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2:0"
@@ -499281,6 +499906,11 @@ flow = {
 					}
 				]
 				out3 = [
+					{
+						event = 0
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a10"
+					}
 					{
 						event = 0
 						id = "e3bcc314-e32e-4395-b8fb-b5522d36cfa2:0"
@@ -902316,6 +902946,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 10
 			patrol_id = "event_2"
 		}
@@ -902348,6 +902979,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 20
 			patrol_id = "event_2"
 		}
@@ -902380,6 +903012,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 30
 			patrol_id = "event_2"
 		}
@@ -902412,6 +903045,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 40
 			patrol_id = "event_2"
 		}
@@ -902444,6 +903078,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 50
 			patrol_id = "event_2"
 		}
@@ -902476,6 +903111,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 60
 			patrol_id = "event_2"
 		}
@@ -902508,6 +903144,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 70
 			patrol_id = "event_2"
 		}
@@ -902540,6 +903177,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 80
 			patrol_id = "event_2"
 		}
@@ -902572,6 +903210,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 90
 			patrol_id = "event_2"
 		}
@@ -902604,6 +903243,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 100
 			patrol_id = "event_2"
 		}
@@ -902636,6 +903276,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 110
 			patrol_id = "event_2"
 		}
@@ -902668,6 +903309,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 120
 			patrol_id = "event_2"
 		}
@@ -902700,6 +903342,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 130
 			patrol_id = "event_2"
 		}
@@ -902732,6 +903375,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 140
 			patrol_id = "event_2"
 		}
@@ -902764,6 +903408,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			map_section = 1
 			order = 150
 			patrol_id = "event_2"
 		}
@@ -902778,6 +903423,390 @@ units = [
 			85.508026
 			17.687649
 			7.295
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 10
+			patrol_id = "event_3"
+		}
+		id = "5dc292bf-c0ea-4fb5-b246-3d49692a1ab4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_015"
+		pos = [
+			10.818013
+			-49.887081
+			-0.915
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 20
+			patrol_id = "event_3"
+		}
+		id = "54250897-355c-473c-8ffc-7b8ed6f0c73d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_016"
+		pos = [
+			11.35464
+			-37.361572
+			-1.234
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 30
+			patrol_id = "event_3"
+		}
+		id = "e452dbef-a18f-4b4a-8b08-8145efdf8e88"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_017"
+		pos = [
+			17.527603
+			-25.01223
+			-1.112
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 40
+			patrol_id = "event_3"
+		}
+		id = "e7e4f99a-8f46-478d-ba11-8d4f93e212c7"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_018"
+		pos = [
+			19.333002
+			-6.945564
+			-1.232
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 50
+			patrol_id = "event_3"
+		}
+		id = "b8d2c91c-7dd4-4548-9803-4013d7de7517"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_019"
+		pos = [
+			20.591658
+			8.118525
+			0.315
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 10
+			patrol_id = "event_4"
+		}
+		id = "941379d1-2d3f-4724-b8e5-f0690448497d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_020"
+		pos = [
+			16.789398
+			8.458779
+			0.381
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 20
+			patrol_id = "event_4"
+		}
+		id = "90fb9b82-96b5-430a-8329-c25d20107d92"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_021"
+		pos = [
+			16.403847
+			-2.833427
+			-1.197
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 30
+			patrol_id = "event_4"
+		}
+		id = "4ece3eeb-c80f-499e-87b3-ce15a420602f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_022"
+		pos = [
+			12.591736
+			-17.08009
+			-1.179
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 40
+			patrol_id = "event_4"
+		}
+		id = "3ea557ca-e3e2-431c-865a-7edc6209fca4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_023"
+		pos = [
+			4.407301
+			-18.453308
+			-1.308
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 50
+			patrol_id = "event_4"
+		}
+		id = "a549f88b-cd97-4d4a-85d1-73dc1fc4eadc"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_024"
+		pos = [
+			5.662736
+			-28.850214
+			-1.177
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 60
+			patrol_id = "event_4"
+		}
+		id = "78c57451-e8b8-4c8c-adde-8a0333c618c8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_025"
+		pos = [
+			5.163126
+			-38.579365
+			-1.271
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			order = 70
+			patrol_id = "event_4"
+		}
+		id = "47fddf25-6039-4bdc-9c17-5849f68ed55e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "patrol_waypoint_026"
+		pos = [
+			2.184908
+			-51.103493
+			-0.931
 		]
 		rot = [
 			0

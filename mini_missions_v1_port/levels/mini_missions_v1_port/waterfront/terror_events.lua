@@ -509,16 +509,27 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Not Vermintide 1's: a patrol on each of the level's event routes, event_1 and event_2, northlanders or beastmen as
-	-- the level has them loaded (see spawn_route_patrol). The flow starts it when the level starts, when the first of the
-	-- shipyard and the warehouse is done, and when the second is. The game makes event routes ready when the level
-	-- starts, which a terror event's patrol needs.
+	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2, northlanders or beastmen as the level
+	-- has them loaded (see spawn_route_patrol). The flow starts it when the level starts and when the first of the
+	-- shipyard and the warehouse is done. The game makes event routes ready when the level starts, which a terror
+	-- event's patrol needs.
 	waterfront_boss_route_patrol = {
 		{
 			"run_func",
 			func = function ()
 				spawn_route_patrol("event_1")
 				spawn_route_patrol("event_2")
+			end,
+		},
+	},
+	-- Not Vermintide 1's: the same, on the event routes event_3 and event_4. The flow starts it when the second of the
+	-- shipyard and the warehouse is done.
+	waterfront_second_area_patrol = {
+		{
+			"run_func",
+			func = function ()
+				spawn_route_patrol("event_3")
+				spawn_route_patrol("event_4")
 			end,
 		},
 	},
