@@ -417,6 +417,8 @@ port_sounds.py apply).
 - [x] Still a bit too bright (2026-12-13): every exposure but the death zone's is four fifths of what it was. `default`
   and `shipyard_burning_1` to `_3` 0.0206, `shipyard_burning_4` and `deathzone_warehouse` 0.0483, `bombdust` 0.0186.
   The user asked for a bit darker again: another four fifths, 0.0165, 0.0386 and 0.0149.
+- [x] The blue tint was still there (2026-12-13): `default`'s fog colour is plain grey, 0.09. The other settings keep
+  theirs.
 - [x] The level was much brighter than Vermintide 1's loading screen (2026-12-12). Every setting had the remake's
   exposure, 0.045, made for Vermintide 1's cemetery. Vermintide 1 aims each docks setting's exposure lower than the
   cemetery's (0.352), and its settings differ from each other. Each setting's exposure is now 0.045 × its Vermintide 1

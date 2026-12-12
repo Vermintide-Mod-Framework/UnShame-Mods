@@ -1509,9 +1509,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.06609712
-				0.09708441
-				0.1060049
+				0.09
+				0.09
+				0.09
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/waterfront/environment/textures/global_diffuse_map_aefd05df"
