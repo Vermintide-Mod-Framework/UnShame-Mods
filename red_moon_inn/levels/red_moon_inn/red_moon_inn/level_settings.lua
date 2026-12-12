@@ -20,12 +20,8 @@ return {
 	-- When players join or leave, the keep shows their paintings in three frames. The inn has no such frames and the
 	-- game would crash looking for them.
 	use_keep_decorations = false,
-	-- The keep's packages, which also have the menu preview levels, the keep's dialogue and the handbook. The keep's
-	-- tome package is left out: its occlusion data hides parts of the inn.
-	packages = {
-		"resource_packages/levels/inn_dependencies",
-		"resource_packages/levels/inn",
-	},
+	-- The keep's packages are listed in config.json. They also have the menu preview levels, the keep's dialogue and
+	-- the handbook. The keep's tome package is left out, because its occlusion data hides parts of the inn.
 	level_particle_effects = {},
 	level_screen_effects = {},
 	locations = {
