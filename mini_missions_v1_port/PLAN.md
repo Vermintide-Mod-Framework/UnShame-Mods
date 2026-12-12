@@ -517,9 +517,12 @@ create"). Positions are the player's, from the screenshots:
 - [x] Boss events are hand placed (`boss_spawning_method = "hand_placed"` in `level.lua`), as the user asked: only
   hand-placed events give a patrol its route, and automatic placement crashed when it picked a patrol ("Missing spline:
   nil"). Hand placed takes its map sections from the level's boss gizmos, and Waterfront had none, so
-  `boss_spawner_gizmo_1` is at the route's start (87 18 7.29, 104.8 m along the main path). Bosses spawn there, and
-  patrols walk `boss_1`. For the user in the editor: reload the level and generate the paths, which sets the gizmo's
-  `travel_dist`.
+  `boss_spawner_gizmo_1` is at the route's start (87 18 7.29, 104.8 m along the main path). Patrols walk `boss_1`. The
+  user asked for patrols only, so `boss_events.max_events_of_this_kind.event_boss` is 0: a boss pick places nothing.
+  The default director picks a boss, a patrol or nothing for each map section, so a run gets a patrol about a third of
+  the time. The user added two more gizmos, at 28 14 0.54 and -13 22 3.1. All three are in map section 1, and a
+  section gets one event, so they don't add patrols. For the user in the editor: generate the paths, which sets the two
+  new gizmos' `travel_dist`.
 - [ ] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks).
 - [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
 - [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.

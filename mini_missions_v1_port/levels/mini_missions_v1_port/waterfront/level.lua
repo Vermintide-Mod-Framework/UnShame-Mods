@@ -17,8 +17,13 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
-	-- Bosses spawn at the level's boss gizmo, and patrols walk its boss route
+	-- Patrols walk the level's boss routes. The level's boss gizmo marks its map section, and no bosses spawn at it.
 	boss_spawning_method = "hand_placed",
+	boss_events = {
+		max_events_of_this_kind = {
+			event_boss = 0,
+		},
+	},
 
 	-- true keeps the level off the map
 	hidden = false,
