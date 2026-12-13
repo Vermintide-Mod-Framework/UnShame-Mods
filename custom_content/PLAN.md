@@ -665,9 +665,9 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
 
 ## 8. The test plan
 
-The checks to make in the game are in `TEST_PLAN.md`: the cases for one player, and every case for two or more players,
-from part 2 and from what the host does for the clients in parts 4 and 6 (the user asked for them written down,
-2026-12-13).
+The checks to make in the game are in `TEST_PLAN.md`: the cases for a host and its clients, from part 2 and from what
+the host does for the clients in parts 4 and 6. It has no cases for one player (the user asked for the host and client
+cases only, 2026-12-13).
 
 ## Status
 
