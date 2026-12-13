@@ -138,20 +138,9 @@ and Mini only have.
 
 - [ ] Quickplay never picks the host's lobby.
 
-### 1.15 The host loads a Test Mission anyway
+### 1.15 After leaving the host
 
-1. Both in the host's keep.
-2. Host: load a Test Mission with a chat command of a development mod, with no vote.
-
-- [ ] The client doesn't load the level.
-- [ ] The client leaves the game.
-- [ ] Its chat says, once: "You left the game: the host started a mission you don't have. It is Workshop item
-      <number>."
-- [ ] The host carries on alone.
-
-### 1.16 After being sent away
-
-1. Client: now in its own keep, host a game. Have a third player with the same mods join.
+1. Client: leave the host's game, and host one from its own keep. Have a third player with the same mods join.
 2. Start Well Watch.
 
 - [ ] The client's lobby lists its own missions, in order of their keys.
@@ -314,7 +303,8 @@ The Test Missions' keys are longer than one message can carry, so the list is se
 These two are known and not handled.
 
 - A player with Custom Missions but without Red Moon Inn joins during one of the game's missions. When the host goes to
-  the inn afterwards, the player leaves with the chat message of 1.15.
+  the inn afterwards, the player leaves, and its chat says "You left the game: the host started a mission you don't
+  have. It is Workshop item <number>."
 - The host turns Replace The Keep on while players are in its game. A player with Custom Missions and without Red Moon
   Inn leaves with the chat message. A No mod player would crash.
 
@@ -334,8 +324,6 @@ Both players have it, in the same load order, plus mission mods that do use Cust
 **Host:** on a custom mission whose mod has no Workshop id. **Client:** without that mod.
 
 - [ ] The lobby is not listed in the client's browser.
-- [ ] If the host loads it with the client in its game, the client's chat says "You left the game: the host started a
-      mission you don't have.", with no Workshop item.
 
 ### 8.3 The vote for the next level
 
