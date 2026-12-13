@@ -683,11 +683,6 @@ Done:
 - The Workshop page: the mission panel's Mod Page button opens the mission's mod's page.
 - Red Moon Inn is on this mod.
 
-Not done, and nothing planned for them yet: level-specific sound banks and voice lines (the sound porting the
-mini-missions wait for); quickplay starting a custom mission, Heroic Deeds and weekly events, which nothing here makes
-pick custom missions (not checked whether they could); and acts, unlock requirements and unlocking one level by another, as custom missions are flat groups, all
-unlocked.
-
 To check in the game:
 
 - The area tile's position, and the pager's position under the bottom row. `test_level` declares 20 test missions in
