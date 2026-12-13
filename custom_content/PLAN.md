@@ -580,10 +580,14 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   levels' achievements in the map's order too (`group_order`). The book looks a part's name up as a text id, so each
   group's name is given one, `custom_content_book_group_<n>` (`mod._set_text`). It is not on the book's summary page
   (`present_progression = false`). The book makes its category tabs from the outline each time it
-  opens, so one more fits. A mod reload takes the category out and puts it back. The templates stay: the achievement
-  manager keeps a list of the templates from when the level started and checks one each frame, and it crashed on a
-  custom one taken out between the reload's unload and the next setup (`achievement_manager.lua` `_achievement_completed`,
-  2026-12-13). The setup puts the same ids back.
+  opens, so one more fits. A mod reload takes the category and the templates out and puts them back. The achievement
+  manager of a level keeps its own lists of templates: `_templates`, every template for the platform, made when it is
+  created, and `_incompleted_achievements`, the ones with `display_completion_ui` that aren't complete, made when the
+  level starts. It checks one of each each frame, and it crashed on a custom template taken out between a reload's
+  unload and the next setup (`_achievement_completed`, 2026-12-13). So the custom templates are taken out of those
+  lists too (and out of `_achievement_data`), and a setup while a manager runs puts them in as the manager would: into
+  `_templates` where it lists every template (the `debug` platform; a custom template has no platform id), and into
+  `_incompleted_achievements` when it has `display_completion_ui` and isn't complete.
   The list of parts wraps a name too long for its line onto a second one, which ran over the next part (seen with a
   test group's long name). In Custom Missions' list a name stays on one line, and its font is made smaller until it
   fits (`dynamic_font_size`, as the book's title does), in the part's width less 40 pixels on each side. The styles

@@ -47,7 +47,70 @@ local function add_book_icon(level_image)
 	return name
 end
 
--- Takes the category and the book icons out, as a mod reload or a new setup needs
+-- The achievement manager of a level keeps its own lists of the templates (achievement_manager.lua): all of them for
+-- the platform, made when it is created, and the ones with display_completion_ui that aren't complete, made when the
+-- level starts. It checks one of each list each frame, and crashes on a template that is gone. So the custom templates
+-- are taken out of its lists when they are taken out, and put in, as it would put them, when they are added while it
+-- runs, as after a mod reload.
+
+-- Takes the items of a list of the manager's that are custom templates out, and returns how many are left
+local function remove_custom_templates(list)
+	for i = #list, 1, -1 do
+		if book.achievements[list[i].id] then
+			table.remove(list, i)
+		end
+	end
+
+	return #list
+end
+
+local function remove_from_achievement_manager()
+	local manager = Managers.state and Managers.state.achievement
+
+	if not manager then
+		return
+	end
+
+	manager._template_count = remove_custom_templates(manager._templates)
+	manager._incompleted_template_count = remove_custom_templates(manager._incompleted_achievements)
+
+	if (manager._curr_template_idx or 1) > manager._template_count then
+		manager._curr_template_idx = 1
+	end
+
+	if (manager._incompleted_template_curr_idx or 1) > manager._incompleted_template_count then
+		manager._incompleted_template_curr_idx = 1
+	end
+
+	for id in pairs(book.achievements) do
+		manager._achievement_data[id] = nil
+	end
+end
+
+local function add_to_achievement_manager()
+	local manager = Managers.state and Managers.state.achievement
+
+	if not manager then
+		return
+	end
+
+	for id in pairs(book.achievements) do
+		local template = AchievementTemplates.achievements[id]
+
+		-- A custom template has no platform id, so the manager lists it only where it lists every template.
+		if manager.platform == "debug" then
+			manager._template_count = manager._template_count + 1
+			manager._templates[manager._template_count] = template
+		end
+
+		if manager._enabled and template.display_completion_ui and not manager:_achievement_completed(id) then
+			manager._incompleted_template_count = manager._incompleted_template_count + 1
+			manager._incompleted_achievements[manager._incompleted_template_count] = template
+		end
+	end
+end
+
+-- Takes the category, the templates and the book icons out, as a mod reload or a new setup needs
 local function remove()
 	for i = #outline.categories, 1, -1 do
 		if outline.categories[i] == book.category then
@@ -55,8 +118,11 @@ local function remove()
 		end
 	end
 
-	-- The templates stay. The achievement manager keeps a list of them from when the level started and checks one each
-	-- frame, and crashes on one that is gone, as between a mod reload's unload and the next setup, which puts them back.
+	remove_from_achievement_manager()
+
+	for id in pairs(book.achievements) do
+		AchievementTemplates.achievements[id] = nil
+	end
 
 	for name in pairs(book.icons) do
 		UIAtlasHelper._ui_atlas_settings[name] = nil
@@ -205,6 +271,8 @@ local function setup()
 	}
 
 	outline.categories[#outline.categories + 1] = book.category
+
+	add_to_achievement_manager()
 end
 
 -- The part of the Custom Missions category to pick once the book has opened, when this mod opened it for a level's
