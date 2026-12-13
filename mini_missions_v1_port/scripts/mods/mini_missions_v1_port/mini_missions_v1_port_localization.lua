@@ -147,7 +147,7 @@ return {
 		en = "Coordinated Assault (Legend)",
 	},
 	achievement_vt1_coordinated_assault_description = {
-		en = "Escape the second warehouse within 45 seconds of escaping the first and then complete the mission.",
+		en = "Escape the second warehouse within 45 seconds of escaping the first on Waterfront and then complete the mission.",
 	},
 	-- Man the Ramparts' name, and Lohner's briefing as its description
 	level_man_the_ramparts = {

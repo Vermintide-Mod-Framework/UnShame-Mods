@@ -39,12 +39,12 @@ local MOD_PAGE_ICON = "icon_redirect"
 local MOD_PAGE_HOVER_ICON = "icon_redirect_hover"
 
 -- The Challenges button sits left of the Mod Page button, for a mission with achievements, and opens Okri's Challenges
--- at them. It is the book's own symbol, shrunk to the Mod Page button's height, with the book's frame lighting up under
--- the cursor, as the book's achievement list does.
-local CHALLENGES_BUTTON_SIZE = { 46, 42 }
+-- at them. It is the skull book of Okri's Challenges' own buttons, white line art like the Mod Page button's icon,
+-- shrunk to its size, with the book's glowing version under the cursor.
+local CHALLENGES_BUTTON_SIZE = MOD_PAGE_BUTTON_SIZE
 local CHALLENGES_BUTTON_POSITION = { MOD_PAGE_BUTTON_POSITION[1] - MOD_PAGE_BUTTON_SIZE[1] - 10, -20, 10 }
-local CHALLENGES_ICON = "achievement_symbol_book"
-local CHALLENGES_HOVER_ICON = "achievement_symbol_book_glow_1"
+local CHALLENGES_ICON = "achievement_button_icon_quests"
+local CHALLENGES_HOVER_ICON = "achievement_button_icon_quests_glow"
 
 local AREA_SETTINGS = {
 	name = AREA_NAME,
@@ -593,8 +593,8 @@ local function add_mod_page_button_scenegraph(scenegraph_definition)
 	}
 end
 
--- The Challenges button: the book's symbol, its frame lit over it under the cursor, and "Okri's Challenges" as its
--- tooltip, like the Mod Page button's. Hidden while a gamepad is in use, as the Mod Page button is.
+-- The Challenges button: the skull book, its glowing version under the cursor, and "Okri's Challenges" as its tooltip,
+-- like the Mod Page button's. Hidden while a gamepad is in use, as the Mod Page button is.
 local function create_challenges_button()
 	return UIWidget.init({
 		scenegraph_id = "custom_content_challenges_button",
@@ -608,10 +608,13 @@ local function create_challenges_button()
 					pass_type = "texture",
 					style_id = "icon",
 					texture_id = "icon",
+					content_check_function = function (content)
+						return not content.button_hotspot.is_hover
+					end,
 				},
 				{
 					pass_type = "texture",
-					style_id = "hover_icon",
+					style_id = "icon",
 					texture_id = "hover_icon",
 					content_check_function = function (content)
 						return content.button_hotspot.is_hover
@@ -638,10 +641,6 @@ local function create_challenges_button()
 			icon = {
 				color = { 255, 255, 255, 255 },
 				offset = { 0, 0, 1 },
-			},
-			hover_icon = {
-				color = { 255, 255, 255, 255 },
-				offset = { 0, 0, 2 },
 			},
 			tooltip_text = {
 				font_size = 18,

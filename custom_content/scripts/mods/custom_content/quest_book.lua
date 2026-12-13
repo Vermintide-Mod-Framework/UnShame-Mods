@@ -1,9 +1,10 @@
 local mod = get_mod("custom_content")
 
 -- Puts the custom levels' achievements in the game's quest book (Okri's Challenges): a Custom Missions category, with a
--- part for each level that has achievements, in the map's order. Each achievement is one of the game's achievement
--- templates, named after its statistic, so the book shows it as it shows the game's own: done once its count reaches
--- its goal, with a progress bar when the goal is above 1. A hidden one is left out until it is complete.
+-- part for each of the map's groups that has levels with achievements, as the book's Levels category has a part for each
+-- of the game's campaigns. Each achievement is one of the game's achievement templates, named after its statistic, so
+-- the book shows it as it shows the game's own: done once its count reaches its goal, with a progress bar when the
+-- goal is above 1. A hidden one is left out until it is complete.
 
 -- The book's categories (managers/achievements/achievements_outline.lua). The game reads this same table whenever the
 -- book opens.
@@ -42,34 +43,44 @@ local function group_name(entry)
 	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
 end
 
--- The keys of the levels on the map that have achievements, in the map's order: by group name, then by group_order
-local function levels_with_achievements()
-	local level_keys = {}
+-- The map's groups that have levels with achievements, in the map's order: each a name and its levels' keys, by name,
+-- and the levels in a group by group_order
+local function groups_with_achievements()
+	local groups, by_name = {}, {}
 
 	for level_key, entry in pairs(mod._registered_levels) do
 		if not entry.hidden and entry.achievements and #entry.achievements > 0 then
+			local name = group_name(entry)
+
+			if not by_name[name] then
+				by_name[name] = { name = name, level_keys = {} }
+				groups[#groups + 1] = by_name[name]
+			end
+
+			local level_keys = by_name[name].level_keys
+
 			level_keys[#level_keys + 1] = level_key
 		end
 	end
 
-	table.sort(level_keys, function (a, b)
-		local entry_a, entry_b = mod._registered_levels[a], mod._registered_levels[b]
-		local group_a, group_b = group_name(entry_a), group_name(entry_b)
-
-		if group_a ~= group_b then
-			return group_a < group_b
-		end
-
-		local order_a, order_b = entry_a.group_order or 0, entry_b.group_order or 0
-
-		if order_a ~= order_b then
-			return order_a < order_b
-		end
-
-		return a < b
+	table.sort(groups, function (a, b)
+		return a.name < b.name
 	end)
 
-	return level_keys
+	for _, group in ipairs(groups) do
+		table.sort(group.level_keys, function (a, b)
+			local order_a = mod._registered_levels[a].group_order or 0
+			local order_b = mod._registered_levels[b].group_order or 0
+
+			if order_a ~= order_b then
+				return order_a < order_b
+			end
+
+			return a < b
+		end)
+	end
+
+	return groups
 end
 
 -- One of the game's achievement templates for a custom achievement. Its id is the achievement's statistic, which this
@@ -102,21 +113,26 @@ local function setup()
 
 	local sub_categories = {}
 
-	for i, level_key in ipairs(levels_with_achievements()) do
-		local entry = mod._registered_levels[level_key]
+	for i, group in ipairs(groups_with_achievements()) do
+		for _, level_key in ipairs(group.level_keys) do
+			for _, achievement in ipairs(mod._registered_levels[level_key].achievements) do
+				local template = create_template(achievement)
 
-		for _, achievement in ipairs(entry.achievements) do
-			local template = create_template(achievement)
-
-			AchievementTemplates.achievements[template.id] = template
-			book.achievements[template.id] = achievement
+				AchievementTemplates.achievements[template.id] = template
+				book.achievements[template.id] = achievement
+			end
 		end
 
+		-- The book looks a part's name up as a text id, and a group's name is a text already
+		local text_id = "custom_content_book_group_" .. i
+
+		mod._set_text(text_id, group.name)
+
 		sub_categories[#sub_categories + 1] = {
-			name = LevelSettings[level_key].display_name,
+			name = text_id,
 			sorting = i,
 			type = "achievements",
-			level_key = level_key,
+			level_keys = group.level_keys,
 			entries = {},
 		}
 	end
@@ -135,8 +151,8 @@ local function setup()
 	outline.categories[#outline.categories + 1] = book.category
 end
 
--- Fills each level's part with its achievements, but the hidden ones that the player on this machine hasn't completed.
--- Done whenever the book opens, as the game reads the outline then.
+-- Fills each group's part with its levels' achievements, in the map's order, but the hidden ones that the player on this
+-- machine hasn't completed. Done whenever the book opens, as the game reads the outline then.
 local function update_entries()
 	if not book.category then
 		return
@@ -149,11 +165,13 @@ local function update_entries()
 	for _, sub_category in ipairs(book.category.categories) do
 		local entries = {}
 
-		for _, achievement in ipairs(mod._registered_levels[sub_category.level_key].achievements) do
-			local count = stats_id and statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
+		for _, level_key in ipairs(sub_category.level_keys) do
+			for _, achievement in ipairs(mod._registered_levels[level_key].achievements) do
+				local count = stats_id and statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
 
-			if not achievement.hidden or count >= achievement.goal then
-				entries[#entries + 1] = achievement.statistic
+				if not achievement.hidden or count >= achievement.goal then
+					entries[#entries + 1] = achievement.statistic
+				end
 			end
 		end
 
@@ -161,7 +179,8 @@ local function update_entries()
 	end
 end
 
--- The part of the Custom Missions category to pick once the book has opened, when this mod opened it for a level
+-- The part of the Custom Missions category to pick once the book has opened, when this mod opened it for a level's
+-- group
 local part_to_open
 
 mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
@@ -169,7 +188,7 @@ mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
 
 	local result = func(self, ...)
 
-	-- The book has opened on the Custom Missions category at its first part; this picks the level's.
+	-- The book has opened on the Custom Missions category at its first part; this picks the level's group's.
 	if part_to_open then
 		self:_on_tab_list_pressed(part_to_open, true)
 
@@ -190,7 +209,8 @@ mod:hook_safe("AchievementManager", "_setup_achievement_data", function (self, a
 	end
 end)
 
--- The index of the Custom Missions category among the book's achievement categories, and of a level's part in it
+-- The index of the Custom Missions category among the book's achievement categories, and of the part in it of a
+-- level's group
 local function category_indices(level_key)
 	if not book.category then
 		return nil
@@ -205,7 +225,7 @@ local function category_indices(level_key)
 	end
 
 	for i, part in ipairs(book.category.categories) do
-		if part.level_key == level_key then
+		if table.contains(part.level_keys, level_key) then
 			part_index = i
 		end
 	end
@@ -213,14 +233,15 @@ local function category_indices(level_key)
 	return category_index, part_index
 end
 
--- Whether the book has a part for a level
+-- Whether the book has the level's achievements
 local function has_part(level_key)
 	local _, part_index = category_indices(level_key)
 
 	return part_index ~= nil
 end
 
--- Opens the book at a level's achievements, as the game's own pop-ups open it at a tab (common_popup_settings.lua)
+-- Opens the book at the part with a level's achievements, as the game's own pop-ups open it at a tab
+-- (common_popup_settings.lua)
 local function open(level_key)
 	local category_index, part_index = category_indices(level_key)
 

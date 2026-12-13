@@ -27,7 +27,19 @@ mod._add_level_mod_texts = function (owner)
 	level_mods[owner] = true
 end
 
+-- Texts this mod makes up while the game runs, such as the names of Okri's Challenges' parts, by text id
+local made_texts = {}
+
+-- Makes Localize give a text for a text id of this mod's own
+mod._set_text = function (text_id, text)
+	made_texts[text_id] = text
+end
+
 mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
+	if made_texts[text_id] then
+		return made_texts[text_id]
+	end
+
 	local owner = owners[text_id]
 	local text = owner and vmf.quick_localize(owner, text_id)
 

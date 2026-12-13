@@ -548,36 +548,42 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
 
 - **The category.** The book's layout is `AchievementOutline` (`managers/achievements/achievements_outline.lua`), one
   table the game reads whenever the book opens. Once all mods have added their levels, this mod adds a category named
-  as the map's area ("Custom Missions", `custom_content_area_name`), with a part for each level on the map that has
-  achievements, named after the level and in the map's order (by group name, then `group_order`). It is not on the
-  book's summary page (`present_progression = false`). The book makes its category tabs from the outline each time it
+  as the map's area ("Custom Missions", `custom_content_area_name`), with a part for each of the map's groups that has
+  levels with achievements, as the book's Levels category has a part for each of the game's campaigns (the user asked:
+  the first version had a part for each level). The parts are in the map's order, by group name, and each lists its
+  levels' achievements in the map's order too (`group_order`). The book looks a part's name up as a text id, so each
+  group's name is given one, `custom_content_book_group_<n>` (`mod._set_text`). It is not on the book's summary page
+  (`present_progression = false`). The book makes its category tabs from the outline each time it
   opens, so one more fits. A mod reload takes the category and templates out and puts them back.
 - **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
   `<level key>_<id>`: its name and description text ids, its icon (`achievement_trophy_01` unless the level names
   one), `completed` when its statistic reaches its goal, and `progress` (count and goal) when its goal is above 1.
   Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
-  left out of its level's part, which is filled each time the book opens.
+  left out of its group's part, which is filled each time the book opens. As a part lists several levels'
+  achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).
 - **Rewards.** The achievement manager asks the backend for every entry's reward and whether it was claimed. For an
   id the backend doesn't know, both are nil, and completed ones aren't sent to the backend
   (`AchievementManager.STORE_COMPLETED_LEVEL` is false). But the book shows a completed, unclaimed entry as waiting to
   be claimed, and claiming would send the backend its id. So after `_setup_achievement_data`, a custom achievement's
   entry counts as claimed once it is complete, and the book shows it done. The backend isn't hooked: modded play uses
   either the PlayFab or the local loot backend.
-- **The button.** The book's symbol (`achievement_symbol_book`, 63 by 58, shown 46 by 42), with its frame lit over it
-  under the cursor (`achievement_symbol_book_glow_1`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10
-  pixels left of the Mod Page button. The user looked at the icons first. Both of the map's renderers have the
-  achievement icons atlas in the keep (`ingame_ui_settings.lua`). It plays the Mod Page button's sounds and is hidden
-  while a gamepad is in use, as that button is.
+- **The button.** The skull book of the book's own Quests button (`achievement_button_icon_quests`, 90 by 90, shown 42
+  by 42), white line art like the Mod Page button's icon, with its glowing version under the cursor
+  (`achievement_button_icon_quests_glow`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10 pixels left
+  of the Mod Page button. The user chose it from the icons, cropped from the shipped `gui_menus_atlas` (decoded from
+  BC7 with `texture2ddecoder`; the source's atlas coordinates are older than the shipped ones). The map's renderers
+  have the menus atlas (`ingame_ui_settings.lua`). It plays the Mod Page button's sounds and is hidden while a gamepad
+  is in use, as that button is.
 - **Opening the book.** A click opens it as the game's own pop-ups open it at a tab (`common_popup_settings.lua`):
   `hero_view_force`, with the `achievements` state and the start state
   `{ { layout_name = "achievements" }, { tab_index = <the category's index> } }`, which opens the category at its first
-  part. When the book's state has entered, this mod picks the level's part (`_on_tab_list_pressed`). Opening the book
-  closes the map.
+  part. When the book's state has entered, this mod picks the part of the level's group (`_on_tab_list_pressed`).
+  Opening the book closes the map.
 - **What stays:** the statistics, counting from Lua or flow, `Level:achievement_completed`, and `/achievement`.
   Waterfront's "objectives achieved" chat message stays the mod's own: the game's (`display_completion_ui`) only fires
   when an achievement's statistic is met during the level, and custom achievements are counted on the win.
-- [ ] For the user in the game: the category and each level's part, completed ones shown done without a claim
-  button, hidden ones only once complete, and the button opening the book at the level.
+- [ ] For the user in the game: the category and each group's part, completed ones shown done without a claim
+  button, hidden ones only once complete, and the button opening the book at the level's group.
 
 ## Status
 
