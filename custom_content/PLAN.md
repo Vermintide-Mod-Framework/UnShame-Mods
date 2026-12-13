@@ -680,11 +680,13 @@ Done:
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
 - Achievements: declaring them, their statistics, counting them from Lua or flow, and showing them in Okri's
   Challenges, opened from the mission panel's Challenges button. Well Watch and Waterfront have Vermintide 1's two each.
+- The Workshop page: the mission panel's Mod Page button opens the mission's mod's page.
+- Red Moon Inn is on this mod.
 
-Next, in this order:
-
-1. The Workshop page.
-2. Move Red Moon Inn onto this mod.
+Not done, and nothing planned for them yet: level-specific sound banks and voice lines (the sound porting the
+mini-missions wait for); quickplay starting a custom mission, Heroic Deeds and weekly events, which only pick the game's
+levels; and acts, unlock requirements and unlocking one level by another, as custom missions are flat groups, all
+unlocked.
 
 To check in the game:
 
