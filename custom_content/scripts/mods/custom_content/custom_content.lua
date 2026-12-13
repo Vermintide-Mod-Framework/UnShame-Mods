@@ -28,7 +28,9 @@ local mod = get_mod("custom_content")
 -- empty if none is named. The host counts one for every player in the game with
 -- my_level:increment_achievement("no_deaths"), or from the level's flow with the game's "increment all players stats"
 -- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths".
--- my_level:achievement_completed("no_deaths") says whether the player on this machine has completed it. For testing,
+-- my_level:achievement_completed("no_deaths") says whether the player on this machine has completed it. When an
+-- achievement's goal is met during the level, my_level:show_finish_level_message("no_deaths"), called on every machine,
+-- shows the game's chat message to finish the level to complete it, to each player who hasn't. For testing,
 -- with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the
 -- local player.
 

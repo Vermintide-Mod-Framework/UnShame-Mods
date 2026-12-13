@@ -145,12 +145,6 @@ local WATERFRONT_ACHIEVEMENT_DIFFICULTIES = {
 }
 local WATERFRONT_ESCAPE_SECONDS = 45
 
--- The text ids of Waterfront's achievements' names, for the chat message when the warehouses are escaped in time
-local WATERFRONT_ACHIEVEMENT_NAMES = {
-	coordinated_assault_champion = "achievement_vt1_coordinated_assault_champion",
-	coordinated_assault_legend = "achievement_vt1_coordinated_assault_legend",
-}
-
 -- The ids of a level's achievements whose difficulty the game is on or above, easiest first
 local function achievements_for_difficulty(achievement_difficulties)
 	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
@@ -188,9 +182,9 @@ mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
 	end
 end)
 
--- When the second warehouse is escaped in time, the chat says so on each player's own screen, as the game's own timed
--- challenges do ("finish_level_to_complete_challenge"): once for each achievement the difficulty counts that the
--- player hasn't completed. The achievements are counted when the level is won.
+-- When the second warehouse is escaped in time, each player is told to finish the level to complete the achievements
+-- the difficulty counts, as the game tells of its own timed challenges. The achievements are counted when the level is
+-- won.
 mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	if mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
 		return
@@ -200,10 +194,7 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 
 	if warehouses_escaped_in_time() then
 		for _, id in ipairs(achievements_for_difficulty(WATERFRONT_ACHIEVEMENT_DIFFICULTIES)) do
-			if not levels.waterfront:achievement_completed(id) then
-				Managers.chat:add_local_system_message(1, string.format(Localize("finish_level_to_complete_challenge"),
-					Localize(WATERFRONT_ACHIEVEMENT_NAMES[id])), true)
-			end
+			levels.waterfront:show_finish_level_message(id)
 		end
 	end
 end)

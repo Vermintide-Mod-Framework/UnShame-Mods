@@ -1072,7 +1072,8 @@ asked for each level's name, description, icon, loading screen and other meta to
   As the game does, it only shows to players who haven't completed that achievement (the user asked, 2026-12-13): the
   host no longer sends it. Each machine notes the speed run's start and end itself (the host sends both missions'
   events to the clients) and posts the message locally (`add_local_system_message`) for each achievement its player
-  hasn't completed, which Custom Missions' `Level:achievement_completed` says.
+  hasn't completed, which Custom Missions' `Level:achievement_completed` says. The message is now sent by Custom
+  Missions' `Level:show_finish_level_message`, which does the same (the user asked, 2026-12-13).
   - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
     Champion one on the win, and slower does neither.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),

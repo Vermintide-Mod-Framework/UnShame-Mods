@@ -513,8 +513,18 @@ other names (part 2), so the host can send them to clients.
   it everywhere.
 
 `level:achievement_completed(id)` says whether the player on this machine has completed an achievement, from the same
-statistic the book reads. Waterfront uses it to show the game's "objectives achieved" chat message only to players who
-haven't completed the achievement, as the game does for its own (2026-12-13).
+statistic the book reads.
+
+`level:show_finish_level_message(id)` shows the game's chat message to finish the level to complete an achievement
+(`finish_level_to_complete_challenge`, with the achievement's name), on the machine it is called on
+(`add_local_system_message`, popping the chat up), unless that player has completed it. The level mod calls it on
+every machine when the goal is met, and still counts the achievement when the level is won (the user asked to move it
+here from Waterfront's code, 2026-12-13).
+
+The game shows this message for its own achievements marked `display_completion_ui`: the achievement manager checks
+those that aren't complete through the level and shows it when one's `completed` turns true, as its challenges raise
+their statistic during the level. Custom achievements are counted on the win, since this mod keeps its statistics when
+the level is unloaded and when a painting scrap is picked up too, so the level mod says when to show it.
 
 **The mission panel** had an Achievements counter in its grid of loot counters, and listed the achievements in place
 of the description, with scrolling (`achievements_panel.lua`). Both were taken out on 2026-12-13, when the achievements
