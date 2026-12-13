@@ -21,7 +21,8 @@ and Mini only have.
 
 - The host's log says "The lobby has the game's hash" or "The lobby has the second hash" each time it changes. Players
   without Custom Missions can only see a lobby with the game's hash.
-- A client's log says "Custom levels follow the host's order: ..." when it joins a lobby.
+- A client's log says "Custom levels follow the host's order: ..." when it starts to connect to a host's game. A join
+  that is refused doesn't write it.
 
 ---
 
@@ -272,6 +273,17 @@ The Test Missions' keys are longer than one message can carry, so the list is se
 - [ ] One client becomes the host.
 - [ ] The other's log lists the new host's order.
 - [ ] A custom mission both have starts and loads for both.
+
+### 6.3 A host's join is refused
+
+**Host:** Mini only, with a Mini only client, in the keep. **Third player:** Everything, hosting a Test Mission.
+
+1. Host: join the third player from the friends list.
+2. Host: pick Well Watch and press Play.
+
+- [ ] The join fails as in 1.12, and the host stays in its keep with its client.
+- [ ] The host's log has no new "Custom levels follow the host's order" line.
+- [ ] Well Watch loads for the host and its client.
 
 ---
 

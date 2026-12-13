@@ -222,12 +222,16 @@ the custom levels have to match between the host and each client.
   mod. This mod's levels come after them, in a part this mod owns.
 - When a player hosts, they fill that part with their own levels, sorted by key.
 - The host puts the list of its custom levels, in order, into the lobby data.
-- When a client joins the lobby, it rebuilds its part to match the host slot by slot. Where it lacks the host's level,
-  it puts a placeholder name that no level uses. Its own extra levels go after the host's.
+- When a client connects to the host's game, it rebuilds its part to match the host slot by slot. Where it lacks the
+  host's level, it puts a placeholder name that no level uses. Its own extra levels go after the host's.
 - The tables are changed in place, so all game code that reads them sees the new indices.
 
-The client reads the lobby data when it joins the Steam lobby, before it connects to the host's game. Invites and
-friend joins also join the lobby, so they get the list too.
+The client reads the lobby data when the game makes its network client (`NetworkClient.init`), which starts the
+connection to the host's game. Every join gets there, whether it started from matchmaking, an invite or the friends
+list. It first did this when the client joined the Steam lobby. But the game joins that lobby while the player is
+still in their own game, and then runs its checks. A join that failed a check left the player in their own game with
+the other host's order (found in the code, 2026-12-13). None of the messages sent before the network client is made
+send a level or one of the other names as an index.
 
 ### The other names
 
@@ -592,8 +596,12 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   levels' achievements in the map's order too (`group_order`). The book looks a part's name up as a text id, so each
   group's name is given one, `custom_content_book_group_<n>` (`mod._set_text`). It is not on the book's summary page
   (`present_progression = false`). The book makes its category tabs from the outline each time it
-  opens, so one more fits. A mod reload takes the category and the templates out and puts them back. The achievement
-  manager of a level keeps its own lists of templates: `_templates`, every template for the platform, made when it is
+  opens, so one more fits. A tab's list has 11 items for its category's parts (`CATEGORY_LIST_LIMIT`), and the game
+  fills one for each part, so a twelfth group would crash the book. The Custom Missions tab gets an item for each
+  part, copied from the first, before the game fills them. The list is as tall as its parts and the book scrolls its
+  tabs. Every entry's widget has the definition's own list of passes (`UIWidget.init` doesn't copy it), so an entry
+  that shows a level's picture gets a list of its own before its icon pass is changed. A mod reload takes the
+  category and the templates out and puts them back. The achievement manager of a level keeps its own lists of templates: `_templates`, every template for the platform, made when it is
   created, and `_incompleted_achievements`, the ones with `display_completion_ui` that aren't complete, made when the
   level starts. It checks one of each each frame, and it crashed on a custom template taken out between a reload's
   unload and the next setup (`_achievement_completed`, 2026-12-13). So the custom templates are taken out of those

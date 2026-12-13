@@ -301,7 +301,51 @@ end)
 local PART_NAME_STYLES = { "text", "text_hover", "text_selected", "text_shadow" }
 local PART_NAME_MARGIN = 40
 
-mod:hook_safe("HeroViewStateAchievements", "_populate_tab", function (self, widget, categories)
+-- Copies a table and the tables in it. It leaves out each table's link to the table it is in ("parent"), which the
+-- game adds when it draws a widget.
+local function copy_without_parents(source)
+	local copy = {}
+
+	for key, value in pairs(source) do
+		if key ~= "parent" then
+			copy[key] = type(value) == "table" and copy_without_parents(value) or value
+		end
+	end
+
+	return copy
+end
+
+-- A tab's list has 11 items for its category's parts (CATEGORY_LIST_LIMIT), and the game fills one for each part.
+-- Custom Missions can have more parts, so its tab gets an item for each, copied from the first. The list is as tall as
+-- its parts, and the book scrolls its tabs.
+local function add_list_items(widget, count)
+	local list_content = widget.content.list_content
+	local item_styles = widget.style.list_style.item_styles
+
+	if #list_content >= count then
+		return
+	end
+
+	for index = #list_content + 1, count do
+		list_content[index] = copy_without_parents(list_content[1])
+		list_content[index].button_hotspot = {}
+		item_styles[index] = copy_without_parents(item_styles[1])
+	end
+
+	-- The list's pass counts its items the first time it draws, so it has to count them again.
+	local element = widget.element
+
+	for i, pass in ipairs(element.passes) do
+		if pass.pass_type == "list_pass" and pass.content_id == "list_content" then
+			element.pass_data[i].num_list_elements = nil
+		end
+	end
+end
+
+mod:hook("HeroViewStateAchievements", "_populate_tab", function (func, self, widget, categories)
+	add_list_items(widget, #categories)
+	func(self, widget, categories)
+
 	local fits_one_line = book.category ~= nil and categories == book.category.categories
 
 	for _, item_style in ipairs(widget.style.list_style.item_styles) do
@@ -396,12 +440,20 @@ mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 				style.icon.texture_size = LEVEL_PICTURE_SIZE
 				style.icon.offset = { LEVEL_PICTURE_OFFSET[1], LEVEL_PICTURE_OFFSET[2], style.icon.offset[3] }
 
-				-- The widget's own passes, made for this entry, so changing the icon's draw changes no other entry's
-				for _, pass in ipairs(widget.element.passes) do
+				-- Every entry's widget has the same list of passes, the definition's. This entry gets a list of its own,
+				-- with its own icon pass, so no other entry's icon is drawn differently.
+				local passes = {}
+
+				for i, pass in ipairs(widget.element.passes) do
 					if pass.pass_type == "texture" and pass.style_id == "icon" then
+						pass = table.shallow_copy(pass)
 						pass.pass_type = "custom_content_level_picture"
 					end
+
+					passes[i] = pass
 				end
+
+				widget.element.passes = passes
 			end
 
 			for _, style_id in ipairs(REWARD_STYLES) do

@@ -223,30 +223,28 @@ mod:hook(LobbyHost, "set_lobby_data", function (func, self, lobby_data_table, ..
 	return func(self, lobby_data_table, ...)
 end)
 
--- A client takes the host's order when it joins the lobby, before it connects to the game.
-mod:hook(LobbyClient, "update", function (func, self, ...)
-	local old_state = self.state
+-- A client takes the host's order when it starts to connect to the host's game. It has left its own game by then.
+-- It joins the host's lobby earlier, while it is still in its own game, and that join can still fail.
+mod:hook("NetworkClient", "init", function (func, self, server_peer_id, wanted_profile_index, wanted_party_index,
+	clear_peer_states, lobby_client, ...)
+	local host_lookups = {}
 
-	func(self, ...)
-
-	if self.state == LobbyState.JOINED and old_state ~= LobbyState.JOINED then
-		local host_lookups = {}
-
-		for lookup_name in string.gmatch(self:lobby_data(HOST_LOOKUPS_KEY) or "", "[^,]+") do
-			host_lookups[lookup_name] = true
-		end
-
-		table.clear(current_orders)
-
-		for _, group in ipairs(groups(host_lookups)) do
-			local key = lobby_data_key(group)
-			local host_list = (key == "custom_content" or host_lookups[group.lookups[1]]) and self:lobby_data(key) or ""
-
-			use_order(group, host_order(group, host_list))
-		end
-
-		mod:info("Custom levels follow the host's order: %s", table.concat(current_orders.custom_content, ", "))
+	for lookup_name in string.gmatch(lobby_client:lobby_data(HOST_LOOKUPS_KEY) or "", "[^,]+") do
+		host_lookups[lookup_name] = true
 	end
+
+	table.clear(current_orders)
+
+	for _, group in ipairs(groups(host_lookups)) do
+		local key = lobby_data_key(group)
+		local host_list = (key == "custom_content" or host_lookups[group.lookups[1]]) and lobby_client:lobby_data(key) or ""
+
+		use_order(group, host_order(group, host_list))
+	end
+
+	mod:info("Custom levels follow the host's order: %s", table.concat(current_orders.custom_content, ", "))
+
+	return func(self, server_peer_id, wanted_profile_index, wanted_party_index, clear_peer_states, lobby_client, ...)
 end)
 
 return {
