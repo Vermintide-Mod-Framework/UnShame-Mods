@@ -1079,6 +1079,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   other by command collapses it at once, and starts the 45 seconds.
   `warehouse` first put no barrels in (2026-12-13): a socket's `num_open_sockets` starts at 0 and only goes down
   (`ObjectiveSocketUnitExtension`), so the open sockets are `num_sockets` minus `num_closed_sockets`.
+  An area collapses when the last living player walks out of its player check volume (`all_alive_players_outside`
+  only checks on an exit), so an area completed from outside never collapsed. The command now also fires the area's
+  collapse event (`docks_shipyard_collapse`, `docks_warehouse_collapse`), as the user said (2026-12-13).
   - [ ] For the user in the game: both areas complete and collapse as in play.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user

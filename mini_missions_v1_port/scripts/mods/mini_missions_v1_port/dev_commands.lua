@@ -112,12 +112,18 @@ local function complete_waterfront_objective(waterfront_key, area)
 		end
 	else
 		mod:echo("Give shipyard or warehouse.")
+		return
 	end
+
+	-- The level's flow collapses an area when the last player walks out of it, which an area completed from outside
+	-- never has, so the command collapses it.
+	Level.trigger_event(LevelHelper:current_level(Managers.world:world("level_world")), "docks_" .. area .. "_collapse")
 end
 
 return function (waterfront_key)
-	mod:command("waterfront_objective", "shipyard | warehouse - completes that area's objective on Waterfront: breaks "
-		.. "the shipyard's support pillars, or puts the barrels in the warehouse's sockets. Host only", function (area)
+	mod:command("waterfront_objective", "shipyard | warehouse - completes that area's objective on Waterfront and "
+		.. "collapses it: breaks the shipyard's support pillars, or puts the barrels in the warehouse's sockets. Host only",
+		function (area)
 		complete_waterfront_objective(waterfront_key, area)
 	end)
 end
