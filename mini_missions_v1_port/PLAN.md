@@ -1061,8 +1061,13 @@ asked for each level's name, description, icon, loading screen and other meta to
   ends it when the second does (at 2). Vermintide 1's goal missions kept their start and end time; Vermintide 2's keep
   none, so the host notes the game time in `MissionSystem.start_mission` and `end_mission` for that mission, and checks
   it when the level is completed.
-  - [ ] For the user in the game: escaping both within 45 seconds on Champion counts the Champion one, and slower
-    doesn't.
+  When the second warehouse is escaped in time on Champion or higher, the host posts the game's own timed challenge
+  message to every player's chat ("'%s' objectives achieved. Finish the level to complete the challenge.",
+  `finish_level_to_complete_challenge`), once for each achievement the difficulty counts, as the Screaming Bell's timed
+  challenge does (the user asked, 2026-12-13). The game shows it for achievements marked `display_completion_ui` once
+  their stat is met mid-level; Custom Missions' achievements only count on the win, so the mod sends it.
+  - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
+    Champion one on the win, and slower does neither.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
   (2026-12-02).

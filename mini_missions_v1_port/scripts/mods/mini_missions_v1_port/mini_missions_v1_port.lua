@@ -145,10 +145,39 @@ local WATERFRONT_ACHIEVEMENT_DIFFICULTIES = {
 }
 local WATERFRONT_ESCAPE_SECONDS = 45
 
+-- The text ids of Waterfront's achievements' names, for the chat message when the warehouses are escaped in time
+local WATERFRONT_ACHIEVEMENT_NAMES = {
+	coordinated_assault_champion = "achievement_vt1_coordinated_assault_champion",
+	coordinated_assault_legend = "achievement_vt1_coordinated_assault_legend",
+}
+
+-- The ids of a level's achievements whose difficulty the game is on or above, easiest first
+local function achievements_for_difficulty(achievement_difficulties)
+	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
+	local ids = {}
+
+	for id, difficulty in pairs(achievement_difficulties) do
+		if difficulty_rank >= DifficultySettings[difficulty].rank then
+			ids[#ids + 1] = id
+		end
+	end
+
+	table.sort(ids, function (a, b)
+		return DifficultySettings[achievement_difficulties[a]].rank < DifficultySettings[achievement_difficulties[b]].rank
+	end)
+
+	return ids
+end
+
 -- The level's flow starts the hidden mission waterfront_speed_run when the first warehouse collapses, and ends it when
 -- the second does. Vermintide 1's goal missions kept how long they ran, and its achievements read that. Vermintide 2's
 -- don't, so the host notes the game time when it starts and ends, with the mission system of that game.
 local waterfront_speed_run = {}
+
+local function warehouses_escaped_in_time()
+	return waterfront_speed_run.ended ~= nil and
+		waterfront_speed_run.ended - waterfront_speed_run.started <= WATERFRONT_ESCAPE_SECONDS
+end
 
 mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
 	if self.is_server and mission_name == "waterfront_speed_run" then
@@ -158,9 +187,21 @@ mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
 	end
 end)
 
+-- When the second warehouse is escaped in time, every player's chat says so, as the game's own timed challenges do
+-- ("finish_level_to_complete_challenge"), once for each achievement the difficulty counts. The achievements are counted
+-- when the level is won.
 mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
-	if self.is_server and mission_name == "waterfront_speed_run" and waterfront_speed_run.mission_system == self then
-		waterfront_speed_run.ended = Managers.time:time("game")
+	if not self.is_server or mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
+		return
+	end
+
+	waterfront_speed_run.ended = Managers.time:time("game")
+
+	if warehouses_escaped_in_time() then
+		for _, id in ipairs(achievements_for_difficulty(WATERFRONT_ACHIEVEMENT_DIFFICULTIES)) do
+			Managers.chat:send_system_chat_message(1, "finish_level_to_complete_challenge",
+				WATERFRONT_ACHIEVEMENT_NAMES[id], true, true)
+		end
 	end
 end)
 
@@ -168,18 +209,13 @@ end)
 local function warehouses_escaped_together()
 	local mission_system = Managers.state.entity:system("mission_system")
 
-	return waterfront_speed_run.mission_system == mission_system and waterfront_speed_run.ended ~= nil and
-		waterfront_speed_run.ended - waterfront_speed_run.started <= WATERFRONT_ESCAPE_SECONDS
+	return waterfront_speed_run.mission_system == mission_system and warehouses_escaped_in_time()
 end
 
 -- Counts a level's achievements whose difficulty the game is on or above
 local function increment_difficulty_achievements(level, achievement_difficulties)
-	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
-
-	for id, difficulty in pairs(achievement_difficulties) do
-		if difficulty_rank >= DifficultySettings[difficulty].rank then
-			level:increment_achievement(id)
-		end
+	for _, id in ipairs(achievements_for_difficulty(achievement_difficulties)) do
+		level:increment_achievement(id)
 	end
 end
 
