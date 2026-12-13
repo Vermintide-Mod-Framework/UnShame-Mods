@@ -1,320 +1,838 @@
 # Custom Missions: test plan
 
-Every check for this mod in the game. None of them has been run unless it says so. Each case says what is needed, what
-to do, and what should happen. The texts in quotes are the ones the game shows. How each thing works is in `PLAN.md`.
+Nothing here has been run yet. Tick a box when you see what it says.
 
-## What is needed
+The plan is split into sessions. A session is one sitting with one set of mods, so you set up once and work down
+the list.
 
-- **Custom Missions Support**, this mod.
-- **Custom Levels Testing**: 20 test missions in five groups, a Testing Level, and fake achievements. Its groups are
-  Campaign 1 (a part row), Campaign 2 (two missions and a hidden one), Campaign 3 (nine missions and a name too long for
-  one line), Campaign 4 (one mission and the Testing Level) and Campaign 5 (a full row, sorted by `group_order`). Each
-  test mission has none to five achievements: a plain one, one counted to 10, one with three parts, one with a name
-  too long for a line and no description, and one with a description of several lines. Test missions 6, 12 and 18
-  have all five.
-- **Vermintide 1 Mini-Missions**: Well Watch and Waterfront, with two achievements each.
-- **Red Moon Inn**, for the custom hub cases.
-- **Developer Tools**, for the chat commands `/achievement` and `/waterfront_objective`.
+## The mods
 
-## One player
+| Name here | Mod |
+| --- | --- |
+| Custom Missions | Custom Missions Support |
+| Mini-Missions | Vermintide 1 Mini-Missions: Well Watch and Waterfront |
+| Test Missions | Custom Levels Testing: Test Mission 1 to 20 and the Testing Level |
+| Red Moon Inn | Red Moon Inn, with its Replace The Keep setting |
+| Developer Tools | Needed for the chat commands |
 
-### The map
+## The players
 
-- **S1. The area tile.** With a mission mod on. The Custom Missions tile is right of the area grid, the size of the
-  Campaign tile, with "Custom Missions" under it and its own picture inside the frame. The frame shows the lowest
-  difficulty every shown mission was beaten on. Hovering it plays its music and shows the map's 3D background with no
-  video.
-- **S2. No mission mods.** With only this mod on. The tile is still there, with the plain frame. Picking it, with the
-  mouse or a gamepad, opens a pop-up titled "No Custom Missions Found": "To play custom missions, subscribe to a mission
-  mod on the Steam Workshop, enable it in the launcher and put it below the Custom Missions Support mod." The mission
-  screen doesn't open. Open Workshop opens the game's Workshop page in the Steam overlay and closes the pop-up. Back
-  only closes it. The tile can be picked again after either. Nothing behind the pop-up reacts while it is open.
-- **S3. Only hidden missions.** With a mission mod whose missions are all hidden. The same as S2.
-- **S4. The mission screen.** With Custom Levels Testing. The missions are in rows by group, four to a row and four
-  rows to a page, the groups in order of their names. Campaign 1 is a part row. Campaign 2 shows two missions, not its
-  hidden one. Campaign 3 takes three rows and continues on the second page under its name again. Campaign 5's missions
-  are in reverse order of their keys. The pager sits under the bottom row and both arrows work.
-- **S5. A long group name.** Campaign 3's name is moved left, split into lines, and cut short on the third.
-- **S6. Missions without a picture or a description.** They show the game's generic mission picture and an empty
-  description.
-- **S7. Hidden levels.** Mini-Missions shows Well Watch and Waterfront only: Wheat and Chaff, Black Powder and Man the
-  Ramparts are hidden. Red Moon Inn's inn isn't on the map.
+| Name here | Has |
+| --- | --- |
+| **Everything** | Custom Missions, Mini-Missions, Test Missions |
+| **Mini only** | Custom Missions, Mini-Missions |
+| **No missions** | Custom Missions only |
+| **No mod** | The modded realm without Custom Missions |
 
-### The mission panel
+So a Test Mission is a mission that Mini only doesn't have, and Well Watch is one that both Everything and Mini only
+have.
 
-- **S8. What it shows.** For the mission under the cursor: its name and description, the completed difficulty, and
-  "Completed With" with the careers it was beaten with. A mission that spawns painting scraps shows the scrap counter
-  as "0/30".
-- **S9. The Mod Page button.** In the panel's top right corner, for a mission whose key has a Workshop id. It lights up
-  under the cursor with the tooltip "Open Workshop Page", and opens the mission's mod's Workshop page in the Steam
-  overlay. It is hidden with a gamepad.
-- **S10. The Challenges button.** Under the Mod Page button, only for a mission with achievements. The skull book, with
-  "X/Y" left of it: how many of the mission's achievements are complete, of how many it has. The count is white, and
-  green when all are complete. Hovering the count or the book turns the count orange and makes the book glow, with the
-  tooltip "Okri's Challenges". Empty space left of the count doesn't react. Clicking either opens Okri's Challenges at
-  the mission's group. It is hidden with a gamepad. A mission without achievements has no button and no count.
-- **S11. The difficulty window, the play button and the vote** work as for the game's missions.
+---
 
-### Okri's Challenges
+# Part 1: one player
 
-- **S12. The category.** There is a Custom Missions category, with a part for each of the map's groups that has
-  achievements, in the map's order. A part lists its missions' achievements in the missions' order. The summary page
-  doesn't count them.
-- **S13. A long group name.** Campaign 3's name stays on one line, smaller, and doesn't run over the next part. After
-  opening another category and coming back, the game's own part names look as they always do.
-- **S14. An entry.** The mission's map picture is in the icon frame's opening, cut to its octagon: it doesn't cover the
-  frame's border, and no black shows in the opening's corners. There is no reward box on the right. An achievement
-  with a goal of 1 has no progress bar. The one counted to 10 has a bar with its count.
-- **S15. Scrolling.** An entry scrolled half out of the list is cut off at the list's edge, its picture included.
-- **S16. Parts.** The achievement with three parts shows a bar with how many are done, and opens to list First Part,
-  Second Part and Third Part, each checked once done.
-- **S17. Long texts.** The long name and the long description fit their entry as the game's own long ones do.
-- **S18. A complete one.** It shows the game's banner with "Completed", has no claim button, and sits below the ones
-  that aren't complete.
-- **S19. The test command.** `/achievement <level> <id>` completes one, or clears it if it is complete. With a number
-  it sets the count. For the one with parts, with a part's id it marks that part done or not done. The book shows the
-  change when it next opens, and the map's count follows.
-- **S20. The game's own entries** look and work as before: icons, rewards and claiming.
+## Session 1: no mission mods
 
-### Playing a mission
+**Mods on:** Custom Missions only.
 
-- **S21. Starting.** Picking a custom mission starts the game's vote. The mission's own loading screen shows, and the
-  level loads.
-- **S22. Ending.** Standing in the end area once the level's flow has turned it on wins the level after 3 seconds.
-  Stepping out starts the countdown over. Before the flow has turned the area on, standing in it does nothing.
-- **S23. The end screens.** The victory screen shows the mission's picture, its name and its group's name. The score
-  screen draws the mission's own picture without a crash.
-- **S24. The win is recorded.** Back in the keep, the mission panel shows the completed difficulty and the career, and
-  the area tile's frame follows.
-- **S25. It is kept.** The win is still there after restarting the game, from the `custom_content` save file. Whether
-  that file is in AppData or in Steam's cloud folder tells whether `Cloud.enabled()` is true.
-- **S26. A loss records nothing.** After losing, or leaving part way, the mission is no more complete than before.
-- **S27. Painting scraps.** Three spawn on each Mini-Missions level. Picking one up and winning raises the mission
-  panel's counter and counts toward the painting achievements in the quest book, and their rewards can be claimed.
-  Note what picking one up and then losing or leaving does, and compare with one of the game's own missions: it should
-  be the same.
+### 1.1 The tile is still on the map
 
-### Achievements in missions
+1. Open the map.
 
-- **S28. Counted on the win.** Well Watch, won on Champion without a well poisoned: "Not On Your Watch (Champion)" is
-  complete, and still after a restart. A well poisoned, or a win on Veteran, completes neither. A win on Legend or
-  Cataclysm completes both.
-- **S29. Counted during the mission.** Waterfront on Champion, with both warehouses escaped within 45 seconds
-  (`/waterfront_objective shipyard`, then the warehouse by hand, makes this possible alone). The chat says
-  "'Coordinated Assault (Champion)' objectives achieved. Finish the level to complete the challenge." After the win it
-  is complete. On Legend both achievements get a message and both complete.
-- **S30. Too slow.** More than 45 seconds apart: no message, and nothing is complete after the win.
-- **S31. Lost after the message.** As S29, then the mission is lost. It is not complete, and still isn't after a
-  restart.
-- **S32. Left after the message.** As S29, then leaving for the keep. It is not complete.
-- **S33. Already complete.** With "Coordinated Assault (Champion)" complete, escaping in time on Champion gives no
-  message.
+- [ ] The Custom Missions tile is right of the other areas, with a plain frame.
 
-### Reloading the mods
+### 1.2 Picking it opens the pop-up
 
-- **S34. In the keep.** Reloading the mods with the map closed, then opening it: the tile, the missions and their
-  pictures are back, and nothing crashes. The same with Okri's Challenges: the category is back.
-- **S35. The achievement manager.** Reloading the mods several times, in the keep and inside a custom mission, doesn't
-  crash (it crashed once, on a custom achievement taken out during the reload). After a reload inside Waterfront,
-  escaping in time still gives the chat message.
-- **S36. Progress.** After a reload, the completed difficulties and achievements are as before.
+1. Click the tile.
 
-## Two or more players
+- [ ] A pop-up opens. The mission screen doesn't.
+- [ ] Its title is "No Custom Missions Found".
+- [ ] Its text is "To play custom missions, subscribe to a mission mod on the Steam Workshop, enable it in the launcher
+      and put it below the Custom Missions Support mod."
+- [ ] Its buttons are "Open Workshop" and "Back".
+- [ ] Clicking on the map behind the pop-up does nothing.
 
-Every case from the plan's part 2, and from what the host does for the clients in its parts 4 and 6.
+### 1.3 The buttons
 
-### The players
+1. Press Back.
+2. Click the tile again, and press Open Workshop.
 
-- **Full**: this mod, mission mod A and mission mod B (for example Vermintide 1 Mini-Missions and Custom Levels Testing).
-- **Only A**: this mod and mission mod A.
-- **No missions**: this mod and no mission mod.
-- **Without the mod**: the modded realm without this mod.
-- **Hub**: this mod and Red Moon Inn, with Replace The Keep on or off as the case says.
+- [ ] Back closes the pop-up.
+- [ ] The tile opens the pop-up again.
+- [ ] Open Workshop opens Vermintide 2's Workshop page in the Steam overlay, and closes the pop-up.
 
-The host's log says "The lobby has the game's hash" or "The lobby has the second hash" each time its lobby's hash
-changes. A client's log says "Custom levels follow the host's order: ..." when it joins a lobby.
+### 1.4 With a gamepad
 
-### Finding lobbies
+1. Pick the tile with the gamepad's confirm button.
 
-- **M1. Different mission mods, in the keep.** Host: Only A, in the keep, no mission picked. Client: Full. The client
-  sees the host's lobby in the lobby browser and joins it. The same with the host Full and the client Only A, and with
-  a No missions client.
-- **M2. Without the mod, host in the keep.** Host: Full, in the keep, no mission picked. Client: Without the mod. The
-  host's log says the game's hash. The client sees the lobby and joins it.
-- **M3. Without the mod, host on a custom mission.** Host: Full, playing a custom mission. Client: Without the mod. The
-  host's log says the second hash. The client doesn't see the lobby in the browser or through quickplay, and doesn't
-  crash in the browser. A friend join or an invite fails with the game's own hash mismatch popup.
-- **M4. Without the mod, custom mission picked.** Host: Full, in the keep, with a custom mission picked on the map but
-  not started. The same as M3. When the host picks a game mission again, the log says the game's hash and the client
-  sees the lobby again.
-- **M5. With the mod, second hash.** Host: Full, on a custom mission of mod A. Client: Only A. The client sees the
-  lobby in the browser with the mission's name and picture, and joins it from the browser, through quickplay, by
-  invite and from the friends list.
-- **M6. Quickplay leaves out missing missions.** Host: Full, on a custom mission of mod B. Client: Only A, searching
-  with quickplay. Quickplay never picks that lobby.
+- [ ] The same pop-up opens.
 
-### The level order
+### 1.5 Only hidden missions
 
-- **M7. Same mods.** Host and client: Full. The client's log lists the host's levels in the host's order. A custom
-  mission started by vote loads for both.
-- **M8. Client lacks some of the host's levels.** Host: Full. Client: Only A. The client's log lists the host's levels
-  with `custom_content_missing_<n>` in the slots of mod B's levels. A mission of mod A started by vote loads for both,
-  and it is the mission that was picked.
-- **M9. Client has more than the host.** Host: Only A. Client: Full. The client's log lists the host's levels first,
-  then mod B's. A mission of mod A started by either player loads for both.
-- **M10. Host has none.** Host: No missions. Client: Full. The client joins, and the game's own missions start by vote
-  as usual.
-- **M11. The level's other names.** Host: Full. Client: Only A. On a mission of mod A that has terror events, missions,
-  locations and its own network names (Well Watch): the client sees the objectives and their counters, the location
-  names, the wells' health bars and a destroyed well's poison cloud, and hordes come when the host's events call them.
-  Nothing errors on either side.
-- **M12. Hosting after being a client.** Client: Only A, after leaving a Full host. It hosts its own game, and a third
-  player with the same mods joins. The new host's lobby lists its own levels, sorted by key, and a custom mission
-  loads for both.
-- **M13. Host migration.** Host: Full, with two clients, in the keep. The host leaves. One client becomes the host, and
-  the other follows the new host's order (its log lists it). A custom mission both have starts and loads for both.
-- **M14. A level mod that doesn't use this mod.** Host and client both have it, in the same load order, plus mission
-  mods through this mod. Its level and the custom missions all load for both.
+**Mods on:** Custom Missions and Red Moon Inn. Its inn is a hidden level.
 
-### Who has which missions
+1. Click the tile.
 
-- **M15. Told on joining.** Host: Full. Client: Only A, joining. From then on the host refuses votes for mod B's
-  missions and allows mod A's (M19 and M20). No vote is needed to find out: the lists are sent when the players meet.
-- **M16. A long list.** Host: Full, with more than 400 characters of level keys (Custom Levels Testing's 21 levels are
-  enough). Client: Full. The list arrives in parts, and a vote for the last level by key order is allowed.
-- **M17. A player leaves.** Host: Full, with an Only A client who then leaves. A vote for a mission of mod B is allowed
-  again.
-- **M18. A player without the mod.** Host: Full, in the keep. Client: Without the mod, joined while the lobby had the
-  game's hash. The host's vote for any custom mission is refused, naming that player.
+- [ ] The same pop-up opens.
 
-### Votes
+### 1.6 Okri's Challenges
 
-- **M19. Host votes for a mission a client lacks.** Host: Full. Client: Only A. The host picks a mission of mod B on
-  the map and starts it. No vote starts. The host gets the game's refused vote popup: "These players don't have this
-  mission:" and the client's name under it. Nothing happens for the client.
-- **M20. Everyone has it.** Host: Full. Client: Only A. The host starts a mission of mod A. The vote runs as for a game
-  mission, and the mission starts when it passes.
-- **M21. A client votes for a mission another client lacks.** Host: Full. Clients: one Full, one Only A. The Full
-  client starts a mission of mod B. The host refuses it, and the client who started it gets the popup naming the Only
-  A client.
-- **M22. A client votes for a mission the host lacks.** Host: Only A. Client: Full. The client starts a mission of mod
-  B from the map. The client gets the popup "The host doesn't have this mission." Nothing is sent, and the host
-  carries on. A mission of mod A from the same client still goes to a vote.
-- **M23. A client votes with a host without the mod.** Host: Without the mod. Client: Full. The same as M22 for every
-  custom mission, and the host doesn't crash.
-- **M24. Bots don't count.** Host: Full, alone with bots. Every custom mission starts.
-- **M25. The vote for the next level.** Where a mode votes for the next level by `level_key`: the same refusals as M19
-  and M21.
+1. Open Okri's Challenges.
 
-### The lobby browser
+- [ ] There is no Custom Missions category.
 
-- **M26. A lobby on a mission the player lacks.** Host: Full, on a mission of mod B that has a Workshop id. Client:
-  Only A, in the lobby browser. The lobby is listed with "Mission Not Downloaded" as its mission. Its details show the
-  same name, the game's generic mission picture and "playing" as its status. The join button says "Download".
-- **M27. Download.** In M26, the client presses Download. The mission's Workshop page opens in the Steam overlay, and a
-  popup with the game's "needs restart" title says "Restart the game after subscribing to the mod on Steam Workshop."
-  with an OK button. The client doesn't join.
-- **M28. A lobby with the missing mission picked.** Host: Full, in the keep with a mission of mod B picked. Client:
-  Only A. Listed as in M26, with the keep's status.
-- **M29. A mission without a Workshop id.** Host: on a custom mission whose key has no Workshop id (a mod that was
-  never uploaded). Client: without that mod. The lobby is not listed, as before this mod.
-- **M30. A lobby on a mission the player has.** Host: Full, on a mission of mod A. Client: Only A. Listed with the
-  mission's own name and picture, and the join button says "Join".
-- **M31. The browser's filters.** In M26, the lobby stays listed or is left out by the browser's filters (joinable,
-  difficulty, distance) as a lobby in the keep would be.
-- **M32. Without the mod.** Client: Without the mod, with a second-hash lobby nearby. The lobby isn't listed and the
-  browser doesn't crash (M3).
+---
 
-### Joining
+## Session 2: the map and the book
 
-- **M33. Friend join to a host on a mission the player lacks.** Host: Full, on a mission of mod B. Client: Only A,
-  joining from the friends list. The join fails with the popup "You don't have the mission this game is on." and the
-  chat says "Couldn't join: you don't have the host's mission." The client stays where it was.
-- **M34. Invite, the same.** The host invites the client in M33. The same popup and chat message.
-- **M35. The missing mission is only picked.** Host: Full, in the keep with a mission of mod B picked. Client: Only A,
-  by friend join or invite. The same as M33.
-- **M36. Joining a mission the player has.** Host: Full, on a mission of mod A, in progress. Client: Only A, by friend
-  join, invite, browser and quickplay. The client loads the mission's package and joins the game in progress.
+**Mods on:** Custom Missions, Mini-Missions, Test Missions, Red Moon Inn, Developer Tools.
 
-### A client in a level it doesn't have
+### 2.1 The area tile
 
-- **M37. The host loads it anyway.** Host: Full, with an Only A client in the keep. The host loads a mission of mod B
-  without a vote, with a chat command of a development mod. The client doesn't load the level and doesn't crash. It
-  leaves the game, and its chat says "You left the game: the host started a mission you don't have. It is Workshop
-  item <id>." once. The host carries on alone.
-- **M38. No Workshop id.** As M37 with a level whose key has no Workshop id. The chat says "You left the game: the host
-  started a mission you don't have."
-- **M39. Back in its own keep.** After M37 the client is in its own keep, hosts its own lobby with its own level
-  order, and can join other games.
+1. Open the map and hover the Custom Missions tile.
 
-### Playing a custom mission together
+- [ ] It is right of the other areas, the size of the Campaign tile.
+- [ ] "Custom Missions" is written under it.
+- [ ] Its picture sits inside its frame.
+- [ ] Hovering it plays its music.
+- [ ] The background is the map's 3D scene, with no video.
 
-- **M40. Loading.** Host and client both have the mission. Both see the mission's own loading screen. Each loads the
-  mission's package itself, and the client gets into the level even when it loads slower than the host.
-- **M41. Ending.** All players stand in the end area once the level's flow has turned it on. The level is won after
-  the 3-second countdown, for everyone at once. If one player steps out, the countdown starts over. Before the flow
-  has turned the area on, standing in it does nothing.
-- **M42. The end screens.** After a win, both see the mission's name and group on the end screen and the mission's own
-  picture on the score screen, without a crash.
-- **M43. A player joins part way.** A client with the mission joins while it is running. It loads in, sees the current
-  objectives and what the level's flow has already changed, and can finish the mission.
-- **M44. A client leaves part way.** The host and the other players carry on, and the mission can be won.
-- **M45. The host leaves part way.** The clients get the game's own host migration or return to their keeps, without a
-  crash from the custom level.
-- **M46. The second hash while playing.** The host's log says the second hash from the moment the mission is picked
-  until the host is back in the keep with a game mission or none picked.
+### 2.2 The mission screen
 
-### Progress and achievements
+1. Click the tile.
 
-- **M47. The win is recorded for each player.** Host and client win a custom mission on Champion. Back in the keep,
-  each one's own map shows the mission completed on Champion with their own career. Each has it after restarting the
-  game.
-- **M48. A client's win under another host's order.** As M47 with the client lacking some of the host's levels (M8).
-  The client's record is for the mission that was played, not another one.
-- **M49. An achievement counted on the win.** Well Watch, won on Champion without a well poisoned. "Not On Your Watch
-  (Champion)" is complete for the host and for every client, in each one's Okri's Challenges, and still after a
-  restart.
-- **M50. An achievement counted during the mission.** Waterfront on Champion, both warehouses escaped within 45
-  seconds. Each player who hasn't completed "Coordinated Assault (Champion)" gets the chat message "'Coordinated
-  Assault (Champion)' objectives achieved. Finish the level to complete the challenge." in their own chat. A player
-  who has completed it gets no message. After the win it is complete for all of them.
-- **M51. Lost after the message.** As M50, then the party loses. The achievement is not complete for anyone, and after
-  a restart it still isn't.
-- **M52. Left after the message.** As M50, then a client leaves before the end. It is not complete for that client.
-- **M53. Only the host counts.** In M50 the count goes up by one for each player, not once for each machine that saw
-  the escape.
-- **M54. Joined after it was counted.** A client joins Waterfront after the warehouses were escaped in time, and the
-  party wins. Note whether the achievement is complete for that client: the host sends the count once, to the clients
-  in the game at that moment.
-- **M55. Parts.** On a test mission with the achievement with three parts, the host marks parts with `/achievement` or
-  the level counts them. Each player's entry lists the parts with the done ones checked, and it is complete once all
-  three are.
-- **M56. Painting scraps.** A player picks up a painting scrap on a custom mission. Note whose scrap counter goes up,
-  and compare with one of the game's own missions: it should be the same.
+- [ ] Missions are in rows by group, four to a row.
+- [ ] The groups are in order of their names.
+- [ ] Campaign 1 is a row with three missions.
+- [ ] Campaign 2 shows Test Mission 4 and 5. Test Mission 6 is hidden.
+- [ ] Campaign 3 takes three rows.
+- [ ] Campaign 5's missions run from Test Mission 20 down to 17.
+- [ ] Mini-Missions shows Well Watch and Waterfront only.
+- [ ] Red Moon Inn's inn isn't shown.
 
-### A custom hub
+### 2.3 The pages
 
-- **M57. Replace The Keep off.** Host: Hub, with it off. In the keep and during a game mission the log says the game's
-  hash, and a Without the mod player sees and joins the lobby.
-- **M58. Replace The Keep on.** Host: Hub, with it on. The log says the second hash in the inn, with a game mission
-  picked, and during a game mission. A Without the mod player doesn't see the lobby. A player with this mod and Red
-  Moon Inn sees it and joins.
-- **M59. Turning it on and off.** The host turns Replace The Keep on and then off, in the keep. The log says the
-  second hash and then the game's.
-- **M60. A player with the mod but without the hub joins during a game mission.** Left as it is (the plan's part 2):
-  the lobby looks like any other, and when the host goes to the hub after the mission, the player leaves with the chat
-  message of M37.
-- **M61. The host turns the hub on with players in its game.** Left as it is (the plan's part 2): a player with this
-  mod and without the hub leaves with the chat message, and a player without this mod would crash.
+1. Use the pager under the bottom row.
 
-### Reloading mods during a game
+- [ ] A page holds four rows.
+- [ ] Campaign 3 continues on the second page, under its name again.
+- [ ] Both arrows work, and the page number follows.
 
-The code doesn't handle these, so they are here to see what happens. A reload puts a player's levels back in their own
+### 2.4 A long group name
+
+1. Look at Campaign 3's name, "Campaign 3 with a long name that does not fit on one line".
+
+- [ ] It is moved left, split into lines, and cut short on the third line.
+
+### 2.5 Missions without a picture or a description
+
+1. Hover Test Mission 5 or 10, which have no picture.
+2. Hover Test Mission 3 or 9, which have no description.
+
+- [ ] The ones without a picture show the game's generic mission picture.
+- [ ] The ones without a description show an empty one.
+
+### 2.6 The mission panel
+
+1. Hover Well Watch.
+
+- [ ] The panel shows its name and description.
+- [ ] It shows the difficulty it was beaten on.
+- [ ] "Completed With" shows the careers it was beaten with.
+- [ ] The painting scrap counter reads "0/30" before any scrap is found.
+
+### 2.7 The Mod Page button
+
+1. Hover the button in the panel's top right corner, then click it.
+
+- [ ] It lights up, with the tooltip "Open Workshop Page".
+- [ ] Clicking it opens Mini-Missions' Workshop page in the Steam overlay.
+- [ ] With a gamepad it is hidden.
+
+### 2.8 The Challenges button
+
+1. Hover Well Watch, then look under the Mod Page button.
+2. Hover the count, then the book.
+3. Hover the empty space left of the count.
+4. Click the count. Come back and click the book.
+
+- [ ] A skull book is there, with "0/2" left of it.
+- [ ] Hovering the count or the book turns the count orange and makes the book glow.
+- [ ] The tooltip is "Okri's Challenges".
+- [ ] The empty space left of the count does nothing.
+- [ ] Clicking the count opens Okri's Challenges at Mini-Missions' part.
+- [ ] Clicking the book does the same.
+- [ ] With a gamepad the button is hidden.
+
+### 2.9 Missions without challenges
+
+1. Hover Test Mission 1.
+
+- [ ] There is no book and no count.
+
+### 2.10 The Custom Missions category in the book
+
+1. Open Okri's Challenges and pick the Custom Missions category.
+
+- [ ] It has a part for each group that has challenges.
+- [ ] The parts are in the map's order.
+- [ ] A part lists its missions' challenges in the missions' order.
+- [ ] The summary page doesn't count them.
+
+### 2.11 A long group name in the book
+
+1. Look at Campaign 3's part.
+2. Open another category, then come back.
+
+- [ ] Its name stays on one line, in smaller letters.
+- [ ] It doesn't run over the next part.
+- [ ] The other categories' part names look as they always do.
+
+### 2.12 A challenge's entry
+
+1. Look at an entry of Well Watch.
+
+- [ ] Well Watch's map picture is in the icon frame.
+- [ ] The picture doesn't cover the frame's border.
+- [ ] No black shows in the corners inside the frame.
+- [ ] There is no box on the right.
+- [ ] There is no progress bar.
+
+### 2.13 Scrolling
+
+1. Scroll until an entry is half out of the list.
+
+- [ ] The entry is cut off at the list's edge, its picture too.
+
+### 2.14 A counted challenge
+
+1. Open Campaign 3's part and find "Counted Test Achievement".
+
+- [ ] It has a progress bar, at 0 of 10.
+
+### 2.15 A challenge with parts
+
+1. Find "Test Achievement With Parts" and click it.
+
+- [ ] It has a progress bar, at 0 of 3.
+- [ ] It opens to list First Part, Second Part and Third Part.
+- [ ] None is checked.
+
+### 2.16 Long texts
+
+1. Find the challenge with the long name, and the one with the long description.
+
+- [ ] Both fit their entry, as the game's own long ones do.
+
+### 2.17 The test command
+
+Test Mission 12 has all five test challenges.
+
+1. Type `/achievement test_mission_12 plain`.
+2. Reopen the book.
+3. Type `/achievement test_mission_12 counted 4`, and reopen the book.
+4. Type `/achievement test_mission_12 parts second`, and reopen the book.
+5. Type `/achievement test_mission_12 plain` again, and reopen the book.
+
+- [ ] After step 2, the plain one shows the banner "Completed" and has no claim button.
+- [ ] It has moved below the ones that aren't complete.
+- [ ] After step 3, the counted one's bar is at 4 of 10.
+- [ ] After step 4, the one with parts is at 1 of 3, and Second Part is checked.
+- [ ] After step 5, the plain one is not complete again.
+- [ ] The map's count for Test Mission 12 follows each change.
+
+### 2.18 All complete
+
+1. Complete both of Well Watch's challenges with `/achievement`.
+2. Hover Well Watch on the map.
+
+- [ ] The count reads "2/2" in green.
+
+Clear them again afterwards.
+
+### 2.19 The game's own challenges
+
+1. Look through the game's own categories.
+
+- [ ] Their icons, rewards and claim buttons are as before.
+
+---
+
+## Session 3: playing a mission
+
+**Mods on:** as session 2. Play alone, with bots.
+
+### 3.1 Starting
+
+1. Pick Well Watch on Champion and press Play.
+
+- [ ] The mission starts without a vote being refused.
+- [ ] Well Watch's own loading screen shows.
+- [ ] The level loads.
+
+### 3.2 The end area
+
+1. Play to the coach.
+2. Stand in the end area before the coach's door has closed.
+3. Once the door has closed, stand in it, step out after a second, and step back in.
+
+- [ ] Before the door closes, nothing happens.
+- [ ] After, the level is won 3 seconds after you step in.
+- [ ] Stepping out starts the 3 seconds over.
+
+### 3.3 The end screens
+
+- [ ] The victory screen shows Well Watch's picture, its name and its group's name.
+- [ ] The score screen shows Well Watch's picture and doesn't crash.
+
+### 3.4 The win is recorded
+
+1. Back in the keep, open the map and hover Well Watch.
+
+- [ ] It shows Champion as the completed difficulty.
+- [ ] "Completed With" shows the career you played.
+- [ ] The area tile's frame follows the lowest difficulty of all shown missions.
+
+### 3.5 The win is kept
+
+1. Restart the game and look again.
+
+- [ ] The win is still there.
+
+Note where the `custom_content` save file is: in AppData, or in Steam's cloud folder.
+
+### 3.6 A loss records nothing
+
+1. Start a mission you haven't beaten, and lose.
+2. Start it again, and leave for the keep part way.
+
+- [ ] After each, the mission is no more complete than before.
+
+### 3.7 Painting scraps
+
+1. On Well Watch, pick up a painting scrap and win.
+
+- [ ] Three scraps spawn on the level.
+- [ ] The mission panel's scrap counter went up.
+- [ ] The scrap counts toward the painting challenges in the book, and their rewards can be claimed.
+
+2. Pick one up and lose. Pick one up and leave.
+
+Note whether each counts. One of the game's own missions should do the same.
+
+### 3.8 Well Watch's challenges
+
+| Do | Champion one | Legend one |
+| --- | --- | --- |
+| Win on Champion, no well poisoned | complete | not |
+| Win on Champion, a well poisoned | not | not |
+| Win on Veteran, no well poisoned | not | not |
+| Win on Legend or Cataclysm, no well poisoned | complete | complete |
+
+- [ ] Each row gives what it says.
+- [ ] A completed one is still complete after restarting the game.
+
+### 3.9 Waterfront's challenge
+
+Clear Waterfront's challenges first. `/waterfront_objective shipyard` finishes the shipyard, so the warehouse can be
+done by hand within 45 seconds.
+
+1. On Champion, escape both warehouses within 45 seconds of each other.
+2. Win.
+
+- [ ] At the second escape, the chat says "'Coordinated Assault (Champion)' objectives achieved. Finish the level to
+      complete the challenge."
+- [ ] After the win, the Champion one is complete in the book.
+
+### 3.10 Waterfront, the other outcomes
+
+| Do | Message | Complete after |
+| --- | --- | --- |
+| Escape more than 45 seconds apart, and win | none | no |
+| Escape in time, then lose | yes | no |
+| Escape in time, then leave for the keep | yes | no |
+| Escape in time on Legend, and win | one for each | both |
+| Escape in time on Champion, with the Champion one complete | none | still complete |
+
+- [ ] Each row gives what it says.
+- [ ] After the lost one, it is still not complete after restarting the game.
+
+---
+
+## Session 4: reloading the mods
+
+**Mods on:** as session 2.
+
+### 4.1 In the keep
+
+1. Reload the mods with the map closed.
+2. Open the map, then Okri's Challenges.
+
+- [ ] Nothing crashes.
+- [ ] The tile, the missions and their pictures are back.
+- [ ] The Custom Missions category is back in the book.
+- [ ] Completed difficulties and challenges are as before.
+
+### 4.2 Several times
+
+1. Reload the mods five times in a row, in the keep.
+2. Do the same inside Waterfront.
+
+- [ ] Nothing crashes. It crashed here once, in the game's achievement manager.
+
+### 4.3 Waterfront after a reload
+
+1. Inside Waterfront, reload the mods, then escape both warehouses in time.
+
+- [ ] The chat message still comes.
+
+---
+
+# Part 2: two or more players
+
+Two lines in the logs help here:
+
+- The host's log says "The lobby has the game's hash" or "The lobby has the second hash" each time it changes. Players
+  without Custom Missions can only see a lobby with the game's hash.
+- A client's log says "Custom levels follow the host's order: ..." when it joins a lobby.
+
+## Session 5: the host has more missions than the client
+
+**Host:** Everything. **Client:** Mini only.
+
+### 5.1 Finding the host
+
+1. Host: stay in the keep with no mission picked.
+2. Client: open the lobby browser.
+
+- [ ] The client sees the host's lobby and can join it.
+
+### 5.2 The level order
+
+1. Client: join, then read the log.
+
+- [ ] The log lists the host's missions in order.
+- [ ] Each Test Mission's place holds `custom_content_missing_<number>`.
+
+### 5.3 A mission both have
+
+1. Host: pick Well Watch and press Play.
+
+- [ ] A vote runs, as for one of the game's missions.
+- [ ] Well Watch loads for both. It is Well Watch, not another mission.
+
+### 5.4 A mission the client doesn't have
+
+1. Host: pick a Test Mission and press Play.
+
+- [ ] No vote starts.
+- [ ] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
+- [ ] Nothing happens for the client.
+
+### 5.5 After the client leaves
+
+1. Client: leave.
+2. Host: pick a Test Mission and press Play.
+
+- [ ] The mission starts.
+
+### 5.6 Loading and playing Well Watch
+
+1. Start Well Watch together.
+
+- [ ] Both see Well Watch's loading screen.
+- [ ] The client gets into the level, even if it loads slower than the host.
+- [ ] The client sees the objectives and their counters.
+- [ ] The client sees the location names.
+- [ ] The client sees the wells' health bars.
+- [ ] The client sees a destroyed well's poison cloud.
+- [ ] Hordes come for both when the level calls them.
+- [ ] Neither log has an error.
+
+### 5.7 The end area with two players
+
+1. Once the coach's door has closed, both stand in the end area. One steps out and back in.
+
+- [ ] The level is won 3 seconds after both are in, for both at once.
+- [ ] Stepping out starts the 3 seconds over.
+
+### 5.8 After the win
+
+- [ ] Both see Well Watch's name and group on the victory screen.
+- [ ] Both see its picture on the score screen, with no crash.
+- [ ] Back in the keep, each one's own map shows Well Watch completed, with their own career.
+- [ ] The client's record is for Well Watch, not another mission.
+- [ ] Each still has it after restarting the game.
+
+### 5.9 Well Watch's challenge for both
+
+1. Win Well Watch on Champion with no well poisoned.
+
+- [ ] "Not On Your Watch (Champion)" is complete in the host's book.
+- [ ] It is complete in the client's book.
+- [ ] Both still have it after restarting the game.
+
+### 5.10 Waterfront's challenge for both
+
+Clear it for both first.
+
+1. On Champion, escape both warehouses within 45 seconds, and win.
+
+- [ ] At the second escape, each player gets the chat message in their own chat.
+- [ ] After the win it is complete for both.
+- [ ] Each player's count went up by one, not by two.
+
+### 5.11 Waterfront, one player already has it
+
+1. Complete it for the host only, with `/achievement`. Play 5.10 again.
+
+- [ ] The host gets no message. The client does.
+
+### 5.12 Waterfront, the other outcomes
+
+| Do | Complete for |
+| --- | --- |
+| Escape in time, then the party loses | nobody |
+| Escape in time, then the client leaves before the end | the host only |
+
+- [ ] Each row gives what it says.
+- [ ] After the lost one, nobody has it after restarting the game.
+
+### 5.13 Joining part way
+
+1. Host: start Well Watch alone.
+2. Client: join by friend join, by invite, from the lobby browser, and through quickplay.
+
+- [ ] Each way gets the client into the running mission.
+- [ ] The client sees the current objectives, and what has already changed in the level.
+- [ ] The mission can be finished.
+
+### 5.14 Leaving part way
+
+1. Client: leave during the mission.
+
+- [ ] The host carries on, and the mission can be won.
+
+### 5.15 The lobby browser, host on a Test Mission
+
+1. Host: start a Test Mission.
+2. Client: open the lobby browser and select the host's lobby.
+
+- [ ] The lobby is listed, with "Mission Not Downloaded" as its mission.
+- [ ] Its details show the same name and the game's generic mission picture.
+- [ ] Its status says it is playing.
+- [ ] The join button says "Download".
+- [ ] The browser's filters keep or drop it as they would a lobby in the keep.
+
+### 5.16 Download
+
+1. Client: press Download.
+
+- [ ] Test Missions' Workshop page opens in the Steam overlay.
+- [ ] A pop-up with the game's "needs restart" title says "Restart the game after subscribing to the mod on Steam
+      Workshop.", with an OK button.
+- [ ] The client doesn't join.
+
+### 5.17 The lobby browser, Test Mission only picked
+
+1. Host: in the keep, pick a Test Mission without starting it.
+2. Client: look at the lobby in the browser.
+
+- [ ] It is listed as in 5.15, but with the keep's status.
+
+### 5.18 The lobby browser, host on Well Watch
+
+1. Host: start Well Watch.
+2. Client: look at the lobby in the browser.
+
+- [ ] It shows Well Watch's own name and picture.
+- [ ] The join button says "Join".
+
+### 5.19 Friend join to a mission the client doesn't have
+
+1. Host: start a Test Mission.
+2. Client: join from the friends list.
+
+- [ ] The join fails with the pop-up "You don't have the mission this game is on."
+- [ ] The chat says "Couldn't join: you don't have the host's mission."
+- [ ] The client stays where it was.
+
+### 5.20 Invite, and a mission only picked
+
+1. Host: invite the client while on a Test Mission.
+2. Host: go to the keep, pick a Test Mission without starting it. Client: join from the friends list.
+
+- [ ] Both fail as in 5.19.
+
+### 5.21 Quickplay
+
+1. Host: start a Test Mission.
+2. Client: search with quickplay.
+
+- [ ] Quickplay never picks the host's lobby.
+
+### 5.22 The host loads a Test Mission anyway
+
+1. Both in the host's keep.
+2. Host: load a Test Mission with a chat command of a development mod, with no vote.
+
+- [ ] The client doesn't load the level and doesn't crash.
+- [ ] The client leaves the game.
+- [ ] Its chat says, once: "You left the game: the host started a mission you don't have. It is Workshop item
+      <number>."
+- [ ] The host carries on alone.
+
+### 5.23 After being sent away
+
+1. Client: now in its own keep, host a game. Have a third player with the same mods join.
+2. Start Well Watch.
+
+- [ ] The client's lobby lists its own missions, in order of their keys.
+- [ ] Well Watch loads for both.
+- [ ] The client can also join other games.
+
+---
+
+## Session 6: the client has more missions than the host
+
+**Host:** Mini only. **Client:** Everything.
+
+### 6.1 Finding and joining
+
+- [ ] The client sees the host's lobby in the browser and joins it.
+- [ ] The client's log lists the host's missions first, then the Test Missions.
+
+### 6.2 A mission both have
+
+1. Each player in turn picks Well Watch and presses Play.
+
+- [ ] A vote runs each time, and Well Watch loads for both.
+
+### 6.3 A mission the host doesn't have
+
+1. Client: pick a Test Mission on the map and press Play.
+
+- [ ] The client gets the pop-up "The host doesn't have this mission."
+- [ ] Nothing happens for the host, and it doesn't crash.
+
+---
+
+## Session 7: no missions on one side
+
+### 7.1 The host has none
+
+**Host:** No missions. **Client:** Everything.
+
+- [ ] The client joins.
+- [ ] The game's own missions start by vote as usual.
+- [ ] A Test Mission picked by the client gives the pop-up of 6.3.
+
+### 7.2 The client has none
+
+**Host:** Everything. **Client:** No missions.
+
+- [ ] The client sees the host's lobby in the keep and joins it.
+- [ ] Any custom mission picked by the host is refused, naming the client.
+
+---
+
+## Session 8: both have everything
+
+**Host:** Everything. **Client:** Everything.
+
+### 8.1 The level order
+
+- [ ] The client's log lists the host's missions, with no `custom_content_missing` in it.
+- [ ] A custom mission started by vote loads for both.
+
+### 8.2 A long list of missions
+
+The Test Missions' keys are longer than one message can carry, so the list is sent in parts.
+
+1. Host: start the mission whose key is last in order: the Testing Level.
+
+- [ ] The vote is allowed.
+
+### 8.3 A challenge with parts
+
+1. On a Test Mission with the challenge with parts, the host marks its parts with `/achievement`.
+
+- [ ] Each player's own book follows their own count.
+
+### 8.4 Painting scraps
+
+1. One player picks up a painting scrap on Well Watch.
+
+Note whose scrap counter goes up. One of the game's own missions should do the same.
+
+### 8.5 Joined after the challenge was counted
+
+1. Host: on Waterfront, escape both warehouses in time.
+2. Client: join after that. Win together.
+
+Note whether the challenge is complete for the client. The host sends the count once, to the players in the game at
+that moment.
+
+### 8.6 The host leaves part way
+
+1. Host: leave during a custom mission.
+
+- [ ] The client gets the game's host migration, or goes back to its keep.
+- [ ] Nothing crashes.
+
+---
+
+## Session 9: a player without Custom Missions
+
+### 9.1 The host is in the keep
+
+**Host:** Everything, in the keep, with no mission picked. **Client:** No mod.
+
+- [ ] The host's log says the game's hash.
+- [ ] The client sees the lobby and joins it.
+- [ ] Any custom mission the host picks is refused, naming the client.
+
+### 9.2 The host picks a custom mission
+
+**Client:** No mod, not in the host's game.
+
+1. Host: pick a custom mission on the map, without starting it.
+2. Client: open the lobby browser, and try quickplay.
+3. Host: pick one of the game's missions again.
+
+- [ ] After step 1, the host's log says the second hash.
+- [ ] The client doesn't see the lobby, and the browser doesn't crash.
+- [ ] Quickplay doesn't pick it.
+- [ ] After step 3, the log says the game's hash, and the client sees the lobby again.
+
+### 9.3 The host is on a custom mission
+
+1. Host: start a custom mission.
+2. Client: try a friend join, and an invite.
+
+- [ ] The host's log says the second hash from when the mission is picked until the host is back in the keep.
+- [ ] The client doesn't see the lobby.
+- [ ] The friend join and the invite fail with the game's own hash mismatch pop-up.
+
+### 9.4 The host doesn't have Custom Missions
+
+**Host:** No mod. **Client:** Everything.
+
+1. Client: pick any custom mission on the map and press Play.
+
+- [ ] The client gets the pop-up "The host doesn't have this mission."
+- [ ] The host doesn't crash.
+
+---
+
+## Session 10: three players
+
+### 10.1 A client starts a mission another client doesn't have
+
+**Host:** Everything. **Clients:** one Everything, one Mini only.
+
+1. The Everything client picks a Test Mission and presses Play.
+
+- [ ] No vote starts.
+- [ ] The client who started it gets the pop-up naming the Mini only client.
+
+### 10.2 The host leaves in the keep
+
+**Host:** Everything, with two clients, in the keep.
+
+1. Host: leave.
+
+- [ ] One client becomes the host.
+- [ ] The other's log lists the new host's order.
+- [ ] A custom mission both have starts and loads for both.
+
+---
+
+## Session 11: a custom hub
+
+**Host:** Custom Missions and Red Moon Inn.
+
+### 11.1 Replace The Keep off
+
+- [ ] In the keep, the host's log says the game's hash.
+- [ ] During one of the game's missions, it still does.
+- [ ] A No mod player sees the lobby and joins it.
+
+### 11.2 Replace The Keep on
+
+- [ ] In the inn, the log says the second hash.
+- [ ] With one of the game's missions picked, and during it, it still does.
+- [ ] A No mod player doesn't see the lobby.
+- [ ] A player with Custom Missions and Red Moon Inn sees it and joins.
+
+### 11.3 Turning it on and off
+
+1. In the keep, turn Replace The Keep on, then off.
+
+- [ ] The log says the second hash, then the game's.
+
+### 11.4 Left as it is
+
+These two are known and not handled.
+
+- A player with Custom Missions but without Red Moon Inn joins during one of the game's missions. When the host goes to
+  the inn afterwards, the player leaves with the chat message of 5.22.
+- The host turns Replace The Keep on while players are in its game. A player with Custom Missions and without Red Moon
+  Inn leaves with the chat message. A No mod player would crash.
+
+---
+
+## Session 12: other cases
+
+### 12.1 Bots
+
+**Host:** Everything, alone with bots.
+
+- [ ] Every custom mission starts.
+
+### 12.2 A level mod that doesn't use Custom Missions
+
+Both players have it, in the same load order, plus mission mods that do use Custom Missions.
+
+- [ ] Its level loads for both.
+- [ ] The custom missions load for both.
+
+### 12.3 A mission that was never uploaded
+
+**Host:** on a custom mission whose mod has no Workshop id. **Client:** without that mod.
+
+- [ ] The lobby is not listed in the client's browser.
+- [ ] If the host loads it with the client in its game, the client's chat says "You left the game: the host started a
+      mission you don't have.", with no Workshop item.
+
+### 12.4 The vote for the next level
+
+In a mode that votes for the next level:
+
+- [ ] A custom level a player doesn't have is refused as in 5.4.
+
+---
+
+## Session 13: reloading mods during a game
+
+The mod doesn't handle these. They are here to see what happens. A reload puts a player's missions back in their own
 order, and the host forgets which missions each player has.
 
-- **M62. A client reloads its mods.** Client: Full, with an Only A host, in the keep. After the reload, a mission of
-  mod A is started. Note whether it loads for both and is the right mission. The client's order then differs from the
-  host's where their lists differ.
-- **M63. The host reloads its mods.** Host: Full, with an Only A client. After the reload, the host starts a mission
-  of mod A, which both have. Note whether the vote is refused naming the client, and whether it is allowed again once
-  the client rejoins.
+### 13.1 The client reloads
+
+**Host:** Mini only. **Client:** Everything, in the host's keep.
+
+1. Client: reload the mods.
+2. Start Well Watch.
+
+Note whether it loads for both, and whether it is Well Watch.
+
+### 13.2 The host reloads
+
+**Host:** Everything. **Client:** Mini only, in the host's keep.
+
+1. Host: reload the mods.
+2. Host: pick Well Watch and press Play.
+3. If it is refused, have the client leave and join again, and try again.
+
+Note whether the vote is refused naming the client, and whether rejoining fixes it.
