@@ -41,15 +41,14 @@ local MOD_PAGE_HOVER_ICON = "icon_redirect_hover"
 -- The Challenges button sits under the Mod Page button, for a mission with achievements in Okri's Challenges, and
 -- opens the book at them. It is the skull book of the book's own buttons, white line art like the Mod Page button's
 -- icon, shrunk to its size, with the book's glowing version under the cursor. Left of it, how many of the mission's
--- achievements are complete, X/Y.
-local CHALLENGES_BUTTON_SIZE = MOD_PAGE_BUTTON_SIZE
+-- achievements are complete, X/Y, which is part of the button. The button's width is set to the count's each time it
+-- is drawn.
+local CHALLENGES_ICON_SIZE = MOD_PAGE_BUTTON_SIZE
+local CHALLENGES_COUNT_GAP = 8
 local CHALLENGES_BUTTON_POSITION = { MOD_PAGE_BUTTON_POSITION[1], MOD_PAGE_BUTTON_POSITION[2] - MOD_PAGE_BUTTON_SIZE[2] - 10,
 	10 }
 local CHALLENGES_ICON = "achievement_button_icon_quests"
 local CHALLENGES_HOVER_ICON = "achievement_button_icon_quests_glow"
-local CHALLENGES_COUNTER_SIZE = { 120, CHALLENGES_BUTTON_SIZE[2] }
-local CHALLENGES_COUNTER_POSITION = { CHALLENGES_BUTTON_POSITION[1] - CHALLENGES_BUTTON_SIZE[1] - 8,
-	CHALLENGES_BUTTON_POSITION[2], 10 }
 
 local AREA_SETTINGS = {
 	name = AREA_NAME,
@@ -593,74 +592,55 @@ local function add_mod_page_button_scenegraph(scenegraph_definition)
 		parent = "info_window",
 		horizontal_alignment = "right",
 		vertical_alignment = "top",
-		size = CHALLENGES_BUTTON_SIZE,
+		size = { CHALLENGES_ICON_SIZE[1], CHALLENGES_ICON_SIZE[2] },
 		position = CHALLENGES_BUTTON_POSITION,
 	}
-	scenegraph_definition.custom_content_challenges_counter = {
-		parent = "info_window",
-		horizontal_alignment = "right",
-		vertical_alignment = "top",
-		size = CHALLENGES_COUNTER_SIZE,
-		position = CHALLENGES_COUNTER_POSITION,
-	}
 end
 
--- The count left of the Challenges button, right-aligned against it: white, and green when all are complete, as the
--- mission panel's loot counters are
-local function create_challenges_counter()
-	return UIWidget.init({
-		scenegraph_id = "custom_content_challenges_counter",
-		element = {
-			passes = {
-				{
-					pass_type = "text",
-					style_id = "text",
-					text_id = "text",
-				},
-				{
-					pass_type = "text",
-					style_id = "text_shadow",
-					text_id = "text",
-				},
-			},
-		},
-		content = {
-			text = "",
-		},
-		style = {
-			text = {
-				font_size = 22,
-				font_type = "hell_shark",
-				horizontal_alignment = "right",
-				vertical_alignment = "center",
-				localize = false,
-				text_color = Colors.get_color_table_with_alpha("white", 255),
-				offset = { 0, 0, 2 },
-			},
-			text_shadow = {
-				font_size = 22,
-				font_type = "hell_shark",
-				horizontal_alignment = "right",
-				vertical_alignment = "center",
-				localize = false,
-				text_color = Colors.get_color_table_with_alpha("black", 255),
-				offset = { 2, -2, 1 },
-			},
-		},
-		offset = { 0, 0, 0 },
-	})
+-- The count's colour: the game's orange for hovered text under the cursor, otherwise green when all are complete, as
+-- the mission panel's loot counters are, and white when not
+local function challenges_count_color(content)
+	if content.button_hotspot.is_hover then
+		return "font_title"
+	end
+
+	return content.all_completed and "online_green" or "white"
 end
 
--- Shows a count of complete achievements out of all, green when all are complete
-local function set_challenges_count(widget, completed, total)
-	widget.content.text = string.format("%d/%d", completed, total)
-	widget.style.text.text_color = Colors.get_color_table_with_alpha(completed == total and "online_green" or "white",
-		255)
+-- Shows a count of complete achievements out of all, and makes the button as wide as the count and the icon, so that
+-- the count is hovered and clicked with the icon
+local function set_challenges_count(window, completed, total)
+	local widget = window._custom_challenges_button
+	local content = widget.content
+	local style = widget.style
+
+	content.count = string.format("%d/%d", completed, total)
+	content.all_completed = completed == total
+	style.count.text_color = Colors.get_color_table_with_alpha(challenges_count_color(content), 255)
+
+	local count_width = UIUtils.get_text_width(window._ui_top_renderer, style.count, content.count)
+
+	window._ui_scenegraph.custom_content_challenges_button.size[1] = CHALLENGES_ICON_SIZE[1] + CHALLENGES_COUNT_GAP +
+		count_width
 end
 
--- The Challenges button: the skull book, its glowing version under the cursor, and "Okri's Challenges" as its tooltip,
--- like the Mod Page button's. Hidden while a gamepad is in use, as the Mod Page button is.
+-- The Challenges button: the count, the skull book, its glowing version under the cursor, and "Okri's Challenges" as
+-- its tooltip, like the Mod Page button's. Hidden while a gamepad is in use, as the Mod Page button is.
 local function create_challenges_button()
+	local count_style = {
+		font_size = 22,
+		font_type = "hell_shark",
+		horizontal_alignment = "left",
+		vertical_alignment = "center",
+		localize = false,
+		text_color = Colors.get_color_table_with_alpha("white", 255),
+		offset = { 0, 0, 2 },
+	}
+	local count_shadow_style = table.clone(count_style)
+
+	count_shadow_style.text_color = Colors.get_color_table_with_alpha("black", 255)
+	count_shadow_style.offset = { 2, -2, 1 }
+
 	return UIWidget.init({
 		scenegraph_id = "custom_content_challenges_button",
 		element = {
@@ -668,6 +648,16 @@ local function create_challenges_button()
 				{
 					pass_type = "hotspot",
 					content_id = "button_hotspot",
+				},
+				{
+					pass_type = "text",
+					style_id = "count",
+					text_id = "count",
+				},
+				{
+					pass_type = "text",
+					style_id = "count_shadow",
+					text_id = "count",
 				},
 				{
 					pass_type = "texture",
@@ -697,14 +687,21 @@ local function create_challenges_button()
 		},
 		content = {
 			button_hotspot = {},
+			count = "",
+			all_completed = false,
 			icon = CHALLENGES_ICON,
 			hover_icon = CHALLENGES_HOVER_ICON,
 			tooltip_text = Localize("achv_menu_title"),
 			disable_with_gamepad = true,
 		},
 		style = {
+			count = count_style,
+			count_shadow = count_shadow_style,
 			icon = {
 				color = { 255, 255, 255, 255 },
+				horizontal_alignment = "right",
+				vertical_alignment = "center",
+				texture_size = CHALLENGES_ICON_SIZE,
 				offset = { 0, 0, 1 },
 			},
 			tooltip_text = {
@@ -879,7 +876,6 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function
 	self._custom_pager_widgets = create_pager_widgets()
 	self._custom_mod_page_button = create_mod_page_button()
 	self._custom_challenges_button = create_challenges_button()
-	self._custom_challenges_counter = create_challenges_counter()
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
@@ -995,6 +991,11 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, d
 	local ui_top_renderer = self._ui_top_renderer
 	local input_service = self._parent:window_input_service()
 
+	-- Before the pass, which places the button by its width
+	if draws_challenges_button then
+		set_challenges_count(self, completed_challenges, challenges)
+	end
+
 	UIRenderer.begin_pass(ui_top_renderer, self._ui_scenegraph, input_service, dt, nil, self._render_settings)
 
 	if draws_pager then
@@ -1008,9 +1009,7 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, d
 	end
 
 	if draws_challenges_button then
-		set_challenges_count(self._custom_challenges_counter, completed_challenges, challenges)
 		UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_button)
-		UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_counter)
 	end
 
 	UIRenderer.end_pass(ui_top_renderer)

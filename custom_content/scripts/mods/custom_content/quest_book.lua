@@ -252,10 +252,10 @@ end)
 
 -- Where a level's map picture goes in an entry: over the icon frame's dark opening (achievement_left, 172 by 181, drawn
 -- 50 pixels left of the entry), which is 127 by 128, its middle 91 pixels from the frame's left and 1 pixel above the
--- frame's middle. A map picture's octagon is 168 pixels wide in its 180-pixel texture, so the texture is drawn 137 wide
--- to fit its octagon to the opening.
-local LEVEL_PICTURE_SIZE = { 137, 137 }
-local LEVEL_PICTURE_OFFSET = { -50 + 91 - 137 / 2, 1 }
+-- frame's middle. A map picture's octagon cuts its corners more than the opening does, so the picture is drawn 153
+-- pixels wide, which closes the corners, and its sides go a little over the frame.
+local LEVEL_PICTURE_SIZE = { 153, 153 }
+local LEVEL_PICTURE_OFFSET = { -50 + 91 - 153 / 2, 1 }
 
 -- The parts of an entry's widget that show its reward (achievement_widget_definition.lua): a custom achievement has none
 local REWARD_STYLES = {
