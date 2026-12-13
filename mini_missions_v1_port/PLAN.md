@@ -1069,6 +1069,15 @@ asked for each level's name, description, icon, loading screen and other meta to
   their stat is met mid-level; Custom Missions' achievements only count on the win, so the mod sends it.
   - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
     Champion one on the win, and slower does neither.
+- [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
+  added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
+  game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
+  dies (`DamageUtils.add_damage_network`, as the weak point takes at most 5 a hit), so each sends both of its broken
+  events; `warehouse` puts the barrels the warehouse's barrel spawners put out into the open barrel sockets
+  (`objective_entered_zone_server`, as the socket does when a barrel enters it). An area collapses once every living
+  player is outside it after its objective (`docks_shipyard_player_check`), so standing in one area and completing the
+  other by command collapses it at once, and starts the 45 seconds.
+  - [ ] For the user in the game: both areas complete and collapse as in play.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
   (2026-12-02).

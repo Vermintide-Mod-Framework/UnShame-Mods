@@ -268,5 +268,7 @@ mod.on_all_mods_loaded = function ()
 
 	if dev_tools then
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch.key)
+		-- Commands for testing the levels alone
+		mod:dofile("scripts/mods/mini_missions_v1_port/dev_commands")(levels.waterfront.key)
 	end
 end
