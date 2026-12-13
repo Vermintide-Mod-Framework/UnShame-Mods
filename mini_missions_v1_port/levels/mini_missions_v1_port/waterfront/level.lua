@@ -32,4 +32,18 @@ return {
 	group_order = 12,
 	-- More packages to load with the level. The mod's package already has the level's resources.
 	packages = {},
+
+	-- Vermintide 1's challenges for the level, which the mod counts
+	achievements = {
+		{
+			id = "coordinated_assault_champion",
+			name = "achievement_vt1_coordinated_assault_champion",
+			description = "achievement_vt1_coordinated_assault_description",
+		},
+		{
+			id = "coordinated_assault_legend",
+			name = "achievement_vt1_coordinated_assault_legend",
+			description = "achievement_vt1_coordinated_assault_description",
+		},
+	},
 }

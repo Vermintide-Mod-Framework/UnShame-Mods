@@ -1052,6 +1052,17 @@ asked for each level's name, description, icon, loading screen and other meta to
   above. A well's poison cloud is no record: the flow turns it off 60 seconds after the well is destroyed. `harder` and
   `hardest` are Champion and Legend here, so the names say those.
   - [ ] For the user in the game: the checks in Custom Missions' plan (Status, "To check in the game").
+- [x] Waterfront's achievements (the user asked, 2026-12-13), through Custom Missions' `achievements`: Vermintide 1's
+  "Coordinated Assault (Nightmare)" and "(Cataclysm)", "Escape the second warehouse within 45 seconds of escaping the
+  first on Waterfront and then complete the mission." (Vermintide 1's Steam page), named for Champion and Legend.
+  Vermintide 1 counted one when the game was won on its difficulty (`harder`, `hardest`) or higher and the hidden
+  `waterfront_speed_run` mission had ended within 45 seconds of starting (`achievement_templates.lua`; 60 on consoles).
+  The level's flow starts that mission when the first of the shipyard and the warehouse collapses (a counter at 1) and
+  ends it when the second does (at 2). Vermintide 1's goal missions kept their start and end time; Vermintide 2's keep
+  none, so the host notes the game time in `MissionSystem.start_mission` and `end_mission` for that mission, and checks
+  it when the level is completed.
+  - [ ] For the user in the game: escaping both within 45 seconds on Champion counts the Champion one, and slower
+    doesn't.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
   (2026-12-02).

@@ -136,18 +136,61 @@ local function a_well_was_destroyed()
 	return false
 end
 
--- The host counts the achievements when the players win.
-mod:hook_safe("GameModeManager", "complete_level", function (self)
-	if self:level_key() ~= well_watch.key or a_well_was_destroyed() then
-		return
-	end
+-- Waterfront's achievements are Vermintide 1's "Coordinated Assault": escaping the second warehouse within 45 seconds
+-- of escaping the first, and then winning, on a difficulty or higher. Nightmare and Cataclysm are Champion and Legend
+-- here, as for Well Watch.
+local WATERFRONT_ACHIEVEMENT_DIFFICULTIES = {
+	coordinated_assault_champion = "harder",
+	coordinated_assault_legend = "hardest",
+}
+local WATERFRONT_ESCAPE_SECONDS = 45
 
+-- The level's flow starts the hidden mission waterfront_speed_run when the first warehouse collapses, and ends it when
+-- the second does. Vermintide 1's goal missions kept how long they ran, and its achievements read that. Vermintide 2's
+-- don't, so the host notes the game time when it starts and ends, with the mission system of that game.
+local waterfront_speed_run = {}
+
+mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
+	if self.is_server and mission_name == "waterfront_speed_run" then
+		waterfront_speed_run.mission_system = self
+		waterfront_speed_run.started = Managers.time:time("game")
+		waterfront_speed_run.ended = nil
+	end
+end)
+
+mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
+	if self.is_server and mission_name == "waterfront_speed_run" and waterfront_speed_run.mission_system == self then
+		waterfront_speed_run.ended = Managers.time:time("game")
+	end
+end)
+
+-- Whether the second warehouse was escaped soon enough after the first, in the game being won
+local function warehouses_escaped_together()
+	local mission_system = Managers.state.entity:system("mission_system")
+
+	return waterfront_speed_run.mission_system == mission_system and waterfront_speed_run.ended ~= nil and
+		waterfront_speed_run.ended - waterfront_speed_run.started <= WATERFRONT_ESCAPE_SECONDS
+end
+
+-- Counts a level's achievements whose difficulty the game is on or above
+local function increment_difficulty_achievements(level, achievement_difficulties)
 	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
 
-	for id, difficulty in pairs(WELL_WATCH_ACHIEVEMENT_DIFFICULTIES) do
+	for id, difficulty in pairs(achievement_difficulties) do
 		if difficulty_rank >= DifficultySettings[difficulty].rank then
-			well_watch:increment_achievement(id)
+			level:increment_achievement(id)
 		end
+	end
+end
+
+-- The host counts the achievements when the players win.
+mod:hook_safe("GameModeManager", "complete_level", function (self)
+	local level_key = self:level_key()
+
+	if level_key == well_watch.key and not a_well_was_destroyed() then
+		increment_difficulty_achievements(well_watch, WELL_WATCH_ACHIEVEMENT_DIFFICULTIES)
+	elseif level_key == levels.waterfront.key and warehouses_escaped_together() then
+		increment_difficulty_achievements(levels.waterfront, WATERFRONT_ACHIEVEMENT_DIFFICULTIES)
 	end
 end)
 

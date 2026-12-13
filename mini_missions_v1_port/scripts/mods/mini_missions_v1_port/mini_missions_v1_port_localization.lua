@@ -138,6 +138,17 @@ return {
 	achievement_vt1_not_on_your_watch_description = {
 		en = "Complete Well Watch without either of the wells being poisoned.",
 	},
+	-- Waterfront's achievements, Vermintide 1's "Coordinated Assault (Nightmare)" and "(Cataclysm)" with Vermintide 2's
+	-- difficulty names
+	achievement_vt1_coordinated_assault_champion = {
+		en = "Coordinated Assault (Champion)",
+	},
+	achievement_vt1_coordinated_assault_legend = {
+		en = "Coordinated Assault (Legend)",
+	},
+	achievement_vt1_coordinated_assault_description = {
+		en = "Escape the second warehouse within 45 seconds of escaping the first on Waterfront and then complete the mission.",
+	},
 	-- Man the Ramparts' name, and Lohner's briefing as its description
 	level_man_the_ramparts = {
 		en = "Man the Ramparts",

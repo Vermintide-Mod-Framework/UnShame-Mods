@@ -565,6 +565,8 @@ objectives, and the code is in `achievements_panel.lua`.
 **Well Watch's achievements** (Vermintide 1 Mini-Missions) are Vermintide 1's "Not On Your Watch (Nightmare)" and
 "(Cataclysm)", for winning on that difficulty or higher without a well being poisoned. The mod counts them in Lua: when
 the players win, the host checks that neither well's health is dead, and counts the achievements for the difficulty.
+Waterfront's are Vermintide 1's "Coordinated Assault (Nightmare)" and "(Cataclysm)", for escaping the second warehouse
+within 45 seconds of the first and then winning; the mod times the level's hidden speed run mission for them.
 
 **Testing them.** `/achievement <level> <achievement> [count]` changes the local player's own count of any custom
 level's achievement and saves it. Without a count it makes an incomplete achievement complete, and a complete one 0
