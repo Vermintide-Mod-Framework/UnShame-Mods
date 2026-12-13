@@ -1051,7 +1051,7 @@ asked for each level's name, description, icon, loading screen and other meta to
   what makes the flow poison it. If neither is dead, it counts each achievement whose difficulty the game is on or
   above. A well's poison cloud is no record: the flow turns it off 60 seconds after the well is destroyed. `harder` and
   `hardest` are Champion and Legend here, so the names say those.
-  - [ ] For the user in the game: the checks in Custom Missions' plan (Status, "To check in the game").
+  - [ ] For the user in the game: the Well Watch cases in Custom Missions' `TEST_PLAN.md` (S28 and M49).
 - [x] Waterfront's achievements (the user asked, 2026-12-13), through Custom Missions' `achievements`: Vermintide 1's
   "Coordinated Assault (Nightmare)" and "(Cataclysm)", "Escape the second warehouse within 45 seconds of escaping the
   first on Waterfront and then complete the mission." (Vermintide 1's Steam page), named for Champion and Legend.

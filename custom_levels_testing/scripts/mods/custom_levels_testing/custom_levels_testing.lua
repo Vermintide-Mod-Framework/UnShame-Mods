@@ -8,7 +8,7 @@ if not levels then
 end
 
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages, and fake achievements for
--- checking the mission panel. They all load the testing level.
+-- checking Okri's Challenges and the mission panel's Challenges button. They all load the testing level.
 local TESTING_LEVEL = levels.testing_level.definition.level_name
 
 -- The groups are sorted by name on the map, and a row holds four missions, so:
@@ -26,8 +26,7 @@ local TEST_GROUPS = {
 local NUM_GAME_PICTURES = 13
 
 -- Each mission takes the first few, from none to all five: a plain one, one with a count, one with parts, one with a
--- name too long for a line and no description, and one with a description of several lines. Together they don't fit
--- in the list's box, so the list scrolls.
+-- name too long for a line and no description, and one with a description of several lines.
 local TEST_ACHIEVEMENTS = {
 	{ id = "plain", name = "test_achievement_plain", desc = "test_achievement_plain_description" },
 	{ id = "counted", name = "test_achievement_counted", desc = "test_achievement_counted_description", goal = 10 },

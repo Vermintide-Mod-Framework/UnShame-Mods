@@ -196,7 +196,8 @@ local function find_level(name)
 	return found, not found and string.format("There is no custom level %s.", tostring(name)) or nil
 end
 
--- For testing: completes or clears an achievement for the local player, or sets its count, and saves it.
+-- For testing: completes or clears an achievement for the local player, sets its count, or marks one of its parts done
+-- or not done, and saves it.
 local function change_achievement(level_name, achievement_id, count)
 	local statistics_db = Managers.player and Managers.player:statistics_db()
 	local stats = statistics_db and statistics_db.statistics[local_stats_id()]

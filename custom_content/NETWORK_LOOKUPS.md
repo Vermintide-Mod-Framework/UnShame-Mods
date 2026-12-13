@@ -35,7 +35,7 @@ a placeholder for each name it doesn't have and its own extra names after the ho
 
 The number of levels is also mixed into the lobby hash (`LobbyAux.create_network_hash`, `network/lobby_aux.lua`), so a
 mod that adds a level hides its players from everyone without it. This mod gives the hash the count from before its own
-levels. A mod that adds a level without this mod still counts, as the Red Moon Inn does for now.
+levels. A mod that adds a level without this mod still counts.
 
 ## Their size limits
 

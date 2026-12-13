@@ -144,7 +144,7 @@ Fields that only this mod reads are removed before the settings go into `LevelSe
 has loaded. In between, the level mods' packages are unloaded, and with them the materials of the levels' pictures.
 The map could be opened in that time, and it crashed drawing the selected mission's picture
 (`Material level_image_well_watch not found in Gui`). So when this mod unloads, the levels get the game's pictures
-(`level_image_any`, and no small picture, which the game shows as its "any" one), and the Workshop Missions area is
+(`level_image_any`, and no small picture, which the game shows as its "any" one), and the Custom Missions area is
 taken out, since it has no levels until they are added again. A saved area that is missing falls back to Helmgart.
 
 Levels added by mods that don't use this mod stay where they are in the lookups. Players then need the same mods in
@@ -398,12 +398,15 @@ The panel on the right shows, for the mission under the cursor:
 - the name and the description;
 - the completed difficulty, as for the game's missions;
 - "Completed With": the careers the player beat the mission with, and on which difficulty;
-- the achievements counter, which shows their list while hovered (part 6);
+- the loot counters the mission's `loot_objectives` name, and the painting scrap counter for a mission that spawns
+  scraps (part 4);
 - a "Mod Page" button (the user asked), which opens the Workshop page of the mod the mission comes from in the Steam
-  overlay.
+  overlay;
+- a Challenges button under it, with how many of the mission's achievements are complete, for a mission that has
+  achievements (part 7).
 
-The game's window only shows the last two for missions with `loot_objectives` (`_setup_mission_data`), and custom
-missions have none. For custom missions this mod shows them without the loot counters.
+The game's window only shows the completed difficulty and "Completed With" for missions with `loot_objectives`
+(`_setup_mission_data`). For a custom mission without them this mod shows both, without the loot counters.
 
 The button is the game's "redirect" icon (`icon_redirect`, 42 by 42, in the frames atlas, which the panel's own frame
 comes from), a box with an arrow pointing out of it, and `icon_redirect_hover` under the cursor (the user chose it).
@@ -660,206 +663,11 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
 - [ ] For the user in the game: the category and each group's part, completed ones shown done without a claim
   button, one with parts listing them, and the button opening the book at the level's group.
 
-## 8. Host and client test cases
+## 8. The test plan
 
-Every case for two or more players, from part 2 and from what the host does for the clients in parts 4 and 6. None of
-them has been run unless it says so. Each case says who has what, what to do, and what should happen. The texts in
-quotes are the ones the game shows.
-
-### The players
-
-- **Full**: this mod, mission mod A and mission mod B (for example Vermintide 1 Mini-Missions and Custom Levels Testing).
-- **Only A**: this mod and mission mod A.
-- **No missions**: this mod and no mission mod.
-- **Without the mod**: the modded realm without this mod.
-- **Hub**: this mod and Red Moon Inn, with Replace The Keep on or off as the case says.
-
-The host's log says "The lobby has the game's hash" or "The lobby has the second hash" each time its lobby's hash
-changes. A client's log says "Custom levels follow the host's order: ..." when it joins a lobby.
-
-### Finding lobbies
-
-1. **Different mission mods, in the keep.** Host: Only A, in the keep, no mission picked. Client: Full. The client sees
-   the host's lobby in the lobby browser and joins it. The same with the host Full and the client Only A, and with a
-   No missions client.
-2. **Without the mod, host in the keep.** Host: Full, in the keep, no mission picked. Client: Without the mod. The host's
-   log says the game's hash. The client sees the lobby and joins it.
-3. **Without the mod, host on a custom mission.** Host: Full, playing a custom mission. Client: Without the mod. The
-   host's log says the second hash. The client doesn't see the lobby in the browser or through quickplay, and doesn't
-   crash in the browser. A friend join or an invite fails with the game's own hash mismatch popup.
-4. **Without the mod, custom mission picked.** Host: Full, in the keep, with a custom mission picked on the map but not
-   started. The same as case 3. When the host picks a game mission again, the log says the game's hash and the client
-   sees the lobby again.
-5. **With the mod, second hash.** Host: Full, on a custom mission of mod A. Client: Only A. The client sees the lobby in
-   the browser with the mission's name and picture, and joins it from the browser, through quickplay, by invite and from
-   the friends list.
-6. **Quickplay leaves out missing missions.** Host: Full, on a custom mission of mod B. Client: Only A, searching with
-   quickplay. Quickplay never picks that lobby.
-
-### The level order
-
-7. **Same mods.** Host and client: Full. The client's log lists the host's levels in the host's order. A custom mission
-   started by vote loads for both.
-8. **Client lacks some of the host's levels.** Host: Full. Client: Only A. The client's log lists the host's levels with
-   `custom_content_missing_<n>` in the slots of mod B's levels. A mission of mod A started by vote loads for both, and
-   it is the mission that was picked.
-9. **Client has more than the host.** Host: Only A. Client: Full. The client's log lists the host's levels first, then
-   mod B's. A mission of mod A started by either player loads for both.
-10. **Host has none.** Host: No missions. Client: Full. The client joins, and the game's own missions start by vote as
-    usual.
-11. **The level's other names.** Host: Full. Client: Only A. On a mission of mod A that has terror events, missions,
-    locations and its own network names (Well Watch): the client sees the objectives and their counters, the location
-    names, the wells' health bars and a destroyed well's poison cloud, and hordes come when the host's events call them.
-    Nothing errors on either side.
-12. **Hosting after being a client.** Client: Only A, after leaving a Full host. It hosts its own game, and a third
-    player with the same mods joins. The new host's lobby lists its own levels, sorted by key, and a custom mission
-    loads for both.
-13. **Host migration.** Host: Full, with two clients, in the keep. The host leaves. One client becomes the host, and
-    the other follows the new host's order (its log lists it). A custom mission both have starts and loads for both.
-14. **A level mod that doesn't use this mod.** Host and client both have it, in the same load order, plus mission mods
-    through this mod. Its level and the custom missions all load for both.
-
-### Who has which missions
-
-15. **Told on joining.** Host: Full. Client: Only A, joining. From then on the host refuses votes for mod B's missions
-    and allows mod A's (cases 19 and 20). No vote is needed to find out: the lists are sent when the players meet.
-16. **A long list.** Host: Full, with more than 400 characters of level keys (Custom Levels Testing's 21 levels are
-    enough). Client: Full. The list arrives in parts, and a vote for the last level by key order is allowed.
-17. **A player leaves.** Host: Full, with an Only A client who then leaves. A vote for a mission of mod B is allowed
-    again.
-18. **A player without the mod.** Host: Full, in the keep. Client: Without the mod, joined while the lobby had the game's
-    hash. The host's vote for any custom mission is refused, naming that player.
-
-### Votes
-
-19. **Host votes for a mission a client lacks.** Host: Full. Client: Only A. The host picks a mission of mod B on the
-    map and starts it. No vote starts. The host gets the game's refused vote popup: "These players don't have this
-    mission:" and the client's name under it. Nothing happens for the client.
-20. **Everyone has it.** Host: Full. Client: Only A. The host starts a mission of mod A. The vote runs as for a game
-    mission, and the mission starts when it passes.
-21. **A client votes for a mission another client lacks.** Host: Full. Clients: one Full, one Only A. The Full client
-    starts a mission of mod B. The host refuses it, and the client who started it gets the popup naming the Only A
-    client.
-22. **A client votes for a mission the host lacks.** Host: Only A. Client: Full. The client starts a mission of mod B
-    from the map. The client gets the popup "The host doesn't have this mission." Nothing is sent, and the host carries
-    on. A mission of mod A from the same client still goes to a vote.
-23. **A client votes with a host without the mod.** Host: Without the mod. Client: Full. The same as case 22 for every
-    custom mission, and the host doesn't crash.
-24. **Bots don't count.** Host: Full, alone with bots. Every custom mission starts.
-25. **The vote for the next level.** Where a mode votes for the next level by `level_key`: the same refusals as cases 19
-    and 21.
-
-### The lobby browser
-
-26. **A lobby on a mission the player lacks.** Host: Full, on a mission of mod B that has a Workshop id. Client: Only A,
-    in the lobby browser. The lobby is listed with "Mission Not Downloaded" as its mission. Its details show the same
-    name, the game's generic mission picture and "playing" as its status. The join button says "Download".
-27. **Download.** In case 26, the client presses Download. The mission's Workshop page opens in the Steam overlay, and a
-    popup with the game's "needs restart" title says "Restart the game after subscribing to the mod on Steam Workshop."
-    with an OK button. The client doesn't join.
-28. **A lobby with the missing mission picked.** Host: Full, in the keep with a mission of mod B picked. Client: Only A.
-    Listed as in case 26, with the keep's status.
-29. **A mission without a Workshop id.** Host: on a custom mission whose key has no Workshop id (a mod that was never
-    uploaded). Client: without that mod. The lobby is not listed, as before this mod.
-30. **A lobby on a mission the player has.** Host: Full, on a mission of mod A. Client: Only A. Listed with the
-    mission's own name and picture, and the join button says "Join".
-31. **The browser's filters.** In case 26, the lobby stays listed or is left out by the browser's filters (joinable,
-    difficulty, distance) as a lobby in the keep would be.
-32. **Without the mod.** Client: Without the mod, with a second-hash lobby nearby. The lobby isn't listed and the
-    browser doesn't crash (case 3).
-
-### Joining
-
-33. **Friend join to a host on a mission the player lacks.** Host: Full, on a mission of mod B. Client: Only A, joining
-    from the friends list. The join fails with the popup "You don't have the mission this game is on." and the chat
-    says "Couldn't join: you don't have the host's mission." The client stays where it was.
-34. **Invite, the same.** The host invites the client in case 33. The same popup and chat message.
-35. **The missing mission is only picked.** Host: Full, in the keep with a mission of mod B picked. Client: Only A, by
-    friend join or invite. The same as case 33.
-36. **Joining a mission the player has.** Host: Full, on a mission of mod A, in progress. Client: Only A, by friend
-    join, invite, browser and quickplay. The client loads the mission's package and joins the game in progress.
-
-### A client in a level it doesn't have
-
-37. **The host loads it anyway.** Host: Full, with an Only A client in the keep. The host loads a mission of mod B
-    without a vote, with a chat command of a development mod. The client doesn't load the level and doesn't crash. It
-    leaves the game, and its chat says "You left the game: the host started a mission you don't have. It is Workshop
-    item <id>." once. The host carries on alone.
-38. **No Workshop id.** As case 37 with a level whose key has no Workshop id. The chat says "You left the game: the host
-    started a mission you don't have."
-39. **Back in its own keep.** After case 37 the client is in its own keep, hosts its own lobby with its own level
-    order, and can join other games.
-
-### Playing a custom mission together
-
-40. **Loading.** Host and client both have the mission. Both see the mission's own loading screen. Each loads the
-    mission's package itself, and the client gets into the level even when it loads slower than the host.
-41. **Ending.** All players stand in the end area once the level's flow has turned it on. The level is won after the
-    3-second countdown, for everyone at once. If one player steps out, the countdown starts over. Before the flow has
-    turned the area on, standing in it does nothing.
-42. **The end screens.** After a win, both see the mission's name and group on the end screen and the mission's own
-    picture on the score screen, without a crash.
-43. **A player joins part way.** A client with the mission joins while it is running. It loads in, sees the current
-    objectives and what the level's flow has already changed, and can finish the mission.
-44. **A client leaves part way.** The host and the other players carry on, and the mission can be won.
-45. **The host leaves part way.** The clients get the game's own host migration or return to their keeps, without a
-    crash from the custom level.
-46. **The second hash while playing.** The host's log says the second hash from the moment the mission is picked until
-    the host is back in the keep with a game mission or none picked.
-
-### Progress and achievements
-
-47. **The win is recorded for each player.** Host and client win a custom mission on Champion. Back in the keep, each
-    one's own map shows the mission completed on Champion with their own career. Each has it after restarting the game.
-48. **A client's win under another host's order.** As case 47 with the client lacking some of the host's levels (case
-    8). The client's record is for the mission that was played, not another one.
-49. **An achievement counted on the win.** Well Watch, won on Champion without a well poisoned. "Not On Your Watch
-    (Champion)" is complete for the host and for every client, in each one's Okri's Challenges, and still after a
-    restart.
-50. **An achievement counted during the mission.** Waterfront on Champion, both warehouses escaped within 45 seconds.
-    Each player who hasn't completed "Coordinated Assault (Champion)" gets the chat message "'Coordinated Assault
-    (Champion)' objectives achieved. Finish the level to complete the challenge." in their own chat. A player who has
-    completed it gets no message. After the win it is complete for all of them.
-51. **Lost after the message.** As case 50, then the party loses. The achievement is not complete for anyone, and after
-    a restart it still isn't.
-52. **Left after the message.** As case 50, then a client leaves before the end. It is not complete for that client.
-53. **Only the host counts.** In case 50 the count goes up by one for each player, not once for each machine that saw
-    the escape.
-54. **Joined after it was counted.** A client joins Waterfront after the warehouses were escaped in time, and the party
-    wins. Note whether the achievement is complete for that client: the host sends the count once, to the clients in
-    the game at that moment.
-55. **Parts.** On a test mission with the achievement with three parts, the host marks parts with
-    `/achievement` or the level counts them. Each player's entry lists the parts with the done ones checked, and it
-    is complete once all three are.
-56. **Painting scraps.** A player picks up a painting scrap on a custom mission. Note whose scrap counter goes up, and
-    compare with one of the game's own missions: it should be the same.
-
-### A custom hub
-
-57. **Replace The Keep off.** Host: Hub, with it off. In the keep and during a game mission the log says the game's
-    hash, and a Without the mod player sees and joins the lobby.
-58. **Replace The Keep on.** Host: Hub, with it on. The log says the second hash in the inn, with a game mission
-    picked, and during a game mission. A Without the mod player doesn't see the lobby. A player with this mod and Red
-    Moon Inn sees it and joins.
-59. **Turning it on and off.** The host turns Replace The Keep on and then off, in the keep. The log says the second
-    hash and then the game's.
-60. **A player with the mod but without the hub joins during a game mission.** Left as it is (part 2): the lobby looks
-    like any other, and when the host goes to the hub after the mission, the player leaves with the chat message of
-    case 37.
-61. **The host turns the hub on with players in its game.** Left as it is (part 2): a player with this mod and without
-    the hub leaves with the chat message, and a player without this mod would crash.
-
-### Reloading mods during a game
-
-The code doesn't handle these, so they are here to see what happens. A reload puts a player's levels back in their own
-order, and the host forgets which missions each player has.
-
-62. **A client reloads its mods.** Client: Full, with an Only A host, in the keep. After the reload, a mission of mod A
-    is started. Note whether it loads for both and is the right mission. The client's order then differs from the
-    host's where their lists differ.
-63. **The host reloads its mods.** Host: Full, with an Only A client. After the reload, the host starts a mission of
-    mod A, which both have. Note whether the vote is refused naming the client, and whether it is allowed again once
-    the client rejoins.
+The checks to make in the game are in `TEST_PLAN.md`: the cases for one player, and every case for two or more players,
+from part 2 and from what the host does for the clients in parts 4 and 6 (the user asked for them written down,
+2026-12-13).
 
 ## Status
 
@@ -877,40 +685,10 @@ Done:
   level the player doesn't have. The lobby browser lists lobbies on missing missions with their Workshop page.
 - The second hash, which hides lobbies that have to do with a custom level from players without this mod.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
-  damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
+  damage templates. Vermintide 1 Mini-Missions uses them.
 - Achievements: declaring them, their statistics, counting them from Lua or flow, and showing them in Okri's
   Challenges, opened from the mission panel's Challenges button. Well Watch and Waterfront have Vermintide 1's two each.
 - The Workshop page: the mission panel's Mod Page button opens the mission's mod's page.
 - Red Moon Inn is on this mod.
 
-To check in the game:
-
-- The area tile's position, and the pager's position under the bottom row. `test_level` declares 20 test missions in
-  five groups for this: part rows, a hidden mission, a group of three rows that continues on the second page with a
-  name too long for one line, missions without a picture or a description, and a group sorted by `group_order`.
-- How the long group name is laid out: moved left, split into lines, cut short on the third.
-- Winning a custom mission: the end screen shows the mission and its group, the score screen draws the mission's own
-  picture without crashing, and back in the keep the mission panel shows the completed difficulty and the career.
-- The win is still there after restarting the game, from the `custom_content` file. Whether the file is in AppData
-  or Steam Cloud tells whether `Cloud.enabled()` is true.
-- The tile uses the game's `level_image_any` until it has a picture of its own.
-- With two or more players: every case in part 8.
-- Achievements on Test Level's missions: each has none to five fake ones (a plain one, one counted to 10, one with
-  three parts, one with a name too long for a line and no description, and one with a description of several lines), and a
-  description of one of four lengths, from one short line to more than the box holds, or none. Test missions 6, 12 and
-  18 have all five, which don't fit in the box together.
-  - The counter sits under the completed difficulty, says how many are complete, and its symbol looks right next to
-    the game's loot icons. Its frame lights up on hover.
-  - The box switches between the description and the list on its own, with the mouse and with a gamepad. Hovering
-    over the counter shows the list and keeps it; moving off it shows the description again. Every third test
-    mission has no description and shows only its list.
-  - The long name shrinks to its line, and the descriptions wrap under the names.
-  - A list that doesn't fit has a scrollbar, scrolls on its own after 2 seconds and with the mouse wheel over the
-    counter, and is cut off at the box's edges, faded where more of it is past them.
-  - `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark; with a part's id,
-    it marks that part done. The panel reads the counts when a mission is picked.
-- Achievements, in Well Watch:
-  - the counter says 0/2, and its list shows both, unticked, with their descriptions;
-  - winning on Champion without losing a well ticks "Not On Your Watch (Champion)" for every player, host and clients,
-    and it is still ticked after restarting the game;
-  - losing a well, or winning on Veteran, ticks neither; winning on Legend or Cataclysm ticks both.
+To check in the game: every case in `TEST_PLAN.md`.

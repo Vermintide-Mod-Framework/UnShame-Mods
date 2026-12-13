@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
--- Shows the custom levels on the map. The area screen gets a Workshop Missions tile to the right of the area grid, like
+-- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
 
 local AREA_NAME = "workshop_levels"
