@@ -8,6 +8,10 @@ return {
 	custom_content_area_description = {
 		en = "Player-made missions from the Steam Workshop.",
 	},
+	-- Okri's Challenges says this on a complete custom achievement, where the game's say "Reward Claimed"
+	custom_content_achievement_completed = {
+		en = "Completed",
+	},
 	-- Fills a text the game always shows, where this mod shows nothing.
 	custom_content_empty = {
 		en = "",

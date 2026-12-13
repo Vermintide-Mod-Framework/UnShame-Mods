@@ -13,7 +13,8 @@ local outline = require("scripts/managers/achievements/achievements_outline")
 -- The category's name: "Custom Missions", as the map's area is named
 local CATEGORY_NAME = "custom_content_area_name"
 
--- The icon of an achievement that doesn't name one: one of the game's plain trophies (gui_achievement_icons_atlas)
+-- The book needs an icon for every entry, so one that names none gets one of the game's plain trophies
+-- (gui_achievement_icons_atlas), drawn see-through
 local DEFAULT_ICON = "achievement_trophy_01"
 
 -- The category this mod added, and the custom achievements, by template id, while they are in the book
@@ -196,6 +197,39 @@ mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
 	end
 
 	return result
+end)
+
+-- The parts of an entry's widget that show its reward (achievement_widget_definition.lua): a custom achievement has none
+local REWARD_STYLES = {
+	"reward_background",
+	"reward_swirl",
+	"reward_icon",
+	"reward_icon_background",
+	"reward_hover",
+	"reward_illusion_frame",
+}
+
+-- A custom achievement's entry has an empty icon, as it names none, and no reward. Where a claimed one says "Reward
+-- Claimed", a complete one says "Completed".
+mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
+	for _, widget in ipairs(self._achievement_widgets or {}) do
+		local content, style = widget.content, widget.style
+
+		if book.achievements[content.achievement_id] then
+			if not book.achievements[content.achievement_id].icon then
+				style.icon.color = { 0, 255, 255, 255 }
+			end
+
+			for _, style_id in ipairs(REWARD_STYLES) do
+				if style[style_id] then
+					style[style_id].color = { 0, 255, 255, 255 }
+				end
+			end
+
+			content.reward_item = nil
+			content.claimed_text = mod:localize("custom_content_achievement_completed")
+		end
+	end
 end)
 
 -- A custom achievement has no reward, and the backend doesn't know it, so it is never claimed there. The book shows a

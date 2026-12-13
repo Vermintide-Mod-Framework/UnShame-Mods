@@ -494,7 +494,7 @@ one has:
 - a name and a description, as text ids. The description is optional;
 - `goal`, how many times it has to happen. The default is 1. With a goal above 1 the book shows the progress;
 - `hidden`: the book shows the achievement only once it is complete;
-- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). The default is `achievement_trophy_01`.
+- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). Without one the icon is empty.
 
 A level can have any number of them. If any of a level's achievements is wrong (no id, an id twice, no name, a goal
 below 1 or not a whole number), an error says so and the level is added without them.
@@ -556,8 +556,9 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   (`present_progression = false`). The book makes its category tabs from the outline each time it
   opens, so one more fits. A mod reload takes the category and templates out and puts them back.
 - **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
-  `<level key>_<id>`: its name and description text ids, its icon (`achievement_trophy_01` unless the level names
-  one), `completed` when its statistic reaches its goal, and `progress` (count and goal) when its goal is above 1.
+  `<level key>_<id>`: its name and description text ids, its icon, `completed` when its statistic reaches its goal,
+  and `progress` (count and goal) when its goal is above 1. The book needs an icon, so one that names none gets
+  `achievement_trophy_01`, drawn see-through: the user wants it empty (2026-12-13).
   Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
   left out of its group's part, which is filled each time the book opens. As a part lists several levels'
   achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).
@@ -567,6 +568,10 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   be claimed, and claiming would send the backend its id. So after `_setup_achievement_data`, a custom achievement's
   entry counts as claimed once it is complete, and the book shows it done. The backend isn't hooked: modded play uses
   either the PlayFab or the local loot backend.
+- **No reward shown** (the user asked, 2026-12-13). The entry's reward slot showed the game's placeholder (a red X).
+  After the book makes its entries (`_create_entries`), a custom achievement's reward slot is drawn see-through (its
+  background, swirl, icon and hover), and where a claimed one says "Reward Claimed", a complete one says "Completed"
+  (`custom_content_achievement_completed`), on the game's banner.
 - **The button.** The skull book of the book's own Quests button (`achievement_button_icon_quests`, 90 by 90, shown 42
   by 42), white line art like the Mod Page button's icon, with its glowing version under the cursor
   (`achievement_button_icon_quests_glow`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10 pixels left

@@ -24,8 +24,8 @@ local mod = get_mod("custom_content")
 --   },
 --
 -- An achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the book shows
--- its progress. A hidden one is shown only once it is complete. The icon is one of the game's achievement icons
--- (achievement_trophy_01 by default). The host counts one for every player in the game with
+-- its progress. A hidden one is shown only once it is complete. The icon is one of the game's achievement icons, and
+-- empty if none is named. The host counts one for every player in the game with
 -- my_level:increment_achievement("no_deaths"), or from the level's flow with the game's "increment all players stats"
 -- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths".
 -- my_level:achievement_completed("no_deaths") says whether the player on this machine has completed it. For testing,
