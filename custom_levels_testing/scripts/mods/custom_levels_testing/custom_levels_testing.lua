@@ -29,14 +29,14 @@ local NUM_GAME_PICTURES = 13
 -- name too long for a line and no description, and one with a description of several lines. Together they don't fit
 -- in the list's box, so the list scrolls.
 local TEST_ACHIEVEMENTS = {
-	{ id = "plain", name = "test_achievement_plain", description = "test_achievement_plain_description" },
-	{ id = "counted", name = "test_achievement_counted", description = "test_achievement_counted_description", goal = 10 },
-	{ id = "hidden", name = "test_achievement_hidden", description = "test_achievement_hidden_description", hidden = true },
+	{ id = "plain", name = "test_achievement_plain", desc = "test_achievement_plain_description" },
+	{ id = "counted", name = "test_achievement_counted", desc = "test_achievement_counted_description", goal = 10 },
+	{ id = "hidden", name = "test_achievement_hidden", desc = "test_achievement_hidden_description", hidden = true },
 	{ id = "long_name", name = "test_achievement_long_name" },
 	{
 		id = "long_description",
 		name = "test_achievement_long_description",
-		description = "test_achievement_long_description_description",
+		desc = "test_achievement_long_description_description",
 	},
 }
 

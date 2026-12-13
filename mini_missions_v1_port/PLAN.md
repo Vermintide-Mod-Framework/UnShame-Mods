@@ -1062,20 +1062,15 @@ asked for each level's name, description, icon, loading screen and other meta to
   `waterfront_speed_run` mission had ended within 45 seconds of starting (`achievement_templates.lua`; 60 on consoles).
   The level's flow starts that mission when the first of the shipyard and the warehouse collapses (a counter at 1) and
   ends it when the second does (at 2). Vermintide 1's goal missions kept their start and end time; Vermintide 2's keep
-  none, so the host notes the game time in `MissionSystem.start_mission` and `end_mission` for that mission, and checks
-  it when the level is completed.
-  When the second warehouse is escaped in time on Champion or higher, the host posts the game's own timed challenge
-  message to every player's chat ("'%s' objectives achieved. Finish the level to complete the challenge.",
-  `finish_level_to_complete_challenge`), once for each achievement the difficulty counts, as the Screaming Bell's timed
-  challenge does (the user asked, 2026-12-13). The game shows it for achievements marked `display_completion_ui` once
-  their stat is met mid-level; Custom Missions' achievements only count on the win, so the mod sends it.
-  As the game does, it only shows to players who haven't completed that achievement (the user asked, 2026-12-13): the
-  host no longer sends it. Each machine notes the speed run's start and end itself (the host sends both missions'
-  events to the clients) and posts the message locally (`add_local_system_message`) for each achievement its player
-  hasn't completed, which Custom Missions' `Level:achievement_completed` says. The message is now sent by Custom
-  Missions' `Level:show_finish_level_message`, which does the same (the user asked, 2026-12-13).
+  none, so the game time is noted in `MissionSystem.start_mission` and `end_mission` for that mission.
+  When the second warehouse is escaped in time, the host counts the achievements the difficulty counts right then, as
+  the game's own timed challenges count theirs. They are marked `display_completion_ui`, so the game tells each player
+  who hasn't completed them to finish the level to complete them ("'%s' objectives achieved. Finish the level to
+  complete the challenge.", `finish_level_to_complete_challenge`), as the Screaming Bell's timed challenge does, and a
+  loss puts the counts back (Custom Missions keeps counts as the game does; the user asked, 2026-12-13). Before, the
+  mod counted them on the win and sent the message itself.
   - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
-    Champion one on the win, and slower does neither.
+    Champion one on the win, slower does neither, and losing after the message counts nothing.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it

@@ -39,12 +39,12 @@ return {
 		{
 			id = "not_on_your_watch_champion",
 			name = "achievement_vt1_not_on_your_watch_champion",
-			description = "achievement_vt1_not_on_your_watch_description",
+			desc = "achievement_vt1_not_on_your_watch_description",
 		},
 		{
 			id = "not_on_your_watch_legend",
 			name = "achievement_vt1_not_on_your_watch_legend",
-			description = "achievement_vt1_not_on_your_watch_description",
+			desc = "achievement_vt1_not_on_your_watch_description",
 		},
 	},
 }

@@ -33,17 +33,20 @@ return {
 	-- More packages to load with the level. The mod's package already has the level's resources.
 	packages = {},
 
-	-- Vermintide 1's challenges for the level, which the mod counts
+	-- Vermintide 1's challenges for the level, which the mod counts when the warehouses are escaped in time. The game
+	-- then tells each player to finish the level to complete them, and keeps them only if the level is won.
 	achievements = {
 		{
 			id = "coordinated_assault_champion",
 			name = "achievement_vt1_coordinated_assault_champion",
-			description = "achievement_vt1_coordinated_assault_description",
+			desc = "achievement_vt1_coordinated_assault_description",
+			display_completion_ui = true,
 		},
 		{
 			id = "coordinated_assault_legend",
 			name = "achievement_vt1_coordinated_assault_legend",
-			description = "achievement_vt1_coordinated_assault_description",
+			desc = "achievement_vt1_coordinated_assault_description",
+			display_completion_ui = true,
 		},
 	},
 }

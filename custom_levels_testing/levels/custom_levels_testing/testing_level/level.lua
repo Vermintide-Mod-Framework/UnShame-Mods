@@ -27,7 +27,7 @@ return {
 	-- More packages to load with the level. The mod's package already has the level's resources.
 	packages = {},
 	achievements = {
-		{ id = "plain", name = "test_achievement_plain", description = "test_achievement_plain_description" },
-		{ id = "counted", name = "test_achievement_counted", description = "test_achievement_counted_description", goal = 10 },
+		{ id = "plain", name = "test_achievement_plain", desc = "test_achievement_plain_description" },
+		{ id = "counted", name = "test_achievement_counted", desc = "test_achievement_counted_description", goal = 10 },
 	},
 }

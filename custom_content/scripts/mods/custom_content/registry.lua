@@ -150,8 +150,9 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 		achievements[i] = {
 			id = id,
 			name = achievement.name,
-			description = achievement.description,
+			desc = achievement.desc,
 			icon = achievement.icon,
+			display_completion_ui = achievement.display_completion_ui or false,
 			goal = goal,
 			hidden = achievement.hidden or false,
 			statistic = level_key .. "_" .. id,
@@ -354,18 +355,6 @@ function Level:increment_achievement(id)
 	Managers.player:statistics_db():increment_stat(player:stats_id(), achievement.statistic)
 	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat",
 		NetworkLookup.statistics[achievement.statistic])
-end
-
--- Tells the player on this machine, in the chat, to finish the level to complete an achievement, unless they have
--- completed it: the game's message for its own challenges whose goal is met during a level. Call it on every machine
--- when the achievement's goal is met. The achievement is still only counted when increment_achievement is called.
-function Level:show_finish_level_message(id)
-	local achievement = self:_achievement(id)
-
-	if achievement and not self:achievement_completed(id) then
-		Managers.chat:add_local_system_message(1, string.format(Localize("finish_level_to_complete_challenge"),
-			Localize(achievement.name)), true)
-	end
 end
 
 -- Whether the player on this machine has completed an achievement

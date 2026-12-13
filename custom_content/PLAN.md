@@ -452,8 +452,8 @@ way back to the keep.
 
 So this mod keeps the values of the local player's custom mission statistics itself:
 
-- After the game records a won mission, and when the local player's statistics are unregistered, it copies their
-  saved values (`persistent_value`) and saves them to a file.
+- When the game saves the local player's statistics, after a won or a lost mission, it copies their saved values
+  (`persistent_value`) and saves them to a file.
 - When the local player's statistics are registered, it puts the kept values back.
 - It loads the file when the mod loads, and puts the values into the statistics of a local player who is already
   registered, for when the mods are reloaded in a game.
@@ -491,10 +491,15 @@ the game's quest book, Okri's Challenges (part 7).
 one has:
 
 - an id, unique within the level;
-- a name and a description, as text ids. The description is optional;
+- `name` and `desc`, as text ids. `desc` is optional;
 - `goal`, how many times it has to happen. The default is 1. With a goal above 1 the book shows the progress;
 - `hidden`: the book shows the achievement only once it is complete;
-- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). Without one the icon is empty.
+- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). Without one the icon is empty;
+- `display_completion_ui`: when it is counted to its goal during the level, the game tells each player who hasn't
+  completed it to finish the level to complete it.
+
+`name`, `desc`, `icon` and `display_completion_ui` are named and work as the fields of the game's own achievement
+templates (the user asked, 2026-12-13; `desc` was `description` before).
 
 A level can have any number of them. If any of a level's achievements is wrong (no id, an id twice, no name, a goal
 below 1 or not a whole number), an error says so and the level is added without them.
@@ -515,20 +520,20 @@ other names (part 2), so the host can send them to clients.
 `level:achievement_completed(id)` says whether the player on this machine has completed an achievement, from the same
 statistic the book reads.
 
-`level:show_finish_level_message(id)` shows the game's chat message to finish the level to complete an achievement
-(`finish_level_to_complete_challenge`, with the achievement's name), on the machine it is called on
-(`add_local_system_message`, popping the chat up), unless that player has completed it. The level mod calls it on
-every machine when the goal is met, and still counts the achievement when the level is won (the user asked to move it
-here from Waterfront's code, 2026-12-13).
+**Counted during the level.** As the game's own challenges, an achievement can be counted as soon as its goal is met,
+and is kept only if the level is won. The game saves statistics when a level is won and when one is lost
+(`stats_interface:save()` in `state_ingame_running.lua`), but on a loss it first puts back every persistent statistic
+the level raised (`statistics_db:reset_persistant_stats()`, to `persistent_value_mirror`). A player who leaves the
+level saves nothing. This mod keeps its statistics' values when the game saves them (a hook on
+`BackendInterfaceStatisticsPlayFab.save`), so they follow the same rules (the user asked, 2026-12-13). It used to keep
+them after a won mission, when the local player's statistics were unregistered (which also kept a level left part way)
+and when a painting scrap was picked up.
 
-The game shows this message for its own achievements marked `display_completion_ui`: the achievement manager checks
-those that aren't complete through the level and shows it when one's `completed` turns true, as its challenges raise
-their statistic during the level. The game saves statistics on a loss too, so such a count is kept even if the level
-is lost after it. Custom achievements can be counted on the win instead, when they need it, as Waterfront's do
-(Vermintide 1's "and then complete the mission"), so the level mod says when to show the message.
-
-This mod saves its statistics only after a won mission and when the level ends. It saved them when a painting scrap
-was picked up too, which the end of the level already covers; the user had it removed (2026-12-13).
+With `display_completion_ui`, the achievement is on the game's own list: the achievement manager checks those that
+aren't complete through the level (`setup_incompleted_achievements`, `_check_for_completed_achievements`) and, when
+one's `completed` turns true, shows its "finish the level to complete the challenge" chat message
+(`finish_level_to_complete_challenge`) to the player on that machine. A short-lived `level:show_finish_level_message`
+did this by hand; it was taken out for this (2026-12-13).
 
 **The mission panel** had an Achievements counter in its grid of loot counters, and listed the achievements in place
 of the description, with scrolling (`achievements_panel.lua`). Both were taken out on 2026-12-13, when the achievements
@@ -570,8 +575,8 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   (`present_progression = false`). The book makes its category tabs from the outline each time it
   opens, so one more fits. A mod reload takes the category and templates out and puts them back.
 - **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
-  `<level key>_<id>`: its name and description text ids, its icon, `completed` when its statistic reaches its goal,
-  and `progress` (count and goal) when its goal is above 1. The template needs an icon, so one that names none gets
+  `<level key>_<id>`: its `name`, `desc`, `icon` and `display_completion_ui`, `completed` when its statistic reaches
+  its goal, and `progress` (count and goal) when its goal is above 1. The template needs an icon, so one that names none gets
   `achievement_trophy_01`, and its entry shows the level's map picture instead (the user asked, 2026-12-13). The book
   draws with the in-game UI's renderer, which has the level pictures' materials (part 3). A level picture is a
   standalone texture, which the game draws without the list's mask (`UIRenderer.script_draw_bitmap`): an entry

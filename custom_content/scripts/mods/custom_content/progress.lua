@@ -146,8 +146,6 @@ mod:hook(StatisticsUtil, "register_complete_level", function (func, statistics_d
 	func(statistics_db, ...)
 
 	table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
-
-	keep(statistics_db)
 end)
 
 -- A painting scrap picked up counts toward the level's scraps and all scraps only on a level in UnlockableLevels, so
@@ -171,13 +169,10 @@ mod:hook(pickup_client, "stop", function (func, world, interactor_unit, interact
 	table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
 end)
 
--- The local player's statistics are unregistered when a level ends, and registered again in the next one.
-mod:hook(StatisticsDatabase, "unregister", function (func, self, id, ...)
-	if id == local_stats_id() then
-		keep(self)
-	end
-
-	return func(self, id, ...)
+-- The values are kept when the game saves the local player's statistics: when a level is won, and when one is lost,
+-- after it has put back the values the level raised. A player who leaves a level saves nothing, as in the game.
+mod:hook_safe(BackendInterfaceStatisticsPlayFab, "save", function ()
+	keep(Managers.player:statistics_db())
 end)
 
 -- Returns a custom level by its key or by the name its mod gave it, or nil with why.

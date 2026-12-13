@@ -128,8 +128,9 @@ local function create_template(achievement)
 	return {
 		id = statistic,
 		name = achievement.name,
-		desc = achievement.description or "custom_content_empty",
+		desc = achievement.desc or "custom_content_empty",
 		icon = achievement.icon or DEFAULT_ICON,
+		display_completion_ui = achievement.display_completion_ui,
 		completed = function (statistics_db, stats_id)
 			return count(statistics_db, stats_id) >= goal
 		end,

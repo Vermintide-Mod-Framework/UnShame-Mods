@@ -165,8 +165,7 @@ end
 
 -- The level's flow starts the hidden mission waterfront_speed_run when the first warehouse collapses, and ends it when
 -- the second does. Vermintide 1's goal missions kept how long they ran, and its achievements read that. Vermintide 2's
--- don't, so each machine notes the game time when it starts and ends, with the mission system of that game. The host
--- sends both to the clients.
+-- don't, so the game time when it starts and ends is noted, with the mission system of that game.
 local waterfront_speed_run = {}
 
 local function warehouses_escaped_in_time()
@@ -182,9 +181,16 @@ mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
 	end
 end)
 
--- When the second warehouse is escaped in time, each player is told to finish the level to complete the achievements
--- the difficulty counts, as the game tells of its own timed challenges. The achievements are counted when the level is
--- won.
+-- Counts a level's achievements whose difficulty the game is on or above
+local function increment_difficulty_achievements(level, achievement_difficulties)
+	for _, id in ipairs(achievements_for_difficulty(achievement_difficulties)) do
+		level:increment_achievement(id)
+	end
+end
+
+-- When the second warehouse is escaped in time, the host counts the achievements the difficulty counts. As with the
+-- game's own timed challenges, the game then tells each player to finish the level to complete them
+-- (display_completion_ui), and keeps the counts only if the level is won.
 mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	if mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
 		return
@@ -193,34 +199,14 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	waterfront_speed_run.ended = Managers.time:time("game")
 
 	if warehouses_escaped_in_time() then
-		for _, id in ipairs(achievements_for_difficulty(WATERFRONT_ACHIEVEMENT_DIFFICULTIES)) do
-			levels.waterfront:show_finish_level_message(id)
-		end
+		increment_difficulty_achievements(levels.waterfront, WATERFRONT_ACHIEVEMENT_DIFFICULTIES)
 	end
 end)
 
--- Whether the second warehouse was escaped soon enough after the first, in the game being won
-local function warehouses_escaped_together()
-	local mission_system = Managers.state.entity:system("mission_system")
-
-	return waterfront_speed_run.mission_system == mission_system and warehouses_escaped_in_time()
-end
-
--- Counts a level's achievements whose difficulty the game is on or above
-local function increment_difficulty_achievements(level, achievement_difficulties)
-	for _, id in ipairs(achievements_for_difficulty(achievement_difficulties)) do
-		level:increment_achievement(id)
-	end
-end
-
--- The host counts the achievements when the players win.
+-- The host counts Well Watch's achievements when the players win without a well poisoned.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
-	local level_key = self:level_key()
-
-	if level_key == well_watch.key and not a_well_was_destroyed() then
+	if self:level_key() == well_watch.key and not a_well_was_destroyed() then
 		increment_difficulty_achievements(well_watch, WELL_WATCH_ACHIEVEMENT_DIFFICULTIES)
-	elseif level_key == levels.waterfront.key and warehouses_escaped_together() then
-		increment_difficulty_achievements(levels.waterfront, WATERFRONT_ACHIEVEMENT_DIFFICULTIES)
 	end
 end)
 
