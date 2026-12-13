@@ -151,6 +151,7 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 			id = id,
 			name = achievement.name,
 			description = achievement.description,
+			icon = achievement.icon,
 			goal = goal,
 			hidden = achievement.hidden or false,
 			statistic = level_key .. "_" .. id,

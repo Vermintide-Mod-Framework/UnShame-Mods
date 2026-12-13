@@ -255,7 +255,7 @@ local function change_achievement(level_name, achievement_id, count)
 	stat.persistent_value_mirror = value
 
 	keep(statistics_db)
-	mod:echo("%s, %s: %d/%d. Pick the mission again on the map to see it.", entry.name, achievement.id, value,
+	mod:echo("%s, %s: %d/%d. Okri's Challenges shows it when it next opens.", entry.name, achievement.id, value,
 		achievement.goal)
 end
 

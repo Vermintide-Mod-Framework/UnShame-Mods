@@ -484,16 +484,17 @@ the mod; there is no way to make a texture from downloaded bytes.
 
 ## 6. Achievements
 
-A level mod can give its levels achievements, such as Well Watch's "both wells survive" from Vermintide 1. The mission
-panel counts them, and lists them in place of the mission's description while the count is hovered.
+A level mod can give its levels achievements, such as Well Watch's "both wells survive" from Vermintide 1. They are in
+the game's quest book, Okri's Challenges (part 7).
 
-**Declaring them.** A level lists its achievements in an `achievements` field, in the order the panel shows them. Each
+**Declaring them.** A level lists its achievements in an `achievements` field, in the order the book shows them. Each
 one has:
 
 - an id, unique within the level;
 - a name and a description, as text ids. The description is optional;
-- `goal`, how many times it has to happen. The default is 1. With a goal above 1 the panel shows the progress, X/Y;
-- `hidden`: the panel shows the achievement only once it is complete.
+- `goal`, how many times it has to happen. The default is 1. With a goal above 1 the book shows the progress;
+- `hidden`: the book shows the achievement only once it is complete;
+- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). The default is `achievement_trophy_01`.
 
 A level can have any number of them. If any of a level's achievements is wrong (no id, an id twice, no name, a goal
 below 1 or not a whole number), an error says so and the level is added without them.
@@ -512,59 +513,12 @@ other names (part 2), so the host can send them to clients.
   it everywhere.
 
 `level:achievement_completed(id)` says whether the player on this machine has completed an achievement, from the same
-statistic the panel reads. Waterfront uses it to show the game's "objectives achieved" chat message only to players who
+statistic the book reads. Waterfront uses it to show the game's "objectives achieved" chat message only to players who
 haven't completed the achievement, as the game does for its own (2026-12-13).
 
-**The counter.** The panel's grid of loot counters gets an "Achievements" entry (the user asked), drawn like the
-game's tome counter: the quest book's achievement symbol (`achievement_symbol_book`), the quest book's "Achievements"
-title (`achv_menu_achievements_category_title`), and how many of the listed achievements are complete, X/Y. When all
-are complete the count is green with the check mark, as a complete tome count is. Hidden achievements that aren't
-complete are neither counted nor listed, and a level with nothing to list has no entry.
-
-The grid holds two entries per row. On a custom mission without loot objectives the completed difficulty is the first
-entry, and the counter goes under it, in the row the panel otherwise leaves empty. On one with loot objectives that
-spawns painting scraps, it goes in the grid's next free place, after the loot counters and the completed difficulty.
-On one with loot objectives and no scraps it takes the painting scraps' place, where the game would show "x0".
-
-**The list.** The description's 200-pixel box switches between the mission's description and the list on its own
-(the user asked, so that it works with any input, a gamepad included): the description shows for 4 seconds, then the
-list. A list that fits shows for 6 seconds; one that scrolls shows until it has scrolled to its end and waited there.
-Then the description shows again, and so on. Picking another mission starts over with its description. A mission
-without a description (its text is empty) always shows the list, and a list that scrolls goes back to its top after
-its end wait (the user asked).
-
-While the counter is hovered (the user asked for hover rather than a click), the box shows the list and keeps it, and
-the symbol's frame lights up (`achievement_symbol_book_glow_1`), as the quest book does. The list also stays while the
-cursor is over it, so that it can be scrolled there. When the cursor leaves both, the description shows again and the
-switching starts over.
-
-Each achievement in the list is a line 30 pixels high with its name, and " (X/Y)" after it when its goal is above 1,
-as the quest book writes a count. Its description is under the line in smaller text. A complete one's name is green
-(`online_green`) with a green `matchmaking_checkbox` check mark in front, as the panel's completed difficulty is (the
-user asked); an incomplete one has nothing in front. The name's shadow is 1 pixel down and right, under it, as the
-difficulty's is.
-
-**Scrolling.** When the achievements don't all fit in the box, the list scrolls by pixels, and what is outside the box
-is cut off (the user asked). The cut is the game's own masking: a `mask_rect` over the box, with `mask_rect_edge_fade`
-on an edge where more of the list is past it, and the list's text and check marks drawn masked (`hell_shark_masked`,
-`masked = true`), as the item customization window does.
-
-- The mouse wheel, over the counter or the list, moves the list 40 pixels a notch, and the list glides there.
-- It scrolls on its own (the user asked): 2 seconds after the list shows, or after the wheel was last used, it moves
-  down at 25 pixels a second. At the bottom it waits 2 seconds. Then the description shows again, or, while the
-  counter is hovered or when the mission has no description, the list glides back to the top and starts again after
-  the same 2-second wait.
-- The game's thin scrollbar (`UIWidgets.create_scrollbar`, 6 pixels wide as in the item customization window) is on
-  the right of the box (the user asked). Its thumb is as long, against the bar, as the box against the whole list.
-  Dragging the thumb moves the list straight there, and the list doesn't scroll on its own while the thumb is held
-  or for 2 seconds after. The lines always leave room for it.
-
-With a gamepad there is no hover and no wheel, so the list only shows when the box switches to it, and scrolls on its
-own.
-
-The counter and the list are new UI written for this mod: the quest book's entry widget is about 800 pixels wide with a
-reward and a claim button, and the mission panel's text is about 460 pixels wide. They are drawn with the panel's loot
-objectives, and the code is in `achievements_panel.lua`.
+**The mission panel** had an Achievements counter in its grid of loot counters, and listed the achievements in place
+of the description, with scrolling (`achievements_panel.lua`). Both were taken out on 2026-12-13, when the achievements
+moved into Okri's Challenges and the painting scrap counter took the counter's place (part 7).
 
 **Well Watch's achievements** (Vermintide 1 Mini-Missions) are Vermintide 1's "Not On Your Watch (Nightmare)" and
 "(Cataclysm)", for winning on that difficulty or higher without a well being poisoned. The mod counts them in Lua: when
@@ -576,7 +530,7 @@ within 45 seconds of the first and then winning; the mod times the level's hidde
 level's achievement and saves it. Without a count it makes an incomplete achievement complete, and a complete one 0
 again; with a count it sets that count. The level is its key or the name its mod gave it, such as `well_watch`; when
 two mods have a level of that name, it needs the key. Without a known achievement id it lists the level's ids. It
-counts for this player only, without the host, so it is for checking the panel, not the counting. The command is only
+counts for this player only, without the host, so it is for checking the book, not the counting. The command is only
 added when the Developer Tools mod (`dev_tools`) is loaded (the user asked), once all mods have loaded.
 
 **Not the game's achievements.** They don't go into `AchievementTemplates`: the game's `AchievementManager` asks the
@@ -585,40 +539,45 @@ the quest book after all (the user asked, 2026-12-13).
 
 ## 7. Achievements in Okri's book
 
-The custom levels' achievements move into the game's quest book (Okri's Challenges), and the mission panel's
-Achievements counter opens the book at the level's achievements instead of listing them itself (the user asked,
-2026-12-13). The level mods declare them as now (`achievements`, part 6); only this mod changes.
+The custom levels' achievements are in the game's quest book, Okri's Challenges, under a "Custom Missions" category
+(the user asked, 2026-12-13). The mission panel has a Challenges button beside the Mod Page button for a mission with
+achievements, which opens the book at them (the user asked, as the painting scrap counter took the old counter's place
+in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lua`. Checked in the shipped Lua
+(decompiled `hero_view_state_achievements.lua`, `achievement_manager.lua`, `achievements_outline.lua`,
+`backend_interface_loot_playfab.lua`), which is the same as the 6.12.1 source there.
 
-Checked in the Lua source (6.12.1, older than the game's current release), to check again in the shipped Lua
-(decompiled `hero_view_state_achievements.lua`, `achievement_manager.lua`, `backend_interface_loot_playfab.lua`)
-before building:
-
-- **The book's layout** comes from `AchievementOutline` (`managers/achievements/achievements_outline.lua`), which DLCs
-  add to (`gecko_achievements_settings.lua` adds the painting scrap category under `levels`). The `achievements` layout
-  gets a "Custom Missions" category, with a sub-category per custom level that has achievements, named after the level
-  and in the map's order. Each entry is an `AchievementTemplates.achievements` entry named `<level key>_<id>`, as its
-  statistic is: `name` and `desc` its text ids, `completed` its statistic at its goal, and `progress` its count and goal.
-  A hidden one isn't in the book until it is complete, as the panel does now.
-- **Rewards.** `AchievementManager._setup_achievement_data` asks the backend for every entry's reward and whether it was
-  claimed (`get_achievement_rewards`, `achievement_rewards_claimed`). For an id the backend doesn't know, both are nil:
-  no reward and not claimed, which is safe. Completed ones aren't sent to the backend, since
-  `AchievementManager.STORE_COMPLETED_LEVEL` is false. But the book shows a completed, unclaimed entry as waiting to be
-  claimed, with the claim button and the "new" marker, and claiming sends the backend the id. So this mod says a custom
-  achievement is claimed once it is complete (`achievement_rewards_claimed`), and the book shows it done.
-- **When the book reads them.** `setup_achievement_data` runs over the outline when the book opens; the categories
-  and templates have to be in place by then, once all mods have registered their levels. A level registered later
-  isn't in the book until the game is restarted (to check whether the outline can be added to later).
-- **Opening it.** The keep opens the book with the `hotkey_achievements` transition (`hero_view_force`, state
-  `achievements`). Its state takes a start state, `{ { layout_name = "achievements" }, { tab_index = n } }`, and opens
-  on that layout's nth category, "Custom Missions", at its first sub-category. The counter opens it there, and then
-  picks the level's sub-category (`_on_tab_list_pressed`). Opening the book closes the map, and closing the book
-  doesn't bring it back.
-- **The panel.** The counter stays (the count and the check mark when all are complete), and a click opens the book.
-  The list in the description's box, its scrolling and the description switching are taken out
-  (`achievements_panel.lua`).
+- **The category.** The book's layout is `AchievementOutline` (`managers/achievements/achievements_outline.lua`), one
+  table the game reads whenever the book opens. Once all mods have added their levels, this mod adds a category named
+  as the map's area ("Custom Missions", `custom_content_area_name`), with a part for each level on the map that has
+  achievements, named after the level and in the map's order (by group name, then `group_order`). It is not on the
+  book's summary page (`present_progression = false`). The book makes its category tabs from the outline each time it
+  opens, so one more fits. A mod reload takes the category and templates out and puts them back.
+- **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
+  `<level key>_<id>`: its name and description text ids, its icon (`achievement_trophy_01` unless the level names
+  one), `completed` when its statistic reaches its goal, and `progress` (count and goal) when its goal is above 1.
+  Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
+  left out of its level's part, which is filled each time the book opens.
+- **Rewards.** The achievement manager asks the backend for every entry's reward and whether it was claimed. For an
+  id the backend doesn't know, both are nil, and completed ones aren't sent to the backend
+  (`AchievementManager.STORE_COMPLETED_LEVEL` is false). But the book shows a completed, unclaimed entry as waiting to
+  be claimed, and claiming would send the backend its id. So after `_setup_achievement_data`, a custom achievement's
+  entry counts as claimed once it is complete, and the book shows it done. The backend isn't hooked: modded play uses
+  either the PlayFab or the local loot backend.
+- **The button.** The book's symbol (`achievement_symbol_book`, 63 by 58, shown 46 by 42), with its frame lit over it
+  under the cursor (`achievement_symbol_book_glow_1`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10
+  pixels left of the Mod Page button. The user looked at the icons first. Both of the map's renderers have the
+  achievement icons atlas in the keep (`ingame_ui_settings.lua`). It plays the Mod Page button's sounds and is hidden
+  while a gamepad is in use, as that button is.
+- **Opening the book.** A click opens it as the game's own pop-ups open it at a tab (`common_popup_settings.lua`):
+  `hero_view_force`, with the `achievements` state and the start state
+  `{ { layout_name = "achievements" }, { tab_index = <the category's index> } }`, which opens the category at its first
+  part. When the book's state has entered, this mod picks the level's part (`_on_tab_list_pressed`). Opening the book
+  closes the map.
 - **What stays:** the statistics, counting from Lua or flow, `Level:achievement_completed`, and `/achievement`.
   Waterfront's "objectives achieved" chat message stays the mod's own: the game's (`display_completion_ui`) only fires
   when an achievement's statistic is met during the level, and custom achievements are counted on the win.
+- [ ] For the user in the game: the category and each level's part, completed ones shown done without a claim
+  button, hidden ones only once complete, and the button opening the book at the level.
 
 ## Status
 
@@ -637,14 +596,13 @@ Done:
 - The second hash, which hides lobbies that have to do with a custom level from players without this mod.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts use them.
-- Achievements: declaring them, their statistics, counting them from Lua or flow, and the mission panel's counter
-  that shows their list while hovered. Well Watch has Vermintide 1's two.
+- Achievements: declaring them, their statistics, counting them from Lua or flow, and showing them in Okri's
+  Challenges, opened from the mission panel's Challenges button. Well Watch and Waterfront have Vermintide 1's two each.
 
 Next, in this order:
 
 1. The Workshop page.
 2. Move Red Moon Inn onto this mod.
-3. The achievements in Okri's book (part 7).
 
 To check in the game:
 

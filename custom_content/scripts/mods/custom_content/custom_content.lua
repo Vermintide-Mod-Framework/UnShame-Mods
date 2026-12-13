@@ -15,16 +15,17 @@ local mod = get_mod("custom_content")
 -- example "3846702734_my_level". mod.levels:get, update and remove find and change a level. The text ids are looked up
 -- in the level mod's localization file. The levels are registered once all mods have loaded.
 --
--- A level can have achievements. The mission panel counts them, and lists them while the count is hovered:
+-- A level can have achievements. They are in Okri's Challenges, under Custom Missions, in the level's own part:
 --
 --   achievements = {
 --     { id = "no_deaths", name = "my_achievement_name", description = "my_achievement_description" },
 --     { id = "kill_ogres", name = "...", description = "...", goal = 10 },
---     { id = "secret", name = "...", description = "...", hidden = true },
+--     { id = "secret", name = "...", description = "...", hidden = true, icon = "achievement_trophy_02" },
 --   },
 --
--- An achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the panel shows
--- the count. A hidden one is shown only once it is complete. The host counts one for every player in the game with
+-- An achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the book shows
+-- its progress. A hidden one is shown only once it is complete. The icon is one of the game's achievement icons
+-- (achievement_trophy_01 by default). The host counts one for every player in the game with
 -- my_level:increment_achievement("no_deaths"), or from the level's flow with the game's "increment all players stats"
 -- node and the statistic "<level key>_<id>", such as "3846702734_my_level_no_deaths".
 -- my_level:achievement_completed("no_deaths") says whether the player on this machine has completed it. For testing,
@@ -35,6 +36,11 @@ mod:dofile("scripts/mods/custom_content/texts")
 
 local registry = mod:dofile("scripts/mods/custom_content/registry")
 local lookups = mod:dofile("scripts/mods/custom_content/lookups")
+local quest_book = mod:dofile("scripts/mods/custom_content/quest_book")
+
+-- The map's Challenges button opens the book
+mod._quest_book = quest_book
+
 local map = mod:dofile("scripts/mods/custom_content/map")
 local progress = mod:dofile("scripts/mods/custom_content/progress")
 
@@ -49,6 +55,7 @@ mod.on_all_mods_loaded = function ()
 	registry.register_all()
 	lookups.use_own_order()
 	map.setup()
+	quest_book.setup()
 	progress.add_test_commands()
 end
 
@@ -56,4 +63,5 @@ end
 mod.on_unload = function ()
 	registry.use_game_pictures()
 	map.remove_area()
+	quest_book.remove()
 end

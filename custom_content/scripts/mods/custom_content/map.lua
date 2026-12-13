@@ -3,8 +3,6 @@ local mod = get_mod("custom_content")
 -- Shows the custom levels on the map. The area screen gets a Workshop Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
 
-local achievements_panel = mod:dofile("scripts/mods/custom_content/achievements_panel")
-
 local AREA_NAME = "workshop_levels"
 
 local AREA_DEFINITIONS = "scripts/ui/views/start_game_view/windows/definitions/start_game_window_area_selection_console_v2_definitions"
@@ -39,6 +37,14 @@ local MOD_PAGE_BUTTON_SIZE = { 42, 42 }
 local MOD_PAGE_BUTTON_POSITION = { -20, -20, 10 }
 local MOD_PAGE_ICON = "icon_redirect"
 local MOD_PAGE_HOVER_ICON = "icon_redirect_hover"
+
+-- The Challenges button sits left of the Mod Page button, for a mission with achievements, and opens Okri's Challenges
+-- at them. It is the book's own symbol, shrunk to the Mod Page button's height, with the book's frame lighting up under
+-- the cursor, as the book's achievement list does.
+local CHALLENGES_BUTTON_SIZE = { 46, 42 }
+local CHALLENGES_BUTTON_POSITION = { MOD_PAGE_BUTTON_POSITION[1] - MOD_PAGE_BUTTON_SIZE[1] - 10, -20, 10 }
+local CHALLENGES_ICON = "achievement_symbol_book"
+local CHALLENGES_HOVER_ICON = "achievement_symbol_book_glow_1"
 
 local AREA_SETTINGS = {
 	name = AREA_NAME,
@@ -476,22 +482,32 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function
 	self:_sync_hero_completion(level_settings)
 end)
 
+-- Whether a level's pickups include painting scraps, on any difficulty
+local function spawns_painting_scraps(level_settings)
+	for _, settings in pairs(level_settings.pickup_settings or {}) do
+		if type(settings) == "table" then
+			for _, pickups in ipairs({ settings, settings.primary or {}, settings.secondary or {} }) do
+				if (tonumber(pickups.painting_scrap) or 0) > 0 then
+					return true
+				end
+			end
+		end
+	end
+
+	return false
+end
+
 -- The painting scraps counter's total comes from the level's scrap achievements, which the game only makes for its own
 -- levels, so a custom level's counter has none and shows "x0" as complete. A custom level that spawns scraps gets the
 -- total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level).
 mod:hook(StartGameWindowMissionSelectionConsole, "_calculate_paint_scrap_amount", function (func, self, level_settings)
 	local custom = mod._registered_levels[level_settings.level_id]
 
-	if not custom or not achievements_panel.spawns_painting_scraps(level_settings) then
+	if not custom or not spawns_painting_scraps(level_settings) then
 		return func(self, level_settings)
 	end
 
 	return QuestSettings.scrap_count_level[#QuestSettings.scrap_count_level]
-end)
-
--- The achievements are shown once the window has set up the panel and the description for the picked mission.
-mod:hook_safe(StartGameWindowMissionSelectionConsole, "_set_presentation_info", function (self, level_id)
-	achievements_panel.show(self, level_id)
 end)
 
 -- End screen
@@ -568,6 +584,78 @@ local function add_mod_page_button_scenegraph(scenegraph_definition)
 		size = MOD_PAGE_BUTTON_SIZE,
 		position = MOD_PAGE_BUTTON_POSITION,
 	}
+	scenegraph_definition.custom_content_challenges_button = {
+		parent = "info_window",
+		horizontal_alignment = "right",
+		vertical_alignment = "top",
+		size = CHALLENGES_BUTTON_SIZE,
+		position = CHALLENGES_BUTTON_POSITION,
+	}
+end
+
+-- The Challenges button: the book's symbol, its frame lit over it under the cursor, and "Okri's Challenges" as its
+-- tooltip, like the Mod Page button's. Hidden while a gamepad is in use, as the Mod Page button is.
+local function create_challenges_button()
+	return UIWidget.init({
+		scenegraph_id = "custom_content_challenges_button",
+		element = {
+			passes = {
+				{
+					pass_type = "hotspot",
+					content_id = "button_hotspot",
+				},
+				{
+					pass_type = "texture",
+					style_id = "icon",
+					texture_id = "icon",
+				},
+				{
+					pass_type = "texture",
+					style_id = "hover_icon",
+					texture_id = "hover_icon",
+					content_check_function = function (content)
+						return content.button_hotspot.is_hover
+					end,
+				},
+				{
+					pass_type = "tooltip_text",
+					style_id = "tooltip_text",
+					text_id = "tooltip_text",
+					content_check_function = function (content)
+						return content.button_hotspot.is_hover
+					end,
+				},
+			},
+		},
+		content = {
+			button_hotspot = {},
+			icon = CHALLENGES_ICON,
+			hover_icon = CHALLENGES_HOVER_ICON,
+			tooltip_text = Localize("achv_menu_title"),
+			disable_with_gamepad = true,
+		},
+		style = {
+			icon = {
+				color = { 255, 255, 255, 255 },
+				offset = { 0, 0, 1 },
+			},
+			hover_icon = {
+				color = { 255, 255, 255, 255 },
+				offset = { 0, 0, 2 },
+			},
+			tooltip_text = {
+				font_size = 18,
+				font_type = "hell_shark",
+				horizontal_alignment = "left",
+				vertical_alignment = "top",
+				localize = false,
+				max_width = 500,
+				text_color = Colors.get_color_table_with_alpha("white", 255),
+				offset = { 0, 0, 20 },
+			},
+		},
+		offset = { 0, 0, 0 },
+	})
 end
 
 -- The Mod Page button: the icon, its hover version under the cursor, and "Mod Page" as its tooltip, in the style of
@@ -698,17 +786,29 @@ local function mod_page_workshop_id(window)
 	return level_key:match("^(%d+)_")
 end
 
+-- Returns the key of the custom mission the panel shows when it has achievements in the book, for the Challenges
+-- button
+local function challenges_level_key(window)
+	local level_key = window._selected_level_id
+
+	if not is_custom_area(window) or not level_key or not mod._quest_book.has_part(level_key) then
+		return nil
+	end
+
+	return level_key
+end
+
 mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
 	local scenegraph_definition = local_require(MISSION_DEFINITIONS).scenegraph_definition
 
 	add_pager_scenegraph(scenegraph_definition)
 	add_mod_page_button_scenegraph(scenegraph_definition)
-	achievements_panel.add_scenegraph(scenegraph_definition)
 
 	func(self, ...)
 
 	self._custom_pager_widgets = create_pager_widgets()
 	self._custom_mod_page_button = create_mod_page_button()
+	self._custom_challenges_button = create_challenges_button()
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
@@ -744,8 +844,6 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_get_first_level_id", function
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
-	achievements_panel.handle_input(self, self._parent:window_input_service(), dt)
-
 	local workshop_id = mod_page_workshop_id(self)
 
 	if workshop_id then
@@ -758,6 +856,23 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func
 		if is_pressed(button) then
 			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
 			Steam.open_url("https://steamcommunity.com/sharedfiles/filedetails/?id=" .. workshop_id)
+		end
+	end
+
+	local challenges_key = challenges_level_key(self)
+
+	if challenges_key then
+		local button = self._custom_challenges_button
+
+		if UIUtils.is_button_hover_enter(button) then
+			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_hover")
+		end
+
+		if is_pressed(button) then
+			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
+			mod._quest_book.open(challenges_key)
+
+			return
 		end
 	end
 
@@ -799,8 +914,9 @@ end)
 mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
 	local draws_pager = shows_pager(self)
 	local draws_mod_page_button = mod_page_workshop_id(self) ~= nil
+	local draws_challenges_button = challenges_level_key(self) ~= nil
 
-	if not draws_pager and not draws_mod_page_button then
+	if not draws_pager and not draws_mod_page_button and not draws_challenges_button then
 		return
 	end
 
@@ -817,6 +933,10 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, d
 
 	if draws_mod_page_button then
 		UIRenderer.draw_widget(ui_top_renderer, self._custom_mod_page_button)
+	end
+
+	if draws_challenges_button then
+		UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_button)
 	end
 
 	UIRenderer.end_pass(ui_top_renderer)
