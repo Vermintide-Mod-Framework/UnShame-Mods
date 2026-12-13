@@ -1099,4 +1099,5 @@ All four levels are converted up to the user's steps (2026-12-01): for each, the
 run. Well Watch is checked by the user in the editor and the game (2026-12-02); only its missing Vermintide 1 sound is
 left, which the user will take on separately. The levels are declared through the Custom Missions mod, with Vermintide
 1's names, descriptions, pictures and loading screens. The five levels' volumes have Vermintide 1's types; each level's nav mesh needs generating again for
-the nav tags.
+the nav tags. Wheat and Chaff, Black Powder and Man the Ramparts, which the user hasn't started on, are hidden from the
+map (`hidden = true` in their `level.lua`) until they are (the user asked, 2026-12-13).
