@@ -347,6 +347,15 @@ picture's 180 pixels on each side. So the preview is scaled to 150 pixels, which
 its edge is mirrored out to the picture's 180. It is drawn as a level's own picture is: a VMF custom texture, and its material in this
 mod's package, injected into the in-game UI's renderer.
 
+The tile shows even when no mod has missions to show in it (the user asked, 2026-12-13; before, the area was left out).
+Picking it then opens one of the game's pop-ups (`Managers.popup:queue_popup`) instead of the mission screen, titled
+"Custom Missions": "To play custom missions, subscribe to a mission mod on the Steam Workshop, enable it in the launcher
+and put it below the Custom Missions Support mod." Its buttons are Open Workshop, which opens the game's Workshop page
+(`https://steamcommunity.com/app/552500/workshop/`) in the Steam overlay (`Steam.open_url`, as the area screen opens a
+DLC's store page), and Back (`menu_back`); the pop-up closes on either. Mission mods have no Workshop tag of their own
+to filter by. The area screen takes no input while the pop-up is open, and the pop-up is cancelled if the area screen
+closes. Without missions the tile's frame is the plain one (difficulty 0).
+
 Hovering or picking an area plays its `menu_sound_event`, a music sting. This area plays Bogenhafen's
 (`Play_hud_menu_area_bogenhafen`), which the Carousel, Celebrate and Dwarf Fest areas use too.
 

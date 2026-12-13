@@ -90,10 +90,10 @@ end
 local AREA_IMAGE_MATERIAL = "materials/ui/level_images/custom_content_area"
 local AREA_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
--- Adds the area when there are levels to show in it, with its picture, which renderers draw as they draw a level's own
--- picture.
+-- Adds the area, with its picture, which renderers draw as they draw a level's own picture. Without levels to show,
+-- picking it tells the player how to get some.
 local function setup()
-	AreaSettings[AREA_NAME] = #visible_levels() > 0 and AREA_SETTINGS or nil
+	AreaSettings[AREA_NAME] = AREA_SETTINGS
 
 	local vmf = get_mod("VMF")
 
@@ -106,8 +106,8 @@ local function remove_area()
 	AreaSettings[AREA_NAME] = nil
 end
 
--- Returns the lowest difficulty that every level was beaten on. The area tile's frame shows it, as the other areas'
--- frames do.
+-- Returns the lowest difficulty that every level was beaten on, or 0 without levels. The area tile's frame shows it,
+-- as the other areas' frames do.
 local function lowest_completed_difficulty(statistics_db, stats_id)
 	local lowest = math.huge
 
@@ -115,7 +115,7 @@ local function lowest_completed_difficulty(statistics_db, stats_id)
 		lowest = math.min(lowest, LevelUnlockUtils.completed_level_difficulty_index(statistics_db, stats_id, level_key))
 	end
 
-	return lowest
+	return lowest == math.huge and 0 or lowest
 end
 
 -- Area screen
@@ -203,6 +203,58 @@ mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_set_area_presentation_inf
 
 		self._ui_animations.fade_in = nil
 		widgets_by_name.foreground.style.rect.color[1] = 0
+	end
+end)
+
+-- Without levels to show, picking the area opens a pop-up instead of the mission screen. It says to subscribe to a
+-- mission mod on the Steam Workshop, turn it on and put it below this mod in the launcher. Open Workshop opens the
+-- game's Workshop page in the Steam overlay, and Back does nothing more; the pop-up closes on either.
+local WORKSHOP_URL = "https://steamcommunity.com/app/552500/workshop/"
+
+mod:hook(StartGameWindowAreaSelectionConsoleV2, "_on_select_button_pressed", function (func, self, ...)
+	if self._selected_area_name ~= AREA_NAME or #visible_levels() > 0 then
+		return func(self, ...)
+	end
+
+	if not self._custom_content_popup_id then
+		self._custom_content_popup_id = Managers.popup:queue_popup(mod:localize("custom_content_no_missions"),
+			Localize(AREA_SETTINGS.display_name), "open_workshop", mod:localize("custom_content_open_workshop"), "back",
+			Localize("menu_back"))
+	end
+
+	self:_play_sound("Play_hud_select")
+end)
+
+-- The area screen takes no input while the pop-up is open, so the tile isn't picked again behind it.
+mod:hook(StartGameWindowAreaSelectionConsoleV2, "_handle_input", function (func, self, ...)
+	if self._custom_content_popup_id then
+		return
+	end
+
+	return func(self, ...)
+end)
+
+mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "update", function (self)
+	local popup_id = self._custom_content_popup_id
+	local result = popup_id and Managers.popup:query_result(popup_id)
+
+	if not result then
+		return
+	end
+
+	self._custom_content_popup_id = nil
+
+	if result == "open_workshop" and rawget(_G, "Steam") then
+		Steam.open_url(WORKSHOP_URL)
+	end
+end)
+
+-- The pop-up goes when the area screen does.
+mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "on_exit", function (self)
+	if self._custom_content_popup_id then
+		Managers.popup:cancel_popup(self._custom_content_popup_id)
+
+		self._custom_content_popup_id = nil
 	end
 end)
 

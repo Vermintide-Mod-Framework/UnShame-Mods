@@ -12,6 +12,14 @@ return {
 	custom_content_achievement_completed = {
 		en = "Completed",
 	},
+	-- The pop-up when the Custom Missions area is picked and no mod has missions for it
+	custom_content_no_missions = {
+		en = "To play custom missions, subscribe to a mission mod on the Steam Workshop, enable it in the launcher and "
+			.. "put it below the Custom Missions Support mod.",
+	},
+	custom_content_open_workshop = {
+		en = "Open Workshop",
+	},
 	-- Fills a text the game always shows, where this mod shows nothing.
 	custom_content_empty = {
 		en = "",
