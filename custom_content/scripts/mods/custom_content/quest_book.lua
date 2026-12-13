@@ -265,6 +265,8 @@ local REWARD_STYLES = {
 	"reward_icon_background",
 	"reward_hover",
 	"reward_illusion_frame",
+	-- The reward's item frame (item_frame), which the definition adds last, with UIWidgets.append_item_frame_pass
+	"reward_frame",
 }
 
 -- A custom achievement's entry shows its level's map picture as its icon, unless it names one, and has no reward. The
