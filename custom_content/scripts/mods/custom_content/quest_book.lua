@@ -193,25 +193,37 @@ end
 
 -- Fills each group's part with its levels' achievements, in the map's order, but the hidden ones that the player on this
 -- machine hasn't completed. Done whenever the book opens, as the game reads the outline then.
+-- A level's achievements as the book shows them, to the player on this machine: each one but the hidden ones that
+-- player hasn't completed, and whether it is complete
+local function shown_achievements(level_key)
+	local statistics_db = Managers.player:statistics_db()
+	local player = Managers.player:local_player()
+	local stats_id = player and player:stats_id()
+	local shown = {}
+
+	for _, achievement in ipairs(mod._registered_levels[level_key].achievements or {}) do
+		local count = stats_id and statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
+		local completed = count >= achievement.goal
+
+		if not achievement.hidden or completed then
+			shown[#shown + 1] = { achievement = achievement, completed = completed }
+		end
+	end
+
+	return shown
+end
+
 local function update_entries()
 	if not book.category then
 		return
 	end
 
-	local statistics_db = Managers.player:statistics_db()
-	local player = Managers.player:local_player()
-	local stats_id = player and player:stats_id()
-
 	for _, sub_category in ipairs(book.category.categories) do
 		local entries = {}
 
 		for _, level_key in ipairs(sub_category.level_keys) do
-			for _, achievement in ipairs(mod._registered_levels[level_key].achievements) do
-				local count = stats_id and statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
-
-				if not achievement.hidden or count >= achievement.goal then
-					entries[#entries + 1] = achievement.statistic
-				end
+			for _, shown in ipairs(shown_achievements(level_key)) do
+				entries[#entries + 1] = shown.achievement.statistic
 			end
 		end
 
@@ -238,6 +250,13 @@ mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
 	return result
 end)
 
+-- Where a level's map picture goes in an entry: over the icon frame's dark opening (achievement_left, 172 by 181, drawn
+-- 50 pixels left of the entry), which is 127 by 128, its middle 91 pixels from the frame's left and 1 pixel above the
+-- frame's middle. A map picture's octagon is 168 pixels wide in its 180-pixel texture, so the texture is drawn 137 wide
+-- to fit its octagon to the opening.
+local LEVEL_PICTURE_SIZE = { 137, 137 }
+local LEVEL_PICTURE_OFFSET = { -50 + 91 - 137 / 2, 1 }
+
 -- The parts of an entry's widget that show its reward (achievement_widget_definition.lua): a custom achievement has none
 local REWARD_STYLES = {
 	"reward_background",
@@ -260,6 +279,8 @@ mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 		if achievement then
 			if not achievement.icon then
 				content.icon = book.icons_by_level[book.levels[content.achievement_id]]
+				style.icon.texture_size = LEVEL_PICTURE_SIZE
+				style.icon.offset = { LEVEL_PICTURE_OFFSET[1], LEVEL_PICTURE_OFFSET[2], style.icon.offset[3] }
 			end
 
 			for _, style_id in ipairs(REWARD_STYLES) do
@@ -313,11 +334,27 @@ local function category_indices(level_key)
 	return category_index, part_index
 end
 
--- Whether the book has the level's achievements
-local function has_part(level_key)
+-- How many of a level's achievements the book shows to the player on this machine, and how many of them are complete:
+-- nil when the book shows none of the level's
+local function challenge_counts(level_key)
 	local _, part_index = category_indices(level_key)
 
-	return part_index ~= nil
+	if not part_index then
+		return nil
+	end
+
+	local shown = shown_achievements(level_key)
+	local completed = 0
+
+	for _, entry in ipairs(shown) do
+		completed = completed + (entry.completed and 1 or 0)
+	end
+
+	if #shown == 0 then
+		return nil
+	end
+
+	return completed, #shown
 end
 
 -- Opens the book at the part with a level's achievements, as the game's own pop-ups open it at a tab
@@ -344,6 +381,6 @@ end
 return {
 	setup = setup,
 	remove = remove,
-	has_part = has_part,
+	challenge_counts = challenge_counts,
 	open = open,
 }

@@ -567,7 +567,9 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   for new levels, and the user's level mods have it added), and this mod adds an atlas entry of one picture for the
   book, `<level_image>_book` (`UIAtlasHelper._ui_atlas_settings`), drawn with the picture's material and, masked, with
   its masked one (the user asked, 2026-12-13). Every level is taken to have the masked material: the user didn't want
-  it declared. A level without a picture of its own shows the game's, an atlas texture already.
+  it declared. A level without a picture of its own shows the game's, an atlas texture already. The picture is drawn
+  137 by 137 over the frame's dark opening (127 by 128 in `achievement_left`), so its octagon, 168 of the texture's
+  180 pixels, fills the opening.
   Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
   left out of its group's part, which is filled each time the book opens. As a part lists several levels'
   achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).
@@ -585,8 +587,10 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   is 1, which has no progress to show.
 - **The button.** The skull book of the book's own Quests button (`achievement_button_icon_quests`, 90 by 90, shown 42
   by 42), white line art like the Mod Page button's icon, with its glowing version under the cursor
-  (`achievement_button_icon_quests_glow`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10 pixels left
-  of the Mod Page button. The user chose it from the icons, cropped from the shipped `gui_menus_atlas` (decoded from
+  (`achievement_button_icon_quests_glow`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10 pixels under
+  the Mod Page button, with an X/Y count of the mission's complete achievements left of it, green when all are
+  complete (the user asked, 2026-12-13). The count and the button only show when the book shows any of the mission's
+  achievements: a mission whose achievements are all hidden and not completed has none. The user chose it from the icons, cropped from the shipped `gui_menus_atlas` (decoded from
   BC7 with `texture2ddecoder`; the source's atlas coordinates are older than the shipped ones). The map's renderers
   have the menus atlas (`ingame_ui_settings.lua`). It plays the Mod Page button's sounds and is hidden while a gamepad
   is in use, as that button is.

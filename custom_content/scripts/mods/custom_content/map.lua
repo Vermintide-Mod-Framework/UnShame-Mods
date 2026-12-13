@@ -38,13 +38,18 @@ local MOD_PAGE_BUTTON_POSITION = { -20, -20, 10 }
 local MOD_PAGE_ICON = "icon_redirect"
 local MOD_PAGE_HOVER_ICON = "icon_redirect_hover"
 
--- The Challenges button sits left of the Mod Page button, for a mission with achievements, and opens Okri's Challenges
--- at them. It is the skull book of Okri's Challenges' own buttons, white line art like the Mod Page button's icon,
--- shrunk to its size, with the book's glowing version under the cursor.
+-- The Challenges button sits under the Mod Page button, for a mission with achievements in Okri's Challenges, and
+-- opens the book at them. It is the skull book of the book's own buttons, white line art like the Mod Page button's
+-- icon, shrunk to its size, with the book's glowing version under the cursor. Left of it, how many of the mission's
+-- achievements are complete, X/Y.
 local CHALLENGES_BUTTON_SIZE = MOD_PAGE_BUTTON_SIZE
-local CHALLENGES_BUTTON_POSITION = { MOD_PAGE_BUTTON_POSITION[1] - MOD_PAGE_BUTTON_SIZE[1] - 10, -20, 10 }
+local CHALLENGES_BUTTON_POSITION = { MOD_PAGE_BUTTON_POSITION[1], MOD_PAGE_BUTTON_POSITION[2] - MOD_PAGE_BUTTON_SIZE[2] - 10,
+	10 }
 local CHALLENGES_ICON = "achievement_button_icon_quests"
 local CHALLENGES_HOVER_ICON = "achievement_button_icon_quests_glow"
+local CHALLENGES_COUNTER_SIZE = { 120, CHALLENGES_BUTTON_SIZE[2] }
+local CHALLENGES_COUNTER_POSITION = { CHALLENGES_BUTTON_POSITION[1] - CHALLENGES_BUTTON_SIZE[1] - 8,
+	CHALLENGES_BUTTON_POSITION[2], 10 }
 
 local AREA_SETTINGS = {
 	name = AREA_NAME,
@@ -591,6 +596,66 @@ local function add_mod_page_button_scenegraph(scenegraph_definition)
 		size = CHALLENGES_BUTTON_SIZE,
 		position = CHALLENGES_BUTTON_POSITION,
 	}
+	scenegraph_definition.custom_content_challenges_counter = {
+		parent = "info_window",
+		horizontal_alignment = "right",
+		vertical_alignment = "top",
+		size = CHALLENGES_COUNTER_SIZE,
+		position = CHALLENGES_COUNTER_POSITION,
+	}
+end
+
+-- The count left of the Challenges button, right-aligned against it: white, and green when all are complete, as the
+-- mission panel's loot counters are
+local function create_challenges_counter()
+	return UIWidget.init({
+		scenegraph_id = "custom_content_challenges_counter",
+		element = {
+			passes = {
+				{
+					pass_type = "text",
+					style_id = "text",
+					text_id = "text",
+				},
+				{
+					pass_type = "text",
+					style_id = "text_shadow",
+					text_id = "text",
+				},
+			},
+		},
+		content = {
+			text = "",
+		},
+		style = {
+			text = {
+				font_size = 22,
+				font_type = "hell_shark",
+				horizontal_alignment = "right",
+				vertical_alignment = "center",
+				localize = false,
+				text_color = Colors.get_color_table_with_alpha("white", 255),
+				offset = { 0, 0, 2 },
+			},
+			text_shadow = {
+				font_size = 22,
+				font_type = "hell_shark",
+				horizontal_alignment = "right",
+				vertical_alignment = "center",
+				localize = false,
+				text_color = Colors.get_color_table_with_alpha("black", 255),
+				offset = { 2, -2, 1 },
+			},
+		},
+		offset = { 0, 0, 0 },
+	})
+end
+
+-- Shows a count of complete achievements out of all, green when all are complete
+local function set_challenges_count(widget, completed, total)
+	widget.content.text = string.format("%d/%d", completed, total)
+	widget.style.text.text_color = Colors.get_color_table_with_alpha(completed == total and "online_green" or "white",
+		255)
 end
 
 -- The Challenges button: the skull book, its glowing version under the cursor, and "Okri's Challenges" as its tooltip,
@@ -785,16 +850,22 @@ local function mod_page_workshop_id(window)
 	return level_key:match("^(%d+)_")
 end
 
--- Returns the key of the custom mission the panel shows when it has achievements in the book, for the Challenges
--- button
+-- Returns the key of the custom mission the panel shows when the book shows achievements of it, for the Challenges
+-- button, with how many of them are complete and how many the book shows
 local function challenges_level_key(window)
 	local level_key = window._selected_level_id
 
-	if not is_custom_area(window) or not level_key or not mod._quest_book.has_part(level_key) then
+	if not is_custom_area(window) or not level_key or not mod._registered_levels[level_key] then
 		return nil
 	end
 
-	return level_key
+	local completed, total = mod._quest_book.challenge_counts(level_key)
+
+	if not total then
+		return nil
+	end
+
+	return level_key, completed, total
 end
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
@@ -808,6 +879,7 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function
 	self._custom_pager_widgets = create_pager_widgets()
 	self._custom_mod_page_button = create_mod_page_button()
 	self._custom_challenges_button = create_challenges_button()
+	self._custom_challenges_counter = create_challenges_counter()
 end)
 
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
@@ -913,7 +985,8 @@ end)
 mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
 	local draws_pager = shows_pager(self)
 	local draws_mod_page_button = mod_page_workshop_id(self) ~= nil
-	local draws_challenges_button = challenges_level_key(self) ~= nil
+	local challenges_key, completed_challenges, challenges = challenges_level_key(self)
+	local draws_challenges_button = challenges_key ~= nil
 
 	if not draws_pager and not draws_mod_page_button and not draws_challenges_button then
 		return
@@ -935,7 +1008,9 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, d
 	end
 
 	if draws_challenges_button then
+		set_challenges_count(self._custom_challenges_counter, completed_challenges, challenges)
 		UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_button)
+		UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_counter)
 	end
 
 	UIRenderer.end_pass(ui_top_renderer)
