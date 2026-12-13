@@ -29,9 +29,8 @@ local function break_shipyard_pillars(level, player_unit)
 	return count
 end
 
--- Completes Waterfront's shipyard from the warehouse, so one player can test Coordinated Assault: its pillars break,
--- and it collapses. The level's flow collapses it when the last player walks out of it, which a shipyard completed
--- from elsewhere never has, so the command sends the collapse event.
+-- Completes Waterfront's shipyard objective from anywhere, so one player can test Coordinated Assault: its pillars
+-- break. The level's flow collapses it as in play.
 local function complete_shipyard(waterfront_key)
 	if Managers.state.game_mode == nil or Managers.state.game_mode:level_key() ~= waterfront_key then
 		mod:echo("Only on Waterfront.")
@@ -46,13 +45,12 @@ local function complete_shipyard(waterfront_key)
 	local level = LevelHelper:current_level(Managers.world:world("level_world"))
 	local count = break_shipyard_pillars(level, Managers.player:local_player().player_unit)
 
-	Level.trigger_event(level, "docks_shipyard_collapse")
-	mod:echo("Broke %d of the shipyard's weak points, and collapsed it.", count)
+	mod:echo("Broke %d of the shipyard's weak points.", count)
 end
 
 return function (waterfront_key)
-	mod:command("waterfront_objective", "- completes Waterfront's shipyard: breaks its support pillars and collapses it. "
-		.. "Host only", function ()
+	mod:command("waterfront_objective", "- completes Waterfront's shipyard objective: breaks its support pillars. Host only",
+		function ()
 			complete_shipyard(waterfront_key)
 		end)
 end
