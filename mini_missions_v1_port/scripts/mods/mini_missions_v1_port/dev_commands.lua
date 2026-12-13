@@ -66,11 +66,13 @@ local function fill_warehouse_sockets()
 		if socket_extension then
 			local barrels = barrels_lying_around(Unit.get_data(socket_unit, "socket_type") or "none")
 
-			while socket_extension.num_open_sockets > 0 do
+			-- The socket's num_open_sockets starts at 0 and only goes down as sockets fill, so the open ones are counted
+			-- from all and the filled ones.
+			while socket_extension.num_closed_sockets < socket_extension.num_sockets do
 				local barrel = table.remove(barrels)
 
 				if not barrel then
-					missing = missing + socket_extension.num_open_sockets
+					missing = missing + socket_extension.num_sockets - socket_extension.num_closed_sockets
 					break
 				end
 

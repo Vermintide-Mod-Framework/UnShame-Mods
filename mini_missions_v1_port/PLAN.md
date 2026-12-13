@@ -1077,6 +1077,8 @@ asked for each level's name, description, icon, loading screen and other meta to
   (`objective_entered_zone_server`, as the socket does when a barrel enters it). An area collapses once every living
   player is outside it after its objective (`docks_shipyard_player_check`), so standing in one area and completing the
   other by command collapses it at once, and starts the 45 seconds.
+  `warehouse` first put no barrels in (2026-12-13): a socket's `num_open_sockets` starts at 0 and only goes down
+  (`ObjectiveSocketUnitExtension`), so the open sockets are `num_sockets` minus `num_closed_sockets`.
   - [ ] For the user in the game: both areas complete and collapse as in play.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
