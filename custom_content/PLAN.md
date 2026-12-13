@@ -473,42 +473,41 @@ the modded backend gives the achievements' rewards is to check in the game.
 
 The game rebuilds the player's statistics every time a level loads: `StateIngame` removes the local player when it
 exits, and the next level adds them again, registering their statistics with the backend's values
-(`managers/player/player_manager.lua`, `add_player`). The level statistics from part 1 have no `database_name`, so
-the backend has no values for them and they start at 0 again. A won mission is recorded in the mission and lost on the
-way back to the keep.
+(`managers/player/player_manager.lua`, `add_player`). A statistic gets a value there only if it has a
+`database_name` and the backend has a value under that name. Without one it starts at 0 again, so a won mission would
+be recorded in the mission and lost on the way back to the keep.
 
-So this mod keeps the values of the local player's custom mission statistics itself:
+So every custom mission statistic has a `database_name`, and the game keeps it as it keeps its own (the user chose
+this, 2026-12-13). The name is the statistic's path, for example
+`completed_career_levels/es_mercenary/<level key>/hard`. No other statistic has that path, and level keys hold the
+Workshop id, so the values stay with the mission whatever else changes. The statistics also have
+`source = "player_data"`, which is what the game gives the statistics of its DLC levels.
 
-- When the game saves the local player's statistics, after a won or a lost mission, it copies their saved values
-  (`persistent_value`) and saves them to a file.
-- When the local player's statistics are registered, it puts the kept values back.
-- It loads the file when the mod loads, and puts the values into the statistics of a local player who is already
-  registered, for when the mods are reloaded in a game.
-
-The local player's statistics are known by their id, `<peer id>:1`. Other players' statistics are on their own
-machines, so only the local player's are kept.
-
-The file holds the values by the statistic's path, for example `completed_career_levels/es_mercenary/<level key>/hard`.
-Level keys hold the Workshop id, so the values stay with the mission whatever else changes.
+Each player's game keeps that player's own statistics, on a host and on a client alike.
 
 ### Saving it
 
-`Managers.save:auto_save(file, data, cb, force_local)` saves to the game's save folder. Other mods already save their
-own files this way. This mod saves to the file `custom_content` there. A save that is asked for while one is running
-is made after it.
+Since 6.14 the Modded Realm has a local backend (`use_offline_backend`), which stands in for the game's servers. When
+the game saves the player's statistics, it sends the changed ones that have a `database_name`
+(`BackendInterfaceStatisticsPlayFab.save`). The local backend stores them under their names, whatever they are, in the
+game's own save, and gives them all back when the game starts (`savePlayerStatistics3` and `loadPlayerStatistics` in
+`settings/offline_backend_playfab/cloud_script/cloud_scripts.lua`). So this mod saves nothing itself.
 
-The file is on this PC only. The save manager would use Steam Cloud, but the game's `settings.ini` has
-`disable_cloud_save = true` (`managers/save/save_manager.win32.lua`), so it always uses the local save folder
-(`save_dir`, `%APPDATA%\Fatshark\Vermintide 2`).
+The game's save is on this PC only: its `settings.ini` has `disable_cloud_save = true`
+(`managers/save/save_manager.win32.lua`).
 
-**The game's local progression (not used, 2026-12-13).** Since 6.14 the Modded Realm has a local backend
-(`use_offline_backend`), which saves every statistic that has a `database_name` into the game's own save and reads
-them all back, whatever their names (`savePlayerStatistics3` and `loadPlayerStatistics` in
-`settings/offline_backend_playfab/cloud_script/cloud_scripts.lua`). Giving the custom statistics a `database_name`
-would replace this mod's file and its keeping of the values. But the title screen's "Update offline data" clears the
-local backend's statistics and copies the official realm's over them
-(`PlayfabBackendSaveDataUtils.update_offline_data`), and the official realm has none of the custom ones. A player who uses it would lose their custom mission progress and
-challenges. This mod's own file is not touched by it.
+**"Update offline data" clears it.** That option on the title screen clears the local backend's statistics and copies
+the official realm's over them (`PlayfabBackendSaveDataUtils.update_offline_data`). The official realm has none of the
+custom ones, so a player who uses it loses their custom mission progress and challenges, with the rest of their Modded
+Realm progress. The user accepted this (2026-12-13).
+
+**Before.** Up to 2026-12-13 the statistics had no `database_name`. This mod kept the local player's values itself:
+it copied them when the game saved its statistics, put them back whenever the statistics were registered, and saved
+them to its own file, `custom_content`, in the game's save folder. That file is no longer read or written, and what it
+holds is not copied over.
+
+**To check in the game:** a won custom mission is still marked complete after the game restarts, and a challenge
+counted in a won mission is still in Okri's Challenges after it restarts.
 
 ## 5. The Workshop page
 
@@ -568,10 +567,8 @@ statistic the book reads.
 and is kept only if the level is won. The game saves statistics when a level is won and when one is lost
 (`stats_interface:save()` in `state_ingame_running.lua`), but on a loss it first puts back every persistent statistic
 the level raised (`statistics_db:reset_persistant_stats()`, to `persistent_value_mirror`). A player who leaves the
-level saves nothing. This mod keeps its statistics' values when the game saves them (a hook on
-`BackendInterfaceStatisticsPlayFab.save`), so they follow the same rules (the user asked, 2026-12-13). It used to keep
-them after a won mission, when the local player's statistics were unregistered (which also kept a level left part way)
-and when a painting scrap was picked up.
+level saves nothing. The custom statistics are saved by the game with its own (part 4), so they follow the same
+rules.
 
 With `display_completion_ui`, the achievement is on the game's own list: the achievement manager checks those that
 aren't complete through the level (`setup_incompleted_achievements`, `_check_for_completed_achievements`) and, when
@@ -590,7 +587,8 @@ Waterfront's are Vermintide 1's "Coordinated Assault (Nightmare)" and "(Cataclys
 within 45 seconds of the first and then winning; the mod times the level's hidden speed run mission for them.
 
 **Testing them.** `/achievement <level> <achievement> [count]` changes the local player's own count of any custom
-level's achievement and saves it. Without a count it makes an incomplete achievement complete, and a complete one 0
+level's achievement. It marks the statistic as changed, so the game saves it: at once in the keep, and with the
+mission's result in a mission. Without a count it makes an incomplete achievement complete, and a complete one 0
 again; with a count it sets that count. The level is its key or the name its mod gave it, such as `well_watch`; when
 two mods have a level of that name, it needs the key. Without a known achievement id it lists the level's ids. It
 counts for this player only, without the host, so it is for checking the book, not the counting. The command is only

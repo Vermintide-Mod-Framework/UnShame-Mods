@@ -64,11 +64,6 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- still has them.
 local added_keys = mod:persistent_table("added_keys")
 
--- The paths in StatisticsDefinitions.player of the statistics created for each level.
-local statistics = {}
-
-mod._statistic_paths = statistics
-
 -- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
 -- from OWN_FIELDS.
 mod._registered_levels = {}
@@ -245,8 +240,10 @@ for _, class_name in ipairs({ "StartGameWindowSettings", "StartGameWindowAdventu
 	mod:hook(class_name, "_set_selected_level", with_level_image_size)
 end
 
--- Adds a statistic definition at a path in StatisticsDefinitions.player. It has no database_name, so the game never
--- sends it to the backend.
+-- Adds a statistic definition at a path in StatisticsDefinitions.player. With a database_name, the game keeps the
+-- statistic's value in the player's progress: in the Modded Realm it saves it with its own and reads it back
+-- (managers/backend/statistics_database.lua). The name is the path, which no other statistic has. The source is the
+-- one the game gives the statistics of its DLC levels.
 local function add_statistic(...)
 	local path = { ... }
 	local parent = StatisticsDefinitions.player
@@ -257,8 +254,7 @@ local function add_statistic(...)
 
 	local name = path[#path]
 
-	parent[name] = { value = 0, persistent_value = 0, persistent_value_mirror = 0, name = name }
-	statistics[#statistics + 1] = path
+	parent[name] = { value = 0, name = name, database_name = table.concat(path, "/"), source = "player_data" }
 end
 
 -- Adds the statistics the game keeps for each level in UnlockableLevels (statistics_definitions*.lua).
@@ -294,23 +290,6 @@ local function add_statistics(level_key)
 		add_statistic("mission_streak", career, level_key)
 	end
 end
-
--- Creates the level statistics for a player. The game only gives a saved value to statistics that have a
--- database_name, and it reads the saved value when a level ends, so they are created here with a saved value of 0.
--- The local player's kept values are then put back (progress.lua).
-local function create_statistics(statistics_db, stats_id)
-	for _, path in ipairs(statistics) do
-		statistics_db:_get_or_create_stat(stats_id, 0, unpack(path))
-	end
-
-	mod._restore_progress(statistics_db, stats_id)
-end
-
-mod:hook_safe(StatisticsDatabase, "register", function (self, id, category)
-	if category == "player" then
-		create_statistics(self, id)
-	end
-end)
 
 -- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod gave it.
 local function game_level_key(owner, declared_key)
@@ -710,15 +689,6 @@ local function register_all()
 	end
 
 	levels_registered = true
-
-	-- Players registered before the levels were added
-	local statistics_db = Managers.player and Managers.player:statistics_db()
-
-	if statistics_db then
-		for stats_id in pairs(statistics_db.statistics) do
-			create_statistics(statistics_db, stats_id)
-		end
-	end
 end
 
 return {

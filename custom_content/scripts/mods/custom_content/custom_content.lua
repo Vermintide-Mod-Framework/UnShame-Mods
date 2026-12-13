@@ -59,7 +59,6 @@ mod:dofile("scripts/mods/custom_content/ending")
 mod:dofile("scripts/mods/custom_content/level_packages")
 
 mod.on_all_mods_loaded = function ()
-	progress.load()
 	lookups.save_base_lengths()
 	registry.register_all()
 	lookups.use_own_order()
