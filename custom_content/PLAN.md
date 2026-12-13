@@ -696,7 +696,122 @@ The checks to make in the game are in `TEST_PLAN.md`: the cases for a host and i
 the host does for the clients in parts 4 and 6. It has no cases for one player (the user asked for the host and client
 cases only, 2026-12-13).
 
+## 9. A flow node for challenges (planned, not decided)
+
+The user asked for this plan on 2026-12-13, to see the effect and the pros and cons before deciding. Nothing here is
+built.
+
+### What it is for
+
+A level can count a challenge from its flow today, with the game's "Increment All Players Statistics" node and the
+statistic's full name, `<level key>_<id>`, for example `3848609062_well_watch_no_deaths` (part 6). That has four
+problems:
+
+- The Workshop id is typed into the level. A mod uploaded again as a new item has a new id, and every such node in
+  its levels has to be retyped.
+- A name with a typo, or a name the game doesn't know, stops the game with an error when the node fires
+  (`StatisticsDatabase._create_stat`).
+- The game's node stops the game on a client (`send_rpc_clients` asserts it is the host), so the level's flow has to
+  make sure only the host fires it.
+- In a Toolcenter test run the level's key has no Workshop id, so the full name is not a statistic there and the node
+  stops the test run, unless the level's `toolcenter.lua` adds a statistic of that exact name.
+
+No level counts a challenge from flow yet. Well Watch and Waterfront count theirs from Lua
+(`level:increment_achievement`), which has none of these problems.
+
+### The node
+
+A node of this mod's own, in the level editor's flow menu:
+
+- Name: "Count Challenge" (the name is open). Category: "Custom Missions".
+- Inputs: `challenge`, the achievement's id, and `part`, a part's id, for an achievement with parts.
+- It does what `level:increment_achievement(id, part_id)` does, for the level that is running: the host counts for
+  every player, a client does nothing, and an unknown id logs an error and counts nothing.
+
+### What it takes
+
+A node is defined in a `.script_flow_nodes` file and names a Lua function, which the engine calls when the node
+fires. Three things need the node, each in a different place:
+
+1. **The game.** The function has to exist when the node fires. This mod defines it as a global, as the game defines
+   its own flow functions. A few lines, next to `Level:increment_achievement`.
+2. **The level editor.** It lists the nodes of the `.script_flow_nodes` files in its project, which is the Modding
+   Tools Content. So the file has to be in the Content. vmb already keeps files of its own there for levels, and would
+   add this one.
+3. **The compiler.** vmb's notes say a flow doesn't compile without its nodes' definitions, which is why every build
+   stages the game's `global.script_flow_nodes`. So the file also has to be in each level mod's staged source. vmb
+   would write it there, as it writes `bundle_stripping.sjson`.
+
+And one more for test runs: a Toolcenter test run has no mods, so the function is missing there. vmb's files in the
+Content would define one for test runs that does nothing, as they stand in for the rest of this mod.
+
+So this is a change to this mod (small) and to vmb (the file in two places, and the function for test runs). A
+modder who doesn't use vmb would have to place the file by hand.
+
+### For and against
+
+For:
+
+- A level's flow holds only the challenge's id. No Workshop id, and nothing to retype after a new upload.
+- A wrong id is an error in the log, not a stopped game.
+- The node can sit anywhere in the flow. It ignores clients itself.
+- In a test run it does nothing, where the game's node stops the run.
+- The node is in the editor's menu under this mod's name, with its two inputs named.
+
+Against:
+
+- Nothing needs it today. Both levels with challenges count them from Lua.
+- vmb has to keep one more file in the Content and one in every staged build, and they must match the function this
+  mod has. A level built with an older vmb, or loaded with an older version of this mod, would name a function that
+  isn't there.
+- Levels made with the node need this mod's function forever. The node's name and inputs can't change later without
+  opening every level that uses it.
+
+### A smaller way
+
+Keep the game's node, and make this mod accept the short name: when the game's node is given a name that is no
+statistic, and `<running level's key>_<name>` is one of the level's challenge statistics, count that one, on the host
+only. That is a hook on the game's `flow_callback_increment_all_players_stats`, in this mod alone, with no file for
+vmb to place. It removes the Workshop id and the client problem. It leaves the others: the node is still the game's,
+with one input for both the id and the part (`<id>_<part id>`), and a test run still needs `toolcenter.lua` to add
+the statistic.
+
+### To check first
+
+Each of these decides whether the node can work at all. They are in the order to check them, and none has been
+checked.
+
+1. The editor lists a node from a `.script_flow_nodes` file that vmb put in the Content, after Refresh. The docs say
+   such files can be anywhere in the project.
+2. A level that uses the node compiles in vmb's staged build with the file staged beside it. Staged builds already
+   hold one such file from a subfolder of the Content (`script_flow_nodes/bulldozer/enemy_variations`), so subfolders
+   seem to be read.
+3. In the game, the node calls this mod's global function. The docs say the function is looked up when the node
+   fires, so a function a mod defines at load should be found.
+4. In a test run without the function, what the engine does when the node fires. This decides whether vmb has to
+   define one there.
+5. For the smaller way: whether a hook on the global `flow_callback_increment_all_players_stats` is called, or the
+   engine keeps the function it found first.
+
+### Steps, if it is built
+
+1. Checks 1 to 4, with a throwaway node and function.
+2. This mod: the global function.
+3. vmb: the node file in the Content and in the staged source, and the function for test runs.
+4. Part 6 and the comment at the top of `custom_content.lua` say how to count a challenge from flow with the node.
+5. A test mission counts a challenge with the node, for the test plan's host and client cases.
+
+### My take
+
+Not worth building now: no level counts from flow, and the cost is a file vmb has to keep in step with this mod. If a
+level does need to count from flow, the smaller way is a few lines and removes the Workshop id, which is the part
+that would hurt most.
+
 ## Status
+
+Planned, not decided:
+
+- A flow node for challenges (part 9).
 
 Done:
 
