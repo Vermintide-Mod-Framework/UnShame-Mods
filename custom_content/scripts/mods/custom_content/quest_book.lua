@@ -13,14 +13,16 @@ local outline = require("scripts/managers/achievements/achievements_outline")
 -- The category's name: "Custom Missions", as the map's area is named
 local CATEGORY_NAME = "custom_content_area_name"
 
--- The book needs an icon for every entry, so one that names none gets one of the game's plain trophies
--- (gui_achievement_icons_atlas), drawn see-through
+-- The book needs an icon for every entry's template, so one that names none gets one of the game's plain trophies
+-- (gui_achievement_icons_atlas). Its entry shows the level's map picture instead.
 local DEFAULT_ICON = "achievement_trophy_01"
 
--- The category this mod added, and the custom achievements, by template id, while they are in the book
+-- The category this mod added, and the custom achievements and their levels' keys, by template id, while they are in
+-- the book
 local book = {
 	category = nil,
 	achievements = {},
+	levels = {},
 }
 
 -- Takes the category and the templates out, as a mod reload or a new setup needs
@@ -37,6 +39,7 @@ local function remove()
 
 	book.category = nil
 	book.achievements = {}
+	book.levels = {}
 end
 
 -- The name of a level's group on the map: the text the level names, or the name of the level's mod
@@ -121,6 +124,7 @@ local function setup()
 
 				AchievementTemplates.achievements[template.id] = template
 				book.achievements[template.id] = achievement
+				book.levels[template.id] = level_key
 			end
 		end
 
@@ -209,21 +213,28 @@ local REWARD_STYLES = {
 	"reward_illusion_frame",
 }
 
--- A custom achievement's entry has an empty icon, as it names none, and no reward. Where a claimed one says "Reward
--- Claimed", a complete one says "Completed".
+-- A custom achievement's entry shows its level's map picture as its icon, unless it names one, and has no reward. The
+-- entry's progress frame is drawn unless draw_bar is false, which the game leaves at true for an achievement without
+-- progress, so it is turned off for one without a goal above 1. Where a claimed one says "Reward Claimed", a complete
+-- one says "Completed".
 mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 	for _, widget in ipairs(self._achievement_widgets or {}) do
 		local content, style = widget.content, widget.style
+		local achievement = book.achievements[content.achievement_id]
 
-		if book.achievements[content.achievement_id] then
-			if not book.achievements[content.achievement_id].icon then
-				style.icon.color = { 0, 255, 255, 255 }
+		if achievement then
+			if not achievement.icon then
+				content.icon = LevelSettings[book.levels[content.achievement_id]].level_image
 			end
 
 			for _, style_id in ipairs(REWARD_STYLES) do
 				if style[style_id] then
 					style[style_id].color = { 0, 255, 255, 255 }
 				end
+			end
+
+			if achievement.goal <= 1 then
+				content.draw_bar = false
 			end
 
 			content.reward_item = nil

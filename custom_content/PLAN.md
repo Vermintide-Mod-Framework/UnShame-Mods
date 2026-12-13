@@ -557,8 +557,11 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   opens, so one more fits. A mod reload takes the category and templates out and puts them back.
 - **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
   `<level key>_<id>`: its name and description text ids, its icon, `completed` when its statistic reaches its goal,
-  and `progress` (count and goal) when its goal is above 1. The book needs an icon, so one that names none gets
-  `achievement_trophy_01`, drawn see-through: the user wants it empty (2026-12-13).
+  and `progress` (count and goal) when its goal is above 1. The template needs an icon, so one that names none gets
+  `achievement_trophy_01`, and its entry shows the level's map picture instead (the user asked, 2026-12-13). The book
+  draws with the in-game UI's renderer, which has the level pictures' materials (part 3). A level picture is a
+  standalone texture, which the game draws without the list's mask (`UIRenderer.script_draw_bitmap`), so an entry
+  scrolled half out of the list shows its picture past the list's edge.
   Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
   left out of its group's part, which is filled each time the book opens. As a part lists several levels'
   achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).
@@ -571,7 +574,9 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
 - **No reward shown** (the user asked, 2026-12-13). The entry's reward slot showed the game's placeholder (a red X).
   After the book makes its entries (`_create_entries`), a custom achievement's reward slot is drawn see-through (its
   background, swirl, icon and hover), and where a claimed one says "Reward Claimed", a complete one says "Completed"
-  (`custom_content_achievement_completed`), on the game's banner.
+  (`custom_content_achievement_completed`), on the game's banner. A box stayed on the right: the entry's progress
+  frame, which the widget draws while `draw_bar` is true, its default. It is turned off for an achievement whose goal
+  is 1, which has no progress to show.
 - **The button.** The skull book of the book's own Quests button (`achievement_button_icon_quests`, 90 by 90, shown 42
   by 42), white line art like the Mod Page button's icon, with its glowing version under the cursor
   (`achievement_button_icon_quests_glow`), and "Okri's Challenges" (`achv_menu_title`) as its tooltip, 10 pixels left
