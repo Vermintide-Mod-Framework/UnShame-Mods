@@ -1055,6 +1055,7 @@ asked for each level's name, description, icon, loading screen and other meta to
 - [x] Waterfront's achievements (the user asked, 2026-12-13), through Custom Missions' `achievements`: Vermintide 1's
   "Coordinated Assault (Nightmare)" and "(Cataclysm)", "Escape the second warehouse within 45 seconds of escaping the
   first on Waterfront and then complete the mission." (Vermintide 1's Steam page), named for Champion and Legend.
+  The description leaves out "on Waterfront", as the user asked: the mission panel already shows the level.
   Vermintide 1 counted one when the game was won on its difficulty (`harder`, `hardest`) or higher and the hidden
   `waterfront_speed_run` mission had ended within 45 seconds of starting (`achievement_templates.lua`; 60 on consoles).
   The level's flow starts that mission when the first of the shipyard and the warehouse collapses (a counter at 1) and
