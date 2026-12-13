@@ -252,12 +252,55 @@ mod:hook_safe("HeroViewStateAchievements", "_populate_tab", function (self, widg
 	end
 end)
 
--- Where a level's map picture goes in an entry: over the icon frame's dark opening (achievement_left, 172 by 181, drawn
--- 50 pixels left of the entry), which is 127 by 128, its middle 91 pixels from the frame's left and 1 pixel above the
--- frame's middle. A map picture's octagon cuts its corners more than the opening does, so the picture is drawn 153
--- pixels wide, which closes the corners, and its sides go a little over the frame.
+-- Where a level's map picture goes in an entry: in the icon frame's dark opening. The frame (achievement_left, 172 by
+-- 181) is drawn 50 pixels left of the entry, its middle at the entry's. Its opening is an octagon 127 by 128, from 28
+-- pixels in from the frame's left and 26 down from its top, with each corner cut 26 pixels at 45 degrees. The map
+-- picture's own octagon cuts its corners more, so the picture is drawn 153 pixels wide, which fills the opening's
+-- corners, and only the part inside the opening is drawn.
+local FRAME_OFFSET_X = -50
+local FRAME_SIZE = { 172, 181 }
+local OPENING = { left = 28, top = 26, width = 127, height = 128, corner = 26 }
 local LEVEL_PICTURE_SIZE = { 153, 153 }
-local LEVEL_PICTURE_OFFSET = { -50 + 91 - 153 / 2, 1 }
+local LEVEL_PICTURE_OFFSET = {
+	FRAME_OFFSET_X + OPENING.left + OPENING.width / 2 - LEVEL_PICTURE_SIZE[1] / 2,
+	FRAME_SIZE[2] / 2 - OPENING.top - OPENING.height / 2,
+}
+
+-- Where the opening is in the picture: its left and top edges, from the picture's left and top
+local OPENING_IN_PICTURE_LEFT = FRAME_OFFSET_X + OPENING.left - LEVEL_PICTURE_OFFSET[1]
+local OPENING_IN_PICTURE_TOP = LEVEL_PICTURE_SIZE[2] / 2 - (FRAME_SIZE[2] / 2 - OPENING.top - LEVEL_PICTURE_OFFSET[2])
+
+-- Draws the map picture cut to the opening's octagon, as the entry's icon. The book's mask is the list's rectangle, so
+-- the picture is drawn as rectangles of it, one for each pixel of the corners' cut, each narrower and taller than the
+-- one before, which together cover the octagon. Each is a part of the picture, drawn where that part goes, with the
+-- picture's masked material where the style asks for it, so the list still cuts it off when it is scrolled.
+UIPasses.custom_content_level_picture = {
+	init = function ()
+		return nil
+	end,
+	draw = function (ui_renderer, pass_data, ui_scenegraph, pass_definition, ui_style, ui_content, position, size)
+		local texture_size = ui_style.texture_size
+
+		UIUtils.align_box_inplace(ui_style, position, size, texture_size)
+
+		local picture = ui_content[pass_definition.texture_id]
+		local width, height = texture_size[1], texture_size[2]
+		local picture_top = position[2] + height
+
+		for cut = 0, OPENING.corner do
+			local left = OPENING_IN_PICTURE_LEFT + cut
+			local right = OPENING_IN_PICTURE_LEFT + OPENING.width - cut
+			local top = OPENING_IN_PICTURE_TOP + OPENING.corner - cut
+			local bottom = OPENING_IN_PICTURE_TOP + OPENING.height - OPENING.corner + cut
+
+			UIRenderer.draw_texture_uv(ui_renderer, picture,
+				{ position[1] + left, picture_top - bottom, position[3] },
+				{ right - left, bottom - top },
+				{ { left / width, top / height }, { right / width, bottom / height } },
+				ui_style.color, ui_style.masked)
+		end
+	end,
+}
 
 -- The parts of an entry's widget that show its reward (achievement_widget_definition.lua): a custom achievement has none
 local REWARD_STYLES = {
@@ -285,6 +328,13 @@ mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 				content.icon = book.icons_by_level[book.levels[content.achievement_id]]
 				style.icon.texture_size = LEVEL_PICTURE_SIZE
 				style.icon.offset = { LEVEL_PICTURE_OFFSET[1], LEVEL_PICTURE_OFFSET[2], style.icon.offset[3] }
+
+				-- The widget's own passes, made for this entry, so changing the icon's draw changes no other entry's
+				for _, pass in ipairs(widget.element.passes) do
+					if pass.pass_type == "texture" and pass.style_id == "icon" then
+						pass.pass_type = "custom_content_level_picture"
+					end
+				end
 			end
 
 			for _, style_id in ipairs(REWARD_STYLES) do

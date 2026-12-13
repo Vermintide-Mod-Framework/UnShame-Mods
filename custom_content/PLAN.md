@@ -599,9 +599,15 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   book, `<level_image>_book` (`UIAtlasHelper._ui_atlas_settings`), drawn with the picture's material and, masked, with
   its masked one (the user asked, 2026-12-13). Every level is taken to have the masked material: the user didn't want
   it declared. A level without a picture of its own shows the game's, an atlas texture already. The picture is drawn
-  153 by 153 over the frame's dark opening (127 by 128 in `achievement_left`). Its octagon cuts its corners more than
-  the opening does, so at that size the corners close and its sides go a little over the frame (the user asked,
-  2026-12-13).
+  153 by 153 over the frame's dark opening (127 by 128 in `achievement_left`, an octagon with its corners cut 26
+  pixels at 45 degrees). Its octagon cuts its corners more than the opening does, so at that size the corners close.
+  The book draws an entry's icon over its frame, and the opening is solid black, so the picture can't go under the
+  frame. Its sides went over the frame, so it is cut to the opening in code (the user asked, 2026-12-13): the icon's
+  pass is given a pass type of this mod's (`UIPasses.custom_content_level_picture`), which draws the picture as 27
+  rectangles of it, one for each pixel of the corners' cut, each narrower and taller than the one before, which
+  together cover the opening's octagon (`UIRenderer.draw_texture_uv`, with the picture's part as UVs). Each is drawn
+  with the picture's masked material, so scrolling still cuts it off. The game looks a pass's draw up by its type each
+  time it draws, and each entry's passes are its own, so only custom entries change.
   Templates without a Steam id aren't checked for Steam unlocks. Each group's part lists its levels' achievements in
   the map's order, filled when the book is set up. As a part lists several levels'
   achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).
