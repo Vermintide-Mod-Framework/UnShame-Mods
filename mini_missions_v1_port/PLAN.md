@@ -1051,8 +1051,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   what makes the flow poison it. If neither is dead, it counts each achievement whose difficulty the game is on or
   above. A well's poison cloud is no record: the flow turns it off 60 seconds after the well is destroyed. `harder` and
   `hardest` are Champion and Legend here, so the names say those.
-  - [ ] For the user in the game: Well Watch's challenges alone, and with a client (case 1.8 in Custom Missions'
-    `TEST_PLAN.md`).
+  - [ ] For the user in the game, alone: a win on Champion with no well poisoned completes the Champion one, a win on
+    Legend completes both, and a win on Veteran or with a well poisoned completes neither.
+  - [ ] With a client: the same win completes it in the client's book too, and both still have it after restarting
+    the game.
 - [x] Waterfront's achievements (the user asked, 2026-12-13), through Custom Missions' `achievements`: Vermintide 1's
   "Coordinated Assault (Nightmare)" and "(Cataclysm)", "Escape the second warehouse within 45 seconds of escaping the
   first on Waterfront and then complete the mission." (Vermintide 1's Steam page), named for Champion and Legend.
@@ -1072,6 +1074,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   mod counted them on the win and sent the message itself.
   - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
     Champion one on the win, slower does neither, and losing after the message counts nothing.
+  - [ ] With a client: each player gets the message in their own chat, and the win completes it for both, counted
+    once each. A player who already has it gets no message. A loss completes it for nobody. If the client leaves
+    before the end, only the host has it. A client who joins after the second escape: note whether the win completes
+    it for them, as the host sends the count once, to the players in the game then.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it

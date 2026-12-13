@@ -65,16 +65,7 @@ and Mini only have.
 
 - [ ] The mission starts.
 
-### 1.6 The end area
-
-1. On Well Watch, once the coach's door has closed, one player stands in the end area.
-2. The other joins them, steps out, and steps back in.
-
-- [ ] One player in the end area doesn't win the level.
-- [ ] The level is won 3 seconds after both are in, for both at once.
-- [ ] Stepping out starts the 3 seconds over.
-
-### 1.7 The win is recorded for both
+### 1.6 The win is recorded for both
 
 1. Win Well Watch. Back in the keep, each player hovers Well Watch on their own map.
 
@@ -82,50 +73,14 @@ and Mini only have.
 - [ ] The client's record is for Well Watch, not another mission.
 - [ ] Each still has it after restarting the game.
 
-### 1.8 Well Watch's challenge for both
-
-1. Win Well Watch on Champion with no well poisoned.
-
-- [ ] "Not On Your Watch (Champion)" is complete in the host's book.
-- [ ] It is complete in the client's book.
-- [ ] Both still have it after restarting the game.
-
-### 1.9 Waterfront's challenge for both
-
-Clear it for both first. `/waterfront_objective shipyard` finishes the shipyard, so the warehouse can be done by hand
-within 45 seconds.
-
-1. On Champion, escape both warehouses within 45 seconds of each other, and win.
-
-- [ ] At the second escape, each player gets "'Coordinated Assault (Champion)' objectives achieved. Finish the level to
-      complete the challenge." in their own chat.
-- [ ] After the win it is complete for both.
-- [ ] Each player's count went up by one, not by two.
-
-### 1.10 Waterfront, one player already has it
-
-1. Complete it for the host only, with `/achievement`. Play 1.9 again.
-
-- [ ] The host gets no message. The client does.
-
-### 1.11 Waterfront, the other outcomes
-
-| Do | Complete for |
-| --- | --- |
-| Escape in time, then the party loses | nobody |
-| Escape in time, then the client leaves before the end | the host only |
-
-- [ ] Each row gives what it says.
-- [ ] After the lost one, nobody has it after restarting the game.
-
-### 1.12 Joining part way
+### 1.7 Joining part way
 
 1. Host: start Well Watch alone.
 2. Client: join by friend join, by invite, from the lobby browser, and through quickplay.
 
 - [ ] Each way gets the client into the running mission.
 
-### 1.13 The lobby browser, host on a Test Mission
+### 1.8 The lobby browser, host on a Test Mission
 
 1. Host: start a Test Mission.
 2. Client: open the lobby browser and select the host's lobby.
@@ -136,7 +91,7 @@ within 45 seconds.
 - [ ] The join button says "Download".
 - [ ] The browser's filters keep or drop it as they would a lobby in the keep.
 
-### 1.14 Download
+### 1.9 Download
 
 1. Client: press Download.
 
@@ -145,14 +100,14 @@ within 45 seconds.
       Workshop.", with an OK button.
 - [ ] The client doesn't join.
 
-### 1.15 The lobby browser, Test Mission only picked
+### 1.10 The lobby browser, Test Mission only picked
 
 1. Host: in the keep, pick a Test Mission without starting it.
 2. Client: look at the lobby in the browser.
 
-- [ ] It is listed as in 1.13, but with the keep's status.
+- [ ] It is listed as in 1.8, but with the keep's status.
 
-### 1.16 The lobby browser, host on Well Watch
+### 1.11 The lobby browser, host on Well Watch
 
 1. Host: start Well Watch.
 2. Client: look at the lobby in the browser.
@@ -160,7 +115,7 @@ within 45 seconds.
 - [ ] It shows Well Watch's own name and picture.
 - [ ] The join button says "Join".
 
-### 1.17 Friend join to a mission the client doesn't have
+### 1.12 Friend join to a mission the client doesn't have
 
 1. Host: start a Test Mission.
 2. Client: join from the friends list.
@@ -169,21 +124,21 @@ within 45 seconds.
 - [ ] The chat says "Couldn't join: you don't have the host's mission."
 - [ ] The client stays where it was.
 
-### 1.18 Invite, and a mission only picked
+### 1.13 Invite, and a mission only picked
 
 1. Host: invite the client while on a Test Mission.
 2. Host: go to the keep, pick a Test Mission without starting it. Client: join from the friends list.
 
-- [ ] Both fail as in 1.17.
+- [ ] Both fail as in 1.12.
 
-### 1.19 Quickplay
+### 1.14 Quickplay
 
 1. Host: start a Test Mission.
 2. Client: search with quickplay.
 
 - [ ] Quickplay never picks the host's lobby.
 
-### 1.20 The host loads a Test Mission anyway
+### 1.15 The host loads a Test Mission anyway
 
 1. Both in the host's keep.
 2. Host: load a Test Mission with a chat command of a development mod, with no vote.
@@ -194,7 +149,7 @@ within 45 seconds.
       <number>."
 - [ ] The host carries on alone.
 
-### 1.21 After being sent away
+### 1.16 After being sent away
 
 1. Client: now in its own keep, host a game. Have a third player with the same mods join.
 2. Start Well Watch.
@@ -262,14 +217,6 @@ The Test Missions' keys are longer than one message can carry, so the list is se
 1. Host: start the mission whose key is last in order: the Testing Level.
 
 - [ ] The vote is allowed, and the Testing Level loads for both.
-
-### 4.3 Joined after the challenge was counted
-
-1. Host: on Waterfront, escape both warehouses in time.
-2. Client: join after that. Win together.
-
-Note whether the challenge is complete for the client. The host sends the count once, to the players in the game at
-that moment.
 
 ---
 
@@ -367,7 +314,7 @@ that moment.
 These two are known and not handled.
 
 - A player with Custom Missions but without Red Moon Inn joins during one of the game's missions. When the host goes to
-  the inn afterwards, the player leaves with the chat message of 1.20.
+  the inn afterwards, the player leaves with the chat message of 1.15.
 - The host turns Replace The Keep on while players are in its game. A player with Custom Missions and without Red Moon
   Inn leaves with the chat message. A No mod player would crash.
 
