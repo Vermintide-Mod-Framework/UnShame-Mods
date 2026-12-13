@@ -688,9 +688,7 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
 - **What stays:** the statistics, counting from Lua or flow, `Level:achievement_completed`, and `/achievement`.
   Waterfront's "objectives achieved" chat message is the game's own now (`display_completion_ui`, part 6).
 - [ ] For the user in the game: the category and each group's part, completed ones shown done without a claim
-  button, one with parts listing them, and the button opening the book at the level's group. The entries of the
-  game's own categories still show their own icons after the Custom Missions category has been opened. Restart the
-  game first if it ran a build from before 2026-12-13.
+  button, one with parts listing them, and the button opening the book at the level's group.
 
 ## 8. The test plan
 

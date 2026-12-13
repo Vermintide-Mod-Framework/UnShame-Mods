@@ -19,9 +19,6 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
   from the loading screen with `port_level_images.py --source`. The music bank is made with `vmb add soundbank` from
   Wwise's `red_moon_inn_music.bnk`, so its event's duration type is vmb's `"Unknown"` instead of `"Infinite"`.
 - [ ] For the user in the game: the inn still loads in place of the keep, with its name, sign and loading screen.
-- [ ] For the user: the mod still builds and the inn still loads with vmb 2.0.0-alpha17. From that version a build
-  leaves out the level editor's own files (`*.level.backup`, `*.umbrascene`, `Generator.DataIndex`, `Generator.GenIO`,
-  `*.ClientInput`). Whether the compiler needs any of them hasn't been checked.
 - [x] While the mod is on and its Replace The Keep option is set (the default), the host loads the inn wherever it would load
   the keep, or one of the keeps it loads during events (`inn_level_celebrate`, `inn_level_halloween`, `inn_level_skulls`,
   `inn_level_sonnstill`), including when coming back from the Chaos Wastes and Versus hubs.
