@@ -169,8 +169,6 @@ mod:hook(pickup_client, "stop", function (func, world, interactor_unit, interact
 	func(world, interactor_unit, interactable_unit, ...)
 
 	table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
-
-	keep(Managers.player:statistics_db())
 end)
 
 -- The local player's statistics are unregistered when a level ends, and registered again in the next one.

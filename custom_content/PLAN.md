@@ -523,8 +523,12 @@ here from Waterfront's code, 2026-12-13).
 
 The game shows this message for its own achievements marked `display_completion_ui`: the achievement manager checks
 those that aren't complete through the level and shows it when one's `completed` turns true, as its challenges raise
-their statistic during the level. Custom achievements are counted on the win, since this mod keeps its statistics when
-the level is unloaded and when a painting scrap is picked up too, so the level mod says when to show it.
+their statistic during the level. The game saves statistics on a loss too, so such a count is kept even if the level
+is lost after it. Custom achievements can be counted on the win instead, when they need it, as Waterfront's do
+(Vermintide 1's "and then complete the mission"), so the level mod says when to show the message.
+
+This mod saves its statistics only after a won mission and when the level ends. It saved them when a painting scrap
+was picked up too, which the end of the level already covers; the user had it removed (2026-12-13).
 
 **The mission panel** had an Achievements counter in its grid of loot counters, and listed the achievements in place
 of the description, with scrolling (`achievements_panel.lua`). Both were taken out on 2026-12-13, when the achievements
