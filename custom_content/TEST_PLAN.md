@@ -343,6 +343,16 @@ In a mode that votes for the next level:
 
 - [ ] A custom level a player doesn't have is refused as in 1.4.
 
+### 8.4 An invite accepted with the game closed
+
+**Host:** Everything, on a Test Mission. **Client:** Mini only, with the game closed.
+
+1. Host: invite the client.
+2. Client: accept the invite in Steam, so the game starts.
+
+- [ ] The loading screen shows the pop-up "You don't have the mission this game is on."
+- [ ] After the pop-up, the client is in its own keep.
+
 ---
 
 ## Session 9: reloading mods during a game

@@ -311,10 +311,18 @@ the mod on Steam Workshop.", with an OK button. Only the browser of the default 
 layout is changed (`StartGameWindowLobbyBrowserConsole`), not the older one.
 
 **Joining.** Matchmaking hides lobbies on missions the player doesn't have (`LobbyAux.verify_lobby_data`). Invites and
-joins through the friends list don't. Every join goes through `MatchmakingStateRequestJoinGame`, which checks the
-lobby's network hash once the player is in the Steam lobby. Right after that check, this mod checks the lobby's
-`mission_id` and `selected_mission_id` the same way `LobbyAux.verify_lobby_data` does, and fails the join if the player doesn't have them, with a popup for invites and friend joins and a chat
-message.
+joins through the friends list don't. A join made in a game goes through `MatchmakingStateRequestJoinGame`, which
+checks the lobby's network hash once the player is in the Steam lobby. Right after that check, this mod checks the
+lobby's `mission_id` and `selected_mission_id` the same way `LobbyAux.verify_lobby_data` does, and fails the join if
+the player doesn't have them, with a popup for invites and friend joins and a chat message.
+
+A join that the loading screen makes doesn't go through matchmaking. An invite accepted while the game was closed is
+one (`Friends.boot_invite` in `state_loading_restart_network.lua`). The loading screen checks the lobby in
+`StateLoading._verify_joined_lobby`, before it makes the network client. This mod checks the two missions before that,
+reading them from where that function reads the hash: the lobby's data by its id, the data the join started from, then
+the joined lobby. A missing mission ends the join as the loading screen's own checks do: the lobby is left, the popup
+"You don't have the mission this game is on." is shown, and the player starts their own game. The first version only
+had the matchmaking check (found in the code, 2026-12-13).
 
 **A client in a level it doesn't have.** If the host still loads one, for example with a chat command, the client
 would load it and crash: `LevelTransitionHandler.load_current_level` asserts that the level is in `LevelSettings`.

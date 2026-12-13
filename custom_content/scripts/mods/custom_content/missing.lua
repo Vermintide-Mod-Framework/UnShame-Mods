@@ -341,6 +341,36 @@ mod:hook("MatchmakingStateRequestJoinGame", "update", function (func, self, dt, 
 	return self:_join_game_failed(JOIN_FAILED_REASON, t, false)
 end)
 
+-- Returns a value of the lobby the loading screen has joined, from the places the loading screen reads the lobby's
+-- hash from.
+local function joined_lobby_value(lobby, key)
+	local stored_lobby_data = lobby:get_stored_lobby_data()
+	local lobby_id = stored_lobby_data.id
+
+	return lobby_id and LobbyInternal.get_lobby_data_from_id_by_key(lobby_id, key)
+		or stored_lobby_data[key]
+		or lobby:lobby_data(key)
+end
+
+-- A join that the loading screen makes doesn't go through matchmaking. An invite accepted while the game was closed is
+-- one. The loading screen checks the lobby before it connects to the host's game, and this checks the lobby's mission
+-- before that. A missing mission ends the join as the loading screen's own checks do.
+mod:hook("StateLoading", "_verify_joined_lobby", function (func, self, ...)
+	local lobby = Managers.lobby:get_lobby("matchmaking_session_lobby")
+	local has_missions = has_mission(joined_lobby_value(lobby, "mission_id"))
+		and has_mission(joined_lobby_value(lobby, "selected_mission_id"))
+
+	-- The loading screen shows one popup at a time.
+	if has_missions or self._popup_id then
+		return func(self, ...)
+	end
+
+	self:_destroy_lobby_client()
+	self:create_popup("custom_content_join_failed_popup", "popup_error_topic", "restart_as_server", "menu_accept")
+
+	self._lobby_verified = true
+end)
+
 -- A client in a level it doesn't have
 
 -- Returns the level a client's host has loaded or is loading, if the client doesn't have it.
