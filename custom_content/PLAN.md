@@ -560,8 +560,14 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   and `progress` (count and goal) when its goal is above 1. The template needs an icon, so one that names none gets
   `achievement_trophy_01`, and its entry shows the level's map picture instead (the user asked, 2026-12-13). The book
   draws with the in-game UI's renderer, which has the level pictures' materials (part 3). A level picture is a
-  standalone texture, which the game draws without the list's mask (`UIRenderer.script_draw_bitmap`), so an entry
-  scrolled half out of the list shows its picture past the list's edge.
+  standalone texture, which the game draws without the list's mask (`UIRenderer.script_draw_bitmap`): an entry
+  scrolled half out of the list showed its picture past the list's edge, and in the wrong place. The game only masks an
+  atlas texture, with its atlas's masked material. So each level picture's material file also has a masked material,
+  `<level_image>_masked` (shader `gui_gradient:DIFFUSE_MAP:MASKED`, as the game's own masked materials; vmb writes it
+  for new levels, and the user's level mods have it added), and this mod adds an atlas entry of one picture for the
+  book, `<level_image>_book` (`UIAtlasHelper._ui_atlas_settings`), drawn with the picture's material and, masked, with
+  its masked one (the user asked, 2026-12-13). Every level is taken to have the masked material: the user didn't want
+  it declared. A level without a picture of its own shows the game's, an atlas texture already.
   Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
   left out of its group's part, which is filled each time the book opens. As a part lists several levels'
   achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).

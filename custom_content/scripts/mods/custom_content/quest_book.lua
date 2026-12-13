@@ -17,15 +17,37 @@ local CATEGORY_NAME = "custom_content_area_name"
 -- (gui_achievement_icons_atlas). Its entry shows the level's map picture instead.
 local DEFAULT_ICON = "achievement_trophy_01"
 
--- The category this mod added, and the custom achievements and their levels' keys, by template id, while they are in
--- the book
+-- The category this mod added, the custom achievements and their levels' keys, by template id, the names of the level
+-- pictures' book icons, and each level's icon, while they are in the book
 local book = {
 	category = nil,
 	achievements = {},
 	levels = {},
+	icons = {},
+	icons_by_level = {},
 }
 
--- Takes the category and the templates out, as a mod reload or a new setup needs
+-- The book draws its list masked, so that what is scrolled out of it is cut off, and a picture is only masked when the
+-- game knows its masked material: an atlas texture's. A level's picture is a texture of its own, which the game draws
+-- unmasked, past the list's edge. So for the book, each level picture is also an atlas texture of one picture, named
+-- <level_image>_book, drawn with the picture's material and, masked, with the masked material its material file has
+-- beside it, <level_image>_masked (vmb writes both).
+local function add_book_icon(level_image)
+	local name = level_image .. "_book"
+
+	UIAtlasHelper._ui_atlas_settings[name] = {
+		texture_name = name,
+		uv00 = { 0, 0 },
+		uv11 = { 1, 1 },
+		material_name = level_image,
+		masked_material_name = level_image .. "_masked",
+	}
+	book.icons[name] = true
+
+	return name
+end
+
+-- Takes the category, the templates and the book icons out, as a mod reload or a new setup needs
 local function remove()
 	for i = #outline.categories, 1, -1 do
 		if outline.categories[i] == book.category then
@@ -37,9 +59,15 @@ local function remove()
 		AchievementTemplates.achievements[id] = nil
 	end
 
+	for name in pairs(book.icons) do
+		UIAtlasHelper._ui_atlas_settings[name] = nil
+	end
+
 	book.category = nil
 	book.achievements = {}
 	book.levels = {}
+	book.icons = {}
+	book.icons_by_level = {}
 end
 
 -- The name of a level's group on the map: the text the level names, or the name of the level's mod
@@ -119,7 +147,14 @@ local function setup()
 
 	for i, group in ipairs(groups_with_achievements()) do
 		for _, level_key in ipairs(group.level_keys) do
-			for _, achievement in ipairs(mod._registered_levels[level_key].achievements) do
+			local entry = mod._registered_levels[level_key]
+
+			-- A level without a picture of its own shows one of the game's, which is an atlas texture already.
+			local level_image = LevelSettings[level_key].level_image
+
+			book.icons_by_level[level_key] = entry.level_image_material and add_book_icon(level_image) or level_image
+
+			for _, achievement in ipairs(entry.achievements) do
 				local template = create_template(achievement)
 
 				AchievementTemplates.achievements[template.id] = template
@@ -224,7 +259,7 @@ mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 
 		if achievement then
 			if not achievement.icon then
-				content.icon = LevelSettings[book.levels[content.achievement_id]].level_image
+				content.icon = book.icons_by_level[book.levels[content.achievement_id]]
 			end
 
 			for _, style_id in ipairs(REWARD_STYLES) do
