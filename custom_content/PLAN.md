@@ -684,8 +684,8 @@ Done:
 - Red Moon Inn is on this mod.
 
 Not done, and nothing planned for them yet: level-specific sound banks and voice lines (the sound porting the
-mini-missions wait for); quickplay starting a custom mission, Heroic Deeds and weekly events, which only pick the game's
-levels; and acts, unlock requirements and unlocking one level by another, as custom missions are flat groups, all
+mini-missions wait for); quickplay starting a custom mission, Heroic Deeds and weekly events, which nothing here makes
+pick custom missions (not checked whether they could); and acts, unlock requirements and unlocking one level by another, as custom missions are flat groups, all
 unlocked.
 
 To check in the game:
