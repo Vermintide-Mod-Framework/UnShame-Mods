@@ -580,7 +580,45 @@ counts for this player only, without the host, so it is for checking the panel, 
 added when the Developer Tools mod (`dev_tools`) is loaded (the user asked), once all mods have loaded.
 
 **Not the game's achievements.** They don't go into `AchievementTemplates`: the game's `AchievementManager` asks the
-backend about rewards for every template, and the quest book shows only the game's categories.
+backend about rewards for every template, and the quest book shows only the game's categories. Part 7 moves them into
+the quest book after all (the user asked, 2026-12-13).
+
+## 7. Achievements in Okri's book
+
+The custom levels' achievements move into the game's quest book (Okri's Challenges), and the mission panel's
+Achievements counter opens the book at the level's achievements instead of listing them itself (the user asked,
+2026-12-13). The level mods declare them as now (`achievements`, part 6); only this mod changes.
+
+Checked in the Lua source (6.12.1, older than the game's current release), to check again in the shipped Lua
+(decompiled `hero_view_state_achievements.lua`, `achievement_manager.lua`, `backend_interface_loot_playfab.lua`)
+before building:
+
+- **The book's layout** comes from `AchievementOutline` (`managers/achievements/achievements_outline.lua`), which DLCs
+  add to (`gecko_achievements_settings.lua` adds the painting scrap category under `levels`). The `achievements` layout
+  gets a "Custom Missions" category, with a sub-category per custom level that has achievements, named after the level
+  and in the map's order. Each entry is an `AchievementTemplates.achievements` entry named `<level key>_<id>`, as its
+  statistic is: `name` and `desc` its text ids, `completed` its statistic at its goal, and `progress` its count and goal.
+  A hidden one isn't in the book until it is complete, as the panel does now.
+- **Rewards.** `AchievementManager._setup_achievement_data` asks the backend for every entry's reward and whether it was
+  claimed (`get_achievement_rewards`, `achievement_rewards_claimed`). For an id the backend doesn't know, both are nil:
+  no reward and not claimed, which is safe. Completed ones aren't sent to the backend, since
+  `AchievementManager.STORE_COMPLETED_LEVEL` is false. But the book shows a completed, unclaimed entry as waiting to be
+  claimed, with the claim button and the "new" marker, and claiming sends the backend the id. So this mod says a custom
+  achievement is claimed once it is complete (`achievement_rewards_claimed`), and the book shows it done.
+- **When the book reads them.** `setup_achievement_data` runs over the outline when the book opens; the categories
+  and templates have to be in place by then, once all mods have registered their levels. A level registered later
+  isn't in the book until the game is restarted (to check whether the outline can be added to later).
+- **Opening it.** The keep opens the book with the `hotkey_achievements` transition (`hero_view_force`, state
+  `achievements`). Its state takes a start state, `{ { layout_name = "achievements" }, { tab_index = n } }`, and opens
+  on that layout's nth category, "Custom Missions", at its first sub-category. The counter opens it there, and then
+  picks the level's sub-category (`_on_tab_list_pressed`). Opening the book closes the map, and closing the book
+  doesn't bring it back.
+- **The panel.** The counter stays (the count and the check mark when all are complete), and a click opens the book.
+  The list in the description's box, its scrolling and the description switching are taken out
+  (`achievements_panel.lua`).
+- **What stays:** the statistics, counting from Lua or flow, `Level:achievement_completed`, and `/achievement`.
+  Waterfront's "objectives achieved" chat message stays the mod's own: the game's (`display_completion_ui`) only fires
+  when an achievement's statistic is met during the level, and custom achievements are counted on the win.
 
 ## Status
 
@@ -606,6 +644,7 @@ Next, in this order:
 
 1. The Workshop page.
 2. Move Red Moon Inn onto this mod.
+3. The achievements in Okri's book (part 7).
 
 To check in the game:
 
