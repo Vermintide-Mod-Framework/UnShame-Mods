@@ -47,7 +47,7 @@ local function add_book_icon(level_image)
 	return name
 end
 
--- Takes the category, the templates and the book icons out, as a mod reload or a new setup needs
+-- Takes the category and the book icons out, as a mod reload or a new setup needs
 local function remove()
 	for i = #outline.categories, 1, -1 do
 		if outline.categories[i] == book.category then
@@ -55,9 +55,8 @@ local function remove()
 		end
 	end
 
-	for id in pairs(book.achievements) do
-		AchievementTemplates.achievements[id] = nil
-	end
+	-- The templates stay. The achievement manager keeps a list of them from when the level started and checks one each
+	-- frame, and crashes on one that is gone, as between a mod reload's unload and the next setup, which puts them back.
 
 	for name in pairs(book.icons) do
 		UIAtlasHelper._ui_atlas_settings[name] = nil
