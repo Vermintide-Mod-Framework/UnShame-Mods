@@ -218,7 +218,7 @@ mod:hook(StartGameWindowAreaSelectionConsoleV2, "_on_select_button_pressed", fun
 
 	if not self._custom_content_popup_id then
 		self._custom_content_popup_id = Managers.popup:queue_popup(mod:localize("custom_content_no_missions"),
-			Localize(AREA_SETTINGS.display_name), "open_workshop", mod:localize("custom_content_open_workshop"), "back",
+			mod:localize("custom_content_no_missions_title"), "open_workshop", mod:localize("custom_content_open_workshop"), "back",
 			Localize("menu_back"))
 	end
 

@@ -349,7 +349,7 @@ mod's package, injected into the in-game UI's renderer.
 
 The tile shows even when no mod has missions to show in it (the user asked, 2026-12-13; before, the area was left out).
 Picking it then opens one of the game's pop-ups (`Managers.popup:queue_popup`) instead of the mission screen, titled
-"Custom Missions": "To play custom missions, subscribe to a mission mod on the Steam Workshop, enable it in the launcher
+"No Custom Missions Found" (the user's title): "To play custom missions, subscribe to a mission mod on the Steam Workshop, enable it in the launcher
 and put it below the Custom Missions Support mod." Its buttons are Open Workshop, which opens the game's Workshop page
 (`https://steamcommunity.com/app/552500/workshop/`) in the Steam overlay (`Steam.open_url`, as the area screen opens a
 DLC's store page), and Back (`menu_back`); the pop-up closes on either. Mission mods have no Workshop tag of their own
