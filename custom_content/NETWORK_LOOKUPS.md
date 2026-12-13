@@ -39,37 +39,35 @@ levels. A mod that adds a level without this mod still counts.
 
 ## Their size limits
 
-Each table's limit is the size of the index in the network message that carries it. The message types are in the
-game's compiled network config, `global.network_config`, in the bundle `9e13b2414b41b842`. It holds 275 types, each
-with a hashed name, a kind and a bit width, and the messages (RPCs), each with its name and the types of its
-parameters. The type names are the top 32 bits of the engine's 64-bit murmur hash, so they were matched against the
-words in the game's Lua.
+Each table's limit is the largest index the network message that carries it can hold. The messages and their types
+are in the game's network config. The Modding Tools' Content has it as a text file, `content\global.network_config`,
+with three parts: `messages` (the RPCs, each with the types of its parameters), `objects` (the game objects, each with
+its fields and their types) and `types` (275 of them, each with its smallest and largest value, or its largest size
+for an array).
 
 | Lookup | Type, and the message it was read from | Limit | In use |
 |---|---|---|---|
-| `interactions` | `interaction_lookup`, 6 bits | 64 | about 58 `InteractionDefinitions` in the source |
-| `mutator_templates` | `mutator_lookup`, 7 bits | 128 | not counted |
-| `terror_flow_events` | `terror_flow_event`, 9 bits (`rpc_terror_event_trigger_flow`) | 512 | about 370 `flow_event_name`s in the source, some of them not sent |
+| `interactions` | `interaction_lookup` | 64 | about 58 `InteractionDefinitions` in the source |
+| `mutator_templates` | `mutator_lookup` | 128 | not counted |
+| `terror_flow_events` | `terror_flow_event` (`rpc_terror_event_trigger_flow`) | 512 | about 370 `flow_event_name`s in the source, some of them not sent |
 | `level_keys` | `weight_array`, its largest size (`network_lookup/network_constants.lua` checks it) | 1024 | 583 with the Red Moon Inn |
-| `level_keys` in messages | `lookup`, 12 bits (`rpc_level_loaded`) | 4096 | `weight_array` is reached first |
-| `mission_names` | `lookup`, 12 bits (`rpc_start_mission`) | 4096 | not counted |
-| `locations` | `location`, 12 bits (`rpc_set_current_location`) | 4096 | not counted |
-| `objective_lists` and objective names | `objective_name_lookup`, 8 bits | 256 | about 57 `ObjectiveLists` in the source |
-| `sound_events` | `sound_event`, 9 bits | 512 | not counted |
-| music states, with each level's `music_won_state` | `music_group_states`, 7 bits | 128 | not counted |
-| `statistics_path_names` | `statistics_path_lookup`, 10 bits | 1024 | not counted |
-| `statistics` | `rpc_increment_stat`'s parameter; its type wasn't read | ? | about 60 in the source |
-| `area_damage_templates` | a field of a game object; its type wasn't matched | ? | ? |
+| `level_keys` in messages | `lookup` (`rpc_level_loaded`) | 4096 | `weight_array` is reached first |
+| `mission_names` | `lookup` (`rpc_start_mission`) | 4096 | not counted |
+| `locations` | `location` (`rpc_set_current_location`) | 4096 | not counted |
+| `objective_lists` and objective names | `objective_name_lookup` | 256 | about 57 `ObjectiveLists` in the source |
+| `sound_events` | `sound_event` | 512 | not counted |
+| music states, with each level's `music_won_state` | `music_group_states` | 128 | not counted |
+| `statistics_path_names` | `statistics_path_lookup` | 1024 | not counted |
+| `statistics` | `lookup` (`rpc_increment_stat`) | 4096 | about 60 in the source |
+| `area_damage_templates` | `lookup` (the `area_damage_template` field of three game objects) | 4096 | not counted |
 
 `interactions` is the only one known to be close to full. `terror_flow_events` has room for about 140 more, shared by
 every mod that adds terror events. A client's lookup holds the host's names, including a placeholder for each one it
 doesn't have, and then its own, so it can be longer than either player's would be alone.
 
-What is read from the config and what is assumed:
+What is read from the config and what isn't:
 
-- The bit widths and the types of each message's parameters are read from the config.
-- The limit is 2 to the power of the bits. Most lookup types have 1 in the byte after the bit width, which is read here
-  as the smallest value, as the tables' indices start at 1. That reading is not confirmed.
+- Each limit is the type's `max`. Every lookup type has `min = 1`, as the tables' indices start at 1.
 - The "in use" counts with "about" are counted in the source, not in the game, and the game adds some entries in loops
   and DLC files that a text search misses.
 
@@ -81,17 +79,9 @@ for _, n in ipairs({"interactions","mutator_templates","terror_flow_events","lev
 
 ## Reading the config again
 
-`unreal_tournament/tools/game_data/bundles.py` reads the bundles. The config is the resource named `global` of type
-`network_config`. Its first 32 bytes are a header, with the number of types at byte 28. The types follow, 24 bytes
-each:
+For a lookup that isn't in the table, find a message or a game object field that carries it in
+`content\global.network_config`, then look its type up under `types`. A message's parameters are in the order the
+game's Lua passes them. Some lookup types are small: `small_lookup` holds 16 and `medium_lookup` 32.
 
-| Bytes | What |
-|---|---|
-| 0 to 3 | the name's hash |
-| 8 to 11 | a float: the precision of a float type |
-| 12 | the kind: 1 is an integer, 3 a float, 9 an array |
-| 13 | an integer's bits |
-| 16 to 19 | an integer's smallest value; an array's element type |
-| 20 to 23 | an array's largest size |
-
-A message is its name in 64 bytes, then the number of its parameters and their type indices, 4 bytes each.
+The limits here were first read from the game's compiled config, in the bundle `9e13b2414b41b842`, where the type
+names are hashed. They match the text file.

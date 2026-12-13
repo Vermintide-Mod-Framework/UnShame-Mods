@@ -5,6 +5,8 @@ local mod = get_mod("custom_content")
 -- These defaults suit a level whose resources come with its mod, in the mod's own package or in its package field. So
 -- the level loads no game packages unless it lists them.
 local DEFAULT_SETTINGS = {
+	-- The game gives its own levels this when it starts. The loading screen picks its music by it.
+	mechanism = "adventure",
 	packages = {},
 	level_particle_effects = {},
 	level_screen_effects = {},

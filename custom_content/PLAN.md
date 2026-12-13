@@ -95,6 +95,9 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   listed twice is loaded once, since the game counts references to it.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
   (`settings/missions.lua`).
+- `mechanism`: "adventure" unless the level sets it. The game gives its own levels this in a loop when it starts
+  (`settings/level_settings.lua`), before a mod can add a level. The loading screen picks its music by it
+  (`StateLoading._trigger_loading_view`), so without it a custom mission's loading screen had no music.
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
 the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too
@@ -490,12 +493,22 @@ Level keys hold the Workshop id, so the values stay with the mission whatever el
 
 ### Saving it
 
-`Managers.save:auto_save(file, data, cb, force_local)` saves through Steam Cloud when `Cloud.enabled()`, and to a local
-file otherwise. Other mods already save their own files this way. This mod saves to the file `custom_content`,
-wherever the game saves its own data. A save that is asked for while one is running is made after it.
+`Managers.save:auto_save(file, data, cb, force_local)` saves to the game's save folder. Other mods already save their
+own files this way. This mod saves to the file `custom_content` there. A save that is asked for while one is running
+is made after it.
 
-**To check in the game:** whether `Cloud.enabled()` is true. The game's own save is in AppData and not in Steam's
-cloud folder, but the cloud folder does have a file from another mod.
+The file is on this PC only. The save manager would use Steam Cloud, but the game's `settings.ini` has
+`disable_cloud_save = true` (`managers/save/save_manager.win32.lua`), so it always uses the local save folder
+(`save_dir`, `%APPDATA%\Fatshark\Vermintide 2`).
+
+**The game's local progression (not used, 2026-12-13).** Since 6.14 the Modded Realm has a local backend
+(`use_offline_backend`), which saves every statistic that has a `database_name` into the game's own save and reads
+them all back, whatever their names (`savePlayerStatistics3` and `loadPlayerStatistics` in
+`settings/offline_backend_playfab/cloud_script/cloud_scripts.lua`). Giving the custom statistics a `database_name`
+would replace this mod's file and its keeping of the values. But the title screen's "Update offline data" clears the
+local backend's statistics and copies the official realm's over them
+(`PlayfabBackendSaveDataUtils.update_offline_data`), and the official realm has none of the custom ones. A player who uses it would lose their custom mission progress and
+challenges. This mod's own file is not touched by it.
 
 ## 5. The Workshop page
 
