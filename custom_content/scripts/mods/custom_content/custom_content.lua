@@ -20,15 +20,20 @@ local mod = get_mod("custom_content")
 --   achievements = {
 --     { id = "no_deaths", name = "my_achievement_name", desc = "my_achievement_description" },
 --     { id = "kill_ogres", name = "...", desc = "...", goal = 10 },
---     { id = "secret", name = "...", desc = "...", hidden = true, icon = "achievement_trophy_02" },
---     { id = "fast", name = "...", desc = "...", display_completion_ui = true },
+--     { id = "fast", name = "...", desc = "...", display_completion_ui = true, icon = "achievement_trophy_02" },
+--     { id = "gates", name = "...", desc = "...", requirements = {
+--       { id = "left", name = "my_left_gate_name" },
+--       { id = "right", name = "my_right_gate_name" },
+--     } },
 --   },
 --
--- name, desc, icon and display_completion_ui are the fields of the game's own achievements. An achievement is
--- complete once it has been counted goal times (1 by default). With a goal above 1 the book shows its progress. A
--- hidden one is shown only once it is complete. The icon is one of the game's achievement icons, and empty if none is
--- named. The host counts one for every player in the game with my_level:increment_achievement("no_deaths"), or from
--- the level's flow with the game's "increment all players stats" node and the statistic "<level key>_<id>", such as
+-- name, desc, icon, display_completion_ui and requirements are the fields of the game's own achievements. An
+-- achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the book shows its
+-- progress. One with parts (requirements) is complete once each part has been counted, and the book lists its parts.
+-- The icon is one of the game's achievement icons; without one, the book shows the level's map picture. The host counts
+-- one for every player in the game with my_level:increment_achievement("no_deaths"), or a part with
+-- my_level:increment_achievement("gates", "left"), or from the level's flow with the game's "increment all players
+-- stats" node and the statistic "<level key>_<id>", or "<level key>_<id>_<part id>" for a part, such as
 -- "3846702734_my_level_no_deaths". As with the game's own, a count is kept only if the level is won. With
 -- display_completion_ui, an achievement counted to its goal during the level makes the game tell each player who
 -- hasn't completed it to finish the level to complete it.

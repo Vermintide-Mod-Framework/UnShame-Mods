@@ -493,29 +493,36 @@ one has:
 - an id, unique within the level;
 - `name` and `desc`, as text ids. `desc` is optional;
 - `goal`, how many times it has to happen. The default is 1. With a goal above 1 the book shows the progress;
-- `hidden`: the book shows the achievement only once it is complete;
-- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). Without one the icon is empty;
+- `requirements`, its named parts: a list of `{ id, name }`, the name a text id. It is complete once each part has been
+  counted, and the book lists the parts under it, each checked once done, as the game's own achievements with parts.
+  Its goal is the number of parts, so with more than one the book shows how many are done. It can't have a `goal` too;
+- `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). Without one the book shows the level's
+  map picture;
 - `display_completion_ui`: when it is counted to its goal during the level, the game tells each player who hasn't
   completed it to finish the level to complete it.
 
-`name`, `desc`, `icon` and `display_completion_ui` are named and work as the fields of the game's own achievement
-templates (the user asked, 2026-12-13; `desc` was `description` before).
+`name`, `desc`, `icon`, `display_completion_ui` and `requirements` are named and work as the fields of the game's own
+achievement templates (the user asked, 2026-12-13; `desc` was `description` before). The game has no hidden
+achievements, so the `hidden` field that showed one only once complete was taken out (the user asked, 2026-12-13).
 
 A level can have any number of them. If any of a level's achievements is wrong (no id, an id twice, no name, a goal
-below 1 or not a whole number), an error says so and the level is added without them.
+below 1 or not a whole number, a part without an id or a name, a part id twice, or both a goal and parts), an error
+says so and the level is added without them.
 
 **Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
-achievement's id. It is complete when the count reaches the goal. These statistics are created, kept and saved like the
-statistics for what the player beat (part 4). Their names go into the `statistics` network lookup with the level's
-other names (part 2), so the host can send them to clients.
+achievement's id, and each part in its own, `<level key>_<id>_<part id>`. An achievement is complete when its count
+reaches its goal; one with parts counts how many of its parts have been counted. These statistics are created, kept
+and saved like the statistics for what the player beat (part 4). Their names go into the `statistics` network lookup
+with the level's other names (part 2), so the host can send them to clients.
 
 **Triggering them.** The host adds to the count for every player at once:
 
 - from the level's flow, with the game's "increment all players stats" node
-  (`flow_callback_increment_all_players_stats`), given the statistic's name, `<level key>_<id>`;
-- from Lua, with `level:increment_achievement(id)` on the level `mod.levels:add` returned. It counts for the host and
-  sends `rpc_increment_stat` to the clients, as the flow node does. On a client it does nothing, so level code can call
-  it everywhere.
+  (`flow_callback_increment_all_players_stats`), given the statistic's name, `<level key>_<id>`, or
+  `<level key>_<id>_<part id>` for a part;
+- from Lua, with `level:increment_achievement(id)` on the level `mod.levels:add` returned, or
+  `level:increment_achievement(id, part_id)` for a part. It counts for the host and sends `rpc_increment_stat` to the
+  clients, as the flow node does. On a client it does nothing, so level code can call it everywhere.
 
 `level:achievement_completed(id)` says whether the player on this machine has completed an achievement, from the same
 statistic the book reads.
@@ -590,8 +597,8 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   153 by 153 over the frame's dark opening (127 by 128 in `achievement_left`). Its octagon cuts its corners more than
   the opening does, so at that size the corners close and its sides go a little over the frame (the user asked,
   2026-12-13).
-  Templates without a Steam id aren't checked for Steam unlocks. A hidden one that the player hasn't completed is
-  left out of its group's part, which is filled each time the book opens. As a part lists several levels'
+  Templates without a Steam id aren't checked for Steam unlocks. Each group's part lists its levels' achievements in
+  the map's order, filled when the book is set up. As a part lists several levels'
   achievements, their descriptions name the level (Waterfront's says "on Waterfront" again).
 - **Rewards.** The achievement manager asks the backend for every entry's reward and whether it was claimed. For an
   id the backend doesn't know, both are nil, and completed ones aren't sent to the backend
@@ -611,8 +618,8 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   the Mod Page button, with an X/Y count of the mission's complete achievements left of it, green when all are
   complete (the user asked, 2026-12-13). The count is part of the button: hovering either turns the count the game's
   hovered-text orange (`font_title`) and clicking either opens the book. The button's width is set to the count's
-  before each draw pass, which places it by its width. The count and the button only show when the book shows any of the mission's
-  achievements: a mission whose achievements are all hidden and not completed has none. The user chose it from the icons, cropped from the shipped `gui_menus_atlas` (decoded from
+  before each draw pass, which places it by its width. The count and the button only show when the mission has achievements in
+  the book. The user chose it from the icons, cropped from the shipped `gui_menus_atlas` (decoded from
   BC7 with `texture2ddecoder`; the source's atlas coordinates are older than the shipped ones). The map's renderers
   have the menus atlas (`ingame_ui_settings.lua`). It plays the Mod Page button's sounds and is hidden while a gamepad
   is in use, as that button is.
@@ -625,7 +632,7 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   Waterfront's "objectives achieved" chat message stays the mod's own: the game's (`display_completion_ui`) only fires
   when an achievement's statistic is met during the level, and custom achievements are counted on the win.
 - [ ] For the user in the game: the category and each group's part, completed ones shown done without a claim
-  button, hidden ones only once complete, and the button opening the book at the level's group.
+  button, one with parts listing them, and the button opening the book at the level's group.
 
 ## Status
 
@@ -686,8 +693,8 @@ To check in the game:
 - With a host who has Vermintide 1 Mini-Missions and Vermintide 1 Man the Ramparts, and a client who has only
   Mini-Missions: in Well Watch the client sees the objectives, the wells' health bars, the location names and a
   destroyed well's poison cloud.
-- Achievements on Test Level's missions: each has none to five fake ones (a plain one, one counted to 10, a hidden
-  one, one with a name too long for a line and no description, and one with a description of several lines), and a
+- Achievements on Test Level's missions: each has none to five fake ones (a plain one, one counted to 10, one with
+  three parts, one with a name too long for a line and no description, and one with a description of several lines), and a
   description of one of four lengths, from one short line to more than the box holds, or none. Test missions 6, 12 and
   18 have all five, which don't fit in the box together.
   - The counter sits under the completed difficulty, says how many are complete, and its symbol looks right next to
@@ -698,8 +705,8 @@ To check in the game:
   - The long name shrinks to its line, and the descriptions wrap under the names.
   - A list that doesn't fit has a scrollbar, scrolls on its own after 2 seconds and with the mouse wheel over the
     counter, and is cut off at the box's edges, faded where more of it is past them.
-  - `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark, and a hidden one
-    appears. The panel reads the counts when a mission is picked.
+  - `/achievement <level> <id>` (part 6) makes one complete, so it shows green with a check mark; with a part's id,
+    it marks that part done. The panel reads the counts when a mission is picked.
 - Achievements, in Well Watch:
   - the counter says 0/2, and its list shows both, unticked, with their descriptions;
   - winning on Champion without losing a well ticks "Not On Your Watch (Champion)" for every player, host and clients,

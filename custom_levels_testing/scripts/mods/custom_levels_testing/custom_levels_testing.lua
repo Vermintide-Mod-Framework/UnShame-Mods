@@ -25,13 +25,22 @@ local TEST_GROUPS = {
 
 local NUM_GAME_PICTURES = 13
 
--- Each mission takes the first few, from none to all five: a plain one, one with a count, a hidden one, one with a
+-- Each mission takes the first few, from none to all five: a plain one, one with a count, one with parts, one with a
 -- name too long for a line and no description, and one with a description of several lines. Together they don't fit
 -- in the list's box, so the list scrolls.
 local TEST_ACHIEVEMENTS = {
 	{ id = "plain", name = "test_achievement_plain", desc = "test_achievement_plain_description" },
 	{ id = "counted", name = "test_achievement_counted", desc = "test_achievement_counted_description", goal = 10 },
-	{ id = "hidden", name = "test_achievement_hidden", desc = "test_achievement_hidden_description", hidden = true },
+	{
+		id = "parts",
+		name = "test_achievement_parts",
+		desc = "test_achievement_parts_description",
+		requirements = {
+			{ id = "first", name = "test_achievement_part_first" },
+			{ id = "second", name = "test_achievement_part_second" },
+			{ id = "third", name = "test_achievement_part_third" },
+		},
+	},
 	{ id = "long_name", name = "test_achievement_long_name" },
 	{
 		id = "long_description",

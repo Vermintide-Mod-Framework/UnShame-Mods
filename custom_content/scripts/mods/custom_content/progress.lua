@@ -229,35 +229,75 @@ local function change_achievement(level_name, achievement_id, count)
 		return
 	end
 
-	local stat = statistics_db:_get_stat(stats, achievement.statistic)
-	local value
+	local function set(statistic, value)
+		local stat = statistics_db:_get_stat(stats, statistic)
 
-	if count then
-		value = tonumber(count)
-
-		if not value or value < 0 or value % 1 ~= 0 then
-			mod:echo("The count has to be a whole number, 0 or more.")
-			return
-		end
-	else
-		value = stat.persistent_value >= achievement.goal and 0 or achievement.goal
+		stat.value = value
+		stat.persistent_value = value
+		stat.persistent_value_mirror = value
 	end
 
-	stat.value = value
-	stat.persistent_value = value
-	stat.persistent_value_mirror = value
+	local completed = mod._achievement_count(statistics_db, local_stats_id(), achievement) >= achievement.goal
+
+	if achievement.requirements then
+		-- With parts, the count is a part's id: it marks that part done, or not done if it is.
+		local part
+
+		for _, level_part in ipairs(achievement.requirements) do
+			if level_part.id == count then
+				part = level_part
+			end
+		end
+
+		if count and not part then
+			local part_ids = {}
+
+			for i, level_part in ipairs(achievement.requirements) do
+				part_ids[i] = level_part.id
+			end
+
+			mod:echo("Its parts: %s.", table.concat(part_ids, ", "))
+			return
+		end
+
+		for _, level_part in ipairs(achievement.requirements) do
+			if not part then
+				set(level_part.statistic, completed and 0 or 1)
+			elseif level_part == part then
+				local done = statistics_db:get_persistent_stat(local_stats_id(), part.statistic) > 0
+
+				set(part.statistic, done and 0 or 1)
+			end
+		end
+	else
+		local value
+
+		if count then
+			value = tonumber(count)
+
+			if not value or value < 0 or value % 1 ~= 0 then
+				mod:echo("The count has to be a whole number, 0 or more.")
+				return
+			end
+		else
+			value = completed and 0 or achievement.goal
+		end
+
+		set(achievement.statistic, value)
+	end
 
 	keep(statistics_db)
-	mod:echo("%s, %s: %d/%d. Okri's Challenges shows it when it next opens.", entry.name, achievement.id, value,
-		achievement.goal)
+	mod:echo("%s, %s: %d/%d. Okri's Challenges shows it when it next opens.", entry.name, achievement.id,
+		mod._achievement_count(statistics_db, local_stats_id(), achievement), achievement.goal)
 end
 
 -- The command is only there for players who have the Developer Tools mod.
 local function add_test_commands()
 	if get_mod("dev_tools") then
-		mod:command("achievement", "<level> <achievement> [count] - completes a custom level's achievement for you, or "
-			.. "clears it if it is complete; with a count, sets its count. The level is its key or its name, such as "
-			.. "well_watch", change_achievement)
+		mod:command("achievement", "<level> <achievement> [count or part] - completes a custom level's achievement for "
+			.. "you, or clears it if it is complete; with a count, sets its count; for one with parts, with a part's "
+			.. "id, marks that part done or not done. The level is its key or its name, such as well_watch",
+			change_achievement)
 	end
 end
 

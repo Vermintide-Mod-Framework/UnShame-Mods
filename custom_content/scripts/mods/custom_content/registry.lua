@@ -124,13 +124,43 @@ local function level_network_names(owner_name, level_key, declared, settings, mi
 
 	for _, achievement in ipairs(achievements or {}) do
 		add("statistics", achievement.statistic)
+
+		for _, part in ipairs(achievement.requirements or {}) do
+			add("statistics", part.statistic)
+		end
 	end
 
 	return names
 end
 
+-- Returns an achievement's parts, each with the name of the statistic it counts in, or nil if they are wrong: each
+-- part needs an id of its own and a name.
+local function achievement_parts(achievement_statistic, declared)
+	if type(declared) ~= "table" or #declared == 0 then
+		return nil
+	end
+
+	local parts = {}
+	local ids = {}
+
+	for i, part in ipairs(declared) do
+		if type(part) ~= "table" or type(part.id) ~= "string" or ids[part.id] or type(part.name) ~= "string" then
+			return nil
+		end
+
+		ids[part.id] = true
+		parts[i] = {
+			id = part.id,
+			name = part.name,
+			statistic = achievement_statistic .. "_" .. part.id,
+		}
+	end
+
+	return parts
+end
+
 -- Returns a level's achievements, each with the name of the statistic it counts in. If one of them is wrong, this
--- logs an error and returns nil.
+-- logs an error and returns nil. An achievement with parts (requirements) has as its goal the number of its parts.
 local function level_achievements(owner_name, declared_key, level_key, declared)
 	local achievements = {}
 	local ids = {}
@@ -138,10 +168,13 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 	for i, achievement in ipairs(declared) do
 		local id = achievement.id
 		local goal = achievement.goal or 1
+		local statistic = level_key .. "_" .. tostring(id)
+		local parts = achievement.requirements ~= nil and achievement_parts(statistic, achievement.requirements)
 
 		if type(id) ~= "string" or ids[id] or type(achievement.name) ~= "string" or type(goal) ~= "number"
-			or goal < 1 or goal % 1 ~= 0 then
-			mod:error("Level '%s' of mod '%s' has a wrong achievement: each one needs an id of its own, a name and a goal of 1 or more.",
+			or goal < 1 or goal % 1 ~= 0 or parts == nil or parts and achievement.goal ~= nil then
+			mod:error("Level '%s' of mod '%s' has a wrong achievement: each one needs an id of its own, a name, and "
+				.. "either a goal of 1 or more or parts (requirements), each with an id of its own and a name.",
 				declared_key, owner_name)
 			return nil
 		end
@@ -153,13 +186,31 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 			desc = achievement.desc,
 			icon = achievement.icon,
 			display_completion_ui = achievement.display_completion_ui or false,
-			goal = goal,
-			hidden = achievement.hidden or false,
-			statistic = level_key .. "_" .. id,
+			goal = parts and #parts or goal,
+			requirements = parts or nil,
+			statistic = statistic,
 		}
 	end
 
 	return achievements
+end
+
+-- An achievement's count for a player: how many of its parts are done, for one with parts, otherwise its statistic.
+-- A part is done once it has been counted.
+mod._achievement_count = function (statistics_db, stats_id, achievement)
+	if not achievement.requirements then
+		return statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
+	end
+
+	local done = 0
+
+	for _, part in ipairs(achievement.requirements) do
+		if (statistics_db:get_persistent_stat(stats_id, part.statistic) or 0) > 0 then
+			done = done + 1
+		end
+	end
+
+	return done
 end
 
 -- The names of the levels' pictures that are their mods' own, as keys.
@@ -336,12 +387,30 @@ function Level:_achievement(id)
 	self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))
 end
 
--- Adds 1 to an achievement's count for every player in the game. Only the host counts: on a client this does nothing.
-function Level:increment_achievement(id)
+-- Adds 1 to an achievement's count for every player in the game, or for one with parts (requirements), marks the part
+-- of an id done. Only the host counts: on a client this does nothing.
+function Level:increment_achievement(id, part_id)
 	local achievement = self:_achievement(id)
 
 	if not achievement then
 		return
+	end
+
+	local statistic = achievement.statistic
+
+	if achievement.requirements then
+		statistic = nil
+
+		for _, part in ipairs(achievement.requirements) do
+			if part.id == part_id then
+				statistic = part.statistic
+			end
+		end
+
+		if not statistic then
+			self.mod:error("Achievement '%s' of level '%s' has no part '%s'.", id, self.name, tostring(part_id))
+			return
+		end
 	end
 
 	local network_manager = Managers.state.network
@@ -352,9 +421,8 @@ function Level:increment_achievement(id)
 	end
 
 	-- As the game's "increment all players stats" flow node does
-	Managers.player:statistics_db():increment_stat(player:stats_id(), achievement.statistic)
-	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat",
-		NetworkLookup.statistics[achievement.statistic])
+	Managers.player:statistics_db():increment_stat(player:stats_id(), statistic)
+	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat", NetworkLookup.statistics[statistic])
 end
 
 -- Whether the player on this machine has completed an achievement
@@ -366,9 +434,7 @@ function Level:achievement_completed(id)
 		return false
 	end
 
-	local count = Managers.player:statistics_db():get_persistent_stat(player:stats_id(), achievement.statistic)
-
-	return (count or 0) >= achievement.goal
+	return mod._achievement_count(Managers.player:statistics_db(), player:stats_id(), achievement) >= achievement.goal
 end
 
 -- A mod's levels, as mod.levels. Each level is a table: name, the mod's key for it; key, the key the game knows it by;
@@ -582,6 +648,10 @@ local function register(owner, declared_key, declared)
 
 	for _, achievement in ipairs(entry.achievements or {}) do
 		add_statistic(achievement.statistic)
+
+		for _, part in ipairs(achievement.requirements or {}) do
+			add_statistic(part.statistic)
+		end
 	end
 end
 

@@ -51,11 +51,20 @@ local localization = {
 	test_achievement_counted_description = {
 		en = "A test achievement that is complete after ten counts.",
 	},
-	test_achievement_hidden = {
-		en = "Hidden Test Achievement",
+	test_achievement_parts = {
+		en = "Test Achievement With Parts",
 	},
-	test_achievement_hidden_description = {
-		en = "A test achievement that is shown only once it is complete.",
+	test_achievement_parts_description = {
+		en = "A test achievement that is complete once each of its three parts is.",
+	},
+	test_achievement_part_first = {
+		en = "First Part",
+	},
+	test_achievement_part_second = {
+		en = "Second Part",
+	},
+	test_achievement_part_third = {
+		en = "Third Part",
 	},
 	test_achievement_long_name = {
 		en = "Test Achievement With a Name Far Too Long to Fit on One Line of the Mission Panel",

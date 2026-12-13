@@ -4,7 +4,7 @@ local mod = get_mod("custom_content")
 -- part for each of the map's groups that has levels with achievements, as the book's Levels category has a part for each
 -- of the game's campaigns. Each achievement is one of the game's achievement templates, named after its statistic, so
 -- the book shows it as it shows the game's own: done once its count reaches its goal, with a progress bar when the
--- goal is above 1. A hidden one is left out until it is complete.
+-- goal is above 1, and the list of its parts when it has parts (requirements).
 
 -- The book's categories (managers/achievements/achievements_outline.lua). The game reads this same table whenever the
 -- book opens.
@@ -118,15 +118,15 @@ end
 -- One of the game's achievement templates for a custom achievement. Its id is the achievement's statistic, which this
 -- mod keeps for every custom achievement.
 local function create_template(achievement)
-	local statistic = achievement.statistic
 	local goal = achievement.goal
+	local parts = achievement.requirements
 
 	local function count(statistics_db, stats_id)
-		return statistics_db:get_persistent_stat(stats_id, statistic) or 0
+		return mod._achievement_count(statistics_db, stats_id, achievement)
 	end
 
 	return {
-		id = statistic,
+		id = achievement.statistic,
 		name = achievement.name,
 		desc = achievement.desc or "custom_content_empty",
 		icon = achievement.icon or DEFAULT_ICON,
@@ -136,6 +136,19 @@ local function create_template(achievement)
 		end,
 		progress = goal > 1 and function (statistics_db, stats_id)
 			return { math.min(count(statistics_db, stats_id), goal), goal }
+		end or nil,
+		-- The parts, by name, and whether each is done, which the book lists under the achievement
+		requirements = parts and function (statistics_db, stats_id)
+			local list = {}
+
+			for i, part in ipairs(parts) do
+				list[i] = {
+					name = part.name,
+					completed = (statistics_db:get_persistent_stat(stats_id, part.statistic) or 0) > 0,
+				}
+			end
+
+			return list
 		end or nil,
 	}
 end
@@ -147,6 +160,8 @@ local function setup()
 	local sub_categories = {}
 
 	for i, group in ipairs(groups_with_achievements()) do
+		local entries = {}
+
 		for _, level_key in ipairs(group.level_keys) do
 			local entry = mod._registered_levels[level_key]
 
@@ -161,6 +176,7 @@ local function setup()
 				AchievementTemplates.achievements[template.id] = template
 				book.achievements[template.id] = achievement
 				book.levels[template.id] = level_key
+				entries[#entries + 1] = template.id
 			end
 		end
 
@@ -174,7 +190,7 @@ local function setup()
 			sorting = i,
 			type = "achievements",
 			level_keys = group.level_keys,
-			entries = {},
+			entries = entries,
 		}
 	end
 
@@ -192,53 +208,11 @@ local function setup()
 	outline.categories[#outline.categories + 1] = book.category
 end
 
--- Fills each group's part with its levels' achievements, in the map's order, but the hidden ones that the player on this
--- machine hasn't completed. Done whenever the book opens, as the game reads the outline then.
--- A level's achievements as the book shows them, to the player on this machine: each one but the hidden ones that
--- player hasn't completed, and whether it is complete
-local function shown_achievements(level_key)
-	local statistics_db = Managers.player:statistics_db()
-	local player = Managers.player:local_player()
-	local stats_id = player and player:stats_id()
-	local shown = {}
-
-	for _, achievement in ipairs(mod._registered_levels[level_key].achievements or {}) do
-		local count = stats_id and statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
-		local completed = count >= achievement.goal
-
-		if not achievement.hidden or completed then
-			shown[#shown + 1] = { achievement = achievement, completed = completed }
-		end
-	end
-
-	return shown
-end
-
-local function update_entries()
-	if not book.category then
-		return
-	end
-
-	for _, sub_category in ipairs(book.category.categories) do
-		local entries = {}
-
-		for _, level_key in ipairs(sub_category.level_keys) do
-			for _, shown in ipairs(shown_achievements(level_key)) do
-				entries[#entries + 1] = shown.achievement.statistic
-			end
-		end
-
-		sub_category.entries = entries
-	end
-end
-
 -- The part of the Custom Missions category to pick once the book has opened, when this mod opened it for a level's
 -- group
 local part_to_open
 
 mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
-	update_entries()
-
 	local result = func(self, ...)
 
 	-- The book has opened on the Custom Missions category at its first part; this picks the level's group's.
@@ -337,27 +311,27 @@ local function category_indices(level_key)
 	return category_index, part_index
 end
 
--- How many of a level's achievements the book shows to the player on this machine, and how many of them are complete:
--- nil when the book shows none of the level's
+-- How many of a level's achievements the player on this machine has completed, and how many it has: nil when the book
+-- has none of the level's
 local function challenge_counts(level_key)
 	local _, part_index = category_indices(level_key)
+	local player = Managers.player:local_player()
 
-	if not part_index then
+	if not part_index or not player then
 		return nil
 	end
 
-	local shown = shown_achievements(level_key)
+	local statistics_db = Managers.player:statistics_db()
+	local achievements = mod._registered_levels[level_key].achievements
 	local completed = 0
 
-	for _, entry in ipairs(shown) do
-		completed = completed + (entry.completed and 1 or 0)
+	for _, achievement in ipairs(achievements) do
+		if mod._achievement_count(statistics_db, player:stats_id(), achievement) >= achievement.goal then
+			completed = completed + 1
+		end
 	end
 
-	if #shown == 0 then
-		return nil
-	end
-
-	return completed, #shown
+	return completed, #achievements
 end
 
 -- Opens the book at the part with a level's achievements, as the game's own pop-ups open it at a tab
