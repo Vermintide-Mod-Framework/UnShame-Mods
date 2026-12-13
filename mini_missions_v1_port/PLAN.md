@@ -1092,9 +1092,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   only checks on an exit), so an area completed from outside never collapsed. The command now also fires the area's
   collapse event (`docks_shipyard_collapse`, `docks_warehouse_collapse`), as the user said (2026-12-13).
   - [ ] For the user in the game: both areas complete and collapse as in play.
-- [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
-  a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
-  (2026-12-02).
+- [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen with its music,
+  the terror events in a game started from the map, and no bosses or patrols in the four event levels. Well Watch's
+  checked by the user (2026-12-02), before the music.
 
 ## Status
 

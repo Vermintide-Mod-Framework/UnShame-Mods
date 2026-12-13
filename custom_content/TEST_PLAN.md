@@ -50,6 +50,7 @@ and Mini only have.
 
 - [ ] A vote runs.
 - [ ] Well Watch loads for both. It is Well Watch, not another mission.
+- [ ] The loading screen plays its music for both.
 
 ### 1.4 A mission the client doesn't have
 
@@ -67,6 +68,9 @@ and Mini only have.
 - [ ] The mission starts.
 
 ### 1.6 The win is recorded for both
+
+The game saves custom mission progress itself now. Progress from before 2026-12-13 was in the mod's own file and is
+not carried over, so both players start with nothing completed.
 
 1. Win Well Watch. Back in the keep, each player hovers Well Watch on their own map.
 
