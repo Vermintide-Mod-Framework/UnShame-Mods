@@ -225,6 +225,33 @@ mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
 	return result
 end)
 
+-- A part's name in the list of a category's parts wraps onto a second line when it is too long, which runs over the
+-- next part. The game's own names all fit. A group's name can be any length, so in Custom Missions' list a name is
+-- kept on one line and its font made smaller until it fits, as the book's title does (dynamic_font_size). The width is
+-- the part's, less the 40 pixels the text starts in and as much on the right, for the part's side detail. A tab shows
+-- one category's list and then another's, so the game's settings are put back for the others. The game keeps the
+-- smaller size a fitted text is drawn at in its style, so the style's own size is noted and put back too.
+local PART_NAME_STYLES = { "text", "text_hover", "text_selected", "text_shadow" }
+local PART_NAME_MARGIN = 40
+
+mod:hook_safe("HeroViewStateAchievements", "_populate_tab", function (self, widget, categories)
+	local fits_one_line = book.category ~= nil and categories == book.category.categories
+
+	for _, item_style in ipairs(widget.style.list_style.item_styles) do
+		for _, style_id in ipairs(PART_NAME_STYLES) do
+			local style = item_style[style_id]
+
+			if style then
+				style.custom_content_font_size = style.custom_content_font_size or style.font_size
+				style.font_size = style.custom_content_font_size
+				style.word_wrap = not fits_one_line
+				style.dynamic_font_size = fits_one_line
+				style.area_size = fits_one_line and { item_style.size[1] - PART_NAME_MARGIN * 2, item_style.size[2] } or nil
+			end
+		end
+	end
+end)
+
 -- Where a level's map picture goes in an entry: over the icon frame's dark opening (achievement_left, 172 by 181, drawn
 -- 50 pixels left of the entry), which is 127 by 128, its middle 91 pixels from the frame's left and 1 pixel above the
 -- frame's middle. A map picture's octagon cuts its corners more than the opening does, so the picture is drawn 153

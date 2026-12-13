@@ -581,6 +581,11 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   group's name is given one, `custom_content_book_group_<n>` (`mod._set_text`). It is not on the book's summary page
   (`present_progression = false`). The book makes its category tabs from the outline each time it
   opens, so one more fits. A mod reload takes the category and templates out and puts them back.
+  The list of parts wraps a name too long for its line onto a second one, which ran over the next part (seen with a
+  test group's long name). In Custom Missions' list a name stays on one line, and its font is made smaller until it
+  fits (`dynamic_font_size`, as the book's title does), in the part's width less 40 pixels on each side. The styles
+  are shared by whichever category a tab shows, so `_populate_tab` sets this for Custom Missions and puts the game's
+  settings and font size back for the others.
 - **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
   `<level key>_<id>`: its `name`, `desc`, `icon` and `display_completion_ui`, `completed` when its statistic reaches
   its goal, and `progress` (count and goal) when its goal is above 1. The template needs an icon, so one that names none gets
