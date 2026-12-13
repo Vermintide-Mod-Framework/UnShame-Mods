@@ -511,6 +511,10 @@ other names (part 2), so the host can send them to clients.
   sends `rpc_increment_stat` to the clients, as the flow node does. On a client it does nothing, so level code can call
   it everywhere.
 
+`level:achievement_completed(id)` says whether the player on this machine has completed an achievement, from the same
+statistic the panel reads. Waterfront uses it to show the game's "objectives achieved" chat message only to players who
+haven't completed the achievement, as the game does for its own (2026-12-13).
+
 **The counter.** The panel's grid of loot counters gets an "Achievements" entry (the user asked), drawn like the
 game's tome counter: the quest book's achievement symbol (`achievement_symbol_book`), the quest book's "Achievements"
 title (`achv_menu_achievements_category_title`), and how many of the listed achievements are complete, X/Y. When all

@@ -321,19 +321,24 @@ local Level = {}
 
 Level.__index = Level
 
--- Adds 1 to an achievement's count for every player in the game. Only the host counts: on a client this does nothing.
-function Level:increment_achievement(id)
+-- The level's achievement of an id, or nil with an error in the level mod's log
+function Level:_achievement(id)
 	local entry = mod._registered_levels[self.key]
-	local achievement
 
 	for _, level_achievement in ipairs(entry and entry.achievements or {}) do
 		if level_achievement.id == id then
-			achievement = level_achievement
+			return level_achievement
 		end
 	end
 
+	self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))
+end
+
+-- Adds 1 to an achievement's count for every player in the game. Only the host counts: on a client this does nothing.
+function Level:increment_achievement(id)
+	local achievement = self:_achievement(id)
+
 	if not achievement then
-		self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))
 		return
 	end
 
@@ -348,6 +353,20 @@ function Level:increment_achievement(id)
 	Managers.player:statistics_db():increment_stat(player:stats_id(), achievement.statistic)
 	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat",
 		NetworkLookup.statistics[achievement.statistic])
+end
+
+-- Whether the player on this machine has completed an achievement
+function Level:achievement_completed(id)
+	local achievement = self:_achievement(id)
+	local player = Managers.player:local_player()
+
+	if not (achievement and player) then
+		return false
+	end
+
+	local count = Managers.player:statistics_db():get_persistent_stat(player:stats_id(), achievement.statistic)
+
+	return (count or 0) >= achievement.goal
 end
 
 -- A mod's levels, as mod.levels. Each level is a table: name, the mod's key for it; key, the key the game knows it by;

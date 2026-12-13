@@ -1067,6 +1067,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   `finish_level_to_complete_challenge`), once for each achievement the difficulty counts, as the Screaming Bell's timed
   challenge does (the user asked, 2026-12-13). The game shows it for achievements marked `display_completion_ui` once
   their stat is met mid-level; Custom Missions' achievements only count on the win, so the mod sends it.
+  As the game does, it only shows to players who haven't completed that achievement (the user asked, 2026-12-13): the
+  host no longer sends it. Each machine notes the speed run's start and end itself (the host sends both missions'
+  events to the clients) and posts the message locally (`add_local_system_message`) for each achievement its player
+  hasn't completed, which Custom Missions' `Level:achievement_completed` says.
   - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
     Champion one on the win, and slower does neither.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),

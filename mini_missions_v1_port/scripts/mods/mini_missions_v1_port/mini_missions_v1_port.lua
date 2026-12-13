@@ -171,7 +171,8 @@ end
 
 -- The level's flow starts the hidden mission waterfront_speed_run when the first warehouse collapses, and ends it when
 -- the second does. Vermintide 1's goal missions kept how long they ran, and its achievements read that. Vermintide 2's
--- don't, so the host notes the game time when it starts and ends, with the mission system of that game.
+-- don't, so each machine notes the game time when it starts and ends, with the mission system of that game. The host
+-- sends both to the clients.
 local waterfront_speed_run = {}
 
 local function warehouses_escaped_in_time()
@@ -180,18 +181,18 @@ local function warehouses_escaped_in_time()
 end
 
 mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
-	if self.is_server and mission_name == "waterfront_speed_run" then
+	if mission_name == "waterfront_speed_run" then
 		waterfront_speed_run.mission_system = self
 		waterfront_speed_run.started = Managers.time:time("game")
 		waterfront_speed_run.ended = nil
 	end
 end)
 
--- When the second warehouse is escaped in time, every player's chat says so, as the game's own timed challenges do
--- ("finish_level_to_complete_challenge"), once for each achievement the difficulty counts. The achievements are counted
--- when the level is won.
+-- When the second warehouse is escaped in time, the chat says so on each player's own screen, as the game's own timed
+-- challenges do ("finish_level_to_complete_challenge"): once for each achievement the difficulty counts that the
+-- player hasn't completed. The achievements are counted when the level is won.
 mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
-	if not self.is_server or mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
+	if mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
 		return
 	end
 
@@ -199,8 +200,10 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 
 	if warehouses_escaped_in_time() then
 		for _, id in ipairs(achievements_for_difficulty(WATERFRONT_ACHIEVEMENT_DIFFICULTIES)) do
-			Managers.chat:send_system_chat_message(1, "finish_level_to_complete_challenge",
-				WATERFRONT_ACHIEVEMENT_NAMES[id], true, true)
+			if not levels.waterfront:achievement_completed(id) then
+				Managers.chat:add_local_system_message(1, string.format(Localize("finish_level_to_complete_challenge"),
+					Localize(WATERFRONT_ACHIEVEMENT_NAMES[id])), true)
+			end
 		end
 	end
 end)
