@@ -103,6 +103,9 @@ The fields only this mod reads:
   left alone: the game only reads it at boot, to pick which levels' terror event files to load.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
   (`settings/missions.lua`).
+- `mission_templates`: the level's own mission templates, by name, for its missions' `mission_template_name`. This mod
+  adds them to `MissionTemplates` (`entity_system/systems/mission/mission_templates.lua`). A template is a table of
+  functions (`init`, `update`, `evaluate_mission` and others), which a level's file can return like any other table.
 - `conflict_settings`: the entries the level adds to the game's conflict tables, by table and then by entry name. The
   tables are the ones whose set-up this mod does as the game does (`settings/horde_compositions.lua`,
   `settings/conflict_settings.lua`), set up in this order: `horde_compositions` (`HordeCompositions`),

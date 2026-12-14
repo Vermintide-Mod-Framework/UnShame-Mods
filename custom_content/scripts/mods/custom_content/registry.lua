@@ -33,11 +33,13 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 -- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
 -- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
+-- mission_templates are the level's own mission templates by name, for its missions to use.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
 local OWN_FIELDS = {
 	achievements = true,
 	conflict_settings = true,
 	dialogue = true,
+	mission_templates = true,
 	package = true,
 	level_settings = true,
 	missions = true,
@@ -676,6 +678,11 @@ local function register(owner, declared_key, declared)
 		declared.achievements)
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
 		entry.missions, entry.terror_events, entry.achievements)
+
+	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
+	for name, template in pairs(entry.mission_templates or {}) do
+		MissionTemplates[name] = template
+	end
 
 	-- Missions are added to the game's, named as the game names its own (settings/missions.lua).
 	for name, mission in pairs(entry.missions or {}) do
