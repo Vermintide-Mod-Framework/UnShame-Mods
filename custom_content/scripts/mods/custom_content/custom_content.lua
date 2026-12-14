@@ -6,10 +6,14 @@ local mod = get_mod("custom_content")
 -- Every mod gets mod.levels, so this mod has to load before the mods that add levels:
 --
 --   local my_level = mod.levels:add("my_level", {
---     display_name = "my_level_name",
---     level_name = "levels/my_level/world",
+--     level_settings = {
+--       display_name = "my_level_name",
+--       level_name = "levels/my_level/world",
+--     },
 --     group = "my_group_name",
 --   })
+--
+-- level_settings has the level's LevelSettings fields. The other fields are this mod's own.
 --
 -- add returns the level, whose key is the one the game knows it by: the mod's Workshop id and the given name, for
 -- example "3846702734_my_level". mod.levels:get, update and remove find and change a level. The text ids are looked up

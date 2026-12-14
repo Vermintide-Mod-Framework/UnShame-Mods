@@ -58,7 +58,12 @@ mod. The level `mod.levels:add` returns has its full key, for example for a chat
 
 ### Fields
 
-The fields are `LevelSettings` fields, plus a few that only this mod reads:
+A definition has `level_settings`, a table of the level's `LevelSettings` fields, and fields only this mod reads. A
+definition with any other field is refused, so a `LevelSettings` field put next to `level_settings` doesn't get lost.
+The user asked for one place for a level's settings (2026-12-14). Before, the definition's other fields were
+`LevelSettings` fields too, and won over `level_settings`.
+
+In `level_settings`:
 
 - `display_name` (required): the mission's name.
 - `level_name` (required): the level's resource path.
@@ -66,6 +71,15 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
 - `level_image`: the mission's picture on the map, the victory screen, the score screen, the lobby browser and the
   mission vote. It can be one of the game's pictures, or a GUI texture of the level mod's own. Without it the game's
   generic mission picture is shown.
+- `small_level_image`: the mission's small picture (97 by 58, with a black edge 2 pixels wide, as the game's are), which
+  the lobby browser's list of games shows. Without it, or when the game doesn't know the texture's name
+  (`LevelHelper.get_small_level_image`), the list shows a "?" picture.
+- `mechanism`: "adventure" unless the level sets it. The game gives its own levels this in a loop when it starts
+  (`settings/level_settings.lua`), before a mod can add a level. The loading screen picks its music by it
+  (`StateLoading._trigger_loading_view`), so without it a custom mission's loading screen had no music.
+
+The fields only this mod reads:
+
 - `level_image_material`: the material that holds a picture of the mod's own. This mod registers the picture with
   VMF and adds the material to every UI renderer that draws mission pictures. VMF knows a renderer by the file that
   creates it: `ingame_ui` for the in-game UI, which draws the map, the victory screen, the lobby browser and the
@@ -74,9 +88,6 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   settings windows size the picture by its atlas settings (`UIAtlasHelper.get_atlas_settings_by_texture_name`), which a
   picture of a mod's own doesn't have, and crashed. While they set the picture, this mod gives it the size of the
   game's mission pictures (`level_image_any`, 168 by 168).
-- `small_level_image`: the mission's small picture (97 by 58, with a black edge 2 pixels wide, as the game's are), which
-  the lobby browser's list of games shows. Without it, or when the game doesn't know the texture's name
-  (`LevelHelper.get_small_level_image`), the list shows a "?" picture.
 - `small_level_image_material`: the material that holds a small picture of the mod's own. This mod adds the picture's
   name to the game's textures that aren't in an atlas (`UIAtlasHelper.add_standalone_texture_by_name`), as VMF's
   custom textures aren't counted there, and adds the material to the in-game UI's renderer.
@@ -90,14 +101,12 @@ The fields are `LevelSettings` fields, plus a few that only this mod reads:
   event mixer, the conflict director and the enemy package loader, which preloads the breeds they spawn. Where the game
   stops on a random chunk that names an event the level doesn't have, this mod logs an error. `no_terror_events` is
   left alone: the game only reads it at boot, to pick which levels' terror event files to load.
-- `level_settings`: a table of more `LevelSettings` fields, such as a settings file that editor test runs read too.
-  The level's own fields win over it, apart from `packages`. The level loads the packages of both lists. A package
-  listed twice is loaded once, since the game counts references to it.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
   (`settings/missions.lua`).
-- `mechanism`: "adventure" unless the level sets it. The game gives its own levels this in a loop when it starts
-  (`settings/level_settings.lua`), before a mod can add a level. The loading screen picks its music by it
-  (`StateLoading._trigger_loading_view`), so without it a custom mission's loading screen had no music.
+- `conflict_directors`: the level's own conflict directors, by name. This mod sets each one's name and the breeds it
+  can spawn on each difficulty and adds it to `ConflictDirectors`, as the game does for its own
+  (`settings/conflict_settings.lua`). The level picks one in `conflict_settings`, and a path marker's `roaming_set`
+  picks one for a zone. A name the game or another level has is refused.
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
 the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too

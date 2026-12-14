@@ -21,13 +21,15 @@ local DEFAULT_SETTINGS = {
 	description_text = "custom_content_empty",
 }
 
-local REQUIRED_FIELDS = { "level_name", "display_name" }
+-- The LevelSettings fields every level needs
+local REQUIRED_SETTINGS = { "level_name", "display_name" }
 
--- These fields are only read by this mod, so they are kept out of LevelSettings:
+-- The fields of a level's definition. level_settings holds the level's LevelSettings fields. The others are only read
+-- by this mod:
 -- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
 -- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
+-- random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 -- conflict_directors are the level's own conflict directors by name. The level picks one in conflict_settings.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
@@ -299,31 +301,33 @@ local function game_level_key(owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
--- Returns a level's LevelSettings: the defaults, then its level_settings, then its other fields that aren't this
--- mod's own. The packages in level_settings and in the definition are all loaded: one list doesn't replace the other.
+-- Returns what's wrong with a level's definition, or nil: a field that isn't one of OWN_FIELDS, or no level_settings
+-- table with the required settings.
+local function definition_problem(declared)
+	for field in pairs(declared) do
+		if not OWN_FIELDS[field] then
+			return string.format("'%s', which isn't a field of a definition. LevelSettings fields go in level_settings.",
+				tostring(field))
+		end
+	end
+
+	if type(declared.level_settings) ~= "table" then
+		return "no level_settings table"
+	end
+
+	for _, field in ipairs(REQUIRED_SETTINGS) do
+		if declared.level_settings[field] == nil then
+			return string.format("no '%s' in level_settings", field)
+		end
+	end
+end
+
+-- Returns a level's LevelSettings: the defaults, then its level_settings.
 local function level_settings(level_key, declared)
 	local settings = table.clone(DEFAULT_SETTINGS)
 
-	-- A table of more LevelSettings fields, such as a settings file editor test runs read too
-	local more_settings = declared.level_settings or {}
-
-	for field, value in pairs(more_settings) do
+	for field, value in pairs(declared.level_settings) do
 		settings[field] = value
-	end
-
-	for field, value in pairs(declared) do
-		if not OWN_FIELDS[field] then
-			settings[field] = value
-		end
-	end
-
-	-- The game loads each package once, however many times it's listed
-	settings.packages = {}
-
-	for _, packages in ipairs({ more_settings.packages or {}, declared.packages or {} }) do
-		for _, package_name in ipairs(packages) do
-			settings.packages[#settings.packages + 1] = package_name
-		end
 	end
 
 	settings.level_id = level_key
@@ -335,14 +339,8 @@ end
 -- settings while it boots, before all mods have loaded, and a mod can make one of its levels the starting level, as the
 -- Red Moon Inn does. The level is set up fully once all mods have loaded.
 local function add_early_settings(level)
-	if rawget(LevelSettings, level.key) and not added_keys[level.key] then
+	if rawget(LevelSettings, level.key) and not added_keys[level.key] or definition_problem(level.definition) then
 		return
-	end
-
-	for _, field in ipairs(REQUIRED_FIELDS) do
-		if level.definition[field] == nil then
-			return
-		end
 	end
 
 	LevelSettings[level.key] = level_settings(level.key, level.definition)
@@ -522,7 +520,7 @@ mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_k
 	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
 end)
 
--- Adds a level that a mod declared, unless its key is taken or a required field is missing.
+-- Adds a level that a mod declared, unless its key is taken or its definition is wrong.
 local function register(owner, declared_key, declared)
 	local owner_name = owner:get_name()
 	local level_key = game_level_key(owner, declared_key)
@@ -532,11 +530,11 @@ local function register(owner, declared_key, declared)
 		return
 	end
 
-	for _, field in ipairs(REQUIRED_FIELDS) do
-		if declared[field] == nil then
-			mod:error("Mod '%s' declares level '%s' without '%s'.", owner_name, declared_key, field)
-			return
-		end
+	local problem = definition_problem(declared)
+
+	if problem then
+		mod:error("Mod '%s' declares level '%s' with %s", owner_name, declared_key, problem)
+		return
 	end
 
 	local settings = level_settings(level_key, declared)
