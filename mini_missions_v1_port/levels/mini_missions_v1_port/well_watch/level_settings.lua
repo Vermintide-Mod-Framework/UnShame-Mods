@@ -8,7 +8,7 @@ return {
 	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
 	level_image = "level_image_mini_missions_v1_port_well_watch",
 	small_level_image = "level_image_mini_missions_v1_port_well_watch_small",
-	-- The level's own director, from conflict_directors.lua
+	-- The level's own director, from conflict_settings.lua
 	conflict_settings = "vt1_event_level_with_roaming",
 	default_surface_material = "stone",
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its

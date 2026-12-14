@@ -9,7 +9,7 @@ return {
 	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
 	level_image = "level_image_mini_missions_v1_port_man_the_ramparts",
 	small_level_image = "level_image_mini_missions_v1_port_man_the_ramparts_small",
-	-- The level's own director, from conflict_directors.lua
+	-- The level's own director, from conflict_settings.lua
 	conflict_settings = "vt1_city_wall",
 	-- Bosses spawn at the level's boss gizmos, and at most one rat ogre, as in Vermintide 1
 	boss_spawning_method = "hand_placed",
