@@ -58,10 +58,10 @@ mod. The level `mod.levels:add` returns has its full key, for example for a chat
 
 ### Fields
 
-A definition has `level_settings`, a table of the level's `LevelSettings` fields, and fields only this mod reads. A
-definition with any other field is refused, so a `LevelSettings` field put next to `level_settings` doesn't get lost.
-The user asked for one place for a level's settings (2026-12-14). Before, the definition's other fields were
-`LevelSettings` fields too, and won over `level_settings`.
+A definition has `level_settings`, a table of the level's `LevelSettings` fields, and fields only this mod reads. Other
+fields are left alone, so a level made for a later version of this mod still loads in this one. The user asked for one
+place for a level's settings (2026-12-14). Before, the definition's other fields were `LevelSettings` fields too, and
+won over `level_settings`.
 
 In `level_settings`:
 
@@ -112,7 +112,8 @@ The fields only this mod reads:
   `horde_compositions_pacing`, `horde_wave_compositions`, `horde_settings`, `pack_spawning_settings`,
   `pack_distributions`, `patrol_formations` (`PatrolFormationSettings`, the game's DLC key for it), `roaming_settings`,
   `boss_settings`, `intensity_settings`, `specials_settings`, `pacing_settings` and `conflict_directors`. Each key is
-  the game table's name in snake_case, like the keys of the level's other files. Any other table is refused, as the user asked (2026-12-14). `BreedPacks` is left out: its
+  the game table's name in snake_case, like the keys of the level's other files. Only these tables are added to, as the
+  user asked (2026-12-14). Any other key is left alone, so a level made for a later version still loads. `BreedPacks` is left out: its
   set-up uses a function private to `breed_packs.lua`. An entry replaces one of the same name, as a DLC's would: the
   user didn't want names checked. The level picks one of its directors in `conflict_settings` in `level_settings`, and
   a path marker's `roaming_set` picks one for a zone. The entries are data the level returns, not code that writes into

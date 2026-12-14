@@ -298,16 +298,9 @@ local function game_level_key(owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
--- Returns what's wrong with a level's definition, or nil: a field that isn't one of OWN_FIELDS, or no level_settings
--- table with the required settings.
+-- Returns what's wrong with a level's definition, or nil: no level_settings table with the required settings. Fields
+-- this mod doesn't know are left alone, so a level made for a later version still loads.
 local function definition_problem(declared)
-	for field in pairs(declared) do
-		if not OWN_FIELDS[field] then
-			return string.format("'%s', which isn't a field of a definition. LevelSettings fields go in level_settings.",
-				tostring(field))
-		end
-	end
-
 	if type(declared.level_settings) ~= "table" then
 		return "no level_settings table"
 	end
@@ -625,21 +618,8 @@ local CONFLICT_TABLES = {
 }
 
 -- Adds a level's entries to the game's conflict tables and sets them up. An entry replaces one of the same name. A
--- table this mod doesn't know is refused.
-local function add_conflict_settings(owner_name, declared_key, conflict_settings)
-	local known = {}
-
-	for _, conflict_table in ipairs(CONFLICT_TABLES) do
-		known[conflict_table.key] = true
-	end
-
-	for key in pairs(conflict_settings) do
-		if not known[key] then
-			mod:error("Level '%s' of mod '%s' adds to '%s', which isn't one of the conflict tables a level can add to.",
-				declared_key, owner_name, tostring(key))
-		end
-	end
-
+-- table this mod doesn't know is left alone, so a level made for a later version still loads.
+local function add_conflict_settings(conflict_settings)
 	for _, conflict_table in ipairs(CONFLICT_TABLES) do
 		local game_table = rawget(_G, conflict_table.name)
 
@@ -728,7 +708,7 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	add_conflict_settings(owner_name, declared_key, entry.conflict_settings or {})
+	add_conflict_settings(entry.conflict_settings or {})
 
 	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
 	if entry.dialogue then
