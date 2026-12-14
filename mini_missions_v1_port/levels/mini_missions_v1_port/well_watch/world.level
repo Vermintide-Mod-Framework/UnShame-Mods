@@ -54186,19 +54186,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 11.96208
-				Y = 6.855003
-				Z = 3.780144
+				X = 0.90103
+				Y = 23.364014
+				Z = 9.409867
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.696265
-				X = 0.008751
-				Y = 0.008982
-				Z = -0.717676
+				W = -0.9409
+				X = 0.076901
+				Y = 0.026841
+				Z = -0.328744
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2954
+			TranslationSpeed = 0.196933
 		}
 	}
 	Triggers = [
@@ -140815,46 +140815,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "9ce0f963-70de-597c-8bcf-f965c0b8f6e3"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "props_generic_bottle_06_4"
-			OverridePoses = {
-			}
-			Path = "units/props/inn/props_generic_bottle_06"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -0.0544609986245632
-				Y = 24.3663635253906
-				Z = 8.99982833862305
-			}
-			Rot = {
-				W = 0.110757999122143
-				X = -9.99999997475243E-07
-				Y = -9.99999997475243E-07
-				Z = 0.993847012519836
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/inn/props_generic_bottle_06"
-		}
-		{
-			Cameras = {
-			}
 			Id = "8a1562f4-b9b6-5fb0-a9e5-a58851c8084a"
 			Layer = "Default"
 			Lights = {
@@ -173065,6 +173025,45 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9ce0f963-70de-597c-8bcf-f965c0b8f6e3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "props_generic_bottle_06_4"
+			OverridePoses = {
+			}
+			Path = "units/props/inn/props_generic_bottle_06"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.0544609986245632
+				Y = 24.3663635253906
+				Z = 8.99982833862305
+			}
+			Rot = {
+				W = 0.110757999122143
+				X = -9.99999997475243E-07
+				Y = -9.99999997475243E-07
+				Z = 0.993847012519836
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				allow_ranged_damage = false
+			}
+			Type = "units/props/inn/props_generic_bottle_06"
 		}
 	]
 	Volumes = [
@@ -294178,36 +294177,6 @@ units = [
 		}
 		data = {
 		}
-		id = "9ce0f963-70de-597c-8bcf-f965c0b8f6e3"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "props_generic_bottle_06_4"
-		pos = [
-			-0.0544609986245632
-			24.3663635253906
-			8.99982833862305
-		]
-		rot = [
-			-9.99999997475243E-07
-			-9.99999997475243E-07
-			0.993847012519836
-			0.110757999122143
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/inn/props_generic_bottle_06"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "8a1562f4-b9b6-5fb0-a9e5-a58851c8084a"
 		lights = {
 		}
@@ -318662,6 +318631,37 @@ units = [
 			1
 		]
 		type = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			allow_ranged_damage = false
+		}
+		id = "9ce0f963-70de-597c-8bcf-f965c0b8f6e3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "props_generic_bottle_06_4"
+		pos = [
+			-0.0544609986245632
+			24.3663635253906
+			8.99982833862305
+		]
+		rot = [
+			-9.99999997475243E-07
+			-9.99999997475243E-07
+			0.993847012519836
+			0.110757999122143
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/inn/props_generic_bottle_06"
 	}
 	{
 		cameras = {
