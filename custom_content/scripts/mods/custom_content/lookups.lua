@@ -15,7 +15,8 @@ end
 
 local HOST_LOOKUPS_KEY = "custom_content_lookups"
 
--- Each lookup's length before the custom levels' names, saved when names are first added. Kept through mod reloads.
+-- Each lookup's length before the custom levels' names, saved when names are first added. Kept through mod reloads:
+-- the lookups keep the custom names then, so their length no longer says where the game's entries end.
 local base_lengths = mod:persistent_table("base_lengths")
 
 -- Returns the groups to fill: the levels', plus every lookup a level, the host or an earlier fill has names in.

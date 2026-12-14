@@ -62,13 +62,6 @@ local vmf = get_mod("VMF")
 
 local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
 
--- The keys of the levels this mod has added to LevelSettings. It is kept through mod reloads, when LevelSettings
--- still has them.
-local added_keys = mod:persistent_table("added_keys")
-
--- The level key of each conflict table entry this mod has added, by table and name. Kept through mod reloads too.
-local added_conflict_settings = mod:persistent_table("added_conflict_settings")
-
 -- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
 -- from OWN_FIELDS.
 mod._registered_levels = {}
@@ -339,12 +332,11 @@ end
 -- settings while it boots, before all mods have loaded, and a mod can make one of its levels the starting level, as the
 -- Red Moon Inn does. The level is set up fully once all mods have loaded.
 local function add_early_settings(level)
-	if rawget(LevelSettings, level.key) and not added_keys[level.key] or definition_problem(level.definition) then
+	if definition_problem(level.definition) then
 		return
 	end
 
 	LevelSettings[level.key] = level_settings(level.key, level.definition)
-	added_keys[level.key] = true
 end
 
 -- The levels mods add, in order. They are registered once all mods have loaded, and can't be changed after that.
@@ -494,11 +486,7 @@ function ModLevels:remove(name)
 	if level then
 		self._levels[name] = nil
 		table.remove(added_levels, table.find(added_levels, level))
-
-		if added_keys[level.key] then
-			LevelSettings[level.key] = nil
-			added_keys[level.key] = nil
-		end
+		LevelSettings[level.key] = nil
 	end
 end
 
@@ -631,9 +619,9 @@ local CONFLICT_TABLES = {
 	},
 }
 
--- Adds a level's entries to the game's conflict tables and sets them up. An entry with a name the game or another
--- level already has is refused, and so is a table this mod doesn't know.
-local function add_conflict_settings(owner_name, declared_key, level_key, conflict_settings)
+-- Adds a level's entries to the game's conflict tables and sets them up. An entry replaces one of the same name. A
+-- table this mod doesn't know is refused.
+local function add_conflict_settings(owner_name, declared_key, conflict_settings)
 	local known = {}
 
 	for _, conflict_table in ipairs(CONFLICT_TABLES) do
@@ -648,38 +636,23 @@ local function add_conflict_settings(owner_name, declared_key, level_key, confli
 	end
 
 	for _, conflict_table in ipairs(CONFLICT_TABLES) do
-		local table_name = conflict_table.name
-		local game_table = rawget(_G, table_name)
-		local added = added_conflict_settings[table_name] or {}
-
-		added_conflict_settings[table_name] = added
+		local game_table = rawget(_G, conflict_table.name)
 
 		for name, setting in pairs(conflict_settings[conflict_table.key] or {}) do
-			if rawget(game_table, name) and added[name] ~= level_key then
-				mod:error("Level '%s' of mod '%s' adds '%s' to %s, which the game or another level already has.",
-					declared_key, owner_name, name, table_name)
-			else
-				if conflict_table.set_up then
-					conflict_table.set_up(name, setting)
-				end
-
-				game_table[name] = setting
-				added[name] = level_key
+			if conflict_table.set_up then
+				conflict_table.set_up(name, setting)
 			end
+
+			game_table[name] = setting
 		end
 	end
 end
 
--- Adds a level that a mod declared, unless its key is taken or its definition is wrong.
+-- Adds a level that a mod declared, unless its definition is wrong. Its key starts with its mod's Workshop id, so no
+-- game level or other mod's level has it.
 local function register(owner, declared_key, declared)
 	local owner_name = owner:get_name()
 	local level_key = game_level_key(owner, declared_key)
-
-	if rawget(LevelSettings, level_key) and not added_keys[level_key] then
-		mod:error("Mod '%s' declares level '%s', which the game or another mod already has.", owner_name, level_key)
-		return
-	end
-
 	local problem = definition_problem(declared)
 
 	if problem then
@@ -745,10 +718,9 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	add_conflict_settings(owner_name, declared_key, level_key, entry.conflict_settings or {})
+	add_conflict_settings(owner_name, declared_key, entry.conflict_settings or {})
 
 	LevelSettings[level_key] = settings
-	added_keys[level_key] = true
 	mod._registered_levels[level_key] = entry
 	add_statistics(level_key)
 

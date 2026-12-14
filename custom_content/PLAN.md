@@ -109,11 +109,11 @@ The fields only this mod reads:
   `horde_compositions_pacing`, `horde_wave_compositions`, `horde_settings`, `pack_spawning_settings`,
   `pack_distributions`, `roaming_settings`, `boss_settings`, `intensity_settings`, `specials_settings`,
   `pacing_settings` and `conflict_directors`. Each key is the game table's name in snake_case, like the keys of the
-  level's other files. Any other table is refused, as the user asked (2026-12-14). `BreedPacks` is left out: its set-up uses a function private to
-  `breed_packs.lua`. An entry with a name the game or another level has is refused. The level picks one of its
-  directors in `conflict_settings` in `level_settings`, and a path marker's `roaming_set` picks one for a zone. The
-  entries are data the level returns, not code that writes into the game's tables, so this mod knows which entries are
-  new and can refuse a name that's taken.
+  level's other files. Any other table is refused, as the user asked (2026-12-14). `BreedPacks` is left out: its
+  set-up uses a function private to `breed_packs.lua`. An entry replaces one of the same name, as a DLC's would: the
+  user didn't want names checked. The level picks one of its directors in `conflict_settings` in `level_settings`, and
+  a path marker's `roaming_set` picks one for a zone. The entries are data the level returns, not code that writes into
+  the game's tables, so this mod knows which entries are new and sets up only those.
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
 the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too
