@@ -29,12 +29,11 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
 -- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
--- conflict_director is the level's own conflict director: the fields it changes in the game's default one. An empty
--- table means the level has none.
+-- conflict_directors are the level's own conflict directors by name. The level picks one in conflict_settings.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
 local OWN_FIELDS = {
 	achievements = true,
-	conflict_director = true,
+	conflict_directors = true,
 	package = true,
 	level_settings = true,
 	missions = true,
@@ -64,6 +63,9 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- The keys of the levels this mod has added to LevelSettings. It is kept through mod reloads, when LevelSettings
 -- still has them.
 local added_keys = mod:persistent_table("added_keys")
+
+-- The level key of each conflict director this mod has added, by the director's name. Kept through mod reloads too.
+local added_directors = mod:persistent_table("added_directors")
 
 -- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
 -- from OWN_FIELDS.
@@ -595,32 +597,26 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	-- The level's own conflict director is the game's default one with the level's fields. It's named after the level
-	-- and set up as the game sets up its own (conflict_settings.lua), with the breeds it can spawn on each difficulty,
-	-- which the game loads with the level.
-	if entry.conflict_director and next(entry.conflict_director) then
-		local director = {}
+	-- The level's conflict directors are added as the game adds its own (conflict_settings.lua): each gets its name and
+	-- the breeds it can spawn on each difficulty, which the game loads with the level.
+	for name, director in pairs(entry.conflict_directors or {}) do
+		if rawget(ConflictDirectors, name) and added_directors[name] ~= level_key then
+			mod:error("Level '%s' of mod '%s' has a conflict director '%s', which the game or another level already has.",
+				declared_key, owner_name, name)
+		else
+			director.name = name
+			director.contained_breeds = {}
 
-		for field, value in pairs(ConflictDirectors.default) do
-			director[field] = value
+			for _, difficulty in ipairs(Difficulties) do
+				local breeds = {}
+
+				ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
+				director.contained_breeds[difficulty] = breeds
+			end
+
+			ConflictDirectors[name] = director
+			added_directors[name] = level_key
 		end
-
-		for field, value in pairs(entry.conflict_director) do
-			director[field] = value
-		end
-
-		director.name = level_key
-		director.contained_breeds = {}
-
-		for _, difficulty in ipairs(Difficulties) do
-			local breeds = {}
-
-			ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
-			director.contained_breeds[difficulty] = breeds
-		end
-
-		ConflictDirectors[level_key] = director
-		settings.conflict_settings = level_key
 	end
 
 	LevelSettings[level_key] = settings
