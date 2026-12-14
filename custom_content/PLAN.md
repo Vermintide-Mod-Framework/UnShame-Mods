@@ -103,10 +103,17 @@ The fields only this mod reads:
   left alone: the game only reads it at boot, to pick which levels' terror event files to load.
 - `missions`: the level's missions, by name. This mod adds them to `Missions`, named as the game names its own
   (`settings/missions.lua`).
-- `conflict_directors`: the level's own conflict directors, by name. This mod sets each one's name and the breeds it
-  can spawn on each difficulty and adds it to `ConflictDirectors`, as the game does for its own
-  (`settings/conflict_settings.lua`). The level picks one in `conflict_settings`, and a path marker's `roaming_set`
-  picks one for a zone. A name the game or another level has is refused.
+- `conflict_settings`: the entries the level adds to the game's conflict tables, by table and then by entry name. The
+  tables are the ones whose set-up this mod does as the game does (`settings/horde_compositions.lua`,
+  `settings/conflict_settings.lua`), set up in this order: `horde_compositions` (`HordeCompositions`),
+  `horde_compositions_pacing`, `horde_wave_compositions`, `horde_settings`, `pack_spawning_settings`,
+  `pack_distributions`, `roaming_settings`, `boss_settings`, `intensity_settings`, `specials_settings`,
+  `pacing_settings` and `conflict_directors`. Each key is the game table's name in snake_case, like the keys of the
+  level's other files. Any other table is refused, as the user asked (2026-12-14). `BreedPacks` is left out: its set-up uses a function private to
+  `breed_packs.lua`. An entry with a name the game or another level has is refused. The level picks one of its
+  directors in `conflict_settings` in `level_settings`, and a path marker's `roaming_set` picks one for a zone. The
+  entries are data the level returns, not code that writes into the game's tables, so this mod knows which entries are
+  new and can refuse a name that's taken.
 
 `display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
 the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too
@@ -124,8 +131,8 @@ the game's `Localize` look up every text of a level mod's file, so its missions'
     it returns true. The package is loaded from there, so the game waits for it too.
   - It's unloaded before the game's packages, since it uses them.
 
-Level mods add their hordes to `HordeCompositions`, and this mod sets up their weights once all mods have loaded, as the
-game does for its own (`settings/conflict_settings.lua`). A horde two mods both add is set up once.
+A mod can also add hordes to `HordeCompositions` from its script. This mod sets up their weights once all mods have
+loaded, as the game does for its own (`settings/conflict_settings.lua`). A horde two mods both add is set up once.
 
 ### Ending a mission
 

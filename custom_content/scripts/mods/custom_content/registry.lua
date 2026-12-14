@@ -31,11 +31,11 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
 -- random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
--- conflict_directors are the level's own conflict directors by name. The level picks one in conflict_settings.
+-- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
 local OWN_FIELDS = {
 	achievements = true,
-	conflict_directors = true,
+	conflict_settings = true,
 	package = true,
 	level_settings = true,
 	missions = true,
@@ -66,8 +66,8 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- still has them.
 local added_keys = mod:persistent_table("added_keys")
 
--- The level key of each conflict director this mod has added, by the director's name. Kept through mod reloads too.
-local added_directors = mod:persistent_table("added_directors")
+-- The level key of each conflict table entry this mod has added, by table and name. Kept through mod reloads too.
+local added_conflict_settings = mod:persistent_table("added_conflict_settings")
 
 -- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
 -- from OWN_FIELDS.
@@ -520,6 +520,156 @@ mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_k
 	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
 end)
 
+-- Sets up a list of horde variants as the game does: the dice that pick one by weight, and whether a variant has breeds
+-- that can't come out of horde spawners (conflict_settings.lua)
+local function set_up_horde_variants(variants)
+	local weights = {}
+
+	for j, variant in ipairs(variants) do
+		weights[j] = variant.weight
+
+		for k = 1, #variant.breeds, 2 do
+			if not Breeds[variant.breeds[k]].can_use_horde_spawners then
+				variant.must_use_hidden_spawners = true
+			end
+		end
+	end
+
+	variants.loaded_probs = {
+		LoadedDice.create(weights),
+	}
+end
+
+local function set_name(name, setting)
+	setting.name = name
+end
+
+-- The game's conflict tables a level can add to, in the order their new entries are set up: the key in the level's
+-- conflict_settings and the game's table. Each new entry gets the set-up the game gives its own (horde_compositions.lua
+-- and conflict_settings.lua). Directors come last, since their breeds come from the other tables.
+local CONFLICT_TABLES = {
+	{
+		key = "horde_compositions",
+		name = "HordeCompositions",
+		-- A list of variants for each difficulty
+		set_up = function (_, composition)
+			for _, variants in ipairs(composition) do
+				set_up_horde_variants(variants)
+			end
+		end,
+	},
+	{
+		key = "horde_compositions_pacing",
+		name = "HordeCompositionsPacing",
+		set_up = function (_, variants)
+			set_up_horde_variants(variants)
+		end,
+	},
+	{ key = "horde_wave_compositions", name = "HordeWaveCompositions" },
+	{
+		key = "horde_settings",
+		name = "HordeSettings",
+		set_up = function (name, setting)
+			setting.name = name
+
+			for _, variants in pairs(setting.compositions_pacing or {}) do
+				if not variants.loaded_probs then
+					set_up_horde_variants(variants)
+				end
+			end
+		end,
+	},
+	{
+		key = "pack_spawning_settings",
+		name = "PackSpawningSettings",
+		set_up = function (name, setting)
+			setting.name = name
+
+			if setting.disabled then
+				return
+			end
+
+			local roaming_set = setting.roaming_set
+			local override = roaming_set.breed_packs_override
+
+			roaming_set.name = name
+
+			if override then
+				local weights = {}
+
+				for i = 1, #override do
+					weights[i] = override[i][2]
+				end
+
+				roaming_set.breed_packs_override_loaded_dice = {
+					LoadedDice.create(weights),
+				}
+			end
+		end,
+	},
+	{ key = "pack_distributions", name = "PackDistributions" },
+	{ key = "roaming_settings", name = "RoamingSettings" },
+	{ key = "boss_settings", name = "BossSettings", set_up = set_name },
+	{ key = "intensity_settings", name = "IntensitySettings", set_up = set_name },
+	{ key = "specials_settings", name = "SpecialsSettings", set_up = set_name },
+	{ key = "pacing_settings", name = "PacingSettings", set_up = set_name },
+	{
+		key = "conflict_directors",
+		name = "ConflictDirectors",
+		-- The breeds it can spawn on each difficulty, which the game loads with the level
+		set_up = function (name, director)
+			director.name = name
+			director.contained_breeds = {}
+
+			for _, difficulty in ipairs(Difficulties) do
+				local breeds = {}
+
+				ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
+				director.contained_breeds[difficulty] = breeds
+			end
+		end,
+	},
+}
+
+-- Adds a level's entries to the game's conflict tables and sets them up. An entry with a name the game or another
+-- level already has is refused, and so is a table this mod doesn't know.
+local function add_conflict_settings(owner_name, declared_key, level_key, conflict_settings)
+	local known = {}
+
+	for _, conflict_table in ipairs(CONFLICT_TABLES) do
+		known[conflict_table.key] = true
+	end
+
+	for key in pairs(conflict_settings) do
+		if not known[key] then
+			mod:error("Level '%s' of mod '%s' adds to '%s', which isn't one of the conflict tables a level can add to.",
+				declared_key, owner_name, tostring(key))
+		end
+	end
+
+	for _, conflict_table in ipairs(CONFLICT_TABLES) do
+		local table_name = conflict_table.name
+		local game_table = rawget(_G, table_name)
+		local added = added_conflict_settings[table_name] or {}
+
+		added_conflict_settings[table_name] = added
+
+		for name, setting in pairs(conflict_settings[conflict_table.key] or {}) do
+			if rawget(game_table, name) and added[name] ~= level_key then
+				mod:error("Level '%s' of mod '%s' adds '%s' to %s, which the game or another level already has.",
+					declared_key, owner_name, name, table_name)
+			else
+				if conflict_table.set_up then
+					conflict_table.set_up(name, setting)
+				end
+
+				game_table[name] = setting
+				added[name] = level_key
+			end
+		end
+	end
+end
+
 -- Adds a level that a mod declared, unless its key is taken or its definition is wrong.
 local function register(owner, declared_key, declared)
 	local owner_name = owner:get_name()
@@ -595,27 +745,7 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	-- The level's conflict directors are added as the game adds its own (conflict_settings.lua): each gets its name and
-	-- the breeds it can spawn on each difficulty, which the game loads with the level.
-	for name, director in pairs(entry.conflict_directors or {}) do
-		if rawget(ConflictDirectors, name) and added_directors[name] ~= level_key then
-			mod:error("Level '%s' of mod '%s' has a conflict director '%s', which the game or another level already has.",
-				declared_key, owner_name, name)
-		else
-			director.name = name
-			director.contained_breeds = {}
-
-			for _, difficulty in ipairs(Difficulties) do
-				local breeds = {}
-
-				ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
-				director.contained_breeds[difficulty] = breeds
-			end
-
-			ConflictDirectors[name] = director
-			added_directors[name] = level_key
-		end
-	end
+	add_conflict_settings(owner_name, declared_key, level_key, entry.conflict_settings or {})
 
 	LevelSettings[level_key] = settings
 	added_keys[level_key] = true
@@ -631,27 +761,13 @@ local function register(owner, declared_key, declared)
 	end
 end
 
--- Sets up the weights of every horde that level mods added to HordeCompositions, as the game does for its own
--- (conflict_settings.lua). It runs once all mods have loaded, so a horde two mods both add is set up once.
+-- Sets up every horde that mods added to HordeCompositions from their scripts. It runs once all mods have loaded, so a
+-- horde two mods both add is set up once.
 local function set_up_hordes()
 	for _, composition in pairs(HordeCompositions) do
 		for _, variants in ipairs(composition) do
 			if not variants.loaded_probs then
-				local weights = {}
-
-				for j, variant in ipairs(variants) do
-					weights[j] = variant.weight
-
-					for k = 1, #variant.breeds, 2 do
-						if not Breeds[variant.breeds[k]].can_use_horde_spawners then
-							variant.must_use_hidden_spawners = true
-						end
-					end
-				end
-
-				variants.loaded_probs = {
-					LoadedDice.create(weights),
-				}
+				set_up_horde_variants(variants)
 			end
 		end
 	end
