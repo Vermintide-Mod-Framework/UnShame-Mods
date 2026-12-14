@@ -51,7 +51,7 @@ Rules for every step:
   detail normal map is Vermintide 2's, as Vermintide 1's isn't DXT1 or DXT5, and its detail tiling is left out:
   Vermintide 2's parent has no variable of that name. The five levels' wizard beams were swapped in place. A
   conversion places them with `--replace units/architecture/generic/generic_wood_beam_4m_0N=levels/mini_missions_v1_port/units/generic_wood_beam_4m_0N`
-  for each of the three, which overrides `convert_level.py`'s own swap to the wizard beams. For the user in the editor:
+  for each of the three. Without it, a conversion keeps Vermintide 2's logs. For the user in the editor:
   reload each level, generate its nav mesh, bake Umbra and save.
 
 ### Steps for one level

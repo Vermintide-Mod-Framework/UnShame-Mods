@@ -139,6 +139,12 @@ own copy of a door unit, with the interaction and an outline:
 - [ ] The fur rug by the fireplace, which Vermintide 2 doesn't have: ported from Vermintide 1's bundle by
   `tools/port_unit.py`, as Fatshark allows Vermintide 1's assets in mods, and placed where Vermintide 1 has it, in place of the
   wizard carpet that stood in for it. Built; to check in the game.
+- [ ] The 4 m beams. Vermintide 2 made `generic_wood_beam_4m_01/02/03` again as uneven logs that don't match Vermintide
+  1's, so the inn used the wizard tower's square beams. Since 2026-12-15 it has Vermintide 1's own beams, ported with
+  `tools/port_unit.py --solid --vt1-materials` as `levels/red_moon_inn/units/generic_wood_beam_4m_01/02/03` (the user
+  asked). They share Vermintide 1's material as `m_549b228b`. The inn and the five rooms were swapped in place, and
+  `INN_REPLACEMENTS` places them when the inn is converted again. For the user in the editor: reload each level and save;
+  for the inn, generate its nav mesh and bake Umbra first. Then check them in the game.
 - [x] Building the mod: `vmb generate` lists the game files the mod uses, and `vmb build` builds it with them.
 
 ## Order

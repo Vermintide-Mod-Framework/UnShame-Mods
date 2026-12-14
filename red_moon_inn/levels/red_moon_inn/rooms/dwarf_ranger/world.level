@@ -1769,7 +1769,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_vt1_24"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -1795,7 +1795,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -3129,7 +3129,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_10"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -3155,7 +3155,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -3169,7 +3169,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_11"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -3195,7 +3195,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6536,7 +6536,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_024"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6562,7 +6562,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6576,7 +6576,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_047"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6602,7 +6602,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6616,7 +6616,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_011"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6642,7 +6642,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6656,7 +6656,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_038"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6682,7 +6682,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6696,7 +6696,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_039"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6722,7 +6722,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6816,7 +6816,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_037"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6842,7 +6842,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6856,7 +6856,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_036"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6882,7 +6882,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6896,7 +6896,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_034"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6922,7 +6922,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -6936,7 +6936,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_022"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -6962,7 +6962,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7256,7 +7256,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_048"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7282,7 +7282,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7336,7 +7336,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_045"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7362,7 +7362,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7376,7 +7376,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_013"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7402,7 +7402,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7416,7 +7416,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_032"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7442,7 +7442,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7456,7 +7456,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_031"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7482,7 +7482,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7496,7 +7496,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_004"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7522,7 +7522,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7536,7 +7536,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_015"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7562,7 +7562,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7576,7 +7576,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_029"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7602,7 +7602,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7696,7 +7696,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_012"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7722,7 +7722,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7776,7 +7776,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_020"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7802,7 +7802,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7816,7 +7816,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_010"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7842,7 +7842,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7856,7 +7856,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_028"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -7882,7 +7882,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -7976,7 +7976,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_021"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8002,7 +8002,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8016,7 +8016,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_009"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8042,7 +8042,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8536,7 +8536,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_042"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8562,7 +8562,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8576,7 +8576,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_030"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8602,7 +8602,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8616,7 +8616,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_006"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8642,7 +8642,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8696,7 +8696,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_027"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8722,7 +8722,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8736,7 +8736,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_016"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8762,7 +8762,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8776,7 +8776,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_019"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8802,7 +8802,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8856,7 +8856,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_035"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8882,7 +8882,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8896,7 +8896,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_018"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8922,7 +8922,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -8936,7 +8936,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_017"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -8962,7 +8962,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -9056,7 +9056,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_051"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -9082,7 +9082,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -9096,7 +9096,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_052"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -9122,7 +9122,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -9136,7 +9136,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_050"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -9162,7 +9162,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -9176,7 +9176,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_049"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -9202,7 +9202,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -9936,7 +9936,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_041"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -9962,7 +9962,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10016,7 +10016,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_040"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10042,7 +10042,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10056,7 +10056,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_014"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10082,7 +10082,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10176,7 +10176,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_044"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10202,7 +10202,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10216,7 +10216,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_025"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10242,7 +10242,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10256,7 +10256,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_003"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10282,7 +10282,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10336,7 +10336,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_002"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10362,7 +10362,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10376,7 +10376,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_008"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10402,7 +10402,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10416,7 +10416,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_026"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10442,7 +10442,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10456,7 +10456,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_043"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10482,7 +10482,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10496,7 +10496,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_007"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10522,7 +10522,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10576,7 +10576,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_046"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10602,7 +10602,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10696,7 +10696,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_005"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10722,7 +10722,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10736,7 +10736,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_023"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10762,7 +10762,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -10816,7 +10816,7 @@ editor_metadata = {
 			Name = "generic_wood_beam_4m_01_033"
 			OverridePoses = {
 			}
-			Path = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Path = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -10842,7 +10842,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+			Type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 		}
 		{
 			Cameras = {
@@ -12062,7 +12062,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -13082,7 +13082,7 @@ units = [
 			1.14691305160522
 			0.944686949253082
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -13112,7 +13112,7 @@ units = [
 			1.14691305160522
 			0.944686949253082
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15653,7 +15653,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15683,7 +15683,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15713,7 +15713,7 @@ units = [
 			0.5
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15743,7 +15743,7 @@ units = [
 			0.75
 			0.75
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15773,7 +15773,7 @@ units = [
 			0.75
 			0.75
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15863,7 +15863,7 @@ units = [
 			0.75
 			0.75
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15893,7 +15893,7 @@ units = [
 			0.75
 			0.75
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15923,7 +15923,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -15953,7 +15953,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16193,7 +16193,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16253,7 +16253,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16283,7 +16283,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16313,7 +16313,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16343,7 +16343,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16373,7 +16373,7 @@ units = [
 			1
 			1.25
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16403,7 +16403,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16433,7 +16433,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16523,7 +16523,7 @@ units = [
 			0.5
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16583,7 +16583,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16613,7 +16613,7 @@ units = [
 			0.5
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16643,7 +16643,7 @@ units = [
 			0.381274
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16733,7 +16733,7 @@ units = [
 			0.330332
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -16763,7 +16763,7 @@ units = [
 			0.358327
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17153,7 +17153,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17183,7 +17183,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17213,7 +17213,7 @@ units = [
 			0.677497
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17273,7 +17273,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17303,7 +17303,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17333,7 +17333,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17393,7 +17393,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17423,7 +17423,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17453,7 +17453,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17543,7 +17543,7 @@ units = [
 			0.25
 			0.5
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17573,7 +17573,7 @@ units = [
 			0.25
 			0.5
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17603,7 +17603,7 @@ units = [
 			0.25
 			0.5
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -17633,7 +17633,7 @@ units = [
 			0.25
 			0.5
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18203,7 +18203,7 @@ units = [
 			0.75
 			0.75
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18263,7 +18263,7 @@ units = [
 			0.664556
 			0.75
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18293,7 +18293,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18383,7 +18383,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18413,7 +18413,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18443,7 +18443,7 @@ units = [
 			1
 			1.25
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18503,7 +18503,7 @@ units = [
 			1
 			1.25
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18533,7 +18533,7 @@ units = [
 			0.595434
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18563,7 +18563,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18593,7 +18593,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18623,7 +18623,7 @@ units = [
 			0.365159
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18683,7 +18683,7 @@ units = [
 			1
 			1.25
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18773,7 +18773,7 @@ units = [
 			1
 			1.25
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18803,7 +18803,7 @@ units = [
 			0.75
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
@@ -18863,7 +18863,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/wizard/wizard_wood_beam_4m_01"
+		type = "levels/red_moon_inn/units/generic_wood_beam_4m_01"
 	}
 	{
 		cameras = {
