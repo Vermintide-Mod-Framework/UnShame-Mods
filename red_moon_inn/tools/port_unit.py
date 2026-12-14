@@ -494,12 +494,15 @@ def shadow_meshes(unit_data, slot_names, unit_materials):
 
 
 def unit(name, folder, materials, count, shadows=()):
+    """A unit with shadow meshes casts its shadow from them. One without casts it from the meshes it shows, as Vermintide
+    2's 4 m beams do."""
     names = [geometry_name(name, k, count) for k in range(count)]
+    shown = RENDERABLE if shadows else dict(RENDERABLE, shadow_caster=True)
     return {
         'lod': lod_groups(names),
         'materials': materials,
         'mesh': '%s/%s' % (folder, name),
-        'renderables': {n: dict(SHADOW_RENDERABLE if k in shadows else RENDERABLE) for k, n in enumerate(names)},
+        'renderables': {n: dict(SHADOW_RENDERABLE if k in shadows else shown) for k, n in enumerate(names)},
     }
 
 
@@ -540,8 +543,9 @@ def write(path, text):
         f.write(text)
 
 
-def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folder, texture_name):
-    """A ported material: (the .material's contents, report lines). Textures are named texture_name(kind)."""
+def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folder, texture_name, vt1_textures=False):
+    """A ported material: (the .material's contents, report lines). Textures are named texture_name(kind). With
+    vt1_textures, Vermintide 1's textures are ported even when Vermintide 2 has textures of the same names."""
     texture_type = name_hash('texture')
     parent_hash, textures, contexts, variables = read_material(data)
     parent = content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
@@ -558,7 +562,7 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
     if surface and surface[0]:
         material['material_contexts'] = {'surface_material': surface[0]}
 
-    known = content.textures
+    known = {} if vt1_textures else content.textures
     wanted = {(texture_type, h) for _, h in textures if h not in known}
     dds = resources(vt1_dir, wanted, package)
 
@@ -577,6 +581,15 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
             continue
 
         texture = dds[(texture_type, texture_h)]
+
+        # Only DXT1 and DXT5 DDS files are kept as they are. For another format, Vermintide 2's texture of the same name
+        # is used, if it has one.
+        if texture[84:88] not in (b'DXT1', b'DXT5') and texture_h in content.textures:
+            material['textures'][texture_slot] = content.textures[texture_h]
+            report.append('Texture %s is Vermintide 2\'s: Vermintide 1\'s isn\'t DXT1 or DXT5'
+                          % content.textures[texture_h])
+            continue
+
         texture = texture[:dds_size(texture)]
         settings, kind = content.texture_settings(parent, texture_slot)
         resource = '%s/textures/%s' % (folder, texture_name(kind, texture_h))
@@ -611,7 +624,7 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
 
 
 def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False, mesh_solid=False,
-         collision=True):
+         collision=True, vt1_materials=False):
     unit_type, material_type = name_hash('unit'), name_hash('material')
     unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
     out = os.path.join(mod_dir, folder)
@@ -631,24 +644,33 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         data.update(resources_anywhere(vt1_dir, wanted - set(data)))
 
     for slot, material_hash in materials:
-        if material_hash in content.names:
+        if material_hash in content.names and not vt1_materials:
             unit_materials[slot_names[slot]] = content.names[material_hash]
             report.append('Material %s is Vermintide 2\'s' % content.names[material_hash])
             continue
 
-        if material_hash in MATERIAL_SUBSTITUTES:
+        if material_hash in MATERIAL_SUBSTITUTES and not vt1_materials:
             unit_materials[slot_names[slot]] = MATERIAL_SUBSTITUTES[material_hash]
             report.append('Material %016x is %s' % (material_hash, MATERIAL_SUBSTITUTES[material_hash]))
             continue
 
-        def texture_name(kind, texture_h):
-            return '%s_%s' % (name, kind) if single else '%s_%s_%08x' % (name, kind, texture_h >> 32)
+        # Ported in place of one Vermintide 2 has, it's named after its hash, so the units that use it share one copy
+        if vt1_materials:
+            material_name = 'm_%08x' % (material_hash >> 32)
+
+            def texture_name(kind, texture_h, material_name=material_name):
+                return '%s_%s_%08x' % (material_name, kind, texture_h >> 32)
+        else:
+            material_name = slot_names[slot]
+
+            def texture_name(kind, texture_h):
+                return '%s_%s' % (name, kind) if single else '%s_%s_%08x' % (name, kind, texture_h >> 32)
 
         material, lines = port_material(vt1_dir, package, content, material_hash, data[(material_type, material_hash)],
-                                        mod_dir, folder, texture_name)
+                                        mod_dir, folder, texture_name, vt1_textures=vt1_materials)
         report.extend(lines)
-        write(os.path.join(out, slot_names[slot] + '.material'), sjson.dumps(material))
-        unit_materials[slot_names[slot]] = '%s/%s' % (folder, slot_names[slot])
+        write(os.path.join(out, material_name + '.material'), sjson.dumps(material))
+        unit_materials[slot_names[slot]] = '%s/%s' % (folder, material_name)
 
     text = sjson.dumps(bsi(unit_data, name, slot_names)).encode()
     os.makedirs(out, exist_ok=True)
@@ -726,6 +748,9 @@ def main():
                         help='no .physics: nothing hits the unit, as with scatter (grass, pebbles)')
     parser.add_argument('--materials-only', action='store_true',
                         help='port only the unit\'s materials, for placements of a unit Vermintide 2 has (name is unused)')
+    parser.add_argument('--vt1-materials', action='store_true',
+                        help='port Vermintide 1\'s materials and textures even where Vermintide 2 has ones of the same '
+                             'names, for a unit whose look Vermintide 2 changed')
     args = parser.parse_args()
 
     if args.materials_only:
@@ -741,7 +766,7 @@ def main():
         return
 
     for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
-                     args.package, args.solid, args.mesh_solid, not args.no_collision):
+                     args.package, args.solid, args.mesh_solid, not args.no_collision, args.vt1_materials):
         print(line)
 
 
