@@ -32,10 +32,12 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 -- random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 -- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
+-- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
 local OWN_FIELDS = {
 	achievements = true,
 	conflict_settings = true,
+	dialogue = true,
 	package = true,
 	level_settings = true,
 	missions = true,
@@ -596,6 +598,7 @@ local CONFLICT_TABLES = {
 		end,
 	},
 	{ key = "pack_distributions", name = "PackDistributions" },
+	{ key = "patrol_formations", name = "PatrolFormationSettings" },
 	{ key = "roaming_settings", name = "RoamingSettings" },
 	{ key = "boss_settings", name = "BossSettings", set_up = set_name },
 	{ key = "intensity_settings", name = "IntensitySettings", set_up = set_name },
@@ -719,6 +722,12 @@ local function register(owner, declared_key, declared)
 	end
 
 	add_conflict_settings(owner_name, declared_key, entry.conflict_settings or {})
+
+	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
+	if entry.dialogue then
+		DialogueSettings.level_specific_load_files[level_key] = entry.dialogue.files
+		DialogueSettings.blocked_auto_load_files[level_key] = entry.dialogue.block_auto_load_files or nil
+	end
 
 	LevelSettings[level_key] = settings
 	mod._registered_levels[level_key] = entry
