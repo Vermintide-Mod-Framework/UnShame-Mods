@@ -29,7 +29,8 @@ local REQUIRED_FIELDS = { "level_name", "display_name" }
 -- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
 -- random chunks. missions are the level's missions. level_settings holds more LevelSettings fields. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
--- conflict_director is the level's own conflict director: the fields it changes in the game's default one.
+-- conflict_director is the level's own conflict director: the fields it changes in the game's default one. An empty
+-- table means the level has none.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
 local OWN_FIELDS = {
 	achievements = true,
@@ -597,7 +598,7 @@ local function register(owner, declared_key, declared)
 	-- The level's own conflict director is the game's default one with the level's fields. It's named after the level
 	-- and set up as the game sets up its own (conflict_settings.lua), with the breeds it can spawn on each difficulty,
 	-- which the game loads with the level.
-	if entry.conflict_director then
+	if entry.conflict_director and next(entry.conflict_director) then
 		local director = {}
 
 		for field, value in pairs(ConflictDirectors.default) do
