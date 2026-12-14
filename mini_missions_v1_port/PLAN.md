@@ -699,6 +699,15 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   `right_forward_up_extents` 5 -5 3, a box 9 by 4.5 by 2.5 m. The node's Debug event draws the box.
 - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
 - [ ] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
+- [x] No beastmen, and the ferry's monsters don't go by faction, as the user asked (2026-12-14).
+  - `level.lua` no longer has `allowed_locked_director_functions.beastmen`. Beastmen directors can still be picked
+    when the host has unlocked them, as in the game's own levels.
+  - The patrols pick from the storm vermin and Chaos warrior formations whose breeds are loaded. The beastmen
+    formation is out. Their faction check is out too. The level always starts with the default director, which is
+    skaven and chaos, so with beastmen gone the check always passed.
+  - Each of the ferry's four monsters is a plain `spawn` step that picks one of the rat ogre, stormfiend, troll and
+    chaos spawn at random. The minotaur is out. The game always loads these four, so the list can be in the file.
+- [ ] For the user in the game: the ferry's monsters and the patrols after this change.
 
 ## Wheat and Chaff
 

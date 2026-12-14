@@ -6,49 +6,16 @@
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
--- The factions in the order the patrols and monsters below list them
-local FACTIONS = {
-	"skaven",
-	"chaos",
-	"beastmen",
-}
-
--- The factions of the conflict directors the game picked for the level: its starting director (the game's default
--- here) and those it added at random. A faction can only show up in the level's enemies through one of them.
-local function picked_factions()
-	local conflict_director = Managers.state.conflict
-	local factions = {}
-
-	local function add(director)
-		for _, faction in ipairs(director and director.factions or {}) do
-			factions[faction] = true
-		end
-	end
-
-	add(ConflictDirectors[conflict_director.initial_conflict_settings])
-
-	for _, director in ipairs(conflict_director.enemy_package_loader:random_director_list() or {}) do
-		add(director)
-	end
-
-	return factions
-end
-
--- The patrols of each faction: the game's own patrol formations, and its beastmen one. With none of the level's
--- factions having a patrol loaded, they are storm vermin.
+-- The patrols: the formations of the game's own patrol event. With none of them loaded, they are storm vermin.
 local PATROL_FORMATIONS = {
-	skaven = {
-		"storm_vermin_shields_infront",
-		"storm_vermin_two_column",
-	},
-	chaos = {
-		"chaos_warrior_default",
-	},
-	beastmen = {
-		"beastmen_standard",
-	},
+	"storm_vermin_shields_infront",
+	"storm_vermin_two_column",
+	"chaos_warrior_default",
 }
-local FALLBACK_PATROL_FORMATIONS = PATROL_FORMATIONS.skaven
+local FALLBACK_PATROL_FORMATIONS = {
+	"storm_vermin_shields_infront",
+	"storm_vermin_two_column",
+}
 
 -- Whether every breed of a patrol formation, on every difficulty, is loaded for the level. Names that aren't breeds
 -- are left out, as the game leaves them out when it spawns the formation.
@@ -75,19 +42,14 @@ local function formation_is_loaded(formation_name)
 	return true
 end
 
--- Sends a patrol along an event route, as the game's spawn_patrol step does, with a formation of one of the level's
--- factions whose breeds are loaded
+-- Sends a patrol along an event route, as the game's spawn_patrol step does, with one of the formations whose breeds
+-- are loaded
 local function spawn_route_patrol(route)
-	local factions = picked_factions()
 	local formations = {}
 
-	for _, faction in ipairs(FACTIONS) do
-		if factions[faction] then
-			for _, formation_name in ipairs(PATROL_FORMATIONS[faction]) do
-				if formation_is_loaded(formation_name) then
-					formations[#formations + 1] = formation_name
-				end
-			end
+	for _, formation_name in ipairs(PATROL_FORMATIONS) do
+		if formation_is_loaded(formation_name) then
+			formations[#formations + 1] = formation_name
 		end
 	end
 
@@ -105,50 +67,20 @@ local function spawn_route_patrol(route)
 	TerrorEventMixer.run_functions.spawn_patrol({ data = {} }, element, 0, 0)
 end
 
--- The monsters the ferry's end event can send, of each faction, as the game's boss events of each faction send them.
--- The game always loads every monster, so the level's factions decide, not what is loaded.
-local MONSTERS = {
-	skaven = {
-		"skaven_rat_ogre",
-		"skaven_stormfiend",
-	},
-	chaos = {
-		"chaos_troll",
-		"chaos_spawn",
-	},
-	beastmen = {
-		"beastmen_minotaur",
-	},
+-- The ferry's end event sends one of these at random each time. They are the four monsters of the game's default
+-- boss events.
+local END_MONSTERS = {
+	"skaven_rat_ogre",
+	"skaven_stormfiend",
+	"chaos_troll",
+	"chaos_spawn",
 }
-
--- Spawns one monster of the level's factions, at random, as the game's spawn step does. With none of the factions
--- picked, Vermintide 1's rat ogre.
-local function spawn_end_monster()
-	local factions = picked_factions()
-	local monsters = {}
-
-	for _, faction in ipairs(FACTIONS) do
-		if factions[faction] then
-			for _, breed_name in ipairs(MONSTERS[faction]) do
-				monsters[#monsters + 1] = breed_name
-			end
-		end
-	end
-
-	if #monsters == 0 then
-		monsters[1] = "skaven_rat_ogre"
-	end
-
-	TerrorEventMixer.run_functions.spawn({ data = {} }, { breed_name = monsters }, 0, 0)
-end
 
 local function count_monsters()
 	local count = 0
 
-	for _, faction in ipairs(FACTIONS) do
-		for _, breed_name in ipairs(MONSTERS[faction]) do
-			count = count + count_breed(breed_name)
-		end
+	for _, breed_name in ipairs(END_MONSTERS) do
+		count = count + count_breed(breed_name)
 	end
 
 	return count
@@ -476,8 +408,8 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Onslaught's four monsters, one at a time, instead of Vermintide 1's one rat ogre. Each is a monster of the
-	-- factions the level has loaded, at random (see spawn_end_monster).
+	-- Onslaught's four monsters, one at a time, instead of Vermintide 1's one rat ogre. Each is one of END_MONSTERS, at
+	-- random.
 	docks_end_ogre_event = {
 		{
 			"control_pacing",
@@ -487,8 +419,8 @@ local terror_events = {
 			"disable_kick"
 		},
 		{
-			"run_func",
-			func = spawn_end_monster,
+			"spawn",
+			breed_name = END_MONSTERS,
 		},
 		{
 			"delay",
@@ -502,8 +434,8 @@ local terror_events = {
 			end
 		},
 		{
-			"run_func",
-			func = spawn_end_monster,
+			"spawn",
+			breed_name = END_MONSTERS,
 		},
 		{
 			"delay",
@@ -517,8 +449,8 @@ local terror_events = {
 			end
 		},
 		{
-			"run_func",
-			func = spawn_end_monster,
+			"spawn",
+			breed_name = END_MONSTERS,
 		},
 		{
 			"delay",
@@ -532,8 +464,8 @@ local terror_events = {
 			end
 		},
 		{
-			"run_func",
-			func = spawn_end_monster,
+			"spawn",
+			breed_name = END_MONSTERS,
 		},
 		{
 			"delay",
@@ -558,8 +490,8 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2, storm vermin, northlanders or
-	-- beastmen as the level has them loaded (see spawn_route_patrol). The flow starts it when the level starts and when
+	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2, storm vermin or Chaos warriors as
+	-- the level has them loaded (see spawn_route_patrol). The flow starts it when the level starts and when
 	-- the first of the shipyard and the warehouse is done. The game makes event routes ready when the level starts,
 	-- which a terror event's patrol needs.
 	waterfront_boss_route_patrol = {

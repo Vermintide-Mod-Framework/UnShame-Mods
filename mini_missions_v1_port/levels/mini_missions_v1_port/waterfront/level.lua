@@ -19,10 +19,6 @@ return {
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
 	-- No boss events: the ferry's ogres and the patrol after the first area come from the level's own terror events
 	boss_spawning_method = "bypassed",
-	-- The random conflict directors may pick beastmen, whether or not the host has unlocked them
-	allowed_locked_director_functions = {
-		beastmen = true,
-	},
 
 	-- true keeps the level off the map
 	hidden = false,
