@@ -25,12 +25,9 @@ local KEEP_KEYS = {
 	inn_level_sonnstill = true,
 }
 
--- The dialogue system picks its files by level name, so the inn is given the keep's files. Some lines check whether the
--- current level is the keep, so the dialogue system is told that it is.
+-- The inn has the keep's dialogue files (dialogue.lua). Some lines check whether the current level is the keep, so the
+-- dialogue system is told that it is.
 mod:hook("DialogueSystem", "init", function (func, self, ...)
-	DialogueSettings.level_specific_load_files[INN_KEY] = DialogueSettings.level_specific_load_files.inn_level
-	DialogueSettings.blocked_auto_load_files[INN_KEY] = true
-
 	func(self, ...)
 
 	if self._global_context.current_level == INN_KEY then

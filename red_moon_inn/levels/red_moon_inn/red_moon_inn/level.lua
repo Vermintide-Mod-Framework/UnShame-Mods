@@ -12,6 +12,7 @@ return {
 	missions = mod:dofile("levels/red_moon_inn/red_moon_inn/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
+	dialogue = mod:dofile("levels/red_moon_inn/red_moon_inn/dialogue"),
 
 	-- true keeps the level off the map
 	hidden = true,
