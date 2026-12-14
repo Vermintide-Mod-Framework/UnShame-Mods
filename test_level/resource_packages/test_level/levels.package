@@ -6,7 +6,6 @@ package = [
 
 level = [
 	"levels/test_level/test_level/world"
-	"levels/test_level/test_level_new/world"
 ]
 
 wwise_dep = [

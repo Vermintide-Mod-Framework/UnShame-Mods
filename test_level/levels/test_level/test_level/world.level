@@ -5,16 +5,75 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
+				FromNode = "71de7cdd-b1ee-4dd0-9e52-c12b52ccb398"
+				Id = "376af4db-b910-46f1-b0f1-adcd2f7d9f30"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "8d198b17-aae4-4c0a-9126-a2e51ad9f028"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "9231a62c-841f-4cb3-838f-451b4c6975de"
+				Id = "f9e70dac-d8eb-47b0-ac68-dcdb062bdc28"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6e57c914-b134-4711-ac03-171de29f0577"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e6f8890a-9509-40e2-80a7-dba6b4d5d934"
+				Id = "b3b19b74-2f2f-4999-b830-d734ad3971ee"
+				Priority = 0
+				ToItem = "Enable"
+				ToNode = "7f8b3aa1-c3c9-43ec-825c-b54fb9fa758f"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
 				FromNode = "dba4780a-346f-4348-860d-53bd07d9a4ed"
 				Id = "6f6334bb-6d01-408b-8a5f-d2ed97cab28b"
 				Priority = 0
 				ToItem = "activate"
 				ToNode = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc"
 			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Touched"
+				FromNode = "7f8b3aa1-c3c9-43ec-825c-b54fb9fa758f"
+				Id = "735e19db-c3a8-49f2-a077-5e7c6d42c271"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "79921779-e72b-4360-91bd-1251f1499b43"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "79921779-e72b-4360-91bd-1251f1499b43"
+				Id = "38da012f-8d16-42bd-bdeb-22a67ebe0a35"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6e57c914-b134-4711-ac03-171de29f0577"
+			}
 		]
 		Groups = [
 		]
 		Nodes = [
+			{
+				Class = "Stingray.Flow.ExternalEvent"
+				EventName = {
+					Value = "coop_round_started"
+				}
+				Id = "dba4780a-346f-4348-860d-53bd07d9a4ed"
+				NodeLocation = {
+					X = -3580
+					Y = 640
+				}
+				Out = {
+				}
+				Width = 160
+			}
 			{
 				Class = "Stingray.Flow.LevelUnit"
 				Id = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc"
@@ -29,8 +88,8 @@ editor_metadata = {
 				InVariables = [
 				]
 				NodeLocation = {
-					X = -2800
-					Y = 720
+					X = -2780
+					Y = 860
 				}
 				OutEvents = [
 					"end_zone_closed"
@@ -49,17 +108,98 @@ editor_metadata = {
 				Width = 160
 			}
 			{
-				Class = "Stingray.Flow.ExternalEvent"
-				EventName = {
-					Value = "coop_round_started"
+				Class = "Stingray.Flow.Trigger"
+				Disable = {
 				}
-				Id = "dba4780a-346f-4348-860d-53bd07d9a4ed"
+				Enable = {
+				}
+				Id = "7f8b3aa1-c3c9-43ec-825c-b54fb9fa758f"
 				NodeLocation = {
-					X = -3080
-					Y = 740
+					X = -3220
+					Y = 340
+				}
+				Shape = {
+					Id = "03cd99c5-667e-4879-92ea-adcc1d073e48"
+				}
+				Touched = {
+				}
+				TouchingActor = {
+				}
+				TouchingUnit = {
+				}
+				Untouched = {
+				}
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.Once"
+				Id = "79921779-e72b-4360-91bd-1251f1499b43"
+				In = {
+				}
+				NodeLocation = {
+					X = -2960
+					Y = 400
 				}
 				Out = {
 				}
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "boss_event_rat_ogre"
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "6e57c914-b134-4711-ac03-171de29f0577"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = -2640
+					Y = 420
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
 				Width = 160
 			}
 		]
@@ -130,8 +270,12 @@ editor_metadata = {
 		HiddenLayers = [
 		]
 		HiddenObjects = [
+			"f0c9cde4-c0b0-49e9-99ea-9c83bf35bb26"
 		]
 		LastHiddenObjects = [
+			[
+				"f0c9cde4-c0b0-49e9-99ea-9c83bf35bb26"
+			]
 		]
 		ShadingEnvironment = "environment/default_honduras_02"
 		SkydomeUnit = "core/editor_slave/units/skydome/skydome"
@@ -145,7 +289,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 634.214966
+			InterestPointDistance = 15.45544
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -154,22 +298,56 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -0.41864
-				Y = -89.701477
-				Z = 17.272675
+				X = 12.092957
+				Y = -29.792212
+				Z = 7.473036
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.989199
-				X = 0.12683
-				Y = 0.009343
-				Z = -0.072881
+				W = -0.745803
+				X = 0.147324
+				Y = 0.125897
+				Z = -0.637357
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 1.2813
+			TranslationSpeed = 0.253096
 		}
 	}
 	Triggers = [
+		{
+			ActorTemplate = "static"
+			Id = "03cd99c5-667e-4879-92ea-adcc1d073e48"
+			Layer = "Default"
+			Name = "trigger"
+			Path = "trigger"
+			Pivot = {
+				X = -1.545078
+				Y = -0.230871
+				Z = -1.998044
+			}
+			Pos = {
+				X = 2.431712
+				Y = -38.008965
+				Z = 1.998044
+			}
+			Radius = {
+				X = 1.545078
+				Y = 0.230871
+				Z = 1.998044
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ShapeTemplate = "player_and_husk_trigger"
+		}
 	]
 	Units = [
 		{
@@ -2070,6 +2248,22 @@ editor_metadata = {
 flow = {
 	nodes = [
 		{
+			id = "dba4780a-346f-4348-860d-53bd07d9a4ed"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc:0"
+						node = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc"
+					}
+				]
+			}
+			type = "external_event"
+			variable_values = {
+				event_name = "coop_round_started"
+			}
+		}
+		{
 			id = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc"
 			in_event_index = [
 				"activate"
@@ -2090,20 +2284,104 @@ flow = {
 			}
 		}
 		{
-			id = "dba4780a-346f-4348-860d-53bd07d9a4ed"
+			id = "7f8b3aa1-c3c9-43ec-825c-b54fb9fa758f"
+			out_events = {
+				touched = [
+					{
+						event = 0
+						id = "79921779-e72b-4360-91bd-1251f1499b43:0"
+						node = "79921779-e72b-4360-91bd-1251f1499b43"
+					}
+				]
+			}
+			type = "trigger"
+			variable_values = {
+				shape = {
+					actor_template = "static"
+					id = "03cd99c5-667e-4879-92ea-adcc1d073e48"
+					pos = [
+						2.431712
+						-38.008965
+						1.998044
+					]
+					radius = [
+						1.545078
+						0.230871
+						1.998044
+					]
+					rot = [
+						0
+						0
+						0
+						1
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "player_and_husk_trigger"
+				}
+				touching_actor = null
+				touching_unit = null
+			}
+		}
+		{
+			id = "79921779-e72b-4360-91bd-1251f1499b43"
 			out_events = {
 				out = [
 					{
 						event = 0
-						id = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc:0"
-						node = "4d673bf0-974d-49e6-b60e-cc0e92da5fbc"
+						id = "6e57c914-b134-4711-ac03-171de29f0577:0"
+						node = "6e57c914-b134-4711-ac03-171de29f0577"
 					}
 				]
 			}
-			type = "external_event"
-			variable_values = {
-				event_name = "coop_round_started"
+			type = "once"
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "6e57c914-b134-4711-ac03-171de29f0577"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
 			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "boss_event_rat_ogre"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
 		}
 	]
 }
@@ -2130,6 +2408,32 @@ splines = [
 stories = [
 ]
 triggers = [
+	{
+		actor_template = "static"
+		id = "03cd99c5-667e-4879-92ea-adcc1d073e48"
+		pos = [
+			2.431712
+			-38.008965
+			1.998044
+		]
+		radius = [
+			1.545078
+			0.230871
+			1.998044
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		shape_template = "player_and_husk_trigger"
+	}
 ]
 units = [
 	{

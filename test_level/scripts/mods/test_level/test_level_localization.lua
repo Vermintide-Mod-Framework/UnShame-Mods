@@ -8,10 +8,4 @@ return {
 	level_test_level_description = {
 		en = "",
 	},
-	level_test_level_new = {
-		en = "Test Level New",
-	},
-	level_test_level_new_description = {
-		en = "",
-	},
 }

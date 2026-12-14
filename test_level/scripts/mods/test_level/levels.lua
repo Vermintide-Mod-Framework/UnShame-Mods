@@ -23,5 +23,4 @@ end
 
 return {
 	["test_level"] = mod.levels:add("test_level", with_packages(mod:dofile("levels/test_level/test_level/level"))),
-	["test_level_new"] = mod.levels:add("test_level_new", with_packages(mod:dofile("levels/test_level/test_level_new/level"))),
 }

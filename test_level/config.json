@@ -1,7 +1,6 @@
 {
 	"levels": {
-		"test_level": {},
-		"test_level_new": {}
+		"test_level": {}
 	},
 	"soundbanks": {},
 	"ignored_dirs": [],
