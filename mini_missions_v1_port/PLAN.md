@@ -707,7 +707,12 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     skaven and chaos, so with beastmen gone the check always passed.
   - Each of the ferry's four monsters is a plain `spawn` step that picks one of the rat ogre, stormfiend, troll and
     chaos spawn at random. The minotaur is out. The game always loads these four, so the list can be in the file.
-- [ ] For the user in the game: the ferry's monsters and the patrols after this change.
+- [x] The patrols don't go by what is loaded either, as the user asked (2026-12-14). Each is a plain `spawn_patrol`
+  step on its event route, with the two storm vermin formations and the Chaos warrior one, as the game's own terror
+  events have them (`terror_events_dlc_termite_3.lua`). The patrols' own code is gone from the file. Any run can get
+  any of the three formations, and the game loads their breeds for every run, as it does for all breeds a level's
+  terror events list.
+- [ ] For the user in the game: the ferry's monsters and the patrols after these changes.
 
 ## Wheat and Chaff
 
