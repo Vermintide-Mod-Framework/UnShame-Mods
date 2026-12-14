@@ -43,9 +43,16 @@ Rules for every step:
 - [x] Vermintide 1's Lua source, for the settings each level has there: `Aussiemon/Vermintide-1-Source-Code`, cloned
   (Well Watch's were read from it file by file).
 - [x] Vermintide 2 made the 4 m beams `generic_wood_beam_4m_01/02/03` again as uneven logs, so they don't match
-  Vermintide 1's. Every level uses the wizard tower's square beams `wizard_wood_beam_4m_01/02/03` instead, as the inn
-  does. `convert_level.py` swaps them in every conversion now. In the five levels they were swapped in place: 2,200
-  beams (2026-12-12). For the user in the editor: reload each level, generate its nav mesh, bake Umbra and save.
+  Vermintide 1's. Since 2026-12-14 every level uses Vermintide 1's own beams, ported into the mod as
+  `levels/mini_missions_v1_port/units/generic_wood_beam_4m_01/02/03` (the user asked; before, they were the wizard
+  tower's square beams, a Vermintide 2 stand-in). `port_unit.py` with `--solid` and `--vt1-materials`, from
+  `resource_packages/levels/courtyard_level`: Vermintide 2's `generic_wood_beams_01` material looks different, so
+  Vermintide 1's is ported with its diffuse, normal and mask textures, shared by the three beams as `m_549b228b`. Its
+  detail normal map is Vermintide 2's, as Vermintide 1's isn't DXT1 or DXT5, and its detail tiling is left out:
+  Vermintide 2's parent has no variable of that name. The five levels' wizard beams were swapped in place. A
+  conversion places them with `--replace units/architecture/generic/generic_wood_beam_4m_0N=levels/mini_missions_v1_port/units/generic_wood_beam_4m_0N`
+  for each of the three, which overrides `convert_level.py`'s own swap to the wizard beams. For the user in the editor:
+  reload each level, generate its nav mesh, bake Umbra and save.
 
 ### Steps for one level
 
