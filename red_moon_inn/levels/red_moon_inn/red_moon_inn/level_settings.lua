@@ -1,6 +1,13 @@
 -- The Red Moon Inn's LevelSettings: the keep's (inn_level in the game's level_settings.lua), as the inn replaces it.
 -- The game recognises a hub by hub_level, so code that checks for the keep still works.
 return {
+	-- Text ids in the mod's localization file
+	display_name = "level_red_moon_inn",
+	description_text = "level_red_moon_inn_description",
+	level_name = "levels/red_moon_inn/red_moon_inn/world",
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
+	level_image = "level_image_red_moon_inn_red_moon_inn",
+	small_level_image = "level_image_red_moon_inn_red_moon_inn_small",
 	ambient_sound_event = "silent_default_world_sound",
 	conflict_settings = "inn_level",
 	environment_state = "interior",

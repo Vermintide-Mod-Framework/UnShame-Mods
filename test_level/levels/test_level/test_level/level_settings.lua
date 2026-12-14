@@ -1,5 +1,13 @@
 -- Test Level's LevelSettings
 return {
+	-- Text ids in the mod's localization file
+	display_name = "level_test_level",
+	description_text = "level_test_level_description",
+	level_name = "levels/test_level/test_level/world",
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
+	level_image = "level_image_test_level_test_level",
+	small_level_image = "level_image_test_level_test_level_small",
+
 	-- Overrides the default conflict directors with one from conflict_settings.lua's ConflictDirectors, such as
 	-- "disabled" for a level without any bosses or specials
 	conflict_settings = "default",

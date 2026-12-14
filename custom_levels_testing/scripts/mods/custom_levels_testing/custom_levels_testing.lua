@@ -9,7 +9,7 @@ end
 
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages, and fake achievements for
 -- checking Okri's Challenges and the mission panel's Challenges button. They all load the testing level.
-local TESTING_LEVEL = levels.testing_level.definition.level_name
+local TESTING_LEVEL = levels.testing_level.definition.level_settings.level_name
 
 -- The groups are sorted by name on the map, and a row holds four missions, so:
 -- Campaign 1 is a part row, Campaign 2 has a hidden mission, Campaign 3's nine missions take three rows, the third of
@@ -67,8 +67,11 @@ for _, test_group in ipairs(TEST_GROUPS) do
 		local settings = {
 			display_name = string.format("level_test_mission_%02d", mission_number),
 			level_name = TESTING_LEVEL,
-			group = test_group.group,
 			no_terror_events = true,
+		}
+		local definition = {
+			level_settings = settings,
+			group = test_group.group,
 			-- Missions 1, 7, 13 and 19 have none, the next one has one, and so on up to five.
 			achievements = test_achievements((mission_number - 1) % (#TEST_ACHIEVEMENTS + 1)),
 		}
@@ -83,13 +86,13 @@ for _, test_group in ipairs(TEST_GROUPS) do
 		end
 
 		if test_group.reverse_order then
-			settings.group_order = test_group.count - i
+			definition.group_order = test_group.count - i
 		end
 
 		if i > test_group.count then
-			settings.hidden = true
+			definition.hidden = true
 		end
 
-		mod.levels:add(string.format("test_mission_%02d", mission_number), settings)
+		mod.levels:add(string.format("test_mission_%02d", mission_number), definition)
 	end
 end

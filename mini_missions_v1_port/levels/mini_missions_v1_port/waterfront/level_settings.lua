@@ -1,6 +1,15 @@
 -- Waterfront's settings from Vermintide 1 (its level_settings.lua)
 
 return {
+	-- Text ids in the mod's localization file
+	display_name = "level_waterfront",
+	description_text = "level_waterfront_description",
+	level_name = "levels/mini_missions_v1_port/waterfront/world",
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
+	level_image = "level_image_mini_missions_v1_port_waterfront",
+	small_level_image = "level_image_mini_missions_v1_port_waterfront_small",
+	-- No boss events: the ferry's ogres and the patrol after the first area come from the level's own terror events
+	boss_spawning_method = "bypassed",
 	default_surface_material = "stone_wet",
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.

@@ -4,16 +4,11 @@ local terror_events = mod:dofile("levels/mini_missions_v1_port/well_watch/terror
 
 -- Well Watch's definition for Custom Missions
 return {
-	display_name = "level_well_watch",
-	description_text = "level_well_watch_description",
-	level_name = "levels/mini_missions_v1_port/well_watch/world",
-	-- The pictures are PNGs in the level's folder. Overwrite them with your own of the same size.
-	level_image = "level_image_mini_missions_v1_port_well_watch",
+	level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
+	-- The materials of the level's pictures and its loading screen
 	level_image_material = "levels/mini_missions_v1_port/well_watch/level_image",
-	small_level_image = "level_image_mini_missions_v1_port_well_watch_small",
 	small_level_image_material = "levels/mini_missions_v1_port/well_watch/small_level_image",
 	loading_screen = "loading_screen_mini_missions_v1_port_well_watch",
-	level_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/level_settings"),
 	missions = mod:dofile("levels/mini_missions_v1_port/well_watch/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
@@ -25,8 +20,6 @@ return {
 	-- group = "my_group",
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 11,
-	-- More packages to load with the level. The mod's package already has the level's resources.
-	packages = {},
 
 	-- The area damage template of the poisoned wells, which mini_missions_v1_port.lua adds
 	network_names = {

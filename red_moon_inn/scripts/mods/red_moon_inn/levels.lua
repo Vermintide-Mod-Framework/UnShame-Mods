@@ -11,11 +11,16 @@ local packages = { "resource_packages/levels/inn_dependencies", "resource_packag
 
 -- Adds the levels package and the game packages to a level. Custom Missions Support loads the game packages first.
 local function with_packages(definition)
-	definition.package = "resource_packages/red_moon_inn/levels"
-	definition.packages = definition.packages or {}
+	local settings = definition.level_settings
 
-	for _, package_name in ipairs(packages) do
-		table.insert(definition.packages, package_name)
+	definition.package = "resource_packages/red_moon_inn/levels"
+
+	if settings then
+		settings.packages = settings.packages or {}
+
+		for _, package_name in ipairs(packages) do
+			table.insert(settings.packages, package_name)
+		end
 	end
 
 	return definition

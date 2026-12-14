@@ -1,6 +1,13 @@
 -- Black Powder's settings from Vermintide 1 (its level_settings.lua)
 
 return {
+	-- Text ids in the mod's localization file
+	display_name = "level_black_powder",
+	description_text = "level_black_powder_description",
+	level_name = "levels/mini_missions_v1_port/black_powder/world",
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
+	level_image = "level_image_mini_missions_v1_port_black_powder",
+	small_level_image = "level_image_mini_missions_v1_port_black_powder_small",
 	default_surface_material = "stone",
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.

@@ -1,6 +1,13 @@
 -- Wheat and Chaff's settings from Vermintide 1 (its level_settings.lua)
 
 return {
+	-- Text ids in the mod's localization file
+	display_name = "level_wheat_and_chaff",
+	description_text = "level_wheat_and_chaff_description",
+	level_name = "levels/mini_missions_v1_port/wheat_and_chaff/world",
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
+	level_image = "level_image_mini_missions_v1_port_wheat_and_chaff",
+	small_level_image = "level_image_mini_missions_v1_port_wheat_and_chaff_small",
 	default_surface_material = "stone",
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.
