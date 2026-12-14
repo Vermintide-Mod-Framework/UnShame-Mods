@@ -17,7 +17,7 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
-	conflict_director = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/conflict_director"),
+	conflict_directors = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/conflict_directors"),
 	-- Bosses spawn at the level's boss gizmos, and at most one rat ogre, as in Vermintide 1
 	boss_spawning_method = "hand_placed",
 	boss_events = {

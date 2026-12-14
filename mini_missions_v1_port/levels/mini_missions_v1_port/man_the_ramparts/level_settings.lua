@@ -2,6 +2,8 @@
 -- editor test runs add them to the Content's LevelSettings.man_the_ramparts (level_settings_mod_tools.lua).
 
 return {
+	-- The level's own director, from conflict_directors.lua
+	conflict_settings = "vt1_city_wall",
 	default_surface_material = "stone",
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.

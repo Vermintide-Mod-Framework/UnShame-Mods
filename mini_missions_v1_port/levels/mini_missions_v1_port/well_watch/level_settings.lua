@@ -1,6 +1,8 @@
 -- Well Watch's settings from Vermintide 1 (its level_settings.lua)
 
 return {
+	-- The level's own director, from conflict_directors.lua
+	conflict_settings = "vt1_event_level_with_roaming",
 	default_surface_material = "stone",
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.
