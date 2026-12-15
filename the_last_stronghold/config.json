@@ -6,7 +6,7 @@
 	"ignored_dirs": [],
 	"dependencies": {
 		"bundle": true,
-		"externalize": false,
+		"externalize": true,
 		"include": [],
 		"include_with_levels": [
 			"levels/the_last_stronghold/units/**",
