@@ -1,32 +1,35 @@
-{
-  "lights": {
-    "omni": {
-      "type": "directional",
-      "baked": false,
-      "cast_shadows": true,
-      "color": [
-        0.3215686274509804,
-        0.3137254901960784,
-        0.47843137254901963
-      ],
-      "intensity": 2.0,
-      "falloff_start": 0,
-      "falloff_end": 8,
-      "falloff_exponent": 1,
-      "spot_angle_start": 0,
-      "spot_angle_end": 1.04719755117,
-      "box_min": [
-        -10,
-        0,
-        -10
-      ],
-      "box_max": [
-        10,
-        10,
-        10
-      ],
-      "material": "",
-      "node": "lotr_moonlight"
-    }
-  }
+lights = {
+	omni = {
+		baked = false
+		box_max = [
+			10
+			10
+			10
+		]
+		box_min = [
+			-10
+			0
+			-10
+		]
+		cast_shadows = true
+		color = [
+			0.3215686274509804
+			0.3137254901960784
+			0.47843137254901963
+		]
+		falloff_end = 8
+		falloff_exponent = 1
+		falloff_start = 0
+		intensity = 2
+		material = ""
+		node = "lotr_moonlight"
+		spot_angle_end = 1.04719755117
+		spot_angle_start = 0
+		type = "directional"
+	}
+}
+materials = {
+}
+mesh = "levels/the_last_stronghold/units/helms_deep_moonlight"
+renderables = {
 }

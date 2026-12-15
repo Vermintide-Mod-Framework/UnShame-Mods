@@ -33,6 +33,8 @@ from vt1_bundles import name_hash, name_hash32
 FOLDER = 'levels/the_last_stronghold'
 MATERIAL_FOLDER = FOLDER + '/materials'
 GLOBAL_PHYSICS = 'global.physics_properties'
+# The nodes Stingray's FBX import adds above a unit's own
+IMPORTER_NODES = ['StingrayEntityRoot', 'FbxAxisSystem_ConvertNode']
 # The slot and material of physics meshes, as the game's units have them
 PHYSICS_SLOT = 'm_physics'
 PHYSICS_MATERIAL = 'shaders/base/m_physics'
@@ -73,6 +75,7 @@ def known_words(source, content_dir):
             words.update(re.findall(r'\b\w+\b', open(os.path.join(root, f), encoding='utf-8').read()))
 
     words.update(re.findall(r'\b\w+\b', open(os.path.join(content_dir, GLOBAL_PHYSICS), encoding='utf-8').read()))
+    words.update(IMPORTER_NODES)
     return {name_hash32(w): w for w in words}
 
 
@@ -340,6 +343,12 @@ class Porter:
             renderables, common = project_renderables(self.source, unit)
 
         unit_file['renderables'] = {n: renderables.get(n, common) for n in mesh_nodes}
+
+        # The project's unit has the lights, which the compiled unit keeps in a form that isn't read
+        project_unit = os.path.join(self.source, PROJECT, unit + '.unit')
+
+        if os.path.exists(project_unit) and 'lights' in json.load(open(project_unit, encoding='utf-8')):
+            unit_file['lights'] = json.load(open(project_unit, encoding='utf-8'))['lights']
         port_unit.write(os.path.join(out, unit_name + '.unit'), sjson.dumps(unit_file))
 
         # The physics actors, each shape on the node whose mesh it is

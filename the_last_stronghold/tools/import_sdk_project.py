@@ -2,10 +2,12 @@
 
 The source has the SDK project of 17 Nov 2026 and the shipped mod's compiled bundles. The project's units, materials and
 textures are copied to levels/the_last_stronghold, where vmb links them into the Content for the editor, and their paths
-are changed to match. The architecture and the collision are newer in the shipped mod, which port_shipped_unit.py
-ports. The level is the project's level, with what the shipped level has besides: game units it places, a chair the
-project has its own unit for, and units of the shipped mod's own. Those are placed when port_shipped_unit.py has ported
-them, so run it first, and listed otherwise. The players start where the shipped mod's source_starts.lua puts them.
+are changed to match. The units are the shipped ones, which port_shipped_unit.py ports: the shipped architecture
+and collision are newer, and the editor can't read what it makes of the project's moonlight .fbx.
+
+The level is the project's level, with what the shipped level has besides: game units it places, a chair the project
+has its own unit for, and units of the shipped mod's own. Those are placed when port_shipped_unit.py has ported them,
+so run it first, and listed otherwise. The players start where the shipped mod's source_starts.lua puts them.
 The level's environment is the shipped one, which port_environment.py ports.
 
 Running it writes the level again, so it loses what was done in the editor.
@@ -41,10 +43,8 @@ FOLDERS = {
 }
 
 # The project's files that are brought in. The UI atlas was for the shipped mod's own map entry, which Custom Missions
-# does instead. The architecture and the collision are the shipped ones, which port_shipped_unit.py writes.
+# does instead. The units are the shipped ones, which port_shipped_unit.py writes.
 FILES = [
-    'units/lotr/helms_deep/helms_deep_moonlight.fbx',
-    'units/lotr/helms_deep/helms_deep_moonlight.unit',
     'materials/lotr/helms_deep_isengard_banner.material',
     'materials/lotr/helms_deep_rohan_banners.material',
     'materials/lotr/helms_deep_source_rock_world.material',
