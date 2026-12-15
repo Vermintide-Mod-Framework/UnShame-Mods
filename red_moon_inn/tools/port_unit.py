@@ -8,10 +8,17 @@ Positions, normals, tangents, binormals and colours are the same as in the .bsi 
 is the .bsi's COLOR and ALPHA), and texture coordinates are flipped vertically. This was found by comparing Vermintide 1's
 compiled units with the .bsi files of the same units in the Modding Tools Content.
 
+Vermintide 2's compiled units (version 0xbd) differ only in the vertices. Each channel is a stream of its own: the
+number of streams, and for each its length, its data, two numbers that are 0, the number of vertices and the stride.
+Then the channels, each with the stream it is in. Positions, normals, tangents and binormals are 4 half floats, texture
+coordinates 2, colours 4 bytes (RGBA) or 3 floats. This was found by comparing units in the mods' own bundles with
+their .bsi files.
+
 The meshes are followed by the scene graph: the number of nodes and each node's local transform (a 3 by 3 rotation, a
 position and a scale), their world matrices, a number for each, and the 32 bit hashes of their names. Then the renderables,
 each with the hash of its node's name 20 bytes before its mesh's bounds. The unit ends with its materials: their number,
-and the hash of each slot's name with the material's name.
+and the hash of each slot's name with the material's name. In Vermintide 2's units other data can come before the scene
+graph, so it can start at any byte.
 
 The textures are the DDS files that Vermintide 1 compiled, kept as they are. Their settings are those of a texture that
 Vermintide 2 gives the same slot of the same parent material.
@@ -35,10 +42,17 @@ COMPONENTS = {0: 'POSITION', 1: 'NORMAL', 2: 'TANGENT', 3: 'BINORMAL', 4: 'TEXCO
 # The number of floats of each type of a compiled vertex channel, and the .bsi's name of the type
 CHANNEL_TYPES = {1: (2, 'CT_FLOAT2'), 2: (3, 'CT_FLOAT3'), 3: (4, 'CT_FLOAT4')}
 
+# Vermintide 2's compiled units
+VT2_UNIT_VERSION = 0xbd
+# The components of skinned meshes, which aren't ported
+SKIN_COMPONENTS = {6: 'BLENDINDICES', 7: 'BLENDWEIGHTS'}
+# Each type of a Vermintide 2 vertex channel: its format for struct and its bytes
+VT2_CHANNEL_TYPES = {2: ('3f', 12), 15: ('2e', 4), 17: ('4e', 8), 18: ('4B', 4), 19: ('4B', 4)}
+
 IDENTITY = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
 
-# The material version this reads
-MATERIAL_VERSION = 0x23
+# The material versions this reads: Vermintide 1's and Vermintide 2's, which are the same where this reads them
+MATERIAL_VERSIONS = (0x23, 0x2b)
 
 # Materials of Vermintide 1 made with its own shaders, which can't be ported, and the Vermintide 2 material used instead
 MATERIAL_SUBSTITUTES = {
@@ -105,9 +119,8 @@ SHADOW_MATERIALS = {'units/materials/d/default_shadow', 'shaders/shadow'}
 SHADOW_RENDERABLE = dict(RENDERABLE, shadow_caster=True, surface_queries=False, viewport_visible=False)
 
 
-def read_mesh(data, pos):
-    """A mesh at pos: ({'channels': [(component, type)], 'vertices': [[floats of each channel]], 'indices': [...],
-    'batches': [(material index, first triangle, triangles)], 'bounds': bytes, 'slots': [slot hash32]}, where it ends)."""
+def read_vertices(data, pos):
+    """Vermintide 1's vertices at pos: ([(component, type, set)], [[floats of each channel]], where they end)."""
     size = struct.unpack_from('<I', data, pos)[0]
     vertex_data = data[pos + 4:pos + 4 + size]
     pos += 4 + size
@@ -122,9 +135,9 @@ def read_mesh(data, pos):
         if component not in COMPONENTS or channel_type not in CHANNEL_TYPES or channel_set != 0:
             raise ValueError('channel %d of type %d, set %d is not read' % (component, channel_type, channel_set))
 
-        channels.append((component, channel_type))
+        channels.append((component, channel_type, channel_set))
 
-    if sum(CHANNEL_TYPES[t][0] * 4 for _, t in channels) != stride:
+    if sum(CHANNEL_TYPES[t][0] * 4 for _, t, _ in channels) != stride:
         raise ValueError('the channels are not the whole vertex')
 
     vertices = []
@@ -133,13 +146,62 @@ def read_mesh(data, pos):
         offset = k * stride
         vertex = []
 
-        for _, channel_type in channels:
+        for _, channel_type, _ in channels:
             floats = CHANNEL_TYPES[channel_type][0]
             vertex.append(list(struct.unpack_from('<%df' % floats, vertex_data, offset)))
             offset += floats * 4
 
         vertices.append(vertex)
 
+    return channels, vertices, pos
+
+
+def read_vertices_vt2(data, pos):
+    """Vermintide 2's vertices at pos, as read_vertices gives Vermintide 1's: each channel as floats, with the type of
+    Vermintide 1's channel of that many floats. A position, normal, tangent or binormal keeps 3 of its 4 half floats, and
+    a colour of 4 bytes is 4 floats of 0 to 1."""
+    stream_count = struct.unpack_from('<I', data, pos)[0]
+    pos += 4
+    streams = []
+
+    for _ in range(stream_count):
+        size = struct.unpack_from('<I', data, pos)[0]
+        stream_data = data[pos + 4:pos + 4 + size]
+        pos += 4 + size
+        _, _, count, stride = struct.unpack_from('<4I', data, pos)
+        pos += 16
+        streams.append((stream_data, count, stride))
+
+    channel_count = struct.unpack_from('<I', data, pos)[0]
+    pos += 4
+    channels, columns = [], []
+
+    for _ in range(channel_count):
+        component, channel_type, channel_set, stream, _ = struct.unpack_from('<4IB', data, pos)
+        pos += 17
+        stream_data, count, stride = streams[stream]
+
+        if component not in COMPONENTS and component not in SKIN_COMPONENTS or channel_type not in VT2_CHANNEL_TYPES \
+                or VT2_CHANNEL_TYPES[channel_type][1] != stride or count != streams[0][1]:
+            raise ValueError('channel %d of type %d, set %d is not read' % (component, channel_type, channel_set))
+
+        values = [list(v) for v in struct.iter_unpack('<' + VT2_CHANNEL_TYPES[channel_type][0], stream_data[:count * stride])]
+
+        if channel_type == 17 and component in COMPONENTS:
+            values = [v[:3] for v in values]
+        elif channel_type == 18:
+            values = [[x / 255 for x in v] for v in values]
+
+        channels.append((component, {2: 1, 3: 2, 4: 3}[len(values[0])], channel_set))
+        columns.append(values)
+
+    return channels, [list(vertex) for vertex in zip(*columns)], pos
+
+
+def read_mesh(data, pos, vt2=False):
+    """A mesh at pos: ({'channels': [(component, type, set)], 'vertices': [[floats of each channel]], 'indices': [...],
+    'batches': [(material index, first triangle, triangles)], 'bounds': bytes, 'slots': [slot hash32]}, where it ends)."""
+    channels, vertices, pos = (read_vertices_vt2 if vt2 else read_vertices)(data, pos)
     _, _, index_format, index_count, index_size = struct.unpack_from('<5I', data, pos)
     pos += 20
     indices = list(struct.unpack_from('<%d%s' % (index_count, 'H' if index_format == 0 else 'I'), data, pos))
@@ -153,8 +215,18 @@ def read_mesh(data, pos):
         batches.append((material, start, triangles))
         pos += 16
 
-    if sum(b[2] for b in batches) * 3 != index_count:
-        raise ValueError('the batches are not all the triangles')
+    if any((start + triangles) * 3 > index_count for _, start, triangles in batches):
+        raise ValueError('a batch goes past the triangles')
+
+    # Only the triangles of a batch are drawn, and only those are kept. Some units have triangles in no batch.
+    drawn_indices, drawn_batches = [], []
+
+    for material, start, triangles in batches:
+        if triangles:
+            drawn_batches.append((material, len(drawn_indices) // 3, triangles))
+            drawn_indices += indices[start * 3:(start + triangles) * 3]
+
+    indices, batches = drawn_indices, drawn_batches
 
     bounds = data[pos:pos + 24]
     pos += 28
@@ -167,18 +239,31 @@ def read_mesh(data, pos):
 
 
 def read_unit(data, unit_hash):
-    """{'meshes': [mesh, with the local transform of its node], 'materials': [(slot hash32, material hash)]}."""
-    _, count = struct.unpack_from('<II', data, 0)
+    """{'meshes': [mesh, with the local transform of its node], 'materials': [(slot hash32, material hash)]}, of a unit of
+    either game."""
+    version, count = struct.unpack_from('<II', data, 0)
     pos, meshes = 8, []
 
     for _ in range(count):
-        mesh, pos = read_mesh(data, pos)
+        mesh, pos = read_mesh(data, pos, version == VT2_UNIT_VERSION)
         meshes.append(mesh)
 
-    # The scene graph: the number of nodes, and the root's local transform, which has no rotation
+    # The scene graph: the number of nodes, and the root's local transform, which has no rotation. It is looked for at
+    # every byte, and a unit made of hundreds of meshes has as many nodes.
     identity = struct.pack('<9f', 1, 0, 0, 0, 1, 0, 0, 0, 1)
-    nodes_at = next(p for p in range(pos, len(data) - 40, 4)
-                    if 1 <= struct.unpack_from('<I', data, p)[0] <= 256 and data[p + 4:p + 40] == identity)
+    start = pos + 4
+
+    while True:
+        at = data.find(identity, start)
+
+        if at < 0:
+            raise ValueError('the unit\'s scene graph is not found')
+
+        if 1 <= struct.unpack_from('<I', data, at - 4)[0] <= 0xffff:
+            nodes_at = at - 4
+            break
+
+        start = at + 1
     node_count = struct.unpack_from('<I', data, nodes_at)[0]
     locals_ = [struct.unpack_from('<15f', data, nodes_at + 4 + 60 * k) for k in range(node_count)]
     names_at = nodes_at + 4 + 60 * node_count + 64 * node_count + 4 * node_count
@@ -220,10 +305,15 @@ def read_material(data):
     (its type, its name and where its value is among the values), the length of the values, and the values."""
     version, layout = struct.unpack_from('<II', data, 0)
 
-    if version != MATERIAL_VERSION:
+    if version not in MATERIAL_VERSIONS:
         raise ValueError('material version %#x is not read' % version)
 
     pos = 0x1c if layout == 1 else 0x24
+
+    # Some of Vermintide 2's materials end before where the parent would be
+    if pos + 8 > len(data):
+        return None
+
     parent = struct.unpack_from('<Q', data, pos)[0]
 
     if parent == 0:
@@ -371,7 +461,7 @@ def resources_anywhere(vt1_dir, wanted):
                 data += chunk
                 count = struct.unpack_from('<I', data, 0)[0]
 
-                if len(data) >= 0x104 + 20 * count + 16:
+                if len(data) >= 0x104 + 24 * count + 16:
                     break
 
             size = vt1_bundles._table_entry_size(data, count)
@@ -404,7 +494,7 @@ def box_mapping(mesh):
     drawn with shaders of its own (Waterfront's pillar weak points): Vermintide 2's materials need them. Each vertex is
     mapped across the axis its normal points most along, a texture to a metre, and its tangent and binormal are those
     two axes."""
-    components = [component for component, _ in mesh['channels']]
+    components = [channel[0] for channel in mesh['channels']]
     position, normal = components.index(0), components.index(1)
     uvs, tangents, binormals = [], [], []
 
@@ -422,11 +512,15 @@ def box_mapping(mesh):
 
 def geometry(mesh, slot_names):
     streams = []
+    components = [channel[0] for channel in mesh['channels']]
 
-    if 4 not in [component for component, _ in mesh['channels']]:
+    if any(component in SKIN_COMPONENTS for component in components):
+        raise ValueError('skinned meshes are not ported')
+
+    if 4 not in components:
         streams.extend(box_mapping(mesh))
 
-    for k, (component, channel_type) in enumerate(mesh['channels']):
+    for k, (component, channel_type, channel_set) in enumerate(mesh['channels']):
         floats, type_name = CHANNEL_TYPES[channel_type]
         values = [vertex[k] for vertex in mesh['vertices']]
 
@@ -435,10 +529,10 @@ def geometry(mesh, slot_names):
 
         if component == 5 and floats == 4:
             # A colour of 4 floats is the .bsi's COLOR and ALPHA
-            streams.append(stream('COLOR', 'CT_FLOAT3', [v[:3] for v in values]))
-            streams.append(stream('ALPHA', 'CT_FLOAT1', [v[3:] for v in values]))
+            streams.append(stream('COLOR', 'CT_FLOAT3', [v[:3] for v in values], channel_set))
+            streams.append(stream('ALPHA', 'CT_FLOAT1', [v[3:] for v in values], channel_set))
         else:
-            streams.append(stream(COMPONENTS[component], type_name, values))
+            streams.append(stream(COMPONENTS[component], type_name, values, channel_set))
 
     materials = [{'name': slot_names[mesh['slots'][material]], 'primitives': list(range(start, start + triangles))}
                  for material, start, triangles in mesh['batches']]
@@ -450,9 +544,9 @@ def geometry(mesh, slot_names):
     }
 
 
-def stream(name, type_name, values):
+def stream(name, type_name, values, index=0):
     return {
-        'channels': [{'index': 0, 'name': name, 'type': type_name}],
+        'channels': [{'index': index, 'name': name, 'type': type_name}],
         'data': [x for v in values for x in v],
         'size': len(values),
         'stride': len(values[0]) * 4,
