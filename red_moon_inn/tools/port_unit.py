@@ -29,7 +29,7 @@ Usage:
 A unit painted as scatter (grass, pebbles) is ported with --no-collision, as Vermintide 2's brushes have no collision:
 the nav mesh generator makes a hole wherever a unit has collision.
 """
-import argparse, os, re, struct, zlib
+import argparse, math, os, re, struct, zlib
 
 import sjson
 import vt1_bundles
@@ -683,6 +683,33 @@ def geometry_name(name, k, count):
     return 'g_' + name if count == 1 else 'g_%s_%d' % (name, k)
 
 
+def with_normals(mesh):
+    """The mesh with a normal at each vertex: the sum of its triangles' normals, each as long as the triangle is large,
+    made one long. A vertex of no triangle points up."""
+    position = [channel[0] for channel in mesh['channels']].index(0)
+    points = [vertex[position] for vertex in mesh['vertices']]
+    sums = [[0.0, 0.0, 0.0] for _ in points]
+    indices = mesh['indices']
+
+    for k in range(0, len(indices) - 2, 3):
+        a, b, c = (points[i] for i in indices[k:k + 3])
+        u = [b[i] - a[i] for i in range(3)]
+        v = [c[i] - a[i] for i in range(3)]
+        n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]
+
+        for i in indices[k:k + 3]:
+            sums[i] = [sums[i][j] + n[j] for j in range(3)]
+
+    normals = []
+
+    for n in sums:
+        length = math.sqrt(sum(x * x for x in n))
+        normals.append([x / length for x in n] if length > 0 else [0.0, 0.0, 1.0])
+
+    return dict(mesh, channels=mesh['channels'] + [(1, 2, 0)],
+                vertices=[vertex + [n] for vertex, n in zip(mesh['vertices'], normals)])
+
+
 def box_mapping(mesh):
     """Streams of texture coordinates, tangents and binormals for a mesh that has none, as Vermintide 1 has for meshes
     drawn with shaders of its own (Waterfront's pillar weak points): Vermintide 2's materials need them. Each vertex is
@@ -711,8 +738,12 @@ def geometry(mesh, slot_names):
     if any(component in SKIN_COMPONENTS for component in components) and 'skin' not in mesh:
         raise ValueError('skinned meshes are only ported from Vermintide 2')
 
-    # A mesh of positions only, as a collision mesh, is kept as it is
-    if 4 not in components and 1 in components:
+    # A mesh of positions only gets normals, as the game's physics meshes have
+    if 1 not in components:
+        mesh = with_normals(mesh)
+        components.append(1)
+
+    if 4 not in components:
         streams.extend(box_mapping(mesh))
 
     for k, (component, channel_type, channel_set) in enumerate(mesh['channels']):
