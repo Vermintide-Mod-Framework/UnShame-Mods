@@ -11,7 +11,16 @@ return {
 
 	-- Overrides the default conflict directors with one from conflict_settings.lua's ConflictDirectors, such as
 	-- "disabled" for a level without any bosses or specials, or with one from conflict_settings.lua
-	conflict_settings = "default",
+	-- weave_disabled spawns no enemies at all. The siege's enemies come from scripts.
+	conflict_settings = "weave_disabled",
+	-- Keeps conflict_settings in every spawn zone, whatever director the zone names
+	ignore_zone_conflict_settings = true,
+	-- Spawns no roaming enemies from the spawn zones
+	skip_generate_spawns = true,
+	-- Keeps bots out of the level
+	no_bots_allowed = true,
+	-- The level has no terror events of the game's
+	no_terror_events = true,
 	-- "snow" puts snow on the heroes and the enemies
 	climate_type = "default",
 	-- Surface material for effects on surfaces without one

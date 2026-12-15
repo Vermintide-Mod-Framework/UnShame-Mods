@@ -11,7 +11,7 @@ editor_metadata = {
 	]
 	GwNavGenSettings = {
 		altitudeTolerance = 0.5
-		cellSize = 3
+		cellSize = 20
 		consumeAllPrototypes = true
 		consumeGwNavGenExclusiveObjectSets = true
 		consumeGwNavGenObjectSets = true
@@ -20,17 +20,19 @@ editor_metadata = {
 		consumeStingrayNavMeshTriangles = false
 		consumeTerrain = true
 		consumeUnitsMode = "All units without gwnavgenexcluded script data"
-		entityHeight = 1.60000002384186
-		entityRadius = 0.379999995231628
-		generatedNavDataPath = ""
+		entityHeight = 1.6
+		entityRadius = 0.38
+		generatedNavDataPath = "navigation\\levels\\the_last_stronghold\\the_last_stronghold\\world"
 		minNavigableSurface = 0.5
-		rasterPrecision = 0.100000001490116
+		rasterPrecision = 0.2
 		slopeMax = 60
-		stepMax = 0.5
-		terrainSamplingInMeters = 1
+		stepMax = 0.6
+		terrainSamplingInMeters = 10
 	}
 	Layers = [
 		"Default"
+		"fx"
+		"volumes"
 	]
 	LevelObjectSets = {
 		NestedSetNamesBySetName = {
@@ -60,6 +62,8 @@ editor_metadata = {
 	]
 	Prototypes = [
 	]
+	Replays = [
+	]
 	Scatter = {
 		Dirty = false
 		PoolSettings = {
@@ -76,7 +80,7 @@ editor_metadata = {
 		]
 		LastHiddenObjects = [
 		]
-		ShadingEnvironment = "environment/default_honduras_02"
+		ShadingEnvironment = "environment/honduras_keep_02"
 		SkydomeUnit = "units/skydome/skydome_hdr"
 	}
 	Sounds = [
@@ -98,13 +102,13 @@ editor_metadata = {
 			OrthographicZoom = 10
 			Pos = {
 				X = 0
-				Y = -10
+				Y = -8
 				Z = 3
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 1
-				X = 0
+				W = 0.996195
+				X = -0.087156
 				Y = 0
 				Z = 0
 			}
@@ -115,6 +119,3086 @@ editor_metadata = {
 	Triggers = [
 	]
 	Units = [
+		{
+			Cameras = {
+			}
+			Id = "78aa6aef-1406-5e83-9b56-395cc2054e15"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Helms Deep architecture"
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/helms_deep_architecture"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/helms_deep_architecture"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8f726958-d917-5670-aaf1-eed04dfd36b1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Helms Deep static collision"
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/helms_deep_collision"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/helms_deep_collision"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7b542911-20bc-50e4-9dcd-67bc586cc1ef"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Source moonlight direction"
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/helms_deep_moonlight"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0
+				Y = 0
+				Z = 50
+			}
+			Rot = {
+				W = -3.323840047642079e-08
+				X = 2.8388274841972816e-08
+				Y = 0.649448037147522
+				Z = 0.760405957698822
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/helms_deep_moonlight"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4cad06e6-0291-5a94-9757-74f712e54d0e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391701"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 41.79502868652344
+				Y = -24.422260284423828
+				Z = -6.235267162322998
+			}
+			Rot = {
+				W = 0.9218696355819702
+				X = 0.0005659130401909351
+				Y = -0.05784222111105919
+				Z = -0.3831583857536316
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b23f0e04-b85c-559c-aa94-d4ddc6001959"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391692"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_cloth_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -11.103053092956543
+				Y = -25.34531021118164
+				Z = -5.747981548309326
+			}
+			Rot = {
+				W = 0.980004608631134
+				X = -0.056662607938051224
+				Y = 0.01035074982792139
+				Z = -0.19045531749725342
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_cloth_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "058e506b-4edd-53b5-a085-e2abf78b2331"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391737"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_barrel_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -35.489402770996094
+				Y = -20.96111488342285
+				Z = 3.6676998138427734
+			}
+			Rot = {
+				W = 0.9999619126319885
+				X = 0
+				Y = 0
+				Z = 0.008726535364985466
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_barrel_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a7b56caf-f857-5cb0-9621-0efbc83d1a0b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391442"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -85.7253189086914
+				Y = -28.712862014770508
+				Z = 6.094000339508057
+			}
+			Rot = {
+				W = 0.978147566318512
+				X = 0
+				Y = 0
+				Z = 0.20791171491146088
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "addb1555-8391-5634-8656-ae1b6614b013"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391454"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -84.77468872070312
+				Y = -27.72197151184082
+				Z = 6.094000339508057
+			}
+			Rot = {
+				W = 0.9304175972938538
+				X = 0
+				Y = 0
+				Z = -0.36650121212005615
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2a8127d0-68e4-5160-bfce-d4d8b4b2590f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies box4"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -84.77468872070312
+				Y = -27.72197151184082
+				Z = 7.094000339508057
+			}
+			Rot = {
+				W = 0.9304175972938538
+				X = 0
+				Y = 0
+				Z = -0.36650121212005615
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ea547604-faf1-519d-9ee8-343b75090f73"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_685679"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -62.66205978393555
+				Y = -23.15106964111328
+				Z = 7.313199520111084
+			}
+			Rot = {
+				W = 0.9996573328971863
+				X = 0
+				Y = 0
+				Z = 0.026176946237683296
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b8b8e44d-be33-5c7a-8eeb-735dcb35fd26"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_685724"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -64.21800994873047
+				Y = -23.03313636779785
+				Z = 7.313199520111084
+			}
+			Rot = {
+				W = 0.9743700623512268
+				X = 0
+				Y = 0
+				Z = 0.22495105862617493
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "65646079-e486-5c39-bf68-1e424e85baf0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391484"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_cloth_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -54.79301452636719
+				Y = -24.561138153076172
+				Z = 8.305386543273926
+			}
+			Rot = {
+				W = 0.9343228340148926
+				X = -0.007879665121436119
+				Y = -0.06493698060512543
+				Z = -0.3503740131855011
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_cloth_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "00777ea5-7508-5d6f-9690-27b191e7332d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies Box10"
+			OverridePoses = {
+			}
+			Path = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -62.66205978393555
+				Y = -23.15106964111328
+				Z = 8.313495635986328
+			}
+			Rot = {
+				W = 0.9996573328971863
+				X = 0
+				Y = 0
+				Z = 0.026176946237683296
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "032d385f-ed75-5ef2-99ef-e7ca26a2b364"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391475"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -52.341835021972656
+				Y = -25.609249114990234
+				Z = 8.648883819580078
+			}
+			Rot = {
+				W = 0.9968217611312866
+				X = -0.03279220312833786
+				Y = -0.05660010129213333
+				Z = 0.04546992853283882
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6d7f3339-51e8-5721-afb7-e18e5cf84349"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391499"
+			OverridePoses = {
+			}
+			Path = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -41.352848052978516
+				Y = -29.212926864624023
+				Z = 10.849068641662598
+			}
+			Rot = {
+				W = 0.9643192291259766
+				X = -0.08930519968271255
+				Y = -0.05305735021829605
+				Z = 0.24351179599761963
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "adb1c1de-1785-58a9-9b1c-ddefbd984f01"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391527"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -68.0467300415039
+				Y = -12.598146438598633
+				Z = 14.526800155639648
+			}
+			Rot = {
+				W = 0.9426414966583252
+				X = 0
+				Y = 0
+				Z = -0.3338068723678589
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "505cd1bc-79f7-54e9-ae46-a4d8cad247e3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391530"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.35955047607422
+				Y = -12.597759246826172
+				Z = 14.526800155639648
+			}
+			Rot = {
+				W = 0.9902681112289429
+				X = 0
+				Y = 0
+				Z = -0.13917309045791626
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ed895c99-a016-516e-86e8-a4ca9f1bb466"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391557"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.12976837158203
+				Y = -13.787487983703613
+				Z = 14.526800155639648
+			}
+			Rot = {
+				W = 0.9981347918510437
+				X = 0
+				Y = 0
+				Z = 0.061048541218042374
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2aa6abb6-6b83-5f56-8868-9d9c4e1be0d1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_689276"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -70.95922088623047
+				Y = -30.78289222717285
+				Z = 14.526800155639648
+			}
+			Rot = {
+				W = 0.9659258127212524
+				X = 0
+				Y = 0
+				Z = 0.258819043636322
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "cc3cdabf-40fa-537a-8533-f8ea314081d3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies Box11"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_barrel_04"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -70.95922088623047
+				Y = -30.78289222717285
+				Z = 15.535696029663086
+			}
+			Rot = {
+				W = 0.9659258127212524
+				X = 0
+				Y = 0
+				Z = 0.258819043636322
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_barrel_04"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e0d3ed24-fbfa-5f0f-91e5-5e787b9e2e18"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies box8"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -68.0467300415039
+				Y = -12.598146438598633
+				Z = 15.526800155639648
+			}
+			Rot = {
+				W = 0.9426414966583252
+				X = 0
+				Y = 0
+				Z = -0.3338068723678589
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7d87d735-ad1b-5a43-8e05-18cc81e9b87d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391427"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -50.60108184814453
+				Y = -55.860206604003906
+				Z = 18.79400062561035
+			}
+			Rot = {
+				W = 0.9969173073768616
+				X = 0
+				Y = 0
+				Z = 0.07845909148454666
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1c32edb3-b483-5be1-962e-1b1f8ed9c957"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391511"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_barrel_04"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -51.968143463134766
+				Y = -55.670066833496094
+				Z = 18.80289649963379
+			}
+			Rot = {
+				W = 0.9612616896629333
+				X = 0
+				Y = 0
+				Z = 0.27563735842704773
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_barrel_04"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a46cb835-a3bd-53ba-93e7-8d661a247934"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_540647"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -54.89505386352539
+				Y = -69.37165832519531
+				Z = 18.79400062561035
+			}
+			Rot = {
+				W = 0.9537169933319092
+				X = 0
+				Y = 0
+				Z = -0.30070579051971436
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "025df528-a9c7-54f9-b609-a234968deda2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_634481"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -55.85942459106445
+				Y = -55.73191833496094
+				Z = 18.79400062561035
+			}
+			Rot = {
+				W = 0.9945219159126282
+				X = 0
+				Y = 0
+				Z = -0.10452846437692642
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c2a71c7a-0863-55eb-a163-260318cb4516"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_334567"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_cloth_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -49.614585876464844
+				Y = -28.86741828918457
+				Z = 19.511667251586914
+			}
+			Rot = {
+				W = 0.9953961968421936
+				X = 0
+				Y = 0
+				Z = 0.0958457663655281
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_cloth_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9abe9948-c53c-5d2a-8d35-088098b21987"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies Box1"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -50.60108184814453
+				Y = -55.860206604003906
+				Z = 19.79400062561035
+			}
+			Rot = {
+				W = 0.9969173073768616
+				X = 0
+				Y = 0
+				Z = 0.07845909148454666
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4564b00e-a9c2-59fa-9ef9-1fa13c65abf3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies Box2"
+			OverridePoses = {
+			}
+			Path = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -55.85942459106445
+				Y = -55.73191833496094
+				Z = 19.794296264648438
+			}
+			Rot = {
+				W = 0.9945219159126282
+				X = 0
+				Y = 0
+				Z = -0.10452846437692642
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1bc02b79-835e-535d-b163-97c2d8199518"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies Box17"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -35.257545471191406
+				Y = -64.54209899902344
+				Z = 21.537195205688477
+			}
+			Rot = {
+				W = 0.9961947202682495
+				X = 0
+				Y = 0
+				Z = -0.08715575188398361
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "71076d1b-59d0-55cb-9783-cebb0d09701f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies Box7"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -35.257545471191406
+				Y = -64.54209899902344
+				Z = 22.537195205688477
+			}
+			Rot = {
+				W = 0.9961947202682495
+				X = 0
+				Y = 0
+				Z = -0.08715575188398361
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7d48b4ad-8c95-5037-8ec5-6d2edf897e69"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies func_breakable_391394"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_crate_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -70.95
+				Y = -32.58
+				Z = 14.5268
+			}
+			Rot = {
+				W = 0.9510564804077148
+				X = 0
+				Y = 0
+				Z = 0.30901700258255005
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_crate_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "dd7340d8-b032-524d-a5ab-3a0a67b8f08b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg supplies box9"
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_prop_barrel_04"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -70.95
+				Y = -32.58
+				Z = 15.535695874023437
+			}
+			Rot = {
+				W = 0.9510564804077148
+				X = 0
+				Y = 0
+				Z = 0.30901700258255005
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_prop_barrel_04"
+		}
+		{
+			Cameras = {
+			}
+			Id = "3f703089-3e7c-532e-96aa-40e08cf24d93"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg brazier func_brush_264126"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -24.659090622111435
+				Y = -17.562486038366924
+				Z = 1.2211996574401855
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1be911a4-8d09-59b1-9882-d7df5f72271f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg brazier func_brush_302745"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -63.385712890625
+				Y = -34.95041137695313
+				Z = 14.530800010681153
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ec4e708a-fc5a-5335-8fc5-7fce115ed332"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hornburg brazier func_brush_808601"
+			OverridePoses = {
+			}
+			Path = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -63.361211357053456
+				Y = -17.216306571897206
+				Z = 14.530800010681153
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6634ecff-8ca4-5039-af2c-d08c80a190d3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Gate store hay"
+			OverridePoses = {
+			}
+			Path = "units/vegetation/veg_hay/veg_haystack_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.84
+				Y = -13.84
+				Z = 7.4327655
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 0.69
+				Y = 1.27
+				Z = 1.95
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/vegetation/veg_hay/veg_haystack_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "79daae1a-b6c2-548e-9423-2415bc755a31"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hall west bay back"
+			OverridePoses = {
+			}
+			Path = "units/vegetation/veg_hay/veg_haystack_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -71.36
+				Y = -69.21
+				Z = 18.8671422
+			}
+			Rot = {
+				W = 0.11320321376790683
+				X = 0
+				Y = 0
+				Z = 0.9935718556765875
+			}
+			Scl = {
+				X = 1
+				Y = 1.03
+				Z = 1.18
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/vegetation/veg_hay/veg_haystack_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "86b331b0-a574-5b42-ad5a-ae92935b6ce8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hall west bay south"
+			OverridePoses = {
+			}
+			Path = "units/vegetation/veg_hay/veg_haystack_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -70.63
+				Y = -71.42
+				Z = 18.8719654
+			}
+			Rot = {
+				W = 0.7253743710122877
+				X = 0
+				Y = 0
+				Z = -0.6883545756937539
+			}
+			Scl = {
+				X = 0.97
+				Y = 1.16
+				Z = 1.26
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/vegetation/veg_hay/veg_haystack_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "21ffb69a-02c3-5859-840d-4141d07f71c4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hall west bay north"
+			OverridePoses = {
+			}
+			Path = "units/vegetation/veg_hay/veg_haystack_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -69.47
+				Y = -69.11
+				Z = 18.8665393
+			}
+			Rot = {
+				W = 0.7771459614569709
+				X = 0
+				Y = 0
+				Z = 0.6293203910498374
+			}
+			Scl = {
+				X = 0.99
+				Y = 1.03
+				Z = 1.17
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/vegetation/veg_hay/veg_haystack_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c89ee7d2-f051-5734-af68-68f0a7f5662b"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Hall west bay mouth"
+			OverridePoses = {
+			}
+			Path = "units/vegetation/veg_hay/veg_haystack_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -69.29
+				Y = -71.16
+				Z = 18.8593045
+			}
+			Rot = {
+				W = 0.7193398003386512
+				X = 0
+				Y = 0
+				Z = 0.6946583704589973
+			}
+			Scl = {
+				X = 1.04
+				Y = 1.14
+				Z = 1.05
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/vegetation/veg_hay/veg_haystack_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1e116660-7bf4-513c-8fc0-0330b7a6fe7e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Throne of the Hornburg"
+			OverridePoses = {
+			}
+			Path = "units/architecture/drachenfels/drachenfels_chair_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -63.65700149536133
+				Y = -99.26000213623047
+				Z = 18.79615020751953
+			}
+			Rot = {
+				W = 0
+				X = 0
+				Y = 0
+				Z = 1
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/drachenfels/drachenfels_chair_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8f9495ce-69c7-55a4-8525-ab7955881f9c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 565089"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_8m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -68.4095917
+				Y = -18.7155113
+				Z = 7.003191
+			}
+			Rot = {
+				W = 0.9960662
+				X = -0.0323836
+				Y = -0.0026802
+				Z = 0.0824399
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9902027
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_8m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5ebbabee-dd47-5cac-a824-20ff1c7130e5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 565248"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_8m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -58.8557434
+				Y = -18.6621399
+				Z = 7.6551013
+			}
+			Rot = {
+				W = 0.9960664
+				X = -0.0323836
+				Y = 0.0026802
+				Z = -0.0824375
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9040012
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_8m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b1d4d04c-bc8d-53dd-9318-7af015e797d1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 565388"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.2896198
+				Y = -20.9642448
+				Z = -5.2653217
+			}
+			Rot = {
+				W = 0.0256022
+				X = -0.0008324
+				Y = -0.0324836
+				Z = 0.999144
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9377222
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c295d3dc-7da7-5860-85a9-78c9ad65a0dd"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 565408"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -10.1593895
+				Y = -19.920372
+				Z = -5.5980039
+			}
+			Rot = {
+				W = 0.0492982
+				X = -0.0016028
+				Y = -0.0324547
+				Z = 0.9982554
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9974086
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7da00878-ecb8-5045-8fcd-1718ddf4fe91"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 565464"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.4611044
+				Y = -20.5178318
+				Z = -5.0893536
+			}
+			Rot = {
+				W = 0.049289
+				X = -0.0016025
+				Y = -0.0324547
+				Z = 0.9982558
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.906152
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4f65f80d-a05b-547d-99a8-f218c7130c73"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 661601"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -48.9763298
+				Y = -21.9610348
+				Z = 8.7974472
+			}
+			Rot = {
+				W = 0.9790602
+				X = -0.0318307
+				Y = 0.0065335
+				Z = -0.2009611
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.0213327
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "30309607-1a97-529b-8159-cdcdf12c5b46"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "Deeping ladder 369987"
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_8m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -88.9830704
+				Y = -32.2442856
+				Z = 6.0710001
+			}
+			Rot = {
+				W = 0.914341
+				X = -0.0297266
+				Y = -0.0131229
+				Z = 0.4036393
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1.1134649
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_8m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d41bf298-c8b9-5636-8786-2777a7172a29"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.4234390258789
+				Y = -94.89707946777344
+				Z = 19.718732833862305
+			}
+			Rot = {
+				W = 0.4383711516857147
+				X = 0
+				Y = 0
+				Z = 0.8987941741943359
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4d6918b9-7bcd-51e2-91dc-438046a2ff56"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.33344268798828
+				Y = -95.1370849609375
+				Z = 19.71958351135254
+			}
+			Rot = {
+				W = -0.13052617013454437
+				X = 0
+				Y = 0
+				Z = 0.9914449453353882
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "556c37ba-26f0-5076-8c5b-b96093856c7c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.554901123046875
+				Y = -95.15512084960938
+				Z = 19.719038009643555
+			}
+			Rot = {
+				W = -0.04361937940120697
+				X = 0
+				Y = 0
+				Z = 0.9990482330322266
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "31fdee22-b386-5acc-b1db-85d31d58faac"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -60.45490264892578
+				Y = -94.93511962890625
+				Z = 19.71695899963379
+			}
+			Rot = {
+				W = 0.2419220507144928
+				X = 0
+				Y = 0
+				Z = 0.9702957272529602
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e336501a-4274-5f7b-bf40-fdc1c09142d0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.72671890258789
+				Y = -78.91785430908203
+				Z = 19.719133377075195
+			}
+			Rot = {
+				W = -0.5150381326675415
+				X = 0
+				Y = 0
+				Z = 0.8571674227714539
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5b56b5dc-aab0-56f5-beba-fd4f6928e593"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -60.55671691894531
+				Y = -79.20785522460938
+				Z = 19.78870964050293
+			}
+			Rot = {
+				W = 0.4106191098690033
+				X = 0.4106191098690033
+				Y = 0.5756666660308838
+				Z = 0.5756666660308838
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "63c4baad-6980-58e6-abc6-98104538aba3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.1607437133789
+				Y = -78.66508483886719
+				Z = 19.719409942626953
+			}
+			Rot = {
+				W = -0.5
+				X = 0
+				Y = 0
+				Z = -0.8660253286361694
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "78fa6541-4d96-5a25-81f4-b35ca8d7aced"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.2751235961914
+				Y = -78.97967529296875
+				Z = 19.717626571655273
+			}
+			Rot = {
+				W = 0.5519369840621948
+				X = 0
+				Y = 0
+				Z = -0.8338858485221863
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c0117d33-5479-5c2d-bb27-740b7c5369a3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.13050842285156
+				Y = -58.76802062988281
+				Z = 28.761999130249023
+			}
+			Rot = {
+				W = -0.6560592651367188
+				X = 0
+				Y = 0
+				Z = -0.7547095417976379
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ff7843aa-cc01-5e78-99d1-478a24fa73c3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.0462417602539
+				Y = -87.38465881347656
+				Z = 19.719161987304688
+			}
+			Rot = {
+				W = 0.8870111107826233
+				X = 0
+				Y = 0
+				Z = 0.461748331785202
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "094c8779-6277-5f46-ade4-34b1646fc7b1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.03691101074219
+				Y = -87.6694107055664
+				Z = 19.71958351135254
+			}
+			Rot = {
+				W = 0.9876883029937744
+				X = 0
+				Y = 0
+				Z = -0.15643462538719177
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d18157a3-b036-573a-8860-a878d0dafa2d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -77.08850860595703
+				Y = -98.05211639404297
+				Z = 19.719627380371094
+			}
+			Rot = {
+				W = 0.8910064697265625
+				X = 0
+				Y = 0
+				Z = -0.4539906680583954
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "345c93b1-8752-5c43-9296-d72f8ba25088"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -73.42305755615234
+				Y = -99.0927734375
+				Z = 19.71958351135254
+			}
+			Rot = {
+				W = 0.22919999063014984
+				X = 0
+				Y = 0
+				Z = -0.9733793139457703
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "249206a9-a8d9-5d61-aec2-7c402e4ed915"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.77999877929688
+				Y = -94.08000183105469
+				Z = 18.871742248535156
+			}
+			Rot = {
+				W = 0.6779879927635193
+				X = 0.6779879331588745
+				Y = -0.20082920789718628
+				Z = -0.20082920789718628
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c47a5461-cf6c-59f2-abb9-b47168415792"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/generic/generic_beer_mug_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -60.52000045776367
+				Y = -78.26000213623047
+				Z = 18.871742248535156
+			}
+			Rot = {
+				W = 0.27628853917121887
+				X = 0.27628853917121887
+				Y = 0.6508952975273132
+				Z = 0.650895357131958
+			}
+			Scl = {
+				X = 0.7599999904632568
+				Y = 0.7599999904632568
+				Z = 0.7599999904632568
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9d00f4a7-826a-5497-823a-186dac8a1b4f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/inn/keep_shield_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -80.89642333984375
+				Y = -99.27999877929688
+				Z = 19.056760787963867
+			}
+			Rot = {
+				W = 0.6813896894454956
+				X = -0.18896611034870148
+				Y = -0.1889660805463791
+				Z = 0.681389570236206
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/inn/keep_shield_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b4b39229-c3f2-5bb4-b28b-c4a490ec3084"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/inn/keep_shield_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -54.409358978271484
+				Y = -86.69999694824219
+				Z = 19.076126098632812
+			}
+			Rot = {
+				W = 0.681389570236206
+				X = -0.1889660805463791
+				Y = 0.1889660805463791
+				Z = -0.681389570236206
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/inn/keep_shield_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "43f3b711-d1ff-51ae-b283-2214f6c88887"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/props/inn/keep_shield_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -77.44596099853516
+				Y = -56.06999969482422
+				Z = 28.095428466796875
+			}
+			Rot = {
+				W = 0.6779879927635193
+				X = -0.20082920789718628
+				Y = -0.20082920789718628
+				Z = 0.6779879331588745
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/props/inn/keep_shield_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4e6f775f-275e-560b-aa81-2a317d37d6e3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -17.04467010498047
+				Y = -18.887414932250977
+				Z = -4.7664618492126465
+			}
+			Rot = {
+				W = 0.07843290269374847
+				X = -0.0025500000920146704
+				Y = -0.03239409998059273
+				Z = 0.9963896870613098
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.8482222557067871
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "facdb8c0-7482-5788-bf72-3ab6b3f6f7c8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -7.612123012542725
+				Y = -20.196020126342773
+				Z = -5.239635944366455
+			}
+			Rot = {
+				W = 0.04929819703102112
+				X = -0.0016028000973165035
+				Y = -0.03245469927787781
+				Z = 0.9982554316520691
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9331139922142029
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ff17bdae-7060-508f-8280-5636f44c8377"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.7924094200134277
+				Y = -20.7751522064209
+				Z = -5.19495153427124
+			}
+			Rot = {
+				W = 0.04929819703102112
+				X = -0.0016028000973165035
+				Y = -0.03245469927787781
+				Z = 0.9982554316520691
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9250971078872681
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "985066c5-8873-5730-8877-922fe24b2cf9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 33.081756591796875
+				Y = -20.2457218170166
+				Z = -5.296482563018799
+			}
+			Rot = {
+				W = 0.04929979890584946
+				X = -0.0016028000973165035
+				Y = 0.03245469927787781
+				Z = -0.9982553124427795
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.94331294298172
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9b3c22b1-51ce-5f32-88ed-0eaae8028a1e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 35.88862609863281
+				Y = -19.623611450195312
+				Z = -5.30168342590332
+			}
+			Rot = {
+				W = 0.07920259982347488
+				X = -0.0025750002823770046
+				Y = 0.032392099499702454
+				Z = -0.9963287711143494
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9442458748817444
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c4c9f49e-4d4d-5357-92d5-20c198422c70"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 38.038673400878906
+				Y = -19.27995491027832
+				Z = -5.296343803405762
+			}
+			Rot = {
+				W = 0.07920259982347488
+				X = -0.0025750002823770046
+				Y = 0.032392099499702454
+				Z = -0.9963287711143494
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9432879686355591
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7e5f9c9e-073f-5d07-83e7-3fe5ea8eb9ec"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "units/ladders/generic_ladder_6m"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 40.18817901611328
+				Y = -18.93281364440918
+				Z = -5.345169544219971
+			}
+			Rot = {
+				W = 0.07920259982347488
+				X = -0.0025750002823770046
+				Y = 0.032392099499702454
+				Z = -0.9963287711143494
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 0.9520477056503296
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/ladders/generic_ladder_6m"
+		}
+		{
+			Cameras = {
+			}
+			Id = "365c9720-5ba9-54c1-8320-a27f2c287353"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "player_start_1"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -76.460357666
+				Y = -106.247695923
+				Z = 18.8460006714
+			}
+			Rot = {
+				W = 0.9999143275740071
+				X = 0
+				Y = 0
+				Z = 0.013089595571336968
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e52f0569-39e4-5858-8f4c-404cc6c90550"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "player_start_2"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -75.2632522583
+				Y = -105.755699158
+				Z = 18.8460006714
+			}
+			Rot = {
+				W = 0.9824503977254893
+				X = 0
+				Y = 0
+				Z = 0.18652403600884226
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "ef3f990f-53d1-5f65-9df7-c17b9d1e7965"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "player_start_3"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -78.5213088989
+				Y = -105.072441101
+				Z = 18.8460006714
+			}
+			Rot = {
+				W = 0.9575713608048289
+				X = 0
+				Y = 0
+				Z = -0.2881962681340412
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c9a117e9-0873-567d-9392-0d136dd59afe"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "player_start_4"
+			OverridePoses = {
+			}
+			Path = "units/hub_elements/coop_spawnpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -77.7565155029
+				Y = -105.84815979
+				Z = 18.8460006714
+			}
+			Rot = {
+				W = 0.9807852804032036
+				X = 0
+				Y = 0
+				Z = -0.19509032201626353
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/hub_elements/coop_spawnpoint"
+		}
 	]
 	Volumes = [
 	]
@@ -127,7 +3211,7 @@ level_references = [
 ]
 level_settings = {
 	num_background_units = 1
-	shading_environment = "environment/default_honduras_02"
+	shading_environment = "environment/honduras_keep_02"
 }
 object_sets = {
 }
@@ -177,6 +3261,2316 @@ units = [
 			1
 		]
 		type = "units/skydome/skydome_hdr"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "78aa6aef-1406-5e83-9b56-395cc2054e15"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Helms Deep architecture"
+		pos = [
+			0
+			0
+			0
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/the_last_stronghold/units/helms_deep_architecture"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "8f726958-d917-5670-aaf1-eed04dfd36b1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Helms Deep static collision"
+		pos = [
+			0
+			0
+			0
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/the_last_stronghold/units/helms_deep_collision"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7b542911-20bc-50e4-9dcd-67bc586cc1ef"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Source moonlight direction"
+		pos = [
+			0
+			0
+			50
+		]
+		rot = [
+			2.8388274841972816e-08
+			0.649448037147522
+			0.760405957698822
+			-3.323840047642079e-08
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/the_last_stronghold/units/helms_deep_moonlight"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4cad06e6-0291-5a94-9757-74f712e54d0e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391701"
+		pos = [
+			41.79502868652344
+			-24.422260284423828
+			-6.235267162322998
+		]
+		rot = [
+			0.0005659130401909351
+			-0.05784222111105919
+			-0.3831583857536316
+			0.9218696355819702
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b23f0e04-b85c-559c-aa94-d4ddc6001959"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391692"
+		pos = [
+			-11.103053092956543
+			-25.34531021118164
+			-5.747981548309326
+		]
+		rot = [
+			-0.056662607938051224
+			0.01035074982792139
+			-0.19045531749725342
+			0.980004608631134
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_cloth_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "058e506b-4edd-53b5-a085-e2abf78b2331"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391737"
+		pos = [
+			-35.489402770996094
+			-20.96111488342285
+			3.6676998138427734
+		]
+		rot = [
+			0
+			0
+			0.008726535364985466
+			0.9999619126319885
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_barrel_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a7b56caf-f857-5cb0-9621-0efbc83d1a0b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391442"
+		pos = [
+			-85.7253189086914
+			-28.712862014770508
+			6.094000339508057
+		]
+		rot = [
+			0
+			0
+			0.20791171491146088
+			0.978147566318512
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "addb1555-8391-5634-8656-ae1b6614b013"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391454"
+		pos = [
+			-84.77468872070312
+			-27.72197151184082
+			6.094000339508057
+		]
+		rot = [
+			0
+			0
+			-0.36650121212005615
+			0.9304175972938538
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "2a8127d0-68e4-5160-bfce-d4d8b4b2590f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies box4"
+		pos = [
+			-84.77468872070312
+			-27.72197151184082
+			7.094000339508057
+		]
+		rot = [
+			0
+			0
+			-0.36650121212005615
+			0.9304175972938538
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ea547604-faf1-519d-9ee8-343b75090f73"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_685679"
+		pos = [
+			-62.66205978393555
+			-23.15106964111328
+			7.313199520111084
+		]
+		rot = [
+			0
+			0
+			0.026176946237683296
+			0.9996573328971863
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b8b8e44d-be33-5c7a-8eeb-735dcb35fd26"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_685724"
+		pos = [
+			-64.21800994873047
+			-23.03313636779785
+			7.313199520111084
+		]
+		rot = [
+			0
+			0
+			0.22495105862617493
+			0.9743700623512268
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "65646079-e486-5c39-bf68-1e424e85baf0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391484"
+		pos = [
+			-54.79301452636719
+			-24.561138153076172
+			8.305386543273926
+		]
+		rot = [
+			-0.007879665121436119
+			-0.06493698060512543
+			-0.3503740131855011
+			0.9343228340148926
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_cloth_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "00777ea5-7508-5d6f-9690-27b191e7332d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies Box10"
+		pos = [
+			-62.66205978393555
+			-23.15106964111328
+			8.313495635986328
+		]
+		rot = [
+			0
+			0
+			0.026176946237683296
+			0.9996573328971863
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "032d385f-ed75-5ef2-99ef-e7ca26a2b364"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391475"
+		pos = [
+			-52.341835021972656
+			-25.609249114990234
+			8.648883819580078
+		]
+		rot = [
+			-0.03279220312833786
+			-0.05660010129213333
+			0.04546992853283882
+			0.9968217611312866
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "6d7f3339-51e8-5721-afb7-e18e5cf84349"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391499"
+		pos = [
+			-41.352848052978516
+			-29.212926864624023
+			10.849068641662598
+		]
+		rot = [
+			-0.08930519968271255
+			-0.05305735021829605
+			0.24351179599761963
+			0.9643192291259766
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "adb1c1de-1785-58a9-9b1c-ddefbd984f01"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391527"
+		pos = [
+			-68.0467300415039
+			-12.598146438598633
+			14.526800155639648
+		]
+		rot = [
+			0
+			0
+			-0.3338068723678589
+			0.9426414966583252
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "505cd1bc-79f7-54e9-ae46-a4d8cad247e3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391530"
+		pos = [
+			-66.35955047607422
+			-12.597759246826172
+			14.526800155639648
+		]
+		rot = [
+			0
+			0
+			-0.13917309045791626
+			0.9902681112289429
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ed895c99-a016-516e-86e8-a4ca9f1bb466"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391557"
+		pos = [
+			-67.12976837158203
+			-13.787487983703613
+			14.526800155639648
+		]
+		rot = [
+			0
+			0
+			0.061048541218042374
+			0.9981347918510437
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "2aa6abb6-6b83-5f56-8868-9d9c4e1be0d1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_689276"
+		pos = [
+			-70.95922088623047
+			-30.78289222717285
+			14.526800155639648
+		]
+		rot = [
+			0
+			0
+			0.258819043636322
+			0.9659258127212524
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "cc3cdabf-40fa-537a-8533-f8ea314081d3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies Box11"
+		pos = [
+			-70.95922088623047
+			-30.78289222717285
+			15.535696029663086
+		]
+		rot = [
+			0
+			0
+			0.258819043636322
+			0.9659258127212524
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_barrel_04"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e0d3ed24-fbfa-5f0f-91e5-5e787b9e2e18"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies box8"
+		pos = [
+			-68.0467300415039
+			-12.598146438598633
+			15.526800155639648
+		]
+		rot = [
+			0
+			0
+			-0.3338068723678589
+			0.9426414966583252
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7d87d735-ad1b-5a43-8e05-18cc81e9b87d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391427"
+		pos = [
+			-50.60108184814453
+			-55.860206604003906
+			18.79400062561035
+		]
+		rot = [
+			0
+			0
+			0.07845909148454666
+			0.9969173073768616
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1c32edb3-b483-5be1-962e-1b1f8ed9c957"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391511"
+		pos = [
+			-51.968143463134766
+			-55.670066833496094
+			18.80289649963379
+		]
+		rot = [
+			0
+			0
+			0.27563735842704773
+			0.9612616896629333
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_barrel_04"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a46cb835-a3bd-53ba-93e7-8d661a247934"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_540647"
+		pos = [
+			-54.89505386352539
+			-69.37165832519531
+			18.79400062561035
+		]
+		rot = [
+			0
+			0
+			-0.30070579051971436
+			0.9537169933319092
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "025df528-a9c7-54f9-b609-a234968deda2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_634481"
+		pos = [
+			-55.85942459106445
+			-55.73191833496094
+			18.79400062561035
+		]
+		rot = [
+			0
+			0
+			-0.10452846437692642
+			0.9945219159126282
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c2a71c7a-0863-55eb-a163-260318cb4516"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_334567"
+		pos = [
+			-49.614585876464844
+			-28.86741828918457
+			19.511667251586914
+		]
+		rot = [
+			0
+			0
+			0.0958457663655281
+			0.9953961968421936
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_cloth_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9abe9948-c53c-5d2a-8d35-088098b21987"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies Box1"
+		pos = [
+			-50.60108184814453
+			-55.860206604003906
+			19.79400062561035
+		]
+		rot = [
+			0
+			0
+			0.07845909148454666
+			0.9969173073768616
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4564b00e-a9c2-59fa-9ef9-1fa13c65abf3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies Box2"
+		pos = [
+			-55.85942459106445
+			-55.73191833496094
+			19.794296264648438
+		]
+		rot = [
+			0
+			0
+			-0.10452846437692642
+			0.9945219159126282
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/farmlands/farmlands_prop_vegetable_box_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1bc02b79-835e-535d-b163-97c2d8199518"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies Box17"
+		pos = [
+			-35.257545471191406
+			-64.54209899902344
+			21.537195205688477
+		]
+		rot = [
+			0
+			0
+			-0.08715575188398361
+			0.9961947202682495
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "71076d1b-59d0-55cb-9783-cebb0d09701f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies Box7"
+		pos = [
+			-35.257545471191406
+			-64.54209899902344
+			22.537195205688477
+		]
+		rot = [
+			0
+			0
+			-0.08715575188398361
+			0.9961947202682495
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7d48b4ad-8c95-5037-8ec5-6d2edf897e69"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies func_breakable_391394"
+		pos = [
+			-70.95
+			-32.58
+			14.5268
+		]
+		rot = [
+			0
+			0
+			0.30901700258255005
+			0.9510564804077148
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_crate_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "dd7340d8-b032-524d-a5ab-3a0a67b8f08b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg supplies box9"
+		pos = [
+			-70.95
+			-32.58
+			15.535695874023437
+		]
+		rot = [
+			0
+			0
+			0.30901700258255005
+			0.9510564804077148
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/generic/generic_prop_barrel_04"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "3f703089-3e7c-532e-96aa-40e08cf24d93"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg brazier func_brush_264126"
+		pos = [
+			-24.659090622111435
+			-17.562486038366924
+			1.2211996574401855
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1be911a4-8d09-59b1-9882-d7df5f72271f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg brazier func_brush_302745"
+		pos = [
+			-63.385712890625
+			-34.95041137695313
+			14.530800010681153
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ec4e708a-fc5a-5335-8fc5-7fce115ed332"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hornburg brazier func_brush_808601"
+		pos = [
+			-63.361211357053456
+			-17.216306571897206
+			14.530800010681153
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/helmgart_props/helmgart_fire_plate_circle_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "6634ecff-8ca4-5039-af2c-d08c80a190d3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Gate store hay"
+		pos = [
+			-59.84
+			-13.84
+			7.4327655
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			0.69
+			1.27
+			1.95
+		]
+		type = "units/vegetation/veg_hay/veg_haystack_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "79daae1a-b6c2-548e-9423-2415bc755a31"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hall west bay back"
+		pos = [
+			-71.36
+			-69.21
+			18.8671422
+		]
+		rot = [
+			0
+			0
+			0.9935718556765875
+			0.11320321376790683
+		]
+		scl = [
+			1
+			1.03
+			1.18
+		]
+		type = "units/vegetation/veg_hay/veg_haystack_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "86b331b0-a574-5b42-ad5a-ae92935b6ce8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hall west bay south"
+		pos = [
+			-70.63
+			-71.42
+			18.8719654
+		]
+		rot = [
+			0
+			0
+			-0.6883545756937539
+			0.7253743710122877
+		]
+		scl = [
+			0.97
+			1.16
+			1.26
+		]
+		type = "units/vegetation/veg_hay/veg_haystack_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "21ffb69a-02c3-5859-840d-4141d07f71c4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hall west bay north"
+		pos = [
+			-69.47
+			-69.11
+			18.8665393
+		]
+		rot = [
+			0
+			0
+			0.6293203910498374
+			0.7771459614569709
+		]
+		scl = [
+			0.99
+			1.03
+			1.17
+		]
+		type = "units/vegetation/veg_hay/veg_haystack_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c89ee7d2-f051-5734-af68-68f0a7f5662b"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Hall west bay mouth"
+		pos = [
+			-69.29
+			-71.16
+			18.8593045
+		]
+		rot = [
+			0
+			0
+			0.6946583704589973
+			0.7193398003386512
+		]
+		scl = [
+			1.04
+			1.14
+			1.05
+		]
+		type = "units/vegetation/veg_hay/veg_haystack_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1e116660-7bf4-513c-8fc0-0330b7a6fe7e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Throne of the Hornburg"
+		pos = [
+			-63.65700149536133
+			-99.26000213623047
+			18.79615020751953
+		]
+		rot = [
+			0
+			0
+			1
+			0
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/drachenfels/drachenfels_chair_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "8f9495ce-69c7-55a4-8525-ab7955881f9c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 565089"
+		pos = [
+			-68.4095917
+			-18.7155113
+			7.003191
+		]
+		rot = [
+			-0.0323836
+			-0.0026802
+			0.0824399
+			0.9960662
+		]
+		scl = [
+			1
+			1
+			0.9902027
+		]
+		type = "units/ladders/generic_ladder_8m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5ebbabee-dd47-5cac-a824-20ff1c7130e5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 565248"
+		pos = [
+			-58.8557434
+			-18.6621399
+			7.6551013
+		]
+		rot = [
+			-0.0323836
+			0.0026802
+			-0.0824375
+			0.9960664
+		]
+		scl = [
+			1
+			1
+			0.9040012
+		]
+		type = "units/ladders/generic_ladder_8m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b1d4d04c-bc8d-53dd-9318-7af015e797d1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 565388"
+		pos = [
+			0.2896198
+			-20.9642448
+			-5.2653217
+		]
+		rot = [
+			-0.0008324
+			-0.0324836
+			0.999144
+			0.0256022
+		]
+		scl = [
+			1
+			1
+			0.9377222
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c295d3dc-7da7-5860-85a9-78c9ad65a0dd"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 565408"
+		pos = [
+			-10.1593895
+			-19.920372
+			-5.5980039
+		]
+		rot = [
+			-0.0016028
+			-0.0324547
+			0.9982554
+			0.0492982
+		]
+		scl = [
+			1
+			1
+			0.9974086
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7da00878-ecb8-5045-8fcd-1718ddf4fe91"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 565464"
+		pos = [
+			-4.4611044
+			-20.5178318
+			-5.0893536
+		]
+		rot = [
+			-0.0016025
+			-0.0324547
+			0.9982558
+			0.049289
+		]
+		scl = [
+			1
+			1
+			0.906152
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4f65f80d-a05b-547d-99a8-f218c7130c73"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 661601"
+		pos = [
+			-48.9763298
+			-21.9610348
+			8.7974472
+		]
+		rot = [
+			-0.0318307
+			0.0065335
+			-0.2009611
+			0.9790602
+		]
+		scl = [
+			1
+			1
+			1.0213327
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "30309607-1a97-529b-8159-cdcdf12c5b46"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "Deeping ladder 369987"
+		pos = [
+			-88.9830704
+			-32.2442856
+			6.0710001
+		]
+		rot = [
+			-0.0297266
+			-0.0131229
+			0.4036393
+			0.914341
+		]
+		scl = [
+			1
+			1
+			1.1134649
+		]
+		type = "units/ladders/generic_ladder_8m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d41bf298-c8b9-5636-8786-2777a7172a29"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.4234390258789
+			-94.89707946777344
+			19.718732833862305
+		]
+		rot = [
+			0
+			0
+			0.8987941741943359
+			0.4383711516857147
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4d6918b9-7bcd-51e2-91dc-438046a2ff56"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-67.33344268798828
+			-95.1370849609375
+			19.71958351135254
+		]
+		rot = [
+			0
+			0
+			0.9914449453353882
+			-0.13052617013454437
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "556c37ba-26f0-5076-8c5b-b96093856c7c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-59.554901123046875
+			-95.15512084960938
+			19.719038009643555
+		]
+		rot = [
+			0
+			0
+			0.9990482330322266
+			-0.04361937940120697
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "31fdee22-b386-5acc-b1db-85d31d58faac"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-60.45490264892578
+			-94.93511962890625
+			19.71695899963379
+		]
+		rot = [
+			0
+			0
+			0.9702957272529602
+			0.2419220507144928
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e336501a-4274-5f7b-bf40-fdc1c09142d0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-59.72671890258789
+			-78.91785430908203
+			19.719133377075195
+		]
+		rot = [
+			0
+			0
+			0.8571674227714539
+			-0.5150381326675415
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5b56b5dc-aab0-56f5-beba-fd4f6928e593"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-60.55671691894531
+			-79.20785522460938
+			19.78870964050293
+		]
+		rot = [
+			0.4106191098690033
+			0.5756666660308838
+			0.5756666660308838
+			0.4106191098690033
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "63c4baad-6980-58e6-abc6-98104538aba3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-67.1607437133789
+			-78.66508483886719
+			19.719409942626953
+		]
+		rot = [
+			0
+			0
+			-0.8660253286361694
+			-0.5
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "78fa6541-4d96-5a25-81f4-b35ca8d7aced"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.2751235961914
+			-78.97967529296875
+			19.717626571655273
+		]
+		rot = [
+			0
+			0
+			-0.8338858485221863
+			0.5519369840621948
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c0117d33-5479-5c2d-bb27-740b7c5369a3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-59.13050842285156
+			-58.76802062988281
+			28.761999130249023
+		]
+		rot = [
+			0
+			0
+			-0.7547095417976379
+			-0.6560592651367188
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ff7843aa-cc01-5e78-99d1-478a24fa73c3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.0462417602539
+			-87.38465881347656
+			19.719161987304688
+		]
+		rot = [
+			0
+			0
+			0.461748331785202
+			0.8870111107826233
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "094c8779-6277-5f46-ade4-34b1646fc7b1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-67.03691101074219
+			-87.6694107055664
+			19.71958351135254
+		]
+		rot = [
+			0
+			0
+			-0.15643462538719177
+			0.9876883029937744
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d18157a3-b036-573a-8860-a878d0dafa2d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-77.08850860595703
+			-98.05211639404297
+			19.719627380371094
+		]
+		rot = [
+			0
+			0
+			-0.4539906680583954
+			0.8910064697265625
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "345c93b1-8752-5c43-9296-d72f8ba25088"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-73.42305755615234
+			-99.0927734375
+			19.71958351135254
+		]
+		rot = [
+			0
+			0
+			-0.9733793139457703
+			0.22919999063014984
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "249206a9-a8d9-5d61-aec2-7c402e4ed915"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.77999877929688
+			-94.08000183105469
+			18.871742248535156
+		]
+		rot = [
+			0.6779879331588745
+			-0.20082920789718628
+			-0.20082920789718628
+			0.6779879927635193
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c47a5461-cf6c-59f2-abb9-b47168415792"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-60.52000045776367
+			-78.26000213623047
+			18.871742248535156
+		]
+		rot = [
+			0.27628853917121887
+			0.6508952975273132
+			0.650895357131958
+			0.27628853917121887
+		]
+		scl = [
+			0.7599999904632568
+			0.7599999904632568
+			0.7599999904632568
+		]
+		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9d00f4a7-826a-5497-823a-186dac8a1b4f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-80.89642333984375
+			-99.27999877929688
+			19.056760787963867
+		]
+		rot = [
+			-0.18896611034870148
+			-0.1889660805463791
+			0.681389570236206
+			0.6813896894454956
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/inn/keep_shield_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b4b39229-c3f2-5bb4-b28b-c4a490ec3084"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-54.409358978271484
+			-86.69999694824219
+			19.076126098632812
+		]
+		rot = [
+			-0.1889660805463791
+			0.1889660805463791
+			-0.681389570236206
+			0.681389570236206
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/inn/keep_shield_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "43f3b711-d1ff-51ae-b283-2214f6c88887"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-77.44596099853516
+			-56.06999969482422
+			28.095428466796875
+		]
+		rot = [
+			-0.20082920789718628
+			-0.20082920789718628
+			0.6779879331588745
+			0.6779879927635193
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/inn/keep_shield_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4e6f775f-275e-560b-aa81-2a317d37d6e3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-17.04467010498047
+			-18.887414932250977
+			-4.7664618492126465
+		]
+		rot = [
+			-0.0025500000920146704
+			-0.03239409998059273
+			0.9963896870613098
+			0.07843290269374847
+		]
+		scl = [
+			1
+			1
+			0.8482222557067871
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "facdb8c0-7482-5788-bf72-3ab6b3f6f7c8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-7.612123012542725
+			-20.196020126342773
+			-5.239635944366455
+		]
+		rot = [
+			-0.0016028000973165035
+			-0.03245469927787781
+			0.9982554316520691
+			0.04929819703102112
+		]
+		scl = [
+			1
+			1
+			0.9331139922142029
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ff17bdae-7060-508f-8280-5636f44c8377"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-1.7924094200134277
+			-20.7751522064209
+			-5.19495153427124
+		]
+		rot = [
+			-0.0016028000973165035
+			-0.03245469927787781
+			0.9982554316520691
+			0.04929819703102112
+		]
+		scl = [
+			1
+			1
+			0.9250971078872681
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "985066c5-8873-5730-8877-922fe24b2cf9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			33.081756591796875
+			-20.2457218170166
+			-5.296482563018799
+		]
+		rot = [
+			-0.0016028000973165035
+			0.03245469927787781
+			-0.9982553124427795
+			0.04929979890584946
+		]
+		scl = [
+			1
+			1
+			0.94331294298172
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9b3c22b1-51ce-5f32-88ed-0eaae8028a1e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			35.88862609863281
+			-19.623611450195312
+			-5.30168342590332
+		]
+		rot = [
+			-0.0025750002823770046
+			0.032392099499702454
+			-0.9963287711143494
+			0.07920259982347488
+		]
+		scl = [
+			1
+			1
+			0.9442458748817444
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c4c9f49e-4d4d-5357-92d5-20c198422c70"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			38.038673400878906
+			-19.27995491027832
+			-5.296343803405762
+		]
+		rot = [
+			-0.0025750002823770046
+			0.032392099499702454
+			-0.9963287711143494
+			0.07920259982347488
+		]
+		scl = [
+			1
+			1
+			0.9432879686355591
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "7e5f9c9e-073f-5d07-83e7-3fe5ea8eb9ec"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			40.18817901611328
+			-18.93281364440918
+			-5.345169544219971
+		]
+		rot = [
+			-0.0025750002823770046
+			0.032392099499702454
+			-0.9963287711143494
+			0.07920259982347488
+		]
+		scl = [
+			1
+			1
+			0.9520477056503296
+		]
+		type = "units/ladders/generic_ladder_6m"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "365c9720-5ba9-54c1-8320-a27f2c287353"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "player_start_1"
+		pos = [
+			-76.460357666
+			-106.247695923
+			18.8460006714
+		]
+		rot = [
+			0
+			0
+			0.013089595571336968
+			0.9999143275740071
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e52f0569-39e4-5858-8f4c-404cc6c90550"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "player_start_2"
+		pos = [
+			-75.2632522583
+			-105.755699158
+			18.8460006714
+		]
+		rot = [
+			0
+			0
+			0.18652403600884226
+			0.9824503977254893
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "ef3f990f-53d1-5f65-9df7-c17b9d1e7965"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "player_start_3"
+		pos = [
+			-78.5213088989
+			-105.072441101
+			18.8460006714
+		]
+		rot = [
+			0
+			0
+			-0.2881962681340412
+			0.9575713608048289
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c9a117e9-0873-567d-9392-0d136dd59afe"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "player_start_4"
+		pos = [
+			-77.7565155029
+			-105.84815979
+			18.8460006714
+		]
+		rot = [
+			0
+			0
+			-0.19509032201626353
+			0.9807852804032036
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/hub_elements/coop_spawnpoint"
 	}
 ]
 volumes = [

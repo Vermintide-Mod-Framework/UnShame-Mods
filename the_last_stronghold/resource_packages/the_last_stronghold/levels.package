@@ -7,3 +7,7 @@ package = [
 level = [
 	"levels/the_last_stronghold/the_last_stronghold/world"
 ]
+
+wwise_dep = [
+	"wwise/props_torches"
+]
