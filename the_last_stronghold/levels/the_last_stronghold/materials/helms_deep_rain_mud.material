@@ -1,8 +1,0 @@
-{
-  "parent_material": "levels/the_last_stronghold/materials/helms_deep_source_rock_world",
-  "material_contexts": {"surface_material": "mud"},
-  "variables": {
-    "surface_tint": {"type": "vector3", "value": [0.64, 0.57, 0.51]},
-    "wet_roughness_range": {"type": "vector2", "value": [0.12, 0.38]}
-  }
-}

@@ -239,8 +239,8 @@ def read_mesh(data, pos, vt2=False):
 
 
 def read_unit(data, unit_hash):
-    """{'meshes': [mesh, with the local transform of its node], 'materials': [(slot hash32, material hash)]}, of a unit of
-    either game."""
+    """{'meshes': [mesh, with its node's local transform and name hash32], 'materials': [(slot hash32, material hash)],
+    'nodes': [{'name': hash32, 'local': transform, 'world': 4 by 4 matrix}]}, of a unit of either game."""
     version, count = struct.unpack_from('<II', data, 0)
     pos, meshes = 8, []
 
@@ -264,8 +264,10 @@ def read_unit(data, unit_hash):
             break
 
         start = at + 1
+
     node_count = struct.unpack_from('<I', data, nodes_at)[0]
     locals_ = [struct.unpack_from('<15f', data, nodes_at + 4 + 60 * k) for k in range(node_count)]
+    worlds = [struct.unpack_from('<16f', data, nodes_at + 4 + 60 * node_count + 64 * k) for k in range(node_count)]
     names_at = nodes_at + 4 + 60 * node_count + 64 * node_count + 4 * node_count
     node_names = list(struct.unpack_from('<%dI' % node_count, data, names_at))
 
@@ -273,6 +275,7 @@ def read_unit(data, unit_hash):
         at = data.find(mesh['bounds'], names_at)
         node = struct.unpack_from('<I', data, at - 20)[0] if at >= 0 else None
         mesh['node'] = locals_[node_names.index(node)] if node in node_names else None
+        mesh['node_name'] = node if node in node_names else None
 
     # The materials, at the end: the number, and the slot and material of each
     wanted = {s for mesh in meshes for s in mesh['slots']}
@@ -295,7 +298,40 @@ def read_unit(data, unit_hash):
     if materials is None:
         raise ValueError('the unit\'s materials are not found')
 
-    return {'meshes': meshes, 'materials': materials}
+    nodes = [{'name': node_names[k], 'local': locals_[k], 'world': worlds[k]} for k in range(node_count)]
+    return {'meshes': meshes, 'materials': materials, 'nodes': nodes}
+
+
+# The shapes of Vermintide 2's compiled actors that are read, by their number
+SHAPE_TYPES = {3: 'mesh'}
+
+
+def read_actors(data, unit_data):
+    """The physics actors of a Vermintide 2 compiled unit: [{'name', 'template', 'node', 'shapes': [{'type', 'material',
+    'template'}]}], with the names as hash32. An actor is its name, its template, its node, 0 and its number of shapes.
+    A shape is its type, its material, its template and a 4 by 4 matrix, followed by the cooked mesh. Only actors of one
+    shape are read, as the length of the cooked mesh isn't known. They are looked for after the scene graph, as an actor
+    whose node is one of the unit's nodes. This was found from the actors in the .physics of a unit whose compiled form
+    has them."""
+    node_names = {node['name'] for node in unit_data['nodes']}
+    names_at = data.find(struct.pack('<%dI' % len(unit_data['nodes']), *[n['name'] for n in unit_data['nodes']]))
+    actors = []
+
+    for p in range(names_at + 4 * len(node_names), len(data) - 96):
+        name, template, node, zero, shape_count = struct.unpack_from('<5I', data, p)
+
+        if node not in node_names or zero != 0 or shape_count != 1 or name != node:
+            continue
+
+        shape_type, material, shape_template = struct.unpack_from('<3I', data, p + 20)
+
+        if shape_type not in SHAPE_TYPES:
+            raise ValueError('actor %08x has a shape of type %d, which is not read' % (name, shape_type))
+
+        actors.append({'name': name, 'template': template, 'node': node,
+                       'shapes': [{'type': SHAPE_TYPES[shape_type], 'material': material, 'template': shape_template}]})
+
+    return actors
 
 
 def read_material(data):
@@ -335,6 +371,19 @@ def read_material(data):
         variables.append((name, variable_type, list(floats)))
 
     return parent, textures, contexts, variables
+
+
+# The DXGI formats of a DDS file's DX10 header that are DXT1 and DXT5, as BC1 and BC3, with and without sRGB
+DX10_FORMATS = {71: b'DXT1', 72: b'DXT1', 77: b'DXT5', 78: b'DXT5'}
+
+
+def legacy_dds(data):
+    """A DDS file with a DX10 header as the same file with the older header, when its format is DXT1 or DXT5. The DX10
+    header is 20 bytes after the older one, which has the format's name in place of DX10. Other files are as they are."""
+    if data[84:88] != b'DX10' or struct.unpack_from('<I', data, 128)[0] not in DX10_FORMATS:
+        return data
+
+    return data[:84] + DX10_FORMATS[struct.unpack_from('<I', data, 128)[0]] + data[88:128] + data[148:]
 
 
 def dds_size(data):
@@ -444,6 +493,19 @@ def resources(vt1_dir, wanted, package=INN_PACKAGE):
     return found
 
 
+def vt1_finder(vt1_dir, package):
+    """A function that gives the wanted resources of Vermintide 1: from the package's bundle, or from any bundle."""
+    def find(wanted):
+        found = resources(vt1_dir, wanted, package)
+
+        if not wanted <= set(found):
+            found.update(resources_anywhere(vt1_dir, wanted - set(found)))
+
+        return found
+
+    return find
+
+
 def resources_anywhere(vt1_dir, wanted):
     """The wanted resources from whichever bundles have them, for those a level's package doesn't: some of its materials'
     textures are only in other bundles. Each bundle's table of resources is read first, which is quick."""
@@ -517,7 +579,8 @@ def geometry(mesh, slot_names):
     if any(component in SKIN_COMPONENTS for component in components):
         raise ValueError('skinned meshes are not ported')
 
-    if 4 not in components:
+    # A mesh of positions only, as a collision mesh, is kept as it is
+    if 4 not in components and 1 in components:
         streams.extend(box_mapping(mesh))
 
     for k, (component, channel_type, channel_set) in enumerate(mesh['channels']):
@@ -637,9 +700,10 @@ def write(path, text):
         f.write(text)
 
 
-def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folder, texture_name, vt1_textures=False):
-    """A ported material: (the .material's contents, report lines). Textures are named texture_name(kind). With
-    vt1_textures, Vermintide 1's textures are ported even when Vermintide 2 has textures of the same names."""
+def port_material(find, content, material_hash, data, mod_dir, folder, texture_name, vt1_textures=False):
+    """A ported material: (the .material's contents, report lines). find gives the compiled resources of a set of (type
+    hash, name hash), as vt1_finder does. Textures are named texture_name(kind). With vt1_textures, the material's own
+    textures are ported even when Vermintide 2 has textures of the same names."""
     texture_type = name_hash('texture')
     parent_hash, textures, contexts, variables = read_material(data)
     parent = content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
@@ -658,10 +722,7 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
 
     known = {} if vt1_textures else content.textures
     wanted = {(texture_type, h) for _, h in textures if h not in known}
-    dds = resources(vt1_dir, wanted, package)
-
-    if not wanted <= set(dds):
-        dds.update(resources_anywhere(vt1_dir, wanted - set(dds)))
+    dds = find(wanted)
 
     for slot_h, texture_h in textures:
         texture_slot = slot_names.get(slot_h)
@@ -674,7 +735,7 @@ def port_material(vt1_dir, package, content, material_hash, data, mod_dir, folde
             material['textures'][texture_slot] = known[texture_h]
             continue
 
-        texture = dds[(texture_type, texture_h)]
+        texture = legacy_dds(dds[(texture_type, texture_h)])
 
         # Only DXT1 and DXT5 DDS files are kept as they are. For another format, Vermintide 2's texture of the same name
         # is used, if it has one.
@@ -760,8 +821,9 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
             def texture_name(kind, texture_h):
                 return '%s_%s' % (name, kind) if single else '%s_%s_%08x' % (name, kind, texture_h >> 32)
 
-        material, lines = port_material(vt1_dir, package, content, material_hash, data[(material_type, material_hash)],
-                                        mod_dir, folder, texture_name, vt1_textures=vt1_materials)
+        material, lines = port_material(vt1_finder(vt1_dir, package), content, material_hash,
+                                        data[(material_type, material_hash)], mod_dir, folder, texture_name,
+                                        vt1_textures=vt1_materials)
         report.extend(lines)
         write(os.path.join(out, material_name + '.material'), sjson.dumps(material))
         unit_materials[slot_names[slot]] = '%s/%s' % (folder, material_name)
@@ -804,8 +866,8 @@ def port_materials(vt1_dir, content_dir, unit_hash, mod_dir, folder, package=INN
         def texture_name(kind, texture_h):
             return '%s_%s_%08x' % (name, kind, texture_h >> 32)
 
-        material, lines = port_material(vt1_dir, package, content, material_hash, data[(material_type, material_hash)],
-                                        mod_dir, folder, texture_name)
+        material, lines = port_material(vt1_finder(vt1_dir, package), content, material_hash,
+                                        data[(material_type, material_hash)], mod_dir, folder, texture_name)
         report.extend(lines)
         write(os.path.join(mod_dir, folder, name + '.material'), sjson.dumps(material))
         out[slot] = '%s/%s' % (folder, name)
