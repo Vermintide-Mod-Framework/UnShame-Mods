@@ -738,10 +738,16 @@ def geometry(mesh, slot_names):
     if any(component in SKIN_COMPONENTS for component in components) and 'skin' not in mesh:
         raise ValueError('skinned meshes are only ported from Vermintide 2')
 
-    # A mesh of positions only gets normals, as the game's physics meshes have
+    # A mesh of positions only gets normals, as the game's physics meshes have, and white vertex colours for materials
+    # that read them
     if 1 not in components:
         mesh = with_normals(mesh)
         components.append(1)
+
+        if 5 not in components:
+            mesh = dict(mesh, channels=mesh['channels'] + [(5, 3, 0)],
+                        vertices=[vertex + [[1.0, 1.0, 1.0, 1.0]] for vertex in mesh['vertices']])
+            components.append(5)
 
     if 4 not in components:
         streams.extend(box_mapping(mesh))
