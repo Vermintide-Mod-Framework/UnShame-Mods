@@ -1,6 +1,7 @@
 import struct
 
 # Reads a compiled level of Vermintide 1 (version 0xa1).
+# Vermintide 2's mod bundles have version 0xb8. Its units read the same.
 # The fields were found by comparing Vermintide 2's keep, compiled in the game's bundle, with its source level in the
 # Modding Tools Content: the two games' compiled levels have the same header and mostly the same sections.
 # Names are hashes: 64 bit for resources, unit names and ids, and 32 bit (the top half) for keys, light names and set names.
@@ -16,7 +17,7 @@ import struct
 #   23, 24  object sets: their number, and where each one's name is
 #   25, 26  the object sets of each unit and of each particle effect: a number and an offset each
 
-VERSION = 0xa1
+VERSIONS = (0xa1, 0xb8)
 
 HEADER_UNITS = 1
 HEADER_UNIT_DATA = 3
@@ -50,8 +51,8 @@ class Level:
         self.data = data
         self.head = struct.unpack_from('<42I', data, 0)
 
-        if self.head[0] != VERSION:
-            raise ValueError('compiled level version %#x, not %#x' % (self.head[0], VERSION))
+        if self.head[0] not in VERSIONS:
+            raise ValueError('compiled level version %#x is not read' % self.head[0])
 
     def _u32(self, pos):
         return struct.unpack_from('<I', self.data, pos)[0]
