@@ -126,7 +126,7 @@ local FLASH_ORDER = { "strike_a", "strike_b", "distant" }
 -- the tower. A map package without that resource falls back to the Keep's evening set and its low sun.
 local DAWN = { volume = "lotr_hd_daybreak", environment = "ussingen_day", previous = "athel_yenlui_day",
     fallback = "evening_default_02", priority = 90, fade = 16 }
-local MAP_ENVIRONMENT = "environment/lotr_helms_deep"
+local MAP_ENVIRONMENT = "levels/the_last_stronghold/environment/the_last_stronghold"
 -- Compass bearing from the field towards the sun (degrees from +x, anticlockwise) and its height above the horizon.
 -- The Horn Tower stands at bearing -114 from the way out and is 6 degrees wide either side; its top is 43 degrees up.
 local DAWN_SUN_BEARING = -104.4

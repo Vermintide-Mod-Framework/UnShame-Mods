@@ -6,6 +6,7 @@ are changed to match. The architecture and the collision are newer in the shippe
 ports. The level is the project's level, with what the shipped level has besides: game units it places, a chair the
 project has its own unit for, and units of the shipped mod's own. Those are placed when port_shipped_unit.py has ported
 them, so run it first, and listed otherwise. The players start where the shipped mod's source_starts.lua puts them.
+The level's environment is the shipped one, which port_environment.py ports.
 
 Running it writes the level again, so it loses what was done in the editor.
 
@@ -63,6 +64,8 @@ SHIPPED_REPLACEMENTS = {
 }
 
 SPAWN_POINT = 'units/hub_elements/coop_spawnpoint'
+# The shipped mod's environment, which port_environment.py ports
+SHADING_ENVIRONMENT = 'levels/the_last_stronghold/environment/the_last_stronghold'
 
 
 def mod_path(path):
@@ -210,7 +213,7 @@ def main():
     level = {
         'flow': {'nodes': []},
         'level_references': [],
-        'level_settings': {'num_background_units': 1, 'shading_environment': convert_level.SHADING_ENVIRONMENT},
+        'level_settings': {'num_background_units': 1, 'shading_environment': SHADING_ENVIRONMENT},
         'object_sets': {},
         'overrides': [],
         'particle_effects': [],

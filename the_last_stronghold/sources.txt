@@ -1,5 +1,4 @@
 global.script_flow_nodes
-environment/honduras_keep_02.shading_environment
 environment/textures/color_grading_honduras_sharp_02.dds
 environment/textures/color_grading_honduras_sharp_02.texture
 environment/textures/color_grading_waystone_warp.dds
@@ -20,10 +19,14 @@ environment/textures/lens_flare_stripe_01.dds
 environment/textures/lens_flare_stripe_01.texture
 environment/textures/lens_flare_stripe_02.dds
 environment/textures/lens_flare_stripe_02.texture
+environment/textures/lensdirt.dds
+environment/textures/lensdirt.texture
 environment/textures/probes/default_bake_result_global_01_diffuse.dds
 environment/textures/probes/default_bake_result_global_01_diffuse.texture
 environment/textures/probes/default_bake_result_global_01_specular.dds
 environment/textures/probes/default_bake_result_global_01_specular.texture
+environment/textures/skydome_fort.dds
+environment/textures/skydome_fort.texture
 environment/textures/skydome_military.dds
 environment/textures/skydome_military.texture
 fx/arrow_hit_cloth/smoke_streched_.material

@@ -80,7 +80,7 @@ editor_metadata = {
 		]
 		LastHiddenObjects = [
 		]
-		ShadingEnvironment = "environment/honduras_keep_02"
+		ShadingEnvironment = "levels/the_last_stronghold/environment/the_last_stronghold"
 		SkydomeUnit = "units/skydome/skydome_hdr"
 	}
 	Sounds = [
@@ -3731,7 +3731,7 @@ level_references = [
 ]
 level_settings = {
 	num_background_units = 1
-	shading_environment = "environment/honduras_keep_02"
+	shading_environment = "levels/the_last_stronghold/environment/the_last_stronghold"
 }
 object_sets = {
 }
