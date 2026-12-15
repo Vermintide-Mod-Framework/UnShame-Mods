@@ -1,0 +1,6 @@
+parent_material = "shaders/basic_alpha_masked"
+textures = {
+	texture_map_3968d594 = "levels/the_last_stronghold/textures/sauron_flail_haft_slot_3582b8eb_ma"
+	texture_map_3c7cc1ab = "levels/the_last_stronghold/textures/sauron_flail_haft_slot_3582b8eb_nm"
+	texture_map_b1e5220a = "levels/the_last_stronghold/textures/sauron_flail_haft_slot_3582b8eb_dfa"
+}

@@ -10,8 +10,9 @@ The scene graph is kept as it is, in its order, since the scripts find nodes by 
 that order. A copy of a game unit takes its LOD groups and renderable settings from the game's unit. Other units take
 those of the project's unit of the same name, or of most of its nodes.
 
-Skinned units and units with materials made as shader graphs are not ported: the game's own materials can't stand in
-for those without a choice.
+Skinned meshes keep their skins. Their bones get their names from the game's units the bosses' bodies are rigged on.
+The bind matrix is left out, as the compiled inverse bind matrices have it already. Materials made as shader graphs
+have materials of the game's standing in for them: see graph_materials.py.
 
 Usage:
   port_shipped_unit.py <source dir> <Content dir> <unit> [<unit> ...]
@@ -22,6 +23,7 @@ import argparse, collections, json, os, re, struct, sys, zlib
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'red_moon_inn', 'tools'))
 
+import graph_materials
 import port_unit
 import sjson
 import vt1_bundles
@@ -31,7 +33,15 @@ from vt1_bundles import name_hash, name_hash32
 FOLDER = 'levels/the_last_stronghold'
 MATERIAL_FOLDER = FOLDER + '/materials'
 GLOBAL_PHYSICS = 'global.physics_properties'
+# The slot and material of physics meshes, as the game's units have them
+PHYSICS_SLOT = 'm_physics'
+PHYSICS_MATERIAL = 'shaders/base/m_physics'
 TYPES = {name_hash(t): t for t in ('unit', 'material', 'texture')}
+
+# The game's units whose skeletons the bosses' bodies are rigged on: the Fire Demon on the Minotaur's, the Dark
+# Overlord's armour on the Chaos Warrior boss's
+SKELETONS = ['units/beings/enemies/beastmen_minotaur/chr_beastmen_minotaur',
+             'units/beings/enemies/chaos_warrior_boss/chr_chaos_warrior_boss']
 
 
 def bundle_resources(source):
@@ -57,9 +67,10 @@ def known_words(source, content_dir):
             elif f.endswith(('.unit', '.physics')):
                 words.update(re.findall(r'"(\w+)"', open(path, encoding='utf-8').read()))
 
+    # Every word of the scripts, as some names are table keys, such as the Fire Demon's hit zones
     for root, _, files in os.walk(os.path.join(source, 'scripts')):
         for f in files:
-            words.update(re.findall(r'"(\w+)"', open(os.path.join(root, f), encoding='utf-8').read()))
+            words.update(re.findall(r'\b\w+\b', open(os.path.join(root, f), encoding='utf-8').read()))
 
     words.update(re.findall(r'\b\w+\b', open(os.path.join(content_dir, GLOBAL_PHYSICS), encoding='utf-8').read()))
     return {name_hash32(w): w for w in words}
@@ -84,7 +95,7 @@ def read_bsi(path):
 
 
 def original_words(content_dir, original):
-    """The node names of a game unit's .bsi and the slot names of its .unit, by their hash32."""
+    """The node names of a game unit's mesh and the slot names of its .unit, by their hash32."""
     words = {}
 
     def walk(nodes):
@@ -92,9 +103,10 @@ def original_words(content_dir, original):
             words[name_hash32(name)] = name
             walk(node.get('children', {}))
 
-    walk(read_bsi(os.path.join(content_dir, original + '.bsi')).get('nodes', {}))
+    unit = sjson.loads(open(os.path.join(content_dir, original + '.unit'), encoding='utf-8').read())
+    walk(read_bsi(os.path.join(content_dir, unit.get('mesh', original) + '.bsi')).get('nodes', {}))
 
-    for slot in sjson.loads(open(os.path.join(content_dir, original + '.unit'), encoding='utf-8').read()).get('materials', {}):
+    for slot in unit.get('materials', {}):
         words[name_hash32(slot)] = slot
 
     return words
@@ -154,11 +166,15 @@ class Porter:
         self.content = port_unit.ContentMaterials(content_dir)
         self.content.textures = port_unit.read_resource_names(content_dir, 'texture')
         self.own_project = project_materials(source)
+        self.stand_ins = {}
+
+        for skeleton in SKELETONS:
+            self.words.update(original_words(content_dir, skeleton))
 
     def find(self, wanted):
         return {key: self.resources[key] for key in wanted if key in self.resources}
 
-    def material(self, material_hash, slot_name, unit_name, report):
+    def material(self, material_hash, slot_name, unit_name, skinned, report):
         """The material of a slot: the game's, the project's, or the mod's own, ported. The mod's own are named after
         the slot, or after the unit and the slot when the name comes from a game unit the unit is a copy of."""
         if material_hash in self.content.names:
@@ -173,10 +189,19 @@ class Porter:
             report.append('Slot %s has no material the bundle, the game or the project has' % slot_name)
             return None
 
-        if port_unit.read_material(data) is None:
-            raise ValueError('the material of slot %s is a shader graph' % slot_name)
-
         name = slot_name if slot_name.startswith(('hd_', 'slot_')) else '%s_%s' % (unit_name, slot_name)
+
+        if port_unit.read_material(data) is None:
+            # Units that share a shader graph material, as the flail's pieces, share its stand-in
+            if material_hash not in self.stand_ins:
+                name = '%s_%s' % (unit_name, slot_name)
+                material, lines = graph_materials.stand_in(self.content, self.resources, data, name, skinned, MOD_DIR,
+                                                           FOLDER)
+                report.extend(lines)
+                port_unit.write(os.path.join(MOD_DIR, MATERIAL_FOLDER, name + '.material'), sjson.dumps(material))
+                self.stand_ins[material_hash] = '%s/%s' % (MATERIAL_FOLDER, name)
+
+            return self.stand_ins[material_hash]
 
         def texture_name(kind, texture_h):
             return '%s_%s_%08x' % (name, kind, texture_h >> 32)
@@ -194,9 +219,6 @@ class Porter:
         resource = mod_path(unit)
         unit_name = resource.rsplit('/', 1)[1]
         report = ['%s is %s' % (unit, resource)]
-
-        if any(c[0] in port_unit.SKIN_COMPONENTS for mesh in unit_data['meshes'] for c in mesh['channels']):
-            return report + ['Not ported: it is skinned']
 
         nodes = unit_data['nodes']
         original = self.roots.get(nodes[0]['name'])
@@ -221,7 +243,8 @@ class Porter:
 
         for slot, material_hash in unit_data['materials']:
             if slot in used:
-                material = self.material(material_hash, slot_names[slot], unit_name, report)
+                skinned = any('skin' in mesh for mesh in unit_data['meshes'] if slot in mesh['slots'])
+                material = self.material(material_hash, slot_names[slot], unit_name, skinned, report)
 
                 if material:
                     materials[slot_names[slot]] = material
@@ -230,6 +253,7 @@ class Porter:
         geometries = {}
         node_geometries = {}
         mesh_nodes = []
+        skins = {}
 
         for mesh in unit_data['meshes']:
             k = [n['name'] for n in nodes].index(mesh['node_name'])
@@ -237,12 +261,22 @@ class Porter:
             node_geometries[node_names[k]] = [node_names[k]]
             mesh_nodes.append(node_names[k])
 
+            if 'skin' in mesh:
+                geometries[node_names[k]]['skin'] = node_names[k]
+                skins[node_names[k]] = {
+                    'bind_matrix': port_unit.IDENTITY,
+                    'joints': [{'inv_bind_matrix': inv, 'name': node_names[j]}
+                               for j, inv in zip(mesh['skin']['joints'], mesh['skin']['inv_binds'])],
+                }
+
         # A physics shape is made from its node's mesh, which the compiled unit only keeps when it is drawn. A copy of
         # a game unit has it from the game's unit.
         compiled_actors = port_unit.read_actors(data, unit_data)
         shape_nodes = {node_names[[n['name'] for n in nodes].index(shape['node'])]
                        for actor in compiled_actors for shape in actor['shapes']}
-        game_bsi = read_bsi(os.path.join(self.content_dir, original + '.bsi')) if original else {}
+        game_mesh = original and sjson.loads(open(os.path.join(self.content_dir, original + '.unit'),
+                                                  encoding='utf-8').read()).get('mesh', original)
+        game_bsi = read_bsi(os.path.join(self.content_dir, game_mesh + '.bsi')) if original else {}
         game_nodes = {}
 
         def walk(bsi_nodes):
@@ -252,10 +286,18 @@ class Porter:
 
         walk(game_bsi.get('nodes', {}))
 
+        hulls = {node_names[[n['name'] for n in nodes].index(shape['node'])]: port_unit.cooked_hull(shape['cooked'])
+                 for actor in compiled_actors for shape in actor['shapes']}
+
         for name in sorted(shape_nodes - set(node_geometries)):
             if game_nodes.get(name, {}).get('geometries'):
                 node_geometries[name] = game_nodes[name]['geometries']
                 geometries.update({g: game_bsi['geometries'][g] for g in node_geometries[name]})
+            elif hulls.get(name):
+                # A convex shape's mesh is its hull, from the cooked shape
+                geometries[name] = port_unit.hull_geometry(*hulls[name], PHYSICS_SLOT)
+                node_geometries[name] = [name]
+                materials[PHYSICS_SLOT] = PHYSICS_MATERIAL
             else:
                 report.append('Node %s has no mesh for its physics shape' % name)
 
@@ -276,6 +318,9 @@ class Porter:
             return node
 
         bsi = {'geometries': geometries, 'nodes': {node_names[0]: bsi_node(0)}}
+
+        if skins:
+            bsi['skins'] = skins
         text = json.dumps(bsi).encode()
         out = os.path.join(MOD_DIR, os.path.dirname(resource))
         os.makedirs(out, exist_ok=True)

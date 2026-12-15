@@ -1,0 +1,20 @@
+materials = {
+	slot_3582b8eb = "levels/the_last_stronghold/materials/sauron_flail_haft_slot_3582b8eb"
+}
+mesh = "levels/the_last_stronghold/units/sauron_flail_ball"
+renderables = {
+	node_5dfc2847 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

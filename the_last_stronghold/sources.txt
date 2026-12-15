@@ -54,9 +54,15 @@ script_flow_nodes/foundation/script_data_compare_bool.script_flow_nodes
 script_flow_nodes/foundation/script_data_query_bool.script_flow_nodes
 script_flow_nodes/foundation/script_data_set_bool.script_flow_nodes
 shader_nodes/dual_scrolling_masks.shader_node
+shader_nodes/dual_scrolling_masks_masked.shader_node
+shader_nodes/lerp_over_time2.shader_node
 shader_nodes/world_scale.shader_node
+shaders/base/m_physics.material
+shaders/basic_alpha_masked.material
+shaders/basic_alpha_masked_skinned.material
 shaders/basic_backdrop.material
 shaders/basic_parallax.material
+shaders/characters/enemy/skin_emissive_darken.material
 shaders/env_standard.material
 shaders/env_standard_double_detail.material
 shaders/env_standard_metallic.material
@@ -76,6 +82,9 @@ shaders/props/torch.material
 shaders/rock_unique_dlc.material
 shaders/shadow.material
 shaders/skydome_tiling_clouds_hdr.material
+texture_categories/character_dfa.texture_category
+texture_categories/character_ma.texture_category
+texture_categories/character_nm.texture_category
 texture_categories/color_grading.texture_category
 texture_categories/cubemap_probes.texture_category
 texture_categories/detail_df.texture_category
@@ -86,6 +95,7 @@ texture_categories/environment_hm.texture_category
 texture_categories/environment_ma.texture_category
 texture_categories/environment_nm.texture_category
 texture_categories/environment_streamable_df.texture_category
+texture_categories/environment_streamable_dfa.texture_category
 texture_categories/environment_streamable_ma.texture_category
 texture_categories/environment_streamable_nm.texture_category
 texture_categories/fx.texture_category

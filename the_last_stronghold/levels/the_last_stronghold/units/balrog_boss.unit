@@ -1,0 +1,51 @@
+materials = {
+	m_physics = "shaders/base/m_physics"
+	slot_20d717ec = "levels/the_last_stronghold/materials/balrog_boss_slot_20d717ec"
+	slot_3b70eb54 = "levels/the_last_stronghold/materials/balrog_boss_slot_3b70eb54"
+	slot_df5bc595 = "levels/the_last_stronghold/materials/balrog_boss_slot_df5bc595"
+}
+mesh = "levels/the_last_stronghold/units/balrog_boss"
+renderables = {
+	node_3b70eb54 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	node_91d5b2e8 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	node_c203ee35 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}
