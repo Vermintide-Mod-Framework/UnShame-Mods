@@ -7,7 +7,7 @@ if not mod.levels then
 end
 
 -- Game packages to load with the levels, from config.json
-local packages = {}
+local packages = { "resource_packages/breeds_common_resources", "resource_packages/pickups", "resource_packages/textures", "resource_packages/common_shaders", "resource_packages/levels/dlcs/penny/dlc_castle", "resource_packages/levels/inn_dependencies", "resource_packages/levels/inn", "units/weapons/player/wpn_empire_2h_hammer_01_t1/wpn_2h_hammer_01_t1_3p", "units/weapons/player/wpn_dw_axe_01_t1/wpn_dw_axe_01_t1_3p", "units/weapons/player/wpn_emp_bow_01/wpn_emp_bow_01_3p", "units/weapons/player/wpn_dw_xbow_01_t1/wpn_dw_xbow_01_t1_3p" }
 
 -- Adds the levels package and the game packages to a level. Custom Missions Support loads the game packages first.
 local function with_packages(definition)
