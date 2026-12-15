@@ -1,0 +1,140 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "actor_de5e0e57"
+		node = "g_rock_cliff_wall_vertical_09_LOD001"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_rock_cliff_wall_vertical_09_LOD001"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "rp_rock_cliff_wall_vertical_09"
+		node = "rp_rock_cliff_wall_vertical_09"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_convex18"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex17"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex16"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex15"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex14"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex13"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex12"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex11"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex10"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex09"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex08"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex07"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex06"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex05"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex04"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex03"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex02"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex01"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex00"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]

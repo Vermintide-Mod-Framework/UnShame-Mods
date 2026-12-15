@@ -1,0 +1,18 @@
+material_contexts = {
+	surface_material = "dirt"
+}
+parent_material = "shaders/env_standard"
+textures = {
+	texture_map_06d47a4f = "units/textures/d/detail_rock_nm"
+	texture_map_ac93ba11 = "units/textures/g/generic_metal_copper_01_nm"
+	texture_map_b1e5220a = "units/textures/g/generic_metal_copper_01_df"
+}
+variables = {
+	material_variable = {
+		type = "vector2"
+		value = [
+			0
+			1
+		]
+	}
+}

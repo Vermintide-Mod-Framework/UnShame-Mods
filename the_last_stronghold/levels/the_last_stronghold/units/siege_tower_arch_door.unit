@@ -1,0 +1,80 @@
+lod = [
+	{
+		bounding_volume = "g_helmgart_wall_gate_door_01_LOD000"
+		name = "g_helmgart_wall_gate_door_01"
+		orientation = "g_helmgart_wall_gate_door_01_LOD000"
+		steps = [
+			{
+				renderables = [
+					"g_helmgart_wall_gate_door_01_LOD001"
+					"gs_helmgart_wall_gate_door_01_LOD000"
+				]
+				visible_height_range = [
+					0.5
+					0.05
+				]
+			}
+			{
+				renderables = [
+					"g_helmgart_wall_gate_door_01_LOD000"
+					"gs_helmgart_wall_gate_door_01_LOD000"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+		]
+	}
+]
+materials = {
+	default_shadow = "shaders/shadow"
+	helmgart_vista_houses_01 = "units/materials/h/helmgart_vista_houses_01"
+	metal_trim_steel = "units/materials/m/metal_trim_steel"
+	town_wood_wall_02 = "units/materials/t/town_wood_wall_02"
+}
+mesh = "levels/the_last_stronghold/units/siege_tower_arch_door"
+renderables = {
+	g_helmgart_wall_gate_door_01_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_helmgart_wall_gate_door_01_LOD001 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	gs_helmgart_wall_gate_door_01_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}

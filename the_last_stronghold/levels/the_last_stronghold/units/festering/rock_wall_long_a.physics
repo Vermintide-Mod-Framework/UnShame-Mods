@@ -1,0 +1,44 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "rp_rock_cliff_wall_vertical_08"
+		node = "rp_rock_cliff_wall_vertical_08"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_convex2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex3"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_convex1"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "actor_ab59d372"
+		node = "g_rock_cliff_wall_vertical_08_LOD001"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_rock_cliff_wall_vertical_08_LOD001"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

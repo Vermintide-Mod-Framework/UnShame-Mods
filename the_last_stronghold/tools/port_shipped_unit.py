@@ -1,18 +1,22 @@
-"""Ports a unit of the shipped mod from its compiled bundle, as source files in levels/the_last_stronghold/units: its
-.bsi, .unit and .physics, and the materials and textures of the mod's own that it uses.
+"""Ports units of the shipped mod from its compiled bundle, as source files in levels/the_last_stronghold/units: their
+.bsi, .unit and .physics, and the materials and textures of the mod's own that they use.
 
-The shipped units are newer than the SDK project's, and the project doesn't have some of them. A compiled unit keeps
-only hashes of its names. Its nodes, material slots and actors get their names back from the project's files and the
-shipped mod's scripts. The rest are named after their hash. The materials are the game's, the project's, or the
-mod's own, which are ported from the bundle.
+The shipped units are newer than the SDK project's, and the project doesn't have some of them. Some are copies of the
+game's units, found by the name of their root node. A compiled unit keeps only hashes of its names. They get their
+names back from the project's files, the shipped mod's scripts, and the game's unit a copy was made from. The rest are
+named after their hash. The materials are the game's, the project's, or the mod's own, which are ported from the bundle.
 
-Each mesh is a child of the unit's root node, with its node's transform in the unit. Its renderable settings are those
-the project's unit of the same name gives that node, or most of its nodes.
+The scene graph is kept as it is, in its order, since the scripts find nodes by their index. The .bsi is written in
+that order. A copy of a game unit takes its LOD groups and renderable settings from the game's unit. Other units take
+those of the project's unit of the same name, or of most of its nodes.
+
+Skinned units and units with materials made as shader graphs are not ported: the game's own materials can't stand in
+for those without a choice.
 
 Usage:
-  port_shipped_unit.py <source dir> <Content dir> <unit> <name>
+  port_shipped_unit.py <source dir> <Content dir> <unit> [<unit> ...]
 
-<unit> is the unit's name in the shipped mod, such as units/lotr/helms_deep/helms_deep_architecture.
+A unit is its name in the shipped mod, such as units/lotr/helms_deep/helms_deep_architecture.
 """
 import argparse, collections, json, os, re, struct, sys, zlib
 
@@ -25,7 +29,6 @@ from import_sdk_project import ASSETS_BUNDLE, MOD_DIR, PROJECT, mod_path
 from vt1_bundles import name_hash, name_hash32
 
 FOLDER = 'levels/the_last_stronghold'
-UNIT_FOLDER = FOLDER + '/units'
 MATERIAL_FOLDER = FOLDER + '/materials'
 GLOBAL_PHYSICS = 'global.physics_properties'
 TYPES = {name_hash(t): t for t in ('unit', 'material', 'texture')}
@@ -62,6 +65,41 @@ def known_words(source, content_dir):
     return {name_hash32(w): w for w in words}
 
 
+def content_roots(content_dir):
+    """The game's units by the hash32 of their root node's name, rp_ and the unit's name."""
+    roots = {}
+
+    for root, _, files in os.walk(os.path.join(content_dir, 'units')):
+        for f in files:
+            if f.endswith('.unit'):
+                name = os.path.relpath(os.path.join(root, f), content_dir).replace('\\', '/')[:-len('.unit')]
+                roots[name_hash32('rp_' + f[:-len('.unit')])] = name
+
+    return roots
+
+
+def read_bsi(path):
+    data = open(path, 'rb').read()
+    return sjson.loads(zlib.decompress(data[8:]).decode() if data[:4] == b'bsiz' else data.decode())
+
+
+def original_words(content_dir, original):
+    """The node names of a game unit's .bsi and the slot names of its .unit, by their hash32."""
+    words = {}
+
+    def walk(nodes):
+        for name, node in nodes.items():
+            words[name_hash32(name)] = name
+            walk(node.get('children', {}))
+
+    walk(read_bsi(os.path.join(content_dir, original + '.bsi')).get('nodes', {}))
+
+    for slot in sjson.loads(open(os.path.join(content_dir, original + '.unit'), encoding='utf-8').read()).get('materials', {}):
+        words[name_hash32(slot)] = slot
+
+    return words
+
+
 def project_materials(source):
     """The project's materials, by the hash of their name in the shipped mod, with their names in this mod."""
     out = {}
@@ -76,7 +114,7 @@ def project_materials(source):
     return out
 
 
-def renderable_settings(source, unit):
+def project_renderables(source, unit):
     """The project's renderable settings of the unit's nodes, and the settings most of them have."""
     path = os.path.join(source, PROJECT, unit + '.unit')
 
@@ -88,110 +126,216 @@ def renderable_settings(source, unit):
     return renderables, json.loads(common[0][0]) if common else dict(port_unit.RENDERABLE)
 
 
-def port(source, content_dir, unit, name):
-    resources = bundle_resources(source)
-    words = known_words(source, content_dir)
-    unit_type, material_type = name_hash('unit'), name_hash('material')
-    data = resources[(unit_type, name_hash(unit))]
-    unit_data = port_unit.read_unit(data, name_hash(unit))
-    report = []
+def lod_groups(groups, meshes):
+    """A game unit's LOD groups with only the meshes its copy has. Some copies kept only the first LOD's meshes: their
+    farthest step is shown as far as the game unit's farthest step was, so the unit doesn't vanish in the distance."""
+    out = []
 
-    def word(h, kind):
-        return words.get(h) or '%s_%08x' % (kind, h)
+    for group in groups:
+        steps = [dict(step, renderables=[r for r in step['renderables'] if r in meshes]) for step in group['steps']]
+        kept = [step for step in steps if step['renderables']]
 
-    # The materials of the slots the meshes use
-    content = port_unit.ContentMaterials(content_dir)
-    content.textures = port_unit.read_resource_names(content_dir, 'texture')
-    own_project = project_materials(source)
-    used = {s for mesh in unit_data['meshes'] for s in mesh['slots']}
-    slot_names = {s: word(s, 'slot') for s in used}
-    materials = {}
+        if kept:
+            farthest = min(kept, key=lambda step: step['visible_height_range'][1])
+            lowest = min(step['visible_height_range'][1] for step in steps)
+            farthest['visible_height_range'] = [farthest['visible_height_range'][0], lowest]
+            out.append(dict(group, steps=kept))
 
-    def find(wanted):
-        return {key: resources[key] for key in wanted if key in resources}
+    return out
 
-    for slot, material_hash in unit_data['materials']:
-        if slot not in used:
-            continue
 
-        if material_hash in content.names:
-            materials[slot_names[slot]] = content.names[material_hash]
-        elif material_hash in own_project:
-            materials[slot_names[slot]] = own_project[material_hash]
-        elif (material_type, material_hash) in resources:
-            material_name = slot_names[slot]
+class Porter:
+    def __init__(self, source, content_dir):
+        self.source = source
+        self.content_dir = content_dir
+        self.resources = bundle_resources(source)
+        self.words = known_words(source, content_dir)
+        self.roots = content_roots(content_dir)
+        self.content = port_unit.ContentMaterials(content_dir)
+        self.content.textures = port_unit.read_resource_names(content_dir, 'texture')
+        self.own_project = project_materials(source)
 
-            def texture_name(kind, texture_h, material_name=material_name):
-                return '%s_%s_%08x' % (material_name, kind, texture_h >> 32)
+    def find(self, wanted):
+        return {key: self.resources[key] for key in wanted if key in self.resources}
 
-            material_data = resources[(material_type, material_hash)]
-            material, lines = port_unit.port_material(find, content, material_hash, material_data, MOD_DIR, FOLDER,
-                                                      texture_name)
-            report.extend(lines)
-            port_unit.write(os.path.join(MOD_DIR, MATERIAL_FOLDER, material_name + '.material'), sjson.dumps(material))
-            materials[material_name] = '%s/%s' % (MATERIAL_FOLDER, material_name)
-            report.append('Material %s is the mod\'s own, ported' % material_name)
+    def material(self, material_hash, slot_name, unit_name, report):
+        """The material of a slot: the game's, the project's, or the mod's own, ported. The mod's own are named after
+        the slot, or after the unit and the slot when the name comes from a game unit the unit is a copy of."""
+        if material_hash in self.content.names:
+            return self.content.names[material_hash]
+
+        if material_hash in self.own_project:
+            return self.own_project[material_hash]
+
+        data = self.resources.get((name_hash('material'), material_hash))
+
+        if data is None:
+            report.append('Slot %s has no material the bundle, the game or the project has' % slot_name)
+            return None
+
+        if port_unit.read_material(data) is None:
+            raise ValueError('the material of slot %s is a shader graph' % slot_name)
+
+        name = slot_name if slot_name.startswith(('hd_', 'slot_')) else '%s_%s' % (unit_name, slot_name)
+
+        def texture_name(kind, texture_h):
+            return '%s_%s_%08x' % (name, kind, texture_h >> 32)
+
+        material, lines = port_unit.port_material(self.find, self.content, material_hash, data, MOD_DIR, FOLDER,
+                                                  texture_name)
+        report.extend(lines)
+        port_unit.write(os.path.join(MOD_DIR, MATERIAL_FOLDER, name + '.material'), sjson.dumps(material))
+        report.append('Material %s is the mod\'s own, ported' % name)
+        return '%s/%s' % (MATERIAL_FOLDER, name)
+
+    def port(self, unit):
+        data = self.resources[(name_hash('unit'), name_hash(unit))]
+        unit_data = port_unit.read_unit(data, name_hash(unit))
+        resource = mod_path(unit)
+        unit_name = resource.rsplit('/', 1)[1]
+        report = ['%s is %s' % (unit, resource)]
+
+        if any(c[0] in port_unit.SKIN_COMPONENTS for mesh in unit_data['meshes'] for c in mesh['channels']):
+            return report + ['Not ported: it is skinned']
+
+        nodes = unit_data['nodes']
+        original = self.roots.get(nodes[0]['name'])
+        words = dict(self.words)
+
+        if original:
+            words.update(original_words(self.content_dir, original))
+            report.append('It is a copy of the game\'s %s' % original)
+
+        def word(h, kind):
+            return words.get(h) or '%s_%08x' % (kind, h)
+
+        node_names = [word(n['name'], 'node') for n in nodes]
+
+        if nodes[0]['name'] not in words:
+            node_names[0] = 'rp_' + unit_name
+
+        # The materials of the slots the meshes use
+        used = {s for mesh in unit_data['meshes'] for s in mesh['slots']}
+        slot_names = {s: word(s, 'slot') for s in used}
+        materials = {}
+
+        for slot, material_hash in unit_data['materials']:
+            if slot in used:
+                material = self.material(material_hash, slot_names[slot], unit_name, report)
+
+                if material:
+                    materials[slot_names[slot]] = material
+
+        # The scene graph in its order, each mesh on its node
+        geometries = {}
+        node_geometries = {}
+        mesh_nodes = []
+
+        for mesh in unit_data['meshes']:
+            k = [n['name'] for n in nodes].index(mesh['node_name'])
+            geometries[node_names[k]] = port_unit.geometry(mesh, slot_names)
+            node_geometries[node_names[k]] = [node_names[k]]
+            mesh_nodes.append(node_names[k])
+
+        # A physics shape is made from its node's mesh, which the compiled unit only keeps when it is drawn. A copy of
+        # a game unit has it from the game's unit.
+        compiled_actors = port_unit.read_actors(data, unit_data)
+        shape_nodes = {node_names[[n['name'] for n in nodes].index(shape['node'])]
+                       for actor in compiled_actors for shape in actor['shapes']}
+        game_bsi = read_bsi(os.path.join(self.content_dir, original + '.bsi')) if original else {}
+        game_nodes = {}
+
+        def walk(bsi_nodes):
+            for name, node in bsi_nodes.items():
+                game_nodes[name] = node
+                walk(node.get('children', {}))
+
+        walk(game_bsi.get('nodes', {}))
+
+        for name in sorted(shape_nodes - set(node_geometries)):
+            if game_nodes.get(name, {}).get('geometries'):
+                node_geometries[name] = game_nodes[name]['geometries']
+                geometries.update({g: game_bsi['geometries'][g] for g in node_geometries[name]})
+            else:
+                report.append('Node %s has no mesh for its physics shape' % name)
+
+        def bsi_node(k):
+            node = {'local': port_unit.node_matrix(nodes[k]['local']) if k else port_unit.IDENTITY}
+
+            if nodes[k]['parent'] is not None:
+                node['parent'] = node_names[nodes[k]['parent']]
+
+            if node_names[k] in node_geometries:
+                node['geometries'] = node_geometries[node_names[k]]
+
+            children = {node_names[c]: bsi_node(c) for c in range(len(nodes)) if nodes[c]['parent'] == k}
+
+            if children:
+                node['children'] = children
+
+            return node
+
+        bsi = {'geometries': geometries, 'nodes': {node_names[0]: bsi_node(0)}}
+        text = json.dumps(bsi).encode()
+        out = os.path.join(MOD_DIR, os.path.dirname(resource))
+        os.makedirs(out, exist_ok=True)
+
+        with open(os.path.join(out, unit_name + '.bsi'), 'wb') as f:
+            f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
+
+        unit_file = {'materials': materials, 'mesh': resource}
+
+        if original:
+            game_unit = sjson.loads(open(os.path.join(self.content_dir, original + '.unit'), encoding='utf-8').read())
+            renderables, common = game_unit.get('renderables', {}), dict(port_unit.RENDERABLE)
+
+            if 'lod' in game_unit:
+                unit_file['lod'] = lod_groups(game_unit['lod'], set(mesh_nodes))
         else:
-            report.append('Slot %s has no material the bundle, the game or the project has' % slot_names[slot])
+            renderables, common = project_renderables(self.source, unit)
 
-    # The meshes, each on its node under the root
-    node_names = [word(mesh['node_name'], 'node') for mesh in unit_data['meshes']]
-    worlds = {node['name']: list(node['world']) for node in unit_data['nodes']}
-    bsi = {
-        'geometries': {n: port_unit.geometry(mesh, slot_names) for n, mesh in zip(node_names, unit_data['meshes'])},
-        'nodes': {
-            'rp_' + name: {
-                'children': {n: {'geometries': [n], 'local': worlds[mesh['node_name']], 'parent': 'rp_' + name}
-                             for n, mesh in zip(node_names, unit_data['meshes'])},
-                'local': port_unit.IDENTITY,
-            }
-        },
-    }
-    text = sjson.dumps(bsi).encode()
-    out = os.path.join(MOD_DIR, UNIT_FOLDER)
-    os.makedirs(out, exist_ok=True)
+        unit_file['renderables'] = {n: renderables.get(n, common) for n in mesh_nodes}
+        port_unit.write(os.path.join(out, unit_name + '.unit'), sjson.dumps(unit_file))
 
-    with open(os.path.join(out, name + '.bsi'), 'wb') as f:
-        f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
+        # The physics actors, each shape on the node whose mesh it is
+        actors = [{
+            'enabled': actor['enabled'],
+            'mass': 0,
+            'name': word(actor['name'], 'actor'),
+            'node': node_names[[n['name'] for n in nodes].index(actor['node'])],
+            'shapes': [{'material': word(shape['material'], 'material'),
+                        'shape': node_names[[n['name'] for n in nodes].index(shape['node'])],
+                        'template': word(shape['template'], 'template'), 'type': shape['type']}
+                       for shape in actor['shapes']],
+            'template': word(actor['template'], 'template'),
+        } for actor in compiled_actors]
+        physics_path = os.path.join(out, unit_name + '.physics')
 
-    project_renderables, common = renderable_settings(source, unit)
-    unit_file = {
-        'materials': materials,
-        'mesh': '%s/%s' % (UNIT_FOLDER, name),
-        'renderables': {n: project_renderables.get(n, common) for n in node_names},
-    }
-    port_unit.write(os.path.join(out, name + '.unit'), sjson.dumps(unit_file))
+        if actors:
+            port_unit.write(physics_path, sjson.dumps({'actors': actors}))
+        elif os.path.exists(physics_path):
+            os.remove(physics_path)
 
-    # The physics actors, each on its node with its own mesh as its shape
-    actors = [{
-        'enabled': True,
-        'mass': 0,
-        'name': word(actor['name'], 'node'),
-        'node': word(actor['node'], 'node'),
-        'shapes': [{'material': word(shape['material'], 'material'), 'shape': word(actor['node'], 'node'),
-                    'template': word(shape['template'], 'template'), 'type': shape['type']} for shape in actor['shapes']],
-        'template': word(actor['template'], 'template'),
-    } for actor in port_unit.read_actors(data, unit_data)]
-
-    if actors:
-        port_unit.write(os.path.join(out, name + '.physics'), sjson.dumps({'actors': actors}))
-
-    unnamed = sum(1 for n in node_names if n.startswith('node_'))
-    report.append('%d meshes (%d named after their hash), %d actors, %d triangles' % (
-        len(node_names), unnamed, len(actors), sum(len(m['indices']) // 3 for m in unit_data['meshes'])))
-    return report
+        unnamed = sum(1 for n in node_names if n.startswith('node_'))
+        report.append('%d nodes (%d named after their hash), %d meshes, %d actors, %d triangles' % (
+            len(nodes), unnamed, len(mesh_nodes), len(actors), sum(len(m['indices']) // 3 for m in unit_data['meshes'])))
+        return report
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('source', help='the folder with the SDK project and the shipped mod')
     parser.add_argument('content', help='the Modding Tools Content folder')
-    parser.add_argument('unit', help='the unit\'s name in the shipped mod')
-    parser.add_argument('name', help='the name to give it in this mod')
+    parser.add_argument('units', nargs='+', help='the units\' names in the shipped mod')
     args = parser.parse_args()
+    porter = Porter(args.source, args.content)
 
-    for line in port(args.source, args.content, args.unit, args.name):
-        print(line)
+    for unit in args.units:
+        try:
+            for line in porter.port(unit):
+                print(line)
+        except ValueError as e:
+            print('%s is not ported: %s' % (unit, e))
 
 
 if __name__ == '__main__':

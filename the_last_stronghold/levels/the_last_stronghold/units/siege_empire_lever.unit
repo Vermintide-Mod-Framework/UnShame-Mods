@@ -1,0 +1,36 @@
+materials = {
+	m_gameplay_levers_01 = "units/materials/m/m_gameplay_levers_01"
+}
+mesh = "levels/the_last_stronghold/units/siege_empire_lever"
+renderables = {
+	g_gameplay_empire_lever_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_gameplay_empire_lever_02_lever = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

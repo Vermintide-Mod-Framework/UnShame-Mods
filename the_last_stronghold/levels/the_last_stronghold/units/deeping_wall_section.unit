@@ -1,0 +1,37 @@
+materials = {
+	hd_iron = "units/materials/c/cast_iron_01"
+	hd_wall_rubble = "levels/the_last_stronghold/materials/hd_wall_rubble"
+	slot_5ac5759b = "levels/the_last_stronghold/materials/slot_5ac5759b"
+	slot_8eaca6e9 = "units/materials/h/helmgart_brick_wall_01_to_helmgart_brick_wall_02"
+}
+mesh = "levels/the_last_stronghold/units/deeping_wall_section"
+renderables = {
+	hd_wall = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	node_4bdf1a93 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

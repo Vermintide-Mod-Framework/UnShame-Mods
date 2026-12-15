@@ -3482,7 +3482,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_bb8292e2"
+		name = "actor_bb8292e2"
 		node = "node_bb8292e2"
 		shapes = [
 			{
@@ -3497,7 +3497,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_c21661fd"
+		name = "actor_c21661fd"
 		node = "node_c21661fd"
 		shapes = [
 			{
@@ -3512,7 +3512,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_e37e8a48"
+		name = "actor_e37e8a48"
 		node = "node_e37e8a48"
 		shapes = [
 			{
@@ -3527,7 +3527,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_e1f9a215"
+		name = "actor_e1f9a215"
 		node = "node_e1f9a215"
 		shapes = [
 			{
@@ -3542,7 +3542,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_23cae22b"
+		name = "actor_23cae22b"
 		node = "node_23cae22b"
 		shapes = [
 			{
@@ -3557,7 +3557,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_de1508a1"
+		name = "actor_de1508a1"
 		node = "node_de1508a1"
 		shapes = [
 			{
@@ -3572,7 +3572,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_09a0d80c"
+		name = "actor_09a0d80c"
 		node = "node_09a0d80c"
 		shapes = [
 			{
@@ -3587,7 +3587,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_c1891a03"
+		name = "actor_c1891a03"
 		node = "node_c1891a03"
 		shapes = [
 			{
@@ -3602,7 +3602,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_23439d32"
+		name = "actor_23439d32"
 		node = "node_23439d32"
 		shapes = [
 			{
@@ -3617,7 +3617,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_ddad51b7"
+		name = "actor_ddad51b7"
 		node = "node_ddad51b7"
 		shapes = [
 			{
@@ -3632,7 +3632,7 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "node_8e3f0e3f"
+		name = "actor_8e3f0e3f"
 		node = "node_8e3f0e3f"
 		shapes = [
 			{

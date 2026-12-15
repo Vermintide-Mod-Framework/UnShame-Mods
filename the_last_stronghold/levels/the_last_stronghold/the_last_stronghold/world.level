@@ -2042,6 +2042,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "078f5da6-aba4-5c4f-8d44-2ba18c580abf"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.46343994140625
+				Y = -95.17708587646484
+				Z = 19.710304260253906
+			}
+			Rot = {
+				W = 0.7071068286895752
+				X = 0
+				Y = 0
+				Z = 0.7071068286895752
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "d41bf298-c8b9-5636-8786-2777a7172a29"
 			Layer = "Default"
 			Lights = {
@@ -2078,6 +2118,46 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e3b97178-1985-5f90-b0be-44795cf477c1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.26344299316406
+				Y = -94.83708190917969
+				Z = 19.712478637695312
+			}
+			Rot = {
+				W = 0.44619789719581604
+				X = 0
+				Y = 0
+				Z = 0.894934356212616
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 		}
 		{
 			Cameras = {
@@ -2122,6 +2202,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "a1158c7f-f285-5fa0-bd00-f025a02b29df"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.63490295410156
+				Y = -94.87511444091797
+				Z = 19.71432113647461
+			}
+			Rot = {
+				W = 0.6087615489959717
+				X = 0
+				Y = 0
+				Z = 0.7933533191680908
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "556c37ba-26f0-5076-8c5b-b96093856c7c"
 			Layer = "Default"
 			Lights = {
@@ -2162,6 +2282,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "66f8f974-6cbe-5034-b259-5afda5074738"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -60.35490036010742
+				Y = -95.19512176513672
+				Z = 19.710304260253906
+			}
+			Rot = {
+				W = 0.27563729882240295
+				X = 0
+				Y = 0
+				Z = 0.9612617492675781
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "31fdee22-b386-5acc-b1db-85d31d58faac"
 			Layer = "Default"
 			Lights = {
@@ -2198,6 +2358,46 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d8c1cd22-dc2b-5d51-a6fa-da65a11262f5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.63671875
+				Y = -79.17784881591797
+				Z = 19.7142391204834
+			}
+			Rot = {
+				W = 0.5
+				X = 0
+				Y = 0
+				Z = 0.8660255074501038
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 		}
 		{
 			Cameras = {
@@ -2282,6 +2482,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "bd5a53fb-bb11-5667-9a2d-9b3c1ae0a5ed"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.08552551269531
+				Y = -78.96382141113281
+				Z = 19.713899612426758
+			}
+			Rot = {
+				W = 0.9271838068962097
+				X = 0
+				Y = 0
+				Z = -0.37460654973983765
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "63c4baad-6980-58e6-abc6-98104538aba3"
 			Layer = "Default"
 			Lights = {
@@ -2318,6 +2558,46 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "cf5a66c8-e401-5943-9fc2-dfe6e68eb90c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.31982421875
+				Y = -78.71041870117188
+				Z = 19.710304260253906
+			}
+			Rot = {
+				W = 0.9953961968421936
+				X = 0
+				Y = 0
+				Z = 0.09584575146436691
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 		}
 		{
 			Cameras = {
@@ -2362,6 +2642,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "85948e88-ddf5-5452-b289-0e53724122c7"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -59.14051055908203
+				Y = -58.26802062988281
+				Z = 28.756427764892578
+			}
+			Rot = {
+				W = 0.9925462007522583
+				X = 0
+				Y = 0
+				Z = -0.12186945229768753
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "c0117d33-5479-5c2d-bb27-740b7c5369a3"
 			Layer = "Default"
 			Lights = {
@@ -2398,6 +2718,46 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4a12e0ac-65fc-5a58-868c-57bdd7f73bf2"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.09713745117188
+				Y = -87.64659881591797
+				Z = 19.713890075683594
+			}
+			Rot = {
+				W = 0.11320333927869797
+				X = 0
+				Y = 0
+				Z = 0.9935718774795532
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 		}
 		{
 			Cameras = {
@@ -2442,6 +2802,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "6b596dd9-3fda-51b3-87ca-b7b9cb544446"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -66.9867172241211
+				Y = -87.38748168945312
+				Z = 19.71241569519043
+			}
+			Rot = {
+				W = -0.4539904296398163
+				X = 0
+				Y = 0
+				Z = 0.8910065293312073
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "094c8779-6277-5f46-ade4-34b1646fc7b1"
 			Layer = "Default"
 			Lights = {
@@ -2478,6 +2878,46 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "188f72bb-dad4-5c5a-af87-6d77978795c9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -77.46510314941406
+				Y = -98.38116455078125
+				Z = 19.715065002441406
+			}
+			Rot = {
+				W = 0.22495102882385254
+				X = 0
+				Y = 0
+				Z = 0.9743700623512268
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 		}
 		{
 			Cameras = {
@@ -2522,6 +2962,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "6bc94f2f-e47c-55f9-80e3-435b3ecd2b8d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -73.35903930664062
+				Y = -98.59678649902344
+				Z = 19.71434783935547
+			}
+			Rot = {
+				W = 0.955020010471344
+				X = 0
+				Y = 0
+				Z = 0.2965414226055145
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+		}
+		{
+			Cameras = {
+			}
 			Id = "345c93b1-8752-5c43-9296-d72f8ba25088"
 			Layer = "Default"
 			Lights = {
@@ -2558,6 +3038,46 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/generic/generic_beer_mug_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "abd595ac-92d3-5fb0-a0f3-36905523c69a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = ""
+			OverridePoses = {
+			}
+			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.12000274658203
+				Y = -94.25
+				Z = 18.81462287902832
+			}
+			Rot = {
+				W = -4.1688288376917626e-08
+				X = -0.9537169933319092
+				Y = -0.3007059097290039
+				Z = -1.3144271449050393e-08
+			}
+			Scl = {
+				X = 0.690000057220459
+				Y = 0.690000057220459
+				Z = 0.690000057220459
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 		}
 		{
 			Cameras = {
@@ -4707,6 +5227,36 @@ units = [
 		}
 		data = {
 		}
+		id = "078f5da6-aba4-5c4f-8d44-2ba18c580abf"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.46343994140625
+			-95.17708587646484
+			19.710304260253906
+		]
+		rot = [
+			0
+			0
+			0.7071068286895752
+			0.7071068286895752
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "d41bf298-c8b9-5636-8786-2777a7172a29"
 		lights = {
 		}
@@ -4731,6 +5281,36 @@ units = [
 			0.7599999904632568
 		]
 		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e3b97178-1985-5f90-b0be-44795cf477c1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-67.26344299316406
+			-94.83708190917969
+			19.712478637695312
+		]
+		rot = [
+			0
+			0
+			0.894934356212616
+			0.44619789719581604
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 	}
 	{
 		cameras = {
@@ -4767,6 +5347,36 @@ units = [
 		}
 		data = {
 		}
+		id = "a1158c7f-f285-5fa0-bd00-f025a02b29df"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-59.63490295410156
+			-94.87511444091797
+			19.71432113647461
+		]
+		rot = [
+			0
+			0
+			0.7933533191680908
+			0.6087615489959717
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "556c37ba-26f0-5076-8c5b-b96093856c7c"
 		lights = {
 		}
@@ -4797,6 +5407,36 @@ units = [
 		}
 		data = {
 		}
+		id = "66f8f974-6cbe-5034-b259-5afda5074738"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-60.35490036010742
+			-95.19512176513672
+			19.710304260253906
+		]
+		rot = [
+			0
+			0
+			0.9612617492675781
+			0.27563729882240295
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "31fdee22-b386-5acc-b1db-85d31d58faac"
 		lights = {
 		}
@@ -4821,6 +5461,36 @@ units = [
 			0.7599999904632568
 		]
 		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d8c1cd22-dc2b-5d51-a6fa-da65a11262f5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-59.63671875
+			-79.17784881591797
+			19.7142391204834
+		]
+		rot = [
+			0
+			0
+			0.8660255074501038
+			0.5
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 	}
 	{
 		cameras = {
@@ -4887,6 +5557,36 @@ units = [
 		}
 		data = {
 		}
+		id = "bd5a53fb-bb11-5667-9a2d-9b3c1ae0a5ed"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-67.08552551269531
+			-78.96382141113281
+			19.713899612426758
+		]
+		rot = [
+			0
+			0
+			-0.37460654973983765
+			0.9271838068962097
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "63c4baad-6980-58e6-abc6-98104538aba3"
 		lights = {
 		}
@@ -4911,6 +5611,36 @@ units = [
 			0.7599999904632568
 		]
 		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "cf5a66c8-e401-5943-9fc2-dfe6e68eb90c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.31982421875
+			-78.71041870117188
+			19.710304260253906
+		]
+		rot = [
+			0
+			0
+			0.09584575146436691
+			0.9953961968421936
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 	}
 	{
 		cameras = {
@@ -4947,6 +5677,36 @@ units = [
 		}
 		data = {
 		}
+		id = "85948e88-ddf5-5452-b289-0e53724122c7"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-59.14051055908203
+			-58.26802062988281
+			28.756427764892578
+		]
+		rot = [
+			0
+			0
+			-0.12186945229768753
+			0.9925462007522583
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "c0117d33-5479-5c2d-bb27-740b7c5369a3"
 		lights = {
 		}
@@ -4971,6 +5731,36 @@ units = [
 			0.7599999904632568
 		]
 		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4a12e0ac-65fc-5a58-868c-57bdd7f73bf2"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.09713745117188
+			-87.64659881591797
+			19.713890075683594
+		]
+		rot = [
+			0
+			0
+			0.9935718774795532
+			0.11320333927869797
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 	}
 	{
 		cameras = {
@@ -5007,6 +5797,36 @@ units = [
 		}
 		data = {
 		}
+		id = "6b596dd9-3fda-51b3-87ca-b7b9cb544446"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-66.9867172241211
+			-87.38748168945312
+			19.71241569519043
+		]
+		rot = [
+			0
+			0
+			0.8910065293312073
+			-0.4539904296398163
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "094c8779-6277-5f46-ade4-34b1646fc7b1"
 		lights = {
 		}
@@ -5031,6 +5851,36 @@ units = [
 			0.7599999904632568
 		]
 		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "188f72bb-dad4-5c5a-af87-6d77978795c9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-77.46510314941406
+			-98.38116455078125
+			19.715065002441406
+		]
+		rot = [
+			0
+			0
+			0.9743700623512268
+			0.22495102882385254
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 	}
 	{
 		cameras = {
@@ -5067,6 +5917,36 @@ units = [
 		}
 		data = {
 		}
+		id = "6bc94f2f-e47c-55f9-80e3-435b3ecd2b8d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-73.35903930664062
+			-98.59678649902344
+			19.71434783935547
+		]
+		rot = [
+			0
+			0
+			0.2965414226055145
+			0.955020010471344
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
 		id = "345c93b1-8752-5c43-9296-d72f8ba25088"
 		lights = {
 		}
@@ -5091,6 +5971,36 @@ units = [
 			0.7599999904632568
 		]
 		type = "units/props/generic/generic_beer_mug_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "abd595ac-92d3-5fb0-a0f3-36905523c69a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = ""
+		pos = [
+			-67.12000274658203
+			-94.25
+			18.81462287902832
+		]
+		rot = [
+			-0.9537169933319092
+			-0.3007059097290039
+			-1.3144271449050393e-08
+			-4.1688288376917626e-08
+		]
+		scl = [
+			0.690000057220459
+			0.690000057220459
+			0.690000057220459
+		]
+		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
 	}
 	{
 		cameras = {

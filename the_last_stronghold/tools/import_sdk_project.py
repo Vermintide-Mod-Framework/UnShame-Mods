@@ -2,17 +2,17 @@
 
 The source has the SDK project of 17 Nov 2026 and the shipped mod's compiled bundles. The project's units, materials and
 textures are copied to levels/the_last_stronghold, where vmb links them into the Content for the editor, and their paths
-are changed to match. The architecture and the collision are newer in the shipped mod: port_shipped_unit.py writes
-them after this. The level is the project's level, with what the shipped level has besides: game units it places,
-and a chair the project has its own unit for. Units of the shipped mod's own that the project doesn't have are listed,
-not placed. The players start where the shipped mod's source_starts.lua puts them.
+are changed to match. The architecture and the collision are newer in the shipped mod, which port_shipped_unit.py
+ports. The level is the project's level, with what the shipped level has besides: game units it places, a chair the
+project has its own unit for, and units of the shipped mod's own. Those are placed when port_shipped_unit.py has ported
+them, so run it first, and listed otherwise. The players start where the shipped mod's source_starts.lua puts them.
 
 Running it writes the level again, so it loses what was done in the editor.
 
 Usage:
   import_sdk_project.py <source dir> <Content dir>
 """
-import argparse, json, math, os, re, shutil, sys, uuid
+import argparse, functools, json, math, os, re, shutil, sys, uuid
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'red_moon_inn', 'tools'))
 
@@ -34,6 +34,7 @@ LEVEL_RESOURCE = LEVEL_FOLDER + '/world'
 # The project's folders and where their files go in the mod
 FOLDERS = {
     'units/lotr/helms_deep/': 'levels/the_last_stronghold/units/',
+    'units/lotr/': 'levels/the_last_stronghold/units/',
     'materials/lotr/': 'levels/the_last_stronghold/materials/',
     'textures/lotr/': 'levels/the_last_stronghold/textures/',
 }
@@ -102,6 +103,7 @@ def content_units(content_dir):
     return names
 
 
+@functools.lru_cache()
 def script_names(source):
     """The resource names the shipped mod's scripts have, by their hash: the compiled level only has the hashes."""
     names = {}
@@ -112,6 +114,16 @@ def script_names(source):
                 names[name_hash(name)] = name
 
     return names
+
+
+def ported(source, type_hash):
+    """This mod's name of a unit of the shipped mod's own that port_shipped_unit.py has ported, or None."""
+    name = script_names(source).get(type_hash)
+
+    if name and os.path.exists(os.path.join(MOD_DIR, mod_path(name) + '.unit')):
+        return mod_path(name)
+
+    return None
 
 
 def shipped_units(source):
@@ -173,6 +185,9 @@ def level_units(source, content_dir):
             units.append(placed(replaced['id'], game_units[u['type']], u['pos'], u['rot'], u['scl'], replaced.get('name', '')))
         elif u['type'] in game_units:
             units.append(placed(str(uuid.uuid5(convert_level.ID_NAMESPACE, '%016x' % u['id'])), game_units[u['type']],
+                                u['pos'], u['rot'], u['scl']))
+        elif ported(source, u['type']):
+            units.append(placed(str(uuid.uuid5(convert_level.ID_NAMESPACE, '%016x' % u['id'])), ported(source, u['type']),
                                 u['pos'], u['rot'], u['scl']))
         else:
             notes.append('Not placed: the shipped mod\'s own unit %s at %s.' % (

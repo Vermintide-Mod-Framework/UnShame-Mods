@@ -1,0 +1,87 @@
+lod = [
+	{
+		bounding_volume = "g_dwarf_cave_rock_wall_01"
+		name = "lod"
+		orientation = "g_dwarf_cave_rock_wall_01"
+		steps = [
+			{
+				renderables = [
+					"g_dwarf_cave_rock_wall_01"
+				]
+				visible_height_range = [
+					1
+					0.75
+				]
+			}
+			{
+				renderables = [
+					"g_dwarf_cave_rock_wall_01_LOD001"
+				]
+				visible_height_range = [
+					0.75
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_dwarf_cave_rock_wall_01_LOD002"
+				]
+				visible_height_range = [
+					0.5
+					0
+				]
+			}
+		]
+	}
+]
+materials = {
+	dwarf_cave_rock_wall = "units/materials/d/dwarf_rock_cave_wall_01_moss"
+}
+mesh = "levels/the_last_stronghold/units/festering/rock_boulder"
+renderables = {
+	g_dwarf_cave_rock_wall_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_dwarf_cave_rock_wall_01_LOD001 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_dwarf_cave_rock_wall_01_LOD002 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

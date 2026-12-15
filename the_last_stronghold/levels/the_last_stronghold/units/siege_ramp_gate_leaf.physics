@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "actor_8b510302"
+		node = "rp_helmgart_wall_gate_door_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_box"
+				template = "default"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
+]
