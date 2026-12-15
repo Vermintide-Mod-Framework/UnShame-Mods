@@ -1,5 +1,5 @@
 local M = {}
-local BANK = "wwise/lotr/Hornburg"
+local BANK = "wwise/the_last_stronghold/hornburg"
 local EVENT = "lotr_hornburg_blast"
 local requested = false
 local mod, running, bank_loaded, bank_warning

@@ -49,4 +49,7 @@ unit = [
 
 wwise_dep = [
 	"wwise/props_torches"
+	"wwise/the_last_stronghold/helms_deep_balrog"
+	"wwise/the_last_stronghold/helms_deep_siege"
+	"wwise/the_last_stronghold/hornburg"
 ]

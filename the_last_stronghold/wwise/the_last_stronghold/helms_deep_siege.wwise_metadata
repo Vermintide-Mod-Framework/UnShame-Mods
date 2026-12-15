@@ -1,0 +1,49 @@
+
+aux_buses = [
+]
+banks = {
+	Init = {
+		events = [
+		]
+	}
+	helms_deep_siege = {
+		events = [
+			"lotr_siege_orc_cry"
+			"lotr_siege_march"
+			"lotr_siege_march_stop"
+		]
+	}
+}
+buses = [
+]
+events = {
+	lotr_siege_orc_cry = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+	lotr_siege_march = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+	lotr_siege_march_stop = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+}
+parameters = [
+]
+state_groups = {
+}
+switch_groups = {
+}
+triggers = [
+]

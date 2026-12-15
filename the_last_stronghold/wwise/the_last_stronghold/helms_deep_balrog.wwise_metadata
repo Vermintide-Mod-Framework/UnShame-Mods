@@ -1,0 +1,57 @@
+
+aux_buses = [
+]
+banks = {
+	Init = {
+		events = [
+		]
+	}
+	helms_deep_balrog = {
+		events = [
+			"lotr_balrog_combat_roar"
+			"lotr_sauron_entrance_screech"
+			"lotr_balrog_charge_roar"
+			"lotr_balrog_arrival_roar"
+		]
+	}
+}
+buses = [
+]
+events = {
+	lotr_balrog_combat_roar = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+	lotr_sauron_entrance_screech = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+	lotr_balrog_charge_roar = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+	lotr_balrog_arrival_roar = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "3D"
+	}
+}
+parameters = [
+]
+state_groups = {
+}
+switch_groups = {
+}
+triggers = [
+]

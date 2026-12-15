@@ -1,5 +1,5 @@
 local Audio = {}
-local BANK = "wwise/lotr/HelmsDeepBalrog"
+local BANK = "wwise/the_last_stronghold/helms_deep_balrog"
 local ARRIVAL = "lotr_balrog_arrival_roar"
 local COMBAT = "lotr_balrog_combat_roar"
 local CHARGE = "lotr_balrog_charge_roar"

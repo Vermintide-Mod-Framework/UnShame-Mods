@@ -9,7 +9,8 @@
 		"externalize": false,
 		"include": [],
 		"include_with_levels": [
-			"levels/the_last_stronghold/units/**"
+			"levels/the_last_stronghold/units/**",
+			"wwise/the_last_stronghold/*.wwise_dep"
 		],
 		"exclude": [],
 		"packages": [

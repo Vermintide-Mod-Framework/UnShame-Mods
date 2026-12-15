@@ -1,0 +1,7 @@
+
+events = [
+	"lotr_balrog_combat_roar"
+	"lotr_sauron_entrance_screech"
+	"lotr_balrog_charge_roar"
+	"lotr_balrog_arrival_roar"
+]

@@ -1,7 +1,7 @@
 local M = {}
 local IDLE, MARCHING, CRYING, ATTACKING = 0, 1, 2, 3
 local PHASE_NAMES = {[IDLE] = "idle", [MARCHING] = "marching", [CRYING] = "war_cry", [ATTACKING] = "attacking"}
-local BANK = "wwise/lotr/HelmsDeepSiege"
+local BANK = "wwise/the_last_stronghold/helms_deep_siege"
 local HORDE = "enemy_horde_stinger"
 local WAYPOINT = "units/hub_elements/objective_unit"
 local CRY_SECONDS = 7.5
