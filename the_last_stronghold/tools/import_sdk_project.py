@@ -199,7 +199,21 @@ def level_units(source, content_dir):
     for p in project_left:
         notes.append('Not placed: %s at %s, which the shipped level doesn\'t have.' % (p['type'], p['pos']))
 
-    return units + spawn_points(source), notes
+    return named(units + spawn_points(source)), notes
+
+
+def named(units):
+    """The units, each unnamed one named after its type and a number: the level editor stops loading a level at a unit
+    with an empty name."""
+    counts = {}
+
+    for u in units:
+        if not u['name']:
+            base = u['type'].rsplit('/', 1)[1]
+            counts[base] = counts.get(base, 0) + 1
+            u['name'] = '%s_%d' % (base, counts[base])
+
+    return units
 
 
 def main():

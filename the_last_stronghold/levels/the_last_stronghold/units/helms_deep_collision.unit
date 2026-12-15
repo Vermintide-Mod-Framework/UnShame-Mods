@@ -1,4 +1,5 @@
 materials = {
+	default = "shaders/base/m_physics"
 }
 mesh = "levels/the_last_stronghold/units/helms_deep_collision"
 renderables = {

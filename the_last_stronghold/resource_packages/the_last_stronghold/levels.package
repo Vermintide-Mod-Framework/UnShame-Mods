@@ -60,8 +60,18 @@ particles = [
 	"fx/environment_smoke_rising_02"
 ]
 
+shading_environment = [
+	"levels/the_last_stronghold/environment/the_last_stronghold"
+]
+
 texture = [
-	"core/editor_slave/units/skydome/skydome"
+	"levels/the_last_stronghold/environment/textures/color_grading_map_0f38f0b5"
+	"levels/the_last_stronghold/environment/textures/global_diffuse_map_4d4c8c1f"
+	"levels/the_last_stronghold/environment/textures/global_diffuse_map_72c7bf6e"
+	"levels/the_last_stronghold/environment/textures/global_diffuse_map_a84a49a1"
+	"levels/the_last_stronghold/environment/textures/global_specular_map_6e00228a"
+	"levels/the_last_stronghold/environment/textures/global_specular_map_89da5bc6"
+	"levels/the_last_stronghold/environment/textures/global_specular_map_dbdf4d24"
 	"levels/the_last_stronghold/textures/balrog_boss_slot_20d717ec_df"
 	"levels/the_last_stronghold/textures/balrog_boss_slot_20d717ec_ma"
 	"levels/the_last_stronghold/textures/balrog_boss_slot_20d717ec_nm"

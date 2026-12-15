@@ -188,9 +188,10 @@ class Porter:
 
         data = self.resources.get((name_hash('material'), material_hash))
 
+        # A slot of the collision's meshes has no material at all: it gets the one the game's physics meshes have
         if data is None:
-            report.append('Slot %s has no material the bundle, the game or the project has' % slot_name)
-            return None
+            report.append('Slot %s has no material, so it has %s' % (slot_name, PHYSICS_MATERIAL))
+            return PHYSICS_MATERIAL
 
         name = slot_name if slot_name.startswith(('hd_', 'slot_')) else '%s_%s' % (unit_name, slot_name)
 
