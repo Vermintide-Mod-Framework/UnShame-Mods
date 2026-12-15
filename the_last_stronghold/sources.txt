@@ -1198,6 +1198,10 @@ units/materials/w/worn_wood_beams_01.material
 units/materials/w/worn_wood_beams_01_burning_torch.material
 units/materials/w/wpn_props_empire_01.material
 units/materials/w/wpn_rope_3p.material
+units/navigation/climb_units/climb_unit_edge.bsi
+units/navigation/climb_units/climb_unit_edge.flow
+units/navigation/climb_units/climb_unit_edge.flow_editor
+units/navigation/climb_units/climb_unit_edge.unit
 units/props/candles/generic_prop_wall_candle_02.bsi
 units/props/candles/generic_prop_wall_candle_02.flow
 units/props/candles/generic_prop_wall_candle_02.flow_editor

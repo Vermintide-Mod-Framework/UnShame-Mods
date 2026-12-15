@@ -755,7 +755,7 @@ local KEEP_STAIR_BLOCKS = {
 -- there to attack"). I read that as a complaint and had the host put any enemy found inside it back on the courtyard
 -- at the nearest of WELL_EXITS, every WELL_CHECK seconds. It was a request: on 2026-11-23, standing by the well, the
 -- user wrote "make sure enemies and bosses can get in here though please confirm". So WELL_KEEP_OUT_ON is false and
--- enemies get in and out by three climbs over the wall (siege_navigation.lua, WELL_CLIMBS); the rule is kept, off.
+-- enemies get in and out by three climbs over the wall (climb_unit_edge units in the level); the rule is kept, off.
 -- {x min, y min, z min, x max, y max, z max}; {x, y, z} on the walkable mesh.
 local WELL_KEEP_OUT = {11.55, -48.35, -4.6, 14.45, -45.35, -1.0}
 local WELL_EXITS = {
