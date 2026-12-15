@@ -11785,6 +11785,211 @@ editor_metadata = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
+		{
+			Cameras = {
+			}
+			Id = "e7ad0b15-f74d-597c-9404-c2a19ce2e995"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_thrown_ladder_01"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -68.9
+				Y = -49.86
+				Z = 28.75
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				lotr_window_ladder = 1
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "98477a5d-9aa8-53f8-9fa7-5ad1eeed6de7"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_thrown_ladder_02"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -63.6
+				Y = -49.86
+				Z = 28.75
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				lotr_window_ladder = 2
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "83d678f6-4a9d-544f-bd73-05859dc5f33f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_thrown_ladder_03"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -58.4
+				Y = -49.86
+				Z = 28.75
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				lotr_window_ladder = 3
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e7e250d0-db54-578d-990c-1bf41c9b54c3"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_thrown_ladder_04"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -67.047
+				Y = -8.457
+				Z = 16.77
+			}
+			Rot = {
+				W = 0.885367
+				X = 0
+				Y = 0
+				Z = -0.464893
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				lotr_window_ladder = 4
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "279a4838-193e-5262-9c3e-c8c3c4fc3c6f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_thrown_ladder_05"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -60.163
+				Y = -8.457
+				Z = 16.767
+			}
+			Rot = {
+				W = 0.911731
+				X = 0
+				Y = 0
+				Z = 0.410788
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				lotr_window_ladder = 5
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
 	]
 	Volumes = [
 	]
@@ -20577,6 +20782,161 @@ units = [
 			0
 			-0.079245
 			-0.996855
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			lotr_window_ladder = 1
+		}
+		id = "e7ad0b15-f74d-597c-9404-c2a19ce2e995"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_thrown_ladder_01"
+		pos = [
+			-68.9
+			-49.86
+			28.75
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			lotr_window_ladder = 2
+		}
+		id = "98477a5d-9aa8-53f8-9fa7-5ad1eeed6de7"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_thrown_ladder_02"
+		pos = [
+			-63.6
+			-49.86
+			28.75
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			lotr_window_ladder = 3
+		}
+		id = "83d678f6-4a9d-544f-bd73-05859dc5f33f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_thrown_ladder_03"
+		pos = [
+			-58.4
+			-49.86
+			28.75
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			lotr_window_ladder = 4
+		}
+		id = "e7e250d0-db54-578d-990c-1bf41c9b54c3"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_thrown_ladder_04"
+		pos = [
+			-67.047
+			-8.457
+			16.77
+		]
+		rot = [
+			0
+			0
+			-0.464893
+			0.885367
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			lotr_window_ladder = 5
+		}
+		id = "279a4838-193e-5262-9c3e-c8c3c4fc3c6f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_thrown_ladder_05"
+		pos = [
+			-60.163
+			-8.457
+			16.767
+		]
+		rot = [
+			0
+			0
+			0.410788
+			0.911731
 		]
 		scl = [
 			1

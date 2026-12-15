@@ -56,7 +56,6 @@ local LADDERS = {
       aim = {-60.22, -8.40, 17.22}, zone = {15.3, 17.9},
       low = {-61.104, -7.516, 7.715}, high = {-59.200, -9.200, 16.297}, ledge = {-60.163, -8.457, 16.767} },
 }
-local LADDER_BASE = 21000
 local ladder_wanted = {}
 
 -- Follow the retail Flow obstacle lifecycle at the actual world-space centre of the closed structure.
@@ -131,58 +130,45 @@ local function sync_climbs(visit, open)
     end)
 end
 
--- Add one ledge to the live navigation graph exactly as NavGraphSystem.init_nav_graphs does for a level ledge.
-local function add_ledge(system, index, kind, low, high, data, two_way, out)
-    data.is_bidirectional = two_way
-    system.smart_object_types[index] = kind
-    system.smart_object_data[index] = data
-    local points = {Vector3(low[1], low[2], low[3]), Vector3(high[1], high[2], high[3])}
-    local graph = GwNavGraph.create(system.nav_world, two_way, points, Colors.get("orange"), LAYER_ID_MAPPING[kind], index)
-    if not script_data.disable_crowd_dispersion then
-        GwNavWorld.register_all_navgraphedges_for_crowd_dispersion(system.nav_world, graph, 1, 100)
-    end
-    GwNavGraph.add_to_database(graph)
-    out[#out + 1] = {graph = graph, index = index}
-end
-
-local function remove_ledges(system, list)
-    for _, entry in ipairs(list) do
-        GwNavGraph.destroy(entry.graph)
-        system.smart_object_types[entry.index] = nil
-        system.smart_object_data[entry.index] = nil
-    end
-end
-
 local function graph_system(visit)
     local entity = Managers.state.entity
     local system = entity and entity:system("nav_graph_system")
     if system and system.nav_world == visit.world and LAYER_ID_MAPPING then return entity, system end
 end
 
--- The stair and ramp climbs, added once per visit inside the game's own safe navigation callback.
--- A window ladder's climb exists only while map_props.lua reports the ladder standing against the wall.
+-- The climb_unit_edge in the level that carries each thrown ladder's ledges, by its index in LADDERS.
+local CLIMB_UNIT = "units/navigation/climb_units/climb_unit_edge"
+
+local function ladder_units(system)
+    local units = {}
+    for _, unit in ipairs(World.units_by_resource(system.world, CLIMB_UNIT)) do
+        local index = Unit.get_data(unit, "lotr_window_ladder")
+        if index and system.unit_extension_data[unit] then units[index] = unit end
+    end
+    return units
+end
+
+-- Whether the unit's ledges are in the navigation world.
+local function ladder_up(system, unit)
+    local extension = system.unit_extension_data[unit]
+    return extension ~= nil and not extension.nav_graph_removed
+end
+
+-- A thrown ladder's ledges are in the navigation world only while map_props.lua reports the ladder standing against
+-- the wall.
 local function sync_window_ladders(visit)
     if visit.ladder_pending then return end
     local entity, system = graph_system(visit)
-    if not system or not LAYER_ID_MAPPING.ledges_with_fence then return end
-    visit.ladders = visit.ladders or {}
-    for i, spec in ipairs(LADDERS) do
+    if not system then return end
+    visit.ladder_units = visit.ladder_units or ladder_units(system)
+    for i, unit in pairs(visit.ladder_units) do
         local want = ladder_wanted[i] and true or false
-        if want ~= (visit.ladders[i] ~= nil) then
+        if Unit.alive(unit) and want ~= ladder_up(system, unit) then
             visit.ladder_pending = true
             entity:system("ai_navigation_system"):add_safe_navigation_callback(function()
                 visit.ladder_pending = nil
-                if visited ~= visit then return end
-                if want and not visit.ladders[i] then
-                    local list = {}
-                    add_ledge(system, LADDER_BASE + i, "ledges_with_fence", spec.low, spec.high,
-                        {is_on_edge = false, is_on_small_fence = false, ledge_position = spec.ledge,
-                         lotr_window_ladder = i}, false, list)
-                    visit.ladders[i] = list
-                elseif not want and visit.ladders[i] then
-                    remove_ledges(system, visit.ladders[i])
-                    visit.ladders[i] = nil
-                end
+                if visited ~= visit or not Unit.alive(unit) then return end
+                if want then system:add_nav_graph(unit) else system:remove_nav_graph(unit) end
             end)
             return
         end
@@ -190,11 +176,7 @@ local function sync_window_ladders(visit)
 end
 
 local function release_added(visit)
-    visit.ladder_pending = nil
-    local _, system = graph_system(visit)
-    if not system then return end
-    for _, list in pairs(visit.ladders or {}) do remove_ledges(system, list) end
-    visit.ladders = nil
+    visit.ladder_pending, visit.ladder_units = nil, nil
 end
 
 -- map_props.lua (on the host) reports whether each ladder stands against its wall.
@@ -204,7 +186,10 @@ end
 
 -- Whether a ladder stands and its climb is in the navigation world now (siege_army.lua sends fighters up it).
 function mod.helms_window_ladder_ready(index)
-    return ladder_wanted[index] == true and visited ~= nil and visited.ladders ~= nil and visited.ladders[index] ~= nil
+    if ladder_wanted[index] ~= true or not visited or not visited.ladder_units then return false end
+    local _, system = graph_system(visited)
+    local unit = visited.ladder_units[index]
+    return system ~= nil and unit ~= nil and Unit.alive(unit) and ladder_up(system, unit)
 end
 mod.helms_window_ladders = LADDERS
 
