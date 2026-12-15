@@ -219,13 +219,15 @@ def read_mesh(data, pos, vt2=False):
         raise ValueError('a batch goes past the triangles')
 
     # Only the triangles of a batch are drawn, and only those are kept. Some units have triangles in no batch.
-    drawn_indices, drawn_batches = [], []
+    drawn_indices, drawn_batches, drawn = [], [], []
 
-    for material, start, triangles in batches:
+    for k, (material, start, triangles) in enumerate(batches):
         if triangles:
             drawn_batches.append((material, len(drawn_indices) // 3, triangles))
             drawn_indices += indices[start * 3:(start + triangles) * 3]
+            drawn.append(k)
 
+    batch_count = len(batches)
     indices, batches = drawn_indices, drawn_batches
 
     bounds = data[pos:pos + 24]
@@ -234,8 +236,45 @@ def read_mesh(data, pos, vt2=False):
     slots = list(struct.unpack_from('<%dI' % slot_count, data, pos + 4))
     pos += 4 + 4 * slot_count
     mesh = {'channels': channels, 'vertices': vertices, 'indices': indices, 'batches': batches, 'bounds': bounds,
-            'slots': slots}
+            'slots': slots, 'batch_count': batch_count, 'drawn_batches': drawn}
     return mesh, pos
+
+
+def read_skins(data, pos, meshes):
+    """Reads the skins that follow Vermintide 2's meshes into the skinned meshes, as mesh['skin']: {'joints': [node
+    index], 'inv_binds': [4 by 4 matrix], 'sets': [[joint index] of each batch]}. Returns where they end. The skins are
+    their number and a skin for each skinned mesh, in order: the number of joints and their inverse bind matrices, the
+    number of joints and their nodes, and the number of the mesh's batches and for each the number and indices of the
+    joints its vertices' blend indices pick from. This was found by comparing skinned units with their .bsi files."""
+    skinned = [mesh for mesh in meshes if any(c[0] in SKIN_COMPONENTS for c in mesh['channels'])]
+    count = struct.unpack_from('<I', data, pos)[0]
+    pos += 4
+
+    if count != len(skinned):
+        raise ValueError('%d skins for %d skinned meshes' % (count, len(skinned)))
+
+    for mesh in skinned:
+        joint_count = struct.unpack_from('<I', data, pos)[0]
+        inv_binds = [list(struct.unpack_from('<16f', data, pos + 4 + 64 * k)) for k in range(joint_count)]
+        pos += 4 + 64 * joint_count
+        joint_count = struct.unpack_from('<I', data, pos)[0]
+        joints = list(struct.unpack_from('<%dI' % joint_count, data, pos + 4))
+        pos += 4 + 4 * joint_count
+        set_count = struct.unpack_from('<I', data, pos)[0]
+        pos += 4
+        sets = []
+
+        if set_count != mesh['batch_count']:
+            raise ValueError('%d joint sets for %d batches' % (set_count, mesh['batch_count']))
+
+        for _ in range(set_count):
+            count = struct.unpack_from('<I', data, pos)[0]
+            sets.append(list(struct.unpack_from('<%dI' % count, data, pos + 4)))
+            pos += 4 + 4 * count
+
+        mesh['skin'] = {'joints': joints, 'inv_binds': inv_binds, 'sets': [sets[k] for k in mesh['drawn_batches']]}
+
+    return pos
 
 
 def read_unit(data, unit_hash):
@@ -248,6 +287,9 @@ def read_unit(data, unit_hash):
     for _ in range(count):
         mesh, pos = read_mesh(data, pos, version == VT2_UNIT_VERSION)
         meshes.append(mesh)
+
+    if version == VT2_UNIT_VERSION:
+        pos = read_skins(data, pos, meshes)
 
     # The scene graph: the number of nodes, and the root's local transform, which has no rotation. It is looked for at
     # every byte, and a unit made of hundreds of meshes has as many nodes.
@@ -341,6 +383,7 @@ def _actors_at(data, pos, node_names):
 
             shape_type, material, shape_template = struct.unpack_from('<3I', data, pos)
             size = struct.unpack_from('<I', data, pos + 76)[0]
+            cooked = data[pos + 80:pos + 80 + size]
             pos += 80 + size
 
             if shape_type not in SHAPE_TYPES or pos + 4 > len(data):
@@ -353,7 +396,7 @@ def _actors_at(data, pos, node_names):
                 return None
 
             shapes.append({'type': SHAPE_TYPES[shape_type], 'material': material, 'template': shape_template,
-                           'node': shape_node})
+                           'node': shape_node, 'cooked': cooked})
 
         if pos + 25 > len(data):
             return None
@@ -365,9 +408,44 @@ def _actors_at(data, pos, node_names):
     return actors
 
 
+def cooked_hull(cooked):
+    """The points and polygons of a convex shape's cooked PhysX mesh: ([[x, y, z]], [(normal, [point index])]), or None
+    for another kind of cooked mesh. After the headers come the numbers of points, edges, polygons and polygon corners,
+    the points, the polygons (a plane, where its corners start and how many there are) and the corners."""
+    if cooked[:8] != b'NXS\x01CVXM' or cooked[16:24] != b'ICE\x01CLHL':
+        return None
+
+    point_count, _, polygon_count, corner_count = struct.unpack_from('<4I', cooked, 28)
+    pos = 44
+    points = [list(struct.unpack_from('<3f', cooked, pos + 12 * k)) for k in range(point_count)]
+    pos += 12 * point_count
+    polygons = [struct.unpack_from('<4fHBB', cooked, pos + 20 * k) for k in range(polygon_count)]
+    corners = cooked[pos + 20 * polygon_count:pos + 20 * polygon_count + corner_count]
+    return points, [(list(p[0:3]), list(corners[p[4]:p[4] + p[5]])) for p in polygons]
+
+
+def hull_geometry(points, polygons, material):
+    """A mesh of a convex hull's polygons, each a fan of triangles with the polygon's normal, as the game's units have
+    their physics meshes: positions and normals."""
+    position_indices, normal_indices = [], []
+
+    for k, (_, corners) in enumerate(polygons):
+        for c in range(1, len(corners) - 1):
+            position_indices += [corners[0], corners[c], corners[c + 1]]
+            normal_indices += [k, k, k]
+
+    triangles = len(position_indices) // 3
+    return {
+        'indices': {'size': len(position_indices), 'streams': [position_indices, normal_indices], 'type': 'TRIANGLE_LIST'},
+        'materials': [{'name': material, 'primitives': list(range(triangles))}],
+        'smoothing': [0] * triangles,
+        'streams': [stream('POSITION', 'CT_FLOAT3', points), stream('NORMAL', 'CT_FLOAT3', [n for n, _ in polygons])],
+    }
+
+
 def read_actors(data, unit_data):
     """The physics actors of a Vermintide 2 compiled unit: [{'name', 'template', 'node', 'enabled', 'shapes': [{'type',
-    'material', 'template', 'node'}]}], with the names as hash32. The list is the number of actors and the actors. An
+    'material', 'template', 'node', 'cooked'}]}], with the names as hash32. The list is the number of actors and the actors. An
     actor is its name, its template, its node, 0 and its number of shapes, then the shapes, 24 bytes and 1 if it is
     enabled. A shape is its type, its material, its template, a 4 by 4 matrix, the length of its cooked mesh, the cooked
     mesh, the node whose mesh it is, and the box's or capsule's size. The list is looked for after the scene graph, as the first place where a whole
@@ -630,14 +708,17 @@ def geometry(mesh, slot_names):
     streams = []
     components = [channel[0] for channel in mesh['channels']]
 
-    if any(component in SKIN_COMPONENTS for component in components):
-        raise ValueError('skinned meshes are not ported')
+    if any(component in SKIN_COMPONENTS for component in components) and 'skin' not in mesh:
+        raise ValueError('skinned meshes are only ported from Vermintide 2')
 
     # A mesh of positions only, as a collision mesh, is kept as it is
     if 4 not in components and 1 in components:
         streams.extend(box_mapping(mesh))
 
     for k, (component, channel_type, channel_set) in enumerate(mesh['channels']):
+        if component in SKIN_COMPONENTS:
+            continue
+
         floats, type_name = CHANNEL_TYPES[channel_type]
         values = [vertex[k] for vertex in mesh['vertices']]
 
@@ -651,6 +732,9 @@ def geometry(mesh, slot_names):
         else:
             streams.append(stream(COMPONENTS[component], type_name, values, channel_set))
 
+    if 'skin' in mesh:
+        streams.extend(skin_streams(mesh))
+
     materials = [{'name': slot_names[mesh['slots'][material]], 'primitives': list(range(start, start + triangles))}
                  for material, start, triangles in mesh['batches']]
     return {
@@ -659,6 +743,30 @@ def geometry(mesh, slot_names):
         'smoothing': [1] * (len(mesh['indices']) // 3),
         'streams': streams,
     }
+
+
+def skin_streams(mesh):
+    """The blend indices and weights of a skinned mesh's vertices, as the .bsi has them: indices into its skin's
+    joints. A vertex's compiled blend indices pick from the joints of its batch."""
+    components = [channel[0] for channel in mesh['channels']]
+    blend_indices, blend_weights = components.index(6), components.index(7)
+    sets = {}
+
+    for batch, (_, start, triangles) in enumerate(mesh['batches']):
+        joints = mesh['skin']['sets'][batch]
+
+        for vertex in mesh['indices'][start * 3:(start + triangles) * 3]:
+            if sets.setdefault(vertex, joints) != joints:
+                raise ValueError('a vertex is in batches with different joints')
+
+    indices = []
+
+    for k, vertex in enumerate(mesh['vertices']):
+        joints = sets.get(k, [0])
+        indices.append([joints[int(j)] if int(j) < len(joints) else 0 for j in vertex[blend_indices]])
+
+    return [stream('BLENDINDICES', 'CT_FLOAT4', indices),
+            stream('BLENDWEIGHTS', 'CT_FLOAT4', [vertex[blend_weights] for vertex in mesh['vertices']])]
 
 
 def stream(name, type_name, values, index=0):
