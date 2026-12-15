@@ -207964,19 +207964,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 26.626451
-				Y = 0.015705
-				Z = -2.273998
+				X = 2.397511
+				Y = -16.64908
+				Z = 4.066049
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.005151
-				X = -5.8E-05
-				Y = -0.012118
-				Z = 0.999913
+				W = -0.928697
+				X = 0.055901
+				Y = -0.022022
+				Z = 0.365941
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.295467
+			TranslationSpeed = 0.2954
 		}
 	}
 	Triggers = [

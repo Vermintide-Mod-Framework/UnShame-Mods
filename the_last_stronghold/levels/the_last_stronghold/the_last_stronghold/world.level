@@ -91,7 +91,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 85.402725
+			InterestPointDistance = 37.526768
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -100,16 +100,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -31.337929
-				Y = -59.285328
-				Z = 29.281454
+				X = 34.717823
+				Y = -7.000273
+				Z = 6.883502
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.861601
-				X = 0.013157
-				Y = -0.007747
-				Z = 0.507357
+				W = -0.025656
+				X = 0.008453
+				Y = -0.312816
+				Z = 0.94943
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.444444
@@ -11804,12 +11804,12 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -68.9
-				Y = -49.86
+				X = -68.900002
+				Y = -50.074997
 				Z = 28.75
 			}
 			Rot = {
-				W = 1
+				W = -1
 				X = 0
 				Y = 0
 				Z = 0
@@ -11821,6 +11821,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				lotr_window_ladder = 1
+				smart_object_id = "e7ad0b15-f74d-597c-9404-c2a19ce2e995"
 			}
 			StoryOverridePoses = {
 			}
@@ -11845,12 +11846,12 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -63.6
-				Y = -49.86
+				X = -63.599998
+				Y = -50.074997
 				Z = 28.75
 			}
 			Rot = {
-				W = 1
+				W = -1
 				X = 0
 				Y = 0
 				Z = 0
@@ -11862,6 +11863,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				lotr_window_ladder = 2
+				smart_object_id = "98477a5d-9aa8-53f8-9fa7-5ad1eeed6de7"
 			}
 			StoryOverridePoses = {
 			}
@@ -11886,12 +11888,12 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -58.4
-				Y = -49.86
+				X = -58.400002
+				Y = -50.074997
 				Z = 28.75
 			}
 			Rot = {
-				W = 1
+				W = -1
 				X = 0
 				Y = 0
 				Z = 0
@@ -11903,6 +11905,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				lotr_window_ladder = 3
+				smart_object_id = "83d678f6-4a9d-544f-bd73-05859dc5f33f"
 			}
 			StoryOverridePoses = {
 			}
@@ -11927,15 +11930,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -67.047
-				Y = -8.457
+				X = -67.046997
+				Y = -8.671997
 				Z = 16.77
 			}
 			Rot = {
-				W = 0.885367
+				W = -0.885367
 				X = 0
 				Y = 0
-				Z = -0.464893
+				Z = 0.464893
 			}
 			Scl = {
 				X = 1
@@ -11968,15 +11971,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -60.163
-				Y = -8.457
+				X = -60.162998
+				Y = -8.671997
 				Z = 16.767
 			}
 			Rot = {
-				W = 0.911731
+				W = -0.911731
 				X = 0
 				Y = 0
-				Z = 0.410788
+				Z = -0.410788
 			}
 			Scl = {
 				X = 1
@@ -20795,6 +20798,7 @@ units = [
 		}
 		data = {
 			lotr_window_ladder = 1
+			smart_object_id = "e7ad0b15-f74d-597c-9404-c2a19ce2e995"
 		}
 		id = "e7ad0b15-f74d-597c-9404-c2a19ce2e995"
 		lights = {
@@ -20804,15 +20808,15 @@ units = [
 		}
 		name = "climb_unit_edge_thrown_ladder_01"
 		pos = [
-			-68.9
-			-49.86
+			-68.900002
+			-50.074997
 			28.75
 		]
 		rot = [
 			0
 			0
 			0
-			1
+			-1
 		]
 		scl = [
 			1
@@ -20826,6 +20830,7 @@ units = [
 		}
 		data = {
 			lotr_window_ladder = 2
+			smart_object_id = "98477a5d-9aa8-53f8-9fa7-5ad1eeed6de7"
 		}
 		id = "98477a5d-9aa8-53f8-9fa7-5ad1eeed6de7"
 		lights = {
@@ -20835,15 +20840,15 @@ units = [
 		}
 		name = "climb_unit_edge_thrown_ladder_02"
 		pos = [
-			-63.6
-			-49.86
+			-63.599998
+			-50.074997
 			28.75
 		]
 		rot = [
 			0
 			0
 			0
-			1
+			-1
 		]
 		scl = [
 			1
@@ -20857,6 +20862,7 @@ units = [
 		}
 		data = {
 			lotr_window_ladder = 3
+			smart_object_id = "83d678f6-4a9d-544f-bd73-05859dc5f33f"
 		}
 		id = "83d678f6-4a9d-544f-bd73-05859dc5f33f"
 		lights = {
@@ -20866,15 +20872,15 @@ units = [
 		}
 		name = "climb_unit_edge_thrown_ladder_03"
 		pos = [
-			-58.4
-			-49.86
+			-58.400002
+			-50.074997
 			28.75
 		]
 		rot = [
 			0
 			0
 			0
-			1
+			-1
 		]
 		scl = [
 			1
@@ -20897,15 +20903,15 @@ units = [
 		}
 		name = "climb_unit_edge_thrown_ladder_04"
 		pos = [
-			-67.047
-			-8.457
+			-67.046997
+			-8.671997
 			16.77
 		]
 		rot = [
 			0
 			0
-			-0.464893
-			0.885367
+			0.464893
+			-0.885367
 		]
 		scl = [
 			1
@@ -20928,15 +20934,15 @@ units = [
 		}
 		name = "climb_unit_edge_thrown_ladder_05"
 		pos = [
-			-60.163
-			-8.457
+			-60.162998
+			-8.671997
 			16.767
 		]
 		rot = [
 			0
 			0
-			0.410788
-			0.911731
+			-0.410788
+			-0.911731
 		]
 		scl = [
 			1

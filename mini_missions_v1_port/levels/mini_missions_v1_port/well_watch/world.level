@@ -173063,6 +173063,8 @@ editor_metadata = {
 			ScriptData = {
 				allow_ranged_damage = false
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/inn/props_generic_bottle_06"
 		}
 	]
