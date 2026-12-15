@@ -2,7 +2,8 @@
 
 The source has the SDK project of 17 Nov 2026 and the shipped mod's compiled bundles. The project's units, materials and
 textures are copied to levels/the_last_stronghold, where vmb links them into the Content for the editor, and their paths
-are changed to match. The level is the project's level, with what the shipped level has besides: game units it places,
+are changed to match. The architecture and the collision are newer in the shipped mod: port_shipped_unit.py writes
+them after this. The level is the project's level, with what the shipped level has besides: game units it places,
 and a chair the project has its own unit for. Units of the shipped mod's own that the project doesn't have are listed,
 not placed. The players start where the shipped mod's source_starts.lua puts them.
 
@@ -38,18 +39,11 @@ FOLDERS = {
 }
 
 # The project's files that are brought in. The UI atlas was for the shipped mod's own map entry, which Custom Missions
-# does instead.
+# does instead. The architecture and the collision are the shipped ones, which port_shipped_unit.py writes.
 FILES = [
-    'units/lotr/helms_deep/helms_deep_architecture.fbx',
-    'units/lotr/helms_deep/helms_deep_architecture.unit',
-    'units/lotr/helms_deep/helms_deep_architecture.physics',
-    'units/lotr/helms_deep/helms_deep_collision.fbx',
-    'units/lotr/helms_deep/helms_deep_collision.unit',
-    'units/lotr/helms_deep/helms_deep_collision.physics',
     'units/lotr/helms_deep/helms_deep_moonlight.fbx',
     'units/lotr/helms_deep/helms_deep_moonlight.unit',
     'materials/lotr/helms_deep_isengard_banner.material',
-    'materials/lotr/helms_deep_rain_mud.material',
     'materials/lotr/helms_deep_rohan_banners.material',
     'materials/lotr/helms_deep_source_rock_world.material',
     'textures/lotr/helms_deep_isengard_banner.png',

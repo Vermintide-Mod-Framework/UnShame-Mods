@@ -1,3619 +1,3647 @@
-{
-  "actors": [
-    {
-      "name": "col_world_geometry",
-      "node": "col_world_geometry",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_world_geometry",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_136596",
-      "node": "col_func_brush_136596",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_136596",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_KillObjectsWhenGearUp_001",
-      "node": "col_KillObjectsWhenGearUp_001",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_KillObjectsWhenGearUp_001",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_665625",
-      "node": "col_func_brush_665625",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_665625",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_606701",
-      "node": "col_func_brush_606701",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_606701",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_607184",
-      "node": "col_func_brush_607184",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_607184",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_606508",
-      "node": "col_func_brush_606508",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_606508",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_625578",
-      "node": "col_func_brush_625578",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_625578",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_1547113",
-      "node": "col_func_brush_1547113",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_1547113",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_1581843",
-      "node": "col_func_brush_1581843",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_1581843",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_1581994",
-      "node": "col_func_brush_1581994",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_1581994",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_2640655",
-      "node": "col_func_brush_2640655",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_2640655",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_brush_2643133",
-      "node": "col_func_brush_2643133",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_brush_2643133",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_HallDoor2",
-      "node": "col_HallDoor2",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_HallDoor2",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_HallDoor1",
-      "node": "col_HallDoor1",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_HallDoor1",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_door_rotating_322931",
-      "node": "col_func_door_rotating_322931",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_door_rotating_322931",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_332283",
-      "node": "col_func_breakable_332283",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_332283",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_332515",
-      "node": "col_func_breakable_332515",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_332515",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_332528",
-      "node": "col_func_breakable_332528",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_332528",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_332564",
-      "node": "col_func_breakable_332564",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_332564",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_332576",
-      "node": "col_func_breakable_332576",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_332576",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_332585",
-      "node": "col_func_breakable_332585",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_332585",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_gate_store_hay_infill",
-      "node": "col_gate_store_hay_infill",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_gate_store_hay_infill",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_KillObjectsWhenGearUp",
-      "node": "col_KillObjectsWhenGearUp",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_KillObjectsWhenGearUp",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_hall_hay_infill",
-      "node": "col_hall_hay_infill",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_hall_hay_infill",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_func_breakable_1006650",
-      "node": "col_func_breakable_1006650",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_func_breakable_1006650",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_KillObjectsWhenGearUp_002",
-      "node": "col_KillObjectsWhenGearUp_002",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_KillObjectsWhenGearUp_002",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_gate",
-      "node": "col_gate",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_gate",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_door_tower",
-      "node": "col_door_tower",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_door_tower",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_wall",
-      "node": "col_wall",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_wall",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_block_platform",
-      "node": "col_block_platform",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_block_platform",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7987",
-      "node": "col_helms_deep_r26_disp_7987",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7987",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7988",
-      "node": "col_helms_deep_r26_disp_7988",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7988",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7989",
-      "node": "col_helms_deep_r26_disp_7989",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7989",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7990",
-      "node": "col_helms_deep_r26_disp_7990",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7990",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7991",
-      "node": "col_helms_deep_r26_disp_7991",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7991",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7992",
-      "node": "col_helms_deep_r26_disp_7992",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7992",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7993",
-      "node": "col_helms_deep_r26_disp_7993",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7993",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7994",
-      "node": "col_helms_deep_r26_disp_7994",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7994",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7995",
-      "node": "col_helms_deep_r26_disp_7995",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7995",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7996",
-      "node": "col_helms_deep_r26_disp_7996",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7996",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7997",
-      "node": "col_helms_deep_r26_disp_7997",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7997",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7998",
-      "node": "col_helms_deep_r26_disp_7998",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7998",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_7999",
-      "node": "col_helms_deep_r26_disp_7999",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_7999",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8000",
-      "node": "col_helms_deep_r26_disp_8000",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8000",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8001",
-      "node": "col_helms_deep_r26_disp_8001",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8001",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8002",
-      "node": "col_helms_deep_r26_disp_8002",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8002",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8003",
-      "node": "col_helms_deep_r26_disp_8003",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8003",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8004",
-      "node": "col_helms_deep_r26_disp_8004",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8004",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8005",
-      "node": "col_helms_deep_r26_disp_8005",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8005",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8006",
-      "node": "col_helms_deep_r26_disp_8006",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8006",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8007",
-      "node": "col_helms_deep_r26_disp_8007",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8007",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8008",
-      "node": "col_helms_deep_r26_disp_8008",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8008",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8009",
-      "node": "col_helms_deep_r26_disp_8009",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8009",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8010",
-      "node": "col_helms_deep_r26_disp_8010",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8010",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8011",
-      "node": "col_helms_deep_r26_disp_8011",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8011",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8012",
-      "node": "col_helms_deep_r26_disp_8012",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8012",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8013",
-      "node": "col_helms_deep_r26_disp_8013",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8013",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8014",
-      "node": "col_helms_deep_r26_disp_8014",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8014",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8015",
-      "node": "col_helms_deep_r26_disp_8015",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8015",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8016",
-      "node": "col_helms_deep_r26_disp_8016",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8016",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8017",
-      "node": "col_helms_deep_r26_disp_8017",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8017",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8018",
-      "node": "col_helms_deep_r26_disp_8018",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8018",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8019",
-      "node": "col_helms_deep_r26_disp_8019",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8019",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8020",
-      "node": "col_helms_deep_r26_disp_8020",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8020",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8021",
-      "node": "col_helms_deep_r26_disp_8021",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8021",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8022",
-      "node": "col_helms_deep_r26_disp_8022",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8022",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8023",
-      "node": "col_helms_deep_r26_disp_8023",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8023",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8024",
-      "node": "col_helms_deep_r26_disp_8024",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8024",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8027",
-      "node": "col_helms_deep_r26_disp_8027",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8027",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8028",
-      "node": "col_helms_deep_r26_disp_8028",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8028",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8029",
-      "node": "col_helms_deep_r26_disp_8029",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8029",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8030",
-      "node": "col_helms_deep_r26_disp_8030",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8030",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8031",
-      "node": "col_helms_deep_r26_disp_8031",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8031",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8032",
-      "node": "col_helms_deep_r26_disp_8032",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8032",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8033",
-      "node": "col_helms_deep_r26_disp_8033",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8033",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8034",
-      "node": "col_helms_deep_r26_disp_8034",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8034",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8035",
-      "node": "col_helms_deep_r26_disp_8035",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8035",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8036",
-      "node": "col_helms_deep_r26_disp_8036",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8036",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8037",
-      "node": "col_helms_deep_r26_disp_8037",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8037",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8038",
-      "node": "col_helms_deep_r26_disp_8038",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8038",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8039",
-      "node": "col_helms_deep_r26_disp_8039",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8039",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8040",
-      "node": "col_helms_deep_r26_disp_8040",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8040",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8041",
-      "node": "col_helms_deep_r26_disp_8041",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8041",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8042",
-      "node": "col_helms_deep_r26_disp_8042",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8042",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8043",
-      "node": "col_helms_deep_r26_disp_8043",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8043",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8044",
-      "node": "col_helms_deep_r26_disp_8044",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8044",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8045",
-      "node": "col_helms_deep_r26_disp_8045",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8045",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8046",
-      "node": "col_helms_deep_r26_disp_8046",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8046",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8047",
-      "node": "col_helms_deep_r26_disp_8047",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8047",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8048",
-      "node": "col_helms_deep_r26_disp_8048",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8048",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8049",
-      "node": "col_helms_deep_r26_disp_8049",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8049",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8050",
-      "node": "col_helms_deep_r26_disp_8050",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8050",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8051",
-      "node": "col_helms_deep_r26_disp_8051",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8051",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8052",
-      "node": "col_helms_deep_r26_disp_8052",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8052",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8053",
-      "node": "col_helms_deep_r26_disp_8053",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8053",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8054",
-      "node": "col_helms_deep_r26_disp_8054",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8054",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8055",
-      "node": "col_helms_deep_r26_disp_8055",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8055",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8056",
-      "node": "col_helms_deep_r26_disp_8056",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8056",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8057",
-      "node": "col_helms_deep_r26_disp_8057",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8057",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8058",
-      "node": "col_helms_deep_r26_disp_8058",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8058",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8059",
-      "node": "col_helms_deep_r26_disp_8059",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8059",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8060",
-      "node": "col_helms_deep_r26_disp_8060",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8060",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8061",
-      "node": "col_helms_deep_r26_disp_8061",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8061",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8062",
-      "node": "col_helms_deep_r26_disp_8062",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8062",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8063",
-      "node": "col_helms_deep_r26_disp_8063",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8063",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8064",
-      "node": "col_helms_deep_r26_disp_8064",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8064",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8065",
-      "node": "col_helms_deep_r26_disp_8065",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8065",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8066",
-      "node": "col_helms_deep_r26_disp_8066",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8066",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8067",
-      "node": "col_helms_deep_r26_disp_8067",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8067",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8068",
-      "node": "col_helms_deep_r26_disp_8068",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8068",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8069",
-      "node": "col_helms_deep_r26_disp_8069",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8069",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8070",
-      "node": "col_helms_deep_r26_disp_8070",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8070",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8071",
-      "node": "col_helms_deep_r26_disp_8071",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8071",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8072",
-      "node": "col_helms_deep_r26_disp_8072",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8072",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8073",
-      "node": "col_helms_deep_r26_disp_8073",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8073",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8074",
-      "node": "col_helms_deep_r26_disp_8074",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8074",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8075",
-      "node": "col_helms_deep_r26_disp_8075",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8075",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8076",
-      "node": "col_helms_deep_r26_disp_8076",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8076",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8077",
-      "node": "col_helms_deep_r26_disp_8077",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8077",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8078",
-      "node": "col_helms_deep_r26_disp_8078",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8078",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8079",
-      "node": "col_helms_deep_r26_disp_8079",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8079",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8080",
-      "node": "col_helms_deep_r26_disp_8080",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8080",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8081",
-      "node": "col_helms_deep_r26_disp_8081",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8081",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8082",
-      "node": "col_helms_deep_r26_disp_8082",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8082",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8083",
-      "node": "col_helms_deep_r26_disp_8083",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8083",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8084",
-      "node": "col_helms_deep_r26_disp_8084",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8084",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8085",
-      "node": "col_helms_deep_r26_disp_8085",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8085",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8086",
-      "node": "col_helms_deep_r26_disp_8086",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8086",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8087",
-      "node": "col_helms_deep_r26_disp_8087",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8087",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8088",
-      "node": "col_helms_deep_r26_disp_8088",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8088",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8089",
-      "node": "col_helms_deep_r26_disp_8089",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8089",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8090",
-      "node": "col_helms_deep_r26_disp_8090",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8090",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8091",
-      "node": "col_helms_deep_r26_disp_8091",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8091",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8092",
-      "node": "col_helms_deep_r26_disp_8092",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8092",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8093",
-      "node": "col_helms_deep_r26_disp_8093",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8093",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8094",
-      "node": "col_helms_deep_r26_disp_8094",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8094",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8095",
-      "node": "col_helms_deep_r26_disp_8095",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8095",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8096",
-      "node": "col_helms_deep_r26_disp_8096",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8096",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8097",
-      "node": "col_helms_deep_r26_disp_8097",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8097",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8098",
-      "node": "col_helms_deep_r26_disp_8098",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8098",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8099",
-      "node": "col_helms_deep_r26_disp_8099",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8099",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8100",
-      "node": "col_helms_deep_r26_disp_8100",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8100",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8101",
-      "node": "col_helms_deep_r26_disp_8101",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8101",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8102",
-      "node": "col_helms_deep_r26_disp_8102",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8102",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8103",
-      "node": "col_helms_deep_r26_disp_8103",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8103",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8104",
-      "node": "col_helms_deep_r26_disp_8104",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8104",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8105",
-      "node": "col_helms_deep_r26_disp_8105",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8105",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8106",
-      "node": "col_helms_deep_r26_disp_8106",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8106",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8107",
-      "node": "col_helms_deep_r26_disp_8107",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8107",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8108",
-      "node": "col_helms_deep_r26_disp_8108",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8108",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8109",
-      "node": "col_helms_deep_r26_disp_8109",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8109",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8110",
-      "node": "col_helms_deep_r26_disp_8110",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8110",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8111",
-      "node": "col_helms_deep_r26_disp_8111",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8111",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8112",
-      "node": "col_helms_deep_r26_disp_8112",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8112",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8113",
-      "node": "col_helms_deep_r26_disp_8113",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8113",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8114",
-      "node": "col_helms_deep_r26_disp_8114",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8114",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8115",
-      "node": "col_helms_deep_r26_disp_8115",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8115",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8116",
-      "node": "col_helms_deep_r26_disp_8116",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8116",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8117",
-      "node": "col_helms_deep_r26_disp_8117",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8117",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8118",
-      "node": "col_helms_deep_r26_disp_8118",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8118",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8119",
-      "node": "col_helms_deep_r26_disp_8119",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8119",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8120",
-      "node": "col_helms_deep_r26_disp_8120",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8120",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8121",
-      "node": "col_helms_deep_r26_disp_8121",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8121",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8122",
-      "node": "col_helms_deep_r26_disp_8122",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8122",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8123",
-      "node": "col_helms_deep_r26_disp_8123",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8123",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8124",
-      "node": "col_helms_deep_r26_disp_8124",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8124",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8125",
-      "node": "col_helms_deep_r26_disp_8125",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8125",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8126",
-      "node": "col_helms_deep_r26_disp_8126",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8126",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8127",
-      "node": "col_helms_deep_r26_disp_8127",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8127",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8128",
-      "node": "col_helms_deep_r26_disp_8128",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8128",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8129",
-      "node": "col_helms_deep_r26_disp_8129",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8129",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8130",
-      "node": "col_helms_deep_r26_disp_8130",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8130",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8131",
-      "node": "col_helms_deep_r26_disp_8131",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8131",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8132",
-      "node": "col_helms_deep_r26_disp_8132",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8132",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8133",
-      "node": "col_helms_deep_r26_disp_8133",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8133",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8134",
-      "node": "col_helms_deep_r26_disp_8134",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8134",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8135",
-      "node": "col_helms_deep_r26_disp_8135",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8135",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8136",
-      "node": "col_helms_deep_r26_disp_8136",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8136",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8137",
-      "node": "col_helms_deep_r26_disp_8137",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8137",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8138",
-      "node": "col_helms_deep_r26_disp_8138",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8138",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8139",
-      "node": "col_helms_deep_r26_disp_8139",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8139",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8140",
-      "node": "col_helms_deep_r26_disp_8140",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8140",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8141",
-      "node": "col_helms_deep_r26_disp_8141",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8141",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8142",
-      "node": "col_helms_deep_r26_disp_8142",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8142",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8143",
-      "node": "col_helms_deep_r26_disp_8143",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8143",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8144",
-      "node": "col_helms_deep_r26_disp_8144",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8144",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8145",
-      "node": "col_helms_deep_r26_disp_8145",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8145",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8146",
-      "node": "col_helms_deep_r26_disp_8146",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8146",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8147",
-      "node": "col_helms_deep_r26_disp_8147",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8147",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8148",
-      "node": "col_helms_deep_r26_disp_8148",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8148",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8149",
-      "node": "col_helms_deep_r26_disp_8149",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8149",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8150",
-      "node": "col_helms_deep_r26_disp_8150",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8150",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8151",
-      "node": "col_helms_deep_r26_disp_8151",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8151",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8152",
-      "node": "col_helms_deep_r26_disp_8152",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8152",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8153",
-      "node": "col_helms_deep_r26_disp_8153",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8153",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8154",
-      "node": "col_helms_deep_r26_disp_8154",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8154",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8155",
-      "node": "col_helms_deep_r26_disp_8155",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8155",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8156",
-      "node": "col_helms_deep_r26_disp_8156",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8156",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8157",
-      "node": "col_helms_deep_r26_disp_8157",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8157",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8158",
-      "node": "col_helms_deep_r26_disp_8158",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8158",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8159",
-      "node": "col_helms_deep_r26_disp_8159",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8159",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8160",
-      "node": "col_helms_deep_r26_disp_8160",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8160",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8161",
-      "node": "col_helms_deep_r26_disp_8161",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8161",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8162",
-      "node": "col_helms_deep_r26_disp_8162",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8162",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8163",
-      "node": "col_helms_deep_r26_disp_8163",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8163",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8164",
-      "node": "col_helms_deep_r26_disp_8164",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8164",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8165",
-      "node": "col_helms_deep_r26_disp_8165",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8165",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_helms_deep_r26_disp_8166",
-      "node": "col_helms_deep_r26_disp_8166",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_helms_deep_r26_disp_8166",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_deeping_wall_west",
-      "node": "col_native_stair_deeping_wall_west",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_deeping_wall_west",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_deeping_wall_east",
-      "node": "col_native_stair_deeping_wall_east",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_deeping_wall_east",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_deeping_wall_lookout",
-      "node": "col_native_stair_deeping_wall_lookout",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_deeping_wall_lookout",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_cliff_stair",
-      "node": "col_native_stair_cliff_stair",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_cliff_stair",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_great_hall",
-      "node": "col_native_stair_great_hall",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_great_hall",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_courtyard",
-      "node": "col_native_stair_courtyard",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_courtyard",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_courtyard_upper_lip",
-      "node": "col_native_stair_courtyard_upper_lip",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_courtyard_upper_lip",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_east_gate_tower",
-      "node": "col_native_stair_east_gate_tower",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_east_gate_tower",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_west_gate_tower",
-      "node": "col_native_stair_west_gate_tower",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_west_gate_tower",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_outer_battlement",
-      "node": "col_native_stair_outer_battlement",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_outer_battlement",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_hornburg_tower",
-      "node": "col_native_stair_hornburg_tower",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_hornburg_tower",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_centre_west",
-      "node": "col_native_stair_lookout_centre_west",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_centre_west",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_centre_east",
-      "node": "col_native_stair_lookout_centre_east",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_centre_east",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_centre_front",
-      "node": "col_native_stair_lookout_centre_front",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_centre_front",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_west_west",
-      "node": "col_native_stair_lookout_west_west",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_west_west",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_west_east",
-      "node": "col_native_stair_lookout_west_east",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_west_east",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_west_front",
-      "node": "col_native_stair_lookout_west_front",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_west_front",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_east_west",
-      "node": "col_native_stair_lookout_east_west",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_east_west",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_east_east",
-      "node": "col_native_stair_lookout_east_east",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_east_east",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_native_stair_lookout_east_front",
-      "node": "col_native_stair_lookout_east_front",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_native_stair_lookout_east_front",
-          "type": "mesh",
-          "material": "default",
-          "template": "simple"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_footing_deeping_wall_west",
-      "node": "col_polish_footing_deeping_wall_west",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_footing_deeping_wall_west",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_footing_deeping_wall_east",
-      "node": "col_polish_footing_deeping_wall_east",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_footing_deeping_wall_east",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_footing_cliff_stair",
-      "node": "col_polish_footing_cliff_stair",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_footing_cliff_stair",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_arch_spandrel",
-      "node": "col_polish_arch_spandrel",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_arch_spandrel",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_parapet_ramp_outer",
-      "node": "col_polish_parapet_ramp_outer",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_parapet_ramp_outer",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_parapet_ramp_inner",
-      "node": "col_polish_parapet_ramp_inner",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_parapet_ramp_inner",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_parapet_outer",
-      "node": "col_polish_parapet_outer",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_parapet_outer",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_parapet_inner",
-      "node": "col_polish_parapet_inner",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_parapet_inner",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_parapet_lookout",
-      "node": "col_polish_parapet_lookout",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_parapet_lookout",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_parapet_upper_east",
-      "node": "col_polish_parapet_upper_east",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_parapet_upper_east",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_gate_ramp_joint",
-      "node": "col_polish_gate_ramp_joint",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_gate_ramp_joint",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    },
-    {
-      "name": "col_polish_east_ramp_crest",
-      "node": "col_polish_east_ramp_crest",
-      "enabled": true,
-      "mass": 0,
-      "template": "static",
-      "shapes": [
-        {
-          "shape": "col_polish_east_ramp_crest",
-          "type": "mesh",
-          "material": "default",
-          "template": "default"
-        }
-      ]
-    }
-  ]
-}
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "col_world_geometry"
+		node = "col_world_geometry"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_world_geometry"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_136596"
+		node = "col_func_brush_136596"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_136596"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_KillObjectsWhenGearUp_001"
+		node = "col_KillObjectsWhenGearUp_001"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_KillObjectsWhenGearUp_001"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_665625"
+		node = "col_func_brush_665625"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_665625"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_606701"
+		node = "col_func_brush_606701"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_606701"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_607184"
+		node = "col_func_brush_607184"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_607184"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_606508"
+		node = "col_func_brush_606508"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_606508"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_625578"
+		node = "col_func_brush_625578"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_625578"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_1547113"
+		node = "col_func_brush_1547113"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_1547113"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_1581843"
+		node = "col_func_brush_1581843"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_1581843"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_1581994"
+		node = "col_func_brush_1581994"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_1581994"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_2640655"
+		node = "col_func_brush_2640655"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_2640655"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_brush_2643133"
+		node = "col_func_brush_2643133"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_brush_2643133"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_HallDoor2"
+		node = "col_HallDoor2"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_HallDoor2"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_HallDoor1"
+		node = "col_HallDoor1"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_HallDoor1"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_door_rotating_322931"
+		node = "col_func_door_rotating_322931"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_door_rotating_322931"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_332283"
+		node = "col_func_breakable_332283"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_332283"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_332515"
+		node = "col_func_breakable_332515"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_332515"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_332528"
+		node = "col_func_breakable_332528"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_332528"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_332564"
+		node = "col_func_breakable_332564"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_332564"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_332576"
+		node = "col_func_breakable_332576"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_332576"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_332585"
+		node = "col_func_breakable_332585"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_332585"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_gate_store_hay_infill"
+		node = "col_gate_store_hay_infill"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_gate_store_hay_infill"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_KillObjectsWhenGearUp"
+		node = "col_KillObjectsWhenGearUp"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_KillObjectsWhenGearUp"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_hall_hay_infill"
+		node = "col_hall_hay_infill"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_hall_hay_infill"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_func_breakable_1006650"
+		node = "col_func_breakable_1006650"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_func_breakable_1006650"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_KillObjectsWhenGearUp_002"
+		node = "col_KillObjectsWhenGearUp_002"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_KillObjectsWhenGearUp_002"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_door_tower"
+		node = "col_door_tower"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_door_tower"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_block_platform"
+		node = "col_block_platform"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_block_platform"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7987"
+		node = "col_helms_deep_r26_disp_7987"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7987"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7988"
+		node = "col_helms_deep_r26_disp_7988"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7988"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7989"
+		node = "col_helms_deep_r26_disp_7989"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7989"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7990"
+		node = "col_helms_deep_r26_disp_7990"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7990"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7991"
+		node = "col_helms_deep_r26_disp_7991"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7991"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7992"
+		node = "col_helms_deep_r26_disp_7992"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7992"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7993"
+		node = "col_helms_deep_r26_disp_7993"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7993"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7994"
+		node = "col_helms_deep_r26_disp_7994"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7994"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7995"
+		node = "col_helms_deep_r26_disp_7995"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7995"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7996"
+		node = "col_helms_deep_r26_disp_7996"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7996"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7997"
+		node = "col_helms_deep_r26_disp_7997"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7997"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7998"
+		node = "col_helms_deep_r26_disp_7998"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7998"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_7999"
+		node = "col_helms_deep_r26_disp_7999"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_7999"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8000"
+		node = "col_helms_deep_r26_disp_8000"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8000"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8001"
+		node = "col_helms_deep_r26_disp_8001"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8001"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8002"
+		node = "col_helms_deep_r26_disp_8002"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8002"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8003"
+		node = "col_helms_deep_r26_disp_8003"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8003"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8004"
+		node = "col_helms_deep_r26_disp_8004"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8004"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8005"
+		node = "col_helms_deep_r26_disp_8005"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8005"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8006"
+		node = "col_helms_deep_r26_disp_8006"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8006"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8007"
+		node = "col_helms_deep_r26_disp_8007"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8007"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8008"
+		node = "col_helms_deep_r26_disp_8008"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8008"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8009"
+		node = "col_helms_deep_r26_disp_8009"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8009"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8010"
+		node = "col_helms_deep_r26_disp_8010"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8010"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8011"
+		node = "col_helms_deep_r26_disp_8011"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8011"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8012"
+		node = "col_helms_deep_r26_disp_8012"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8012"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8013"
+		node = "col_helms_deep_r26_disp_8013"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8013"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8014"
+		node = "col_helms_deep_r26_disp_8014"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8014"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8015"
+		node = "col_helms_deep_r26_disp_8015"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8015"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8016"
+		node = "col_helms_deep_r26_disp_8016"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8016"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8017"
+		node = "col_helms_deep_r26_disp_8017"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8017"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8018"
+		node = "col_helms_deep_r26_disp_8018"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8018"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8019"
+		node = "col_helms_deep_r26_disp_8019"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8019"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8020"
+		node = "col_helms_deep_r26_disp_8020"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8020"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8021"
+		node = "col_helms_deep_r26_disp_8021"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8021"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8022"
+		node = "col_helms_deep_r26_disp_8022"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8022"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8023"
+		node = "col_helms_deep_r26_disp_8023"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8023"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8024"
+		node = "col_helms_deep_r26_disp_8024"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8024"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8027"
+		node = "col_helms_deep_r26_disp_8027"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8027"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8028"
+		node = "col_helms_deep_r26_disp_8028"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8028"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8029"
+		node = "col_helms_deep_r26_disp_8029"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8029"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8030"
+		node = "col_helms_deep_r26_disp_8030"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8030"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8031"
+		node = "col_helms_deep_r26_disp_8031"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8031"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8032"
+		node = "col_helms_deep_r26_disp_8032"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8032"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8033"
+		node = "col_helms_deep_r26_disp_8033"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8033"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8034"
+		node = "col_helms_deep_r26_disp_8034"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8034"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8035"
+		node = "col_helms_deep_r26_disp_8035"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8035"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8036"
+		node = "col_helms_deep_r26_disp_8036"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8036"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8037"
+		node = "col_helms_deep_r26_disp_8037"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8037"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8038"
+		node = "col_helms_deep_r26_disp_8038"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8038"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8039"
+		node = "col_helms_deep_r26_disp_8039"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8039"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8040"
+		node = "col_helms_deep_r26_disp_8040"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8040"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8041"
+		node = "col_helms_deep_r26_disp_8041"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8041"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8042"
+		node = "col_helms_deep_r26_disp_8042"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8042"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8043"
+		node = "col_helms_deep_r26_disp_8043"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8043"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8044"
+		node = "col_helms_deep_r26_disp_8044"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8044"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8045"
+		node = "col_helms_deep_r26_disp_8045"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8045"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8046"
+		node = "col_helms_deep_r26_disp_8046"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8046"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8047"
+		node = "col_helms_deep_r26_disp_8047"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8047"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8048"
+		node = "col_helms_deep_r26_disp_8048"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8048"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8049"
+		node = "col_helms_deep_r26_disp_8049"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8049"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8050"
+		node = "col_helms_deep_r26_disp_8050"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8050"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8051"
+		node = "col_helms_deep_r26_disp_8051"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8051"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8052"
+		node = "col_helms_deep_r26_disp_8052"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8052"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8053"
+		node = "col_helms_deep_r26_disp_8053"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8053"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8054"
+		node = "col_helms_deep_r26_disp_8054"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8054"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8055"
+		node = "col_helms_deep_r26_disp_8055"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8055"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8056"
+		node = "col_helms_deep_r26_disp_8056"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8056"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8057"
+		node = "col_helms_deep_r26_disp_8057"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8057"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8058"
+		node = "col_helms_deep_r26_disp_8058"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8058"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8059"
+		node = "col_helms_deep_r26_disp_8059"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8059"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8060"
+		node = "col_helms_deep_r26_disp_8060"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8060"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8061"
+		node = "col_helms_deep_r26_disp_8061"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8061"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8062"
+		node = "col_helms_deep_r26_disp_8062"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8062"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8063"
+		node = "col_helms_deep_r26_disp_8063"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8063"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8064"
+		node = "col_helms_deep_r26_disp_8064"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8064"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8065"
+		node = "col_helms_deep_r26_disp_8065"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8065"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8066"
+		node = "col_helms_deep_r26_disp_8066"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8066"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8067"
+		node = "col_helms_deep_r26_disp_8067"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8067"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8068"
+		node = "col_helms_deep_r26_disp_8068"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8068"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8069"
+		node = "col_helms_deep_r26_disp_8069"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8069"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8070"
+		node = "col_helms_deep_r26_disp_8070"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8070"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8071"
+		node = "col_helms_deep_r26_disp_8071"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8071"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8072"
+		node = "col_helms_deep_r26_disp_8072"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8072"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8073"
+		node = "col_helms_deep_r26_disp_8073"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8073"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8074"
+		node = "col_helms_deep_r26_disp_8074"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8074"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8075"
+		node = "col_helms_deep_r26_disp_8075"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8075"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8076"
+		node = "col_helms_deep_r26_disp_8076"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8076"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8077"
+		node = "col_helms_deep_r26_disp_8077"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8077"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8078"
+		node = "col_helms_deep_r26_disp_8078"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8078"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8079"
+		node = "col_helms_deep_r26_disp_8079"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8079"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8080"
+		node = "col_helms_deep_r26_disp_8080"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8080"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8081"
+		node = "col_helms_deep_r26_disp_8081"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8081"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8082"
+		node = "col_helms_deep_r26_disp_8082"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8082"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8083"
+		node = "col_helms_deep_r26_disp_8083"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8083"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8084"
+		node = "col_helms_deep_r26_disp_8084"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8084"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8085"
+		node = "col_helms_deep_r26_disp_8085"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8085"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8086"
+		node = "col_helms_deep_r26_disp_8086"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8086"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8087"
+		node = "col_helms_deep_r26_disp_8087"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8087"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8088"
+		node = "col_helms_deep_r26_disp_8088"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8088"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8089"
+		node = "col_helms_deep_r26_disp_8089"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8089"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8090"
+		node = "col_helms_deep_r26_disp_8090"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8090"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8091"
+		node = "col_helms_deep_r26_disp_8091"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8091"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8092"
+		node = "col_helms_deep_r26_disp_8092"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8092"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8093"
+		node = "col_helms_deep_r26_disp_8093"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8093"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8094"
+		node = "col_helms_deep_r26_disp_8094"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8094"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8095"
+		node = "col_helms_deep_r26_disp_8095"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8095"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8096"
+		node = "col_helms_deep_r26_disp_8096"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8096"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8097"
+		node = "col_helms_deep_r26_disp_8097"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8097"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8098"
+		node = "col_helms_deep_r26_disp_8098"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8098"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8099"
+		node = "col_helms_deep_r26_disp_8099"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8099"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8100"
+		node = "col_helms_deep_r26_disp_8100"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8100"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8101"
+		node = "col_helms_deep_r26_disp_8101"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8101"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8102"
+		node = "col_helms_deep_r26_disp_8102"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8102"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8103"
+		node = "col_helms_deep_r26_disp_8103"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8103"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8104"
+		node = "col_helms_deep_r26_disp_8104"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8104"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8105"
+		node = "col_helms_deep_r26_disp_8105"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8105"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8106"
+		node = "col_helms_deep_r26_disp_8106"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8106"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8107"
+		node = "col_helms_deep_r26_disp_8107"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8107"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8108"
+		node = "col_helms_deep_r26_disp_8108"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8108"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8109"
+		node = "col_helms_deep_r26_disp_8109"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8109"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8110"
+		node = "col_helms_deep_r26_disp_8110"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8110"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8111"
+		node = "col_helms_deep_r26_disp_8111"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8111"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8112"
+		node = "col_helms_deep_r26_disp_8112"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8112"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8113"
+		node = "col_helms_deep_r26_disp_8113"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8113"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8114"
+		node = "col_helms_deep_r26_disp_8114"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8114"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8115"
+		node = "col_helms_deep_r26_disp_8115"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8115"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8116"
+		node = "col_helms_deep_r26_disp_8116"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8116"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8117"
+		node = "col_helms_deep_r26_disp_8117"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8117"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8118"
+		node = "col_helms_deep_r26_disp_8118"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8118"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8119"
+		node = "col_helms_deep_r26_disp_8119"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8119"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8120"
+		node = "col_helms_deep_r26_disp_8120"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8120"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8121"
+		node = "col_helms_deep_r26_disp_8121"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8121"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8122"
+		node = "col_helms_deep_r26_disp_8122"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8122"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8123"
+		node = "col_helms_deep_r26_disp_8123"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8123"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8124"
+		node = "col_helms_deep_r26_disp_8124"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8124"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8125"
+		node = "col_helms_deep_r26_disp_8125"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8125"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8126"
+		node = "col_helms_deep_r26_disp_8126"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8126"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8127"
+		node = "col_helms_deep_r26_disp_8127"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8127"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8128"
+		node = "col_helms_deep_r26_disp_8128"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8128"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8129"
+		node = "col_helms_deep_r26_disp_8129"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8129"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8130"
+		node = "col_helms_deep_r26_disp_8130"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8130"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8131"
+		node = "col_helms_deep_r26_disp_8131"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8131"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8132"
+		node = "col_helms_deep_r26_disp_8132"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8132"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8133"
+		node = "col_helms_deep_r26_disp_8133"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8133"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8134"
+		node = "col_helms_deep_r26_disp_8134"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8134"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8135"
+		node = "col_helms_deep_r26_disp_8135"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8135"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8136"
+		node = "col_helms_deep_r26_disp_8136"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8136"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8137"
+		node = "col_helms_deep_r26_disp_8137"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8137"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8138"
+		node = "col_helms_deep_r26_disp_8138"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8138"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8139"
+		node = "col_helms_deep_r26_disp_8139"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8139"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8140"
+		node = "col_helms_deep_r26_disp_8140"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8140"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8141"
+		node = "col_helms_deep_r26_disp_8141"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8141"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8142"
+		node = "col_helms_deep_r26_disp_8142"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8142"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8143"
+		node = "col_helms_deep_r26_disp_8143"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8143"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8144"
+		node = "col_helms_deep_r26_disp_8144"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8144"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8145"
+		node = "col_helms_deep_r26_disp_8145"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8145"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8146"
+		node = "col_helms_deep_r26_disp_8146"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8146"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8147"
+		node = "col_helms_deep_r26_disp_8147"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8147"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8148"
+		node = "col_helms_deep_r26_disp_8148"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8148"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8149"
+		node = "col_helms_deep_r26_disp_8149"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8149"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8150"
+		node = "col_helms_deep_r26_disp_8150"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8150"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8151"
+		node = "col_helms_deep_r26_disp_8151"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8151"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8152"
+		node = "col_helms_deep_r26_disp_8152"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8152"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8153"
+		node = "col_helms_deep_r26_disp_8153"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8153"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8154"
+		node = "col_helms_deep_r26_disp_8154"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8154"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8155"
+		node = "col_helms_deep_r26_disp_8155"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8155"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8156"
+		node = "col_helms_deep_r26_disp_8156"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8156"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8157"
+		node = "col_helms_deep_r26_disp_8157"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8157"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8158"
+		node = "col_helms_deep_r26_disp_8158"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8158"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8159"
+		node = "col_helms_deep_r26_disp_8159"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8159"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8160"
+		node = "col_helms_deep_r26_disp_8160"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8160"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8161"
+		node = "col_helms_deep_r26_disp_8161"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8161"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8162"
+		node = "col_helms_deep_r26_disp_8162"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8162"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8163"
+		node = "col_helms_deep_r26_disp_8163"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8163"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8164"
+		node = "col_helms_deep_r26_disp_8164"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8164"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8165"
+		node = "col_helms_deep_r26_disp_8165"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8165"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_helms_deep_r26_disp_8166"
+		node = "col_helms_deep_r26_disp_8166"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_helms_deep_r26_disp_8166"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_deeping_wall_west"
+		node = "col_native_stair_deeping_wall_west"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_deeping_wall_west"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_deeping_wall_east"
+		node = "col_native_stair_deeping_wall_east"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_deeping_wall_east"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_deeping_wall_lookout"
+		node = "col_native_stair_deeping_wall_lookout"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_deeping_wall_lookout"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_cliff_stair"
+		node = "col_native_stair_cliff_stair"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_cliff_stair"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_great_hall"
+		node = "col_native_stair_great_hall"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_great_hall"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_courtyard"
+		node = "col_native_stair_courtyard"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_courtyard"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_courtyard_upper_lip"
+		node = "col_native_stair_courtyard_upper_lip"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_courtyard_upper_lip"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_east_gate_tower"
+		node = "col_native_stair_east_gate_tower"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_east_gate_tower"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_west_gate_tower"
+		node = "col_native_stair_west_gate_tower"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_west_gate_tower"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_outer_battlement"
+		node = "col_native_stair_outer_battlement"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_outer_battlement"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_hornburg_tower"
+		node = "col_native_stair_hornburg_tower"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_hornburg_tower"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_centre_west"
+		node = "col_native_stair_lookout_centre_west"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_centre_west"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_centre_east"
+		node = "col_native_stair_lookout_centre_east"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_centre_east"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_centre_front"
+		node = "col_native_stair_lookout_centre_front"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_centre_front"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_west_west"
+		node = "col_native_stair_lookout_west_west"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_west_west"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_west_east"
+		node = "col_native_stair_lookout_west_east"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_west_east"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_west_front"
+		node = "col_native_stair_lookout_west_front"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_west_front"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_east_west"
+		node = "col_native_stair_lookout_east_west"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_east_west"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_east_east"
+		node = "col_native_stair_lookout_east_east"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_east_east"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_native_stair_lookout_east_front"
+		node = "col_native_stair_lookout_east_front"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_native_stair_lookout_east_front"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_polish_footing_deeping_wall_west"
+		node = "col_polish_footing_deeping_wall_west"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_polish_footing_deeping_wall_west"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_polish_footing_deeping_wall_east"
+		node = "col_polish_footing_deeping_wall_east"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_polish_footing_deeping_wall_east"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_polish_footing_cliff_stair"
+		node = "col_polish_footing_cliff_stair"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_polish_footing_cliff_stair"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_polish_arch_spandrel"
+		node = "col_polish_arch_spandrel"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_polish_arch_spandrel"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "col_polish_gate_ramp_joint"
+		node = "col_polish_gate_ramp_joint"
+		shapes = [
+			{
+				material = "default"
+				shape = "col_polish_gate_ramp_joint"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_bb8292e2"
+		node = "node_bb8292e2"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_bb8292e2"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_c21661fd"
+		node = "node_c21661fd"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_c21661fd"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_e37e8a48"
+		node = "node_e37e8a48"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_e37e8a48"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_e1f9a215"
+		node = "node_e1f9a215"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_e1f9a215"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_23cae22b"
+		node = "node_23cae22b"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_23cae22b"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_de1508a1"
+		node = "node_de1508a1"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_de1508a1"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_09a0d80c"
+		node = "node_09a0d80c"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_09a0d80c"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_c1891a03"
+		node = "node_c1891a03"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_c1891a03"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_23439d32"
+		node = "node_23439d32"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_23439d32"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_ddad51b7"
+		node = "node_ddad51b7"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_ddad51b7"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "node_8e3f0e3f"
+		node = "node_8e3f0e3f"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_8e3f0e3f"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]
