@@ -2,7 +2,11 @@
 	"levels": {
 		"the_last_stronghold": {}
 	},
-	"soundbanks": {},
+	"soundbanks": {
+		"helms_deep_balrog": {},
+		"helms_deep_siege": {},
+		"hornburg": {}
+	},
 	"ignored_dirs": [],
 	"dependencies": {
 		"bundle": true,
