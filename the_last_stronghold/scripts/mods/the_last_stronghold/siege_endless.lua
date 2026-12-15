@@ -179,7 +179,7 @@ local FIRE = {
 }
 local FIRE_BLOCK = "units/whitebox/whitebox_cube_1x1_invis_mover_blocker"
 local FIRE_LEVELS = 3
-local FIRE_FLAME, FIRE_GROUND, FIRE_SMOKE = "fx/lotr/balrog_fire_large", "fx/environment_fire_1m", "fx/lotr/balrog_smoke"
+local FIRE_FLAME, FIRE_GROUND, FIRE_SMOKE = "fx/environment_fire_1m", "fx/environment_fire_1m", "fx/environment_smoke_rising_02"
 local FIRE_SOUND = "Play_props_lamp_oil_fire"
 
 -- Each arena's supplies, by the set that puts them out (0: there from the start). Rows of siege_supply_layout.lua; the

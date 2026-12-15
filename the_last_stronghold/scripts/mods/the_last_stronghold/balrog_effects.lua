@@ -1,12 +1,11 @@
 local Effects = {}
 local resource = "levels/the_last_stronghold/units/balrog_boss"
 local size = 1.5
--- The Balrog's own effects, built from the game's flame, ember and smoke layers with short lives and real upward
--- speed, so fire stays on him at rest and streams into a fading trail when he moves.
+-- The Balrog's flames and smoke. The shipped mod had effects of its own, which can't be ported: these are the game's.
 local resources = {
-    large = "fx/lotr/balrog_fire_large",
-    small = "fx/lotr/balrog_fire_small",
-    smoke = "fx/lotr/balrog_smoke",
+    large = "fx/environment_fire_1m",
+    small = "fx/environment_fire_1dm_no_light",
+    smoke = "fx/environment_smoke_rising_02",
 }
 local light_units = {
     big = "units/lights/flickering_light_fire_big_calm",

@@ -424,9 +424,9 @@ local BARRICADE_BLOCKS = {
     {-36.0, -81.75, 23.05}, {-35.0, -81.75, 23.05}, {-34.0, -81.75, 23.05}, {-33.0, -81.75, 23.05}, {-32.5, -81.75, 23.05},
     {-39.6, -81.2, 22.22}, {-38.6, -81.2, 22.22}, {-39.6, -81.2, 23.22}, {-38.6, -81.2, 23.22},
 }
-local FIRE_LARGE = "fx/lotr/balrog_fire_large"
+local FIRE_LARGE = "fx/environment_fire_1m"
 local FIRE_GROUND = "fx/environment_fire_1m"
-local FIRE_SMOKE = "fx/lotr/balrog_smoke"
+local FIRE_SMOKE = "fx/environment_smoke_rising_02"
 local FIRE_LIGHT = "units/lights/flickering_light_fire_big_calm"
 local FIRE_SOUND = "Play_props_lamp_oil_fire"
 

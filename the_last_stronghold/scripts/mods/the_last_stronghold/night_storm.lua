@@ -174,18 +174,18 @@ local FLASH_LIGHT = .5
 local VOLUME_RADIUS = 5000
 
 local RAIN_EFFECT = "fx/environment_rain_01"
--- Fortunes of War's rain (the game's fx/environment_rain_heavy_02, copied with its two materials into the map's
--- package): one emitter rains thin streaks over a 15 m circle (100 a second) with a few large drifting sheets.
+-- Fortunes of War's rain (the game's fx/environment_rain_heavy_02): one emitter rains thin streaks over a 15 m circle (100 a second) with a few large drifting sheets.
 -- The Keep's effect above is made to be used once, around the camera (1000 streaks a second within 8 m); the map
 -- used to put up to twenty-one of them around the viewer, some forty times the rain of this one, which also cost
 -- frame rate. An emitter stands on every RAIN_CELL_STEP-th cell of the 12 m rain grid, RAIN_HEIGHT above the ground.
-local PLAZA_RAIN = "fx/lotr/helms_deep_rain_plaza"
+local PLAZA_RAIN = "fx/environment_rain_heavy_02"
 local RAIN_CELL_STEP = 2
 local RAIN_HEIGHT = 8
-local EMBER_EFFECT = "fx/lotr/helms_deep_falling_embers"
+-- The shipped mod's embers and splashes were effects of its own, which can't be ported: these are the game's
+local EMBER_EFFECT = "fx/burning_flakes_falling_01"
 local EMBER_HEIGHT = 4
-local SPLASH_EFFECT = "fx/lotr/helms_deep_rain_stone"
-local MUD_SPLASH = "fx/lotr/helms_deep_rain_mud"
+local SPLASH_EFFECT = "fx/environment_rain_splash_land_01"
+local MUD_SPLASH = "fx/environment_rain_splash_land_02"
 local FIRE_EFFECT = "fx/torch_08"
 -- The game's own ground fog: each emitter fills a 10 m square with large, slowly drifting sprites.
 -- The billow is the tall rolling bank (5 to 6 m sprites), the wisp the low streaks (5 to 6 m wide, 2 m high).
@@ -242,8 +242,8 @@ local function behind_passage(p)
     end
     return false
 end
-local PASSAGE_FLAME = "fx/lotr/balrog_fire_large"
-local PASSAGE_SMOKE_EFFECT = "fx/lotr/balrog_smoke"
+local PASSAGE_FLAME = "fx/environment_fire_1m"
+local PASSAGE_SMOKE_EFFECT = "fx/environment_smoke_rising_02"
 local PASSAGE_SOUND = "Play_props_lamp_oil_fire"
 local PASSAGE_CHECK_INTERVAL = .25
 -- Once it burns the passage is closed (the user, 2026-11-22: "when players cross into the next section and the fire

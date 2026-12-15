@@ -46,6 +46,9 @@ fx/bell_shockwave/shockwave.material
 fx/blood_arrow_utility/spawner.material
 fx/brazier_bogenhafen_01/sparks2.material
 fx/brw_adept_skill_01/lightsparks.material
+fx/burning_flakes_01/flakes.material
+fx/burning_flakes_falling_01.particle_editor
+fx/burning_flakes_falling_01.particles
 fx/butterfliestest_01/cloud_3.material
 fx/cata_torch_floor_01/distortion.material
 fx/cata_torch_floor_01/fire.material
@@ -133,6 +136,11 @@ fx/cold_breath.particles
 fx/cold_breath/smoke.material
 fx/environment_falling_dirt_02/stones.material
 fx/environment_fire_1dm/glow.material
+fx/environment_fire_1dm_no_light.particle_editor
+fx/environment_fire_1dm_no_light.particles
+fx/environment_fire_1dm_no_light/fire.material
+fx/environment_fire_1dm_no_light/glow.material
+fx/environment_fire_1dm_no_light/sparks.material
 fx/environment_fire_1m.particle_editor
 fx/environment_fire_1m.particles
 fx/environment_fire_1m/distortion.material
@@ -148,6 +156,18 @@ fx/environment_inn_fireplace/wildfire.material
 fx/environment_rain_01.particle_editor
 fx/environment_rain_01.particles
 fx/environment_rain_01/rain.material
+fx/environment_rain_heavy_02.particle_editor
+fx/environment_rain_heavy_02.particles
+fx/environment_rain_heavy_02/rain.material
+fx/environment_rain_heavy_02/rain2.material
+fx/environment_rain_splash_land_01.particle_editor
+fx/environment_rain_splash_land_01.particles
+fx/environment_rain_splash_land_01/watersplash.material
+fx/environment_rain_splash_land_01/watersplashhorizontal.material
+fx/environment_rain_splash_land_02.particle_editor
+fx/environment_rain_splash_land_02.particles
+fx/environment_smoke_rising_02.particle_editor
+fx/environment_smoke_rising_02.particles
 fx/explosion_fire.material
 fx/explosion_fire_flash.material
 fx/fire_candle_flame_01.particle_editor
@@ -218,6 +238,8 @@ fx/textures/generic_distortion_nm.png
 fx/textures/generic_distortion_nm.texture
 fx/textures/generic_gradient_01.png
 fx/textures/generic_gradient_01.texture
+fx/textures/generic_gradient_02.png
+fx/textures/generic_gradient_02.texture
 fx/textures/generic_mask_01.png
 fx/textures/generic_mask_01.texture
 fx/textures/generic_mask_02.png
@@ -244,6 +266,8 @@ fx/textures/radial_lightning_01.png
 fx/textures/radial_lightning_01.texture
 fx/textures/radial_lightning_02.png
 fx/textures/radial_lightning_02.texture
+fx/textures/rain.png
+fx/textures/rain.texture
 fx/textures/raindrop_01_df.png
 fx/textures/raindrop_01_df.texture
 fx/textures/rock_df_01.png
@@ -290,6 +314,8 @@ fx/textures/tiling_clouds_21.png
 fx/textures/tiling_clouds_21.texture
 fx/textures/tiling_clouds_fire_03.png
 fx/textures/tiling_clouds_fire_03.texture
+fx/textures/tiling_clouds_fire_04.png
+fx/textures/tiling_clouds_fire_04.texture
 fx/textures/tiling_clouds_fire_05.png
 fx/textures/tiling_clouds_fire_05.texture
 fx/textures/tiling_clouds_lava_01.png
@@ -298,6 +324,8 @@ fx/textures/tiling_grunge_01.png
 fx/textures/tiling_grunge_01.texture
 fx/textures/watersplash_01.png
 fx/textures/watersplash_01.texture
+fx/textures/watersplash_03.png
+fx/textures/watersplash_03.texture
 fx/textures/weapontrail_sword.png
 fx/textures/weapontrail_sword.texture
 fx/textures/white_dot.png
@@ -436,8 +464,10 @@ shaders/fx/basic_anim_emissive.material
 shaders/fx/basic_distortion.material
 shaders/fx/basic_distortion_clean.material
 shaders/fx/basic_distortion_panner.material
+shaders/fx/basic_emissive_anim.material
 shaders/fx/basic_gbuffer_anim.material
 shaders/fx/clmap_animask_additive.material
+shaders/fx/emissive_panner_mask_anim.material
 shaders/fx/end_zone_bubble_01.material
 shaders/fx/exhale.material
 shaders/fx/fire_clouds.material
@@ -450,6 +480,7 @@ shaders/fx/nurgle_explosion_fire_only_01.material
 shaders/fx/rain.material
 shaders/fx/smoke_clouds_additive_animask.material
 shaders/fx/smoke_clouds_animask.material
+shaders/fx/smoke_clouds_emissive.material
 shaders/fx/smoke_clouds_emissive_animask.material
 shaders/fx/uvdistort_fire.material
 shaders/fx/uvdistort_fire_flame.material

@@ -10,7 +10,14 @@
 		"include": [],
 		"include_with_levels": [
 			"levels/the_last_stronghold/units/**",
-			"wwise/the_last_stronghold/*.wwise_dep"
+			"wwise/the_last_stronghold/*.wwise_dep",
+			"fx/environment_rain_heavy_02",
+			"fx/environment_fire_1m",
+			"fx/environment_fire_1dm_no_light",
+			"fx/environment_smoke_rising_02",
+			"fx/burning_flakes_falling_01",
+			"fx/environment_rain_splash_land_01",
+			"fx/environment_rain_splash_land_02"
 		],
 		"exclude": [],
 		"packages": [
