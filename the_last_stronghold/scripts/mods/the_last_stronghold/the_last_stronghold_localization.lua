@@ -6,7 +6,7 @@ return {
 		en = "The Last Stronghold",
 	},
 	level_the_last_stronghold_description = {
-		en = "Choose Classic, Siege Challenge or an Endless arena in Mod Options before hosting. Choose your weapons in the armory, pull the lever and rally at the Deeping Wall. The army charges after the first defender attacks. Use /helms_deep_return to return to the Keep.",
+		en = "Helm's Deep stands against the tide. Hold the gate, defend the armory, and sound the horn. Quarrel not, and fight as one.",
 	},
 	-- The shipped mod's options, siege timer and interactions
 	siege_rules = { en = "Siege mode (host)" },
