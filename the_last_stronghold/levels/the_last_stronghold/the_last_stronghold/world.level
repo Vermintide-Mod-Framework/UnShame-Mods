@@ -11159,6 +11159,566 @@ editor_metadata = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
+		{
+			Cameras = {
+			}
+			Id = "71dce486-ea8e-546c-9cfb-c91881d2287d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_01"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -68.49711
+				Y = -18.190406
+				Z = 14.5288
+			}
+			Rot = {
+				W = 0.08248302430405766
+				X = 0
+				Y = 0
+				Z = -0.996592469719522
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d9b46143-5da6-5bc3-82db-f8f0523fe0d4"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_02"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -58.775203
+				Y = -18.178891
+				Z = 14.5288
+			}
+			Rot = {
+				W = 0.08248025328494722
+				X = 0
+				Y = 0
+				Z = 0.9965926990591748
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "10cb75bb-e221-587e-b2c4-7baeafb9fd82"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_03"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 0.27112
+				Y = -21.325001
+				Z = 0
+			}
+			Rot = {
+				W = 0.9996718638762337
+				X = 0
+				Y = 0
+				Z = -0.025615709520073575
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "05c890f8-4b13-5799-aae1-b07fe4c3a167"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_04"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -10.197115
+				Y = -20.301393
+				Z = 0
+			}
+			Rot = {
+				W = 0.9987828223289066
+				X = 0
+				Y = 0
+				Z = -0.04932417075536018
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "aa2bde8f-c256-58c3-8d27-b96e3dd5b8af"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_05"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.495561
+				Y = -20.865907
+				Z = 0
+			}
+			Rot = {
+				W = 0.9987832654471163
+				X = 0
+				Y = 0
+				Z = -0.0493151970775275
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9c0fa379-b8d3-50df-8e27-9dc03888623d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_06"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -48.822083
+				Y = -21.601129
+				Z = 14.5288
+			}
+			Rot = {
+				W = 0.20106729680220992
+				X = 0
+				Y = 0
+				Z = 0.9795774304038717
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d7cf576f-c8be-5e14-89bd-fba9d237200a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_07"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -89.421269
+				Y = -31.8447
+				Z = 14.5288
+			}
+			Rot = {
+				W = 0.4038530847072398
+				X = 0
+				Y = 0
+				Z = -0.9148238551614442
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "96125a2d-95be-53d1-bfc2-90872709b7c9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_08"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -17.096108
+				Y = -19.212124
+				Z = 0
+			}
+			Rot = {
+				W = 0.9969161343041134
+				X = 0
+				Y = 0
+				Z = -0.07847433442943536
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1a38dabf-a253-5689-9115-0a1ac25ce740"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_09"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -7.647549
+				Y = -20.553828
+				Z = 0
+			}
+			Rot = {
+				W = 0.9987828158271599
+				X = 0
+				Y = 0
+				Z = -0.04932430241138354
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "e4a7c0ad-94bc-5337-91a5-3c034631687c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_10"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.82755
+				Y = -21.130065
+				Z = 0
+			}
+			Rot = {
+				W = 0.9987828229101815
+				X = 0
+				Y = 0
+				Z = -0.04932415898491442
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4a63b823-42ef-545e-8dfa-88686d4300b5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_11"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 33.117549
+				Y = -20.607211
+				Z = 0
+			}
+			Rot = {
+				W = 0.998782760126521
+				X = 0
+				Y = 0
+				Z = 0.0493254302976517
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c84d1087-468c-5e8f-bd3a-ca70fb21602c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_12"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 35.950001
+				Y = -20.0072
+				Z = 0
+			}
+			Rot = {
+				W = 0.9968551771779952
+				X = 0
+				Y = 0
+				Z = 0.07924490982661159
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6cac6758-a659-5627-bfdf-de8dff8714d6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_13"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 38.099995
+				Y = -19.6632
+				Z = 0
+			}
+			Rot = {
+				W = 0.9968551396075949
+				X = 0
+				Y = 0
+				Z = 0.0792453824391215
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a152cf63-3910-57a5-829c-52cc7213df74"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_ladder_14"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 40.25
+				Y = -19.319199
+				Z = 0
+			}
+			Rot = {
+				W = 0.9968551876030936
+				X = 0
+				Y = 0
+				Z = 0.07924477868478845
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
 	]
 	Volumes = [
 	]
@@ -19494,6 +20054,426 @@ units = [
 			0
 			0.5000357336901016
 			0.8660047719458605
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "71dce486-ea8e-546c-9cfb-c91881d2287d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_01"
+		pos = [
+			-68.49711
+			-18.190406
+			14.5288
+		]
+		rot = [
+			0
+			0
+			-0.996592469719522
+			0.08248302430405766
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d9b46143-5da6-5bc3-82db-f8f0523fe0d4"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_02"
+		pos = [
+			-58.775203
+			-18.178891
+			14.5288
+		]
+		rot = [
+			0
+			0
+			0.9965926990591748
+			0.08248025328494722
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "10cb75bb-e221-587e-b2c4-7baeafb9fd82"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_03"
+		pos = [
+			0.27112
+			-21.325001
+			0
+		]
+		rot = [
+			0
+			0
+			-0.025615709520073575
+			0.9996718638762337
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "05c890f8-4b13-5799-aae1-b07fe4c3a167"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_04"
+		pos = [
+			-10.197115
+			-20.301393
+			0
+		]
+		rot = [
+			0
+			0
+			-0.04932417075536018
+			0.9987828223289066
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "aa2bde8f-c256-58c3-8d27-b96e3dd5b8af"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_05"
+		pos = [
+			-4.495561
+			-20.865907
+			0
+		]
+		rot = [
+			0
+			0
+			-0.0493151970775275
+			0.9987832654471163
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "9c0fa379-b8d3-50df-8e27-9dc03888623d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_06"
+		pos = [
+			-48.822083
+			-21.601129
+			14.5288
+		]
+		rot = [
+			0
+			0
+			0.9795774304038717
+			0.20106729680220992
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "d7cf576f-c8be-5e14-89bd-fba9d237200a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_07"
+		pos = [
+			-89.421269
+			-31.8447
+			14.5288
+		]
+		rot = [
+			0
+			0
+			-0.9148238551614442
+			0.4038530847072398
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "96125a2d-95be-53d1-bfc2-90872709b7c9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_08"
+		pos = [
+			-17.096108
+			-19.212124
+			0
+		]
+		rot = [
+			0
+			0
+			-0.07847433442943536
+			0.9969161343041134
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "1a38dabf-a253-5689-9115-0a1ac25ce740"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_09"
+		pos = [
+			-7.647549
+			-20.553828
+			0
+		]
+		rot = [
+			0
+			0
+			-0.04932430241138354
+			0.9987828158271599
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "e4a7c0ad-94bc-5337-91a5-3c034631687c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_10"
+		pos = [
+			-1.82755
+			-21.130065
+			0
+		]
+		rot = [
+			0
+			0
+			-0.04932415898491442
+			0.9987828229101815
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "4a63b823-42ef-545e-8dfa-88686d4300b5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_11"
+		pos = [
+			33.117549
+			-20.607211
+			0
+		]
+		rot = [
+			0
+			0
+			0.0493254302976517
+			0.998782760126521
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "c84d1087-468c-5e8f-bd3a-ca70fb21602c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_12"
+		pos = [
+			35.950001
+			-20.0072
+			0
+		]
+		rot = [
+			0
+			0
+			0.07924490982661159
+			0.9968551771779952
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "6cac6758-a659-5627-bfdf-de8dff8714d6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_13"
+		pos = [
+			38.099995
+			-19.6632
+			0
+		]
+		rot = [
+			0
+			0
+			0.0792453824391215
+			0.9968551396075949
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "a152cf63-3910-57a5-829c-52cc7213df74"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_ladder_14"
+		pos = [
+			40.25
+			-19.319199
+			0
+		]
+		rot = [
+			0
+			0
+			0.07924477868478845
+			0.9968551876030936
 		]
 		scl = [
 			1
