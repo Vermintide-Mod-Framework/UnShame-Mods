@@ -243,6 +243,32 @@ function Navigation.reset()
     ladder_wanted = {}
 end
 
+-- The ledgelator makes a ledge taller than the game's 5.1 m limit one way, from the top down. On this level a climb
+-- unit's tall ledge also gets the climb up, from the bottom to the top. The new edge goes on the unit's list, so
+-- add_nav_graph and remove_nav_graph switch it with the rest.
+local UP_INDEX_OFFSET = 100000
+
+mod:hook_safe("NavGraphSystem", "init_nav_graphs", function(self, unit, smart_object_id, extension)
+    local game_mode = Managers.state and Managers.state.game_mode
+    if not (game_mode and game_mode:level_key() == mod.helms_level_key and Unit.is_a(unit, CLIMB_UNIT)) then return end
+    for _, entry in ipairs(self.smart_objects[smart_object_id] or {}) do
+        local kind = entry.smart_object_type or "ledges"
+        if not entry.data.is_bidirectional and kind ~= "teleporters" then
+            local index = entry.smart_object_index + UP_INDEX_OFFSET
+            local data = table.clone(entry.data)
+            self.smart_object_types[index] = kind
+            self.smart_object_data[index] = data
+            local points = {Vector3Aux.unbox(entry.pos2), Vector3Aux.unbox(entry.pos1)}
+            local graph = GwNavGraph.create(self.nav_world, false, points, Colors.get("orange"), LAYER_ID_MAPPING[kind], index)
+            if not script_data.disable_crowd_dispersion then
+                GwNavWorld.register_all_navgraphedges_for_crowd_dispersion(self.nav_world, graph, 1, 100)
+            end
+            GwNavGraph.add_to_database(graph)
+            extension.navgraphs[#extension.navgraphs + 1] = graph
+        end
+    end
+end)
+
 -- Release before the game's AISystem removes the loaded NavData and destroys its GwNavWorld.
 local shared_hook = mod.helms_hook or function(...) return mod:hook(...) end
 shared_hook("AISystem", "destroy", function(original, self, ...)
