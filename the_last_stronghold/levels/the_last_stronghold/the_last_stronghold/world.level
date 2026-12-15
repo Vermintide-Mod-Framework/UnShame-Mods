@@ -1,3 +1,4 @@
+
 editor_metadata = {
 	Flow = {
 		Connections = [
@@ -11,7 +12,7 @@ editor_metadata = {
 	]
 	GwNavGenSettings = {
 		altitudeTolerance = 0.5
-		cellSize = 20
+		cellSize = 3
 		consumeAllPrototypes = true
 		consumeGwNavGenExclusiveObjectSets = true
 		consumeGwNavGenObjectSets = true
@@ -20,19 +21,17 @@ editor_metadata = {
 		consumeStingrayNavMeshTriangles = false
 		consumeTerrain = true
 		consumeUnitsMode = "All units without gwnavgenexcluded script data"
-		entityHeight = 1.6
-		entityRadius = 0.38
+		entityHeight = 1.60000002384186
+		entityRadius = 0.379999995231628
 		generatedNavDataPath = "navigation\\levels\\the_last_stronghold\\the_last_stronghold\\world"
 		minNavigableSurface = 0.5
-		rasterPrecision = 0.2
+		rasterPrecision = 0.100000001490116
 		slopeMax = 60
-		stepMax = 0.6
-		terrainSamplingInMeters = 10
+		stepMax = 0.5
+		terrainSamplingInMeters = 1
 	}
 	Layers = [
 		"Default"
-		"fx"
-		"volumes"
 	]
 	LevelObjectSets = {
 		NestedSetNamesBySetName = {
@@ -62,8 +61,6 @@ editor_metadata = {
 	]
 	Prototypes = [
 	]
-	Replays = [
-	]
 	Scatter = {
 		Dirty = false
 		PoolSettings = {
@@ -80,8 +77,8 @@ editor_metadata = {
 		]
 		LastHiddenObjects = [
 		]
-		ShadingEnvironment = "levels/the_last_stronghold/environment/the_last_stronghold"
-		SkydomeUnit = "units/skydome/skydome_hdr"
+		ShadingEnvironment = ""
+		SkydomeUnit = "core/editor_slave/units/skydome/skydome"
 	}
 	Sounds = [
 	]
@@ -92,28 +89,28 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 10
+			InterestPointDistance = 19.436905
 			OrthographicPlane = {
-				W = 1
+				W = 0
 				X = 0
 				Y = 0
-				Z = 0
+				Z = 1
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0
-				Y = -8
-				Z = 3
+				X = 14.44173
+				Y = -45.276474
+				Z = 8.435287
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.996195
-				X = -0.087156
-				Y = 0
-				Z = 0
+				W = -0.993303
+				X = 0.104684
+				Y = 0.005124
+				Z = -0.048623
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 1
+			TranslationSpeed = 0.569531
 		}
 	}
 	Triggers = [
@@ -223,8 +220,8 @@ editor_metadata = {
 				Z = 50
 			}
 			Rot = {
-				W = -3.323840047642079e-08
-				X = 2.8388274841972816e-08
+				W = -3.32384004764208E-08
+				X = 2.83882748419728E-08
 				Y = 0.649448037147522
 				Z = 0.760405957698822
 			}
@@ -258,15 +255,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 41.79502868652344
-				Y = -24.422260284423828
-				Z = -6.235267162322998
+				X = 41.7950286865234
+				Y = -24.4222602844238
+				Z = -6.235267162323
 			}
 			Rot = {
-				W = 0.9218696355819702
-				X = 0.0005659130401909351
-				Y = -0.05784222111105919
-				Z = -0.3831583857536316
+				W = 0.92186963558197
+				X = 0.000565913040190935
+				Y = -0.0578422211110592
+				Z = -0.383158385753632
 			}
 			Scl = {
 				X = 1
@@ -298,15 +295,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -11.103053092956543
-				Y = -25.34531021118164
-				Z = -5.747981548309326
+				X = -11.1030530929565
+				Y = -25.3453102111816
+				Z = -5.74798154830933
 			}
 			Rot = {
 				W = 0.980004608631134
-				X = -0.056662607938051224
-				Y = 0.01035074982792139
-				Z = -0.19045531749725342
+				X = -0.0566626079380512
+				Y = 0.0103507498279214
+				Z = -0.190455317497253
 			}
 			Scl = {
 				X = 1
@@ -338,15 +335,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -35.489402770996094
-				Y = -20.96111488342285
-				Z = 3.6676998138427734
+				X = -35.4894027709961
+				Y = -20.9611148834229
+				Z = 3.66769981384277
 			}
 			Rot = {
-				W = 0.9999619126319885
+				W = 0.999961912631989
 				X = 0
 				Y = 0
-				Z = 0.008726535364985466
+				Z = 0.00872653536498547
 			}
 			Scl = {
 				X = 1
@@ -379,14 +376,14 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -85.7253189086914
-				Y = -28.712862014770508
-				Z = 6.094000339508057
+				Y = -28.7128620147705
+				Z = 6.09400033950806
 			}
 			Rot = {
 				W = 0.978147566318512
 				X = 0
 				Y = 0
-				Z = 0.20791171491146088
+				Z = 0.207911714911461
 			}
 			Scl = {
 				X = 1
@@ -418,15 +415,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -84.77468872070312
-				Y = -27.72197151184082
-				Z = 6.094000339508057
+				X = -84.7746887207031
+				Y = -27.7219715118408
+				Z = 6.09400033950806
 			}
 			Rot = {
-				W = 0.9304175972938538
+				W = 0.930417597293854
 				X = 0
 				Y = 0
-				Z = -0.36650121212005615
+				Z = -0.366501212120056
 			}
 			Scl = {
 				X = 1
@@ -458,15 +455,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -84.77468872070312
-				Y = -27.72197151184082
-				Z = 7.094000339508057
+				X = -84.7746887207031
+				Y = -27.7219715118408
+				Z = 7.09400033950806
 			}
 			Rot = {
-				W = 0.9304175972938538
+				W = 0.930417597293854
 				X = 0
 				Y = 0
-				Z = -0.36650121212005615
+				Z = -0.366501212120056
 			}
 			Scl = {
 				X = 1
@@ -498,15 +495,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -62.66205978393555
-				Y = -23.15106964111328
-				Z = 7.313199520111084
+				X = -62.6620597839355
+				Y = -23.1510696411133
+				Z = 7.31319952011108
 			}
 			Rot = {
-				W = 0.9996573328971863
+				W = 0.999657332897186
 				X = 0
 				Y = 0
-				Z = 0.026176946237683296
+				Z = 0.0261769462376833
 			}
 			Scl = {
 				X = 1
@@ -538,15 +535,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -64.21800994873047
-				Y = -23.03313636779785
-				Z = 7.313199520111084
+				X = -64.2180099487305
+				Y = -23.0331363677979
+				Z = 7.31319952011108
 			}
 			Rot = {
-				W = 0.9743700623512268
+				W = 0.974370062351227
 				X = 0
 				Y = 0
-				Z = 0.22495105862617493
+				Z = 0.224951058626175
 			}
 			Scl = {
 				X = 1
@@ -578,15 +575,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -54.79301452636719
-				Y = -24.561138153076172
-				Z = 8.305386543273926
+				X = -54.7930145263672
+				Y = -24.5611381530762
+				Z = 8.30538654327393
 			}
 			Rot = {
-				W = 0.9343228340148926
-				X = -0.007879665121436119
-				Y = -0.06493698060512543
-				Z = -0.3503740131855011
+				W = 0.934322834014893
+				X = -0.00787966512143612
+				Y = -0.0649369806051254
+				Z = -0.350374013185501
 			}
 			Scl = {
 				X = 1
@@ -618,15 +615,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -62.66205978393555
-				Y = -23.15106964111328
-				Z = 8.313495635986328
+				X = -62.6620597839355
+				Y = -23.1510696411133
+				Z = 8.31349563598633
 			}
 			Rot = {
-				W = 0.9996573328971863
+				W = 0.999657332897186
 				X = 0
 				Y = 0
-				Z = 0.026176946237683296
+				Z = 0.0261769462376833
 			}
 			Scl = {
 				X = 1
@@ -658,15 +655,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -52.341835021972656
-				Y = -25.609249114990234
-				Z = 8.648883819580078
+				X = -52.3418350219727
+				Y = -25.6092491149902
+				Z = 8.64888381958008
 			}
 			Rot = {
-				W = 0.9968217611312866
-				X = -0.03279220312833786
-				Y = -0.05660010129213333
-				Z = 0.04546992853283882
+				W = 0.996821761131287
+				X = -0.0327922031283379
+				Y = -0.0566001012921333
+				Z = 0.0454699285328388
 			}
 			Scl = {
 				X = 1
@@ -698,15 +695,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -41.352848052978516
-				Y = -29.212926864624023
-				Z = 10.849068641662598
+				X = -41.3528480529785
+				Y = -29.212926864624
+				Z = 10.8490686416626
 			}
 			Rot = {
-				W = 0.9643192291259766
-				X = -0.08930519968271255
-				Y = -0.05305735021829605
-				Z = 0.24351179599761963
+				W = 0.964319229125977
+				X = -0.0893051996827126
+				Y = -0.0530573502182961
+				Z = 0.24351179599762
 			}
 			Scl = {
 				X = 1
@@ -739,14 +736,14 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -68.0467300415039
-				Y = -12.598146438598633
-				Z = 14.526800155639648
+				Y = -12.5981464385986
+				Z = 14.5268001556396
 			}
 			Rot = {
-				W = 0.9426414966583252
+				W = 0.942641496658325
 				X = 0
 				Y = 0
-				Z = -0.3338068723678589
+				Z = -0.333806872367859
 			}
 			Scl = {
 				X = 1
@@ -778,15 +775,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -66.35955047607422
-				Y = -12.597759246826172
-				Z = 14.526800155639648
+				X = -66.3595504760742
+				Y = -12.5977592468262
+				Z = 14.5268001556396
 			}
 			Rot = {
-				W = 0.9902681112289429
+				W = 0.990268111228943
 				X = 0
 				Y = 0
-				Z = -0.13917309045791626
+				Z = -0.139173090457916
 			}
 			Scl = {
 				X = 1
@@ -818,15 +815,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -67.12976837158203
-				Y = -13.787487983703613
-				Z = 14.526800155639648
+				X = -67.129768371582
+				Y = -13.7874879837036
+				Z = 14.5268001556396
 			}
 			Rot = {
-				W = 0.9981347918510437
+				W = 0.998134791851044
 				X = 0
 				Y = 0
-				Z = 0.061048541218042374
+				Z = 0.0610485412180424
 			}
 			Scl = {
 				X = 1
@@ -858,12 +855,12 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -70.95922088623047
-				Y = -30.78289222717285
-				Z = 14.526800155639648
+				X = -70.9592208862305
+				Y = -30.7828922271729
+				Z = 14.5268001556396
 			}
 			Rot = {
-				W = 0.9659258127212524
+				W = 0.965925812721252
 				X = 0
 				Y = 0
 				Z = 0.258819043636322
@@ -898,12 +895,12 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -70.95922088623047
-				Y = -30.78289222717285
-				Z = 15.535696029663086
+				X = -70.9592208862305
+				Y = -30.7828922271729
+				Z = 15.5356960296631
 			}
 			Rot = {
-				W = 0.9659258127212524
+				W = 0.965925812721252
 				X = 0
 				Y = 0
 				Z = 0.258819043636322
@@ -939,14 +936,14 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -68.0467300415039
-				Y = -12.598146438598633
-				Z = 15.526800155639648
+				Y = -12.5981464385986
+				Z = 15.5268001556396
 			}
 			Rot = {
-				W = 0.9426414966583252
+				W = 0.942641496658325
 				X = 0
 				Y = 0
-				Z = -0.3338068723678589
+				Z = -0.333806872367859
 			}
 			Scl = {
 				X = 1
@@ -978,15 +975,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -50.60108184814453
-				Y = -55.860206604003906
-				Z = 18.79400062561035
+				X = -50.6010818481445
+				Y = -55.8602066040039
+				Z = 18.7940006256104
 			}
 			Rot = {
-				W = 0.9969173073768616
+				W = 0.996917307376862
 				X = 0
 				Y = 0
-				Z = 0.07845909148454666
+				Z = 0.0784590914845467
 			}
 			Scl = {
 				X = 1
@@ -1018,15 +1015,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -51.968143463134766
-				Y = -55.670066833496094
-				Z = 18.80289649963379
+				X = -51.9681434631348
+				Y = -55.6700668334961
+				Z = 18.8028964996338
 			}
 			Rot = {
-				W = 0.9612616896629333
+				W = 0.961261689662933
 				X = 0
 				Y = 0
-				Z = 0.27563735842704773
+				Z = 0.275637358427048
 			}
 			Scl = {
 				X = 1
@@ -1058,15 +1055,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -54.89505386352539
-				Y = -69.37165832519531
-				Z = 18.79400062561035
+				X = -54.8950538635254
+				Y = -69.3716583251953
+				Z = 18.7940006256104
 			}
 			Rot = {
-				W = 0.9537169933319092
+				W = 0.953716993331909
 				X = 0
 				Y = 0
-				Z = -0.30070579051971436
+				Z = -0.300705790519714
 			}
 			Scl = {
 				X = 1
@@ -1098,15 +1095,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -55.85942459106445
-				Y = -55.73191833496094
-				Z = 18.79400062561035
+				X = -55.8594245910645
+				Y = -55.7319183349609
+				Z = 18.7940006256104
 			}
 			Rot = {
-				W = 0.9945219159126282
+				W = 0.994521915912628
 				X = 0
 				Y = 0
-				Z = -0.10452846437692642
+				Z = -0.104528464376926
 			}
 			Scl = {
 				X = 1
@@ -1138,12 +1135,12 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -49.614585876464844
-				Y = -28.86741828918457
-				Z = 19.511667251586914
+				X = -49.6145858764648
+				Y = -28.8674182891846
+				Z = 19.5116672515869
 			}
 			Rot = {
-				W = 0.9953961968421936
+				W = 0.995396196842194
 				X = 0
 				Y = 0
 				Z = 0.0958457663655281
@@ -1178,15 +1175,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -50.60108184814453
-				Y = -55.860206604003906
-				Z = 19.79400062561035
+				X = -50.6010818481445
+				Y = -55.8602066040039
+				Z = 19.7940006256104
 			}
 			Rot = {
-				W = 0.9969173073768616
+				W = 0.996917307376862
 				X = 0
 				Y = 0
-				Z = 0.07845909148454666
+				Z = 0.0784590914845467
 			}
 			Scl = {
 				X = 1
@@ -1218,15 +1215,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -55.85942459106445
-				Y = -55.73191833496094
-				Z = 19.794296264648438
+				X = -55.8594245910645
+				Y = -55.7319183349609
+				Z = 19.7942962646484
 			}
 			Rot = {
-				W = 0.9945219159126282
+				W = 0.994521915912628
 				X = 0
 				Y = 0
-				Z = -0.10452846437692642
+				Z = -0.104528464376926
 			}
 			Scl = {
 				X = 1
@@ -1258,15 +1255,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -35.257545471191406
-				Y = -64.54209899902344
-				Z = 21.537195205688477
+				X = -35.2575454711914
+				Y = -64.5420989990234
+				Z = 21.5371952056885
 			}
 			Rot = {
-				W = 0.9961947202682495
+				W = 0.99619472026825
 				X = 0
 				Y = 0
-				Z = -0.08715575188398361
+				Z = -0.0871557518839836
 			}
 			Scl = {
 				X = 1
@@ -1298,15 +1295,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -35.257545471191406
-				Y = -64.54209899902344
-				Z = 22.537195205688477
+				X = -35.2575454711914
+				Y = -64.5420989990234
+				Z = 22.5371952056885
 			}
 			Rot = {
-				W = 0.9961947202682495
+				W = 0.99619472026825
 				X = 0
 				Y = 0
-				Z = -0.08715575188398361
+				Z = -0.0871557518839836
 			}
 			Scl = {
 				X = 1
@@ -1343,10 +1340,10 @@ editor_metadata = {
 				Z = 14.5268
 			}
 			Rot = {
-				W = 0.9510564804077148
+				W = 0.951056480407715
 				X = 0
 				Y = 0
-				Z = 0.30901700258255005
+				Z = 0.30901700258255
 			}
 			Scl = {
 				X = 1
@@ -1380,13 +1377,13 @@ editor_metadata = {
 			Pos = {
 				X = -70.95
 				Y = -32.58
-				Z = 15.535695874023437
+				Z = 15.5356958740234
 			}
 			Rot = {
-				W = 0.9510564804077148
+				W = 0.951056480407715
 				X = 0
 				Y = 0
-				Z = 0.30901700258255005
+				Z = 0.30901700258255
 			}
 			Scl = {
 				X = 1
@@ -1418,9 +1415,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -24.659090622111435
-				Y = -17.562486038366924
-				Z = 1.2211996574401855
+				X = -24.6590906221114
+				Y = -17.5624860383669
+				Z = 1.22119965744019
 			}
 			Rot = {
 				W = 1
@@ -1459,8 +1456,8 @@ editor_metadata = {
 			}
 			Pos = {
 				X = -63.385712890625
-				Y = -34.95041137695313
-				Z = 14.530800010681153
+				Y = -34.9504113769531
+				Z = 14.5308000106812
 			}
 			Rot = {
 				W = 1
@@ -1498,9 +1495,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -63.361211357053456
-				Y = -17.216306571897206
-				Z = 14.530800010681153
+				X = -63.3612113570535
+				Y = -17.2163065718972
+				Z = 14.5308000106812
 			}
 			Rot = {
 				W = 1
@@ -1583,10 +1580,10 @@ editor_metadata = {
 				Z = 18.8671422
 			}
 			Rot = {
-				W = 0.11320321376790683
+				W = 0.113203213767907
 				X = 0
 				Y = 0
-				Z = 0.9935718556765875
+				Z = 0.993571855676587
 			}
 			Scl = {
 				X = 1
@@ -1623,10 +1620,10 @@ editor_metadata = {
 				Z = 18.8719654
 			}
 			Rot = {
-				W = 0.7253743710122877
+				W = 0.725374371012288
 				X = 0
 				Y = 0
-				Z = -0.6883545756937539
+				Z = -0.688354575693754
 			}
 			Scl = {
 				X = 0.97
@@ -1663,10 +1660,10 @@ editor_metadata = {
 				Z = 18.8665393
 			}
 			Rot = {
-				W = 0.7771459614569709
+				W = 0.777145961456971
 				X = 0
 				Y = 0
-				Z = 0.6293203910498374
+				Z = 0.629320391049837
 			}
 			Scl = {
 				X = 0.99
@@ -1703,10 +1700,10 @@ editor_metadata = {
 				Z = 18.8593045
 			}
 			Rot = {
-				W = 0.7193398003386512
+				W = 0.719339800338651
 				X = 0
 				Y = 0
-				Z = 0.6946583704589973
+				Z = 0.694658370458997
 			}
 			Scl = {
 				X = 1.04
@@ -1738,9 +1735,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -63.65700149536133
-				Y = -99.26000213623047
-				Z = 18.79615020751953
+				X = -63.6570014953613
+				Y = -99.2600021362305
+				Z = 18.7961502075195
 			}
 			Rot = {
 				W = 0
@@ -2039,1686 +2036,6 @@ editor_metadata = {
 			}
 			Type = "units/ladders/generic_ladder_8m"
 		}
-		{
-			Cameras = {
-			}
-			Id = "078f5da6-aba4-5c4f-8d44-2ba18c580abf"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.46343994140625
-				Y = -95.17708587646484
-				Z = 19.710304260253906
-			}
-			Rot = {
-				W = 0.7071068286895752
-				X = 0
-				Y = 0
-				Z = 0.7071068286895752
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "d41bf298-c8b9-5636-8786-2777a7172a29"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.4234390258789
-				Y = -94.89707946777344
-				Z = 19.718732833862305
-			}
-			Rot = {
-				W = 0.4383711516857147
-				X = 0
-				Y = 0
-				Z = 0.8987941741943359
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "e3b97178-1985-5f90-b0be-44795cf477c1"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.26344299316406
-				Y = -94.83708190917969
-				Z = 19.712478637695312
-			}
-			Rot = {
-				W = 0.44619789719581604
-				X = 0
-				Y = 0
-				Z = 0.894934356212616
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "4d6918b9-7bcd-51e2-91dc-438046a2ff56"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.33344268798828
-				Y = -95.1370849609375
-				Z = 19.71958351135254
-			}
-			Rot = {
-				W = -0.13052617013454437
-				X = 0
-				Y = 0
-				Z = 0.9914449453353882
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a1158c7f-f285-5fa0-bd00-f025a02b29df"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -59.63490295410156
-				Y = -94.87511444091797
-				Z = 19.71432113647461
-			}
-			Rot = {
-				W = 0.6087615489959717
-				X = 0
-				Y = 0
-				Z = 0.7933533191680908
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "556c37ba-26f0-5076-8c5b-b96093856c7c"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -59.554901123046875
-				Y = -95.15512084960938
-				Z = 19.719038009643555
-			}
-			Rot = {
-				W = -0.04361937940120697
-				X = 0
-				Y = 0
-				Z = 0.9990482330322266
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "66f8f974-6cbe-5034-b259-5afda5074738"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -60.35490036010742
-				Y = -95.19512176513672
-				Z = 19.710304260253906
-			}
-			Rot = {
-				W = 0.27563729882240295
-				X = 0
-				Y = 0
-				Z = 0.9612617492675781
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "31fdee22-b386-5acc-b1db-85d31d58faac"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -60.45490264892578
-				Y = -94.93511962890625
-				Z = 19.71695899963379
-			}
-			Rot = {
-				W = 0.2419220507144928
-				X = 0
-				Y = 0
-				Z = 0.9702957272529602
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "d8c1cd22-dc2b-5d51-a6fa-da65a11262f5"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -59.63671875
-				Y = -79.17784881591797
-				Z = 19.7142391204834
-			}
-			Rot = {
-				W = 0.5
-				X = 0
-				Y = 0
-				Z = 0.8660255074501038
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "e336501a-4274-5f7b-bf40-fdc1c09142d0"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -59.72671890258789
-				Y = -78.91785430908203
-				Z = 19.719133377075195
-			}
-			Rot = {
-				W = -0.5150381326675415
-				X = 0
-				Y = 0
-				Z = 0.8571674227714539
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "5b56b5dc-aab0-56f5-beba-fd4f6928e593"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -60.55671691894531
-				Y = -79.20785522460938
-				Z = 19.78870964050293
-			}
-			Rot = {
-				W = 0.4106191098690033
-				X = 0.4106191098690033
-				Y = 0.5756666660308838
-				Z = 0.5756666660308838
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "bd5a53fb-bb11-5667-9a2d-9b3c1ae0a5ed"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.08552551269531
-				Y = -78.96382141113281
-				Z = 19.713899612426758
-			}
-			Rot = {
-				W = 0.9271838068962097
-				X = 0
-				Y = 0
-				Z = -0.37460654973983765
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "63c4baad-6980-58e6-abc6-98104538aba3"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.1607437133789
-				Y = -78.66508483886719
-				Z = 19.719409942626953
-			}
-			Rot = {
-				W = -0.5
-				X = 0
-				Y = 0
-				Z = -0.8660253286361694
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "cf5a66c8-e401-5943-9fc2-dfe6e68eb90c"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.31982421875
-				Y = -78.71041870117188
-				Z = 19.710304260253906
-			}
-			Rot = {
-				W = 0.9953961968421936
-				X = 0
-				Y = 0
-				Z = 0.09584575146436691
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "78fa6541-4d96-5a25-81f4-b35ca8d7aced"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.2751235961914
-				Y = -78.97967529296875
-				Z = 19.717626571655273
-			}
-			Rot = {
-				W = 0.5519369840621948
-				X = 0
-				Y = 0
-				Z = -0.8338858485221863
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "85948e88-ddf5-5452-b289-0e53724122c7"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -59.14051055908203
-				Y = -58.26802062988281
-				Z = 28.756427764892578
-			}
-			Rot = {
-				W = 0.9925462007522583
-				X = 0
-				Y = 0
-				Z = -0.12186945229768753
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "c0117d33-5479-5c2d-bb27-740b7c5369a3"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -59.13050842285156
-				Y = -58.76802062988281
-				Z = 28.761999130249023
-			}
-			Rot = {
-				W = -0.6560592651367188
-				X = 0
-				Y = 0
-				Z = -0.7547095417976379
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "4a12e0ac-65fc-5a58-868c-57bdd7f73bf2"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.09713745117188
-				Y = -87.64659881591797
-				Z = 19.713890075683594
-			}
-			Rot = {
-				W = 0.11320333927869797
-				X = 0
-				Y = 0
-				Z = 0.9935718774795532
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ff7843aa-cc01-5e78-99d1-478a24fa73c3"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.0462417602539
-				Y = -87.38465881347656
-				Z = 19.719161987304688
-			}
-			Rot = {
-				W = 0.8870111107826233
-				X = 0
-				Y = 0
-				Z = 0.461748331785202
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "6b596dd9-3fda-51b3-87ca-b7b9cb544446"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.9867172241211
-				Y = -87.38748168945312
-				Z = 19.71241569519043
-			}
-			Rot = {
-				W = -0.4539904296398163
-				X = 0
-				Y = 0
-				Z = 0.8910065293312073
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "094c8779-6277-5f46-ade4-34b1646fc7b1"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.03691101074219
-				Y = -87.6694107055664
-				Z = 19.71958351135254
-			}
-			Rot = {
-				W = 0.9876883029937744
-				X = 0
-				Y = 0
-				Z = -0.15643462538719177
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "188f72bb-dad4-5c5a-af87-6d77978795c9"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -77.46510314941406
-				Y = -98.38116455078125
-				Z = 19.715065002441406
-			}
-			Rot = {
-				W = 0.22495102882385254
-				X = 0
-				Y = 0
-				Z = 0.9743700623512268
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "d18157a3-b036-573a-8860-a878d0dafa2d"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -77.08850860595703
-				Y = -98.05211639404297
-				Z = 19.719627380371094
-			}
-			Rot = {
-				W = 0.8910064697265625
-				X = 0
-				Y = 0
-				Z = -0.4539906680583954
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "6bc94f2f-e47c-55f9-80e3-435b3ecd2b8d"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -73.35903930664062
-				Y = -98.59678649902344
-				Z = 19.71434783935547
-			}
-			Rot = {
-				W = 0.955020010471344
-				X = 0
-				Y = 0
-				Z = 0.2965414226055145
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "345c93b1-8752-5c43-9296-d72f8ba25088"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -73.42305755615234
-				Y = -99.0927734375
-				Z = 19.71958351135254
-			}
-			Rot = {
-				W = 0.22919999063014984
-				X = 0
-				Y = 0
-				Z = -0.9733793139457703
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "abd595ac-92d3-5fb0-a0f3-36905523c69a"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -67.12000274658203
-				Y = -94.25
-				Z = 18.81462287902832
-			}
-			Rot = {
-				W = -4.1688288376917626e-08
-				X = -0.9537169933319092
-				Y = -0.3007059097290039
-				Z = -1.3144271449050393e-08
-			}
-			Scl = {
-				X = 0.690000057220459
-				Y = 0.690000057220459
-				Z = 0.690000057220459
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-		}
-		{
-			Cameras = {
-			}
-			Id = "249206a9-a8d9-5d61-aec2-7c402e4ed915"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -66.77999877929688
-				Y = -94.08000183105469
-				Z = 18.871742248535156
-			}
-			Rot = {
-				W = 0.6779879927635193
-				X = 0.6779879331588745
-				Y = -0.20082920789718628
-				Z = -0.20082920789718628
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "c47a5461-cf6c-59f2-abb9-b47168415792"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/generic/generic_beer_mug_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -60.52000045776367
-				Y = -78.26000213623047
-				Z = 18.871742248535156
-			}
-			Rot = {
-				W = 0.27628853917121887
-				X = 0.27628853917121887
-				Y = 0.6508952975273132
-				Z = 0.650895357131958
-			}
-			Scl = {
-				X = 0.7599999904632568
-				Y = 0.7599999904632568
-				Z = 0.7599999904632568
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/generic/generic_beer_mug_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "9d00f4a7-826a-5497-823a-186dac8a1b4f"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/inn/keep_shield_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -80.89642333984375
-				Y = -99.27999877929688
-				Z = 19.056760787963867
-			}
-			Rot = {
-				W = 0.6813896894454956
-				X = -0.18896611034870148
-				Y = -0.1889660805463791
-				Z = 0.681389570236206
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/inn/keep_shield_02"
-		}
-		{
-			Cameras = {
-			}
-			Id = "b4b39229-c3f2-5bb4-b28b-c4a490ec3084"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/inn/keep_shield_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -54.409358978271484
-				Y = -86.69999694824219
-				Z = 19.076126098632812
-			}
-			Rot = {
-				W = 0.681389570236206
-				X = -0.1889660805463791
-				Y = 0.1889660805463791
-				Z = -0.681389570236206
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/inn/keep_shield_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "43f3b711-d1ff-51ae-b283-2214f6c88887"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/props/inn/keep_shield_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -77.44596099853516
-				Y = -56.06999969482422
-				Z = 28.095428466796875
-			}
-			Rot = {
-				W = 0.6779879927635193
-				X = -0.20082920789718628
-				Y = -0.20082920789718628
-				Z = 0.6779879331588745
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/inn/keep_shield_02"
-		}
-		{
-			Cameras = {
-			}
-			Id = "4e6f775f-275e-560b-aa81-2a317d37d6e3"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -17.04467010498047
-				Y = -18.887414932250977
-				Z = -4.7664618492126465
-			}
-			Rot = {
-				W = 0.07843290269374847
-				X = -0.0025500000920146704
-				Y = -0.03239409998059273
-				Z = 0.9963896870613098
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.8482222557067871
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "facdb8c0-7482-5788-bf72-3ab6b3f6f7c8"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -7.612123012542725
-				Y = -20.196020126342773
-				Z = -5.239635944366455
-			}
-			Rot = {
-				W = 0.04929819703102112
-				X = -0.0016028000973165035
-				Y = -0.03245469927787781
-				Z = 0.9982554316520691
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.9331139922142029
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ff17bdae-7060-508f-8280-5636f44c8377"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -1.7924094200134277
-				Y = -20.7751522064209
-				Z = -5.19495153427124
-			}
-			Rot = {
-				W = 0.04929819703102112
-				X = -0.0016028000973165035
-				Y = -0.03245469927787781
-				Z = 0.9982554316520691
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.9250971078872681
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "985066c5-8873-5730-8877-922fe24b2cf9"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 33.081756591796875
-				Y = -20.2457218170166
-				Z = -5.296482563018799
-			}
-			Rot = {
-				W = 0.04929979890584946
-				X = -0.0016028000973165035
-				Y = 0.03245469927787781
-				Z = -0.9982553124427795
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.94331294298172
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "9b3c22b1-51ce-5f32-88ed-0eaae8028a1e"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 35.88862609863281
-				Y = -19.623611450195312
-				Z = -5.30168342590332
-			}
-			Rot = {
-				W = 0.07920259982347488
-				X = -0.0025750002823770046
-				Y = 0.032392099499702454
-				Z = -0.9963287711143494
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.9442458748817444
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "c4c9f49e-4d4d-5357-92d5-20c198422c70"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 38.038673400878906
-				Y = -19.27995491027832
-				Z = -5.296343803405762
-			}
-			Rot = {
-				W = 0.07920259982347488
-				X = -0.0025750002823770046
-				Y = 0.032392099499702454
-				Z = -0.9963287711143494
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.9432879686355591
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "7e5f9c9e-073f-5d07-83e7-3fe5ea8eb9ec"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = ""
-			OverridePoses = {
-			}
-			Path = "units/ladders/generic_ladder_6m"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 40.18817901611328
-				Y = -18.93281364440918
-				Z = -5.345169544219971
-			}
-			Rot = {
-				W = 0.07920259982347488
-				X = -0.0025750002823770046
-				Y = 0.032392099499702454
-				Z = -0.9963287711143494
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 0.9520477056503296
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/ladders/generic_ladder_6m"
-		}
-		{
-			Cameras = {
-			}
-			Id = "365c9720-5ba9-54c1-8320-a27f2c287353"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "player_start_1"
-			OverridePoses = {
-			}
-			Path = "units/hub_elements/coop_spawnpoint"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -76.460357666
-				Y = -106.247695923
-				Z = 18.8460006714
-			}
-			Rot = {
-				W = 0.9999143275740071
-				X = 0
-				Y = 0
-				Z = 0.013089595571336968
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/hub_elements/coop_spawnpoint"
-		}
-		{
-			Cameras = {
-			}
-			Id = "e52f0569-39e4-5858-8f4c-404cc6c90550"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "player_start_2"
-			OverridePoses = {
-			}
-			Path = "units/hub_elements/coop_spawnpoint"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -75.2632522583
-				Y = -105.755699158
-				Z = 18.8460006714
-			}
-			Rot = {
-				W = 0.9824503977254893
-				X = 0
-				Y = 0
-				Z = 0.18652403600884226
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/hub_elements/coop_spawnpoint"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ef3f990f-53d1-5f65-9df7-c17b9d1e7965"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "player_start_3"
-			OverridePoses = {
-			}
-			Path = "units/hub_elements/coop_spawnpoint"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -78.5213088989
-				Y = -105.072441101
-				Z = 18.8460006714
-			}
-			Rot = {
-				W = 0.9575713608048289
-				X = 0
-				Y = 0
-				Z = -0.2881962681340412
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/hub_elements/coop_spawnpoint"
-		}
-		{
-			Cameras = {
-			}
-			Id = "c9a117e9-0873-567d-9392-0d136dd59afe"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "player_start_4"
-			OverridePoses = {
-			}
-			Path = "units/hub_elements/coop_spawnpoint"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -77.7565155029
-				Y = -105.84815979
-				Z = 18.8460006714
-			}
-			Rot = {
-				W = 0.9807852804032036
-				X = 0
-				Y = 0
-				Z = -0.19509032201626353
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/hub_elements/coop_spawnpoint"
-		}
 	]
 	Volumes = [
 	]
@@ -3731,7 +2048,7 @@ level_references = [
 ]
 level_settings = {
 	num_background_units = 1
-	shading_environment = "levels/the_last_stronghold/environment/the_last_stronghold"
+	shading_environment = ""
 }
 object_sets = {
 }
@@ -3752,36 +2069,6 @@ stories = [
 triggers = [
 ]
 units = [
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "skydome-unit"
-		lights = {
-		}
-		material = "units/skydome/skydome_hdr"
-		materials = {
-		}
-		name = ""
-		pos = [
-			0
-			0
-			0
-		]
-		rot = [
-			0
-			0
-			0
-			1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/skydome/skydome_hdr"
-	}
 	{
 		cameras = {
 		}
@@ -3860,10 +2147,10 @@ units = [
 			50
 		]
 		rot = [
-			2.8388274841972816e-08
+			2.83882748419728E-08
 			0.649448037147522
 			0.760405957698822
-			-3.323840047642079e-08
+			-3.32384004764208E-08
 		]
 		scl = [
 			1
@@ -3885,15 +2172,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391701"
 		pos = [
-			41.79502868652344
-			-24.422260284423828
-			-6.235267162322998
+			41.7950286865234
+			-24.4222602844238
+			-6.235267162323
 		]
 		rot = [
-			0.0005659130401909351
-			-0.05784222111105919
-			-0.3831583857536316
-			0.9218696355819702
+			0.000565913040190935
+			-0.0578422211110592
+			-0.383158385753632
+			0.92186963558197
 		]
 		scl = [
 			1
@@ -3915,14 +2202,14 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391692"
 		pos = [
-			-11.103053092956543
-			-25.34531021118164
-			-5.747981548309326
+			-11.1030530929565
+			-25.3453102111816
+			-5.74798154830933
 		]
 		rot = [
-			-0.056662607938051224
-			0.01035074982792139
-			-0.19045531749725342
+			-0.0566626079380512
+			0.0103507498279214
+			-0.190455317497253
 			0.980004608631134
 		]
 		scl = [
@@ -3945,15 +2232,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391737"
 		pos = [
-			-35.489402770996094
-			-20.96111488342285
-			3.6676998138427734
+			-35.4894027709961
+			-20.9611148834229
+			3.66769981384277
 		]
 		rot = [
 			0
 			0
-			0.008726535364985466
-			0.9999619126319885
+			0.00872653536498547
+			0.999961912631989
 		]
 		scl = [
 			1
@@ -3976,13 +2263,13 @@ units = [
 		name = "Hornburg supplies func_breakable_391442"
 		pos = [
 			-85.7253189086914
-			-28.712862014770508
-			6.094000339508057
+			-28.7128620147705
+			6.09400033950806
 		]
 		rot = [
 			0
 			0
-			0.20791171491146088
+			0.207911714911461
 			0.978147566318512
 		]
 		scl = [
@@ -4005,15 +2292,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391454"
 		pos = [
-			-84.77468872070312
-			-27.72197151184082
-			6.094000339508057
+			-84.7746887207031
+			-27.7219715118408
+			6.09400033950806
 		]
 		rot = [
 			0
 			0
-			-0.36650121212005615
-			0.9304175972938538
+			-0.366501212120056
+			0.930417597293854
 		]
 		scl = [
 			1
@@ -4035,15 +2322,15 @@ units = [
 		}
 		name = "Hornburg supplies box4"
 		pos = [
-			-84.77468872070312
-			-27.72197151184082
-			7.094000339508057
+			-84.7746887207031
+			-27.7219715118408
+			7.09400033950806
 		]
 		rot = [
 			0
 			0
-			-0.36650121212005615
-			0.9304175972938538
+			-0.366501212120056
+			0.930417597293854
 		]
 		scl = [
 			1
@@ -4065,15 +2352,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_685679"
 		pos = [
-			-62.66205978393555
-			-23.15106964111328
-			7.313199520111084
+			-62.6620597839355
+			-23.1510696411133
+			7.31319952011108
 		]
 		rot = [
 			0
 			0
-			0.026176946237683296
-			0.9996573328971863
+			0.0261769462376833
+			0.999657332897186
 		]
 		scl = [
 			1
@@ -4095,15 +2382,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_685724"
 		pos = [
-			-64.21800994873047
-			-23.03313636779785
-			7.313199520111084
+			-64.2180099487305
+			-23.0331363677979
+			7.31319952011108
 		]
 		rot = [
 			0
 			0
-			0.22495105862617493
-			0.9743700623512268
+			0.224951058626175
+			0.974370062351227
 		]
 		scl = [
 			1
@@ -4125,15 +2412,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391484"
 		pos = [
-			-54.79301452636719
-			-24.561138153076172
-			8.305386543273926
+			-54.7930145263672
+			-24.5611381530762
+			8.30538654327393
 		]
 		rot = [
-			-0.007879665121436119
-			-0.06493698060512543
-			-0.3503740131855011
-			0.9343228340148926
+			-0.00787966512143612
+			-0.0649369806051254
+			-0.350374013185501
+			0.934322834014893
 		]
 		scl = [
 			1
@@ -4155,15 +2442,15 @@ units = [
 		}
 		name = "Hornburg supplies Box10"
 		pos = [
-			-62.66205978393555
-			-23.15106964111328
-			8.313495635986328
+			-62.6620597839355
+			-23.1510696411133
+			8.31349563598633
 		]
 		rot = [
 			0
 			0
-			0.026176946237683296
-			0.9996573328971863
+			0.0261769462376833
+			0.999657332897186
 		]
 		scl = [
 			1
@@ -4185,15 +2472,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391475"
 		pos = [
-			-52.341835021972656
-			-25.609249114990234
-			8.648883819580078
+			-52.3418350219727
+			-25.6092491149902
+			8.64888381958008
 		]
 		rot = [
-			-0.03279220312833786
-			-0.05660010129213333
-			0.04546992853283882
-			0.9968217611312866
+			-0.0327922031283379
+			-0.0566001012921333
+			0.0454699285328388
+			0.996821761131287
 		]
 		scl = [
 			1
@@ -4215,15 +2502,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391499"
 		pos = [
-			-41.352848052978516
-			-29.212926864624023
-			10.849068641662598
+			-41.3528480529785
+			-29.212926864624
+			10.8490686416626
 		]
 		rot = [
-			-0.08930519968271255
-			-0.05305735021829605
-			0.24351179599761963
-			0.9643192291259766
+			-0.0893051996827126
+			-0.0530573502182961
+			0.24351179599762
+			0.964319229125977
 		]
 		scl = [
 			1
@@ -4246,14 +2533,14 @@ units = [
 		name = "Hornburg supplies func_breakable_391527"
 		pos = [
 			-68.0467300415039
-			-12.598146438598633
-			14.526800155639648
+			-12.5981464385986
+			14.5268001556396
 		]
 		rot = [
 			0
 			0
-			-0.3338068723678589
-			0.9426414966583252
+			-0.333806872367859
+			0.942641496658325
 		]
 		scl = [
 			1
@@ -4275,15 +2562,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391530"
 		pos = [
-			-66.35955047607422
-			-12.597759246826172
-			14.526800155639648
+			-66.3595504760742
+			-12.5977592468262
+			14.5268001556396
 		]
 		rot = [
 			0
 			0
-			-0.13917309045791626
-			0.9902681112289429
+			-0.139173090457916
+			0.990268111228943
 		]
 		scl = [
 			1
@@ -4305,15 +2592,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391557"
 		pos = [
-			-67.12976837158203
-			-13.787487983703613
-			14.526800155639648
+			-67.129768371582
+			-13.7874879837036
+			14.5268001556396
 		]
 		rot = [
 			0
 			0
-			0.061048541218042374
-			0.9981347918510437
+			0.0610485412180424
+			0.998134791851044
 		]
 		scl = [
 			1
@@ -4335,15 +2622,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_689276"
 		pos = [
-			-70.95922088623047
-			-30.78289222717285
-			14.526800155639648
+			-70.9592208862305
+			-30.7828922271729
+			14.5268001556396
 		]
 		rot = [
 			0
 			0
 			0.258819043636322
-			0.9659258127212524
+			0.965925812721252
 		]
 		scl = [
 			1
@@ -4365,15 +2652,15 @@ units = [
 		}
 		name = "Hornburg supplies Box11"
 		pos = [
-			-70.95922088623047
-			-30.78289222717285
-			15.535696029663086
+			-70.9592208862305
+			-30.7828922271729
+			15.5356960296631
 		]
 		rot = [
 			0
 			0
 			0.258819043636322
-			0.9659258127212524
+			0.965925812721252
 		]
 		scl = [
 			1
@@ -4396,14 +2683,14 @@ units = [
 		name = "Hornburg supplies box8"
 		pos = [
 			-68.0467300415039
-			-12.598146438598633
-			15.526800155639648
+			-12.5981464385986
+			15.5268001556396
 		]
 		rot = [
 			0
 			0
-			-0.3338068723678589
-			0.9426414966583252
+			-0.333806872367859
+			0.942641496658325
 		]
 		scl = [
 			1
@@ -4425,15 +2712,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391427"
 		pos = [
-			-50.60108184814453
-			-55.860206604003906
-			18.79400062561035
+			-50.6010818481445
+			-55.8602066040039
+			18.7940006256104
 		]
 		rot = [
 			0
 			0
-			0.07845909148454666
-			0.9969173073768616
+			0.0784590914845467
+			0.996917307376862
 		]
 		scl = [
 			1
@@ -4455,15 +2742,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_391511"
 		pos = [
-			-51.968143463134766
-			-55.670066833496094
-			18.80289649963379
+			-51.9681434631348
+			-55.6700668334961
+			18.8028964996338
 		]
 		rot = [
 			0
 			0
-			0.27563735842704773
-			0.9612616896629333
+			0.275637358427048
+			0.961261689662933
 		]
 		scl = [
 			1
@@ -4485,15 +2772,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_540647"
 		pos = [
-			-54.89505386352539
-			-69.37165832519531
-			18.79400062561035
+			-54.8950538635254
+			-69.3716583251953
+			18.7940006256104
 		]
 		rot = [
 			0
 			0
-			-0.30070579051971436
-			0.9537169933319092
+			-0.300705790519714
+			0.953716993331909
 		]
 		scl = [
 			1
@@ -4515,15 +2802,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_634481"
 		pos = [
-			-55.85942459106445
-			-55.73191833496094
-			18.79400062561035
+			-55.8594245910645
+			-55.7319183349609
+			18.7940006256104
 		]
 		rot = [
 			0
 			0
-			-0.10452846437692642
-			0.9945219159126282
+			-0.104528464376926
+			0.994521915912628
 		]
 		scl = [
 			1
@@ -4545,15 +2832,15 @@ units = [
 		}
 		name = "Hornburg supplies func_breakable_334567"
 		pos = [
-			-49.614585876464844
-			-28.86741828918457
-			19.511667251586914
+			-49.6145858764648
+			-28.8674182891846
+			19.5116672515869
 		]
 		rot = [
 			0
 			0
 			0.0958457663655281
-			0.9953961968421936
+			0.995396196842194
 		]
 		scl = [
 			1
@@ -4575,15 +2862,15 @@ units = [
 		}
 		name = "Hornburg supplies Box1"
 		pos = [
-			-50.60108184814453
-			-55.860206604003906
-			19.79400062561035
+			-50.6010818481445
+			-55.8602066040039
+			19.7940006256104
 		]
 		rot = [
 			0
 			0
-			0.07845909148454666
-			0.9969173073768616
+			0.0784590914845467
+			0.996917307376862
 		]
 		scl = [
 			1
@@ -4605,15 +2892,15 @@ units = [
 		}
 		name = "Hornburg supplies Box2"
 		pos = [
-			-55.85942459106445
-			-55.73191833496094
-			19.794296264648438
+			-55.8594245910645
+			-55.7319183349609
+			19.7942962646484
 		]
 		rot = [
 			0
 			0
-			-0.10452846437692642
-			0.9945219159126282
+			-0.104528464376926
+			0.994521915912628
 		]
 		scl = [
 			1
@@ -4635,15 +2922,15 @@ units = [
 		}
 		name = "Hornburg supplies Box17"
 		pos = [
-			-35.257545471191406
-			-64.54209899902344
-			21.537195205688477
+			-35.2575454711914
+			-64.5420989990234
+			21.5371952056885
 		]
 		rot = [
 			0
 			0
-			-0.08715575188398361
-			0.9961947202682495
+			-0.0871557518839836
+			0.99619472026825
 		]
 		scl = [
 			1
@@ -4665,15 +2952,15 @@ units = [
 		}
 		name = "Hornburg supplies Box7"
 		pos = [
-			-35.257545471191406
-			-64.54209899902344
-			22.537195205688477
+			-35.2575454711914
+			-64.5420989990234
+			22.5371952056885
 		]
 		rot = [
 			0
 			0
-			-0.08715575188398361
-			0.9961947202682495
+			-0.0871557518839836
+			0.99619472026825
 		]
 		scl = [
 			1
@@ -4702,8 +2989,8 @@ units = [
 		rot = [
 			0
 			0
-			0.30901700258255005
-			0.9510564804077148
+			0.30901700258255
+			0.951056480407715
 		]
 		scl = [
 			1
@@ -4727,13 +3014,13 @@ units = [
 		pos = [
 			-70.95
 			-32.58
-			15.535695874023437
+			15.5356958740234
 		]
 		rot = [
 			0
 			0
-			0.30901700258255005
-			0.9510564804077148
+			0.30901700258255
+			0.951056480407715
 		]
 		scl = [
 			1
@@ -4755,9 +3042,9 @@ units = [
 		}
 		name = "Hornburg brazier func_brush_264126"
 		pos = [
-			-24.659090622111435
-			-17.562486038366924
-			1.2211996574401855
+			-24.6590906221114
+			-17.5624860383669
+			1.22119965744019
 		]
 		rot = [
 			0
@@ -4786,8 +3073,8 @@ units = [
 		name = "Hornburg brazier func_brush_302745"
 		pos = [
 			-63.385712890625
-			-34.95041137695313
-			14.530800010681153
+			-34.9504113769531
+			14.5308000106812
 		]
 		rot = [
 			0
@@ -4815,9 +3102,9 @@ units = [
 		}
 		name = "Hornburg brazier func_brush_808601"
 		pos = [
-			-63.361211357053456
-			-17.216306571897206
-			14.530800010681153
+			-63.3612113570535
+			-17.2163065718972
+			14.5308000106812
 		]
 		rot = [
 			0
@@ -4882,8 +3169,8 @@ units = [
 		rot = [
 			0
 			0
-			0.9935718556765875
-			0.11320321376790683
+			0.993571855676587
+			0.113203213767907
 		]
 		scl = [
 			1
@@ -4912,8 +3199,8 @@ units = [
 		rot = [
 			0
 			0
-			-0.6883545756937539
-			0.7253743710122877
+			-0.688354575693754
+			0.725374371012288
 		]
 		scl = [
 			0.97
@@ -4942,8 +3229,8 @@ units = [
 		rot = [
 			0
 			0
-			0.6293203910498374
-			0.7771459614569709
+			0.629320391049837
+			0.777145961456971
 		]
 		scl = [
 			0.99
@@ -4972,8 +3259,8 @@ units = [
 		rot = [
 			0
 			0
-			0.6946583704589973
-			0.7193398003386512
+			0.694658370458997
+			0.719339800338651
 		]
 		scl = [
 			1.04
@@ -4995,9 +3282,9 @@ units = [
 		}
 		name = "Throne of the Hornburg"
 		pos = [
-			-63.65700149536133
-			-99.26000213623047
-			18.79615020751953
+			-63.6570014953613
+			-99.2600021362305
+			18.7961502075195
 		]
 		rot = [
 			0
@@ -5227,1260 +3514,30 @@ units = [
 		}
 		data = {
 		}
-		id = "078f5da6-aba4-5c4f-8d44-2ba18c580abf"
+		id = "skydome-unit"
 		lights = {
 		}
-		material = ""
+		material = "core/editor_slave/units/skydome/skydome"
 		materials = {
 		}
 		name = ""
 		pos = [
-			-66.46343994140625
-			-95.17708587646484
-			19.710304260253906
+			0
+			0
+			0
 		]
 		rot = [
 			0
 			0
-			0.7071068286895752
-			0.7071068286895752
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "d41bf298-c8b9-5636-8786-2777a7172a29"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.4234390258789
-			-94.89707946777344
-			19.718732833862305
-		]
-		rot = [
 			0
-			0
-			0.8987941741943359
-			0.4383711516857147
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "e3b97178-1985-5f90-b0be-44795cf477c1"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-67.26344299316406
-			-94.83708190917969
-			19.712478637695312
-		]
-		rot = [
-			0
-			0
-			0.894934356212616
-			0.44619789719581604
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "4d6918b9-7bcd-51e2-91dc-438046a2ff56"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-67.33344268798828
-			-95.1370849609375
-			19.71958351135254
-		]
-		rot = [
-			0
-			0
-			0.9914449453353882
-			-0.13052617013454437
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "a1158c7f-f285-5fa0-bd00-f025a02b29df"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-59.63490295410156
-			-94.87511444091797
-			19.71432113647461
-		]
-		rot = [
-			0
-			0
-			0.7933533191680908
-			0.6087615489959717
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "556c37ba-26f0-5076-8c5b-b96093856c7c"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-59.554901123046875
-			-95.15512084960938
-			19.719038009643555
-		]
-		rot = [
-			0
-			0
-			0.9990482330322266
-			-0.04361937940120697
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "66f8f974-6cbe-5034-b259-5afda5074738"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-60.35490036010742
-			-95.19512176513672
-			19.710304260253906
-		]
-		rot = [
-			0
-			0
-			0.9612617492675781
-			0.27563729882240295
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "31fdee22-b386-5acc-b1db-85d31d58faac"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-60.45490264892578
-			-94.93511962890625
-			19.71695899963379
-		]
-		rot = [
-			0
-			0
-			0.9702957272529602
-			0.2419220507144928
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "d8c1cd22-dc2b-5d51-a6fa-da65a11262f5"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-59.63671875
-			-79.17784881591797
-			19.7142391204834
-		]
-		rot = [
-			0
-			0
-			0.8660255074501038
-			0.5
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "e336501a-4274-5f7b-bf40-fdc1c09142d0"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-59.72671890258789
-			-78.91785430908203
-			19.719133377075195
-		]
-		rot = [
-			0
-			0
-			0.8571674227714539
-			-0.5150381326675415
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "5b56b5dc-aab0-56f5-beba-fd4f6928e593"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-60.55671691894531
-			-79.20785522460938
-			19.78870964050293
-		]
-		rot = [
-			0.4106191098690033
-			0.5756666660308838
-			0.5756666660308838
-			0.4106191098690033
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "bd5a53fb-bb11-5667-9a2d-9b3c1ae0a5ed"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-67.08552551269531
-			-78.96382141113281
-			19.713899612426758
-		]
-		rot = [
-			0
-			0
-			-0.37460654973983765
-			0.9271838068962097
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "63c4baad-6980-58e6-abc6-98104538aba3"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-67.1607437133789
-			-78.66508483886719
-			19.719409942626953
-		]
-		rot = [
-			0
-			0
-			-0.8660253286361694
-			-0.5
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "cf5a66c8-e401-5943-9fc2-dfe6e68eb90c"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.31982421875
-			-78.71041870117188
-			19.710304260253906
-		]
-		rot = [
-			0
-			0
-			0.09584575146436691
-			0.9953961968421936
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "78fa6541-4d96-5a25-81f4-b35ca8d7aced"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.2751235961914
-			-78.97967529296875
-			19.717626571655273
-		]
-		rot = [
-			0
-			0
-			-0.8338858485221863
-			0.5519369840621948
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "85948e88-ddf5-5452-b289-0e53724122c7"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-59.14051055908203
-			-58.26802062988281
-			28.756427764892578
-		]
-		rot = [
-			0
-			0
-			-0.12186945229768753
-			0.9925462007522583
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "c0117d33-5479-5c2d-bb27-740b7c5369a3"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-59.13050842285156
-			-58.76802062988281
-			28.761999130249023
-		]
-		rot = [
-			0
-			0
-			-0.7547095417976379
-			-0.6560592651367188
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "4a12e0ac-65fc-5a58-868c-57bdd7f73bf2"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.09713745117188
-			-87.64659881591797
-			19.713890075683594
-		]
-		rot = [
-			0
-			0
-			0.9935718774795532
-			0.11320333927869797
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "ff7843aa-cc01-5e78-99d1-478a24fa73c3"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.0462417602539
-			-87.38465881347656
-			19.719161987304688
-		]
-		rot = [
-			0
-			0
-			0.461748331785202
-			0.8870111107826233
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "6b596dd9-3fda-51b3-87ca-b7b9cb544446"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.9867172241211
-			-87.38748168945312
-			19.71241569519043
-		]
-		rot = [
-			0
-			0
-			0.8910065293312073
-			-0.4539904296398163
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "094c8779-6277-5f46-ade4-34b1646fc7b1"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-67.03691101074219
-			-87.6694107055664
-			19.71958351135254
-		]
-		rot = [
-			0
-			0
-			-0.15643462538719177
-			0.9876883029937744
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "188f72bb-dad4-5c5a-af87-6d77978795c9"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-77.46510314941406
-			-98.38116455078125
-			19.715065002441406
-		]
-		rot = [
-			0
-			0
-			0.9743700623512268
-			0.22495102882385254
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "d18157a3-b036-573a-8860-a878d0dafa2d"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-77.08850860595703
-			-98.05211639404297
-			19.719627380371094
-		]
-		rot = [
-			0
-			0
-			-0.4539906680583954
-			0.8910064697265625
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "6bc94f2f-e47c-55f9-80e3-435b3ecd2b8d"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-73.35903930664062
-			-98.59678649902344
-			19.71434783935547
-		]
-		rot = [
-			0
-			0
-			0.2965414226055145
-			0.955020010471344
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "345c93b1-8752-5c43-9296-d72f8ba25088"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-73.42305755615234
-			-99.0927734375
-			19.71958351135254
-		]
-		rot = [
-			0
-			0
-			-0.9733793139457703
-			0.22919999063014984
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "abd595ac-92d3-5fb0-a0f3-36905523c69a"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-67.12000274658203
-			-94.25
-			18.81462287902832
-		]
-		rot = [
-			-0.9537169933319092
-			-0.3007059097290039
-			-1.3144271449050393e-08
-			-4.1688288376917626e-08
-		]
-		scl = [
-			0.690000057220459
-			0.690000057220459
-			0.690000057220459
-		]
-		type = "levels/the_last_stronghold/units/hornburg_dinner_plate"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "249206a9-a8d9-5d61-aec2-7c402e4ed915"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-66.77999877929688
-			-94.08000183105469
-			18.871742248535156
-		]
-		rot = [
-			0.6779879331588745
-			-0.20082920789718628
-			-0.20082920789718628
-			0.6779879927635193
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "c47a5461-cf6c-59f2-abb9-b47168415792"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-60.52000045776367
-			-78.26000213623047
-			18.871742248535156
-		]
-		rot = [
-			0.27628853917121887
-			0.6508952975273132
-			0.650895357131958
-			0.27628853917121887
-		]
-		scl = [
-			0.7599999904632568
-			0.7599999904632568
-			0.7599999904632568
-		]
-		type = "units/props/generic/generic_beer_mug_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "9d00f4a7-826a-5497-823a-186dac8a1b4f"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-80.89642333984375
-			-99.27999877929688
-			19.056760787963867
-		]
-		rot = [
-			-0.18896611034870148
-			-0.1889660805463791
-			0.681389570236206
-			0.6813896894454956
+			1
 		]
 		scl = [
 			1
 			1
 			1
 		]
-		type = "units/props/inn/keep_shield_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "b4b39229-c3f2-5bb4-b28b-c4a490ec3084"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-54.409358978271484
-			-86.69999694824219
-			19.076126098632812
-		]
-		rot = [
-			-0.1889660805463791
-			0.1889660805463791
-			-0.681389570236206
-			0.681389570236206
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/inn/keep_shield_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "43f3b711-d1ff-51ae-b283-2214f6c88887"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-77.44596099853516
-			-56.06999969482422
-			28.095428466796875
-		]
-		rot = [
-			-0.20082920789718628
-			-0.20082920789718628
-			0.6779879331588745
-			0.6779879927635193
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/inn/keep_shield_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "4e6f775f-275e-560b-aa81-2a317d37d6e3"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-17.04467010498047
-			-18.887414932250977
-			-4.7664618492126465
-		]
-		rot = [
-			-0.0025500000920146704
-			-0.03239409998059273
-			0.9963896870613098
-			0.07843290269374847
-		]
-		scl = [
-			1
-			1
-			0.8482222557067871
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "facdb8c0-7482-5788-bf72-3ab6b3f6f7c8"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-7.612123012542725
-			-20.196020126342773
-			-5.239635944366455
-		]
-		rot = [
-			-0.0016028000973165035
-			-0.03245469927787781
-			0.9982554316520691
-			0.04929819703102112
-		]
-		scl = [
-			1
-			1
-			0.9331139922142029
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "ff17bdae-7060-508f-8280-5636f44c8377"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			-1.7924094200134277
-			-20.7751522064209
-			-5.19495153427124
-		]
-		rot = [
-			-0.0016028000973165035
-			-0.03245469927787781
-			0.9982554316520691
-			0.04929819703102112
-		]
-		scl = [
-			1
-			1
-			0.9250971078872681
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "985066c5-8873-5730-8877-922fe24b2cf9"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			33.081756591796875
-			-20.2457218170166
-			-5.296482563018799
-		]
-		rot = [
-			-0.0016028000973165035
-			0.03245469927787781
-			-0.9982553124427795
-			0.04929979890584946
-		]
-		scl = [
-			1
-			1
-			0.94331294298172
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "9b3c22b1-51ce-5f32-88ed-0eaae8028a1e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			35.88862609863281
-			-19.623611450195312
-			-5.30168342590332
-		]
-		rot = [
-			-0.0025750002823770046
-			0.032392099499702454
-			-0.9963287711143494
-			0.07920259982347488
-		]
-		scl = [
-			1
-			1
-			0.9442458748817444
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "c4c9f49e-4d4d-5357-92d5-20c198422c70"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			38.038673400878906
-			-19.27995491027832
-			-5.296343803405762
-		]
-		rot = [
-			-0.0025750002823770046
-			0.032392099499702454
-			-0.9963287711143494
-			0.07920259982347488
-		]
-		scl = [
-			1
-			1
-			0.9432879686355591
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "7e5f9c9e-073f-5d07-83e7-3fe5ea8eb9ec"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = ""
-		pos = [
-			40.18817901611328
-			-18.93281364440918
-			-5.345169544219971
-		]
-		rot = [
-			-0.0025750002823770046
-			0.032392099499702454
-			-0.9963287711143494
-			0.07920259982347488
-		]
-		scl = [
-			1
-			1
-			0.9520477056503296
-		]
-		type = "units/ladders/generic_ladder_6m"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "365c9720-5ba9-54c1-8320-a27f2c287353"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "player_start_1"
-		pos = [
-			-76.460357666
-			-106.247695923
-			18.8460006714
-		]
-		rot = [
-			0
-			0
-			0.013089595571336968
-			0.9999143275740071
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/hub_elements/coop_spawnpoint"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "e52f0569-39e4-5858-8f4c-404cc6c90550"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "player_start_2"
-		pos = [
-			-75.2632522583
-			-105.755699158
-			18.8460006714
-		]
-		rot = [
-			0
-			0
-			0.18652403600884226
-			0.9824503977254893
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/hub_elements/coop_spawnpoint"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "ef3f990f-53d1-5f65-9df7-c17b9d1e7965"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "player_start_3"
-		pos = [
-			-78.5213088989
-			-105.072441101
-			18.8460006714
-		]
-		rot = [
-			0
-			0
-			-0.2881962681340412
-			0.9575713608048289
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/hub_elements/coop_spawnpoint"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "c9a117e9-0873-567d-9392-0d136dd59afe"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "player_start_4"
-		pos = [
-			-77.7565155029
-			-105.84815979
-			18.8460006714
-		]
-		rot = [
-			0
-			0
-			-0.19509032201626353
-			0.9807852804032036
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/hub_elements/coop_spawnpoint"
+		type = "core/editor_slave/units/skydome/skydome"
 	}
 ]
 volumes = [
