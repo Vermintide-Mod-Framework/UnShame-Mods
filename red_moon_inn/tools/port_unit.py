@@ -240,7 +240,8 @@ def read_mesh(data, pos, vt2=False):
 
 def read_unit(data, unit_hash):
     """{'meshes': [mesh, with its node's local transform and name hash32], 'materials': [(slot hash32, material hash)],
-    'nodes': [{'name': hash32, 'local': transform, 'world': 4 by 4 matrix}]}, of a unit of either game."""
+    'nodes': [{'name': hash32, 'parent': index or None, 'local': transform, 'world': 4 by 4 matrix}]}, of a unit of
+    either game."""
     version, count = struct.unpack_from('<II', data, 0)
     pos, meshes = 8, []
 
@@ -268,6 +269,9 @@ def read_unit(data, unit_hash):
     node_count = struct.unpack_from('<I', data, nodes_at)[0]
     locals_ = [struct.unpack_from('<15f', data, nodes_at + 4 + 60 * k) for k in range(node_count)]
     worlds = [struct.unpack_from('<16f', data, nodes_at + 4 + 60 * node_count + 64 * k) for k in range(node_count)]
+    # A node's parent is the top half of its number, whose bottom half is 1 if it has one
+    numbers = struct.unpack_from('<%dI' % node_count, data, nodes_at + 4 + 124 * node_count)
+    parents = [n >> 16 if n & 0xffff else None for n in numbers]
     names_at = nodes_at + 4 + 60 * node_count + 64 * node_count + 4 * node_count
     node_names = list(struct.unpack_from('<%dI' % node_count, data, names_at))
 
@@ -298,40 +302,90 @@ def read_unit(data, unit_hash):
     if materials is None:
         raise ValueError('the unit\'s materials are not found')
 
-    nodes = [{'name': node_names[k], 'local': locals_[k], 'world': worlds[k]} for k in range(node_count)]
+    nodes = [{'name': node_names[k], 'parent': parents[k], 'local': locals_[k], 'world': worlds[k]}
+             for k in range(node_count)]
     return {'meshes': meshes, 'materials': materials, 'nodes': nodes}
 
 
-# The shapes of Vermintide 2's compiled actors that are read, by their number
-SHAPE_TYPES = {3: 'mesh'}
+# The shapes of Vermintide 2's compiled actors, by their number. A convex shape is made the hull of its node's mesh.
+SHAPE_TYPES = {1: 'box', 2: 'capsule', 3: 'mesh', 4: 'convex_computed'}
+# The bytes a shape of each type has after its node: a box's half extents, a capsule's radius and height
+SHAPE_SIZES = {1: 12, 2: 8, 3: 0, 4: 0}
+
+
+def _actors_at(data, pos, node_names):
+    """The actors of the list at pos, or None if there is no list of actors there."""
+    count = struct.unpack_from('<I', data, pos)[0]
+
+    if not 1 <= count <= 1024:
+        return None
+
+    pos += 4
+    actors = []
+
+    for _ in range(count):
+        if pos + 20 > len(data):
+            return None
+
+        name, template, node, zero, shape_count = struct.unpack_from('<5I', data, pos)
+
+        if node not in node_names or zero != 0 or not 1 <= shape_count <= 256:
+            return None
+
+        pos += 20
+        shapes = []
+
+        for _ in range(shape_count):
+            if pos + 84 > len(data):
+                return None
+
+            shape_type, material, shape_template = struct.unpack_from('<3I', data, pos)
+            size = struct.unpack_from('<I', data, pos + 76)[0]
+            pos += 80 + size
+
+            if shape_type not in SHAPE_TYPES or pos + 4 > len(data):
+                return None
+
+            shape_node = struct.unpack_from('<I', data, pos)[0]
+            pos += 4 + SHAPE_SIZES[shape_type]
+
+            if shape_node not in node_names:
+                return None
+
+            shapes.append({'type': SHAPE_TYPES[shape_type], 'material': material, 'template': shape_template,
+                           'node': shape_node})
+
+        if pos + 25 > len(data):
+            return None
+
+        actors.append({'name': name, 'template': template, 'node': node, 'enabled': data[pos + 24] == 1,
+                       'shapes': shapes})
+        pos += 25
+
+    return actors
 
 
 def read_actors(data, unit_data):
-    """The physics actors of a Vermintide 2 compiled unit: [{'name', 'template', 'node', 'shapes': [{'type', 'material',
-    'template'}]}], with the names as hash32. An actor is its name, its template, its node, 0 and its number of shapes.
-    A shape is its type, its material, its template and a 4 by 4 matrix, followed by the cooked mesh. Only actors of one
-    shape are read, as the length of the cooked mesh isn't known. They are looked for after the scene graph, as an actor
-    whose node is one of the unit's nodes. This was found from the actors in the .physics of a unit whose compiled form
-    has them."""
+    """The physics actors of a Vermintide 2 compiled unit: [{'name', 'template', 'node', 'enabled', 'shapes': [{'type',
+    'material', 'template', 'node'}]}], with the names as hash32. The list is the number of actors and the actors. An
+    actor is its name, its template, its node, 0 and its number of shapes, then the shapes, 24 bytes and 1 if it is
+    enabled. A shape is its type, its material, its template, a 4 by 4 matrix, the length of its cooked mesh, the cooked
+    mesh, the node whose mesh it is, and the box's or capsule's size. The list is looked for after the scene graph, as the first place where a whole
+    list reads with the unit's nodes. This was found from units whose .physics the Content has."""
     node_names = {node['name'] for node in unit_data['nodes']}
-    names_at = data.find(struct.pack('<%dI' % len(unit_data['nodes']), *[n['name'] for n in unit_data['nodes']]))
-    actors = []
+    names = struct.pack('<%dI' % len(unit_data['nodes']), *[n['name'] for n in unit_data['nodes']])
+    start = data.find(names) + len(names)
 
-    for p in range(names_at + 4 * len(node_names), len(data) - 96):
-        name, template, node, zero, shape_count = struct.unpack_from('<5I', data, p)
+    for pos in range(start, len(data) - 24):
+        name, template, node, zero = struct.unpack_from('<4I', data, pos + 4)
 
-        if node not in node_names or zero != 0 or shape_count != 1 or name != node:
-            continue
+        if node in node_names and zero == 0:
+            actors = _actors_at(data, pos, node_names)
 
-        shape_type, material, shape_template = struct.unpack_from('<3I', data, p + 20)
+            if actors:
+                return actors
 
-        if shape_type not in SHAPE_TYPES:
-            raise ValueError('actor %08x has a shape of type %d, which is not read' % (name, shape_type))
-
-        actors.append({'name': name, 'template': template, 'node': node,
-                       'shapes': [{'type': SHAPE_TYPES[shape_type], 'material': material, 'template': shape_template}]})
-
-    return actors
+    return []
 
 
 def read_material(data):
