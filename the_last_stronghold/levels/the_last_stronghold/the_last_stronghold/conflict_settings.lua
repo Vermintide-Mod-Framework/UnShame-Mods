@@ -14,8 +14,7 @@
 -- specials_settings          SpecialsSettings
 -- pacing_settings            PacingSettings
 --
--- To use a conflict director, put its name in conflict_settings in level_settings.lua. A path marker's roaming_set in
--- the level editor can name one too.
+-- To use a conflict director, put its name in conflict_settings in level_settings.lua.
 return {
 	-- The game's default director without hordes, for example
 	-- conflict_directors = {
