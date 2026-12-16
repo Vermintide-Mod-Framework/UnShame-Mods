@@ -7888,6 +7888,15 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "f274641d-b5ab-5f7f-8491-53581b7167d4"
+				Id = "c3a91e52-7d4b-4f0e-9b2a-5e8d1f6a0c37"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6502d436-798c-5bf4-a65a-b93c93382046"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "911f667a-8f8b-5eff-ade8-60d22a09e78a"
 				Id = "d5c06679-7f81-5fea-a676-a018fddf2813"
@@ -12937,6 +12946,7 @@ editor_metadata = {
 				Played = {
 				}
 				Speed = {
+					Value = 0.5
 				}
 				Stop = {
 				}

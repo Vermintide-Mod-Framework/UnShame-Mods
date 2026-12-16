@@ -720,6 +720,14 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   any of the three formations, and the game loads their breeds for every run, as it does for all breeds a level's
   terror events list.
 - [ ] For the user in the game: the ferry's monsters and the patrols after these changes.
+- [x] The ferry is twice as slow, and the end hordes don't stop, as the user asked (2026-12-16).
+  - The ferry story node's Speed is 0.5. Its events come at twice their times: the monsters at 120 s, boarding at
+    227 s, the level end at 240 s.
+  - `docks_end_event` counts how often it has ended, and Vermintide 1 starts it again when the count isn't 3. At 3 the
+    hordes stopped until the monsters were done. The compare node's Equal now starts it too, so from the ending
+    trigger on, each horde that ends starts the next one, through the whole ferry trip.
+- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [ ] For the user in the game: the slower ferry, and hordes the whole way.
 
 ## Wheat and Chaff
 
