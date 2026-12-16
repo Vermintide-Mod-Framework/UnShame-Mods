@@ -29,7 +29,8 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 -- hidden keeps the level off the map. group is the text id of the row the map shows it in, and levels of other mods
 -- with the same id are in the same row. group_order sorts the levels in a group. level_image_material is the material
 -- that holds the level's picture, and small_level_image_material the one that holds its small picture. terror_events
--- and weighted_random_terror_events are the level's terror events and random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
+-- and weighted_random_terror_events are the level's terror events and random chunks. missions are the level's missions.
+-- network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 -- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
 -- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
