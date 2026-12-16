@@ -1170,13 +1170,20 @@ The heroes' lines in the levels and the one sound that still plays nothing, port
   states from their actor-mixer, which these don't.
 - Well Watch's `courtyard_time_running_out_while_getting_ready_for_skaven_attack` is a 52 s music segment in Vermintide
   1's `level_merchant_music` bank. Its file (`978966885`) is played once, 2D, on the `music` bus.
-- All of it goes in one bank, kept in the bank as the briefings are (about 30 MB), loaded with the levels
-  (`include_with_levels`), as only the levels play it.
+- A bank for each level, `mini_missions_v1_port_<level>_sounds`, with the audio kept in the bank as the briefings' is
+  (21 MB in all). Wwise without a license takes at most 200 files a project, and each level has fewer than 200 lines.
+  All five are in `include_with_levels`, so each level loads all five. A level could load only its own bank from a
+  package of its own; not done yet.
 
-- [ ] A script that reads an event's audio from Vermintide 1's banks and bundles, shared with the briefings script.
-- [ ] The bank: the Wwise project, the attenuation, the lines and the music.
-- [ ] The dialogue files, each level's `dialogue.lua`, and the texts.
-- [ ] For the user in the game: the heroes' lines in each level, and the music in Well Watch.
+- [x] `tools/vt1_audio.py` reads an event's audio from Vermintide 1's banks and bundles, and `tools/wwise_bank.py`
+  makes a bank from it. The briefings script uses both and makes the same bank, byte for byte.
+- [x] The banks: `tools/port_level_lines.py`, from the `tools/level_sounds` project. The attenuation it writes is the
+  same as Vermintide 2's, byte for byte, in the bank.
+- [x] The dialogue files, `<level>/dialogue_<hero>.lua`, written by the script from Vermintide 1's source with each
+  line's length. The shipped files have the same strings as the source. Each level's `dialogue.lua` lists them, and
+  its `level.lua` loads it.
+- [x] The texts, `mini_missions_v1_port_level_lines.lua`, written by the script. The localization file adds them.
+- [ ] For the user in the game: the heroes' lines in each level, with subtitles, and the music in Well Watch.
 
 ## Status
 

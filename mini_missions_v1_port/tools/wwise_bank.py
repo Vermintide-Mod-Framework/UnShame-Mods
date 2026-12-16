@@ -39,13 +39,13 @@ class Sound:
 
 class Attenuation:
     """An attenuation: the volume falls from 0 dB at 0 m to silence at max_distance along Wwise's curve shape, and the
-    spread grows from 0 at 0 m to max_spread at max_distance."""
+    high-pass filter grows from 0 at 0 m to max_high_pass at max_distance."""
 
-    def __init__(self, name, max_distance, shape, max_spread):
+    def __init__(self, name, max_distance, shape, max_high_pass):
         self.name = name
         self.max_distance = max_distance
         self.shape = shape
-        self.max_spread = max_spread
+        self.max_high_pass = max_high_pass
 
 
 def guid(name):
@@ -141,7 +141,8 @@ def attenuation_xml(a):
                 '\t\t\t\t\t\t</%s>\n') % (kind, inner, kind)
 
     volume = curve('attenuation/%s/volume' % a.name, 3, [(0, 0, a.shape), (a.max_distance, -200, 'Linear')])
-    spread = curve('attenuation/%s/spread' % a.name, 1, [(0, 0, 'Linear'), (a.max_distance, a.max_spread, 'Linear')])
+    high_pass = curve('attenuation/%s/high_pass' % a.name, 1,
+                      [(0, 0, 'Linear'), (a.max_distance, a.max_high_pass, 'Linear')])
     return ('\t\t\t\t<Attenuation Name="%s" ID="%s" ShortID="%d">\n'
             '\t\t\t\t\t<PropertyList>\n'
             '\t\t\t\t\t\t<Property Name="RadiusMax" Type="Real64">\n'
@@ -156,7 +157,7 @@ def attenuation_xml(a):
         a.name, guid('attenuation/' + a.name), fnv1('attenuation/' + a.name), a.max_distance,
         usage('VolumeDryUsage', volume), usage('VolumeWetGameUsage', 'UseVolumeDry'),
         usage('VolumeWetUserUsage', 'UseVolumeDry'), usage('LowPassFilterUsage', 'None'),
-        usage('HighPassFilterUsage', 'None'), usage('SpreadUsage', spread), usage('FocusUsage', 'None'))
+        usage('HighPassFilterUsage', high_pass), usage('SpreadUsage', 'None'), usage('FocusUsage', 'None'))
 
 
 def write_work_units(project_dir, bank, sounds, attenuations):

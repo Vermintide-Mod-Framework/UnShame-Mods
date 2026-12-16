@@ -13,6 +13,7 @@ return {
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
 	conflict_settings = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/conflict_settings"),
+	dialogue = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/dialogue"),
 
 	-- true keeps the level off the map
 	hidden = true,

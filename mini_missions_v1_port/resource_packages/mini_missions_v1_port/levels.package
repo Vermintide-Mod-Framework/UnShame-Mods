@@ -1123,6 +1123,11 @@ wwise_bank = [
 	"wwise/level_forest_ambush"
 	"wwise/level_helmgart_military"
 	"wwise/level_shared_pvp"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_black_powder_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_man_the_ramparts_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_waterfront_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_wheat_and_chaff_sounds"
 ]
 
 wwise_dep = [
@@ -1134,6 +1139,19 @@ wwise_dep = [
 	"wwise/level_forest_ambush"
 	"wwise/level_helmgart_military"
 	"wwise/level_shared_pvp"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_black_powder_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_man_the_ramparts_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_waterfront_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_wheat_and_chaff_sounds"
+]
+
+wwise_metadata = [
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_black_powder_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_man_the_ramparts_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_waterfront_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_wheat_and_chaff_sounds"
 ]
 
 wwise_stream = [

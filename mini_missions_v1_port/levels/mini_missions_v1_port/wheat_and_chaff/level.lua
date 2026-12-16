@@ -12,6 +12,7 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
+	dialogue = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/dialogue"),
 
 	-- true keeps the level off the map
 	hidden = true,

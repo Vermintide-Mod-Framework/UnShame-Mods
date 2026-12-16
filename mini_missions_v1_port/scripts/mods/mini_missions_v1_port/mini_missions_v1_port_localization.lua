@@ -1,4 +1,4 @@
-return {
+local texts = {
 	mod_description = {
 		en = "Vermintide 1's mini-missions in Vermintide 2.",
 	},
@@ -218,3 +218,10 @@ return {
 		en = "There's a skaven bell up near the west gate. If a wizard rat activates it, there's enough dark magic in that abomination to drown us all in terror and insanity. It must be destroyed.",
 	},
 }
+
+-- The heroes' lines in the levels, shown as subtitles of the lines with the same ids
+for text_id, text in pairs(dofile("scripts/mods/mini_missions_v1_port/mini_missions_v1_port_level_lines")) do
+	texts[text_id] = text
+end
+
+return texts
