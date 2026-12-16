@@ -1,0 +1,14 @@
+
+events = [
+	"nik_loading_screen_bridge_01"
+	"nik_loading_screen_bridge_02"
+	"nik_loading_screen_bridge_03"
+	"nik_loading_screen_bridge_04"
+	"nik_loading_screen_city_wall_01"
+	"nik_loading_screen_city_wall_02"
+	"nik_loading_screen_courtyard_01"
+	"nik_loading_screen_docks_01"
+	"nik_loading_screen_docks_02"
+	"nik_loading_screen_farm_01"
+	"nik_loading_screen_farm_02"
+]

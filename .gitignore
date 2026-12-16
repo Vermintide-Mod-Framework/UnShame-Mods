@@ -21,6 +21,12 @@ red_moon_inn/tools/red_moon_inn_music/.cache/
 red_moon_inn/tools/red_moon_inn_music/GeneratedSoundBanks/
 red_moon_inn/tools/red_moon_inn_music/*.validationcache
 red_moon_inn/tools/red_moon_inn_music/IncrementalSoundBankData.xml
+# What Wwise makes from the mini missions' briefings project (make_briefing_bank.py makes them again)
+mini_missions_v1_port/tools/briefings/Originals/
+mini_missions_v1_port/tools/briefings/.cache/
+mini_missions_v1_port/tools/briefings/GeneratedSoundBanks/
+mini_missions_v1_port/tools/briefings/*.validationcache
+mini_missions_v1_port/tools/briefings/IncrementalSoundBankData.xml
 # The editor's Lua language server settings
 /.emmyrc.json
 # JetBrains project settings

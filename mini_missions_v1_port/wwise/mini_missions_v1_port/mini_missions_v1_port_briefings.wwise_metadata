@@ -1,0 +1,115 @@
+
+aux_buses = [
+]
+banks = {
+	Init = {
+		events = [
+		]
+	}
+	mini_missions_v1_port_briefings = {
+		events = [
+			"nik_loading_screen_bridge_01"
+			"nik_loading_screen_bridge_02"
+			"nik_loading_screen_bridge_03"
+			"nik_loading_screen_bridge_04"
+			"nik_loading_screen_city_wall_01"
+			"nik_loading_screen_city_wall_02"
+			"nik_loading_screen_courtyard_01"
+			"nik_loading_screen_docks_01"
+			"nik_loading_screen_docks_02"
+			"nik_loading_screen_farm_01"
+			"nik_loading_screen_farm_02"
+		]
+	}
+}
+buses = [
+	"Master Audio Bus"
+	"npc_vo"
+]
+events = {
+	nik_loading_screen_bridge_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_bridge_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_bridge_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_bridge_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_city_wall_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_city_wall_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_courtyard_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_docks_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_docks_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_farm_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	nik_loading_screen_farm_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+}
+parameters = [
+]
+state_groups = {
+}
+switch_groups = {
+}
+triggers = [
+]

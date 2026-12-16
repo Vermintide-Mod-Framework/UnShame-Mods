@@ -19,6 +19,10 @@ particles = [
 	"fx/wpnfx_poison_wind_globe_impact_bigger"
 ]
 
+wwise_dep = [
+	"wwise/mini_missions_v1_port/mini_missions_v1_port_briefings"
+]
+
 material = [
 	"levels/mini_missions_v1_port/well_watch/level_image"
 	"levels/mini_missions_v1_port/well_watch/small_level_image"

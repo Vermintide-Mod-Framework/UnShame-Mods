@@ -1125,6 +1125,35 @@ asked for each level's name, description, icon, loading screen and other meta to
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
   (2026-12-02).
 
+## Briefings
+
+Lohner's briefings on Vermintide 1's loading screens, ported as the user asked (2026-12-16). The game plays one of a
+level's `loading_screen_wwise_events` at random and shows the text with the same id as its subtitles.
+
+- Vermintide 1's lines are in its `wwise/English(US)/npc_innkeeper` bank. Each event plays one streamed sound, and each
+  stream is in a bundle's `.stream` file. The levels use the lines Vermintide 1's shipped `level_settings.lua` lists:
+  Well Watch lists `nik_loading_screen_courtyard_01` twice, so it has that one line. That's 11 lines in all.
+- Vermintide 1's streams are Wwise Vorbis files with the same header as Vermintide 2's own streams, so they go in as
+  they are. `tools/make_briefing_bank.py` builds a bank in Wwise 2018.1 from silent stand-ins of the same length, then
+  puts Vermintide 1's files in place of the stand-ins' streams.
+- The lines play on the game's `npc_vo` bus. The game's own Vermintide 1 loading-screen lines (`npc_innkeeper_v1_vo`)
+  play on a bus under `npc_vo` whose name isn't known.
+- The bank is listed under `wwise_dep` in the mod's own package, which loads when the game starts. The loading screen
+  plays its line before the level's package is loaded.
+- The subtitles are Vermintide 1's English texts, in the mod's localization file.
+
+- [x] The Wwise project, `tools/briefings`, copied from the inn's music project. `tools/make_briefing_bank.py` writes its
+  sounds, events, bank and bus each run.
+- [x] The bank, added with `vmb add soundbank` and listed in the mod's package. Its streams are Vermintide 1's files byte
+  for byte.
+  - Each sound in the bank has an in-memory size, which Wwise worked out from the silent stand-in (454 to 562 bytes).
+    It's left as Wwise wrote it. The bank holds no audio, and the stream files have their own headers. If a line
+    doesn't play or the loading screen crashes, this is the first thing to check. The way around it is to decode
+    Vermintide 1's files to wav and let Wwise encode them, which needs a decoder such as vgmstream.
+- [x] Each level's `loading_screen_wwise_events` and the texts.
+- [ ] For the user in the game: each level's loading screen plays a briefing with its subtitles. The subtitles only
+  show with subtitles turned on.
+
 ## Status
 
 All four levels are converted up to the user's steps (2026-12-01): for each, the nav mesh in the editor, then a test

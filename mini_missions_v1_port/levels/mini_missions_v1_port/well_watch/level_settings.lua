@@ -11,6 +11,10 @@ return {
 	-- The level's own director, from conflict_settings.lua
 	conflict_settings = "vt1_event_level_with_roaming",
 	default_surface_material = "stone",
+	-- Lohner's briefing on the loading screen, from the mod's sound bank. The game plays one of these at random.
+	loading_screen_wwise_events = {
+		"nik_loading_screen_courtyard_01",
+	},
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.
 	locations = {

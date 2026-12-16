@@ -9,6 +9,13 @@ return {
 	level_image = "level_image_mini_missions_v1_port_black_powder",
 	small_level_image = "level_image_mini_missions_v1_port_black_powder_small",
 	default_surface_material = "stone",
+	-- Lohner's briefing on the loading screen, from the mod's sound bank. The game plays one of these at random.
+	loading_screen_wwise_events = {
+		"nik_loading_screen_bridge_01",
+		"nik_loading_screen_bridge_02",
+		"nik_loading_screen_bridge_03",
+		"nik_loading_screen_bridge_04",
+	},
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.
 	locations = {

@@ -11,6 +11,11 @@ return {
 	-- No boss events: the ferry's ogres and the patrol after the first area come from the level's own terror events
 	boss_spawning_method = "bypassed",
 	default_surface_material = "stone_wet",
+	-- Lohner's briefing on the loading screen, from the mod's sound bank. The game plays one of these at random.
+	loading_screen_wwise_events = {
+		"nik_loading_screen_docks_01",
+		"nik_loading_screen_docks_02",
+	},
 	-- The places the flow's location volumes name, which the game shows when a player enters one. The game makes its
 	-- network list of locations from these.
 	locations = {

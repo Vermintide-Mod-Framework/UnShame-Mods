@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{93ED9615-8C44-497F-A4F1-D27FAE825693}" SchemaVersion="89">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{93ED9615-8C44-497F-A4F1-D27FAE825693}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="mini_missions_v1_port_briefings" ID="{A2D76956-D006-52F6-899A-5C7257878A23}">
+					<ObjectInclusionList>
+						<ObjectRef Name="nik_loading_screen_courtyard_01" ID="{F280F8F3-F4D3-5157-81B9-6FA80EEDB0F9}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_docks_01" ID="{DE326DD4-D9F6-594A-9513-178E1C424881}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_docks_02" ID="{8D57F5B0-327E-521F-B064-CA60EB616F3A}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_farm_01" ID="{37D64E65-646D-5A0E-BF32-C06978AB8F77}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_farm_02" ID="{3D70E0AA-2B9D-53A7-BFD7-22B3DCEB56A9}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_bridge_01" ID="{C11202DC-AE4B-51A5-90C5-FAA38B210661}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_bridge_02" ID="{F4044391-37AB-586F-BE68-FA0DA747C342}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_bridge_03" ID="{EA3CAE0F-347E-5B99-AFC2-1B900365009E}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_bridge_04" ID="{4F3F2053-7847-574E-9C02-FBC00DB8E2BC}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_city_wall_01" ID="{88077EFD-94DA-54A2-BFBD-D5AEA1F3ECEE}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="nik_loading_screen_city_wall_02" ID="{79F3BF6B-B250-59B9-9E80-605FCA8F2602}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

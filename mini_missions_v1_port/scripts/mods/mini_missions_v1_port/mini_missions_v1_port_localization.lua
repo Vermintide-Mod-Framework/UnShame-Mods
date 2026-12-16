@@ -183,4 +183,38 @@ return {
 	location_city_wall_tower_4 = {
 		en = "Von Vogelmann Tower",
 	},
+	-- Lohner's briefings on the loading screens, shown as subtitles of the lines with the same ids
+	nik_loading_screen_courtyard_01 = {
+		en = "The foul bastards are at it again. They've got their beady little eyes on some nearby wells, and the last thing we need is them dribbling their poison into our drinking water. Find the wells, keep the skaven back, and maybe we'll live to fight another day.",
+	},
+	nik_loading_screen_docks_01 = {
+		en = "The docks are packed to the gunnels with ratmen. There's a warehouse belonging to the von Saponatheim family and a shipping company from Bögenhafen that are now infested. Clear the buildings out, by any means. ",
+	},
+	nik_loading_screen_docks_02 = {
+		en = "The ratmen have had control of the docks for too long, and it's time we let them know they're not welcome there. They seem to be nesting around the von Saponatheim warehouse and the Bögenhafen Shipping building. Clear out those locations and drive the Skaven into the river!",
+	},
+	nik_loading_screen_farm_01 = {
+		en = "There's not a scrap of food left in the city, so we have to cast our net wider. Olesya is waiting near a Farm outside the city. Fill up her wagon with food, and get back here. And watch out, the countryside is thick with ratmen. ",
+	},
+	nik_loading_screen_farm_02 = {
+		en = "The skaven seem to have overlooked some of the farms, but  it won't last for long. Get your arses out there. Fill up the wagon with food. The Ubersreik resistance needs you.",
+	},
+	nik_loading_screen_bridge_01 = {
+		en = "Olesya reckons there are kegs of gunpowder under the bridge, and our stocks are practically empty, so I want you out there - fetching, carrying and fighting. Load them into the cargo ship, and do it quick!",
+	},
+	nik_loading_screen_bridge_02 = {
+		en = "Next, you're off to the bridge on the River Teufel. Olesya has a notion that there's gunpowder to be had underneath it, and she's not steered us wrong so far. Get out there, grab as many kegs as you can, and stuff them on to the cargo ship.",
+	},
+	nik_loading_screen_bridge_03 = {
+		en = "Remnants of Ubersreik's garrison are fortified in the Dwarfen Quarter and around The Hill , but unless we can keep their guns barking with a steady supply of gunpowder, I doubt they'll last. Olesya is certain there's barrels full of the stuff under bridge, just waiting to be plundered, so get going. ",
+	},
+	nik_loading_screen_bridge_04 = {
+		en = "There's still hope, not all of Ubersreik is lost. The Garrison took heavy casualties in the initial attack but have retreated to the Dwarfen Quarter and the fancy mansions on the Hill. What we need now, is more gunpowder, and Olesya knows just where to find it. ",
+	},
+	nik_loading_screen_city_wall_01 = {
+		en = "The Skaven have hung a bell, a creation of dark magic, near the west gate. If what the rumour says is true, once activated, that Bell is capable of spreading unparalleled madness whilst bolstering their own. Smash the thing to pieces, before a seer rat shows up to activate it.",
+	},
+	nik_loading_screen_city_wall_02 = {
+		en = "There's a skaven bell up near the west gate. If a wizard rat activates it, there's enough dark magic in that abomination to drown us all in terror and insanity. It must be destroyed.",
+	},
 }
