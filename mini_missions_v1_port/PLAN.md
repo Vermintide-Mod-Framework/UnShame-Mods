@@ -1150,8 +1150,33 @@ level's `loading_screen_wwise_events` at random and shows the text with the same
   `wwise/<language>/<id>`, while vmb puts a mod's at `wwise/<mod>/<id>`. No other mod's bank streams. The script puts
   Vermintide 1's files in the bank's DATA and DIDX chunks and each sound's size in HIRC.
 - [x] Each level's `loading_screen_wwise_events` and the texts.
-- [ ] For the user in the game: each level's loading screen plays a briefing with its subtitles. The subtitles only
-  show with subtitles turned on.
+- [x] For the user in the game: each level's loading screen plays a briefing with its subtitles. The voice plays (the
+  user, 2026-12-16).
+
+## The levels' voice lines and missing sound
+
+The heroes' lines in the levels and the one sound that still plays nothing, ported from Vermintide 1 as the user asked
+(2026-12-16). Every other sound has a Vermintide 2 stand-in (each level's Sounds step).
+
+- The lines are Vermintide 1's dialogue rules for the levels, `dialogues/generated/<hero>_<level>.lua` (courtyard,
+  docks, farm, bridge, city_wall) for Sienna, Bardin, Saltzpyre and Kerillian: 678 lines. Vermintide 1 has none for
+  Kruber in these levels. The rules have Vermintide 2's format. Vermintide 2's dialogue also takes each line's length
+  (`sound_events_duration`), which comes from its file's sample count.
+- The levels' flows already send the events the rules wait for (the Trigger Dialogue Event nodes).
+- The audio is in Vermintide 1's `wwise/English(US)/player_wizard_vo`, `player_dwarf_vo`, `player_witch_hunter_vo` and
+  `player_wood_elf_vo` banks, mostly as streams. The texts are in Vermintide 1's `localization/game`.
+- The lines play like Vermintide 2's own hero lines (`player_honduras_vo`): on the `vo_player` bus, positioned at the
+  speaker, fading to silence at 40 m (Vermintide 2's attenuation for them). Vermintide 2's lines also have RTPCs and
+  states from their actor-mixer, which these don't.
+- Well Watch's `courtyard_time_running_out_while_getting_ready_for_skaven_attack` is a 52 s music segment in Vermintide
+  1's `level_merchant_music` bank. Its file (`978966885`) is played once, 2D, on the `music` bus.
+- All of it goes in one bank, kept in the bank as the briefings are (about 30 MB), loaded with the levels
+  (`include_with_levels`), as only the levels play it.
+
+- [ ] A script that reads an event's audio from Vermintide 1's banks and bundles, shared with the briefings script.
+- [ ] The bank: the Wwise project, the attenuation, the lines and the music.
+- [ ] The dialogue files, each level's `dialogue.lua`, and the texts.
+- [ ] For the user in the game: the heroes' lines in each level, and the music in Well Watch.
 
 ## Status
 
