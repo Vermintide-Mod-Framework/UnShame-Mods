@@ -135,49 +135,17 @@ local function remove()
 	book.icons_by_level = {}
 end
 
--- The name of a level's group on the map: the text the level names, or the name of the level's mod
-local function group_name(entry)
-	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
-end
-
--- The map's groups that have levels with achievements, in the map's order: each a name and its levels' keys, by name,
--- and the levels in a group by group_order
+-- The map's groups that have levels with achievements, in the map's order: each a name and its levels' keys
 local function groups_with_achievements()
-	local groups, by_name = {}, {}
+	local level_keys = {}
 
 	for level_key, entry in pairs(mod._registered_levels) do
 		if not entry.hidden and entry.achievements and #entry.achievements > 0 then
-			local name = group_name(entry)
-
-			if not by_name[name] then
-				by_name[name] = { name = name, level_keys = {} }
-				groups[#groups + 1] = by_name[name]
-			end
-
-			local level_keys = by_name[name].level_keys
-
 			level_keys[#level_keys + 1] = level_key
 		end
 	end
 
-	table.sort(groups, function (a, b)
-		return a.name < b.name
-	end)
-
-	for _, group in ipairs(groups) do
-		table.sort(group.level_keys, function (a, b)
-			local order_a = mod._registered_levels[a].group_order or 0
-			local order_b = mod._registered_levels[b].group_order or 0
-
-			if order_a ~= order_b then
-				return order_a < order_b
-			end
-
-			return a < b
-		end)
-	end
-
-	return groups
+	return mod._level_groups(level_keys)
 end
 
 -- One of the game's achievement templates for a custom achievement. Its id is the achievement's statistic, which this

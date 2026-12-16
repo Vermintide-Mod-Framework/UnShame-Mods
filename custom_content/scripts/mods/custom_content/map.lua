@@ -264,49 +264,15 @@ local function is_custom_area(window)
 	return window._parent:get_selected_area_name() == AREA_NAME
 end
 
--- Returns the name of a level's group: the text the level names, or the name of the level's mod.
-local function group_name(entry)
-	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
-end
-
 -- Returns the pages of the mission screen. A page is a list of rows, and a row has a label and up to four level keys.
 -- Each group starts a new row. A group's label is shown on its first row and again where it continues on a new page.
 local function build_pages()
-	local groups = {}
-	local group_names = {}
-
-	for _, level_key in ipairs(visible_levels()) do
-		local name = group_name(mod._registered_levels[level_key])
-
-		if not groups[name] then
-			groups[name] = {}
-			group_names[#group_names + 1] = name
-		end
-
-		local group = groups[name]
-		group[#group + 1] = level_key
-	end
-
-	table.sort(group_names)
-
-	local function sort_levels(a, b)
-		local order_a = mod._registered_levels[a].group_order or 0
-		local order_b = mod._registered_levels[b].group_order or 0
-
-		if order_a ~= order_b then
-			return order_a < order_b
-		end
-
-		return a < b
-	end
-
 	local pages = {}
 	local page
 
-	for _, name in ipairs(group_names) do
-		local level_keys = groups[name]
-
-		table.sort(level_keys, sort_levels)
+	for _, group in ipairs(mod._level_groups(visible_levels())) do
+		local name = group.name
+		local level_keys = group.level_keys
 
 		for first = 1, #level_keys, LEVELS_PER_ROW do
 			local starts_page = not page or #page == ROWS_PER_PAGE
@@ -585,7 +551,7 @@ mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous
 	self._presentation_aborted = nil
 
 	widgets_by_name.level.content.icon = level_settings.level_image
-	widgets_by_name.act_title.content.text = group_name(entry)
+	widgets_by_name.act_title.content.text = mod._group_name(entry)
 	widgets_by_name.level_title.content.text = Localize(level_settings.display_name)
 
 	local first_time_completed, difficulty_index_completed = self:_setup_level(nil, level_key,

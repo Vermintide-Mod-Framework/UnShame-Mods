@@ -26,10 +26,10 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 
 -- The fields of a level's definition. level_settings holds the level's LevelSettings fields. The others are only read
 -- by this mod:
--- hidden keeps the level off the map, group names the row the map shows it in, group_order sorts the levels in
--- a group, level_image_material is the material that holds the level's picture, and small_level_image_material the
--- one that holds its small picture. terror_events and weighted_random_terror_events are the level's terror events and
--- random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
+-- hidden keeps the level off the map. group is the text id of the row the map shows it in, and levels of other mods
+-- with the same id are in the same row. group_order sorts the levels in a group. level_image_material is the material
+-- that holds the level's picture, and small_level_image_material the one that holds its small picture. terror_events
+-- and weighted_random_terror_events are the level's terror events and random chunks. missions are the level's missions. network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
 -- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
 -- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
@@ -69,6 +69,61 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
 -- from OWN_FIELDS.
 mod._registered_levels = {}
+
+-- The name of a level's group on the map: the text of its group id, or the name of the level's mod
+mod._group_name = function (entry)
+	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
+end
+
+-- The map's groups of the levels, in the map's order: each a name and its levels' keys. Levels with the same group id
+-- are in one group, whichever mods they're from. A level without one is in its mod's group. Groups are sorted by name,
+-- and the levels in a group by group_order.
+mod._level_groups = function (level_keys)
+	local groups = {}
+	local by_key = {}
+
+	for _, level_key in ipairs(level_keys) do
+		local entry = mod._registered_levels[level_key]
+		local key = entry.group or entry.owner
+		local group = by_key[key]
+
+		if not group then
+			group = {
+				name = mod._group_name(entry),
+				-- Orders groups with the same name
+				id = entry.group or entry.owner:get_name(),
+				level_keys = {},
+			}
+			by_key[key] = group
+			groups[#groups + 1] = group
+		end
+
+		group.level_keys[#group.level_keys + 1] = level_key
+	end
+
+	table.sort(groups, function (a, b)
+		if a.name ~= b.name then
+			return a.name < b.name
+		end
+
+		return a.id < b.id
+	end)
+
+	for _, group in ipairs(groups) do
+		table.sort(group.level_keys, function (a, b)
+			local order_a = mod._registered_levels[a].group_order or 0
+			local order_b = mod._registered_levels[b].group_order or 0
+
+			if order_a ~= order_b then
+				return order_a < order_b
+			end
+
+			return a < b
+		end)
+	end
+
+	return groups
+end
 
 -- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {

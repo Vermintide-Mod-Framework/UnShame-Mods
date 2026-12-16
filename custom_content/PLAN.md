@@ -91,7 +91,8 @@ The fields only this mod reads:
 - `small_level_image_material`: the material that holds a small picture of the mod's own. This mod adds the picture's
   name to the game's textures that aren't in an atlas (`UIAtlasHelper.add_standalone_texture_by_name`), as VMF's
   custom textures aren't counted there, and adds the material to the in-game UI's renderer.
-- `group`: the name of the map row the mission is in. Without it, the name of the level's mod.
+- `group`: the text id of the map row the mission is in. Missions of any mods with the same id share the row, named by
+  the id's text. Without it, the mission is in its mod's row, named after the mod.
 - `group_order`: sorts the missions in a group. Missions without it come first, then they are sorted by key.
 - `hidden`: keeps the mission off the map, which is what hub levels like the inn need.
 - `terror_events` and `weighted_random_terror_events`: the level's terror events and random chunks, the two tables a
@@ -415,6 +416,10 @@ The area's mission screen is the game's mission window with a different way of f
 
 - Missions are grouped by their `group` field. Each group starts a new row with the group's name as the row label,
   where the game shows the act. Rows hold up to four missions.
+- Groups are matched by their `group` id, so several mods can add missions to one row by using the same id, and only
+  one of them needs its text. Before, they were matched by the id's text, so a different wording or a missing
+  translation in one mod split the row; the user asked for ids (2026-12-16). Okri's book makes its parts from the same
+  groups (`mod._level_groups`). Groups are sorted by their names, and two groups with the same name by their ids.
 - The game starts each act's levels right after the act's label. This mod starts every row's missions right after
   the label that ends furthest right, so the columns line up on every page. A label can end at most where four
   missions still fit before the mission panel, about 200 pixels from where the game starts a label. The pager is
