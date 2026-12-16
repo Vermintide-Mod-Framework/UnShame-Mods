@@ -1128,6 +1128,7 @@ wwise_bank = [
 	"wwise/mini_missions_v1_port/mini_missions_v1_port_waterfront_sounds"
 	"wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
 	"wwise/mini_missions_v1_port/mini_missions_v1_port_wheat_and_chaff_sounds"
+	"wwise/morris_common"
 ]
 
 wwise_dep = [
@@ -1144,6 +1145,7 @@ wwise_dep = [
 	"wwise/mini_missions_v1_port/mini_missions_v1_port_waterfront_sounds"
 	"wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
 	"wwise/mini_missions_v1_port/mini_missions_v1_port_wheat_and_chaff_sounds"
+	"wwise/morris_common"
 ]
 
 wwise_metadata = [
@@ -1161,6 +1163,7 @@ wwise_stream = [
 	"wwise/10171493"
 	"wwise/101730853"
 	"wwise/1027869900"
+	"wwise/1033749695"
 	"wwise/104074531"
 	"wwise/1059600140"
 	"wwise/1069497163"
@@ -1182,6 +1185,7 @@ wwise_stream = [
 	"wwise/230040589"
 	"wwise/244457878"
 	"wwise/259183032"
+	"wwise/271859108"
 	"wwise/278368677"
 	"wwise/281032354"
 	"wwise/28347982"
@@ -1205,6 +1209,7 @@ wwise_stream = [
 	"wwise/423119861"
 	"wwise/439469349"
 	"wwise/449751170"
+	"wwise/488533880"
 	"wwise/497838467"
 	"wwise/506536201"
 	"wwise/507009792"
@@ -1224,6 +1229,7 @@ wwise_stream = [
 	"wwise/722661798"
 	"wwise/723291362"
 	"wwise/727114563"
+	"wwise/739318125"
 	"wwise/77199863"
 	"wwise/787244747"
 	"wwise/803749474"

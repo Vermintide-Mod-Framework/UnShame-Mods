@@ -5712,7 +5712,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_farmlands_room"
 						}
 					}
 					{
@@ -5871,7 +5871,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_farmlands_room"
 						}
 					}
 					{
@@ -6504,7 +6504,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_farmlands_room"
 						}
 					}
 					{
@@ -6663,7 +6663,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_farmlands_room"
 						}
 					}
 					{

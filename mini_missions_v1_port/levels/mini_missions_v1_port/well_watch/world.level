@@ -4459,7 +4459,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_ussingen_house"
 						}
 					}
 					{
@@ -5004,7 +5004,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_ussingen_house"
 						}
 					}
 					{
@@ -6063,7 +6063,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_ussingen_house"
 						}
 					}
 					{
@@ -6648,7 +6648,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_ussingen_house"
 						}
 					}
 					{
@@ -7825,7 +7825,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_ussingen_house"
 						}
 					}
 					{
@@ -178284,7 +178284,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "amb_ussingen_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -178824,7 +178824,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "amb_ussingen_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -179748,7 +179748,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "amb_ussingen_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -180208,7 +180208,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "amb_ussingen_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1
@@ -181203,7 +181203,7 @@ flow = {
 			]
 			type = "custom_script_node"
 			variable_values = {
-				ambient_sound_event = "ambience_riekland_river_house"
+				ambient_sound_event = "amb_ussingen_house"
 				aux_bus_name = "environment_reverb_small_room"
 				environment_state = "interior"
 				fade_time = 1

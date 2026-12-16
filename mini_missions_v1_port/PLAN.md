@@ -325,7 +325,9 @@ Rules for every step:
     load). Vermintide 2's Wwise metadata still lists Vermintide 1's Well Watch bank (`level_well_watch_v1`), but neither
     the Content nor the game's bundles have it. Replaced in the level's emitters and flow:
     - the outdoor sound environment (`ambience_courtyard_outside_after_rain`): `ambience_night_city` (`level_sound_share`)
-    - the houses' (`ambience_interior_courtyard`): `ambience_riekland_river_house` (`level_dlc_reikwald_river`)
+    - the houses' (`ambience_interior_courtyard`): `amb_ussingen_house` (`level_ussingen`, a town's houses at night). It
+      was `ambience_riekland_river_house` (`level_dlc_reikwald_river`), which has a river in it (the user asked,
+      2026-12-16).
     - the atmosphere emitter: `Play_ambience_magnus_exterior_blend`, the distant battle emitter:
       `Play_ambience_magnus_distant_explosions`, the allies and enemies awakening:
       `Play_ambience_magnus_random_distant_invasion_part_1` (the Horn of Magnus remake's, `level_magnus_tower`)
@@ -474,8 +476,8 @@ port_sounds.py apply).
   (Engines of War's remake), the pillars' warp explosions → `Play_emitter_dwarf_pipe_explosion`, the house and warehouse
   collapses → `Play_emitter_scaffold_collapse`, the pillars' rumble → `Play_ambience_magnus_invasion_low_hit_rumble_single`
   and its loop → `Play_amb_dwarf_ext_ravine_rumble`, the night ambience → `ambience_morris_snare_outside_docks`, the
-  warehouses' → `ambience_riekland_river_house`. The rest are Vermintide 2's own (fires, water, birds, dogs, the barrel
-  explosion, the ship's sail).
+  warehouses' → `amb_ussingen_house` (until 2026-12-16 `ambience_riekland_river_house`, which has a river in it). The
+  rest are Vermintide 2's own (fires, water, birds, dogs, the barrel explosion, the ship's sail).
 - [x] Terror events: Vermintide 1's eleven `docks_*` events, six of them Onslaught's (more hordes, four rat ogres at the
   end). Their hordes are Vermintide 2's (the user asked, 2026-12-03): Onslaught's warehouse horde is
   `event_extra_spice_medium` and the short levels' extra horde `event_extra_spice_small`, sized for each difficulty.
@@ -765,7 +767,8 @@ Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not
 - [x] Sounds: the events of `level_wheat_chaff_v1` have stand-ins (choices made for the user): the forest ambience →
   `ambience_morris_snare_outside_farm`, frogs and insects → `Play_emitter_farm_frog`, the lake →
   `Play_ambience_river_lake_calm_water`, the wind → `Play_crossfade_magnus_calm_day_and_wind` and
-  `Play_amb_helmgart_wind` (both played unpositioned, so 2D), the houses → `ambience_riekland_river_house`, the mine →
+  `Play_amb_helmgart_wind` (both played unpositioned, so 2D), the houses → `amb_farmlands_room` (Against the Grain's
+  farmhouse; until 2026-12-16 `ambience_riekland_river_house`, which has a river in it), the mine →
   `ambience_forrest_cave`.
 - [x] Terror events: Vermintide 1's farm events and its three random chunks, the six "larger" events and the ogre event
   Onslaught's. Their hordes are Vermintide 2's (the user asked, 2026-12-03): Onslaught's farm hordes are
@@ -813,10 +816,13 @@ Vermintide 1's `levels/bridge/world`, converted without the user (2026-12-01). N
   Left out: the Wwise state group `level_mix_bridge`, `render_static_shadows`.
 - [x] Sounds: the events of `level_black_powder_v1` have stand-ins (choices made for the user): the blast wind's creak →
   `Play_ambience_magnus_invasion_low_hit_rumble_single`, the open area → `ambience_level_town_outside`, the interior →
-  `ambience_riekland_river_house`, the street houses' creak → `Play_ambience_tree_construction_creak`, the fast river →
-  `Play_ambience_forest_ambush_small_river`, the winds → `Play_ambience_reikwald_river_wind`, the water splashes → the
-  docks' splashes, the two music cues → `play_calm_city_docks`. The two town dawn emitters (a 2D event on an emitter)
-  and the interior-exterior crossfade emitter are cleared.
+  `amb_farmlands_room`, the street houses' creak → `Play_ambience_house_wood_creak`, the fast river →
+  `Play_ambience_forest_ambush_small_river`, the heavy wind → `Play_emitter_morris_wind_heavy` and the light winds →
+  `Play_emitter_morris_wind_calm`, the water splashes → the docks' splashes, the two music cues →
+  `play_calm_city_docks`. The two town dawn emitters (a 2D event on an emitter) and the interior-exterior crossfade
+  emitter are cleared. The interior, the creak and the winds were changed on 2026-12-16 (the user asked): they were
+  `ambience_riekland_river_house` and `Play_ambience_reikwald_river_wind`, which have a river in them, and
+  `Play_ambience_tree_construction_creak`.
 - [x] Terror events: Vermintide 1's `bridge_event_horde_a` with Onslaught's extra Rat Ogre (two in a row at entry 26),
   `generic_specials_fun_a` and `_b` and the chunk `generic_special_fun`. Its hordes are Well Watch's and Vermintide 2's.
 - [x] Missions: "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
@@ -1184,6 +1190,23 @@ The heroes' lines in the levels and the one sound that still plays nothing, port
   its `level.lua` loads it.
 - [x] The texts, `mini_missions_v1_port_level_lines.lua`, written by the script. The localization file adds them.
 - [ ] For the user in the game: the heroes' lines in each level, with subtitles, and the music in Well Watch.
+
+## Closer stand-ins
+
+The user heard a river where there is none (2026-12-16), and chose closer Vermintide 2 stand-ins over rebuilding
+Vermintide 1's level banks. Vermintide 1's banks are an older Wwise version than Vermintide 2's, so rebuilding them means
+reading each container, loop, fade and switch from the old format.
+
+- [x] The houses' sound environment in Well Watch, Waterfront, Wheat and Chaff and Black Powder was
+  `ambience_riekland_river_house`, which has a river in it. It is `amb_ussingen_house` in the two night towns and
+  `amb_farmlands_room` in the farm and in Black Powder's dawn town.
+- [x] Black Powder's winds were `Play_ambience_reikwald_river_wind`. They are `Play_emitter_morris_wind_heavy` and
+  `Play_emitter_morris_wind_calm`, as Vermintide 1 has a heavy wind and two light ones. Its street houses' creak is
+  `Play_ambience_house_wood_creak`.
+- [x] `vmb generate` added `morris_common` to `levels.package`.
+- [ ] For the user in the editor: reload the four levels and save them, so the flow the game runs gets the new sound
+  environments. In Wheat and Chaff and Black Powder, that flow has no sound environments at all yet. Then hear them in
+  the game.
 
 ## Status
 

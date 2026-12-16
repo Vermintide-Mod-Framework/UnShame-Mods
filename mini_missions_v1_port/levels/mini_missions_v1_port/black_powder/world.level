@@ -5545,7 +5545,7 @@ editor_metadata = {
 						Type = "string"
 						Variable = {
 							Class = "Stingray.Flow.InVariableString"
-							Value = "ambience_riekland_river_house"
+							Value = "amb_farmlands_room"
 						}
 					}
 					{
@@ -226454,7 +226454,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 80
 				"Wwise.box_extents[1]" = 80
 				"Wwise.box_extents[2]" = 1
-				"Wwise.event_name" = "Play_ambience_reikwald_river_wind"
+				"Wwise.event_name" = "Play_emitter_morris_wind_calm"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -226770,7 +226770,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 80
 				"Wwise.box_extents[1]" = 80
 				"Wwise.box_extents[2]" = 1
-				"Wwise.event_name" = "Play_ambience_reikwald_river_wind"
+				"Wwise.event_name" = "Play_emitter_morris_wind_calm"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -226814,7 +226814,7 @@ editor_metadata = {
 			ScriptData = {
 				"Wwise.box_extents[1]" = 15
 				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+				"Wwise.event_name" = "Play_ambience_house_wood_creak"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -226858,7 +226858,7 @@ editor_metadata = {
 			ScriptData = {
 				"Wwise.box_extents[1]" = 15
 				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+				"Wwise.event_name" = "Play_ambience_house_wood_creak"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -226903,7 +226903,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 20
 				"Wwise.box_extents[1]" = 30
 				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+				"Wwise.event_name" = "Play_ambience_house_wood_creak"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -226948,7 +226948,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 20
 				"Wwise.box_extents[1]" = 30
 				"Wwise.box_extents[2]" = 2
-				"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+				"Wwise.event_name" = "Play_ambience_house_wood_creak"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -227038,7 +227038,7 @@ editor_metadata = {
 				"Wwise.box_extents[0]" = 70
 				"Wwise.box_extents[1]" = 70
 				"Wwise.box_extents[2]" = 20
-				"Wwise.event_name" = "Play_ambience_reikwald_river_wind"
+				"Wwise.event_name" = "Play_emitter_morris_wind_heavy"
 				"Wwise.shape" = "box"
 			}
 			StoryOverridePoses = {
@@ -455267,7 +455267,7 @@ units = [
 			"Wwise.box_extents[0]" = 80
 			"Wwise.box_extents[1]" = 80
 			"Wwise.box_extents[2]" = 1
-			"Wwise.event_name" = "Play_ambience_reikwald_river_wind"
+			"Wwise.event_name" = "Play_emitter_morris_wind_calm"
 			"Wwise.shape" = "box"
 		}
 		id = "2d481c3b-8bd1-5861-81ec-530221a406b1"
@@ -455513,7 +455513,7 @@ units = [
 			"Wwise.box_extents[0]" = 80
 			"Wwise.box_extents[1]" = 80
 			"Wwise.box_extents[2]" = 1
-			"Wwise.event_name" = "Play_ambience_reikwald_river_wind"
+			"Wwise.event_name" = "Play_emitter_morris_wind_calm"
 			"Wwise.shape" = "box"
 		}
 		id = "43c40eb5-c152-5708-8952-c32a7a40b7c0"
@@ -455547,7 +455547,7 @@ units = [
 		data = {
 			"Wwise.box_extents[1]" = 15
 			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+			"Wwise.event_name" = "Play_ambience_house_wood_creak"
 			"Wwise.shape" = "box"
 		}
 		id = "0238f2e7-a4c6-5360-83f2-74b38cd26c2f"
@@ -455581,7 +455581,7 @@ units = [
 		data = {
 			"Wwise.box_extents[1]" = 15
 			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+			"Wwise.event_name" = "Play_ambience_house_wood_creak"
 			"Wwise.shape" = "box"
 		}
 		id = "e0b79a80-34b9-5edd-91fe-b71ff51de94b"
@@ -455616,7 +455616,7 @@ units = [
 			"Wwise.box_extents[0]" = 20
 			"Wwise.box_extents[1]" = 30
 			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+			"Wwise.event_name" = "Play_ambience_house_wood_creak"
 			"Wwise.shape" = "box"
 		}
 		id = "ba8df311-a19a-5dd0-b13e-4159edc3b2d0"
@@ -455651,7 +455651,7 @@ units = [
 			"Wwise.box_extents[0]" = 20
 			"Wwise.box_extents[1]" = 30
 			"Wwise.box_extents[2]" = 2
-			"Wwise.event_name" = "Play_ambience_tree_construction_creak"
+			"Wwise.event_name" = "Play_ambience_house_wood_creak"
 			"Wwise.shape" = "box"
 		}
 		id = "92798ec4-dc34-5beb-97ba-20d72c207a20"
@@ -455721,7 +455721,7 @@ units = [
 			"Wwise.box_extents[0]" = 70
 			"Wwise.box_extents[1]" = 70
 			"Wwise.box_extents[2]" = 20
-			"Wwise.event_name" = "Play_ambience_reikwald_river_wind"
+			"Wwise.event_name" = "Play_emitter_morris_wind_heavy"
 			"Wwise.shape" = "box"
 		}
 		id = "e579c909-4937-5c0c-a2ee-6eaeb32b0490"
