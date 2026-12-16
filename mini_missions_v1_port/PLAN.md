@@ -1135,7 +1135,7 @@ level's `loading_screen_wwise_events` at random and shows the text with the same
   Well Watch lists `nik_loading_screen_courtyard_01` twice, so it has that one line. That's 11 lines in all.
 - Vermintide 1's streams are Wwise Vorbis files with the same header as Vermintide 2's own streams, so they go in as
   they are. `tools/make_briefing_bank.py` builds a bank in Wwise 2018.1 from silent stand-ins of the same length, then
-  puts Vermintide 1's files in place of the stand-ins' streams.
+  puts Vermintide 1's files in the bank in place of the stand-ins.
 - The lines play on the game's `npc_vo` bus. The game's own Vermintide 1 loading-screen lines (`npc_innkeeper_v1_vo`)
   play on a bus under `npc_vo` whose name isn't known.
 - The bank is listed under `wwise_dep` in the mod's own package, which loads when the game starts. The loading screen
@@ -1144,12 +1144,11 @@ level's `loading_screen_wwise_events` at random and shows the text with the same
 
 - [x] The Wwise project, `tools/briefings`, copied from the inn's music project. `tools/make_briefing_bank.py` writes its
   sounds, events, bank and bus each run.
-- [x] The bank, added with `vmb add soundbank` and listed in the mod's package. Its streams are Vermintide 1's files byte
-  for byte.
-  - Each sound in the bank has an in-memory size, which Wwise worked out from the silent stand-in (454 to 562 bytes).
-    It's left as Wwise wrote it. The bank holds no audio, and the stream files have their own headers. If a line
-    doesn't play or the loading screen crashes, this is the first thing to check. The way around it is to decode
-    Vermintide 1's files to wav and let Wwise encode them, which needs a decoder such as vgmstream.
+- [x] The bank, added with `vmb add soundbank` and listed in the mod's package.
+- [x] The lines are in the bank instead of streamed (1.8 MB). Streamed, the user saw the subtitles but heard nothing
+  (2026-12-16). Wwise finds a stream by its id only, and the game's streams are all at `wwise/<id>` or
+  `wwise/<language>/<id>`, while vmb puts a mod's at `wwise/<mod>/<id>`. No other mod's bank streams. The script puts
+  Vermintide 1's files in the bank's DATA and DIDX chunks and each sound's size in HIRC.
 - [x] Each level's `loading_screen_wwise_events` and the texts.
 - [ ] For the user in the game: each level's loading screen plays a briefing with its subtitles. The subtitles only
   show with subtitles turned on.

@@ -2,9 +2,12 @@
 Lohner's briefings on Vermintide 1's loading screens. Add it to the mod with vmb add soundbank afterwards.
 
 Vermintide 1 has the lines in its wwise/English(US)/npc_innkeeper bank. Each of the events plays one streamed sound. The
-streams are Wwise Vorbis files with the same header as Vermintide 2's own streams, so they are used as they are. Wwise
-2018.1 makes the bank from silent stand-ins of the same length, and each stand-in's stream is then replaced with
-Vermintide 1's file.
+streams are Wwise Vorbis files with the same header as Vermintide 2's own, so they are used as they are. Wwise 2018.1
+makes the bank from silent stand-ins of the same length, and the script then puts Vermintide 1's files in the bank in
+their place.
+
+The bank keeps the lines in it instead of streaming them. Wwise finds a stream by its id only, and the game's own streams
+are all at wwise/<id> or wwise/<language>/<id>, not in a mod's folder. Streamed from the mod, the lines didn't play.
 
 The script writes the project's sounds, events, bank and bus from LINES. The sounds play on the game's npc_vo bus.
 """
@@ -136,9 +139,6 @@ def write_work_units():
         sound = guid('sound/' + event)
         source = guid('source/' + event)
         sounds += ('\t\t\t\t<Sound Name="{event}" ID="{sound}" ShortID="{sound_id}">\n'
-                   '\t\t\t\t\t<PropertyList>\n'
-                   '\t\t\t\t\t\t<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>\n'
-                   '\t\t\t\t\t</PropertyList>\n'
                    '\t\t\t\t\t<ReferenceList>\n'
                    '\t\t\t\t\t\t<Reference Name="Conversion">\n'
                    '\t\t\t\t\t\t\t<ObjectRef Name="{conversion}" ID="{conversion_id}" WorkUnitID="{conversion_unit}"/>\n'
@@ -207,16 +207,66 @@ def write_work_units():
             f.write(work_unit(kind, unit_id, children))
 
 
-def streamed_files():
-    """The stream file Wwise wrote for each sound, by the sound's name"""
+def media_ids():
+    """The id of each sound's media in the bank, by the sound's name"""
     info = ET.parse(os.path.join(GENERATED, 'SoundbanksInfo.xml')).getroot()
-    files = {}
+    ids = {}
 
-    for f in info.find('StreamedFiles').iter('File'):
-        name = os.path.splitext(os.path.basename(f.findtext('ShortName')))[0]
-        files[name] = os.path.join(GENERATED, f.get('Id') + '.wem')
+    for f in info.iter('File'):
+        if f.findtext('ShortName'):
+            ids[os.path.splitext(f.findtext('ShortName'))[0]] = int(f.get('Id'))
 
-    return files
+    return ids
+
+
+def replace_media(bank_path, media):
+    """Puts other files in place of the bank's media: media is each media id's new file. The DATA chunk has each file at
+    a multiple of 16 bytes, the DIDX chunk has each one's id, offset and size, and each sound in HIRC has its file's
+    size."""
+    with open(bank_path, 'rb') as f:
+        data = f.read()
+
+    chunks = []
+    pos = 0
+
+    while pos + 8 <= len(data):
+        tag, size = data[pos:pos + 4], struct.unpack_from('<I', data, pos + 4)[0]
+        chunks.append([tag, data[pos + 8:pos + 8 + size]])
+        pos += 8 + size
+
+    chunk = {c[0]: c for c in chunks}
+    ids = [struct.unpack_from('<I', chunk[b'DIDX'][1], 12 * k)[0] for k in range(len(chunk[b'DIDX'][1]) // 12)]
+    assert sorted(ids) == sorted(media), 'the bank has other media than the ones to put in'
+    index = b''
+    blob = b''
+
+    for media_id in ids:
+        blob += b'\0' * (-len(blob) % 16)
+        index += struct.pack('<III', media_id, len(blob), len(media[media_id]))
+        blob += media[media_id]
+
+    chunk[b'DIDX'][1] = index
+    chunk[b'DATA'][1] = blob
+
+    # Each sound starts with its plugin, its stream type, its media id and its media's size
+    hirc = bytearray(chunk[b'HIRC'][1])
+    pos = 4
+
+    for _ in range(struct.unpack_from('<I', hirc, 0)[0]):
+        object_type, size = struct.unpack_from('<BI', hirc, pos)
+
+        if object_type == 2:
+            stream_type, media_id = struct.unpack_from('<BI', hirc, pos + 9 + 4)
+            assert stream_type == 0 and media_id in media, 'a sound that does not play media in the bank'
+            struct.pack_into('<I', hirc, pos + 9 + 9, len(media[media_id]))
+
+        pos += 5 + size
+
+    chunk[b'HIRC'][1] = bytes(hirc)
+
+    with open(bank_path, 'wb') as f:
+        for tag, body in chunks:
+            f.write(tag + struct.pack('<I', len(body)) + body)
 
 
 def main():
@@ -235,15 +285,10 @@ def main():
     cli = os.path.join(args.wwise, 'Authoring', 'x64', 'Release', 'bin', 'WwiseCLI.exe')
     run(cli, PROJECT, '-GenerateSoundBanks', '-Bank', BANK, '-Platform', 'Windows')
 
-    files = streamed_files()
-
-    for event, _ in LINES:
-        with open(files[event], 'wb') as f:
-            f.write(streams[event])
-
-        print('put Vermintide 1\'s', event, 'in', files[event])
-
-    print('wrote', os.path.join(GENERATED, BANK + '.bnk'))
+    ids = media_ids()
+    bank = os.path.join(GENERATED, BANK + '.bnk')
+    replace_media(bank, {ids[event]: streams[event] for event, _ in LINES})
+    print('wrote', bank, 'with Vermintide 1\'s lines,', os.path.getsize(bank), 'bytes')
 
 
 if __name__ == '__main__':

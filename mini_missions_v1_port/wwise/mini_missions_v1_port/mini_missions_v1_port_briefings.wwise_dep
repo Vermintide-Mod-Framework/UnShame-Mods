@@ -5,16 +5,5 @@ win32 = {
 	]
 	metadata = "wwise/mini_missions_v1_port/mini_missions_v1_port_briefings"
 	streams = [
-		"wwise/mini_missions_v1_port/1052780379"
-		"wwise/mini_missions_v1_port/1272690673"
-		"wwise/mini_missions_v1_port/1272690674"
-		"wwise/mini_missions_v1_port/1272690675"
-		"wwise/mini_missions_v1_port/1272690676"
-		"wwise/mini_missions_v1_port/1632781036"
-		"wwise/mini_missions_v1_port/1632781039"
-		"wwise/mini_missions_v1_port/1688842904"
-		"wwise/mini_missions_v1_port/1688842907"
-		"wwise/mini_missions_v1_port/2017691892"
-		"wwise/mini_missions_v1_port/2017691895"
 	]
 }

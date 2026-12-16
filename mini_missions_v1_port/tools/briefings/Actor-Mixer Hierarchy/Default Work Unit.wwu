@@ -4,9 +4,6 @@
 		<WorkUnit Name="Default Work Unit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" PersistMode="Standalone">
 			<ChildrenList>
 				<Sound Name="nik_loading_screen_courtyard_01" ID="{16358550-5121-54CB-988A-5C3958E9BEA9}" ShortID="2309219311">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -26,9 +23,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_docks_01" ID="{D903D11C-5F80-5649-A174-13CA8EE1B237}" ShortID="766744860">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -48,9 +42,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_docks_02" ID="{E5F8F6DA-C0D3-571B-A601-256BC4182C58}" ShortID="766744863">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -70,9 +61,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_farm_01" ID="{CD5CDF72-6CE3-5E52-8964-44F633A38897}" ShortID="2461615688">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -92,9 +80,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_farm_02" ID="{CE3851C8-AF45-594F-B259-6F55A8B126A4}" ShortID="2461615691">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -114,9 +99,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_bridge_01" ID="{5552D804-2DB0-5F0F-8841-6773A66BC391}" ShortID="1829195493">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -136,9 +118,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_bridge_02" ID="{60A47BC6-28A0-5BE8-A6E6-98B00ABEB6D0}" ShortID="1829195494">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -158,9 +137,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_bridge_03" ID="{8B513E66-2AFC-5476-ADFB-D0008561F78F}" ShortID="1829195495">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -180,9 +156,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_bridge_04" ID="{F24350F7-F305-5CDF-B6C1-38B24B21A6B8}" ShortID="1829195488">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -202,9 +175,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_city_wall_01" ID="{050AC912-11F1-5E71-A753-2036F9A267DA}" ShortID="703561664">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -224,9 +194,6 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="nik_loading_screen_city_wall_02" ID="{AA558121-537A-5260-BF1D-A8FC347A3FF7}" ShortID="703561667">
-					<PropertyList>
-						<Property Name="IsStreamingEnabled" Type="bool" Value="True"/>
-					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
