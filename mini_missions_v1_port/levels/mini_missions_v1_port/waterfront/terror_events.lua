@@ -637,7 +637,7 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			composition_type = "event_small_chaos"
+			composition_type = "event_chaos_extra_spice_medium"
 		},
 		{
 			"event_horde",
@@ -651,7 +651,7 @@ local terror_events = {
 			"continue_when",
 			duration = CONFIG.wave_wait,
 			condition = function (t)
-				return rats_left() and chaos_left()
+				return rats_left() and chaos_left() and count_event_breed("chaos_raider") < CONFIG.raiders_left
 			end
 		},
 		{

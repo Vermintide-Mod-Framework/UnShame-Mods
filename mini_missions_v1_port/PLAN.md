@@ -838,6 +838,9 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   - `event_medium` (38-40 slaves) with `event_small_chaos` and `chaos_berzerkers_medium` (5-6), instead of
     `event_small` with `chaos_berzerkers_small` (4-5).
   The sizes are choices made for the user.
+- [x] The third ferry wave's marauders are `event_chaos_extra_spice_medium` (10-12 marauders and 2 raiders, or 7-8 and
+  4-5) instead of `event_small_chaos`, as the user asked (2026-12-17). `event_medium_chaos` would bring fanatics. Its
+  wait also holds while 2 or more raiders are left.
 - [ ] For the user in the game: the ferry waves.
 
 ## Wheat and Chaff
