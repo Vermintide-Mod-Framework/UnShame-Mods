@@ -110,9 +110,13 @@ The fields only this mod reads:
 - `conflict_settings`: the entries the level adds to the game's conflict tables, by table and then by entry name. The
   tables are the ones whose set-up this mod does as the game does (`settings/horde_compositions.lua`,
   `settings/conflict_settings.lua`), set up in this order: `horde_compositions` (`HordeCompositions`),
-  `horde_compositions_pacing`, `horde_wave_compositions`, `horde_settings`, `pack_spawning_settings`,
-  `pack_distributions`, `patrol_formations` (`PatrolFormationSettings`, the game's DLC key for it), `roaming_settings`,
-  `boss_settings`, `intensity_settings`, `specials_settings`, `pacing_settings` and `conflict_directors`. Each key is
+  `horde_compositions_pacing`, `horde_wave_compositions`, `patrol_formations` (`PatrolFormationSettings`, the game's
+  DLC key for it) and `conflict_directors`. They are the conflict tables the game looks entries up in by name
+  (2026-12-17). A director's horde, pacing, intensity, boss, specials, roaming and pack spawning settings are only read
+  from the director (`conflict_director.lua`), so a level puts them straight into it, and the user had those tables
+  removed. So was `pack_distributions`: the game only reads `PackDistributions` under a fixed name
+  (`spawn_zone_baker.lua`). The game builds the dice of horde and pack spawning settings only for those in its named
+  tables (`conflict_settings.lua`), so this mod builds them for a director's own when it sets up the director. Each key is
   the game table's name in snake_case, like the keys of the level's other files. Only these tables are added to, as the
   user asked (2026-12-14). Any other key is left alone, so a level made for a later version still loads. `BreedPacks` is left out: its
   set-up uses a function private to `breed_packs.lua`. An entry replaces one of the same name, as a DLC's would: the

@@ -619,13 +619,38 @@ local function set_up_horde_variants(variants)
 	}
 end
 
-local function set_name(name, setting)
-	setting.name = name
+-- Sets up a director's horde and pack spawning settings as the game sets up its own (conflict_settings.lua): the dice
+-- of its horde pacing compositions and of its pack overrides. A level puts these straight into its director, as nothing
+-- looks them up by name. Ones the director takes from the game's tables are set up already.
+local function set_up_director_parts(director)
+	for _, variants in pairs(director.horde and director.horde.compositions_pacing or {}) do
+		if not variants.loaded_probs then
+			set_up_horde_variants(variants)
+		end
+	end
+
+	local pack_spawning = director.pack_spawning
+	local roaming_set = pack_spawning and not pack_spawning.disabled and pack_spawning.roaming_set
+	local override = roaming_set and roaming_set.breed_packs_override
+
+	if override and not roaming_set.breed_packs_override_loaded_dice then
+		local weights = {}
+
+		for i = 1, #override do
+			weights[i] = override[i][2]
+		end
+
+		roaming_set.breed_packs_override_loaded_dice = {
+			LoadedDice.create(weights),
+		}
+	end
 end
 
 -- The game's conflict tables a level can add to, in the order their new entries are set up: the key in the level's
 -- conflict_settings and the game's table. Each new entry gets the set-up the game gives its own (horde_compositions.lua
--- and conflict_settings.lua). Directors come last, since their breeds come from the other tables.
+-- and conflict_settings.lua). Directors come last, since their breeds come from the other tables. Only tables the game
+-- looks entries up in by name are here: a director's horde, pacing, intensity, boss, specials, roaming and pack spawning
+-- settings go straight into the director.
 local CONFLICT_TABLES = {
 	{
 		key = "horde_compositions",
@@ -645,60 +670,16 @@ local CONFLICT_TABLES = {
 		end,
 	},
 	{ key = "horde_wave_compositions", name = "HordeWaveCompositions" },
-	{
-		key = "horde_settings",
-		name = "HordeSettings",
-		set_up = function (name, setting)
-			setting.name = name
-
-			for _, variants in pairs(setting.compositions_pacing or {}) do
-				if not variants.loaded_probs then
-					set_up_horde_variants(variants)
-				end
-			end
-		end,
-	},
-	{
-		key = "pack_spawning_settings",
-		name = "PackSpawningSettings",
-		set_up = function (name, setting)
-			setting.name = name
-
-			if setting.disabled then
-				return
-			end
-
-			local roaming_set = setting.roaming_set
-			local override = roaming_set.breed_packs_override
-
-			roaming_set.name = name
-
-			if override then
-				local weights = {}
-
-				for i = 1, #override do
-					weights[i] = override[i][2]
-				end
-
-				roaming_set.breed_packs_override_loaded_dice = {
-					LoadedDice.create(weights),
-				}
-			end
-		end,
-	},
-	{ key = "pack_distributions", name = "PackDistributions" },
 	{ key = "patrol_formations", name = "PatrolFormationSettings" },
-	{ key = "roaming_settings", name = "RoamingSettings" },
-	{ key = "boss_settings", name = "BossSettings", set_up = set_name },
-	{ key = "intensity_settings", name = "IntensitySettings", set_up = set_name },
-	{ key = "specials_settings", name = "SpecialsSettings", set_up = set_name },
-	{ key = "pacing_settings", name = "PacingSettings", set_up = set_name },
 	{
 		key = "conflict_directors",
 		name = "ConflictDirectors",
-		-- The breeds it can spawn on each difficulty, which the game loads with the level
+		-- Its parts, then the breeds it can spawn on each difficulty, which the game loads with the level
 		set_up = function (name, director)
 			director.name = name
+
+			set_up_director_parts(director)
+
 			director.contained_breeds = {}
 
 			for _, difficulty in ipairs(Difficulties) do
