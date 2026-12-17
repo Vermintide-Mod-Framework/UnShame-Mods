@@ -823,6 +823,11 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     again. To check: the editor's `gwnavexclusivetagvolume` volume type (unused in the five levels), which marks the
     navmesh under it exclusive in the generation.
 
+- [x] Bigger waves between the areas, as the user asked (2026-12-17): `docks_extra_spice_event` sends
+  `event_extra_spice_medium` instead of `_small`. On Legend that is 10-12 clan rats and 2 stormvermin patrol leaders, or
+  7-8 and 4-5, instead of 9-11 clan rats, or 6-7 and 2. Medium rather than large is a choice made for the user.
+- [ ] For the user in the game: the waves between the areas.
+
 ## Wheat and Chaff
 
 Vermintide 1's `levels/farm/world`, converted without the user (2026-12-01). Not yet opened in the editor.
