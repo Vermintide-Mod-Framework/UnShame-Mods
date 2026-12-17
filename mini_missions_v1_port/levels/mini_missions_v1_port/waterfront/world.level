@@ -208186,19 +208186,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 59.812229
-				Y = -20.23789
-				Z = 4.57405
+				X = 9.006461
+				Y = -25.899097
+				Z = 13.858137
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.200298
-				X = 0.000279
-				Y = 0.001346
-				Z = 0.979734
+				W = -0.954271
+				X = 0.281264
+				Y = -0.028631
+				Z = 0.097152
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.66465
+			TranslationSpeed = 0.295378
 		}
 	}
 	Triggers = [
@@ -489141,7 +489141,7 @@ flow = {
 				loop_end = null
 				loop_mode = null
 				loop_start = null
-				speed = null
+				speed = 0.5
 				story = {
 					id = "f6937e3b-f2c8-556c-b572-5e9d397b15eb"
 				}
@@ -507926,6 +507926,13 @@ flow = {
 				}
 			}
 			out_events = {
+				equal = [
+					{
+						event = 0
+						id = "6502d436-798c-5bf4-a65a-b93c93382046:0"
+						node = "6502d436-798c-5bf4-a65a-b93c93382046"
+					}
+				]
 				greater = [
 					{
 						event = 0
