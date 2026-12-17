@@ -61,7 +61,7 @@ mod:dofile("scripts/mods/custom_content/lobby_hash")
 mod:dofile("scripts/mods/custom_content/missing")
 mod:dofile("scripts/mods/custom_content/ending")
 mod:dofile("scripts/mods/custom_content/level_packages")
-mod:dofile("scripts/mods/custom_content/level_lines")
+mod:dofile("scripts/mods/custom_content/dialogue_lookup")
 
 mod.on_all_mods_loaded = function ()
 	lookups.save_base_lengths()
