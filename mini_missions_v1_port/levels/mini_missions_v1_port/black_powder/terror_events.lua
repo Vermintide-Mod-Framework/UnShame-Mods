@@ -1,16 +1,18 @@
 -- Black Powder's terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, from its terror_event_blueprints.lua, as they were (Vermintide 2 has every step they
--- use). Grimalackt's Onslaught change is added at the end, on every difficulty.
+-- The events are Vermintide 1's, from its terror_event_blueprints.lua, as they were but for the specials bursts' step
+-- (Vermintide 2 has every step they use). Grimalackt's Onslaught change is added at the end, on every difficulty.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_black_powder.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
 local terror_events = {
+	-- Vermintide 1's specials bursts. Vermintide 1 wrote the amount as { 2, 3 } after "spawn", which Vermintide 2's
+	-- spawn ignores, so these are spawn_special steps with the amount as amount.
 	generic_specials_fun_a = {
 		{
-			"spawn",
-			{
+			"spawn_special",
+			amount = {
 				2,
 				3
 			},
@@ -19,8 +21,8 @@ local terror_events = {
 	},
 	generic_specials_fun_b = {
 		{
-			"spawn",
-			{
+			"spawn_special",
+			amount = {
 				1,
 				2
 			},

@@ -20,12 +20,16 @@ local CONFIG = {
 	escape_wait = 15,
 	monster_wait = 45,
 
-	-- How many specials come before each two of the ferry's monsters
-	specials_before_monsters = 2,
+	-- How many specials come before the ferry's monsters, as Well Watch's generic_specials_fun_a and _b
+	globadiers_before_monsters = { 2, 3 },
+	ratling_gunners_before_monsters = { 1, 2 },
 
 	-- Delays, in seconds
 	step_delay = 5, -- between spawning a wave and waiting for it
 	spice_delay = { 4, 7 }, -- between a wave's wait and its spice wave
+	-- The ferry's monster event starts 4 s into the trip. These delays bring the monsters at 40 s.
+	ratling_gunners_delay = 16, -- between the globadiers and the ratling gunners
+	monsters_delay = 20, -- between the ratling gunners and the monsters
 }
 
 -- Each patrol is one of these at random. They are the formations of the game's own patrol event.
@@ -41,12 +45,6 @@ local END_MONSTERS = {
 	"skaven_stormfiend",
 	"chaos_troll",
 	"chaos_spawn",
-}
-
--- Before each two of the ferry's monsters, CONFIG.specials_before_monsters of one of these, at random
-local SPECIALS_BEFORE_MONSTERS = {
-	"skaven_poison_wind_globadier",
-	"skaven_ratling_gunner",
 }
 
 local function count_monsters()
@@ -659,8 +657,9 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- The ferry's four monsters, two at a time. Each is one of END_MONSTERS, at random. The second two come when the
-	-- first two are dead, or after CONFIG.monster_wait. Specials come before each two.
+	-- The ferry's specials and four monsters. The globadiers, then the ratling gunners, then the monsters, two at a
+	-- time. Each monster is one of END_MONSTERS, at random. The second two come when the first two are dead, or after
+	-- CONFIG.monster_wait.
 	docks_end_ogre_event = {
 		{
 			"control_hordes",
@@ -671,12 +670,21 @@ local terror_events = {
 		},
 		{
 			"spawn_special",
-			amount = CONFIG.specials_before_monsters,
-			breed_name = SPECIALS_BEFORE_MONSTERS
+			amount = CONFIG.globadiers_before_monsters,
+			breed_name = "skaven_poison_wind_globadier"
 		},
 		{
 			"delay",
-			duration = CONFIG.step_delay
+			duration = CONFIG.ratling_gunners_delay
+		},
+		{
+			"spawn_special",
+			amount = CONFIG.ratling_gunners_before_monsters,
+			breed_name = "skaven_ratling_gunner"
+		},
+		{
+			"delay",
+			duration = CONFIG.monsters_delay
 		},
 		{
 			"spawn",
@@ -696,15 +704,6 @@ local terror_events = {
 			condition = function (t)
 				return count_monsters() < 1
 			end
-		},
-		{
-			"spawn_special",
-			amount = CONFIG.specials_before_monsters,
-			breed_name = SPECIALS_BEFORE_MONSTERS
-		},
-		{
-			"delay",
-			duration = CONFIG.step_delay
 		},
 		{
 			"spawn",

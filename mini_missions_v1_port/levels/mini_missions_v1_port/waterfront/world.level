@@ -180723,7 +180723,7 @@ editor_metadata = {
 					Id = "7ced6663-b631-590a-bd4e-1d4291b8b827"
 					KeyType = "NoCurve"
 					Step = false
-					Time = 30
+					Time = 3
 					TrackId = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
 					Value0 = 0
 					Value1 = 0
@@ -681047,7 +681047,7 @@ stories = [
 			{
 				name = "halfway"
 				times = [
-					30
+					3
 				]
 				track_id = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
 			}

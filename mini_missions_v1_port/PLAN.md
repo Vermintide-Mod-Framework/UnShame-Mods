@@ -781,6 +781,12 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   the event's seed, which the level's flow leaves at 0, so it would pick the same one every time. Pairs are what
   Vermintide 2's Reikwald River and Whaling send.
 - [ ] For the user in the game: the specials before the ferry's monsters.
+- [x] The specials come in the time before the monsters instead, as Well Watch's two bursts, both of them (the user
+  asked, 2026-12-17): 2-3 globadiers 4 s into the ferry's trip, 1-2 ratling gunners at 20 s, and the monsters at 40 s,
+  two at a time, with no specials before the second two. The ferry story's `halfway` event, which starts the monster
+  event, is at 3 s of the story (4 s at 0.75 speed) instead of 30 s, and the event's delays bring the monsters at 40 s
+  as before. Both the editor's data and the game's are changed in `world.level`.
+- [ ] For the user in the editor: reload Waterfront before saving it again.
 
 ## Wheat and Chaff
 
@@ -876,6 +882,9 @@ Vermintide 1's `levels/bridge/world`, converted without the user (2026-12-01). N
   `Play_ambience_tree_construction_creak`.
 - [x] Terror events: Vermintide 1's `bridge_event_horde_a` with Onslaught's extra Rat Ogre (two in a row at entry 26),
   `generic_specials_fun_a` and `_b` and the chunk `generic_special_fun`. Its hordes are Well Watch's and Vermintide 2's.
+- [x] `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's (the user asked, 2026-12-17): 2-3
+  globadiers or 1-2 ratling gunners from hidden places. Vermintide 1's `spawn` with `{ 2, 3 }` spawned one each, at
+  the event's origin.
 - [x] Missions: "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`. Two locations with their names. Pickups: Vermintide 1's for normal
   (healing 12, 4 ammo, 5 potions, 4 grenades) and for the harder difficulties (healing 7, 3 ammo, 4 potions, 2
