@@ -805,6 +805,23 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   game's in `world.level`. The hot join counters don't start it, so a player joining doesn't bring more.
 - [ ] For the user in the editor: reload Waterfront before saving it again.
 - [ ] For the user in the game: a Chaos warrior after each support and each barrel.
+- [x] A test suite for the spawners, `waterfront` (`tests/waterfront.lua`, run with `/test waterfront`), as the user asked
+  (2026-12-17): the hidden spawners have the navmesh where they put enemies, a clan rat from every spawner and a Chaos
+  warrior from every hidden spawner and the shipyard's live for 15 s. Its enemies are kept from the game's despawn of
+  enemies far from every player. The game's own kills (off the navmesh, kill volumes) are the enemy hurting itself, which
+  `last_damage_data` leaves out, so the test reads `recent_damages`.
+- [ ] The run of 2026-12-17: all 31 hidden spawners are on the navmesh, and all 32 Chaos warriors lived. 7 of 91 clan
+  rats died:
+  - Three animated spawners with no id put their rat off the navmesh, and the game kills it (`forced`): at (-0.26,
+    -39.95, -1.43) and (-1.46, -11.22, -1.43) it dropped about 3 m and landed with no navmesh, and at (47.30, -15.79,
+    -1.25) it had no navmesh within 20 m below. These are spawners the pacing hordes use. For the user in the editor:
+    move them onto the navmesh, or delete them.
+  - Four walked into the harbour and died on its floor, at z -7 to -8: the navmesh goes down onto the harbour floor,
+    inside the kill volume `volume_world_insta_kill_01` (z -8.5 to -5.6). Enemies that take a path along it die. They
+    came from (62.87, 4.67, 21.50), (-24.76, 32.74, 1.84), (43.75, -13.30, 8.81) and (43.89, -8.99, 8.81), going for
+    the player at the level start. For the user in the editor: keep the navmesh off the harbour floor and generate it
+    again. To check: the editor's `gwnavexclusivetagvolume` volume type (unused in the five levels), which marks the
+    navmesh under it exclusive in the generation.
 
 ## Wheat and Chaff
 
