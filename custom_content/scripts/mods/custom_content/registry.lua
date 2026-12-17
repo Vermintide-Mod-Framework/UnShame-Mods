@@ -707,6 +707,15 @@ end
 -- the names in these tables as indices in the network lookup named here, and the level's names go in it.
 local GAME_TABLES = {
 	{ key = "area_damage_templates", name = "AreaDamageTemplates.templates", network_lookup = "area_damage_templates" },
+	{
+		key = "explosion_templates",
+		name = "ExplosionTemplates",
+		network_lookup = "explosion_templates",
+		-- The game gives each its name (explosion_templates.lua), which explosions read
+		set_up = function (name, template)
+			template.name = name
+		end,
+	},
 }
 
 -- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
