@@ -12946,7 +12946,7 @@ editor_metadata = {
 				Played = {
 				}
 				Speed = {
-					Value = 0.5
+					Value = 0.75
 				}
 				Stop = {
 				}
@@ -180723,7 +180723,7 @@ editor_metadata = {
 					Id = "7ced6663-b631-590a-bd4e-1d4291b8b827"
 					KeyType = "NoCurve"
 					Step = false
-					Time = 60.033333
+					Time = 30
 					TrackId = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
 					Value0 = 0
 					Value1 = 0
@@ -208186,19 +208186,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 9.006461
-				Y = -25.899097
-				Z = 13.858137
+				X = 7.603404
+				Y = 18.248346
+				Z = 4.253127
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.954271
-				X = 0.281264
-				Y = -0.028631
-				Z = 0.097152
+				W = -0.304078
+				X = 0.032089
+				Y = -0.099907
+				Z = 0.94685
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.295378
+			TranslationSpeed = 0.2953
 		}
 	}
 	Triggers = [
@@ -489141,7 +489141,7 @@ flow = {
 				loop_end = null
 				loop_mode = null
 				loop_start = null
-				speed = 0.5
+				speed = 0.75
 				story = {
 					id = "f6937e3b-f2c8-556c-b572-5e9d397b15eb"
 				}
@@ -681047,7 +681047,7 @@ stories = [
 			{
 				name = "halfway"
 				times = [
-					60.033333
+					30
 				]
 				track_id = "3a8ea513-fbf3-50d4-ac19-eb48afd8a1f6"
 			}

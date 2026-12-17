@@ -732,6 +732,12 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     trigger on, each horde that ends starts the next one, through the whole ferry trip.
 - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
 - [ ] For the user in the game: the slower ferry, and hordes the whole way.
+- [x] The ferry is less slow, and the monsters come sooner, as the user asked (2026-12-17). The ferry story node's
+  Speed is 0.75. Its `halfway` event, which starts the monsters, is at 30 s of the story instead of 60 s, a quarter of
+  the way. At this speed the monsters come at 40 s, boarding at 151.5 s and the level end at 160 s. Both the editor's
+  data and the game's are changed in `world.level`.
+- [ ] For the user in the editor: reload the level before saving it again, or the save writes back the old values.
+- [ ] For the user in the game: the ferry at 0.75, and the monsters a quarter of the way.
 
 ## Wheat and Chaff
 
