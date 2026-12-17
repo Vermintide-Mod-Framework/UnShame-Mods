@@ -70,7 +70,8 @@ end
 
 local function chaos_left()
 	return count_event_breed("chaos_marauder") < CONFIG.marauders_left and
-		count_event_breed("chaos_berzerker") < CONFIG.berzerkers_left
+		count_event_breed("chaos_berzerker") < CONFIG.berzerkers_left and
+		count_event_breed("chaos_raider") < CONFIG.raiders_left
 end
 
 local function chaos_spice_left()
@@ -199,12 +200,12 @@ local terror_events = {
 		{
 			"event_horde",
 			spawner_id = "docks_shipyard_event",
-			composition_type = "event_small_chaos"
+			composition_type = "event_chaos_extra_spice_medium"
 		},
 		{
 			"event_horde",
 			spawner_id = "docks_shipyard_event",
-			composition_type = "chaos_berzerkers_small"
+			composition_type = "chaos_berzerkers_medium"
 		},
 		{
 			"delay",
@@ -403,11 +404,11 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			composition_type = "event_small_chaos"
+			composition_type = "event_chaos_extra_spice_medium"
 		},
 		{
 			"event_horde",
-			composition_type = "chaos_berzerkers_small"
+			composition_type = "chaos_berzerkers_medium"
 		},
 		{
 			"delay",
@@ -647,7 +648,7 @@ local terror_events = {
 			"continue_when",
 			duration = CONFIG.wave_wait,
 			condition = function (t)
-				return rats_left() and chaos_left() and count_event_breed("chaos_raider") < CONFIG.raiders_left
+				return rats_left() and chaos_left()
 			end
 		},
 		{

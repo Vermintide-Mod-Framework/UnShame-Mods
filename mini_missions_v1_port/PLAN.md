@@ -836,6 +836,11 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   (5-6) instead of `_small` (4-5). Its wait also holds while 2 or more raiders are left. The first two waves are as they
   were.
 - [ ] For the user in the game: the ferry waves.
+- [x] Medium Chaos parts in the shipyard's and the warehouse's third wave, as the user asked (2026-12-17), nearer
+  Well Watch's medium Chaos waves: `event_chaos_extra_spice_medium` instead of `event_small_chaos`, and
+  `chaos_berzerkers_medium` instead of `_small`, as on the ferry. Every Chaos wait also holds while 2 or more raiders are
+  left. The warehouse's escape keeps the small ones.
+- [ ] For the user in the game: the Chaos waves in the shipyard and the warehouse.
 
 ## Wheat and Chaff
 
