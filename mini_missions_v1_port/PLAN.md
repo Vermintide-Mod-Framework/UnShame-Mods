@@ -752,7 +752,8 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     escape).
   - The shipyard's spice waves came from the warehouse's spawners (`docks_warehouse_event`, Onslaught's). They come
     from the shipyard's now.
-  - The shipyard has one spawner, hidden, which plays `spawn_idle`, so everything comes from it. The warehouse's
+  - The shipyard has one spawner, an invisible one whose only animation is `spawn_idle`, which marauders have too, so
+    everything comes from it. The warehouse's
     spawners are ledge climbs, a wall climb and pipe runs, which marauders and Chaos warriors can't do or got stuck in
     (Well Watch). Its elite squads and Chaos waves name no spawners. The game then sends clan rats and slaves from any
     spawner and the rest from hidden spawners 10 to 35 m from the players (`spawner_system.lua`). To check in the game:
