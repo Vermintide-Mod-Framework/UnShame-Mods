@@ -293,7 +293,8 @@ game takes from a level itself (`network_lookup/network_lookup.lua`), which this
 
 Everything else a level brings is in tables the game doesn't keep per level, such as `Pickups`, so a level lists the
 names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,
-effects, pickups, items such as a torch, buffs, hazards, objectives, and a boss with its own breed and attacks. So
+effects, pickups, items such as a torch, hazards and objectives. New enemies and new buffs are out of scope (the user,
+2026-12-17): a level uses the game's, as The Last Stronghold's Balrog is the game's Minotaur with the game's curse. So
 every lookup can be listed there except those of players' loadouts, which a level never adds to: `traits`,
 `properties`, `weapon_skins`, `cosmetics`, `hero_names` and `equipment_slots`. They are left to the mods that add
 weapons and careers, and names a level lists for them are left out with an error:
