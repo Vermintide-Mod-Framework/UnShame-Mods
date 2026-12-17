@@ -830,17 +830,11 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   stormvermin patrol leaders, or 8-9 and 6-7. The wait after each still holds until fewer than 20 clan rats and 4 patrol
   leaders are alive in the level, or 20 s.
 - [ ] For the user in the game: the waves between the areas.
-- [x] Bigger ferry waves, as the user asked (2026-12-17). Each loop of `docks_end_event`, on Legend:
-  - `event_large` (48-50 slaves, or 40-42 and 9-10 clan rats) with `event_extra_spice_medium`, instead of
-    `event_medium` with `event_extra_spice_small`.
-  - `event_medium_shield` with `event_small` and `storm_vermin_shields_medium` (8-9), instead of without `event_small`
-    and with `storm_vermin_shields_small` (7-8).
-  - `event_medium` (38-40 slaves) with `event_small_chaos` and `chaos_berzerkers_medium` (5-6), instead of
-    `event_small` with `chaos_berzerkers_small` (4-5).
-  The sizes are choices made for the user.
-- [x] The third ferry wave's marauders are `event_chaos_extra_spice_medium` (10-12 marauders and 2 raiders, or 7-8 and
-  4-5) instead of `event_small_chaos`, as the user asked (2026-12-17). `event_medium_chaos` would bring fanatics. Its
-  wait also holds while 2 or more raiders are left.
+- [x] A bigger third ferry wave, medium instead of small, as the user asked (2026-12-17). On Legend: `event_medium`
+  (38-40 slaves) instead of `event_small`, `event_chaos_extra_spice_medium` (10-12 marauders and 2 raiders, or 7-8 and
+  4-5) instead of `event_small_chaos`, as `event_medium_chaos` would bring fanatics, and `chaos_berzerkers_medium`
+  (5-6) instead of `_small` (4-5). Its wait also holds while 2 or more raiders are left. The first two waves are as they
+  were.
 - [ ] For the user in the game: the ferry waves.
 
 ## Wheat and Chaff

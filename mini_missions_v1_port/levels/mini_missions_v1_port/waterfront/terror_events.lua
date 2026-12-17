@@ -554,9 +554,9 @@ local terror_events = {
 			flow_event_name = "docks_extra_spice_event_done"
 		}
 	},
-	-- The ferry's waves. The flow starts this again each time it ends, until the level ends. Three waves: a large rat
-	-- wave with stormvermin, rats with shields and shielded stormvermin, and rats with a Chaos wave and berzerkers. The
-	-- waves name no spawners, so the game sends them from spawners near the players.
+	-- The ferry's waves. The flow starts this again each time it ends, until the level ends. Three waves: rats with
+	-- stormvermin, rats with shields, and rats with a Chaos wave and berzerkers. The waves name no spawners, so the game
+	-- sends them from spawners near the players.
 	docks_end_event = {
 		{
 			"set_master_event_running",
@@ -575,11 +575,11 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			composition_type = "event_large"
+			composition_type = "event_medium"
 		},
 		{
 			"event_horde",
-			composition_type = "event_extra_spice_medium"
+			composition_type = "event_extra_spice_small"
 		},
 		{
 			"delay",
@@ -604,11 +604,7 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			composition_type = "event_small"
-		},
-		{
-			"event_horde",
-			composition_type = "storm_vermin_shields_medium"
+			composition_type = "storm_vermin_shields_small"
 		},
 		{
 			"delay",
