@@ -126,7 +126,10 @@ The fields only this mod reads:
 - `game_tables`: the level's entries in the game's other tables, in the same form (2026-12-17). It takes
   `area_damage_templates` (`AreaDamageTemplates.templates`), such as a level's poison cloud, and `explosion_templates`
   (`ExplosionTemplates`), which the Trigger Explosion flow node takes by name. Each explosion template gets its name, the
-  game's only set-up for them (`explosion_templates.lua`). The other tables were checked and left out, as vmb's
+  game's only set-up for them (`explosion_templates.lua`). It also takes `buff_templates` and `group_buff_templates`
+  (the user, 2026-12-17). The flow node Add Group Buff takes a group buff by name, which gives every hero its buff, as
+  Bogenhafen's city level gives `blightreaper_curse`. A level's buff uses the game's buff functions, perks and icons.
+  The other tables were checked and left out, as vmb's
   `AGENTS.md` lists: a level can't reach them, or they need more set-up than an entry. The game sends their names
   as indices in a network lookup, so this mod puts the level's names in that lookup itself, and the level doesn't list
   them in `network_names`. The user chose a field of its own over `conflict_settings`, as these aren't conflict
@@ -289,12 +292,14 @@ game takes from a level itself (`network_lookup/network_lookup.lua`), which this
 - `music_group_states`: the custom levels' `music_won_state`, which the game adds to its music states.
 
 - `mission_names`: the names of the missions the level declares in its `missions` field.
-- `area_damage_templates` and `explosion_templates`: the templates in the level's `game_tables`.
+- `area_damage_templates`, `explosion_templates`, `buff_templates` and `group_buff_templates`: the entries in the
+  level's `game_tables`.
 
 Everything else a level brings is in tables the game doesn't keep per level, such as `Pickups`, so a level lists the
 names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,
-effects, pickups, items such as a torch, hazards and objectives. New enemies and new buffs are out of scope (the user,
-2026-12-17): a level uses the game's, as The Last Stronghold's Balrog is the game's Minotaur with the game's curse. So
+effects, pickups, items such as a torch, hazards and objectives. New enemies are out of scope (the user, 2026-12-17):
+a level uses the game's, as The Last Stronghold's Balrog is the game's Minotaur. New buffs are only those made of the
+game's parts, in `game_tables`. So
 every lookup can be listed there except those of players' loadouts, which a level never adds to: `traits`,
 `properties`, `weapon_skins`, `cosmetics`, `hero_names` and `equipment_slots`. They are left to the mods that add
 weapons and careers, and names a level lists for them are left out with an error:

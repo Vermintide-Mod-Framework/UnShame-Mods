@@ -716,6 +716,11 @@ local GAME_TABLES = {
 			template.name = name
 		end,
 	},
+	-- Buffs made of the game's buff functions, perks and icons. The game's set-up of its buffs is for talents' texts,
+	-- burn variants and DLCs' sub-buffs (buff_templates.lua), which a level's buff doesn't need.
+	{ key = "buff_templates", name = "BuffTemplates", network_lookup = "buff_templates" },
+	-- Each names the buff it gives every hero. The flow node Add Group Buff takes one by name.
+	{ key = "group_buff_templates", name = "GroupBuffTemplates", network_lookup = "group_buff_templates" },
 }
 
 -- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
