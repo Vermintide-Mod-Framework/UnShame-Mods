@@ -396,7 +396,6 @@ shaders/env_standard_metallic_tint.material
 shaders/env_standard_no_detail.material
 shaders/env_standard_no_detail_skinned.material
 shaders/env_standard_opacity.material
-shaders/env_standard_parallax_metallic.material
 shaders/env_standard_skinned.material
 shaders/env_vc_r_blend.material
 shaders/env_vc_r_blend_parallax.material
@@ -735,15 +734,6 @@ units/architecture/wizard/wizard_prop_scroll_11.bsi
 units/architecture/wizard/wizard_prop_scroll_11.unit
 units/architecture/wizard/wizard_prop_scroll_pile_01.bsi
 units/architecture/wizard/wizard_prop_scroll_pile_01.unit
-units/architecture/wizard/wizard_wood_beam_4m_01.bsi
-units/architecture/wizard/wizard_wood_beam_4m_01.physics
-units/architecture/wizard/wizard_wood_beam_4m_01.unit
-units/architecture/wizard/wizard_wood_beam_4m_02.bsi
-units/architecture/wizard/wizard_wood_beam_4m_02.physics
-units/architecture/wizard/wizard_wood_beam_4m_02.unit
-units/architecture/wizard/wizard_wood_beam_4m_03.bsi
-units/architecture/wizard/wizard_wood_beam_4m_03.physics
-units/architecture/wizard/wizard_wood_beam_4m_03.unit
 units/beings/enemies/skaven_grey_seer/textures/chr_skaven_grey_seer_outfit_df.png
 units/beings/enemies/skaven_grey_seer/textures/chr_skaven_grey_seer_outfit_df.texture
 units/beings/enemies/skaven_grey_seer/textures/chr_skaven_grey_seer_outfit_ma.png
@@ -1268,7 +1258,6 @@ units/materials/g/generic_wood_beams_01.material
 units/materials/g/generic_wood_beams_01_burning.material
 units/materials/g/generic_wood_beams_02.material
 units/materials/g/generic_wood_planks_01.material
-units/materials/g/generic_wood_trims_01.material
 units/materials/g/generic_wood_trims_02.material
 units/materials/g/grain_01.material
 units/materials/g/grain_sack_01.material
@@ -2270,10 +2259,6 @@ units/textures/g/generic_wood_planks_01_df.png
 units/textures/g/generic_wood_planks_01_df.texture
 units/textures/g/generic_wood_planks_01_nm.png
 units/textures/g/generic_wood_planks_01_nm.texture
-units/textures/g/generic_wood_trims_01_df.png
-units/textures/g/generic_wood_trims_01_df.texture
-units/textures/g/generic_wood_trims_01_hm.png
-units/textures/g/generic_wood_trims_01_hm.texture
 units/textures/g/generic_wood_trims_01_ma.png
 units/textures/g/generic_wood_trims_01_ma.texture
 units/textures/g/generic_wood_trims_01_nm.png
