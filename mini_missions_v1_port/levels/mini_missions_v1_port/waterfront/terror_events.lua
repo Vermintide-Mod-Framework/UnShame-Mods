@@ -715,6 +715,15 @@ local terror_events = {
 			breed_name = END_MONSTERS,
 		}
 	},
+	-- Not Vermintide 1's: a Chaos warrior out of sight near the players. The flow starts it for each support broken in
+	-- the shipyard and each barrel placed in the warehouse.
+	waterfront_objective_chaos_warrior = {
+		{
+			"spawn_special",
+			amount = 1,
+			breed_name = "chaos_warrior"
+		}
+	},
 	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2. The flow starts it when the level
 	-- starts and when the first of the shipyard and the warehouse is done. The game makes event routes ready when the
 	-- level starts, which a terror event's patrol needs.

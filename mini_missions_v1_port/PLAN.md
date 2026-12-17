@@ -798,6 +798,13 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   hand-placed `bot_jump_assist` (`jump = true`, so bots jump at its start). The nav layers the flow turns on and off
   don't cover the yard or this drop. For the user in the editor: a `bot_jump_assist` with its start on the walkway in
   front of the fence, its `destination` on the common area, and its waypoint within 0.5 m of the start.
+- [x] A Chaos warrior for each support broken in the shipyard and each barrel placed in the warehouse, as the user asked
+  (2026-12-17). The terror event `waterfront_objective_chaos_warrior` (not Vermintide 1's) is a `spawn_special` step,
+  which spawns it where the specials director would. Two Force Terror Event nodes start it, from the `Changed` of the
+  supports' counter and of the barrels' counter (the ones the missions count). Added to both the editor's flow and the
+  game's in `world.level`. The hot join counters don't start it, so a player joining doesn't bring more.
+- [ ] For the user in the editor: reload Waterfront before saving it again.
+- [ ] For the user in the game: a Chaos warrior after each support and each barrel.
 
 ## Wheat and Chaff
 

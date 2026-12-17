@@ -4,6 +4,24 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Changed"
+				FromNode = "52351829-ff07-5375-825b-40ea9a48cce1"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a22"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Changed"
+				FromNode = "dc2cfa27-5307-5d3d-9b17-a070a28d1abb"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a23"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "215c4d00-6cce-5994-9e4e-f9f11adef032"
 				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a01"
@@ -10324,6 +10342,122 @@ editor_metadata = {
 				NodeLocation = {
 					X = 9840
 					Y = 2540
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "waterfront_objective_chaos_warrior"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 3520
+					Y = 900
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "waterfront_objective_chaos_warrior"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 1080
+					Y = 13680
 				}
 				OutEvents = [
 					"Out"
@@ -179353,6 +179487,14 @@ editor_metadata = {
 			"10a4a138-2460-57ef-ae23-8415a1548dfc"
 			"123cbc5a-021a-5096-9b1f-64bc556001b9"
 			"6b95c409-daae-55d5-9816-0d5a9c02dae9"
+			"66caa9dc-377a-5743-8bd4-2b50efce6c9f"
+			"0aa2cc8c-2a02-5805-b72c-7e96688a385f"
+			"4a395f71-49f5-57e7-951e-47533dcee9ff"
+			"9fe5d9a9-6c76-526e-8abc-94823dce354e"
+			"a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
+			"a1d168d3-195d-5ccd-816f-df46d4df2684"
+			"f079f9fa-cc7a-5879-adea-3d76eb8b1899"
+			"9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
 		]
 		LastHiddenObjects = [
 			[
@@ -179462,6 +179604,30 @@ editor_metadata = {
 				"10a4a138-2460-57ef-ae23-8415a1548dfc"
 				"123cbc5a-021a-5096-9b1f-64bc556001b9"
 				"6b95c409-daae-55d5-9816-0d5a9c02dae9"
+			]
+			[
+				"66caa9dc-377a-5743-8bd4-2b50efce6c9f"
+			]
+			[
+				"0aa2cc8c-2a02-5805-b72c-7e96688a385f"
+			]
+			[
+				"4a395f71-49f5-57e7-951e-47533dcee9ff"
+			]
+			[
+				"9fe5d9a9-6c76-526e-8abc-94823dce354e"
+			]
+			[
+				"a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
+			]
+			[
+				"a1d168d3-195d-5ccd-816f-df46d4df2684"
+			]
+			[
+				"f079f9fa-cc7a-5879-adea-3d76eb8b1899"
+			]
+			[
+				"9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
 			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/waterfront/environment/waterfront"
@@ -208186,19 +208352,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 7.603404
-				Y = 18.248346
-				Z = 4.253127
+				X = 35.035149
+				Y = -20.521996
+				Z = 2.155438
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.304078
-				X = 0.032089
-				Y = -0.099907
-				Z = 0.94685
+				W = -0.709168
+				X = 0.020313
+				Y = 0.020188
+				Z = -0.704457
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2953
+			TranslationSpeed = 0.664425
 		}
 	}
 	Triggers = [
@@ -240082,7 +240248,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "abc0e096-b93c-4c8f-a61b94c4856c2d68"
+				smart_object_id = "d80f1e2b-6d5b-5f8e-a530-d99fb3eecd00"
 			}
 			StoryOverridePoses = {
 			}
@@ -259545,7 +259711,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "be9b4cf4-1eb3-4cbf-b53e60b7795e93bb"
+				smart_object_id = "2681fbfa-1f23-5d7e-a6de-499812a7549f"
 			}
 			StoryOverridePoses = {
 			}
@@ -259586,7 +259752,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c3c15e7f-05e7-45d9-b6b72d7c7277e054"
+				smart_object_id = "8a0cb3cc-6897-57c2-9458-6d61e6b5d8bc"
 			}
 			StoryOverridePoses = {
 			}
@@ -259611,18 +259777,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -27.6164283752441
-				Y = 15.6783590316772
-				Z = 16.1788902282715
+				X = -27.265366
+				Y = 16.013931
+				Z = 16.273901
 			}
 			Rot = {
-				W = -0.167448997497559
+				W = -0.167449
 				X = 0
 				Y = 0
-				Z = 0.985880970954895
+				Z = 0.985881
 			}
 			Scl = {
-				X = 3.01455211639404
+				X = 3.014552
 				Y = 1
 				Z = 1
 			}
@@ -279730,7 +279896,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ba2d4347-8108-4c62-a6cb461879b3f466"
+				smart_object_id = "952cd732-bb91-5da4-a658-ccf54b9d9f48"
 			}
 			StoryOverridePoses = {
 			}
@@ -312152,15 +312318,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 51
-				Y = -17.9124908447266
-				Z = 1.47007703781128
+				X = 50.924885
+				Y = -17.912491
+				Z = 1.470077
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = 0.70710700750351
+				Z = 0.707107
 			}
 			Scl = {
 				X = 1
@@ -312168,48 +312334,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6d43512e-3ddf-4b17-af0ca0d63a28a335"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
-			Id = "57c10207-8652-59ac-8f0f-362e4f2299de"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_10"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 51
-				Y = -21.0011920928955
-				Z = 1.47007703781128
-			}
-			Rot = {
-				W = -0.70710700750351
-				X = 0
-				Y = 0
-				Z = 0.70710700750351
-			}
-			Scl = {
-				X = 0.600462079048157
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "57c10207-8652-59ac-8f0f-362e4f2299de"
+				smart_object_id = "4b664225-193f-5350-9436-dec595bf6580"
 			}
 			StoryOverridePoses = {
 			}
@@ -312234,15 +312359,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 51
-				Y = -19.9664134979248
-				Z = 0.821860015392303
+				X = 50.891052
+				Y = -19.966413
+				Z = 1.422473
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = 0.70710700750351
+				Z = 0.707107
 			}
 			Scl = {
 				X = 1
@@ -312250,7 +312375,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "af806086-8fda-4464-8fc949e1db721b83"
+				smart_object_id = "00aca95b-9913-5252-ab63-7074cb762279"
 			}
 			StoryOverridePoses = {
 			}
@@ -312275,15 +312400,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 51
-				Y = -24.1500549316406
-				Z = 1.5512889623642
+				X = 50.774689
+				Y = -24.333242
+				Z = 1.551494
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = 0.70710700750351
+				Z = 0.707107
 			}
 			Scl = {
 				X = 1
@@ -312291,7 +312416,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4f126bfe-01d7-4b31-8b2ba41e89bf5931"
+				smart_object_id = "6bdd500c-ae11-5087-b94e-42abbc7562fc"
 			}
 			StoryOverridePoses = {
 			}
@@ -366519,23 +366644,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 54.325870513916
-				Y = -18.9024524688721
-				Z = 0.446999996900558
+				X = 54.705444
+				Y = -18.902452
+				Z = 0.849598
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = -0.70710700750351
+				Z = -0.707107
 			}
 			Scl = {
-				X = 2.51686406135559
+				X = 2.516864
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "47fceae0-ebc2-4e61-91d9bf3dab2519dc"
+				smart_object_id = "4c897a74-0268-53f4-b194-7aac119ebf32"
 			}
 			StoryOverridePoses = {
 			}
@@ -366560,23 +366685,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 54.5103950500488
-				Y = -23.3734798431396
-				Z = 0.987742960453033
+				X = 54.770634
+				Y = -23.374685
+				Z = 1.044637
 			}
 			Rot = {
-				W = -0.707067012786865
-				X = -0.00749099999666214
-				Y = 0.00749099999666214
-				Z = -0.707067012786865
+				W = -0.707067
+				X = -0.007491
+				Y = 0.007491
+				Z = -0.707067
 			}
 			Scl = {
-				X = 1.91436994075775
+				X = 1.91437
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "457c4dfd-c22c-4e83-af9755f17f6de86b"
+				smart_object_id = "892bf8ac-035b-5627-9ffb-4bb27e8be1be"
 			}
 			StoryOverridePoses = {
 			}
@@ -439572,7 +439697,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "801a94ce-6d64-4868-86c3168f23b0dfcd"
+				smart_object_id = "4d5b6242-556a-50b2-be11-b0ef8909bfad"
 			}
 			StoryOverridePoses = {
 			}
@@ -444109,23 +444234,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 75.7078628540039
-				Y = -9.77199649810791
-				Z = 4.13632822036743
+				X = 75.704292
+				Y = -9.756181
+				Z = 4.579419
 			}
 			Rot = {
-				W = -0.923666000366211
-				X = 0.0149380005896091
-				Y = 0.0105469999834895
-				Z = 0.382761985063553
+				W = -0.923666
+				X = 0.014938
+				Y = 0.010547
+				Z = 0.382762
 			}
 			Scl = {
-				X = 1.80620098114014
+				X = 1.806201
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0ea8ad12-5cd6-4e92-a84a05656952b999"
+				smart_object_id = "63cd988f-f498-542b-bd96-20a3baa9a1c9"
 			}
 			StoryOverridePoses = {
 			}
@@ -452062,47 +452187,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "0aa2cc8c-2a02-5805-b72c-7e96688a385f"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "tunnels_wood_scaffold_frame_02_5"
-			OverridePoses = {
-			}
-			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -40.0912742614746
-				Y = 7.79031896591187
-				Z = 12.7991008758545
-			}
-			Rot = {
-				W = -0.610391020774841
-				X = -0.25585201382637
-				Y = -0.47870197892189
-				Z = -0.576893985271454
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
-		}
-		{
-			Cameras = {
-			}
 			Id = "d655374e-62db-5221-ba77-e7a6fa0d7cdd"
 			Layer = "Default"
 			Lights = {
@@ -452217,132 +452301,6 @@ editor_metadata = {
 				X = 2.00444102287292
 				Y = 2.00444102287292
 				Z = 2.00444102287292
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				umbra_no_occ = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/generic/generic_rubble_pile_large_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "716e1778-a33f-585d-8fa9-62f02d3dd96d"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_68"
-			OverridePoses = {
-			}
-			Path = "units/generic/generic_rubble_pile_large_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -35.6869354248047
-				Y = 7.06069707870483
-				Z = 11.7472362518311
-			}
-			Rot = {
-				W = 0.411165952682495
-				X = 0.360685020685196
-				Y = 0.15183199942112
-				Z = 0.823283970355988
-			}
-			Scl = {
-				X = 2.00444102287292
-				Y = 2.00444102287292
-				Z = 2.00444102287292
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				umbra_no_occ = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/generic/generic_rubble_pile_large_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "84626733-6ff9-5102-9ec3-a21ac12df524"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_vt1_5917"
-			OverridePoses = {
-			}
-			Path = "units/generic/generic_rubble_pile_large_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -24.8472385406494
-				Y = 19.9535751342773
-				Z = 11.5814199447632
-			}
-			Rot = {
-				W = -0.579210996627808
-				X = 0.191469013690948
-				Y = -0.683179020881653
-				Z = 0.401398986577988
-			}
-			Scl = {
-				X = 1.28833901882172
-				Y = 1.28833901882172
-				Z = 1.28833901882172
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				umbra_no_occ = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/generic/generic_rubble_pile_large_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "1a8ba05c-5fea-51fc-b563-2dbe52e0d688"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_vt1_5918"
-			OverridePoses = {
-			}
-			Path = "units/generic/generic_rubble_pile_large_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -28.3911304473877
-				Y = 17.1814193725586
-				Z = 13.3297548294067
-			}
-			Rot = {
-				W = 0.333065003156662
-				X = -0.552973926067352
-				Y = 0.76358300447464
-				Z = -0.0150739997625351
-			}
-			Scl = {
-				X = 1.53047096729279
-				Y = 1.53047096729279
-				Z = 1.53047096729279
 			}
 			ScriptData = {
 				gwnavgenexcluded = true
@@ -455257,7 +455215,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo_small = true
-				percentage_through_level = 0.586423
+				percentage_through_level = 0.586436
 			}
 			StoryOverridePoses = {
 			}
@@ -475360,173 +475318,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_vt1_5916"
-			OverridePoses = {
-			}
-			Path = "units/generic/generic_rubble_pile_large_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -23.1618061065674
-				Y = 18.955774307251
-				Z = 6.31803894042969
-			}
-			Rot = {
-				W = -0.794122040271759
-				X = 0.205651983618736
-				Y = -0.505308985710144
-				Z = 0.267841994762421
-			}
-			Scl = {
-				X = 1.45939898490906
-				Y = 1.45939898490906
-				Z = 1.45939898490906
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				umbra_no_occ = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/generic/generic_rubble_pile_large_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_42"
-			OverridePoses = {
-			}
-			Path = "units/generic/generic_rubble_pile_large_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -24.4483547210693
-				Y = 16.2499866485596
-				Z = 10.3660001754761
-			}
-			Rot = {
-				W = -0.806339979171753
-				X = 0.261853009462357
-				Y = -0.513504028320313
-				Z = 0.132519990205765
-			}
-			Scl = {
-				X = 1.6057550907135
-				Y = 1.6057550907135
-				Z = 1.6057550907135
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				umbra_no_occ = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/generic/generic_rubble_pile_large_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_02_38"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -23.4377994537354
-				Y = 18.2411880493164
-				Z = 9.1059398651123
-			}
-			Rot = {
-				W = 0.137924998998642
-				X = 0.906314969062805
-				Y = -0.186927005648613
-				Z = -0.353027015924454
-			}
-			Scl = {
-				X = 0.959536969661713
-				Y = 0.959536969661713
-				Z = 0.959536969661713
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_02"
-		}
-		{
-			Cameras = {
-			}
-			Id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_rubble_pile_large_01_40"
-			OverridePoses = {
-			}
-			Path = "units/generic/generic_rubble_pile_large_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -24.1158809661865
-				Y = 20.1266670227051
-				Z = 7.86236000061035
-			}
-			Rot = {
-				W = -0.438088983297348
-				X = 0.45754000544548
-				Y = -0.209232002496719
-				Z = 0.744955003261566
-			}
-			Scl = {
-				X = 1.45939898490906
-				Y = 1.45939898490906
-				Z = 1.45939898490906
-			}
-			ScriptData = {
-				gwnavgenexcluded = true
-				umbra_no_occ = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/generic/generic_rubble_pile_large_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "f079f9fa-cc7a-5879-adea-3d76eb8b1899"
 			Layer = "Default"
 			Lights = {
@@ -477729,6 +477520,427 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/event_waypoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "db13ad9a-9d21-4bba-a037-72b8ad8ff0af"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "bot_jump_assist_005"
+			OverridePoses = {
+				destination = {
+					Pos = {
+						X = 0
+						Y = 3.999996
+						Z = -4.554593
+					}
+					Rot = {
+						W = -1
+						X = 0
+						Y = 0
+						Z = 0
+					}
+					Scl = {
+						X = 1
+						Y = 1
+						Z = 1
+					}
+				}
+			}
+			Path = "units/hub_elements/bot_jump_assist"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 50.271381
+				Y = -22.866749
+				Z = 2.162994
+			}
+			Rot = {
+				W = -0.692821
+				X = -0.091338
+				Y = -0.138227
+				Z = -0.701818
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/hub_elements/bot_jump_assist"
+		}
+		{
+			Cameras = {
+			}
+			Id = "1a8ba05c-5fea-51fc-b563-2dbe52e0d688"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_vt1_5918"
+			OverridePoses = {
+			}
+			Path = "units/generic/generic_rubble_pile_large_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -28.3911304473877
+				Y = 17.1814193725586
+				Z = 13.3297548294067
+			}
+			Rot = {
+				W = 0.333065003156662
+				X = -0.552973926067352
+				Y = 0.76358300447464
+				Z = -0.0150739997625351
+			}
+			Scl = {
+				X = 1.53047096729279
+				Y = 1.53047096729279
+				Z = 1.53047096729279
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			Type = "units/generic/generic_rubble_pile_large_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "0aa2cc8c-2a02-5805-b72c-7e96688a385f"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "tunnels_wood_scaffold_frame_02_5"
+			OverridePoses = {
+			}
+			Path = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -40.0912742614746
+				Y = 7.79031896591187
+				Z = 12.7991008758545
+			}
+			Rot = {
+				W = -0.610391020774841
+				X = -0.25585201382637
+				Y = -0.47870197892189
+				Z = -0.576893985271454
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+			}
+			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "716e1778-a33f-585d-8fa9-62f02d3dd96d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_68"
+			OverridePoses = {
+			}
+			Path = "units/generic/generic_rubble_pile_large_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -35.6869354248047
+				Y = 7.06069707870483
+				Z = 11.7472362518311
+			}
+			Rot = {
+				W = 0.411165952682495
+				X = 0.360685020685196
+				Y = 0.15183199942112
+				Z = 0.823283970355988
+			}
+			Scl = {
+				X = 2.00444102287292
+				Y = 2.00444102287292
+				Z = 2.00444102287292
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			Type = "units/generic/generic_rubble_pile_large_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "docks_wood_scaffold_02_38"
+			OverridePoses = {
+			}
+			Path = "units/architecture/docks/docks_wood_scaffold_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -23.4377994537354
+				Y = 18.2411880493164
+				Z = 9.1059398651123
+			}
+			Rot = {
+				W = 0.137924998998642
+				X = 0.906314969062805
+				Y = -0.186927005648613
+				Z = -0.353027015924454
+			}
+			Scl = {
+				X = 0.959536969661713
+				Y = 0.959536969661713
+				Z = 0.959536969661713
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				smart_object_id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+			}
+			Type = "units/architecture/docks/docks_wood_scaffold_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_vt1_5916"
+			OverridePoses = {
+			}
+			Path = "units/generic/generic_rubble_pile_large_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -23.1618061065674
+				Y = 18.955774307251
+				Z = 6.31803894042969
+			}
+			Rot = {
+				W = -0.794122040271759
+				X = 0.205651983618736
+				Y = -0.505308985710144
+				Z = 0.267841994762421
+			}
+			Scl = {
+				X = 1.45939898490906
+				Y = 1.45939898490906
+				Z = 1.45939898490906
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			Type = "units/generic/generic_rubble_pile_large_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_42"
+			OverridePoses = {
+			}
+			Path = "units/generic/generic_rubble_pile_large_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -24.4483547210693
+				Y = 16.2499866485596
+				Z = 10.3660001754761
+			}
+			Rot = {
+				W = -0.806339979171753
+				X = 0.261853009462357
+				Y = -0.513504028320313
+				Z = 0.132519990205765
+			}
+			Scl = {
+				X = 1.6057550907135
+				Y = 1.6057550907135
+				Z = 1.6057550907135
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			Type = "units/generic/generic_rubble_pile_large_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "84626733-6ff9-5102-9ec3-a21ac12df524"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_vt1_5917"
+			OverridePoses = {
+			}
+			Path = "units/generic/generic_rubble_pile_large_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -24.8472385406494
+				Y = 19.9535751342773
+				Z = 11.5814199447632
+			}
+			Rot = {
+				W = -0.579210996627808
+				X = 0.191469013690948
+				Y = -0.683179020881653
+				Z = 0.401398986577988
+			}
+			Scl = {
+				X = 1.28833901882172
+				Y = 1.28833901882172
+				Z = 1.28833901882172
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			Type = "units/generic/generic_rubble_pile_large_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "generic_rubble_pile_large_01_40"
+			OverridePoses = {
+			}
+			Path = "units/generic/generic_rubble_pile_large_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -24.1158809661865
+				Y = 20.1266670227051
+				Z = 7.86236000061035
+			}
+			Rot = {
+				W = -0.438088983297348
+				X = 0.45754000544548
+				Y = -0.209232002496719
+				Z = 0.744955003261566
+			}
+			Scl = {
+				X = 1.45939898490906
+				Y = 1.45939898490906
+				Z = 1.45939898490906
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+				umbra_no_occ = true
+			}
+			Type = "units/generic/generic_rubble_pile_large_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "881eabff-9d62-4004-b2e5-f55564a3b702"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "spawner_invis_omni_directional_001"
+			OverridePoses = {
+			}
+			Path = "units/spawners/spawner_invis_omni_directional"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -25.022676
+				Y = 19.565475
+				Z = 22.663
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/spawners/spawner_invis_omni_directional"
 		}
 	]
 	Volumes = [
@@ -486526,6 +486738,94 @@ flow = {
 		}
 		{
 			flow_nodes_resource = "global"
+			id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "waterfront_objective_chaos_warrior"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "waterfront_objective_chaos_warrior"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
 			id = "6767ce79-81ee-4386-906d-011f89a27611"
 			in_variables = {
 				left_back_down_extents = {
@@ -491993,6 +492293,11 @@ flow = {
 						event = 0
 						id = "78fde32e-f466-583d-93dc-09c35973401d:0"
 						node = "78fde32e-f466-583d-93dc-09c35973401d"
+					}
+					{
+						event = 0
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21"
 					}
 				]
 			}
@@ -509914,6 +510219,11 @@ flow = {
 						event = 0
 						id = "94ae9d1d-8fc6-5324-9dda-47ea5963141a:0"
 						node = "94ae9d1d-8fc6-5324-9dda-47ea5963141a"
+					}
+					{
+						event = 0
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20"
 					}
 				]
 			}
@@ -720814,7 +721124,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "abc0e096-b93c-4c8f-a61b94c4856c2d68"
+			smart_object_id = "d80f1e2b-6d5b-5f8e-a530-d99fb3eecd00"
 		}
 		id = "d80f1e2b-6d5b-5f8e-a530-d99fb3eecd00"
 		lights = {
@@ -735417,7 +735727,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "be9b4cf4-1eb3-4cbf-b53e60b7795e93bb"
+			smart_object_id = "2681fbfa-1f23-5d7e-a6de-499812a7549f"
 		}
 		id = "2681fbfa-1f23-5d7e-a6de-499812a7549f"
 		lights = {
@@ -735448,7 +735758,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c3c15e7f-05e7-45d9-b6b72d7c7277e054"
+			smart_object_id = "8a0cb3cc-6897-57c2-9458-6d61e6b5d8bc"
 		}
 		id = "8a0cb3cc-6897-57c2-9458-6d61e6b5d8bc"
 		lights = {
@@ -735489,18 +735799,18 @@ units = [
 		}
 		name = "climb_unit_edge_100"
 		pos = [
-			-27.6164283752441
-			15.6783590316772
-			16.1788902282715
+			-27.265366
+			16.013931
+			16.273901
 		]
 		rot = [
 			0
 			0
-			0.985880970954895
-			-0.167448997497559
+			0.985881
+			-0.167449
 		]
 		scl = [
-			3.01455211639404
+			3.014552
 			1
 			1
 		]
@@ -750578,7 +750888,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ba2d4347-8108-4c62-a6cb461879b3f466"
+			smart_object_id = "952cd732-bb91-5da4-a658-ccf54b9d9f48"
 		}
 		id = "952cd732-bb91-5da4-a658-ccf54b9d9f48"
 		lights = {
@@ -774926,7 +775236,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6d43512e-3ddf-4b17-af0ca0d63a28a335"
+			smart_object_id = "4b664225-193f-5350-9436-dec595bf6580"
 		}
 		id = "4b664225-193f-5350-9436-dec595bf6580"
 		lights = {
@@ -774936,15 +775246,15 @@ units = [
 		}
 		name = "climb_unit_edge_9"
 		pos = [
-			51
-			-17.9124908447266
-			1.47007703781128
+			50.924885
+			-17.912491
+			1.470077
 		]
 		rot = [
 			0
 			0
-			0.70710700750351
-			-0.70710700750351
+			0.707107
+			-0.707107
 		]
 		scl = [
 			1
@@ -774957,38 +775267,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "57c10207-8652-59ac-8f0f-362e4f2299de"
-		}
-		id = "57c10207-8652-59ac-8f0f-362e4f2299de"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_10"
-		pos = [
-			51
-			-21.0011920928955
-			1.47007703781128
-		]
-		rot = [
-			0
-			0
-			0.70710700750351
-			-0.70710700750351
-		]
-		scl = [
-			0.600462079048157
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			smart_object_id = "af806086-8fda-4464-8fc949e1db721b83"
+			smart_object_id = "00aca95b-9913-5252-ab63-7074cb762279"
 		}
 		id = "00aca95b-9913-5252-ab63-7074cb762279"
 		lights = {
@@ -774998,15 +775277,15 @@ units = [
 		}
 		name = "climb_unit_edge_11"
 		pos = [
-			51
-			-19.9664134979248
-			0.821860015392303
+			50.891052
+			-19.966413
+			1.422473
 		]
 		rot = [
 			0
 			0
-			0.70710700750351
-			-0.70710700750351
+			0.707107
+			-0.707107
 		]
 		scl = [
 			1
@@ -775019,7 +775298,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4f126bfe-01d7-4b31-8b2ba41e89bf5931"
+			smart_object_id = "6bdd500c-ae11-5087-b94e-42abbc7562fc"
 		}
 		id = "6bdd500c-ae11-5087-b94e-42abbc7562fc"
 		lights = {
@@ -775029,15 +775308,15 @@ units = [
 		}
 		name = "climb_unit_edge_27"
 		pos = [
-			51
-			-24.1500549316406
-			1.5512889623642
+			50.774689
+			-24.333242
+			1.551494
 		]
 		rot = [
 			0
 			0
-			0.70710700750351
-			-0.70710700750351
+			0.707107
+			-0.707107
 		]
 		scl = [
 			1
@@ -817389,7 +817668,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "47fceae0-ebc2-4e61-91d9bf3dab2519dc"
+			smart_object_id = "4c897a74-0268-53f4-b194-7aac119ebf32"
 		}
 		id = "4c897a74-0268-53f4-b194-7aac119ebf32"
 		lights = {
@@ -817399,18 +817678,18 @@ units = [
 		}
 		name = "climb_unit_edge_66"
 		pos = [
-			54.325870513916
-			-18.9024524688721
-			0.446999996900558
+			54.705444
+			-18.902452
+			0.849598
 		]
 		rot = [
 			0
 			0
-			-0.70710700750351
-			-0.70710700750351
+			-0.707107
+			-0.707107
 		]
 		scl = [
-			2.51686406135559
+			2.516864
 			1
 			1
 		]
@@ -817420,7 +817699,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "457c4dfd-c22c-4e83-af9755f17f6de86b"
+			smart_object_id = "892bf8ac-035b-5627-9ffb-4bb27e8be1be"
 		}
 		id = "892bf8ac-035b-5627-9ffb-4bb27e8be1be"
 		lights = {
@@ -817430,18 +817709,18 @@ units = [
 		}
 		name = "climb_unit_edge_111"
 		pos = [
-			54.5103950500488
-			-23.3734798431396
-			0.987742960453033
+			54.770634
+			-23.374685
+			1.044637
 		]
 		rot = [
-			-0.00749099999666214
-			0.00749099999666214
-			-0.707067012786865
-			-0.707067012786865
+			-0.007491
+			0.007491
+			-0.707067
+			-0.707067
 		]
 		scl = [
-			1.91436994075775
+			1.91437
 			1
 			1
 		]
@@ -872477,7 +872756,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "801a94ce-6d64-4868-86c3168f23b0dfcd"
+			smart_object_id = "4d5b6242-556a-50b2-be11-b0ef8909bfad"
 		}
 		id = "4d5b6242-556a-50b2-be11-b0ef8909bfad"
 		lights = {
@@ -875900,7 +876179,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0ea8ad12-5cd6-4e92-a84a05656952b999"
+			smart_object_id = "63cd988f-f498-542b-bd96-20a3baa9a1c9"
 		}
 		id = "63cd988f-f498-542b-bd96-20a3baa9a1c9"
 		lights = {
@@ -875910,18 +876189,18 @@ units = [
 		}
 		name = "climb_unit_edge_252"
 		pos = [
-			75.7078628540039
-			-9.77199649810791
-			4.13632822036743
+			75.704292
+			-9.756181
+			4.579419
 		]
 		rot = [
-			0.0149380005896091
-			0.0105469999834895
-			0.382761985063553
-			-0.923666000366211
+			0.014938
+			0.010547
+			0.382762
+			-0.923666
 		]
 		scl = [
-			1.80620098114014
+			1.806201
 			1
 			1
 		]
@@ -882330,37 +882609,6 @@ units = [
 		}
 		data = {
 			gwnavgenexcluded = true
-		}
-		id = "0aa2cc8c-2a02-5805-b72c-7e96688a385f"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "tunnels_wood_scaffold_frame_02_5"
-		pos = [
-			-40.0912742614746
-			7.79031896591187
-			12.7991008758545
-		]
-		rot = [
-			-0.25585201382637
-			-0.47870197892189
-			-0.576893985271454
-			-0.610391020774841
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
 			smart_object_id = "d655374e-62db-5221-ba77-e7a6fa0d7cdd"
 		}
 		id = "d655374e-62db-5221-ba77-e7a6fa0d7cdd"
@@ -882449,102 +882697,6 @@ units = [
 			2.00444102287292
 			2.00444102287292
 			2.00444102287292
-		]
-		type = "units/generic/generic_rubble_pile_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-			umbra_no_occ = true
-		}
-		id = "716e1778-a33f-585d-8fa9-62f02d3dd96d"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_68"
-		pos = [
-			-35.6869354248047
-			7.06069707870483
-			11.7472362518311
-		]
-		rot = [
-			0.360685020685196
-			0.15183199942112
-			0.823283970355988
-			0.411165952682495
-		]
-		scl = [
-			2.00444102287292
-			2.00444102287292
-			2.00444102287292
-		]
-		type = "units/generic/generic_rubble_pile_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-			umbra_no_occ = true
-		}
-		id = "84626733-6ff9-5102-9ec3-a21ac12df524"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_vt1_5917"
-		pos = [
-			-24.8472385406494
-			19.9535751342773
-			11.5814199447632
-		]
-		rot = [
-			0.191469013690948
-			-0.683179020881653
-			0.401398986577988
-			-0.579210996627808
-		]
-		scl = [
-			1.28833901882172
-			1.28833901882172
-			1.28833901882172
-		]
-		type = "units/generic/generic_rubble_pile_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-			umbra_no_occ = true
-		}
-		id = "1a8ba05c-5fea-51fc-b563-2dbe52e0d688"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_vt1_5918"
-		pos = [
-			-28.3911304473877
-			17.1814193725586
-			13.3297548294067
-		]
-		rot = [
-			-0.552973926067352
-			0.76358300447464
-			-0.0150739997625351
-			0.333065003156662
-		]
-		scl = [
-			1.53047096729279
-			1.53047096729279
-			1.53047096729279
 		]
 		type = "units/generic/generic_rubble_pile_large_01"
 	}
@@ -884792,7 +884944,7 @@ units = [
 		}
 		data = {
 			all_ammo_small = true
-			percentage_through_level = 0.586423
+			percentage_through_level = 0.586436
 		}
 		id = "a7826532-1a91-5223-b0b0-f3bd756d4954"
 		lights = {
@@ -900503,133 +900655,6 @@ units = [
 			gwnavgenexcluded = true
 			umbra_no_occ = true
 		}
-		id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_vt1_5916"
-		pos = [
-			-23.1618061065674
-			18.955774307251
-			6.31803894042969
-		]
-		rot = [
-			0.205651983618736
-			-0.505308985710144
-			0.267841994762421
-			-0.794122040271759
-		]
-		scl = [
-			1.45939898490906
-			1.45939898490906
-			1.45939898490906
-		]
-		type = "units/generic/generic_rubble_pile_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-			umbra_no_occ = true
-		}
-		id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_42"
-		pos = [
-			-24.4483547210693
-			16.2499866485596
-			10.3660001754761
-		]
-		rot = [
-			0.261853009462357
-			-0.513504028320313
-			0.132519990205765
-			-0.806339979171753
-		]
-		scl = [
-			1.6057550907135
-			1.6057550907135
-			1.6057550907135
-		]
-		type = "units/generic/generic_rubble_pile_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-		}
-		id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_02_38"
-		pos = [
-			-23.4377994537354
-			18.2411880493164
-			9.1059398651123
-		]
-		rot = [
-			0.906314969062805
-			-0.186927005648613
-			-0.353027015924454
-			0.137924998998642
-		]
-		scl = [
-			0.959536969661713
-			0.959536969661713
-			0.959536969661713
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-			umbra_no_occ = true
-		}
-		id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_rubble_pile_large_01_40"
-		pos = [
-			-24.1158809661865
-			20.1266670227051
-			7.86236000061035
-		]
-		rot = [
-			0.45754000544548
-			-0.209232002496719
-			0.744955003261566
-			-0.438088983297348
-		]
-		scl = [
-			1.45939898490906
-			1.45939898490906
-			1.45939898490906
-		]
-		type = "units/generic/generic_rubble_pile_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			gwnavgenexcluded = true
-			umbra_no_occ = true
-		}
 		id = "f079f9fa-cc7a-5879-adea-3d76eb8b1899"
 		lights = {
 		}
@@ -902308,6 +902333,350 @@ units = [
 			1
 		]
 		type = "units/hub_elements/event_waypoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "db13ad9a-9d21-4bba-a037-72b8ad8ff0af"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "bot_jump_assist_005"
+		pos = [
+			50.271381
+			-22.866749
+			2.162994
+		]
+		rot = [
+			-0.091338
+			-0.138227
+			-0.701818
+			-0.692821
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		sub_orientations = [
+			{
+				name = "destination"
+				pos = [
+					0
+					3.999996
+					-4.554593
+				]
+				rot = [
+					0
+					0
+					0
+					-1
+				]
+				scl = [
+					1
+					1
+					1
+				]
+			}
+		]
+		type = "units/hub_elements/bot_jump_assist"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "1a8ba05c-5fea-51fc-b563-2dbe52e0d688"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_vt1_5918"
+		pos = [
+			-28.3911304473877
+			17.1814193725586
+			13.3297548294067
+		]
+		rot = [
+			-0.552973926067352
+			0.76358300447464
+			-0.0150739997625351
+			0.333065003156662
+		]
+		scl = [
+			1.53047096729279
+			1.53047096729279
+			1.53047096729279
+		]
+		type = "units/generic/generic_rubble_pile_large_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+		}
+		id = "0aa2cc8c-2a02-5805-b72c-7e96688a385f"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "tunnels_wood_scaffold_frame_02_5"
+		pos = [
+			-40.0912742614746
+			7.79031896591187
+			12.7991008758545
+		]
+		rot = [
+			-0.25585201382637
+			-0.47870197892189
+			-0.576893985271454
+			-0.610391020774841
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "716e1778-a33f-585d-8fa9-62f02d3dd96d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_68"
+		pos = [
+			-35.6869354248047
+			7.06069707870483
+			11.7472362518311
+		]
+		rot = [
+			0.360685020685196
+			0.15183199942112
+			0.823283970355988
+			0.411165952682495
+		]
+		scl = [
+			2.00444102287292
+			2.00444102287292
+			2.00444102287292
+		]
+		type = "units/generic/generic_rubble_pile_large_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			smart_object_id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+		}
+		id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "docks_wood_scaffold_02_38"
+		pos = [
+			-23.4377994537354
+			18.2411880493164
+			9.1059398651123
+		]
+		rot = [
+			0.906314969062805
+			-0.186927005648613
+			-0.353027015924454
+			0.137924998998642
+		]
+		scl = [
+			0.959536969661713
+			0.959536969661713
+			0.959536969661713
+		]
+		type = "units/architecture/docks/docks_wood_scaffold_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "9fb7b7e3-41f7-5485-afac-1e3b97fe6ca5"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_vt1_5916"
+		pos = [
+			-23.1618061065674
+			18.955774307251
+			6.31803894042969
+		]
+		rot = [
+			0.205651983618736
+			-0.505308985710144
+			0.267841994762421
+			-0.794122040271759
+		]
+		scl = [
+			1.45939898490906
+			1.45939898490906
+			1.45939898490906
+		]
+		type = "units/generic/generic_rubble_pile_large_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "a1d968cd-b81b-5594-8c82-c8a9b9fa2b5a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_42"
+		pos = [
+			-24.4483547210693
+			16.2499866485596
+			10.3660001754761
+		]
+		rot = [
+			0.261853009462357
+			-0.513504028320313
+			0.132519990205765
+			-0.806339979171753
+		]
+		scl = [
+			1.6057550907135
+			1.6057550907135
+			1.6057550907135
+		]
+		type = "units/generic/generic_rubble_pile_large_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "84626733-6ff9-5102-9ec3-a21ac12df524"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_vt1_5917"
+		pos = [
+			-24.8472385406494
+			19.9535751342773
+			11.5814199447632
+		]
+		rot = [
+			0.191469013690948
+			-0.683179020881653
+			0.401398986577988
+			-0.579210996627808
+		]
+		scl = [
+			1.28833901882172
+			1.28833901882172
+			1.28833901882172
+		]
+		type = "units/generic/generic_rubble_pile_large_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+			umbra_no_occ = true
+		}
+		id = "a1d168d3-195d-5ccd-816f-df46d4df2684"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "generic_rubble_pile_large_01_40"
+		pos = [
+			-24.1158809661865
+			20.1266670227051
+			7.86236000061035
+		]
+		rot = [
+			0.45754000544548
+			-0.209232002496719
+			0.744955003261566
+			-0.438088983297348
+		]
+		scl = [
+			1.45939898490906
+			1.45939898490906
+			1.45939898490906
+		]
+		type = "units/generic/generic_rubble_pile_large_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "881eabff-9d62-4004-b2e5-f55564a3b702"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "spawner_invis_omni_directional_001"
+		pos = [
+			-25.022676
+			19.565475
+			22.663
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/spawners/spawner_invis_omni_directional"
 	}
 	{
 		cameras = {
