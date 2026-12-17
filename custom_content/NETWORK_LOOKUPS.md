@@ -30,7 +30,7 @@ at the host's indices:
 - The area damage templates, explosion templates, buffs and group buffs in its `game_tables` (`area_damage_templates`,
   `explosion_templates`, `buff_templates`, `group_buff_templates`).
 - Anything else a level lists in its `network_names` field, by lookup: sounds, effects,
-  pickups, buffs, breeds and so on. Only the loadout lookups are refused (`traits`, `properties`, `weapon_skins`,
+  pickups and so on. Only the loadout lookups are refused (`traits`, `properties`, `weapon_skins`,
   `cosmetics`, `hero_names`, `equipment_slots`).
 
 Only the lookups a custom level has names for are changed, so other mods' entries elsewhere stay where they are. The
