@@ -826,6 +826,9 @@ Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] Bigger waves between the areas, as the user asked (2026-12-17): `docks_extra_spice_event` sends
   `event_extra_spice_medium` instead of `_small`. On Legend that is 10-12 clan rats and 2 stormvermin patrol leaders, or
   7-8 and 4-5, instead of 9-11 clan rats, or 6-7 and 2. Medium rather than large is a choice made for the user.
+- [x] Large instead, as the user asked (2026-12-17): `event_extra_spice_large`, on Legend 22-24 clan rats and 3
+  stormvermin patrol leaders, or 8-9 and 6-7. The wait after each still holds until fewer than 20 clan rats and 4 patrol
+  leaders are alive in the level, or 20 s.
 - [ ] For the user in the game: the waves between the areas.
 
 ## Wheat and Chaff

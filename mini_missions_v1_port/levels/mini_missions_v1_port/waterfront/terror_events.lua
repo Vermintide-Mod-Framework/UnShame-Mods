@@ -527,12 +527,12 @@ local terror_events = {
 			"stop_master_event"
 		}
 	},
-	-- Onslaught's, with medium spice waves instead of small ones. The waves between the areas: the flow starts it again each
+	-- Onslaught's, with large spice waves instead of small ones. The waves between the areas: the flow starts it again each
 	-- time it ends, three in a row, then after an 18 s pause.
 	docks_extra_spice_event = {
 		{
 			"event_horde",
-			composition_type = "event_extra_spice_medium"
+			composition_type = "event_extra_spice_large"
 		},
 		{
 			"delay",
