@@ -849,6 +849,9 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   were.
 - [x] Undone, as the user asked (2026-12-18): the third ferry wave is `event_small`, `event_small_chaos` and
   `chaos_berzerkers_small` again.
+- [x] Three monsters on the ferry, one at a time as before, as the user asked (2026-12-18): each of the rat ogre,
+  stormfiend, troll and chaos spawn at random, the first at 120 s, each next one 5 s after the last and once fewer than
+  two are alive, or after 25 s, Onslaught's waits.
 - [ ] For the user in the game: the ferry waves.
 - [x] The ferry at 0.5 speed again, as the user asked (2026-12-17), after a run at 0.75 felt too fast (it arrived 157.8 s
   after `halfway`, as 0.75 gives). The trip is 240 s: the monster event starts at 6 s with the globadiers, the ratling

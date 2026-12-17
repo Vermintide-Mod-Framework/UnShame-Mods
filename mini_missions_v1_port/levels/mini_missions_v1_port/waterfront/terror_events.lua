@@ -18,7 +18,7 @@ local CONFIG = {
 	-- The longest a wait holds, in seconds
 	wave_wait = 20,
 	escape_wait = 15,
-	monster_wait = 45,
+	monster_wait = 25,
 
 	-- How many specials come before the ferry's monsters, as Well Watch's generic_specials_fun_a and _b
 	globadiers_before_monsters = { 2, 3 },
@@ -660,9 +660,9 @@ local terror_events = {
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- The ferry's specials and four monsters. The globadiers, then the ratling gunners, then the monsters, two at a
-	-- time. Each monster is one of END_MONSTERS, at random. The second two come when the first two are dead, or after
-	-- CONFIG.monster_wait.
+	-- The ferry's specials and three monsters. The globadiers, then the ratling gunners, then the monsters, one at a time.
+	-- Each monster is one of END_MONSTERS, at random. The next comes when fewer than two are alive, or after
+	-- CONFIG.monster_wait, as in Onslaught.
 	docks_end_ogre_event = {
 		{
 			"control_hordes",
@@ -694,6 +694,17 @@ local terror_events = {
 			breed_name = END_MONSTERS,
 		},
 		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.monster_wait,
+			condition = function (t)
+				return count_monsters() < 2
+			end
+		},
+		{
 			"spawn",
 			breed_name = END_MONSTERS,
 		},
@@ -705,12 +716,8 @@ local terror_events = {
 			"continue_when",
 			duration = CONFIG.monster_wait,
 			condition = function (t)
-				return count_monsters() < 1
+				return count_monsters() < 2
 			end
-		},
-		{
-			"spawn",
-			breed_name = END_MONSTERS,
 		},
 		{
 			"spawn",
