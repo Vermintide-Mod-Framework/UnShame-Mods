@@ -1,10 +1,29 @@
 -- Waterfront's terror events, as a level's terror events file: it returns the events and the random event chunks (it
--- has none). The events are Vermintide 1's, from its terror_event_blueprints.lua; those that Grimalackt's Onslaught
--- changes (his onslaught.lua for Vermintide 1) are Onslaught's, on every difficulty. Vermintide 2 has every step they use.
+-- has none). They start from Vermintide 1's events (its terror_event_blueprints.lua) and Grimalackt's Onslaught changes
+-- to them. The changes from those are in the mod's PLAN.md.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_waterfront.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
+
+local CONFIG = {
+	-- How many of the event's enemies may still be alive when a wait ends
+	clan_rats_left = 14,
+	slaves_left = 10,
+	patrol_leaders_left = 4,
+	marauders_left = 3,
+	berzerkers_left = 2,
+	raiders_left = 2,
+
+	-- The longest a wait holds, in seconds
+	wave_wait = 20,
+	escape_wait = 15,
+	monster_wait = 45,
+
+	-- Delays, in seconds
+	step_delay = 5, -- between spawning a wave and waiting for it
+	spice_delay = { 4, 7 }, -- between a wave's wait and its spice wave
+}
 
 -- Each patrol is one of these at random. They are the formations of the game's own patrol event.
 local PATROL_FORMATIONS = {
@@ -13,8 +32,7 @@ local PATROL_FORMATIONS = {
 	"chaos_warrior_default",
 }
 
--- The ferry's end event sends one of these at random each time. They are the four monsters of the game's default
--- boss events.
+-- The ferry's monsters are these, at random. They are the four monsters of the game's default boss events.
 local END_MONSTERS = {
 	"skaven_rat_ogre",
 	"skaven_stormfiend",
@@ -32,8 +50,236 @@ local function count_monsters()
 	return count
 end
 
+local function rats_left()
+	return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+		count_event_breed("skaven_slave") < CONFIG.slaves_left
+end
+
+local function spice_left()
+	return count_event_breed("skaven_clan_rat") < CONFIG.clan_rats_left and
+		count_event_breed("skaven_storm_vermin_commander") < CONFIG.patrol_leaders_left
+end
+
+local function chaos_left()
+	return count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+		count_event_breed("chaos_berzerker") < CONFIG.berzerkers_left
+end
+
+local function chaos_spice_left()
+	return count_event_breed("chaos_marauder") < CONFIG.marauders_left and
+		count_event_breed("chaos_raider") < CONFIG.raiders_left
+end
+
+-- The events keep the pacing's hordes off with control_hordes, which leaves the specials on. The pacing turns its
+-- hordes back on when it changes state, so each wave turns them off again.
 local terror_events = {
-	-- Onslaught's
+	-- The shipyard's waves. The flow starts this again each time it ends, until the shipyard falls. Three waves, each
+	-- with an elite squad. The third also has a Chaos wave.
+	docks_shipyard_event = {
+		{
+			"set_master_event_running",
+			name = "docks_shipyard"
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "plague_monks_small"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "storm_vermin_shields_small"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "chaos_warriors_small"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_small_chaos"
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "chaos_berzerkers_small"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = chaos_left
+		},
+		{
+			"flow_event",
+			flow_event_name = "docks_shipyard_end"
+		}
+	},
+	-- The shipyard's spice waves, next to its waves. The flow starts this again each time it ends, until the shipyard
+	-- falls. A stormvermin spice wave, then a Chaos raider one.
+	docks_shipyard_extra_spice_event = {
+		{
+			"set_master_event_running",
+			name = "docks_shipyard"
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = spice_left
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_shipyard_event",
+			composition_type = "event_chaos_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = chaos_spice_left
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"flow_event",
+			flow_event_name = "docks_shipyard_extra_spice_event_done"
+		}
+	},
+	docks_shipyard_stop_event = {
+		{
+			"stop_event",
+			stop_event_name = "docks_shipyard_event"
+		},
+		{
+			"stop_event",
+			stop_event_name = "docks_shipyard_extra_spice_event"
+		},
+		{
+			"control_hordes",
+			enable = true
+		},
+		{
+			"stop_master_event"
+		}
+	},
+	-- The warehouse's waves, as the shipyard's. The rat waves come from the warehouse's spawners. These are ledge and
+	-- wall climbs and pipe runs, which only rats can do, so the elite squads and the Chaos wave name no spawners: the
+	-- game then sends them from hidden spawners near the players.
 	docks_warehouse_event = {
 		{
 			"enable_bots_in_carry_event"
@@ -43,7 +289,7 @@ local terror_events = {
 			name = "docks_warehouse"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -52,26 +298,25 @@ local terror_events = {
 			composition_type = "event_large"
 		},
 		{
+			"event_horde",
+			composition_type = "plague_monks_small"
+		},
+		{
 			"play_stinger",
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 5 and count_event_breed("skaven_slave") < 5
-			end
+			duration = CONFIG.wave_wait,
+			condition = rats_left
 		},
 		{
 			"delay",
-			duration = {
-				4,
-				7
-			}
+			duration = CONFIG.spice_delay
 		},
 		{
 			"event_horde",
@@ -79,14 +324,98 @@ local terror_events = {
 			composition_type = "event_extra_spice_medium"
 		},
 		{
-			"control_pacing",
-			enable = true
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_warehouse_event",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			composition_type = "storm_vermin_shields_small"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_warehouse_event",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_warehouse_event",
+			composition_type = "event_large"
+		},
+		{
+			"event_horde",
+			composition_type = "chaos_warriors_small"
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"event_horde",
+			spawner_id = "docks_warehouse_event",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"event_horde",
+			composition_type = "event_small_chaos"
+		},
+		{
+			"event_horde",
+			composition_type = "chaos_berzerkers_small"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = chaos_left
 		},
 		{
 			"flow_event",
 			flow_event_name = "docks_warehouse_end"
 		}
 	},
+	-- Vermintide 1's. Nothing in the flow starts it.
 	docks_warehouse_extra_spice_event = {
 		{
 			"set_master_event_running",
@@ -117,14 +446,15 @@ local terror_events = {
 			flow_event_name = "docks_warehouse_extra_spice_event_done"
 		}
 	},
-	-- Onslaught's
+	-- The warehouse's escape, once the barrels are in: a big wave from the sewer gratings, then a spice wave and a Chaos
+	-- wave.
 	docks_warehouse_end_event = {
 		{
 			"set_master_event_running",
 			name = "docks_warehouse"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -134,17 +464,12 @@ local terror_events = {
 		},
 		{
 			"continue_when",
-			duration = 15,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 5 and count_event_breed("skaven_slave") < 5
-			end
+			duration = CONFIG.escape_wait,
+			condition = rats_left
 		},
 		{
 			"delay",
-			duration = {
-				4,
-				7
-			}
+			duration = CONFIG.spice_delay
 		},
 		{
 			"event_horde",
@@ -152,7 +477,15 @@ local terror_events = {
 			composition_type = "event_extra_spice_medium"
 		},
 		{
-			"control_pacing",
+			"event_horde",
+			composition_type = "event_small_chaos"
+		},
+		{
+			"event_horde",
+			composition_type = "chaos_berzerkers_small"
+		},
+		{
+			"control_hordes",
 			enable = true
 		},
 		{
@@ -179,98 +512,8 @@ local terror_events = {
 			stop_event_name = "docks_warehouse_end_event"
 		},
 		{
-			"stop_master_event"
-		}
-	},
-	-- Onslaught's
-	docks_shipyard_event = {
-		{
-			"set_master_event_running",
-			name = "docks_shipyard"
-		},
-		{
-			"control_pacing",
-			enable = false
-		},
-		{
-			"event_horde",
-			spawner_id = "docks_shipyard_event",
-			composition_type = "event_large"
-		},
-		{
-			"play_stinger",
-			stinger_name = "enemy_horde_stinger"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 20,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 5 and count_event_breed("skaven_slave") < 5
-			end
-		},
-		{
-			"delay",
-			duration = {
-				4,
-				7
-			}
-		},
-		{
-			"event_horde",
-			spawner_id = "docks_warehouse_event",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"control_pacing",
+			"control_hordes",
 			enable = true
-		},
-		{
-			"flow_event",
-			flow_event_name = "docks_shipyard_end"
-		}
-	},
-	docks_shipyard_extra_spice_event = {
-		{
-			"set_master_event_running",
-			name = "docks_shipyard"
-		},
-		{
-			"event_horde",
-			spawner_id = "docks_shipyard_event",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 40,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 5 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"flow_event",
-			flow_event_name = "docks_shipyard_extra_spice_event_done"
-		}
-	},
-	docks_shipyard_stop_event = {
-		{
-			"stop_event",
-			stop_event_name = "docks_shipyard_event"
-		},
-		{
-			"stop_event",
-			stop_event_name = "docks_shipyard_extra_spice_event"
 		},
 		{
 			"stop_master_event"
@@ -302,7 +545,9 @@ local terror_events = {
 			flow_event_name = "docks_extra_spice_event_done"
 		}
 	},
-	-- Onslaught's
+	-- The ferry's waves. The flow starts this again each time it ends, until the level ends. Three waves: rats with
+	-- stormvermin, rats with shields, and a Chaos wave with berzerkers. The waves name no spawners, so the game sends
+	-- them from spawners near the players.
 	docks_end_event = {
 		{
 			"set_master_event_running",
@@ -312,7 +557,7 @@ local terror_events = {
 			"disable_kick"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -329,37 +574,88 @@ local terror_events = {
 		},
 		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 20,
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			composition_type = "event_medium_shield"
+		},
+		{
+			"event_horde",
+			composition_type = "storm_vermin_shields_small"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
+			condition = rats_left
+		},
+		{
+			"delay",
+			duration = CONFIG.spice_delay
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"play_stinger",
+			stinger_name = "enemy_horde_stinger"
+		},
+		{
+			"event_horde",
+			composition_type = "event_small"
+		},
+		{
+			"event_horde",
+			composition_type = "event_small_chaos"
+		},
+		{
+			"event_horde",
+			composition_type = "chaos_berzerkers_small"
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
+		},
+		{
+			"continue_when",
+			duration = CONFIG.wave_wait,
 			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 5 and count_event_breed("skaven_slave") < 6
+				return rats_left() and chaos_left()
 			end
 		},
 		{
 			"delay",
-			duration = {
-				4,
-				6
-			}
-		},
-		{
-			"control_pacing",
-			enable = true
+			duration = CONFIG.spice_delay
 		},
 		{
 			"flow_event",
 			flow_event_name = "docks_end_event_done"
 		}
 	},
-	-- Onslaught's four monsters, one at a time, instead of Vermintide 1's one rat ogre. Each is one of END_MONSTERS, at
-	-- random.
+	-- The ferry's four monsters, two at a time. Each is one of END_MONSTERS, at random. The second two come when the
+	-- first two are dead, or after CONFIG.monster_wait.
 	docks_end_ogre_event = {
 		{
-			"control_pacing",
-			enable = true
+			"control_hordes",
+			enable = false
 		},
 		{
 			"disable_kick"
@@ -369,14 +665,18 @@ local terror_events = {
 			breed_name = END_MONSTERS,
 		},
 		{
+			"spawn",
+			breed_name = END_MONSTERS,
+		},
+		{
 			"delay",
-			duration = 5
+			duration = CONFIG.step_delay
 		},
 		{
 			"continue_when",
-			duration = 25,
+			duration = CONFIG.monster_wait,
 			condition = function (t)
-				return count_monsters() < 2
+				return count_monsters() < 1
 			end
 		},
 		{
@@ -384,56 +684,8 @@ local terror_events = {
 			breed_name = END_MONSTERS,
 		},
 		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 25,
-			condition = function (t)
-				return count_monsters() < 2
-			end
-		},
-		{
 			"spawn",
 			breed_name = END_MONSTERS,
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 25,
-			condition = function (t)
-				return count_monsters() < 2
-			end
-		},
-		{
-			"spawn",
-			breed_name = END_MONSTERS,
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 25,
-			condition = function (t)
-				return count_monsters() < 2 and count_breed("skaven_slave") < 8
-			end
-		},
-		{
-			"delay",
-			duration = {
-				10,
-				12
-			}
-		},
-		{
-			"flow_event",
-			flow_event_name = "docks_end_event_done"
 		}
 	},
 	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2. The flow starts it when the level

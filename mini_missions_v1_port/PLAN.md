@@ -738,6 +738,36 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   data and the game's are changed in `world.level`.
 - [ ] For the user in the editor: reload the level before saving it again, or the save writes back the old values.
 - [ ] For the user in the game: the ferry at 0.75, and the monsters a quarter of the way.
+- [x] The waves reworked with Well Watch's recipe, as the user asked (2026-12-17). All in `terror_events.lua`.
+  - The shipyard's and the warehouse's waves are three waves each time the flow starts them. Each wave is an
+    `event_large` with an elite squad: plague monks, shielded stormvermin and Chaos warriors in turn. Each has a medium
+    spice wave after it. The third also has a Chaos wave.
+  - The Chaos waves have berzerkers instead of fanatics: `event_small_chaos` (marauders, some with shields) and
+    `chaos_berzerkers_small`, as Vermintide 2's Whaling and Bogenhafen events do.
+  - The shipyard's spice loop sends a stormvermin spice wave, then a Chaos raider one
+    (`event_chaos_extra_spice_medium`).
+  - The warehouse's escape horde has a spice wave and a Chaos wave after it.
+  - The waits count only the event's enemies. As in Well Watch, a wait ends when fewer than 14 clan rats, 10 slaves,
+    4 stormvermin patrol leaders, 3 marauders, 2 berzerkers and 2 raiders are left, or after 20 s (15 s for the
+    escape).
+  - The shipyard's spice waves came from the warehouse's spawners (`docks_warehouse_event`, Onslaught's). They come
+    from the shipyard's now.
+  - The shipyard has one spawner, hidden, which plays `spawn_idle`, so everything comes from it. The warehouse's
+    spawners are ledge climbs, a wall climb and pipe runs, which marauders and Chaos warriors can't do or got stuck in
+    (Well Watch). Its elite squads and Chaos waves name no spawners. The game then sends clan rats and slaves from any
+    spawner and the rest from hidden spawners 10 to 35 m from the players (`spawner_system.lua`). To check in the game:
+    that they reach the players.
+- [x] Specials during the events, as the user asked (2026-12-17). `control_pacing` off sets the specials population
+  to 0, and the specials director spawns nothing at 0. The events use `control_hordes` instead, which only turns off
+  the pacing's hordes. The pacing turns its hordes back on when it changes state, and its hordes come 50 s or more
+  after they are turned on, so each wave turns them off again. The shipyard's and the warehouse's stop events turn them
+  back on. The pacing's own states still decide when specials come.
+- [x] The ferry's waves, three each time: `event_medium` with `event_extra_spice_small`, then `event_medium_shield`
+  with `storm_vermin_shields_small`, then `event_small` with a Chaos wave. They name no spawners, as before.
+- [x] The ferry's monsters come two at a time, still four (the user asked, 2026-12-17). The second two come when the
+  first two are dead, or after 45 s (choice made for the user). The event no longer sends `docks_end_event_done` at its
+  end: since the hordes don't stop (2026-12-16), that started a second horde loop next to the first.
+- [ ] For the user in the game: the new waves in the shipyard, the warehouse and on the ferry, and specials during them.
 
 ## Wheat and Chaff
 
