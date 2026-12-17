@@ -13,6 +13,7 @@ return {
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
 	conflict_settings = mod:dofile("levels/mini_missions_v1_port/well_watch/conflict_settings"),
+	game_tables = mod:dofile("levels/mini_missions_v1_port/well_watch/game_tables"),
 	dialogue = mod:dofile("levels/mini_missions_v1_port/well_watch/dialogue"),
 
 	-- true keeps the level off the map

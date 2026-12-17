@@ -352,7 +352,7 @@ Rules for every step:
   `units/gameplay/poison_wind/poison_wind`, whose data names that template, which Vermintide 2 no longer has. The mod
   adds Vermintide 1's (its poison cloud, without an end) to `AreaDamageTemplates`, and Well Watch lists it in
   `network_names`, so the Custom Missions mod adds it to the network list of templates. Since 2026-12-17 the template is
-  in Well Watch's `conflict_settings.lua`, and Custom Missions adds it and its network name from there. Editor test
+  in Well Watch's `game_tables.lua`, and Custom Missions adds it and its network name from there. Editor test
   runs add it from there too (vmb's `vmb_level_data.lua`).
   Not yet seen in the game.
 - [x] The cloud with other players (2026-12-03): the host turns a cloud on for the clients with `rpc_enable_area_damage`,

@@ -119,9 +119,11 @@ The fields only this mod reads:
   user didn't want names checked. The level picks one of its directors in `conflict_settings` in `level_settings`, and
   a path marker's `roaming_set` picks one for a zone. The entries are data the level returns, not code that writes into
   the game's tables, so this mod knows which entries are new and sets up only those.
-  It also takes `area_damage_templates` (`AreaDamageTemplates.templates`), such as a level's poison cloud (2026-12-17).
-  The game sends a template's name as its index in `NetworkLookup.area_damage_templates`, so this mod puts the level's
-  templates in that lookup itself, and the level doesn't list them in `network_names`.
+- `game_tables`: the level's entries in the game's other tables, in the same form (2026-12-17). For now it takes
+  `area_damage_templates` (`AreaDamageTemplates.templates`), such as a level's poison cloud. The game sends their names
+  as indices in a network lookup, so this mod puts the level's names in that lookup itself, and the level doesn't list
+  them in `network_names`. The user chose a field of its own over `conflict_settings`, as these aren't conflict
+  settings, and the name `game_tables`, as not every table it may take is a template.
 - `dialogue`: the level's dialogue. `files` lists dialogue files, and `block_auto_load_files` keeps the game's dialogue
   for every level out of this one. This mod puts them in `DialogueSettings.level_specific_load_files` and
   `DialogueSettings.blocked_auto_load_files` by the level's key, which the dialogue system reads when the level starts
@@ -280,7 +282,7 @@ game takes from a level itself (`network_lookup/network_lookup.lua`), which this
 - `music_group_states`: the custom levels' `music_won_state`, which the game adds to its music states.
 
 - `mission_names`: the names of the missions the level declares in its `missions` field.
-- `area_damage_templates`: the templates in the level's `conflict_settings`.
+- `area_damage_templates`: the templates in the level's `game_tables`.
 
 Everything else a level brings is in tables the game doesn't keep per level, such as `Pickups`, so a level lists the
 names in its `network_names` field, by lookup. A level can bring nearly anything the game has: missions, sounds,

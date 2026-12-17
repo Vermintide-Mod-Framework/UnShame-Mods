@@ -27,7 +27,7 @@ at the host's indices:
   achievements' statistics (`statistics`), which `rpc_increment_stat` sends.
 - The lines in its dialogue files (`dialogues`), in a block for each level. The lobby data lists the blocks, not the
   lines.
-- The area damage templates in its `conflict_settings` (`area_damage_templates`).
+- The area damage templates in its `game_tables` (`area_damage_templates`).
 - Anything else a level lists in its `network_names` field, by lookup: sounds, effects,
   pickups, buffs, breeds and so on. Only the loadout lookups are refused (`traits`, `properties`, `weapon_skins`,
   `cosmetics`, `hero_names`, `equipment_slots`).

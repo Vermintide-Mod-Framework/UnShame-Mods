@@ -12,7 +12,7 @@ end
 
 local well_watch = levels.well_watch
 
--- The area damage template of Well Watch's poisoned wells, in its conflict_settings.lua
+-- The area damage template of Well Watch's poisoned wells, in its game_tables.lua
 local WELL_POISON_TEMPLATE = "area_dot_damage_courtyard_well_hack"
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
