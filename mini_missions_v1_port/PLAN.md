@@ -279,6 +279,11 @@ Rules for every step:
     - All of these are Vermintide 2's hordes, which have a size for each difficulty. Choices made for the user: every
       third wave, the small squads, the specials' kinds and number, and the new waits.
   - [x] For the user in the game: how the event plays with these (2026-12-02).
+  - [x] `generic_specials_fun_a` and `_b` send 2-3 globadiers or 1-2 ratling gunners from hidden places (the user
+    asked, 2026-12-17). They were Vermintide 1's `spawn` steps with the amount as `{ 2, 3 }`, which Vermintide 2's
+    `spawn` ignores: each spawned one, at the event's origin. They are `spawn_special` steps now, with the amount as
+    `amount`, which spawns them where the specials director would.
+  - [ ] For the user in the game: the specials bursts in Well Watch.
   - [x] The terror events for editor test runs too: without them a test run stops at the first random main path event
     (`TerrorEventBlueprints[level_key]` is nil in `terror_event_mixer.lua`), because `vmb add-level` registers the level
     with `no_terror_events = true`. Test runs don't load mods, so these are changes to the Modding Tools Content, outside

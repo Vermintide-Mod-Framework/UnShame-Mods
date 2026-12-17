@@ -42,8 +42,8 @@ local CONFIG = {
 local terror_events = {
 	generic_specials_fun_a = {
 		{
-			"spawn",
-			{
+			"spawn_special",
+			amount = {
 				2,
 				3
 			},
@@ -52,8 +52,8 @@ local terror_events = {
 	},
 	generic_specials_fun_b = {
 		{
-			"spawn",
-			{
+			"spawn_special",
+			amount = {
 				1,
 				2
 			},
