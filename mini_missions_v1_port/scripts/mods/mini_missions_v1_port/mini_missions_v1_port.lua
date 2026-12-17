@@ -12,7 +12,7 @@ end
 
 local well_watch = levels.well_watch
 
--- The area damage template of Well Watch's poisoned wells, added below. Well Watch's level.lua lists it.
+-- The area damage template of Well Watch's poisoned wells, in its conflict_settings.lua
 local WELL_POISON_TEMPLATE = "area_dot_damage_courtyard_well_hack"
 
 -- Rats attack Well Watch's wells only when they see them, but the game's line of sight only counts characters (units
@@ -52,49 +52,6 @@ mod:hook_safe(AnimationCallbackTemplates.server, "anim_cb_attack_finished", func
 		blackboard.anim_cb_attack_cooldown = true
 	end
 end)
-
--- When a well is destroyed, the level's flow starts the poison cloud of a poison_wind unit. Vermintide 2 still has that
--- unit, but not the area damage template its data names, so the template is Vermintide 1's. It is Vermintide 1's poison
--- cloud, which damages players inside it every interval, except that it never ends. Its effects use the client code of
--- Vermintide 2's globadier cloud, which is Vermintide 1's poison cloud's.
-AreaDamageTemplates.templates[WELL_POISON_TEMPLATE] = {
-	server = {
-		update = function (damage_source, unit, radius, damage, life_time, life_timer, damage_interval, damage_timer,
-				aoe_dot_player_take_damage)
-			local area_damage_position = Unit.local_position(unit, 0)
-
-			if damage_timer > 0 and damage_timer < damage_interval then
-				return false
-			end
-
-			local damage_buffer = {}
-
-			if aoe_dot_player_take_damage then
-				for _, player in pairs(Managers.player:players()) do
-					local player_unit = player.player_unit
-
-					if player_unit ~= nil and Vector3.distance(POSITION_LOOKUP[player_unit], area_damage_position) < radius then
-						damage_buffer[#damage_buffer + 1] = {
-							area_damage_template = WELL_POISON_TEMPLATE,
-							unit = player_unit,
-							damage = damage,
-							damage_source = damage_source,
-						}
-					end
-				end
-			end
-
-			return true, damage_buffer
-		end,
-		do_damage = function (data)
-			local unit = data.unit
-
-			DamageUtils.add_damage_network(unit, unit, data.damage, "torso", "damage_over_time", nil, Vector3(1, 0, 0),
-				data.damage_source)
-		end,
-	},
-	client = AreaDamageTemplates.templates.globadier_area_dot_damage.client,
-}
 
 -- The host turns a cloud on and off for the clients with rpc_enable_area_damage, whose handler calls the cloud's enable
 -- method. AreaDamageExtension has none, so clients crashed when a well was destroyed. It is given one.

@@ -22,12 +22,6 @@ return {
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 11,
 
-	-- The area damage template of the poisoned wells, which mini_missions_v1_port.lua adds
-	network_names = {
-		area_damage_templates = {
-			"area_dot_damage_courtyard_well_hack",
-		},
-	},
 	-- Counted in mini_missions_v1_port.lua
 	achievements = {
 		{

@@ -32,7 +32,8 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 -- and weighted_random_terror_events are the level's terror events and random chunks. missions are the level's missions.
 -- network_names lists the level's names by network lookup.
 -- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
--- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
+-- conflict_settings are the entries the level adds to the game's conflict tables and area damage templates
+-- (CONFLICT_TABLES), by table and name.
 -- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
 -- mission_templates are the level's own mission templates by name, for its missions to use.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
@@ -621,10 +622,12 @@ local function set_name(name, setting)
 	setting.name = name
 end
 
--- The game's conflict tables a level can add to, in the order their new entries are set up: the key in the level's
+-- The game's tables a level can add to, in the order their new entries are set up: the key in the level's
 -- conflict_settings and the game's table. Each new entry gets the set-up the game gives its own (horde_compositions.lua
--- and conflict_settings.lua). Directors come last, since their breeds come from the other tables.
+-- and conflict_settings.lua). Directors come last, since their breeds come from the other tables. A table whose names
+-- the game sends as indices names its network lookup, and the level's entries go in it.
 local CONFLICT_TABLES = {
+	{ key = "area_damage_templates", name = "AreaDamageTemplates.templates", network_lookup = "area_damage_templates" },
 	{
 		key = "horde_compositions",
 		name = "HordeCompositions",
@@ -709,11 +712,22 @@ local CONFLICT_TABLES = {
 	},
 }
 
--- Adds a level's entries to the game's conflict tables and sets them up. An entry replaces one of the same name. A
--- table this mod doesn't know is left alone, so a level made for a later version still loads.
+-- The game's table at a path such as "AreaDamageTemplates.templates"
+local function game_table_at(path)
+	local game_table = _G
+
+	for name in string.gmatch(path, "[^.]+") do
+		game_table = rawget(game_table, name)
+	end
+
+	return game_table
+end
+
+-- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
+-- mod doesn't know is left alone, so a level made for a later version still loads.
 local function add_conflict_settings(conflict_settings)
 	for _, conflict_table in ipairs(CONFLICT_TABLES) do
-		local game_table = rawget(_G, conflict_table.name)
+		local game_table = game_table_at(conflict_table.name)
 
 		for name, setting in pairs(conflict_settings[conflict_table.key] or {}) do
 			if conflict_table.set_up then
@@ -752,6 +766,20 @@ local function register(owner, declared_key, declared)
 		entry.missions, entry.terror_events, entry.achievements)
 	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
 	entry.dialogue_lines = level_dialogue_lines(entry.dialogue)
+
+	-- The level's entries in game tables that have a network lookup go in that lookup
+	local conflict_settings = entry.conflict_settings or {}
+
+	for _, conflict_table in ipairs(CONFLICT_TABLES) do
+		local lookup_name = conflict_table.network_lookup
+
+		if lookup_name then
+			for name in pairs(conflict_settings[conflict_table.key] or {}) do
+				entry.network_names[lookup_name] = entry.network_names[lookup_name] or {}
+				table.insert(entry.network_names[lookup_name], name)
+			end
+		end
+	end
 
 	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
 	for name, template in pairs(entry.mission_templates or {}) do
