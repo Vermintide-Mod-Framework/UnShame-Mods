@@ -826,6 +826,12 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     left out unit by unit. A volume over the harbour from about z -12 to -5 keeps clear of the lowest ground players use
     (pickup spawners down to -4.5, a hogtie respawn at -3.8) and covers everything inside the kill volume (-8.5 to -5.6).
     To check after generating: the navmesh view shows none on the floor, and `/test waterfront` has no rats dying there.
+  - [x] The volume, as the user asked (2026-12-17): `volume_nav_harbour_floor_exclusive`, of type
+    `volume_types/gwnavexclusivetagvolume`, over the whole of `waterfront_terrain_vt1_3508` (129 m square, at the
+    terrain's node and turned as it is) from z -8.25 to -5. The terrain's lowest point is -7.75, its node's height: its
+    heightmap's lowest samples are 0, 40096 of its 65536 cells are below -5, and they are where the test's rats died.
+    Added to both the editor's volumes and the game's in `world.level`.
+  - [ ] For the user in the editor: reload Waterfront, generate the navmesh and save, then check the navmesh view.
   - The same floor killed one of the ferry's monsters in the user's run of 2026-12-17: the `spawn` step has no position,
     so the game puts the monster on the navmesh 8 to 30 m from the first player, which over the water can be the floor.
 

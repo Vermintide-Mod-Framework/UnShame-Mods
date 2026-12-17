@@ -208343,7 +208343,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 0.599191
+			InterestPointDistance = 0.468186
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -208352,19 +208352,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 35.035149
-				Y = -20.521996
-				Z = 2.155438
+				X = 100.328201
+				Y = 47.180378
+				Z = -6.759269
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.709168
-				X = 0.020313
-				Y = 0.020188
-				Z = -0.704457
+				W = -0.413648
+				X = 0.009997
+				Y = -0.021978
+				Z = 0.910117
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.664425
+			TranslationSpeed = 0.6644
 		}
 	}
 	Triggers = [
@@ -303274,46 +303274,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "21d152e8-97b2-5267-8dd5-5310a4cf7e1d"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "sewer_walkway_wall_03_1"
-			OverridePoses = {
-			}
-			Path = "units/architecture/sewer/sewer_walkway_wall_03"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -0.25859597325325
-				Y = -39.9527740478516
-				Z = -1.43061006069183
-			}
-			Rot = {
-				W = 0
-				X = 0.00917499978095293
-				Y = 0
-				Z = 0.999957978725433
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/sewer/sewer_walkway_wall_03"
-		}
-		{
-			Cameras = {
-			}
 			Id = "a2b2ffb2-4510-505c-bf99-d9e4d1cd62eb"
 			Layer = "Default"
 			Lights = {
@@ -304030,46 +303990,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/town/town_brick_wall_pillar_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "d7162739-8c91-56b6-a148-db4d6d03e769"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "sewer_walkway_wall_03_2"
-			OverridePoses = {
-			}
-			Path = "units/architecture/sewer/sewer_walkway_wall_03"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -1.46149897575378
-				Y = -11.2202978134155
-				Z = -1.43061006069183
-			}
-			Rot = {
-				W = -0.991445004940033
-				X = 0
-				Y = 0
-				Z = 0.13052599132061
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/sewer/sewer_walkway_wall_03"
 		}
 		{
 			Cameras = {
@@ -350532,46 +350452,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "5c88c35a-21cc-5275-a971-e03623993753"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "waterfront_terrain_vt1_3508"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 52.1844291687012
-				Y = -17.0264892578125
-				Z = -7.75
-			}
-			Rot = {
-				W = -0.999870002269745
-				X = 0
-				Y = 0
-				Z = 0.0161119997501373
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain"
 		}
 		{
 			Cameras = {
@@ -461786,15 +461666,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -23.2594871520996
-				Y = 15.7469701766968
-				Z = 24.3150253295898
+				X = -23.484735
+				Y = 15.754107
+				Z = 23.972582
 			}
 			Rot = {
-				W = -0.98520290851593
+				W = -0.985203
 				X = 0
 				Y = 0
-				Z = -0.171391010284424
+				Z = -0.171391
 			}
 			Scl = {
 				X = 1
@@ -461831,15 +461711,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -25.8040542602539
-				Y = 22.4393329620361
-				Z = 24.3150253295898
+				X = -26.016514
+				Y = 22.382404
+				Z = 23.501423
 			}
 			Rot = {
-				W = -0.13052599132061
+				W = -0.130526
 				X = 0
 				Y = 0
-				Z = 0.991445004940033
+				Z = 0.991445
 			}
 			Scl = {
 				X = 1
@@ -461962,9 +461842,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 47.3036117553711
-				Y = -15.7851943969727
-				Z = -1.25399994850159
+				X = 47.303612
+				Y = -16.307573
+				Z = -1.254
 			}
 			Rot = {
 				W = 0
@@ -462003,9 +461883,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 28.220401763916
-				Y = 6.41959285736084
-				Z = 2.53268885612488
+				X = 28.220402
+				Y = 6.869845
+				Z = 1.559311
 			}
 			Rot = {
 				W = -1
@@ -477575,6 +477455,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/hub_elements/bot_jump_assist"
 		}
 		{
@@ -477616,6 +477498,8 @@ editor_metadata = {
 				gwnavgenexcluded = true
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
@@ -477655,6 +477539,8 @@ editor_metadata = {
 			ScriptData = {
 				disable_ledge_collision = true
 				gwnavgenexcluded = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/tunnels/tunnels_wood_scaffold_frame_02"
 		}
@@ -477697,6 +477583,8 @@ editor_metadata = {
 				gwnavgenexcluded = true
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
@@ -477737,6 +477625,8 @@ editor_metadata = {
 				disable_ledge_collision = true
 				gwnavgenexcluded = true
 				smart_object_id = "9fe5d9a9-6c76-526e-8abc-94823dce354e"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/docks/docks_wood_scaffold_02"
 		}
@@ -477779,6 +477669,8 @@ editor_metadata = {
 				gwnavgenexcluded = true
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
@@ -477819,6 +477711,8 @@ editor_metadata = {
 				disable_ledge_collision = true
 				gwnavgenexcluded = true
 				umbra_no_occ = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/generic/generic_rubble_pile_large_01"
 		}
@@ -477861,6 +477755,8 @@ editor_metadata = {
 				gwnavgenexcluded = true
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
@@ -477902,6 +477798,8 @@ editor_metadata = {
 				gwnavgenexcluded = true
 				umbra_no_occ = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/generic/generic_rubble_pile_large_01"
 		}
 		{
@@ -477940,7 +477838,129 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/spawners/spawner_invis_omni_directional"
+		}
+		{
+			Cameras = {
+			}
+			Id = "21d152e8-97b2-5267-8dd5-5310a4cf7e1d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "sewer_walkway_wall_03_1"
+			OverridePoses = {
+			}
+			Path = "units/architecture/sewer/sewer_walkway_wall_03"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -0.25859597325325
+				Y = -39.9527740478516
+				Z = -1.43061006069183
+			}
+			Rot = {
+				W = 0
+				X = 0.00917499978095293
+				Y = 0
+				Z = 0.999957978725433
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				"spawner_settings.spawner1.enabled" = false
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/sewer/sewer_walkway_wall_03"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d7162739-8c91-56b6-a148-db4d6d03e769"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "sewer_walkway_wall_03_2"
+			OverridePoses = {
+			}
+			Path = "units/architecture/sewer/sewer_walkway_wall_03"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -1.46149897575378
+				Y = -11.2202978134155
+				Z = -1.43061006069183
+			}
+			Rot = {
+				W = -0.991445004940033
+				X = 0
+				Y = 0
+				Z = 0.13052599132061
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				"spawner_settings.spawner1.enabled" = false
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/architecture/sewer/sewer_walkway_wall_03"
+		}
+		{
+			Cameras = {
+			}
+			Id = "5c88c35a-21cc-5275-a971-e03623993753"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "waterfront_terrain_vt1_3508"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 52.1844291687012
+				Y = -17.0264892578125
+				Z = -7.75
+			}
+			Rot = {
+				W = -0.999870002269745
+				X = 0
+				Y = 0
+				Z = 0.0161119997501373
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain"
 		}
 	]
 	Volumes = [
@@ -478507,6 +478527,66 @@ editor_metadata = {
 			}
 			Top = 2
 			Type = "default"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "fb088fd8-be5b-4134-8e66-6c0f1cc878d6"
+			Layer = "volumes"
+			Name = "volume_nav_harbour_floor_exclusive"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -64.5
+					Y = -64.5
+					Z = 0
+				}
+				{
+					X = 64.5
+					Y = -64.5
+					Z = 0
+				}
+				{
+					X = 64.5
+					Y = 64.5
+					Z = 0
+				}
+				{
+					X = -64.5
+					Y = 64.5
+					Z = 0
+				}
+			]
+			Pos = {
+				X = 52.18
+				Y = -17.03
+				Z = -8.25
+			}
+			Rot = {
+				W = -0.999870002269745
+				X = 0
+				Y = 0
+				Z = 0.0161119997501373
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 3.25
+			Type = "volume_types/gwnavexclusivetagvolume"
 		}
 		{
 			Bottom = 0
@@ -492291,13 +492371,13 @@ flow = {
 				changed = [
 					{
 						event = 0
-						id = "78fde32e-f466-583d-93dc-09c35973401d:0"
-						node = "78fde32e-f466-583d-93dc-09c35973401d"
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21"
 					}
 					{
 						event = 0
-						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21:0"
-						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a21"
+						id = "78fde32e-f466-583d-93dc-09c35973401d:0"
+						node = "78fde32e-f466-583d-93dc-09c35973401d"
 					}
 				]
 			}
@@ -510217,13 +510297,13 @@ flow = {
 				changed = [
 					{
 						event = 0
-						id = "94ae9d1d-8fc6-5324-9dda-47ea5963141a:0"
-						node = "94ae9d1d-8fc6-5324-9dda-47ea5963141a"
+						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20:0"
+						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20"
 					}
 					{
 						event = 0
-						id = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20:0"
-						node = "6f0f5a2e-8c1b-4c6e-9a3d-2b7e4d1c0a20"
+						id = "94ae9d1d-8fc6-5324-9dda-47ea5963141a:0"
+						node = "94ae9d1d-8fc6-5324-9dda-47ea5963141a"
 					}
 				]
 			}
@@ -768459,36 +768539,6 @@ units = [
 		}
 		data = {
 		}
-		id = "21d152e8-97b2-5267-8dd5-5310a4cf7e1d"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "sewer_walkway_wall_03_1"
-		pos = [
-			-0.25859597325325
-			-39.9527740478516
-			-1.43061006069183
-		]
-		rot = [
-			0.00917499978095293
-			0
-			0.999957978725433
-			0
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/sewer/sewer_walkway_wall_03"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "a2b2ffb2-4510-505c-bf99-d9e4d1cd62eb"
 		lights = {
 		}
@@ -769023,36 +769073,6 @@ units = [
 			1
 		]
 		type = "units/architecture/town/town_brick_wall_pillar_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "d7162739-8c91-56b6-a148-db4d6d03e769"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "sewer_walkway_wall_03_2"
-		pos = [
-			-1.46149897575378
-			-11.2202978134155
-			-1.43061006069183
-		]
-		rot = [
-			0
-			0
-			0.13052599132061
-			-0.991445004940033
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/sewer/sewer_walkway_wall_03"
 	}
 	{
 		cameras = {
@@ -804415,36 +804435,6 @@ units = [
 			4.1720552444458
 		]
 		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "5c88c35a-21cc-5275-a971-e03623993753"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "waterfront_terrain_vt1_3508"
-		pos = [
-			52.1844291687012
-			-17.0264892578125
-			-7.75
-		]
-		rot = [
-			0
-			0
-			0.0161119997501373
-			-0.999870002269745
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain"
 	}
 	{
 		cameras = {
@@ -890195,15 +890185,15 @@ units = [
 		}
 		name = "spawner_invis_directional_13"
 		pos = [
-			-23.2594871520996
-			15.7469701766968
-			24.3150253295898
+			-23.484735
+			15.754107
+			23.972582
 		]
 		rot = [
 			0
 			0
-			-0.171391010284424
-			-0.98520290851593
+			-0.171391
+			-0.985203
 		]
 		scl = [
 			1
@@ -890230,15 +890220,15 @@ units = [
 		}
 		name = "spawner_invis_directional_9"
 		pos = [
-			-25.8040542602539
-			22.4393329620361
-			24.3150253295898
+			-26.016514
+			22.382404
+			23.501423
 		]
 		rot = [
 			0
 			0
-			0.991445004940033
-			-0.13052599132061
+			0.991445
+			-0.130526
 		]
 		scl = [
 			1
@@ -890327,9 +890317,9 @@ units = [
 		}
 		name = "spawner_invis_directional_2"
 		pos = [
-			47.3036117553711
-			-15.7851943969727
-			-1.25399994850159
+			47.303612
+			-16.307573
+			-1.254
 		]
 		rot = [
 			0
@@ -890361,9 +890351,9 @@ units = [
 		}
 		name = "spawner_invis_directional_3"
 		pos = [
-			28.220401763916
-			6.41959285736084
-			2.53268885612488
+			28.220402
+			6.869845
+			1.559311
 		]
 		rot = [
 			0
@@ -902682,6 +902672,98 @@ units = [
 		cameras = {
 		}
 		data = {
+			"spawner_settings.spawner1.enabled" = false
+		}
+		id = "21d152e8-97b2-5267-8dd5-5310a4cf7e1d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "sewer_walkway_wall_03_1"
+		pos = [
+			-0.25859597325325
+			-39.9527740478516
+			-1.43061006069183
+		]
+		rot = [
+			0.00917499978095293
+			0
+			0.999957978725433
+			0
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/sewer/sewer_walkway_wall_03"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			"spawner_settings.spawner1.enabled" = false
+		}
+		id = "d7162739-8c91-56b6-a148-db4d6d03e769"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "sewer_walkway_wall_03_2"
+		pos = [
+			-1.46149897575378
+			-11.2202978134155
+			-1.43061006069183
+		]
+		rot = [
+			0
+			0
+			0.13052599132061
+			-0.991445004940033
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/architecture/sewer/sewer_walkway_wall_03"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5c88c35a-21cc-5275-a971-e03623993753"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "waterfront_terrain_vt1_3508"
+		pos = [
+			52.1844291687012
+			-17.0264892578125
+			-7.75
+		]
+		rot = [
+			0
+			0
+			0.0161119997501373
+			-0.999870002269745
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain"
+	}
+	{
+		cameras = {
+		}
+		data = {
 		}
 		id = "skydome-unit"
 		lights = {
@@ -903224,6 +903306,59 @@ volumes = [
 		]
 		top = 2
 		type = "default"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "fb088fd8-be5b-4134-8e66-6c0f1cc878d6"
+		name = "volume_nav_harbour_floor_exclusive"
+		points = [
+			[
+				-64.5
+				-64.5
+				0
+			]
+			[
+				64.5
+				-64.5
+				0
+			]
+			[
+				64.5
+				64.5
+				0
+			]
+			[
+				-64.5
+				64.5
+				0
+			]
+		]
+		pos = [
+			52.18
+			-17.03
+			-8.25
+		]
+		rot = [
+			0
+			0
+			0.0161119997501373
+			-0.999870002269745
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 3.25
+		type = "volume_types/gwnavexclusivetagvolume"
 	}
 	{
 		bottom = 0
