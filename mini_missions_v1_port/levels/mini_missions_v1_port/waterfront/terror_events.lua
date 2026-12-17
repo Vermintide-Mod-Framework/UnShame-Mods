@@ -630,15 +630,15 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			composition_type = "event_medium"
+			composition_type = "event_small"
 		},
 		{
 			"event_horde",
-			composition_type = "event_chaos_extra_spice_medium"
+			composition_type = "event_small_chaos"
 		},
 		{
 			"event_horde",
-			composition_type = "chaos_berzerkers_medium"
+			composition_type = "chaos_berzerkers_small"
 		},
 		{
 			"delay",

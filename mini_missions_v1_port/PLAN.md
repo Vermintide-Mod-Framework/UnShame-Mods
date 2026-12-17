@@ -847,6 +847,8 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   4-5) instead of `event_small_chaos`, as `event_medium_chaos` would bring fanatics, and `chaos_berzerkers_medium`
   (5-6) instead of `_small` (4-5). Its wait also holds while 2 or more raiders are left. The first two waves are as they
   were.
+- [x] Undone, as the user asked (2026-12-18): the third ferry wave is `event_small`, `event_small_chaos` and
+  `chaos_berzerkers_small` again.
 - [ ] For the user in the game: the ferry waves.
 - [x] The ferry at 0.5 speed again, as the user asked (2026-12-17), after a run at 0.75 felt too fast (it arrived 157.8 s
   after `halfway`, as 0.75 gives). The trip is 240 s: the monster event starts at 6 s with the globadiers, the ratling
