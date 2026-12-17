@@ -790,6 +790,14 @@ Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] The monsters come halfway again, at 80 s of the 160 s trip (the user asked, 2026-12-17). The monster event still
   starts at 4 s with the globadiers. The ratling gunners come at 40 s, and the monsters at 80 s. Only the event's
   delays changed, in `terror_events.lua`.
+- [ ] Bots had trouble following the user from the yard after the shipyard back down to the common area (2026-12-17).
+  The drop is most likely the fenced 2 m edge at about (52.0, -21.1, 1.0) to (50.0, -21.1, -1.0): the main path's
+  break marker at (53.7, -18.5, 0.6) is right above it, and the enemies' nav data has it as a ledge with a fence. Bots
+  don't use the enemies' ledges. They only cross a drop through a bot transition, which the game makes when a player
+  falls or jumps from within 2 m of the nav mesh, lands on it and drops no more than about 10.6 m, or from a
+  hand-placed `bot_jump_assist` (`jump = true`, so bots jump at its start). The nav layers the flow turns on and off
+  don't cover the yard or this drop. For the user in the editor: a `bot_jump_assist` with its start on the walkway in
+  front of the fence, its `destination` on the common area, and its waypoint within 0.5 m of the start.
 
 ## Wheat and Chaff
 
