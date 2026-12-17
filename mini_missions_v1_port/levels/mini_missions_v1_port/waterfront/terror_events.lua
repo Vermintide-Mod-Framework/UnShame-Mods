@@ -20,6 +20,9 @@ local CONFIG = {
 	escape_wait = 15,
 	monster_wait = 45,
 
+	-- How many specials come before each two of the ferry's monsters
+	specials_before_monsters = 2,
+
 	-- Delays, in seconds
 	step_delay = 5, -- between spawning a wave and waiting for it
 	spice_delay = { 4, 7 }, -- between a wave's wait and its spice wave
@@ -38,6 +41,12 @@ local END_MONSTERS = {
 	"skaven_stormfiend",
 	"chaos_troll",
 	"chaos_spawn",
+}
+
+-- Before each two of the ferry's monsters, CONFIG.specials_before_monsters of one of these, at random
+local SPECIALS_BEFORE_MONSTERS = {
+	"skaven_poison_wind_globadier",
+	"skaven_ratling_gunner",
 }
 
 local function count_monsters()
@@ -651,7 +660,7 @@ local terror_events = {
 		}
 	},
 	-- The ferry's four monsters, two at a time. Each is one of END_MONSTERS, at random. The second two come when the
-	-- first two are dead, or after CONFIG.monster_wait.
+	-- first two are dead, or after CONFIG.monster_wait. Specials come before each two.
 	docks_end_ogre_event = {
 		{
 			"control_hordes",
@@ -659,6 +668,15 @@ local terror_events = {
 		},
 		{
 			"disable_kick"
+		},
+		{
+			"spawn_special",
+			amount = CONFIG.specials_before_monsters,
+			breed_name = SPECIALS_BEFORE_MONSTERS
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
 		},
 		{
 			"spawn",
@@ -678,6 +696,15 @@ local terror_events = {
 			condition = function (t)
 				return count_monsters() < 1
 			end
+		},
+		{
+			"spawn_special",
+			amount = CONFIG.specials_before_monsters,
+			breed_name = SPECIALS_BEFORE_MONSTERS
+		},
+		{
+			"delay",
+			duration = CONFIG.step_delay
 		},
 		{
 			"spawn",

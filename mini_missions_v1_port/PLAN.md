@@ -769,6 +769,13 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   first two are dead, or after 45 s (choice made for the user). The event no longer sends `docks_end_event_done` at its
   end: since the hordes don't stop (2026-12-16), that started a second horde loop next to the first.
 - [ ] For the user in the game: the new waves in the shipyard, the warehouse and on the ferry, and specials during them.
+- [x] Specials before each two of the ferry's monsters, as Well Watch's `generic_specials_fun_a` and `_b` (the user
+  asked, 2026-12-17): two globadiers or two ratling gunners, at random, then the monsters 5 s later. A `spawn_special`
+  step, which spawns them where the specials director would. Well Watch's are 2-3 globadiers or 1-2 ratling gunners,
+  but `spawn_special` picks the breed and the amount apart, and choosing between two events (`inject_event`) goes by
+  the event's seed, which the level's flow leaves at 0, so it would pick the same one every time. Pairs are what
+  Vermintide 2's Reikwald River and Whaling send.
+- [ ] For the user in the game: the specials before the ferry's monsters.
 
 ## Wheat and Chaff
 
