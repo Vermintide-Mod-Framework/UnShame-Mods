@@ -27,10 +27,10 @@ local CONFIG = {
 	-- Delays, in seconds
 	step_delay = 5, -- between spawning a wave and waiting for it
 	spice_delay = { 4, 7 }, -- between a wave's wait and its spice wave
-	-- The ferry's monster event starts 4 s into the trip of 160 s. These delays bring the ratling gunners at 40 s and
-	-- the monsters at 80 s, halfway.
-	ratling_gunners_delay = 36, -- between the globadiers and the ratling gunners
-	monsters_delay = 40, -- between the ratling gunners and the monsters
+	-- The ferry's monster event starts 6 s into the trip of 240 s. These delays bring the ratling gunners at 60 s and
+	-- the monsters at 120 s, halfway.
+	ratling_gunners_delay = 54, -- between the globadiers and the ratling gunners
+	monsters_delay = 60, -- between the ratling gunners and the monsters
 }
 
 -- Each patrol is one of these at random. They are the formations of the game's own patrol event.

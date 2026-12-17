@@ -848,6 +848,13 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   (5-6) instead of `_small` (4-5). Its wait also holds while 2 or more raiders are left. The first two waves are as they
   were.
 - [ ] For the user in the game: the ferry waves.
+- [x] The ferry at 0.5 speed again, as the user asked (2026-12-17), after a run at 0.75 felt too fast (it arrived 157.8 s
+  after `halfway`, as 0.75 gives). The trip is 240 s: the monster event starts at 6 s with the globadiers, the ratling
+  gunners come at 60 s and the monsters at 120 s, halfway (`ratling_gunners_delay` 54, `monsters_delay` 60). Boarding
+  opens at 227 s. The speed is changed in both the editor's data and the game's in `world.level`.
+- [ ] The waves between the areas went on through the whole ferry trip in that run (every 10 to 30 s, large ones since
+  the change above), on top of the ferry's: the dock where the players wait is inside `volume_trigger_extra_spice_event_02`,
+  which stops them only when every player is out of it.
 - [x] Medium Chaos parts in the shipyard's and the warehouse's third wave, as the user asked (2026-12-17), nearer
   Well Watch's medium Chaos waves: `event_chaos_extra_spice_medium` instead of `event_small_chaos`, and
   `chaos_berzerkers_medium` instead of `_small`, as on the ferry. Every Chaos wait also holds while 2 or more raiders are
