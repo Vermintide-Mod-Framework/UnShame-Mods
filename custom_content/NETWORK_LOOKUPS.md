@@ -25,6 +25,8 @@ at the host's indices:
 - What the game takes from a level: its terror events' flow events (`terror_flow_events`), its `locations` and its
   `music_won_state` (`music_group_states`), the missions in its `missions` field (`mission_names`), and its
   achievements' statistics (`statistics`), which `rpc_increment_stat` sends.
+- The lines in its dialogue files (`dialogues`), in a block for each level. The lobby data lists the blocks, not the
+  lines.
 - Anything else a level lists in its `network_names` field, by lookup: area damage templates, sounds, effects,
   pickups, buffs, breeds and so on. Only the loadout lookups are refused (`traits`, `properties`, `weapon_skins`,
   `cosmetics`, `hero_names`, `equipment_slots`).
@@ -60,9 +62,11 @@ for an array).
 | `statistics_path_names` | `statistics_path_lookup` | 1024 | not counted |
 | `statistics` | `lookup` (`rpc_increment_stat`) | 4096 | about 60 in the source |
 | `area_damage_templates` | `lookup` (the `area_damage_template` field of three game objects) | 4096 | not counted |
+| `dialogues` | `dialogue_lookup` (`rpc_play_dialogue_event`) | 16384 | about 14,000 in the source's lookup files; the five Vermintide 1 levels add 204 |
 
 `interactions` is the only one known to be close to full. `terror_flow_events` has room for about 140 more, shared by
-every mod that adds terror events. A client's lookup holds the host's names, including a placeholder for each one it
+every mod that adds terror events. `dialogues` has room for about 2,300 more lines by the source's count, and the game
+may have more lines than its source. A client's lookup holds the host's names, including a placeholder for each one it
 doesn't have, and then its own, so it can be longer than either player's would be alone.
 
 What is read from the config and what isn't:
@@ -74,7 +78,7 @@ What is read from the config and what isn't:
 The exact counts come from the game's console:
 
 ```lua
-for _, n in ipairs({"interactions","mutator_templates","terror_flow_events","level_keys","mission_ids","mission_names","locations","objective_lists","sound_events","statistics_path_names","statistics","area_damage_templates"}) do print(n, #NetworkLookup[n]) end
+for _, n in ipairs({"interactions","mutator_templates","terror_flow_events","level_keys","mission_ids","mission_names","locations","objective_lists","sound_events","statistics_path_names","statistics","area_damage_templates","dialogues"}) do print(n, #NetworkLookup[n]) end
 ```
 
 ## Reading the config again

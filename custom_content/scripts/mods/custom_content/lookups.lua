@@ -8,6 +8,10 @@ local mod = get_mod("custom_content")
 -- The level keys and mission ids share one order. Every other lookup is its own group.
 local LEVELS_GROUP = { lookups = { "level_keys", "mission_ids" } }
 
+-- The levels' dialogue lines are kept in blocks, one for each level, sorted by level key. A level has hundreds of
+-- lines, so the lobby data lists blocks, not lines: "<level key>:<number of lines>:<hash of the lines' names>".
+local DIALOGUES_GROUP = { lookups = { "dialogues" } }
+
 -- A group's lobby data key, and the key that lists the host's other lookups.
 local function lobby_data_key(group)
 	return group.lookups[1] == "level_keys" and "custom_content" or "custom_content_" .. group.lookups[1]
@@ -39,6 +43,7 @@ local function groups(host_lookups)
 
 	lookup_names.level_keys = nil
 	lookup_names.mission_ids = nil
+	lookup_names.dialogues = nil
 
 	local sorted = {}
 
@@ -50,7 +55,7 @@ local function groups(host_lookups)
 
 	table.sort(sorted)
 
-	local result = { LEVELS_GROUP }
+	local result = { LEVELS_GROUP, DIALOGUES_GROUP }
 
 	for _, lookup_name in ipairs(sorted) do
 		result[#result + 1] = { lookups = { lookup_name } }
@@ -115,8 +120,9 @@ local function replace_entries(lookup, first_index, names)
 	end
 end
 
--- Puts a group's names into its lookups. An untouched lookup stays untouched while the group has no names.
-local function use_order(group, order)
+-- Puts a group's names into its lookups. An untouched lookup stays untouched while the group has no names. The lobby
+-- list is what a host puts in the lobby data for the group, its names unless given.
+local function use_order(group, order, lobby_list)
 	for _, lookup_name in ipairs(group.lookups) do
 		if #order > 0 or base_lengths[lookup_name] then
 			base_lengths[lookup_name] = base_length(lookup_name)
@@ -124,7 +130,95 @@ local function use_order(group, order)
 		end
 	end
 
-	current_orders[lobby_data_key(group)] = order
+	current_orders[lobby_data_key(group)] = lobby_list or order
+end
+
+-- Returns this player's dialogue blocks, sorted by level key. Each has its lobby data id and its lines, without the
+-- ones the game already has.
+local function own_dialogue_blocks()
+	local lookup = NetworkLookup.dialogues
+	local game_length = base_length("dialogues")
+	local blocks = {}
+
+	for level_key, entry in pairs(mod._registered_levels) do
+		local lines = {}
+
+		for _, name in ipairs(entry.dialogue_lines) do
+			local index = rawget(lookup, name)
+
+			if not (index and index <= game_length) then
+				lines[#lines + 1] = name
+			end
+		end
+
+		if #lines > 0 then
+			local hash = string.sub(Application.make_hash(table.concat(lines, ",")), 1, 8)
+
+			blocks[#blocks + 1] = {
+				id = string.format("%s:%d:%s", level_key, #lines, hash),
+				level_key = level_key,
+				lines = lines,
+			}
+		end
+	end
+
+	table.sort(blocks, function (a, b)
+		return a.level_key < b.level_key
+	end)
+
+	return blocks
+end
+
+-- Puts this player's dialogue blocks into the lookup, one after another
+local function use_own_dialogue_order()
+	local order = {}
+	local ids = {}
+
+	for _, block in ipairs(own_dialogue_blocks()) do
+		ids[#ids + 1] = block.id
+
+		for _, name in ipairs(block.lines) do
+			order[#order + 1] = name
+		end
+	end
+
+	use_order(DIALOGUES_GROUP, order, ids)
+end
+
+-- Puts the host's dialogue blocks into the lookup, slot by slot. A block this player doesn't have with the same lines
+-- is filled with placeholders. This player's other blocks go after the host's.
+local function use_host_dialogue_order(host_list)
+	local own_blocks = own_dialogue_blocks()
+	local own_by_id = {}
+
+	for _, block in ipairs(own_blocks) do
+		own_by_id[block.id] = block
+	end
+
+	local order = {}
+	local listed = {}
+
+	for id in string.gmatch(host_list, "[^,]+") do
+		local block = own_by_id[id]
+		local count = tonumber(string.match(id, ":(%d+):%x+$")) or 0
+
+		listed[id] = true
+
+		for i = 1, count do
+			local index = #order + 1
+			order[index] = block and block.lines[i] or PLACEHOLDER_PREFIX .. index
+		end
+	end
+
+	for _, block in ipairs(own_blocks) do
+		if not listed[block.id] then
+			for _, name in ipairs(block.lines) do
+				order[#order + 1] = name
+			end
+		end
+	end
+
+	use_order(DIALOGUES_GROUP, order)
 end
 
 -- Returns this player's names for a group, sorted, without the ones the game already has.
@@ -178,7 +272,11 @@ local function use_own_order()
 	table.clear(current_orders)
 
 	for _, group in ipairs(groups()) do
-		use_order(group, own_order(group))
+		if group == DIALOGUES_GROUP then
+			use_own_dialogue_order()
+		else
+			use_order(group, own_order(group))
+		end
 	end
 end
 
@@ -240,7 +338,11 @@ mod:hook("NetworkClient", "init", function (func, self, server_peer_id, wanted_p
 		local key = lobby_data_key(group)
 		local host_list = (key == "custom_content" or host_lookups[group.lookups[1]]) and lobby_client:lobby_data(key) or ""
 
-		use_order(group, host_order(group, host_list))
+		if group == DIALOGUES_GROUP then
+			use_host_dialogue_order(host_list)
+		else
+			use_order(group, host_order(group, host_list))
+		end
 	end
 
 	mod:info("Custom levels follow the host's order: %s", table.concat(current_orders.custom_content, ", "))

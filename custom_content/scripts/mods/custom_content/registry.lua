@@ -147,7 +147,10 @@ local function level_network_names(owner_name, level_key, declared, settings, mi
 	end
 
 	for lookup_name, list in pairs(declared or {}) do
-		if LOADOUT_LOOKUPS[lookup_name] or type(rawget(NetworkLookup, lookup_name)) ~= "table" then
+		if lookup_name == "dialogues" then
+			mod:error("Level '%s' of mod '%s' lists names for the network lookup 'dialogues'. Its lines are taken from its "
+				.. "dialogue files instead.", level_key, owner_name)
+		elseif LOADOUT_LOOKUPS[lookup_name] or type(rawget(NetworkLookup, lookup_name)) ~= "table" then
 			mod:error("Level '%s' of mod '%s' lists names for the network lookup '%s', which levels can't add to.",
 				level_key, owner_name, lookup_name)
 		else
@@ -186,6 +189,39 @@ local function level_network_names(owner_name, level_key, declared, settings, mi
 	end
 
 	return names
+end
+
+-- Returns the names of the lines in a level's dialogue files, sorted. The files are read as the dialogue system reads
+-- them (tag_query_loader.lua), but only the lines' names are kept. A file that isn't loaded yet is skipped, such as a
+-- game file whose lines the game's lookup already has.
+local function level_dialogue_lines(dialogue)
+	local names = {}
+	local environment = {
+		OP = {},
+		CombiningOP = {},
+		math = math,
+		define_rule = function () end,
+		add_dialogues = function (dialogues)
+			for name in pairs(dialogues) do
+				names[name] = true
+			end
+		end,
+	}
+
+	for _, file_name in ipairs(dialogue and dialogue.files or {}) do
+		if Application.can_get("lua", file_name) then
+			local file_function = dofile(file_name)
+
+			setfenv(file_function, environment)
+			file_function()
+		end
+	end
+
+	local lines = table.keys(names)
+
+	table.sort(lines)
+
+	return lines
 end
 
 -- Returns an achievement's parts, each with the name of the statistic it counts in, or nil if they are wrong: each
@@ -714,6 +750,8 @@ local function register(owner, declared_key, declared)
 		declared.achievements)
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
 		entry.missions, entry.terror_events, entry.achievements)
+	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
+	entry.dialogue_lines = level_dialogue_lines(entry.dialogue)
 
 	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
 	for name, template in pairs(entry.mission_templates or {}) do

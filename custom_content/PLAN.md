@@ -300,6 +300,29 @@ itself after that are replaced.
 The lookups have size limits, set by the network messages that carry them (see this mod's `NETWORK_LOOKUPS.md`), and a
 client's lookup holds the host's names, including slots for the ones it lacks, then its own.
 
+### The dialogue lines
+
+The host sends a line that a hero speaks to the clients as its index in `NetworkLookup.dialogues`
+(`dialogue_system.lua`). The game fills that lookup from its own lines when it starts. A level's own line isn't in it,
+so the host crashed when one was picked (Well Watch, 2026-12-17).
+
+The lines are kept in the host's order like the other names, with one difference. A level has hundreds of lines, and a
+lobby data value holds at most 8 KB: the five Vermintide 1 levels' line names come to about 7 KB. So the lines go in
+blocks, one for each level, and the lobby data lists blocks, not lines.
+
+- When a level is registered, this mod reads its dialogue files (`dialogue.files`) the way the dialogue system does
+  (`tag_query_loader.lua`), and keeps the names of their lines, sorted. A file that isn't loaded then is skipped, such
+  as a game file whose lines the lookup already has.
+- A level's block is its lines that the game doesn't have. The blocks go after the game's entries, sorted by level key.
+- The host lists each block under `custom_content_dialogues` as `<level key>:<number of lines>:<hash>`. The hash is the
+  start of `Application.make_hash` of the block's line names.
+- A client fills each of the host's blocks with its own block of the same id. Without it, the block is filled with
+  placeholders. The client's other blocks go after the host's.
+- A level can't list `dialogues` in `network_names`. Its lines come from its dialogue files.
+
+A player whose copy of a level has other lines than the host's gets placeholders for the host's block. The host's lines
+then don't play for them: the dialogue system logs a line it doesn't have and skips it.
+
 ### Players missing a level
 
 The game hides lobbies on levels the player doesn't have. A player can still end up with a host who is going to one:
@@ -839,6 +862,8 @@ Done:
 - The second hash, which hides lobbies that have to do with a custom level from players without this mod.
 - The levels' terror events, and their other names in the host's order: missions, flow events, locations and area
   damage templates. Vermintide 1 Mini-Missions uses them.
+- The levels' dialogue lines in the host's order, in a block for each level (2026-12-17). To check in the game: a
+  level's own lines play for the host and a client.
 - Achievements: declaring them, their statistics, counting them from Lua or flow, and showing them in Okri's
   Challenges, opened from the mission panel's Challenges button. Well Watch and Waterfront have Vermintide 1's two each.
 - The Workshop page: the mission panel's Mod Page button opens the mission's mod's page.
