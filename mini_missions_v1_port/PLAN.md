@@ -820,8 +820,14 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     inside the kill volume `volume_world_insta_kill_01` (z -8.5 to -5.6). Enemies that take a path along it die. They
     came from (62.87, 4.67, 21.50), (-24.76, 32.74, 1.84), (43.75, -13.30, 8.81) and (43.89, -8.99, 8.81), going for
     the player at the level start. For the user in the editor: keep the navmesh off the harbour floor and generate it
-    again. To check: the editor's `gwnavexclusivetagvolume` volume type (unused in the five levels), which marks the
-    navmesh under it exclusive in the generation.
+    again. The editor's generation (`sdk/core/gwnav/lua/gwnavgen.lua`) passes each volume of type
+    `volume_types/gwnavexclusivetagvolume` to Gameware as an exclusive tag volume, which is meant to leave no navmesh
+    inside it; no level of the five uses one yet. The harbour floor is the terrain (`waterfront_terrain`), so it can't be
+    left out unit by unit. A volume over the harbour from about z -12 to -5 keeps clear of the lowest ground players use
+    (pickup spawners down to -4.5, a hogtie respawn at -3.8) and covers everything inside the kill volume (-8.5 to -5.6).
+    To check after generating: the navmesh view shows none on the floor, and `/test waterfront` has no rats dying there.
+  - The same floor killed one of the ferry's monsters in the user's run of 2026-12-17: the `spawn` step has no position,
+    so the game puts the monster on the navmesh 8 to 30 m from the first player, which over the water can be the floor.
 
 - [x] Bigger waves between the areas, as the user asked (2026-12-17): `docks_extra_spice_event` sends
   `event_extra_spice_medium` instead of `_small`. On Legend that is 10-12 clan rats and 2 stormvermin patrol leaders, or
