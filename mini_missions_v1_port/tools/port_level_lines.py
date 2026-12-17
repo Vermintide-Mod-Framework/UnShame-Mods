@@ -12,7 +12,7 @@ Writes:
 
 The lines play like Vermintide 2's own hero lines: on the vo_player bus, at the speaker, with the attenuation of
 Vermintide 2's player_honduras_vo bank (silent at 40 m, and a high-pass filter that grows with distance). The music
-plays once, unplaced, on the music bus.
+plays once, unplaced, on the music bus, 12 dB lower as in Vermintide 1.
 """
 import argparse, os, re, struct
 
@@ -47,6 +47,8 @@ MUSIC = 'courtyard_time_running_out_while_getting_ready_for_skaven_attack'
 MUSIC_LEVEL = 'well_watch'
 MUSIC_BANK = 'wwise/level_merchant_music'
 MUSIC_BUS = 'music'
+# Vermintide 1 plays the music about 12 dB lower: its segment, its bus and its track each lower it
+MUSIC_VOLUME = -12
 
 SOUND_EVENTS = re.compile(r'(\n(\t+)sound_events = \{([^}]*)\},)')
 LOCALIZATION_STRINGS = re.compile(r'localization_strings = \{([^}]*)\}')
@@ -147,7 +149,7 @@ def main():
                   for line in sorted(set(level_lines[level]))]
 
         if level == MUSIC_LEVEL:
-            sounds.append(wwise_bank.Sound(MUSIC, files[MUSIC], MUSIC_BUS))
+            sounds.append(wwise_bank.Sound(MUSIC, files[MUSIC], MUSIC_BUS, volume=MUSIC_VOLUME))
 
         path = wwise_bank.build(PROJECT, BANK % level, sounds, args.wwise, [LINE_ATTENUATION])
         print('wrote', path, os.path.getsize(path), 'bytes')

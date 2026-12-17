@@ -28,13 +28,15 @@ NAMESPACE = uuid.UUID('FD215655-CD35-4213-AEBF-85C475C1A2AC')
 
 class Sound:
     """A sound and the event that plays it. bus is one of the game's busses by name. attenuation is the name of one of
-    the bank's attenuations, which places the sound at the unit that plays it, or None to play it unplaced."""
+    the bank's attenuations, which places the sound at the unit that plays it, or None to play it unplaced. volume is
+    the sound's volume in dB."""
 
-    def __init__(self, name, wem, bus, attenuation=None):
+    def __init__(self, name, wem, bus, attenuation=None, volume=0):
         self.name = name
         self.wem = wem
         self.bus = bus
         self.attenuation = attenuation
+        self.volume = volume
 
 
 class Attenuation:
@@ -169,11 +171,21 @@ def write_work_units(project_dir, bank, sounds, attenuations):
         properties = references = ''
 
         if s.attenuation:
-            properties = ('\t\t\t\t\t<PropertyList>\n'
-                          '\t\t\t\t\t\t<Property Name="3DSpatialization" Type="int16" Value="1"/>\n'
+            properties = ('\t\t\t\t\t\t<Property Name="3DSpatialization" Type="int16" Value="1"/>\n'
                           '\t\t\t\t\t\t<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>\n'
-                          '\t\t\t\t\t\t<Property Name="OverridePositioning" Type="bool" Value="True"/>\n'
-                          '\t\t\t\t\t</PropertyList>\n')
+                          '\t\t\t\t\t\t<Property Name="OverridePositioning" Type="bool" Value="True"/>\n')
+
+        if s.volume:
+            properties += ('\t\t\t\t\t\t<Property Name="Volume" Type="Real64">\n'
+                           '\t\t\t\t\t\t\t<ValueList>\n'
+                           '\t\t\t\t\t\t\t\t<Value>%g</Value>\n'
+                           '\t\t\t\t\t\t\t</ValueList>\n'
+                           '\t\t\t\t\t\t</Property>\n') % s.volume
+
+        if properties:
+            properties = '\t\t\t\t\t<PropertyList>\n%s\t\t\t\t\t</PropertyList>\n' % properties
+
+        if s.attenuation:
             references = ('\t\t\t\t\t\t<Reference Name="Attenuation">\n'
                           '\t\t\t\t\t\t\t<ObjectRef Name="%s" ID="%s" WorkUnitID="%s"/>\n'
                           '\t\t\t\t\t\t</Reference>\n') % (
