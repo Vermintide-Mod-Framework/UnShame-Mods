@@ -787,6 +787,9 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   event, is at 3 s of the story (4 s at 0.75 speed) instead of 30 s, and the event's delays bring the monsters at 40 s
   as before. Both the editor's data and the game's are changed in `world.level`.
 - [ ] For the user in the editor: reload Waterfront before saving it again.
+- [x] The monsters come halfway again, at 80 s of the 160 s trip (the user asked, 2026-12-17). The monster event still
+  starts at 4 s with the globadiers. The ratling gunners come at 40 s, and the monsters at 80 s. Only the event's
+  delays changed, in `terror_events.lua`.
 
 ## Wheat and Chaff
 
