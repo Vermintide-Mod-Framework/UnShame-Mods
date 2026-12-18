@@ -2,7 +2,8 @@
 (levels/mini_missions_v1_port/<level>/level_image.png).
 
 The pictures go in a grid with no space between them or to the edges, on no background: the PNG is see-through around
-the octagons. The missions that aren't available yet are faded.
+the octagons. The missions that aren't available yet are faded. Vermintide's mark (tools/item_preview_icon.png) is
+drawn over the middle.
 
 Usage: make_item_preview.py
 """
@@ -31,6 +32,10 @@ FADED_BRIGHTNESS = 0.4
 FADED_COLOUR = 0.5
 DARK = 14
 
+# The icon in the middle of the picture, a see-through PNG, and the size it is drawn at
+ICON = os.path.join(HERE, 'item_preview_icon.png')
+ICON_SIZE = 200
+
 
 def main():
     tile = SIZE // COLUMNS
@@ -53,7 +58,9 @@ def main():
         filters.append('[%s][p%d]overlay=%d:%d:format=auto[c%d]' % (canvas, i, i % COLUMNS * tile, i // COLUMNS * tile, i))
         canvas = 'c%d' % i
 
-    filters.append('[%s]format=rgba' % canvas)
+    command += ['-i', ICON]
+    filters.append('[%d]format=rgba,scale=%d:%d:flags=lanczos[icon]' % (len(MISSIONS) + 1, ICON_SIZE, ICON_SIZE))
+    filters.append('[%s][icon]overlay=(W-w)/2:(H-h)/2:format=auto,format=rgba' % canvas)
     subprocess.run(command + ['-filter_complex', ';'.join(filters), '-frames:v', '1', out], check=True)
     print('wrote', out)
 

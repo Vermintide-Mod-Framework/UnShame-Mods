@@ -1212,6 +1212,8 @@ asked for each level's name, description, icon, loading screen and other meta to
   - [x] `tools/make_item_preview.py` makes it (the user asked why the script wasn't in the repo, 2026-12-19; the
     earlier versions were made with one-off ffmpeg commands). The missions, which of them are available, and the fade
     are at its top.
+  - [x] Vermintide's red mark in the middle (the user's see-through icon, 2026-12-19): `tools/item_preview_icon.png`,
+    256 by 256, drawn at 200 by 200 over the centre, so its arms reach a little over the pictures.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
