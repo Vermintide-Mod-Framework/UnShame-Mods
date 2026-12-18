@@ -25,13 +25,54 @@ local KEEP_KEYS = {
 	inn_level_sonnstill = true,
 }
 
+-- Keep lines that don't fit the inn, by their dialogue and line. Lohner says the keep is more defensible than the Red Moon.
+local DROPPED_LINES = {
+	nik_keep_idle_pool_02 = { "nik_hub_idle_12" },
+}
+
+-- The lines of a dialogue are parallel lists, with their counts in fields ending in _n
+local LINE_LISTS = { "dialogue_animations", "face_animations", "localization_strings", "sound_events", "sound_events_duration" }
+
+local function drop_line(dialogue, line)
+	for index, sound_event in ipairs(dialogue.sound_events) do
+		if sound_event == line then
+			for _, list_name in ipairs(LINE_LISTS) do
+				local list = dialogue[list_name]
+
+				if list and list[index] ~= nil then
+					table.remove(list, index)
+
+					local count_name = list_name .. "_n"
+
+					if dialogue[count_name] then
+						dialogue[count_name] = dialogue[count_name] - 1
+					end
+				end
+			end
+
+			return
+		end
+	end
+end
+
 -- The inn has the keep's dialogue files (dialogue.lua). Some lines check whether the current level is the keep, so the
--- dialogue system is told that it is.
+-- dialogue system is told that it is. The dialogue system loads its own copy of the files, so dropping lines here
+-- leaves the keep's as they are.
 mod:hook("DialogueSystem", "init", function (func, self, ...)
 	func(self, ...)
 
 	if self._global_context.current_level == INN_KEY then
 		self._global_context.current_level = "inn_level"
+
+		for dialogue_name, lines in pairs(DROPPED_LINES) do
+			local dialogue = self._dialogues[dialogue_name]
+
+			if dialogue then
+				for _, line in ipairs(lines) do
+					drop_line(dialogue, line)
+				end
+			end
+		end
 	end
 end)
 
