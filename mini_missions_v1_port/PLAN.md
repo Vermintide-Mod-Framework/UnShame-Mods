@@ -1280,8 +1280,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   (`cataclysm_2`, `_3`) count it too, as each achievement counts on its difficulty or higher.
 - [x] "Past the Patrols", a Waterfront achievement for Champion, Legend and Cataclysm (the user asked, 2026-12-18, not
   Vermintide 1's), renamed "None the Wiser" (the user chose it): "Complete Waterfront without a patrol noticing you."
-  The game's patrols are groups with the `spline_patrol` template (`ai_group_templates_patrol.lua`). Each update, a patrol checks its members' targets and
-  their last attackers, and has targets once one of them sees a player or is hit by one. It then goes into combat.
+  The game's patrols are groups with the `spline_patrol` template (`ai_group_templates_patrol.lua`). Each update, a
+  patrol checks its members' targets and their last attackers, and has targets once one of them sees a player or is
+  hit by one. It then goes into combat.
   The host notes any patrol that has targets, after the template's update, and counts the achievements on the win if
   none has. Roaming packs that walk a route use the same template, with the group type `roaming_patrol`; they don't
   count, as they aren't the patrols the achievement is about. The note is cleared when a level starts.
