@@ -73,9 +73,11 @@ end)
 
 -- Well Watch's achievements are Vermintide 1's: winning on a difficulty or higher without a well being poisoned. They
 -- were for Nightmare and Cataclysm, Vermintide 1's harder and hardest difficulties, which are Champion and Legend here.
+-- Vermintide 2's Cataclysm has one of its own.
 local WELL_WATCH_ACHIEVEMENT_DIFFICULTIES = {
 	not_on_your_watch_champion = "harder",
 	not_on_your_watch_legend = "hardest",
+	not_on_your_watch_cataclysm = "cataclysm",
 }
 
 -- Whether a well was destroyed, which poisons it. A destroyed well stays in the level with its health dead: its death is
@@ -95,12 +97,20 @@ end
 
 -- Waterfront's achievements are Vermintide 1's "Coordinated Assault": escaping the second warehouse within 45 seconds
 -- of escaping the first, and then winning, on a difficulty or higher. Nightmare and Cataclysm are Champion and Legend
--- here, as for Well Watch.
+-- here, as for Well Watch, and Vermintide 2's Cataclysm has one of its own.
 local WATERFRONT_ACHIEVEMENT_DIFFICULTIES = {
 	coordinated_assault_champion = "harder",
 	coordinated_assault_legend = "hardest",
+	coordinated_assault_cataclysm = "cataclysm",
 }
 local WATERFRONT_ESCAPE_SECONDS = 45
+
+-- Waterfront's "Past the Patrols" achievements: winning on a difficulty or higher without a patrol going for a player.
+local WATERFRONT_PATROL_ACHIEVEMENT_DIFFICULTIES = {
+	past_the_patrols_champion = "harder",
+	past_the_patrols_legend = "hardest",
+	past_the_patrols_cataclysm = "cataclysm",
+}
 
 -- The ids of a level's achievements whose difficulty the game is on or above, easiest first
 local function achievements_for_difficulty(achievement_difficulties)
@@ -160,10 +170,32 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	end
 end)
 
--- The host counts Well Watch's achievements when the players win without a well poisoned.
+-- Whether a patrol has gone for a player in this level. Only the host runs the enemies. A patrol has targets once one
+-- of its members sees a player or is hit by one, and then it goes into combat. Roaming packs that walk a route are
+-- patrols to the game too, but not the patrols the achievement means.
+local a_patrol_went_for_a_player = false
+
+mod:hook_safe(AIGroupTemplates.spline_patrol, "update", function (world, nav_world, group)
+	if group.has_targets and group.group_type ~= "roaming_patrol" then
+		a_patrol_went_for_a_player = true
+	end
+end)
+
+mod.on_game_state_changed = function (status, state_name)
+	if state_name == "StateIngame" and status == "enter" then
+		a_patrol_went_for_a_player = false
+	end
+end
+
+-- When the players win, the host counts Well Watch's achievements if no well was poisoned, and Waterfront's patrol
+-- achievements if no patrol went for a player.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
-	if self:level_key() == well_watch.key and not a_well_was_destroyed() then
+	local level_key = self:level_key()
+
+	if level_key == well_watch.key and not a_well_was_destroyed() then
 		increment_difficulty_achievements(well_watch, WELL_WATCH_ACHIEVEMENT_DIFFICULTIES)
+	elseif level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
+		increment_difficulty_achievements(levels.waterfront, WATERFRONT_PATROL_ACHIEVEMENT_DIFFICULTIES)
 	end
 end)
 

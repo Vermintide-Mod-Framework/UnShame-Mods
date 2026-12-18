@@ -1261,6 +1261,18 @@ asked for each level's name, description, icon, loading screen and other meta to
     once each. A player who already has it gets no message. A loss completes it for nobody. If the client leaves
     before the end, only the host has it. A client who joins after the second escape: note whether the win completes
     it for them, as the host sends the count once, to the players in the game then.
+- [x] A Cataclysm one of each of Well Watch's and Waterfront's achievements (the user asked, 2026-12-18). Vermintide 1's
+  Cataclysm is Legend here, so these are for Vermintide 2's own Cataclysm (`cataclysm`, rank 6). Its higher steps
+  (`cataclysm_2`, `_3`) count it too, as each achievement counts on its difficulty or higher.
+- [x] "Past the Patrols", a Waterfront achievement for Champion, Legend and Cataclysm (the user asked, 2026-12-18, not
+  Vermintide 1's): "Complete Waterfront without a patrol noticing you." The game's patrols are groups with the
+  `spline_patrol` template (`ai_group_templates_patrol.lua`). Each update, a patrol checks its members' targets and
+  their last attackers, and has targets once one of them sees a player or is hit by one. It then goes into combat.
+  The host notes any patrol that has targets, after the template's update, and counts the achievements on the win if
+  none has. Roaming packs that walk a route use the same template, with the group type `roaming_patrol`; they don't
+  count, as they aren't the patrols the achievement is about. The note is cleared when a level starts.
+  - [ ] For the user in the game: a win with no patrol noticing completes it, and one where a patrol sees a player, or
+    a player hits one, doesn't.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it

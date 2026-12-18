@@ -22,8 +22,9 @@ return {
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 12,
 
-	-- Vermintide 1's challenges for the level, which the mod counts when the warehouses are escaped in time. The game
-	-- then tells each player to finish the level to complete them, and keeps them only if the level is won.
+	-- Counted in mini_missions_v1_port.lua. Vermintide 1's challenges for the level are counted when the warehouses are
+	-- escaped in time. The game then tells each player to finish the level to complete them, and keeps them only if the
+	-- level is won. The patrol ones are counted when the level is won.
 	achievements = {
 		{
 			id = "coordinated_assault_champion",
@@ -36,6 +37,27 @@ return {
 			name = "achievement_vt1_coordinated_assault_legend",
 			desc = "achievement_vt1_coordinated_assault_description",
 			display_completion_ui = true,
+		},
+		{
+			id = "coordinated_assault_cataclysm",
+			name = "achievement_vt1_coordinated_assault_cataclysm",
+			desc = "achievement_vt1_coordinated_assault_description",
+			display_completion_ui = true,
+		},
+		{
+			id = "past_the_patrols_champion",
+			name = "achievement_past_the_patrols_champion",
+			desc = "achievement_past_the_patrols_description",
+		},
+		{
+			id = "past_the_patrols_legend",
+			name = "achievement_past_the_patrols_legend",
+			desc = "achievement_past_the_patrols_description",
+		},
+		{
+			id = "past_the_patrols_cataclysm",
+			name = "achievement_past_the_patrols_cataclysm",
+			desc = "achievement_past_the_patrols_description",
 		},
 	},
 }

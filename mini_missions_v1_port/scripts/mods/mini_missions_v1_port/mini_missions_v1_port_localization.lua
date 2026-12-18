@@ -128,26 +128,45 @@ local texts = {
 		en = "The Underbelly",
 	},
 	-- Well Watch's achievements, Vermintide 1's "Not On Your Watch (Nightmare)" and "(Cataclysm)" with Vermintide 2's
-	-- difficulty names
+	-- difficulty names, and one for Vermintide 2's Cataclysm
 	achievement_vt1_not_on_your_watch_champion = {
 		en = "Not On Your Watch (Champion)",
 	},
 	achievement_vt1_not_on_your_watch_legend = {
 		en = "Not On Your Watch (Legend)",
 	},
+	achievement_vt1_not_on_your_watch_cataclysm = {
+		en = "Not On Your Watch (Cataclysm)",
+	},
 	achievement_vt1_not_on_your_watch_description = {
 		en = "Complete Well Watch without either of the wells being poisoned.",
 	},
 	-- Waterfront's achievements, Vermintide 1's "Coordinated Assault (Nightmare)" and "(Cataclysm)" with Vermintide 2's
-	-- difficulty names
+	-- difficulty names, and one for Vermintide 2's Cataclysm
 	achievement_vt1_coordinated_assault_champion = {
 		en = "Coordinated Assault (Champion)",
 	},
 	achievement_vt1_coordinated_assault_legend = {
 		en = "Coordinated Assault (Legend)",
 	},
+	achievement_vt1_coordinated_assault_cataclysm = {
+		en = "Coordinated Assault (Cataclysm)",
+	},
 	achievement_vt1_coordinated_assault_description = {
 		en = "Escape the second warehouse within 45 seconds of escaping the first on Waterfront and then complete the mission.",
+	},
+	-- Waterfront's achievements for not being noticed by a patrol, not Vermintide 1's
+	achievement_past_the_patrols_champion = {
+		en = "Past the Patrols (Champion)",
+	},
+	achievement_past_the_patrols_legend = {
+		en = "Past the Patrols (Legend)",
+	},
+	achievement_past_the_patrols_cataclysm = {
+		en = "Past the Patrols (Cataclysm)",
+	},
+	achievement_past_the_patrols_description = {
+		en = "Complete Waterfront without a patrol noticing you.",
 	},
 	-- Man the Ramparts' name, and Lohner's briefing as its description
 	level_man_the_ramparts = {

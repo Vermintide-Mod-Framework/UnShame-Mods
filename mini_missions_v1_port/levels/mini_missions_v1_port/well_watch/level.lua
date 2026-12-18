@@ -35,5 +35,10 @@ return {
 			name = "achievement_vt1_not_on_your_watch_legend",
 			desc = "achievement_vt1_not_on_your_watch_description",
 		},
+		{
+			id = "not_on_your_watch_cataclysm",
+			name = "achievement_vt1_not_on_your_watch_cataclysm",
+			desc = "achievement_vt1_not_on_your_watch_description",
+		},
 	},
 }
