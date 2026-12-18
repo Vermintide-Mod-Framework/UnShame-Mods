@@ -1203,7 +1203,15 @@ asked for each level's name, description, icon, loading screen and other meta to
     grid, 8 px from the edges and from each other, in the description's order: Well Watch and Waterfront at the top,
     Wheat and Chaff and Black Powder at the bottom. Not on the Workshop until it is uploaded.
   - [x] The two that aren't available yet are a bit faded (the user asked, 2026-12-19): drawn at 60% over the
-    background, with three quarters of their colour.
+    background, with three quarters of their colour. That was barely noticeable (the user), so they keep 40% of their
+    brightness and half their colour.
+  - [x] A see-through PNG with no space between the pictures or to the edges (the user asked, 2026-12-19): no
+    background, each picture 256 by 256. A map picture's octagon is the middle 168 by 168 of its 180 by 180, so each is
+    cropped to that first. The faded two are mixed with the old background's dark inside their octagons, which stay
+    solid.
+  - [x] `tools/make_item_preview.py` makes it (the user asked why the script wasn't in the repo, 2026-12-19; the
+    earlier versions were made with one-off ffmpeg commands). The missions, which of them are available, and the fade
+    are at its top.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
