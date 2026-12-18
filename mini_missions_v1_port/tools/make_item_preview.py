@@ -32,9 +32,25 @@ FADED_BRIGHTNESS = 0.4
 FADED_COLOUR = 0.5
 DARK = 14
 
-# The icon in the middle of the picture, a see-through PNG, and the size it is drawn at
+# The icon in the middle of the picture, a see-through PNG, and the size its solid part is drawn at (its longer side)
 ICON = os.path.join(HERE, 'item_preview_icon.png')
-ICON_SIZE = 200
+ICON_SIZE = 180
+# A pixel of the icon is solid from this alpha up. The icon has faint specks around it, which don't count.
+SOLID_ALPHA = 128
+
+
+def solid_box(path):
+    """The box around an image's solid pixels, as (x0, y0, x1, y1), with x1 and y1 past the last pixel"""
+    size = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', path],
+        check=True, capture_output=True, text=True).stdout.strip().split(',')
+    width, height = int(size[0]), int(size[1])
+    alpha = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-vf', 'format=rgba,alphaextract', '-f', 'rawvideo',
+        '-pix_fmt', 'gray', '-'], check=True, capture_output=True).stdout
+    rows = [alpha[y * width:(y + 1) * width] for y in range(height)]
+    ys = [y for y in range(height) if max(rows[y]) >= SOLID_ALPHA]
+    xs = [x for x in range(width) if max(row[x] for row in rows) >= SOLID_ALPHA]
+
+    return xs[0], ys[0], xs[-1] + 1, ys[-1] + 1
 
 
 def main():
@@ -58,9 +74,13 @@ def main():
         filters.append('[%s][p%d]overlay=%d:%d:format=auto[c%d]' % (canvas, i, i % COLUMNS * tile, i // COLUMNS * tile, i))
         canvas = 'c%d' % i
 
+    # The icon is placed by the middle of its solid part
+    x0, y0, x1, y1 = solid_box(ICON)
+    scale = ICON_SIZE / max(x1 - x0, y1 - y0)
     command += ['-i', ICON]
-    filters.append('[%d]format=rgba,scale=%d:%d:flags=lanczos[icon]' % (len(MISSIONS) + 1, ICON_SIZE, ICON_SIZE))
-    filters.append('[%s][icon]overlay=(W-w)/2:(H-h)/2:format=auto,format=rgba' % canvas)
+    filters.append('[%d]format=rgba,scale=iw*%g:ih*%g:flags=lanczos[icon]' % (len(MISSIONS) + 1, scale, scale))
+    filters.append('[%s][icon]overlay=%d:%d:format=auto,format=rgba' % (
+        canvas, round(SIZE / 2 - (x0 + x1) / 2 * scale), round(SIZE / 2 - (y0 + y1) / 2 * scale)))
     subprocess.run(command + ['-filter_complex', ';'.join(filters), '-frames:v', '1', out], check=True)
     print('wrote', out)
 

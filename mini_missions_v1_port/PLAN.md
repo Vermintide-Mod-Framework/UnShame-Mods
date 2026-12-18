@@ -1214,6 +1214,9 @@ asked for each level's name, description, icon, loading screen and other meta to
     are at its top.
   - [x] Vermintide's red mark in the middle (the user's see-through icon, 2026-12-19): `tools/item_preview_icon.png`,
     256 by 256, drawn at 200 by 200 over the centre, so its arms reach a little over the pictures.
+  - [x] Centred better (the user asked, 2026-12-19). The mark's solid part (alpha 128 and up) is 8 px right and 6 px
+    low of its image's middle, as faint specks around it reach further out. The script finds the solid part's box and
+    puts that box's middle on the picture's. `ICON_SIZE` is now the solid part's longer side, 180, the size it had.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
