@@ -183,9 +183,59 @@ mod:hook_safe(AIGroupTemplates.spline_patrol, "update", function (world, nav_wor
 	end
 end)
 
+-- Temporary, to find out why the game posts no "objectives achieved" message for an achievement counted at the win
+-- (2026-12-18). The log tells, for each achievement the win counts, whether it is complete right after, whether it is
+-- on the achievement manager's list of incomplete ones it checks, one each frame, and whether the manager got to it
+-- before the level was left. The templates' ids are the achievements' statistics, "<level key>_<id>".
+local watched_templates = {}
+
+local function log_win_count(level, id)
+	local manager = Managers.state.achievement
+
+	for _, entry in ipairs(DIFFICULTIES) do
+		local template_id = level.key .. "_" .. id .. "_" .. entry.suffix
+		local place
+
+		for i = 1, manager._incompleted_template_count do
+			if manager._incompleted_achievements[i].id == template_id then
+				place = i
+			end
+		end
+
+		watched_templates[template_id] = place ~= nil
+
+		mod:info("Win count: %s, complete now: %s, on the list: %s of %d, the manager is at %d", template_id,
+			tostring(manager:_achievement_completed(template_id)), place and tostring(place) or "no",
+			manager._incompleted_template_count, manager._incompleted_template_curr_idx)
+	end
+end
+
+mod:hook("AchievementManager", "_check_for_completed_achievements", function (func, self, ...)
+	local template = self._incompleted_template_count > 0 and self._incompleted_achievements[self._incompleted_template_curr_idx]
+
+	if template and watched_templates[template.id] then
+		watched_templates[template.id] = false
+
+		mod:info("Win count: the manager checks %s, complete: %s", template.id,
+			tostring(self:_achievement_completed(template.id)))
+	end
+
+	return func(self, ...)
+end)
+
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "enter" then
 		a_patrol_went_for_a_player = false
+	end
+
+	if state_name == "StateIngame" and status == "exit" then
+		for template_id, waiting in pairs(watched_templates) do
+			if waiting then
+				mod:info("Win count: the level was left before the manager checked %s", template_id)
+			end
+		end
+
+		table.clear(watched_templates)
 	end
 end
 
@@ -196,8 +246,12 @@ mod:hook_safe("GameModeManager", "complete_level", function (self)
 
 	if level_key == well_watch.key and not a_well_was_destroyed() then
 		increment_difficulty_achievements(well_watch, "not_on_your_watch")
+		log_win_count(well_watch, "not_on_your_watch")
 	elseif level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
+		log_win_count(levels.waterfront, "none_the_wiser")
+	elseif level_key == levels.waterfront.key then
+		mod:info("Win count: None the Wiser isn't counted, a patrol went for someone")
 	end
 end)
 

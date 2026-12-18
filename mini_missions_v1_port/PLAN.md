@@ -1335,6 +1335,18 @@ asked for each level's name, description, icon, loading screen and other meta to
   someone in a level, its group type, size and place, and each target with whether it hit the patrol
   ("A patrol (...) went for: ...", in the console log).
   - [ ] For the user in the game: a Waterfront win with no patrol noticing, then the log line if it doesn't count.
+  - [x] It had counted: the user found all three complete (2026-12-18), most likely from the first Cataclysm win that
+    evening, when `/spawns` had removed the first patrol. What failed was the "objectives achieved" message, which no
+    win-time count has ever posted, while Coordinated Assault's mid-level count does. Read so far: the achievement
+    manager builds its list of incomplete challenges with `display_completion_ui` when the level starts, checks one of
+    them each frame (about 300 have the flag), keeps updating through the end screen, and the chat channel stays until
+    the level is left. Not known: whether the manager reaches the template in the 9 s or so between the win and
+    leaving the level.
+  - [ ] A temporary log for it, in `mini_missions_v1_port.lua` ("Win count: ..."): for each achievement the win counts,
+    whether it is complete right after, its place on the manager's list and the list's length, when the manager checks
+    it, and whether the level was left first. For the user in the game: reset the three None the Wiser achievements
+    (`/achievement waterfront none_the_wiser_champion`, `_legend`, `_cataclysm`), win Waterfront on Cataclysm with no
+    patrol noticing. Then take the log out.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
