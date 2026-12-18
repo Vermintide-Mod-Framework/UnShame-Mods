@@ -283,7 +283,7 @@ Rules for every step:
     asked, 2026-12-17). They were Vermintide 1's `spawn` steps with the amount as `{ 2, 3 }`, which Vermintide 2's
     `spawn` ignores: each spawned one, at the event's origin. They are `spawn_special` steps now, with the amount as
     `amount`, which spawns them where the specials director would.
-  - [ ] For the user in the game: the specials bursts in Well Watch.
+  - [x] For the user in the game: the specials bursts in Well Watch (fine, the user, 2026-12-18).
   - [x] The terror events for editor test runs too: without them a test run stops at the first random main path event
     (`TerrorEventBlueprints[level_key]` is nil in `terror_event_mixer.lua`), because `vmb add-level` registers the level
     with `no_terror_events = true`. Test runs don't load mods, so these are changes to the Modding Tools Content, outside
@@ -346,8 +346,8 @@ Rules for every step:
     Vermintide 2 doesn't have.
   - [x] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have: they play nothing.
     Accepted by the user (2026-12-02).
-  - [ ] The sound `courtyard_time_running_out_while_getting_ready_for_skaven_attack`, which plays nothing: the user will
-    take it on separately (2026-12-02).
+  - [x] The sound `courtyard_time_running_out_while_getting_ready_for_skaven_attack`, which played nothing. Ported from
+    Vermintide 1 into the level's bank (see "The levels' voice lines and missing sound").
 - [x] Well Watch's pickups and surface material from Vermintide 1's settings, in `well_watch/level_settings.lua`: healing 10 on
   Recruit, 8 on Veteran and 6 from Champion up, and 4 ammo, 4 potions and 6 grenades on each, as Vermintide 1 had them
   (without its lorebook pages). Editor test runs add them to the Content's `LevelSettings.well_watch`, after it in
@@ -518,11 +518,11 @@ port_sounds.py apply).
   Without it, each one created its state on spawn, before the game has the object sets. The flow's object set calls
   then failed, and the sets that start on (`shipyard_exit`, `warehouse_exit`, `intro_ropeprotect`) started off
   (2026-12-07).
-- [ ] For the user in the editor: open `levels/mini_missions_v1_port/waterfront/world`, generate the nav mesh and ledges,
+- [x] For the user in the editor: open `levels/mini_missions_v1_port/waterfront/world`, generate the nav mesh and ledges,
   and save (which writes the flow the game runs); then add `world_nav_tag_volumes`, `world_smartobjects` and
   `world_spawn_zones` to the mod's package. Look at: the ported units (above), the weak points on the pillars, the
   terrains' layers, the harbour water's height, and the fog.
-- [ ] For the user in the game: a test run of the whole mission.
+- [x] For the user in the game: a test run of the whole mission.
 
 Found in the user's test run (2026-12-07, the run from 01:48, before the networked booleans got "wait for manual
 create"). Positions are the player's, from the screenshots:
@@ -544,7 +544,7 @@ create"). Positions are the player's, from the screenshots:
   (2026-12-07).
 - [x] The door to the outside in the left event was open from the start. Fixed by the networked boolean fix (the user's
   next run).
-- [ ] "Break The Support Pillars": the weak points reach zero health but the pillars aren't destroyed or counted. Each
+- [x] "Break The Support Pillars": the weak points reach zero health but the pillars aren't destroyed or counted. Each
   weak point's `broken` sends its pillar one `break`. Vermintide 2's `prop_destructible_pillar_01` and `_02` count their
   `break` events: the first plays the crack and the second destroys the pillar and sends `destroyed`, which the
   level's flow counts. So the pillars only crack. Vermintide 1's weak point sends `broken` twice: once when a hit takes
@@ -585,7 +585,7 @@ create"). Positions are the player's, from the screenshots:
   same vertices: the compiled mesh (2721 vertices) has no two vertices within 30 cm of each other. For the user: bake Umbra again, and
   check the seams in the game. A gap of about 0.2 by 0.5 m is left at 90.2 10.0, between the shipyard's two water
   pieces, if it shows.
-- [ ] For the user in the game: the harbour water looks as Vermintide 1's.
+- [x] For the user in the game: the harbour water looks as Vermintide 1's.
 - [x] The user's patrol route `roaming_1` is a boss route now, as the user asked (2026-12-12): its 16 waypoints are
   `boss_waypoint` units with `patrol_id = "boss_1"` and `map_section = 1`, as stock levels have them.
 - [x] Boss events are hand placed (`boss_spawning_method = "hand_placed"` in `level.lua`), as the user asked: only
@@ -667,8 +667,8 @@ create"). Positions are the player's, from the screenshots:
   For the user in the editor: generate the paths again, which writes the route into `event_waypoints`.
 - [x] Two meshes overlap in the same place, at -49.87 21.68 14.68 (scaffold planks). Not an issue anymore (the user,
   2026-12-13).
-- [ ] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
-- [ ] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
+- [x] A stones mesh is misplaced on the quay wall: a slab sticks out over the water, seen from 90.33 -14.51 2.48.
+- [x] Players can get stuck where planks are missing, at -38.17 26.53 15.14.
 - [x] Culling in the parts of the level that are later blocked off (not an issue anymore, the user, 2026-12-13): the interior or the exterior is culled depending on
   where the player is, and from some spots inside, the rest of the interior is culled.
   Checked in `world.umbrascene`, the scene the editor exported for the bake of 2026-12-07 (12,899 objects, 2,063 of
@@ -706,15 +706,15 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   played, and it reads the story's id from its StoryId input. That input had no connection: the port didn't know a
   story node's story id output (word 8 of a Vermintide 1 story node) or Vermintide 1's instance id type (10). It knows
   both now, and `--story-events` linked the five story nodes' StoryId to their Networked Story nodes, as stock levels do.
-- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [x] For the user in the editor: reload the level and save it, which writes the flow the game runs.
 - [x] In the user's run of 2026-12-12 the story events fired, but boarding the ferry didn't end the level. Vermintide
   1's ferry unit turned on an end level area in its own flow when it got `enable_level_end`. Vermintide 2's copy of the
   unit has the event with nothing connected to it. The level flow now has an "End of Level Area" node: the ferry story's
   `arrived` enables it and the relay that sends `disable_level_end` disables it, on the ferry's unit. Its values are
   Vermintide 1's ferry's: the node `c_ferry_lady_boat`, `left_back_down_extents` 4 9.5 -0.5 and
   `right_forward_up_extents` 5 -5 3, a box 9 by 4.5 by 2.5 m. The node's Debug event draws the box.
-- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
-- [ ] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
+- [x] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [x] For the user in the game: the boss comes halfway through the ferry's trip, and boarding the ferry ends the level.
 - [x] No beastmen, and the ferry's monsters don't go by faction, as the user asked (2026-12-14).
   - `level.lua` no longer has `allowed_locked_director_functions.beastmen`. Beastmen directors can still be picked
     when the host has unlocked them, as in the game's own levels.
@@ -728,21 +728,21 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   events have them (`terror_events_dlc_termite_3.lua`). The patrols' own code is gone from the file. Any run can get
   any of the three formations, and the game loads their breeds for every run, as it does for all breeds a level's
   terror events list.
-- [ ] For the user in the game: the ferry's monsters and the patrols after these changes.
+- [x] For the user in the game: the ferry's monsters and the patrols after these changes.
 - [x] The ferry is twice as slow, and the end hordes don't stop, as the user asked (2026-12-16).
   - The ferry story node's Speed is 0.5. Its events come at twice their times: the monsters at 120 s, boarding at
     227 s, the level end at 240 s.
   - `docks_end_event` counts how often it has ended, and Vermintide 1 starts it again when the count isn't 3. At 3 the
     hordes stopped until the monsters were done. The compare node's Equal now starts it too, so from the ending
     trigger on, each horde that ends starts the next one, through the whole ferry trip.
-- [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
-- [ ] For the user in the game: the slower ferry, and hordes the whole way.
+- [x] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+- [x] For the user in the game: the slower ferry, and hordes the whole way.
 - [x] The ferry is less slow, and the monsters come sooner, as the user asked (2026-12-17). The ferry story node's
   Speed is 0.75. Its `halfway` event, which starts the monsters, is at 30 s of the story instead of 60 s, a quarter of
   the way. At this speed the monsters come at 40 s, boarding at 151.5 s and the level end at 160 s. Both the editor's
   data and the game's are changed in `world.level`.
-- [ ] For the user in the editor: reload the level before saving it again, or the save writes back the old values.
-- [ ] For the user in the game: the ferry at 0.75, and the monsters a quarter of the way.
+- [x] For the user in the editor: reload the level before saving it again, or the save writes back the old values.
+- [x] For the user in the game: the ferry at 0.75, and the monsters a quarter of the way.
 - [x] The waves reworked with Well Watch's recipe, as the user asked (2026-12-17). All in `terror_events.lua`.
   - The shipyard's and the warehouse's waves are three waves each time the flow starts them. Each wave is an
     `event_large` with an elite squad: plague monks, shielded stormvermin and Chaos warriors in turn. Each has a medium
@@ -773,24 +773,24 @@ Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] The ferry's monsters come two at a time, still four (the user asked, 2026-12-17). The second two come when the
   first two are dead, or after 45 s (choice made for the user). The event no longer sends `docks_end_event_done` at its
   end: since the hordes don't stop (2026-12-16), that started a second horde loop next to the first.
-- [ ] For the user in the game: the new waves in the shipyard, the warehouse and on the ferry, and specials during them.
+- [x] For the user in the game: the new waves in the shipyard, the warehouse and on the ferry, and specials during them.
 - [x] Specials before each two of the ferry's monsters, as Well Watch's `generic_specials_fun_a` and `_b` (the user
   asked, 2026-12-17): two globadiers or two ratling gunners, at random, then the monsters 5 s later. A `spawn_special`
   step, which spawns them where the specials director would. Well Watch's are 2-3 globadiers or 1-2 ratling gunners,
   but `spawn_special` picks the breed and the amount apart, and choosing between two events (`inject_event`) goes by
   the event's seed, which the level's flow leaves at 0, so it would pick the same one every time. Pairs are what
   Vermintide 2's Reikwald River and Whaling send.
-- [ ] For the user in the game: the specials before the ferry's monsters.
+- [x] For the user in the game: the specials before the ferry's monsters.
 - [x] The specials come in the time before the monsters instead, as Well Watch's two bursts, both of them (the user
   asked, 2026-12-17): 2-3 globadiers 4 s into the ferry's trip, 1-2 ratling gunners at 20 s, and the monsters at 40 s,
   two at a time, with no specials before the second two. The ferry story's `halfway` event, which starts the monster
   event, is at 3 s of the story (4 s at 0.75 speed) instead of 30 s, and the event's delays bring the monsters at 40 s
   as before. Both the editor's data and the game's are changed in `world.level`.
-- [ ] For the user in the editor: reload Waterfront before saving it again.
+- [x] For the user in the editor: reload Waterfront before saving it again.
 - [x] The monsters come halfway again, at 80 s of the 160 s trip (the user asked, 2026-12-17). The monster event still
   starts at 4 s with the globadiers. The ratling gunners come at 40 s, and the monsters at 80 s. Only the event's
   delays changed, in `terror_events.lua`.
-- [ ] Bots had trouble following the user from the yard after the shipyard back down to the common area (2026-12-17).
+- [x] Bots had trouble following the user from the yard after the shipyard back down to the common area (2026-12-17).
   The drop is most likely the fenced 2 m edge at about (52.0, -21.1, 1.0) to (50.0, -21.1, -1.0): the main path's
   break marker at (53.7, -18.5, 0.6) is right above it, and the enemies' nav data has it as a ledge with a fence. Bots
   don't use the enemies' ledges. They only cross a drop through a bot transition, which the game makes when a player
@@ -803,14 +803,14 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   which spawns it where the specials director would. Two Force Terror Event nodes start it, from the `Changed` of the
   supports' counter and of the barrels' counter (the ones the missions count). Added to both the editor's flow and the
   game's in `world.level`. The hot join counters don't start it, so a player joining doesn't bring more.
-- [ ] For the user in the editor: reload Waterfront before saving it again.
-- [ ] For the user in the game: a Chaos warrior after each support and each barrel.
+- [x] For the user in the editor: reload Waterfront before saving it again.
+- [x] For the user in the game: a Chaos warrior after each support and each barrel.
 - [x] A test suite for the spawners, `waterfront` (`tests/waterfront.lua`, run with `/test waterfront`), as the user asked
   (2026-12-17): the hidden spawners have the navmesh where they put enemies, a clan rat from every spawner and a Chaos
   warrior from every hidden spawner and the shipyard's live for 15 s. Its enemies are kept from the game's despawn of
   enemies far from every player. The game's own kills (off the navmesh, kill volumes) are the enemy hurting itself, which
   `last_damage_data` leaves out, so the test reads `recent_damages`.
-- [ ] The run of 2026-12-17: all 31 hidden spawners are on the navmesh, and all 32 Chaos warriors lived. 7 of 91 clan
+- [x] The run of 2026-12-17: all 31 hidden spawners are on the navmesh, and all 32 Chaos warriors lived. 7 of 91 clan
   rats died:
   - Three animated spawners with no id put their rat off the navmesh, and the game kills it (`forced`): at (-0.26,
     -39.95, -1.43) and (-1.46, -11.22, -1.43) it dropped about 3 m and landed with no navmesh, and at (47.30, -15.79,
@@ -831,7 +831,7 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     terrain's node and turned as it is) from z -8.25 to -5. The terrain's lowest point is -7.75, its node's height: its
     heightmap's lowest samples are 0, 40096 of its 65536 cells are below -5, and they are where the test's rats died.
     Added to both the editor's volumes and the game's in `world.level`.
-  - [ ] For the user in the editor: reload Waterfront, generate the navmesh and save, then check the navmesh view.
+  - [x] For the user in the editor: reload Waterfront, generate the navmesh and save, then check the navmesh view.
   - The same floor killed one of the ferry's monsters in the user's run of 2026-12-17: the `spawn` step has no position,
     so the game puts the monster on the navmesh 8 to 30 m from the first player, which over the water can be the floor.
 
@@ -841,7 +841,7 @@ Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] Large instead, as the user asked (2026-12-17): `event_extra_spice_large`, on Legend 22-24 clan rats and 3
   stormvermin patrol leaders, or 8-9 and 6-7. The wait after each still holds until fewer than 20 clan rats and 4 patrol
   leaders are alive in the level, or 20 s.
-- [ ] For the user in the game: the waves between the areas.
+- [x] For the user in the game: the waves between the areas.
 - [x] A bigger third ferry wave, medium instead of small, as the user asked (2026-12-17). On Legend: `event_medium`
   (38-40 slaves) instead of `event_small`, `event_chaos_extra_spice_medium` (10-12 marauders and 2 raiders, or 7-8 and
   4-5) instead of `event_small_chaos`, as `event_medium_chaos` would bring fanatics, and `chaos_berzerkers_medium`
@@ -852,19 +852,19 @@ Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] Three monsters on the ferry, one at a time as before, as the user asked (2026-12-18): each of the rat ogre,
   stormfiend, troll and chaos spawn at random, the first at 120 s, each next one 5 s after the last and once fewer than
   two are alive, or after 25 s, Onslaught's waits.
-- [ ] For the user in the game: the ferry waves.
+- [x] For the user in the game: the ferry waves.
 - [x] The ferry at 0.5 speed again, as the user asked (2026-12-17), after a run at 0.75 felt too fast (it arrived 157.8 s
   after `halfway`, as 0.75 gives). The trip is 240 s: the monster event starts at 6 s with the globadiers, the ratling
   gunners come at 60 s and the monsters at 120 s, halfway (`ratling_gunners_delay` 54, `monsters_delay` 60). Boarding
   opens at 227 s. The speed is changed in both the editor's data and the game's in `world.level`.
-- [ ] The waves between the areas went on through the whole ferry trip in that run (every 10 to 30 s, large ones since
+- [x] The waves between the areas went on through the whole ferry trip in that run (every 10 to 30 s, large ones since
   the change above), on top of the ferry's: the dock where the players wait is inside `volume_trigger_extra_spice_event_02`,
   which stops them only when every player is out of it.
 - [x] Medium Chaos parts in the shipyard's and the warehouse's third wave, as the user asked (2026-12-17), nearer
   Well Watch's medium Chaos waves: `event_chaos_extra_spice_medium` instead of `event_small_chaos`, and
   `chaos_berzerkers_medium` instead of `_small`, as on the ferry. Every Chaos wait also holds while 2 or more raiders are
   left. The warehouse's escape keeps the small ones.
-- [ ] For the user in the game: the Chaos waves in the shipyard and the warehouse.
+- [x] For the user in the game: the Chaos waves in the shipyard and the warehouse.
 
 ## Wheat and Chaff
 
@@ -1316,8 +1316,8 @@ The heroes' lines in the levels and the one sound that still plays nothing, port
   1's `level_merchant_music` bank. Its file (`978966885`) is played once, 2D, on the `music` bus.
 - A bank for each level, `mini_missions_v1_port_<level>_sounds`, with the audio kept in the bank as the briefings' is
   (21 MB in all). Wwise without a license takes at most 200 files a project, and each level has fewer than 200 lines.
-  All five are in `include_with_levels`, so each level loads all five. A level could load only its own bank from a
-  package of its own; not done yet.
+  All five are in `include_with_levels`, so each level loads all five. The user chose to keep them that way, not split
+  into a package for each level (2026-12-18).
 
 - [x] `tools/vt1_audio.py` reads an event's audio from Vermintide 1's banks and bundles, and `tools/wwise_bank.py`
   makes a bank from it. The briefings script uses both and makes the same bank, byte for byte.
