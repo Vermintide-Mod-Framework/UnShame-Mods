@@ -35,6 +35,8 @@ DARK = 14
 # The icon in the middle of the picture, a see-through PNG, and the size its solid part is drawn at (its longer side)
 ICON = os.path.join(HERE, 'item_preview_icon.png')
 ICON_SIZE = 180
+# How solid the icon is drawn, from 0 (not there) to 1
+ICON_OPACITY = 0.65
 # A pixel of the icon is solid from this alpha up. The icon has faint specks around it, which don't count.
 SOLID_ALPHA = 128
 
@@ -78,7 +80,8 @@ def main():
     x0, y0, x1, y1 = solid_box(ICON)
     scale = ICON_SIZE / max(x1 - x0, y1 - y0)
     command += ['-i', ICON]
-    filters.append('[%d]format=rgba,scale=iw*%g:ih*%g:flags=lanczos[icon]' % (len(MISSIONS) + 1, scale, scale))
+    filters.append('[%d]format=rgba,scale=iw*%g:ih*%g:flags=lanczos,colorchannelmixer=aa=%g[icon]' % (
+        len(MISSIONS) + 1, scale, scale, ICON_OPACITY))
     filters.append('[%s][icon]overlay=%d:%d:format=auto,format=rgba' % (
         canvas, round(SIZE / 2 - (x0 + x1) / 2 * scale), round(SIZE / 2 - (y0 + y1) / 2 * scale)))
     subprocess.run(command + ['-filter_complex', ';'.join(filters), '-frames:v', '1', out], check=True)

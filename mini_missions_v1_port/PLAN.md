@@ -1217,6 +1217,8 @@ asked for each level's name, description, icon, loading screen and other meta to
   - [x] Centred better (the user asked, 2026-12-19). The mark's solid part (alpha 128 and up) is 8 px right and 6 px
     low of its image's middle, as faint specks around it reach further out. The script finds the solid part's box and
     puts that box's middle on the picture's. `ICON_SIZE` is now the solid part's longer side, 180, the size it had.
+  - [x] The mark is a bit faded (the user asked, 2026-12-19): drawn 65% solid (`ICON_OPACITY`), so the pictures show
+    through it, and it is partly see-through in the middle gap.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
