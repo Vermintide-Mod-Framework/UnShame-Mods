@@ -1202,6 +1202,8 @@ asked for each level's name, description, icon, loading screen and other meta to
   - [x] Without Man the Ramparts for now (the user asked, 2026-12-19): four pictures at 244 by 244 in a two by two
     grid, 8 px from the edges and from each other, in the description's order: Well Watch and Waterfront at the top,
     Wheat and Chaff and Black Powder at the bottom. Not on the Workshop until it is uploaded.
+  - [x] The two that aren't available yet are a bit faded (the user asked, 2026-12-19): drawn at 60% over the
+    background, with three quarters of their colour.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
