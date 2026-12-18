@@ -346,10 +346,9 @@ blocks, one for each level, and the lobby data lists blocks, not lines.
 A player whose copy of a level has other lines than the host's gets placeholders for the host's block. The host's lines
 then don't play for them: the dialogue system logs a line it doesn't have and skips it.
 
-- [ ] To think about (the user, 2026-12-18): a line in two levels' blocks. Each block lists it, so it is in the lookup
-  twice, and its name points at the later block's slot. A host on the first level sends that slot. A client without
-  the second level has a placeholder there, so the line doesn't play for it. Each repeat also takes a slot of the
-  lookup's 16384. No levels share lines yet.
+- [x] Not an issue (the user, 2026-12-18): a line in two levels' blocks. Its name points at the later block's slot, so
+  a client without the later level wouldn't hear it. Levels of one mod come together, and a line is a sound event in
+  the mod's own bank, so two mods sharing lines isn't a real case.
 
 ### Players missing a level
 
