@@ -1342,11 +1342,12 @@ asked for each level's name, description, icon, loading screen and other meta to
     them each frame (about 300 have the flag), keeps updating through the end screen, and the chat channel stays until
     the level is left. Not known: whether the manager reaches the template in the 9 s or so between the win and
     leaving the level.
-  - [ ] A temporary log for it, in `mini_missions_v1_port.lua` ("Win count: ..."): for each achievement the win counts,
+  - [x] A temporary log for it, in `mini_missions_v1_port.lua` ("Win count: ..."): for each achievement the win counts,
     whether it is complete right after, its place on the manager's list and the list's length, when the manager checks
-    it, and whether the level was left first. For the user in the game: reset the three None the Wiser achievements
-    (`/achievement waterfront none_the_wiser_champion`, `_legend`, `_cataclysm`), win Waterfront on Cataclysm with no
-    patrol noticing. Then take the log out.
+    it, and whether the level was left first. The user's run with it (2026-12-18, after resetting the three): all three
+    complete right after the win, at 25, 35 and 51 of 258 on the list with the manager at 157, and their messages posted
+    2 s later. Which of the earlier runs counted them without a message isn't known. The log was taken out (the user
+    asked); the patrol log stays.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
