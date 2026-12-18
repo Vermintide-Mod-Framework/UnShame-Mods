@@ -1198,7 +1198,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   by 200 on a dark background (0e0e0e), four in the corners 12 px from the edges and one in the middle, which meets
   the others along the diagonals. They go in Vermintide 1's map order: Black Powder and Man the Ramparts at the top,
   Wheat and Chaff in the middle, Well Watch and Waterfront at the bottom. Made with ffmpeg from the levels'
-  `level_image.png`. It replaces vmb's placeholder, and isn't on the Workshop until the mod is uploaded again.
+  `level_image.png`. It replaces vmb's placeholder. Uploaded with the description on 2026-12-19.
+  - [x] Without Man the Ramparts for now (the user asked, 2026-12-19): four pictures at 244 by 244 in a two by two
+    grid, 8 px from the edges and from each other, in the description's order: Well Watch and Waterfront at the top,
+    Wheat and Chaff and Black Powder at the bottom. Not on the Workshop until it is uploaded.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
