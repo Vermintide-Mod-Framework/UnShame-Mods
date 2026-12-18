@@ -5062,8 +5062,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Equal"
-				FromNode = "a3aeb952-004d-5498-aca7-63435f6ec48f"
+				FromItem = "Out"
+				FromNode = "4d1c7486-918a-5dd8-b8ed-570aaa09173e"
 				Id = "2682353b-16e6-5ba7-a60e-3bc4f1374e7f"
 				Priority = 0
 				ToItem = "Increase"
@@ -490265,6 +490265,11 @@ flow = {
 						id = "9f1bfd73-d45f-5f20-91af-5cfa3695c596:0"
 						node = "9f1bfd73-d45f-5f20-91af-5cfa3695c596"
 					}
+					{
+						event = 0
+						id = "95335959-ec17-59e9-9b58-021a7bba2531:0"
+						node = "95335959-ec17-59e9-9b58-021a7bba2531"
+					}
 				]
 			}
 			type = "delay"
@@ -498202,11 +498207,6 @@ flow = {
 						event = 0
 						id = "0acb01b2-620f-508c-baf2-7a9cf905c29b:0"
 						node = "0acb01b2-620f-508c-baf2-7a9cf905c29b"
-					}
-					{
-						event = 0
-						id = "95335959-ec17-59e9-9b58-021a7bba2531:0"
-						node = "95335959-ec17-59e9-9b58-021a7bba2531"
 					}
 				]
 			}

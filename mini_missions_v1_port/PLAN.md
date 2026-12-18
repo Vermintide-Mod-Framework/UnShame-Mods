@@ -875,6 +875,15 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   `chaos_berzerkers_medium` instead of `_small`, as on the ferry. Every Chaos wait also holds while 2 or more raiders are
   left. The warehouse's escape keeps the small ones.
 - [x] For the user in the game: the Chaos waves in the shipyard and the warehouse.
+- [x] The ferry's hordes didn't start until a player dropped back into the common area, so the players could wait for
+  the ferry in the second area's exit and skip them (the user, 2026-12-18). As in Vermintide 1, the ferry starts 10 s
+  after the second of the shipyard and the warehouse collapses (`docks_shipyard_collapse`, `docks_warehouse_collapse`).
+  But the hordes waited for both areas' exit triggers: entering an area arms one, at (47.0, -20.9) for the shipyard and
+  (2.8, -31.6) for the warehouse, and the hordes came once a player had walked through both. Now the hordes start with
+  the ferry, from the same delay node that starts the ferry's story. The exit triggers still start the waves between the
+  areas and the volume that stops them. Changed in both the editor's flow and the game's in `world.level`.
+- [ ] For the user in the editor: reload Waterfront before saving it again.
+- [ ] For the user in the game: the ferry's hordes start with the ferry, wherever the players wait.
 
 ## Wheat and Chaff
 
