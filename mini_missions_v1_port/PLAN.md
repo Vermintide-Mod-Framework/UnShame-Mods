@@ -187,7 +187,7 @@ Rules for every step:
     `99b819ab7654c2eb` at 27.04 -5.06
   - `units/architecture/backdrops/backdrop_house_13` at 77.37 9.37
   - the potion rack trophies (`trophy_potion_rack_t1` to `t3`), which aren't needed
-- [ ] The event and mission logic, ported from Vermintide 1 (the user asked for all of it), in this order:
+- [x] The event and mission logic, ported from Vermintide 1 (the user asked for all of it), in this order:
   - [x] The terror events: `courtyard_rolling_event`, `courtyard_specials_off` and `event_courtyard_extra_spice` from
     Vermintide 1's `terror_event_blueprints.lua`, the random chunks `courtyard_events` and `courtyard_special_fun`, and the
     hordes `event_courtyard_extra_spice` and `event_courtyard_extra_big_spice` from its `conflict_settings.lua`. Vermintide 2
@@ -344,8 +344,8 @@ Rules for every step:
     for test runs. Left as they are: `courtyard_time_running_out_while_getting_ready_for_skaven_attack` (in
     `level_merchant_v1`, which Vermintide 2 doesn't ship either) and the Wwise state group `level_mix_courtyard`, which
     Vermintide 2 doesn't have.
-  - [x] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have: they play nothing.
-    Accepted by the user (2026-12-02).
+  - [x] The flow's dialogue lines are Vermintide 1's Well Watch lines, which Vermintide 2 doesn't have. They played
+    nothing until they were ported (see "The levels' voice lines and missing sound").
   - [x] The sound `courtyard_time_running_out_while_getting_ready_for_skaven_attack`, which played nothing. Ported from
     Vermintide 1 into the level's bank (see "The levels' voice lines and missing sound").
 - [x] Well Watch's pickups and surface material from Vermintide 1's settings, in `well_watch/level_settings.lua`: healing 10 on
