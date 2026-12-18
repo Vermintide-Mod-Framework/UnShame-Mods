@@ -316,16 +316,9 @@ first time it adds names to it, and later puts its names after that length, so e
 itself after that are replaced.
 
 That length, the base length, can differ between players: a mod that adds weapons or careers adds to `buff_templates`
-or `sound_events` too, and one player may have it while another doesn't. The host lists its base lengths under
-`custom_content_base_lengths`, and a client puts the host's names after the host's base length (found in a review,
-2026-12-18):
-
-- If the host's base is longer, the client fills the slots up to it with placeholders. The host's extra entries come
-  from a mod the client doesn't have.
-- If the client's base is longer, its entries past the host's base go after the host's names. The host doesn't have
-  them, so it never sends their indices. They are put back when the player hosts or joins another host. A mod that
-  keeps such an entry's index from before the move gets the wrong entry.
-- A host of an earlier version sends no base lengths, and the client takes them to be its own.
+or `sound_events` too, and one player may have it while another doesn't. Then the custom names sit at other indices
+for the host and the client. Lining them up after the host's base length was tried and taken out (2026-12-18): it
+doesn't work when the client has more entries than the host, since the client's own entries are in the way.
 
 The lookups have size limits, set by the network messages that carry them (see this mod's `NETWORK_LOOKUPS.md`), and a
 client's lookup holds the host's names, including slots for the ones it lacks, then its own.
