@@ -74,10 +74,10 @@ settings = {
 				0
 			]
 			fog_enabled = 1
-			global_diffuse_map = "levels/mini_missions_v1_port/well_watch/environment/textures/global_diffuse_map_8863cee9"
+			global_diffuse_map = "levels/mini_missions_v1_port/environment/textures/global_diffuse_map_8863cee9"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 2
-			global_specular_map = "levels/mini_missions_v1_port/well_watch/environment/textures/global_specular_map_153eee00"
+			global_specular_map = "levels/mini_missions_v1_port/environment/textures/global_specular_map_153eee00"
 			heatmap_world_extents = [
 				1000
 				1000
@@ -148,7 +148,7 @@ settings = {
 				-0.24
 			]
 			skydome_intensity = 0.001
-			skydome_map = "levels/mini_missions_v1_port/well_watch/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0
 				0
@@ -376,7 +376,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 1.407332
-			skydome_map = "levels/mini_missions_v1_port/well_watch/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.02577645
 				0.04210543
@@ -616,7 +616,7 @@ settings = {
 				-3.56
 			]
 			skydome_intensity = 0.4932161
-			skydome_map = "levels/mini_missions_v1_port/well_watch/environment/textures/skydome_map_3493e283"
+			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.4489684
 				0.4839803

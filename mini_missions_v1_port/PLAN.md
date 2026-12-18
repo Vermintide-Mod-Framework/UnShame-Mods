@@ -1479,6 +1479,26 @@ reading each container, loop, fade and switch from the old format.
   environments. In Wheat and Chaff and Black Powder, that flow has no sound environments at all yet. Then hear them in
   the game.
 
+## Download size
+
+The build was about 430 MB (2026-12-19): the levels bundle 315 MB, its stream 104 MB, the mod's own bundle 10 MB.
+Six of the compiled textures were 33.5 MB each, about 200 MB in all: the levels' skies, 4096 by 1024 in
+`R16G16B16A16F` (uncompressed 16-bit floats), as `convert_environment.py` writes them. Five were the same sky.
+
+- [x] One shared copy (the user asked, 2026-12-19). The sky `skydome_map_3493e283`, the specular map
+  `global_specular_map_153eee00` and the diffuse map `global_diffuse_map_8863cee9` were the same file, byte for byte,
+  in all five levels' `environment/textures`. Each is now once, in `levels/mini_missions_v1_port/environment/textures`
+  (the Content links the whole `levels/mini_missions_v1_port` folder, so the editor finds it), and the five
+  `.shading_environment` files point there. The 30 per-level files are gone. About 142 MB less: four skies and four
+  specular maps. `convert_environment.py` still writes a level's own copies, so a level converted again needs the
+  same change.
+- [ ] For the user in the editor: reload each level's environment before saving it, or the save writes back the old
+  paths. Then the sky and the lighting look the same in the game.
+- [ ] To try: Vermintide 2's own HDR skies are `BC6H_UF16` (`skydome_military` is 5.6 MB with mips), about an eighth
+  of `R16G16B16A16F`. Their sources are already BC6H, and there's no BC6H encoder on this machine. The SDK's texture
+  compiler has NVIDIA's `nvtt.dll`, so it may compress a float source itself with `format = "BC6H_UF16"` and
+  `apply_processing = true`. A build would tell. BC6H is lossy, so the skies need a look for banding.
+
 ## Status
 
 All four levels are converted up to the user's steps (2026-12-01): for each, the nav mesh in the editor, then a test
