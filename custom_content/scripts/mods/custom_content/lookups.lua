@@ -19,9 +19,18 @@ end
 
 local HOST_LOOKUPS_KEY = "custom_content_lookups"
 
+-- The key that lists the host's base lengths: "<lookup>:<length>,..."
+local HOST_BASE_LENGTHS_KEY = "custom_content_base_lengths"
+
 -- Each lookup's length before the custom levels' names, saved when names are first added. Kept through mod reloads:
--- the lookups keep the custom names then, so their length no longer says where the game's entries end.
+-- the lookups keep the custom names then, so their length no longer says where the game's entries end. Other mods can
+-- add entries too, so the host's base length can differ from a client's.
 local base_lengths = mod:persistent_table("base_lengths")
+
+-- This player's own entries before the base length that the host's names have replaced, by lookup and index, so they
+-- can be put back. And each lookup's first replaced index.
+local replaced_entries = mod:persistent_table("replaced_entries")
+local first_replaced_index = mod:persistent_table("first_replaced_index")
 
 -- Returns the groups to fill: the levels', plus every lookup a level, the host or an earlier fill has names in.
 local function groups(host_lookups)
@@ -106,6 +115,25 @@ local function base_length(lookup_name)
 	return base_lengths[lookup_name] or #NetworkLookup[lookup_name]
 end
 
+-- Whether a name is one of this player's entries before the custom levels' names: the game's or another mod's. The
+-- host's names can sit in some of those slots for now, and the entries from there sit after the host's names.
+local function is_base_entry(lookup_name, name)
+	local first_replaced = first_replaced_index[lookup_name]
+	local index = rawget(NetworkLookup[lookup_name], name)
+
+	if index and index <= base_length(lookup_name) and not (first_replaced and index >= first_replaced) then
+		return true
+	end
+
+	for _, replaced_name in pairs(replaced_entries[lookup_name] or {}) do
+		if replaced_name == name then
+			return true
+		end
+	end
+
+	return false
+end
+
 -- Replaces the entries of a lookup from first_index on with the given names, in order.
 local function replace_entries(lookup, first_index, names)
 	for index = #lookup, first_index, -1 do
@@ -120,13 +148,48 @@ local function replace_entries(lookup, first_index, names)
 	end
 end
 
--- Puts a group's names into its lookups. An untouched lookup stays untouched while the group has no names. The lobby
--- list is what a host puts in the lobby data for the group, its names unless given.
-local function use_order(group, order, lobby_list)
+-- Fills the slots of entries that only the host has, from other mods.
+local PADDING_PREFIX = "custom_content_host_only_"
+
+-- Puts a group's names into its lookups, after the host's base length. An untouched lookup stays untouched while the
+-- group has no names. The lobby list is what a host puts in the lobby data for the group, its names unless given.
+--
+-- If the host's base is longer, the slots up to it get placeholders. If this player's base is longer, its entries past
+-- the host's base go after the names: the host doesn't have them, so it never sends their indices.
+local function use_order(group, order, lobby_list, host_base_lengths)
 	for _, lookup_name in ipairs(group.lookups) do
 		if #order > 0 or base_lengths[lookup_name] then
-			base_lengths[lookup_name] = base_length(lookup_name)
-			replace_entries(NetworkLookup[lookup_name], base_lengths[lookup_name] + 1, order)
+			local lookup = NetworkLookup[lookup_name]
+			local own_base = base_length(lookup_name)
+			local host_base = host_base_lengths and host_base_lengths[lookup_name] or own_base
+			local first_index = math.min(own_base, host_base, (first_replaced_index[lookup_name] or own_base + 1) - 1) + 1
+			local own_entries = replaced_entries[lookup_name] or {}
+			local names = {}
+
+			for index = first_index, own_base do
+				own_entries[index] = own_entries[index] or rawget(lookup, index)
+			end
+
+			for index = first_index, math.min(own_base, host_base) do
+				names[#names + 1] = own_entries[index]
+			end
+
+			for index = own_base + 1, host_base do
+				names[#names + 1] = PADDING_PREFIX .. index
+			end
+
+			for _, name in ipairs(order) do
+				names[#names + 1] = name
+			end
+
+			for index = host_base + 1, own_base do
+				names[#names + 1] = own_entries[index]
+			end
+
+			base_lengths[lookup_name] = own_base
+			replaced_entries[lookup_name] = own_entries
+			first_replaced_index[lookup_name] = first_index
+			replace_entries(lookup, first_index, names)
 		end
 	end
 
@@ -136,17 +199,13 @@ end
 -- Returns this player's dialogue blocks, sorted by level key. Each has its lobby data id and its lines, without the
 -- ones the game already has.
 local function own_dialogue_blocks()
-	local lookup = NetworkLookup.dialogues
-	local game_length = base_length("dialogues")
 	local blocks = {}
 
 	for level_key, entry in pairs(mod._registered_levels) do
 		local lines = {}
 
 		for _, name in ipairs(entry.dialogue_lines) do
-			local index = rawget(lookup, name)
-
-			if not (index and index <= game_length) then
+			if not is_base_entry("dialogues", name) then
 				lines[#lines + 1] = name
 			end
 		end
@@ -187,7 +246,7 @@ end
 
 -- Puts the host's dialogue blocks into the lookup, slot by slot. A block this player doesn't have with the same lines
 -- is filled with placeholders. This player's other blocks go after the host's.
-local function use_host_dialogue_order(host_list)
+local function use_host_dialogue_order(host_list, host_base_lengths)
 	local own_blocks = own_dialogue_blocks()
 	local own_by_id = {}
 
@@ -218,19 +277,15 @@ local function use_host_dialogue_order(host_list)
 		end
 	end
 
-	use_order(DIALOGUES_GROUP, order)
+	use_order(DIALOGUES_GROUP, order, nil, host_base_lengths)
 end
 
 -- Returns this player's names for a group, sorted, without the ones the game already has.
 local function own_order(group)
-	local first_lookup = NetworkLookup[group.lookups[1]]
-	local first_base_length = base_length(group.lookups[1])
 	local order = {}
 
 	for name in pairs(group_names(group)) do
-		local index = rawget(first_lookup, name)
-
-		if not (index and index <= first_base_length) then
+		if not is_base_entry(group.lookups[1], name) then
 			order[#order + 1] = name
 		end
 	end
@@ -319,6 +374,15 @@ mod:hook(LobbyHost, "set_lobby_data", function (func, self, lobby_data_table, ..
 	table.sort(host_lookups)
 	lobby_data_table[HOST_LOOKUPS_KEY] = table.concat(host_lookups, ",")
 
+	local host_base_lengths = {}
+
+	for lookup_name, length in pairs(base_lengths) do
+		host_base_lengths[#host_base_lengths + 1] = lookup_name .. ":" .. length
+	end
+
+	table.sort(host_base_lengths)
+	lobby_data_table[HOST_BASE_LENGTHS_KEY] = table.concat(host_base_lengths, ",")
+
 	return func(self, lobby_data_table, ...)
 end)
 
@@ -332,6 +396,13 @@ mod:hook("NetworkClient", "init", function (func, self, server_peer_id, wanted_p
 		host_lookups[lookup_name] = true
 	end
 
+	-- A host of an earlier version sends no base lengths, and its own are taken to be this player's
+	local host_base_lengths = {}
+
+	for lookup_name, length in string.gmatch(lobby_client:lobby_data(HOST_BASE_LENGTHS_KEY) or "", "([^,:]+):(%d+)") do
+		host_base_lengths[lookup_name] = tonumber(length)
+	end
+
 	table.clear(current_orders)
 
 	for _, group in ipairs(groups(host_lookups)) do
@@ -339,9 +410,9 @@ mod:hook("NetworkClient", "init", function (func, self, server_peer_id, wanted_p
 		local host_list = (key == "custom_content" or host_lookups[group.lookups[1]]) and lobby_client:lobby_data(key) or ""
 
 		if group == DIALOGUES_GROUP then
-			use_host_dialogue_order(host_list)
+			use_host_dialogue_order(host_list, host_base_lengths)
 		else
-			use_order(group, host_order(group, host_list))
+			use_order(group, host_order(group, host_list), nil, host_base_lengths)
 		end
 	end
 

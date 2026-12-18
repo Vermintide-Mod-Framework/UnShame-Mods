@@ -315,6 +315,18 @@ The host's lobby data lists the lookups it has names for under `custom_content_l
 first time it adds names to it, and later puts its names after that length, so entries a mod adds to such a lookup
 itself after that are replaced.
 
+That length, the base length, can differ between players: a mod that adds weapons or careers adds to `buff_templates`
+or `sound_events` too, and one player may have it while another doesn't. The host lists its base lengths under
+`custom_content_base_lengths`, and a client puts the host's names after the host's base length (found in a review,
+2026-12-18):
+
+- If the host's base is longer, the client fills the slots up to it with placeholders. The host's extra entries come
+  from a mod the client doesn't have.
+- If the client's base is longer, its entries past the host's base go after the host's names. The host doesn't have
+  them, so it never sends their indices. They are put back when the player hosts or joins another host. A mod that
+  keeps such an entry's index from before the move gets the wrong entry.
+- A host of an earlier version sends no base lengths, and the client takes them to be its own.
+
 The lookups have size limits, set by the network messages that carry them (see this mod's `NETWORK_LOOKUPS.md`), and a
 client's lookup holds the host's names, including slots for the ones it lacks, then its own.
 
@@ -340,6 +352,11 @@ blocks, one for each level, and the lobby data lists blocks, not lines.
 
 A player whose copy of a level has other lines than the host's gets placeholders for the host's block. The host's lines
 then don't play for them: the dialogue system logs a line it doesn't have and skips it.
+
+- [ ] To think about (the user, 2026-12-18): a line in two levels' blocks. Each block lists it, so it is in the lookup
+  twice, and its name points at the later block's slot. A host on the first level sends that slot. A client without
+  the second level has a placeholder there, so the line doesn't play for it. Each repeat also takes a slot of the
+  lookup's 16384. No levels share lines yet.
 
 ### Players missing a level
 
@@ -535,7 +552,8 @@ mission, so a custom level's scraps unlock paintings as the game's own do (the u
 own scrap achievements (`gecko_scraps_<level>_*`) are only made for the game's levels, and the counter takes its
 total from them, so a custom level's counter had none and showed "x0" in green with the check mark, as if complete. A
 custom level that spawns scraps gets the total the game's levels show, the most scraps a level counts (the last of
-`QuestSettings.scrap_count_level`, 30), so it reads "0/30". A level spawns scraps with `painting_scrap` in its `pickup_settings` and a
+`QuestSettings.scrap_count_level`, 30), so it reads "0/30". A custom level that spawns none gets no scrap counter
+(found in a review, 2026-12-18). A level spawns scraps with `painting_scrap` in its `pickup_settings` and a
 pickup spawner that allows them, and shows the counter with `loot_objectives` (`{}` for none of the others). Whether
 the modded backend gives the achievements' rewards is to check in the game.
 
@@ -616,7 +634,9 @@ below 1 or not a whole number, a part without an id or a name, a part id twice, 
 says so and the level is added without them.
 
 **Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
-achievement's id, and each part in its own, `<level key>_<id>_<part id>`. An achievement is complete when its count
+achievement's id, and each part in its own, `<level key>_<id>_<part id>`. An achievement `gates` with a part `left`
+and an achievement `gates_left` would count in the same statistic, so a level with such a pair is added without its
+achievements, with an error (found in a review, 2026-12-18). An achievement is complete when its count
 reaches its goal; one with parts counts how many of its parts have been counted. These statistics are created, kept
 and saved like the statistics for what the player beat (part 4). Their names go into the `statistics` network lookup
 with the level's other names (part 2), so the host can send them to clients.

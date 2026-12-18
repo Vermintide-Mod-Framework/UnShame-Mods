@@ -14,7 +14,8 @@ the host loads and the lobby's mission.
 The game builds the tables once when it starts, from its own settings. A mod that adds a mission, a terror event with a
 flow event, a location or a level adds entries to the end of these tables after that. The host and every client then
 need the same entries at the same indices, or an index points at the wrong thing or at nothing, and the game errors.
-Mods that add nothing to the tables don't affect this, whatever their order.
+Mods that add nothing to the tables don't affect this, whatever their order. Mods that add to them, such as weapon
+and career mods, add to some of the same tables, so the game's part can be longer for one player than another.
 
 ## How this mod handles them
 
@@ -36,6 +37,10 @@ at the host's indices:
 Only the lookups a custom level has names for are changed, so other mods' entries elsewhere stay where they are. The
 host lists its names in the lobby data, one list per lookup, and a client copies them slot by slot when it joins, with
 a placeholder for each name it doesn't have and its own extra names after the host's.
+
+Other mods can add to the same lookups, so the host also lists each lookup's length before the custom names. A client
+puts the host's names after the host's length, not its own. It fills slots for entries only the host has with
+placeholders, and moves its own entries that the host doesn't have after the host's names.
 
 The number of levels is also mixed into the lobby hash (`LobbyAux.create_network_hash`, `network/lobby_aux.lua`), so a
 mod that adds a level hides its players from everyone without it. This mod gives the hash the count from before its own

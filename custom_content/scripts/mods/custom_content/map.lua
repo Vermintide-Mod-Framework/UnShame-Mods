@@ -521,12 +521,15 @@ end
 
 -- The painting scraps counter's total comes from the level's scrap achievements, which the game only makes for its own
 -- levels, so a custom level's counter has none and shows "x0" as complete. A custom level that spawns scraps gets the
--- total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level).
+-- total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level). One that spawns none
+-- gets no counter.
 mod:hook(StartGameWindowMissionSelectionConsole, "_calculate_paint_scrap_amount", function (func, self, level_settings)
-	local custom = mod._registered_levels[level_settings.level_id]
-
-	if not custom or not spawns_painting_scraps(level_settings) then
+	if not mod._registered_levels[level_settings.level_id] then
 		return func(self, level_settings)
+	end
+
+	if not spawns_painting_scraps(level_settings) then
+		return nil
 	end
 
 	return QuestSettings.scrap_count_level[#QuestSettings.scrap_count_level]

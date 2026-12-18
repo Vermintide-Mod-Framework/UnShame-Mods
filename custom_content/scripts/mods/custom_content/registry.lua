@@ -285,6 +285,22 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 		}
 	end
 
+	-- An achievement "a" with a part "b" counts in the same statistic as an achievement "a_b"
+	local statistics = {}
+
+	for _, achievement in ipairs(achievements) do
+		for _, item in ipairs({ achievement, unpack(achievement.requirements or {}) }) do
+			if statistics[item.statistic] then
+				mod:error("Level '%s' of mod '%s' has achievements that count in the same statistic, '%s': an "
+					.. "achievement's id is the same as another's id and one of its parts' ids joined by an underscore.",
+					declared_key, owner_name, item.statistic)
+				return nil
+			end
+
+			statistics[item.statistic] = true
+		end
+	end
+
 	return achievements
 end
 
