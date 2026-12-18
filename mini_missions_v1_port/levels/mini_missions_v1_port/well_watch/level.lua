@@ -23,22 +23,13 @@ return {
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 11,
 
-	-- Counted in mini_missions_v1_port.lua
+	-- Counted in mini_missions_v1_port.lua, with a part for each difficulty
 	achievements = {
 		{
-			id = "not_on_your_watch_champion",
-			name = "achievement_vt1_not_on_your_watch_champion",
+			id = "not_on_your_watch",
+			name = "achievement_vt1_not_on_your_watch",
 			desc = "achievement_vt1_not_on_your_watch_description",
-		},
-		{
-			id = "not_on_your_watch_legend",
-			name = "achievement_vt1_not_on_your_watch_legend",
-			desc = "achievement_vt1_not_on_your_watch_description",
-		},
-		{
-			id = "not_on_your_watch_cataclysm",
-			name = "achievement_vt1_not_on_your_watch_cataclysm",
-			desc = "achievement_vt1_not_on_your_watch_description",
+			requirements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts"),
 		},
 	},
 }

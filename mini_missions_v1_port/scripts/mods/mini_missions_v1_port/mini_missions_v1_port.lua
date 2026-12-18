@@ -71,14 +71,22 @@ mod:hook_safe(AreaDamageExtension, "hot_join_sync", function (self, peer_id)
 	end
 end)
 
--- Well Watch's achievements are Vermintide 1's: winning on a difficulty or higher without a well being poisoned. They
--- were for Nightmare and Cataclysm, Vermintide 1's harder and hardest difficulties, which are Champion and Legend here.
--- Vermintide 2's Cataclysm has one of its own.
-local WELL_WATCH_ACHIEVEMENT_DIFFICULTIES = {
-	not_on_your_watch_champion = "harder",
-	not_on_your_watch_legend = "hardest",
-	not_on_your_watch_cataclysm = "cataclysm",
-}
+-- The achievements have a part for each difficulty (difficulty_parts.lua)
+local DIFFICULTY_PARTS = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts")
+
+-- Counts the parts of a level's achievement for the difficulty the game is on and the ones below it
+local function increment_difficulty_parts(level, id)
+	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
+
+	for _, part in ipairs(DIFFICULTY_PARTS) do
+		if difficulty_rank >= DifficultySettings[part.id].rank then
+			level:increment_achievement(id, part.id)
+		end
+	end
+end
+
+-- Well Watch's achievement is Vermintide 1's "Not On Your Watch": winning without a well being poisoned. Vermintide 1
+-- had it for Nightmare and Cataclysm, its harder and hardest difficulties, which are Champion and Legend here.
 
 -- Whether a well was destroyed, which poisons it. A destroyed well stays in the level with its health dead: its death is
 -- what makes the level's flow poison it. Its poison cloud is no record, since the flow turns it off after 60 seconds.
@@ -95,40 +103,9 @@ local function a_well_was_destroyed()
 	return false
 end
 
--- Waterfront's achievements are Vermintide 1's "Coordinated Assault": escaping the second warehouse within 45 seconds
--- of escaping the first, and then winning, on a difficulty or higher. Nightmare and Cataclysm are Champion and Legend
--- here, as for Well Watch, and Vermintide 2's Cataclysm has one of its own.
-local WATERFRONT_ACHIEVEMENT_DIFFICULTIES = {
-	coordinated_assault_champion = "harder",
-	coordinated_assault_legend = "hardest",
-	coordinated_assault_cataclysm = "cataclysm",
-}
+-- Waterfront's achievements: Vermintide 1's "Coordinated Assault", escaping the second warehouse within 45 seconds of
+-- escaping the first, and then winning, and "None the Wiser", winning without a patrol going for a player.
 local WATERFRONT_ESCAPE_SECONDS = 45
-
--- Waterfront's "Past the Patrols" achievements: winning on a difficulty or higher without a patrol going for a player.
-local WATERFRONT_PATROL_ACHIEVEMENT_DIFFICULTIES = {
-	past_the_patrols_champion = "harder",
-	past_the_patrols_legend = "hardest",
-	past_the_patrols_cataclysm = "cataclysm",
-}
-
--- The ids of a level's achievements whose difficulty the game is on or above, easiest first
-local function achievements_for_difficulty(achievement_difficulties)
-	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
-	local ids = {}
-
-	for id, difficulty in pairs(achievement_difficulties) do
-		if difficulty_rank >= DifficultySettings[difficulty].rank then
-			ids[#ids + 1] = id
-		end
-	end
-
-	table.sort(ids, function (a, b)
-		return DifficultySettings[achievement_difficulties[a]].rank < DifficultySettings[achievement_difficulties[b]].rank
-	end)
-
-	return ids
-end
 
 -- The level's flow starts the hidden mission waterfront_speed_run when the first warehouse collapses, and ends it when
 -- the second does. Vermintide 1's goal missions kept how long they ran, and its achievements read that. Vermintide 2's
@@ -148,16 +125,9 @@ mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
 	end
 end)
 
--- Counts a level's achievements whose difficulty the game is on or above
-local function increment_difficulty_achievements(level, achievement_difficulties)
-	for _, id in ipairs(achievements_for_difficulty(achievement_difficulties)) do
-		level:increment_achievement(id)
-	end
-end
-
--- When the second warehouse is escaped in time, the host counts the achievements the difficulty counts. As with the
--- game's own timed challenges, the game then tells each player to finish the level to complete them
--- (display_completion_ui), and keeps the counts only if the level is won.
+-- When the second warehouse is escaped in time, the host counts Coordinated Assault's parts. As with the game's own
+-- timed challenges, if that completes it, the game tells each player to finish the level (display_completion_ui), and
+-- keeps the counts only if the level is won.
 mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	if mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
 		return
@@ -166,7 +136,7 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	waterfront_speed_run.ended = Managers.time:time("game")
 
 	if warehouses_escaped_in_time() then
-		increment_difficulty_achievements(levels.waterfront, WATERFRONT_ACHIEVEMENT_DIFFICULTIES)
+		increment_difficulty_parts(levels.waterfront, "coordinated_assault")
 	end
 end)
 
@@ -187,15 +157,15 @@ mod.on_game_state_changed = function (status, state_name)
 	end
 end
 
--- When the players win, the host counts Well Watch's achievements if no well was poisoned, and Waterfront's patrol
--- achievements if no patrol went for a player.
+-- When the players win, the host counts Not On Your Watch's parts if no well was poisoned, and None the Wiser's if no
+-- patrol went for a player.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
 	local level_key = self:level_key()
 
 	if level_key == well_watch.key and not a_well_was_destroyed() then
-		increment_difficulty_achievements(well_watch, WELL_WATCH_ACHIEVEMENT_DIFFICULTIES)
+		increment_difficulty_parts(well_watch, "not_on_your_watch")
 	elseif level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
-		increment_difficulty_achievements(levels.waterfront, WATERFRONT_PATROL_ACHIEVEMENT_DIFFICULTIES)
+		increment_difficulty_parts(levels.waterfront, "none_the_wiser")
 	end
 end)
 

@@ -22,42 +22,22 @@ return {
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 12,
 
-	-- Counted in mini_missions_v1_port.lua. Vermintide 1's challenges for the level are counted when the warehouses are
-	-- escaped in time. The game then tells each player to finish the level to complete them, and keeps them only if the
-	-- level is won. The patrol ones are counted when the level is won.
+	-- Counted in mini_missions_v1_port.lua, with a part for each difficulty. Vermintide 1's challenge for the level is
+	-- counted when the warehouses are escaped in time. Once that completes it, the game tells each player to finish the
+	-- level, and keeps the count only if the level is won. None the Wiser is counted when the level is won.
 	achievements = {
 		{
-			id = "coordinated_assault_champion",
-			name = "achievement_vt1_coordinated_assault_champion",
+			id = "coordinated_assault",
+			name = "achievement_vt1_coordinated_assault",
 			desc = "achievement_vt1_coordinated_assault_description",
 			display_completion_ui = true,
+			requirements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts"),
 		},
 		{
-			id = "coordinated_assault_legend",
-			name = "achievement_vt1_coordinated_assault_legend",
-			desc = "achievement_vt1_coordinated_assault_description",
-			display_completion_ui = true,
-		},
-		{
-			id = "coordinated_assault_cataclysm",
-			name = "achievement_vt1_coordinated_assault_cataclysm",
-			desc = "achievement_vt1_coordinated_assault_description",
-			display_completion_ui = true,
-		},
-		{
-			id = "past_the_patrols_champion",
-			name = "achievement_past_the_patrols_champion",
-			desc = "achievement_past_the_patrols_description",
-		},
-		{
-			id = "past_the_patrols_legend",
-			name = "achievement_past_the_patrols_legend",
-			desc = "achievement_past_the_patrols_description",
-		},
-		{
-			id = "past_the_patrols_cataclysm",
-			name = "achievement_past_the_patrols_cataclysm",
-			desc = "achievement_past_the_patrols_description",
+			id = "none_the_wiser",
+			name = "achievement_none_the_wiser",
+			desc = "achievement_none_the_wiser_description",
+			requirements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts"),
 		},
 	},
 }

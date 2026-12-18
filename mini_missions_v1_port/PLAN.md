@@ -1279,7 +1279,7 @@ asked for each level's name, description, icon, loading screen and other meta to
   Cataclysm is Legend here, so these are for Vermintide 2's own Cataclysm (`cataclysm`, rank 6). Its higher steps
   (`cataclysm_2`, `_3`) count it too, as each achievement counts on its difficulty or higher.
 - [x] "Past the Patrols", a Waterfront achievement for Champion, Legend and Cataclysm (the user asked, 2026-12-18, not
-  Vermintide 1's): "Complete Waterfront without a patrol noticing you." The game's patrols are groups with the
+  Vermintide 1's), renamed "None the Wiser" (the user chose it): "Complete Waterfront without a patrol noticing you." The game's patrols are groups with the
   `spline_patrol` template (`ai_group_templates_patrol.lua`). Each update, a patrol checks its members' targets and
   their last attackers, and has targets once one of them sees a player or is hit by one. It then goes into combat.
   The host notes any patrol that has targets, after the template's update, and counts the achievements on the win if
@@ -1287,6 +1287,19 @@ asked for each level's name, description, icon, loading screen and other meta to
   count, as they aren't the patrols the achievement is about. The note is cleared when a level starts.
   - [ ] For the user in the game: a win with no patrol noticing completes it, and one where a patrol sees a player, or
     a player hits one, doesn't.
+- [x] Each achievement is one, with a part for each difficulty, instead of one for each difficulty (the user asked,
+  2026-12-18, for a shorter list in Okri's Challenges): Not On Your Watch, Coordinated Assault and None the Wiser, each
+  with the parts Champion, Legend and Cataclysm. The game itself keeps a separate achievement for each difficulty
+  (`bell_destroy_bell_flee_timed` and `_cata`, `achievements_outline.lua`); that was pointed out, and the user chose
+  parts. The parts are in `scripts/mods/mini_missions_v1_port/difficulty_parts.lua`: each part's id is the difficulty's
+  key in `DifficultySettings` (`harder`, `hardest`, `cataclysm`), and its name is the game's text for it. A win counts
+  the part of its difficulty and every one below it.
+  - An achievement with parts is complete only once every part is, so each completes only with a Cataclysm win.
+    Coordinated Assault's "Finish the level" message comes only when the count completes it, so also only on Cataclysm.
+  - The achievements have new ids, so their statistics are new, and counts from the old ones are left behind. Nothing
+    moves them over.
+  - [ ] For the user in the game: a Champion win ticks the Champion part only, a Cataclysm win ticks all three and
+    completes the achievement.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
