@@ -153,7 +153,7 @@ local texts = {
 		en = "Coordinated Assault (Cataclysm)",
 	},
 	achievement_vt1_coordinated_assault_description = {
-		en = "Escape the second warehouse within 45 seconds of escaping the first on Waterfront and then complete the mission.",
+		en = "Escape the second warehouse within 45 seconds of escaping the first on Waterfront.",
 	},
 	-- Waterfront's achievements for not being noticed by a patrol, not Vermintide 1's
 	achievement_past_the_patrols_champion = {
