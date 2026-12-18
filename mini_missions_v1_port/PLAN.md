@@ -1219,6 +1219,14 @@ asked for each level's name, description, icon, loading screen and other meta to
     puts that box's middle on the picture's. `ICON_SIZE` is now the solid part's longer side, 180, the size it had.
   - [x] The mark is a bit faded (the user asked, 2026-12-19): drawn 65% solid (`ICON_OPACITY`), so the pictures show
     through it, and it is partly see-through in the middle gap.
+  - [x] Squares cut from Vermintide 1's loading screens instead of the octagon map pictures, so there are no black
+    parts (the user asked, 2026-12-19, for all four from Vermintide 1's). Each loading screen is 1920 by 1080 with the
+    same stone frame; the picture inside is about 290 to 1640 across and 150 to 910 down (found from where the four
+    differ). Each square is 740 by 740 from 160 down, placed across to show what the level's map picture shows: Well
+    Watch from 630, Waterfront from 560, Wheat and Chaff from 720, Black Powder from 610. Wheat and Chaff's and Black
+    Powder's loading screens are the levels' own `loading_screen.dds`. Well Watch's and Waterfront's were replaced by
+    the user's screenshots, so Vermintide 1's are back from the repo's history as
+    `tools/vt1_loading_screen_well_watch.dds` and `_waterfront.dds`. The picture has no see-through parts now.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
