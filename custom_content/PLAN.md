@@ -627,9 +627,9 @@ below 1 or not a whole number, a part without an id or a name, a part id twice, 
 says so and the level is added without them.
 
 **Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
-achievement's id, and each part in its own, `<level key>_<id>_<part id>`. An achievement `gates` with a part `left`
-and an achievement `gates_left` would count in the same statistic, so a level with such a pair is added without its
-achievements, with an error (found in a review, 2026-12-18). An achievement is complete when its count
+achievement's id, and each part in its own, `<level key>_<id>/<part id>`. The slash keeps an achievement `gates` with
+a part `left` apart from an achievement `gates_left`. It was an underscore before 2026-12-18, so parts counted before
+then start again. An achievement is complete when its count
 reaches its goal; one with parts counts how many of its parts have been counted. These statistics are created, kept
 and saved like the statistics for what the player beat (part 4). Their names go into the `statistics` network lookup
 with the level's other names (part 2), so the host can send them to clients.
@@ -638,7 +638,7 @@ with the level's other names (part 2), so the host can send them to clients.
 
 - from the level's flow, with the game's "increment all players stats" node
   (`flow_callback_increment_all_players_stats`), given the statistic's name, `<level key>_<id>`, or
-  `<level key>_<id>_<part id>` for a part;
+  `<level key>_<id>/<part id>` for a part;
 - from Lua, with `level:increment_achievement(id)` on the level `mod.levels:add` returned, or
   `level:increment_achievement(id, part_id)` for a part. It counts for the host and sends `rpc_increment_stat` to the
   clients, as the flow node does. On a client it does nothing, so level code can call it everywhere.
@@ -857,7 +857,7 @@ Keep the game's node, and make this mod accept the short name: when the game's n
 statistic, and `<running level's key>_<name>` is one of the level's challenge statistics, count that one, on the host
 only. That is a hook on the game's `flow_callback_increment_all_players_stats`, in this mod alone, with no file for
 vmb to place. It removes the Workshop id and the client problem. It leaves the others: the node is still the game's,
-with one input for both the id and the part (`<id>_<part id>`), and a test run still needs `toolcenter.lua` to add
+with one input for both the id and the part (`<id>/<part id>`), and a test run still needs `toolcenter.lua` to add
 the statistic.
 
 ### Not checked

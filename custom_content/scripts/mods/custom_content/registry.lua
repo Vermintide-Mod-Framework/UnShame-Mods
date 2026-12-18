@@ -227,7 +227,8 @@ local function level_dialogue_lines(dialogue)
 end
 
 -- Returns an achievement's parts, each with the name of the statistic it counts in, or nil if they are wrong: each
--- part needs an id of its own and a name.
+-- part needs an id of its own and a name. The part's id goes after a slash, so an achievement "a" with a part "b" and
+-- an achievement "a_b" count in different statistics.
 local function achievement_parts(achievement_statistic, declared)
 	if type(declared) ~= "table" or #declared == 0 then
 		return nil
@@ -245,7 +246,7 @@ local function achievement_parts(achievement_statistic, declared)
 		parts[i] = {
 			id = part.id,
 			name = part.name,
-			statistic = achievement_statistic .. "_" .. part.id,
+			statistic = achievement_statistic .. "/" .. part.id,
 		}
 	end
 
@@ -283,22 +284,6 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 			requirements = parts or nil,
 			statistic = statistic,
 		}
-	end
-
-	-- An achievement "a" with a part "b" counts in the same statistic as an achievement "a_b"
-	local statistics = {}
-
-	for _, achievement in ipairs(achievements) do
-		for _, item in ipairs({ achievement, unpack(achievement.requirements or {}) }) do
-			if statistics[item.statistic] then
-				mod:error("Level '%s' of mod '%s' has achievements that count in the same statistic, '%s': an "
-					.. "achievement's id is the same as another's id and one of its parts' ids joined by an underscore.",
-					declared_key, owner_name, item.statistic)
-				return nil
-			end
-
-			statistics[item.statistic] = true
-		end
 	end
 
 	return achievements
