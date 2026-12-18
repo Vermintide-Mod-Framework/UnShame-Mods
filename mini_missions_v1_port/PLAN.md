@@ -1194,6 +1194,11 @@ asked for each level's name, description, icon, loading screen and other meta to
   `port_level_images.py` (red_moon_inn/tools), made 180 by 180 and given the test level's octagon. The uvs are from the
   game's compiled `gui_level_images_console_atlas`: the released source code's are for another layout and cut out
   other levels' pictures.
+- [x] The Workshop picture, `item_preview.png` (the user asked, 2026-12-18): 512 by 512, the five map pictures at 200
+  by 200 on a dark background (0e0e0e), four in the corners 12 px from the edges and one in the middle, which meets
+  the others along the diagonals. They go in Vermintide 1's map order: Black Powder and Man the Ramparts at the top,
+  Wheat and Chaff in the middle, Well Watch and Waterfront at the bottom. Made with ffmpeg from the levels'
+  `level_image.png`. It replaces vmb's placeholder, and isn't on the Workshop until the mod is uploaded again.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of
