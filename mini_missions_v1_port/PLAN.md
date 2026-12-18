@@ -805,6 +805,16 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   game's in `world.level`. The hot join counters don't start it, so a player joining doesn't bring more.
 - [x] For the user in the editor: reload Waterfront before saving it again.
 - [x] For the user in the game: a Chaos warrior after each support and each barrel.
+- [x] The user saw these Chaos warriors stand without going for the players, some of them on roofs (2026-12-18).
+  `spawn_special` puts its enemy on any hidden navmesh point 10 to 30 m away, roofs included
+  (`SpecialsPacing.get_special_spawn_pos`), and spawns it as a lone enemy. A Chaos warrior that isn't in a horde only
+  takes a target within 12 m (`detection_radius`, with `ignore_targets_outside_detection_radius`) or one that hits it
+  (`pick_rat_ogre_target_with_weights`). Specials go for the players from anywhere, as their own perception sees all of
+  them. The event is now an `event_horde` of the level's horde `waterfront_chaos_warrior` (one Chaos warrior on every
+  difficulty, in the level's `conflict_settings.lua`), with no spawners named and no horde music. The game then sends
+  it from a hidden spawner 10 to 35 m from the players as a horde enemy, which targets any player, as the warehouse's
+  elite squads come. The waterfront suite checked that a Chaos warrior from each hidden spawner lives.
+- [ ] For the user in the game: the Chaos warrior after each support and each barrel comes for the players.
 - [x] A test suite for the spawners, `waterfront` (`tests/waterfront.lua`, run with `/test waterfront`), as the user asked
   (2026-12-17): the hidden spawners have the navmesh where they put enemies, a clan rat from every spawner and a Chaos
   warrior from every hidden spawner and the shipyard's live for 15 s. Its enemies are kept from the game's despawn of

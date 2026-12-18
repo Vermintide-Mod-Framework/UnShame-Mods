@@ -12,6 +12,7 @@ return {
 	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
+	conflict_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/conflict_settings"),
 	dialogue = mod:dofile("levels/mini_missions_v1_port/waterfront/dialogue"),
 
 	-- true keeps the level off the map

@@ -724,13 +724,15 @@ local terror_events = {
 			breed_name = END_MONSTERS,
 		}
 	},
-	-- Not Vermintide 1's: a Chaos warrior out of sight near the players. The flow starts it for each support broken in
-	-- the shipyard and each barrel placed in the warehouse.
+	-- Not Vermintide 1's: a Chaos warrior for each support broken in the shipyard and each barrel placed in the
+	-- warehouse, which the flow starts it for. It comes as a horde of one (conflict_settings.lua) that names no spawners,
+	-- so it comes from a hidden spawner 10 to 35 m from the players and goes for them, as the elite squads do. With no
+	-- horde music.
 	waterfront_objective_chaos_warrior = {
 		{
-			"spawn_special",
-			amount = 1,
-			breed_name = "chaos_warrior"
+			"event_horde",
+			composition_type = "waterfront_chaos_warrior",
+			horde_silent = true
 		}
 	},
 	-- Not Vermintide 1's: a patrol on each of the event routes event_1 and event_2. The flow starts it when the level
