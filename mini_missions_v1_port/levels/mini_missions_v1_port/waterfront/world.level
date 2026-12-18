@@ -5066,6 +5066,15 @@ editor_metadata = {
 				FromNode = "4d1c7486-918a-5dd8-b8ed-570aaa09173e"
 				Id = "2682353b-16e6-5ba7-a60e-3bc4f1374e7f"
 				Priority = 0
+				ToItem = "In"
+				ToNode = "166038fc-5c4d-47f4-9118-23f8139be744"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "166038fc-5c4d-47f4-9118-23f8139be744"
+				Id = "d7485a12-c4ac-48e3-83f7-70b0ff6af85e"
+				Priority = 0
 				ToItem = "Increase"
 				ToNode = "95335959-ec17-59e9-9b58-021a7bba2531"
 			}
@@ -9574,6 +9583,7 @@ editor_metadata = {
 					"995da41a-4931-57c0-9876-e6358c6ab191"
 					"981d2f4a-b298-5de0-9c3e-66050dc55518"
 					"4d1c7486-918a-5dd8-b8ed-570aaa09173e"
+					"166038fc-5c4d-47f4-9118-23f8139be744"
 					"b7b6c69a-cf38-5d87-9c10-7a03a5831985"
 					"67296cb1-fb7d-577d-a71e-a43a9cc8b2e6"
 					"4c98103e-e42f-51ff-a195-69af009bc132"
@@ -14101,6 +14111,22 @@ editor_metadata = {
 				}
 				Time = {
 					Value = 7
+				}
+				Width = 160
+			}
+			{
+				Class = "Stingray.Flow.Delay"
+				Id = "166038fc-5c4d-47f4-9118-23f8139be744"
+				In = {
+				}
+				NodeLocation = {
+					X = 16860
+					Y = 5800
+				}
+				Out = {
+				}
+				Time = {
+					Value = 10
 				}
 				Width = 160
 			}
@@ -490267,6 +490293,27 @@ flow = {
 					}
 					{
 						event = 0
+						id = "166038fc-5c4d-47f4-9118-23f8139be744:0"
+						node = "166038fc-5c4d-47f4-9118-23f8139be744"
+					}
+				]
+			}
+			type = "delay"
+			variable_values = {
+				time = 7
+			}
+		}
+		{
+			id = "166038fc-5c4d-47f4-9118-23f8139be744"
+			in_variables = {
+				time = {
+					type = "float"
+				}
+			}
+			out_events = {
+				out = [
+					{
+						event = 0
 						id = "95335959-ec17-59e9-9b58-021a7bba2531:0"
 						node = "95335959-ec17-59e9-9b58-021a7bba2531"
 					}
@@ -490274,7 +490321,7 @@ flow = {
 			}
 			type = "delay"
 			variable_values = {
-				time = 7
+				time = 10
 			}
 		}
 		{

@@ -892,8 +892,15 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     starts the event it began from, here `docks_end_event`, so `docks_end_waves` starting itself had no end. The waves
     now start again from a `run_func` step that calls `ConflictDirector.start_terror_event`, as the flow's Force Terror
     Event node does. The search doesn't follow it, and looks through `docks_end_waves` on its own anyway.
+  - [x] The wait is in the flow instead, with no code of the mod's own (the user asked, 2026-12-18). The first start
+    and every restart go through the same Force Terror Event node, so the event itself couldn't wait only the first
+    time. The delay node that starts the ferry (7 s, `4d1c7486`) now goes to the hordes' counter through a new 10 s
+    Delay node (`166038fc`), so only the first start waits. `docks_end_event` is the waves again, as before, and ends
+    with `docks_end_event_done`, which the flow turns into the next start. `docks_end_waves`, `regroup_delay` and the
+    `run_func` step are gone. Changed in both the editor's flow and the game's in `world.level`.
 - [ ] For the user in the editor: reload Waterfront before saving it again.
-- [ ] For the user in the game: the ferry's hordes start with the ferry, wherever the players wait.
+- [ ] For the user in the game: the ferry's hordes start 20 s after the second area collapses, wherever the players
+  wait, and keep coming with no gap.
 
 ## Wheat and Chaff
 
