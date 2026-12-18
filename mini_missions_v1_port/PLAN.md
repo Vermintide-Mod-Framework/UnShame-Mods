@@ -884,8 +884,14 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   areas and the volume that stops them. Changed in both the editor's flow and the game's in `world.level`.
 - [x] 20 s to regroup before the ferry's first horde, as the user asked (2026-12-18). `docks_end_event` now waits
   `regroup_delay` (10 s, as the ferry starts 10 s after the collapse) and starts `docks_end_waves`, the waves it had.
-  The waves start themselves again with `start_event` when they end, so only the first start waits. They no longer send
+  The waves start themselves again when they end, so only the first start waits. They no longer send
   `docks_end_event_done`, so the flow's counter that restarted them only counts the first start now.
+  - [x] That crashed the level's loading with a stack overflow (the user's run of 2026-12-18): the waves started
+    themselves with a `start_event` step. When a level loads, the game looks through each of its terror events for the
+    breeds to load, following `start_event` steps (`ConflictUtils.add_breeds_from_event`). It only skips a step that
+    starts the event it began from, here `docks_end_event`, so `docks_end_waves` starting itself had no end. The waves
+    now start again from a `run_func` step that calls `ConflictDirector.start_terror_event`, as the flow's Force Terror
+    Event node does. The search doesn't follow it, and looks through `docks_end_waves` on its own anyway.
 - [ ] For the user in the editor: reload Waterfront before saving it again.
 - [ ] For the user in the game: the ferry's hordes start with the ferry, wherever the players wait.
 

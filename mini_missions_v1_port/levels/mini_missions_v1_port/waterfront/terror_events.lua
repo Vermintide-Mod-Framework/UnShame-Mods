@@ -669,9 +669,14 @@ local terror_events = {
 			"delay",
 			duration = CONFIG.spice_delay
 		},
+		-- Starts the waves again as the flow's Force Terror Event node does. A start_event step can't: when a level loads,
+		-- the game follows start_event steps to find the breeds to load, and one that starts its own event made that
+		-- endless and crashed the loading.
 		{
-			"start_event",
-			start_event_name = "docks_end_waves"
+			"run_func",
+			func = function ()
+				Managers.state.conflict:start_terror_event("docks_end_waves")
+			end
 		}
 	},
 	-- The ferry's specials and three monsters. The globadiers, then the ratling gunners, then the monsters, one at a time.
