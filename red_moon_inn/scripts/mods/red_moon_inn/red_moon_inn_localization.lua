@@ -16,7 +16,10 @@ return {
 		en = "You cannot be in The Red Moon Inn with the mod disabled. Enable it and rejoin.",
 	},
 	reload_blocked = {
-		en = "Mods can't be reloaded in The Red Moon Inn.",
+		en = "Only the host can reload mods in The Red Moon Inn.",
+	},
+	reload_in_keep = {
+		en = "Going to The Keep to reload mods, then back to The Red Moon Inn.",
 	},
 	not_in_inn = {
 		en = "You are not in The Red Moon Inn.",

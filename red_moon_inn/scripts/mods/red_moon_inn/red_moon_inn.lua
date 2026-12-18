@@ -80,8 +80,14 @@ local function replaces_keep()
 	return mod:is_enabled() and mod:get("replace_keep")
 end
 
+-- A reload of the mods in the inn goes through the keep (see the _reload_mods hook). Its step is kept here, as the
+-- reload makes the mod again: "to_keep" while the host goes to the keep, "reloading" while the mods reload there.
+local reload_trip = mod:persistent_table("reload_trip")
+
 local function redirect(level_key)
-	if KEEP_KEYS[level_key] and replaces_keep() then
+	if KEEP_KEYS[level_key] and reload_trip.step == "to_keep" then
+		return level_key
+	elseif KEEP_KEYS[level_key] and replaces_keep() then
 		return INN_KEY
 	elseif level_key == INN_KEY and not replaces_keep() then
 		return AdventureMechanism.get_starting_level()
@@ -167,14 +173,22 @@ for _, interaction_type in ipairs({ "forge_access", "loot_access" }) do
 	end)
 end
 
--- Reloading mods unloads this mod's package, which contains the inn's level. Doing that in the inn would crash the game,
--- so reloading is blocked there.
+-- Reloading mods unloads this mod's package, which contains the inn's level. Doing that in the inn would crash the game.
+-- So the host goes to the keep, reloads the mods there and comes back. A client can't take the party along, so a client
+-- can't reload in the inn.
 mod:hook(ModManager, "_reload_mods", function (func, self, ...)
 	local handler = Managers.level_transition_handler
 
 	if handler and handler:get_current_level_key() == INN_KEY then
 		self._reload_requested = false
-		mod:echo(mod:localize("reload_blocked"))
+
+		if Managers.player.is_server and Managers.state.game_mode then
+			reload_trip.step = "to_keep"
+			mod:echo(mod:localize("reload_in_keep"))
+			Managers.state.game_mode:start_specific_level(Managers.backend:get_level_variation_data().hub_level or "inn_level")
+		else
+			mod:echo(mod:localize("reload_blocked"))
+		end
 
 		return
 	end
@@ -188,9 +202,19 @@ local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 -- loaded, so it can be anywhere in the load order.
 local add_development = mod:dofile("scripts/mods/red_moon_inn/development")
 
+-- Custom Missions Support adds the inn again when all mods are loaded, before this runs, as it loads first.
 mod.on_all_mods_loaded = function ()
 	if get_mod("dev_tools") then
 		add_development(INN_KEY, rooms)
+	end
+
+	-- Back to the inn after a reload in the keep
+	if reload_trip.step == "reloading" then
+		reload_trip.step = nil
+
+		if Managers.player.is_server and Managers.state.game_mode then
+			Managers.state.game_mode:start_specific_level(INN_KEY)
+		end
 	end
 end
 
@@ -230,6 +254,16 @@ end)
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
 		rooms.forget()
+	end
+
+	-- In the keep on the way to a reload, the mods reload. Anywhere else, the trip is over.
+	if state_name == "StateIngame" and status == "enter" and reload_trip.step == "to_keep" then
+		if KEEP_KEYS[Managers.level_transition_handler:get_current_level_key()] then
+			reload_trip.step = "reloading"
+			Managers.mod._reload_requested = true
+		else
+			reload_trip.step = nil
+		end
 	end
 end
 

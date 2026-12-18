@@ -146,6 +146,13 @@ own copy of a door unit, with the interaction and an outline:
   `INN_REPLACEMENTS` places them when the inn is converted again. For the user in the editor: reload each level and save;
   for the inn, generate its nav mesh and bake Umbra first. Then check them in the game.
 - [x] Building the mod: `vmb generate` lists the game files the mod uses, and `vmb build` builds it with them.
+- [x] Reloading mods in the inn (the user asked, 2026-12-18). A reload unloads the mod's package, which has the inn's
+  level, so it used to be blocked in the inn. Now the host goes to the keep, the mods reload there, and the host comes
+  back to the inn. The step of the trip is kept in a persistent table, as the reload makes the mod again. The keep is
+  the hub of the current event (`hub_level`), and the inn lets it load while on the way. A level of the mod's own can't
+  be the stop between, as its package unloads too. A client can't take the party along, so a client still can't reload
+  in the inn.
+- [ ] For the user in the game: reload mods in the inn as host, alone and with a client.
 
 ## Order
 
