@@ -29,6 +29,7 @@ return {
 			id = "not_on_your_watch",
 			name = "achievement_vt1_not_on_your_watch",
 			desc = "achievement_vt1_not_on_your_watch_description",
+			display_completion_ui = true,
 			requirements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts"),
 		},
 	},

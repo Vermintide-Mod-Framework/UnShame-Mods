@@ -24,7 +24,8 @@ return {
 
 	-- Counted in mini_missions_v1_port.lua, with a part for each difficulty. Vermintide 1's challenge for the level is
 	-- counted when the warehouses are escaped in time. Once that completes it, the game tells each player to finish the
-	-- level, and keeps the count only if the level is won. None the Wiser is counted when the level is won.
+	-- level, and keeps the count only if the level is won. None the Wiser is counted when the level is won, and gets the
+	-- same message once that completes it.
 	achievements = {
 		{
 			id = "coordinated_assault",
@@ -37,6 +38,7 @@ return {
 			id = "none_the_wiser",
 			name = "achievement_none_the_wiser",
 			desc = "achievement_none_the_wiser_description",
+			display_completion_ui = true,
 			requirements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts"),
 		},
 	},

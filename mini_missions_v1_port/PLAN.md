@@ -1314,6 +1314,12 @@ asked for each level's name, description, icon, loading screen and other meta to
     moves them over.
   - [ ] For the user in the game: a Champion win ticks the Champion part only, a Cataclysm win ticks all three and
     completes the achievement.
+- [x] Not On Your Watch and None the Wiser have `display_completion_ui` too (the user asked, 2026-12-18), as the game's
+  own level challenges do, even those it counts when the level is won (`bogenhafen_slum_no_ratling_damage`, through
+  `evaluate_end_of_level_achievements`). The game then posts "'%s' objectives achieved. Finish the level to complete
+  the challenge." to each player when the win's count completes it. With parts, that is only the win that ticks the
+  last part, so Champion and Legend wins post nothing.
+  - [ ] For the user in the game: the message on the win that completes each.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
