@@ -1326,6 +1326,14 @@ asked for each level's name, description, icon, loading screen and other meta to
   then are back; None the Wiser's are new (`none_the_wiser_champion` and so on).
   - [ ] For the user in the game: a Champion win completes the Champion one and posts its message, a Cataclysm win all
     three.
+- [x] None the Wiser never counted (the user's run of 2026-12-18 on Cataclysm, won with no message). The wins were
+  counted in a hook on `GameModeManager.complete_level`, which only the flow's complete level node calls (Well Watch's
+  coach). Waterfront is won by boarding the ferry, its End of Level Area: `GameModeAdventure.evaluate_end_conditions`
+  returns "won" from `update_end_level_areas()` and never calls `complete_level`. Both are now counted in a hook on
+  `GameModeAdventure.ended`, which the host's `GameModeManager.server_update` calls once for every ending, with its
+  reason, before it tells the clients and before anyone saves.
+  - [ ] For the user in the game: None the Wiser on a Waterfront win with no patrol noticing, and Not On Your Watch
+    still on a Well Watch win.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it

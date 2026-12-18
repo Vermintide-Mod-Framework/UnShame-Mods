@@ -495,10 +495,9 @@ local function game_time()
 end
 
 -- Sets up a scenario at the closed coach: finds the coach, sends the level the event that starts escape_wagon, and stands in
--- for the game mode manager's complete_level on the object itself. Mini-Missions hooks it for the achievements, and a mod
--- may hook a function only once. The stand-in does what the game's does except winning the game: it sends the end areas
--- their lua_level_completed_triggered event, once. Then it turns the coach's end area off, which stops the countdown, and
--- notes the time. Everything is put back after the scenario. Returns the coach and the list of completion times.
+-- for the game mode manager's complete_level on the object itself. The stand-in does what the game's does except
+-- winning the game: it sends the end areas their lua_level_completed_triggered event, once. Then it turns the coach's
+-- end area off, which stops the countdown, and notes the time. Everything is put back after the scenario. Returns the coach and the list of completion times.
 local function at_the_coach(t)
 	local completions = {}
 	local coach = t.on_main_thread(function ()
