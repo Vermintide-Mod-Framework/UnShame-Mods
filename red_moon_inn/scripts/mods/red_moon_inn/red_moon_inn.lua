@@ -25,10 +25,32 @@ local KEEP_KEYS = {
 	inn_level_sonnstill = true,
 }
 
--- Keep lines that don't fit the inn, by their dialogue and line. Lohner says the keep is more defensible than the Red Moon.
+-- Keep lines that don't fit the inn, by their dialogue and line
 local DROPPED_LINES = {
-	nik_keep_idle_pool_02 = { "nik_hub_idle_12" },
+	-- Lohner on throwing practice dummies off the mountain
+	nik_keep_idle_pool_01 = { "nik_keep_idle_10" },
+	-- Lohner on preferring the Red Moon, and on the keep being more defensible than it
+	nik_keep_idle_pool_02 = { "nik_hub_idle_06", "nik_hub_idle_12" },
 }
+
+-- Keep dialogues that don't fit the inn, by the name of the rule that starts them: Lohner's first welcome to the keep, and
+-- the banter about singing at night, where Bardin asks whether the keep is haunted
+local DROPPED_RULES = {
+	nik_hub_welcome = true,
+	nik_greeting_first_time = true,
+	pes_we_backstory_three_01 = true,
+}
+
+-- Whether the dialogue system is loading the inn's dialogue files
+local loading_inn_dialogue = false
+
+mod:hook("TagQueryDatabase", "define_rule", function (func, self, rule_definition, ...)
+	if loading_inn_dialogue and DROPPED_RULES[rule_definition.name] then
+		return
+	end
+
+	return func(self, rule_definition, ...)
+end)
 
 -- The lines of a dialogue are parallel lists, with their counts in fields ending in _n
 local LINE_LISTS = { "dialogue_animations", "face_animations", "localization_strings", "sound_events", "sound_events_duration" }
@@ -58,8 +80,12 @@ end
 -- The inn has the keep's dialogue files (dialogue.lua). Some lines check whether the current level is the keep, so the
 -- dialogue system is told that it is. The dialogue system loads its own copy of the files, so dropping lines here
 -- leaves the keep's as they are.
-mod:hook("DialogueSystem", "init", function (func, self, ...)
-	func(self, ...)
+mod:hook("DialogueSystem", "init", function (func, self, entity_system_creation_context, ...)
+	loading_inn_dialogue = entity_system_creation_context.startup_data.level_key == INN_KEY
+
+	func(self, entity_system_creation_context, ...)
+
+	loading_inn_dialogue = false
 
 	if self._global_context.current_level == INN_KEY then
 		self._global_context.current_level = "inn_level"
