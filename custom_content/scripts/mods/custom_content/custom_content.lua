@@ -37,7 +37,7 @@ local mod = get_mod("custom_content")
 -- The icon is one of the game's achievement icons; without one, the book shows the level's map picture. The host counts
 -- one for every player in the game with my_level:increment_achievement("no_deaths"), or a part with
 -- my_level:increment_achievement("gates", "left"), or from the level's flow with the game's "increment all players
--- stats" node and the statistic "<level key>_<id>", or "<level key>_<id>_<part id>" for a part, such as
+-- stats" node and the statistic "<level key>_<id>", or "<level key>_<id>/<part id>" for a part, such as
 -- "3846702734_my_level_no_deaths". As with the game's own, a count is kept only if the level is won. With
 -- display_completion_ui, an achievement counted to its goal during the level makes the game tell each player who
 -- hasn't completed it to finish the level to complete it.
