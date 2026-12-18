@@ -145,8 +145,40 @@ end)
 -- patrols to the game too, but not the patrols the achievement means.
 local a_patrol_went_for_a_player = false
 
+-- A patrol's target for the log: the player's name, with "bot" for a bot, and whether it hit one of the patrol
+local function describe_patrol_target(group, target)
+	local owner = Managers.player:owner(target)
+	local name = owner and (owner:name() .. (owner.bot_player and " (bot)" or "")) or tostring(target)
+
+	for i = 1, group.num_indexed_members do
+		local blackboard = BLACKBOARDS[group.indexed_members[i]]
+
+		if blackboard and blackboard.previous_attacker == target then
+			return name .. ", who hit it"
+		end
+	end
+
+	return name .. ", seen"
+end
+
 mod:hook_safe(AIGroupTemplates.spline_patrol, "update", function (world, nav_world, group)
 	if group.has_targets and group.group_type ~= "roaming_patrol" then
+		-- The log says which patrol went for whom first, to tell why None the Wiser didn't count
+		if not a_patrol_went_for_a_player then
+			local targets = {}
+
+			for target in pairs(group.target_units) do
+				targets[#targets + 1] = describe_patrol_target(group, target)
+			end
+
+			local first_member = group.indexed_members[1]
+			local position = first_member and POSITION_LOOKUP[first_member]
+
+			mod:info("A patrol (%s, %d members, at %s) went for: %s", group.group_type, group.num_indexed_members,
+				position and string.format("%.1f %.1f %.1f", position.x, position.y, position.z) or "no position",
+				table.concat(targets, "; "))
+		end
+
 		a_patrol_went_for_a_player = true
 	end
 end)

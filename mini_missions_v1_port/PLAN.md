@@ -1326,6 +1326,15 @@ asked for each level's name, description, icon, loading screen and other meta to
   then are back; None the Wiser's are new (`none_the_wiser_champion` and so on).
   - [ ] For the user in the game: a Champion win completes the Champion one and posts its message, a Cataclysm win all
     three.
+- [ ] None the Wiser didn't count in the user's run of 2026-12-18 (Cataclysm, won with no message). Not the ferry's
+  ending: Custom Missions turns every end area of a custom level into a countdown that calls
+  `GameModeManager.complete_level` (`ending.lua`), the ferry's as the coach's, so the hook there runs. A change that
+  counted wins in `GameModeAdventure.ended` instead, on the idea that the ferry skipped `complete_level`, was reverted.
+  Most likely a patrol got a target: in that run `/spawns` was turned off and on, and patrols held while spawns were off
+  spawned when they came back; a bot that hits a patrol counts too. The mod now logs the first patrol that goes for
+  someone in a level, its group type, size and place, and each target with whether it hit the patrol
+  ("A patrol (...) went for: ...", in the console log).
+  - [ ] For the user in the game: a Waterfront win with no patrol noticing, then the log line if it doesn't count.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
