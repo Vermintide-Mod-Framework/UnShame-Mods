@@ -27,6 +27,9 @@ local CONFIG = {
 	-- Delays, in seconds
 	step_delay = 5, -- between spawning a wave and waiting for it
 	spice_delay = { 4, 7 }, -- between a wave's wait and its spice wave
+	-- Between the ferry's start and its first wave. The ferry starts 10 s after the second area collapses, so the players
+	-- have 20 s to regroup.
+	regroup_delay = 10,
 	-- The ferry's monster event starts 6 s into the trip of 240 s. These delays bring the ratling gunners at 60 s and
 	-- the monsters at 120 s, halfway.
 	ratling_gunners_delay = 54, -- between the globadiers and the ratling gunners
@@ -555,10 +558,21 @@ local terror_events = {
 			flow_event_name = "docks_extra_spice_event_done"
 		}
 	},
-	-- The ferry's waves. The flow starts this again each time it ends, until the level ends. Three waves: rats with
+	-- The flow starts this with the ferry. It gives the players time to regroup, then starts the ferry's waves.
+	docks_end_event = {
+		{
+			"delay",
+			duration = CONFIG.regroup_delay
+		},
+		{
+			"start_event",
+			start_event_name = "docks_end_waves"
+		}
+	},
+	-- The ferry's waves. They start again each time they end, until the level ends. Three waves: rats with
 	-- stormvermin, rats with shields, and rats with a Chaos wave and berzerkers. The waves name no spawners, so the game
 	-- sends them from spawners near the players.
-	docks_end_event = {
+	docks_end_waves = {
 		{
 			"set_master_event_running",
 			name = "docks_ending"
@@ -656,8 +670,8 @@ local terror_events = {
 			duration = CONFIG.spice_delay
 		},
 		{
-			"flow_event",
-			flow_event_name = "docks_end_event_done"
+			"start_event",
+			start_event_name = "docks_end_waves"
 		}
 	},
 	-- The ferry's specials and three monsters. The globadiers, then the ratling gunners, then the monsters, one at a time.

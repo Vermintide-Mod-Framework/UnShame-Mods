@@ -882,6 +882,10 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   (2.8, -31.6) for the warehouse, and the hordes came once a player had walked through both. Now the hordes start with
   the ferry, from the same delay node that starts the ferry's story. The exit triggers still start the waves between the
   areas and the volume that stops them. Changed in both the editor's flow and the game's in `world.level`.
+- [x] 20 s to regroup before the ferry's first horde, as the user asked (2026-12-18). `docks_end_event` now waits
+  `regroup_delay` (10 s, as the ferry starts 10 s after the collapse) and starts `docks_end_waves`, the waves it had.
+  The waves start themselves again with `start_event` when they end, so only the first start waits. They no longer send
+  `docks_end_event_done`, so the flow's counter that restarted them only counts the first start now.
 - [ ] For the user in the editor: reload Waterfront before saving it again.
 - [ ] For the user in the game: the ferry's hordes start with the ferry, wherever the players wait.
 
