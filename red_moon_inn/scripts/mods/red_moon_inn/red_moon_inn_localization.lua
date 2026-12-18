@@ -18,8 +18,8 @@ return {
 	reload_blocked = {
 		en = "Only the host can reload mods in The Red Moon Inn.",
 	},
-	reload_in_keep = {
-		en = "Going to The Keep to reload mods, then back to The Red Moon Inn.",
+	reload_in_hub = {
+		en = "Going to the Chaos Wastes to reload mods, then back to The Red Moon Inn.",
 	},
 	not_in_inn = {
 		en = "You are not in The Red Moon Inn.",

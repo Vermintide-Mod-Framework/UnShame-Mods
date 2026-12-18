@@ -147,11 +147,15 @@ own copy of a door unit, with the interaction and an outline:
   for the inn, generate its nav mesh and bake Umbra first. Then check them in the game.
 - [x] Building the mod: `vmb generate` lists the game files the mod uses, and `vmb build` builds it with them.
 - [x] Reloading mods in the inn (the user asked, 2026-12-18). A reload unloads the mod's package, which has the inn's
-  level, so it used to be blocked in the inn. Now the host goes to the keep, the mods reload there, and the host comes
-  back to the inn. The step of the trip is kept in a persistent table, as the reload makes the mod again. The keep is
-  the hub of the current event (`hub_level`), and the inn lets it load while on the way. A level of the mod's own can't
-  be the stop between, as its package unloads too. A client can't take the party along, so a client still can't reload
-  in the inn.
+  level, so it used to be blocked in the inn. Now the host goes to the Chaos Wastes hub (`morris_hub`), the mods reload
+  there, and the host comes back to the inn. The step of the trip is kept in a persistent table, as the reload makes
+  the mod again. A level of the mod's own can't be the stop between, as its package unloads too.
+  - The keep was the stop at first. The user chose the Chaos Wastes hub instead, as it is much smaller (2026-12-18):
+    its `world.level` in the Content is 1.9 MB to the keep's 13.4 MB, and its packages are `inn_dependencies`, which
+    the inn loads too, and its own. Going there switches the game from Adventure to Chaos Wastes, as the keep's Chaos
+    Wastes portal does, and coming back switches it back. Bots leave in that hub (`no_bots_allowed`) and come back in
+    the inn. The Chaos Wastes map (`dlc_morris_map`) is smaller still, but its game mode reads the current expedition.
+  - A client can't take the party along, so a client still can't reload in the inn.
 - [ ] For the user in the game: reload mods in the inn as host, alone and with a client.
 
 ## Order

@@ -106,14 +106,8 @@ local function replaces_keep()
 	return mod:is_enabled() and mod:get("replace_keep")
 end
 
--- A reload of the mods in the inn goes through the keep (see the _reload_mods hook). Its step is kept here, as the
--- reload makes the mod again: "to_keep" while the host goes to the keep, "reloading" while the mods reload there.
-local reload_trip = mod:persistent_table("reload_trip")
-
 local function redirect(level_key)
-	if KEEP_KEYS[level_key] and reload_trip.step == "to_keep" then
-		return level_key
-	elseif KEEP_KEYS[level_key] and replaces_keep() then
+	if KEEP_KEYS[level_key] and replaces_keep() then
 		return INN_KEY
 	elseif level_key == INN_KEY and not replaces_keep() then
 		return AdventureMechanism.get_starting_level()
@@ -200,8 +194,14 @@ for _, interaction_type in ipairs({ "forge_access", "loot_access" }) do
 end
 
 -- Reloading mods unloads this mod's package, which contains the inn's level. Doing that in the inn would crash the game.
--- So the host goes to the keep, reloads the mods there and comes back. A client can't take the party along, so a client
--- can't reload in the inn.
+-- So the host goes to the Chaos Wastes hub, reloads the mods there and comes back. It is a much smaller level than the
+-- keep. A client can't take the party along, so a client can't reload in the inn.
+local RELOAD_LEVEL_KEY = "morris_hub"
+
+-- The step of the trip, kept here as the reload makes the mod again: "to_hub" while the host goes to the hub,
+-- "reloading" while the mods reload there.
+local reload_trip = mod:persistent_table("reload_trip")
+
 mod:hook(ModManager, "_reload_mods", function (func, self, ...)
 	local handler = Managers.level_transition_handler
 
@@ -209,9 +209,9 @@ mod:hook(ModManager, "_reload_mods", function (func, self, ...)
 		self._reload_requested = false
 
 		if Managers.player.is_server and Managers.state.game_mode then
-			reload_trip.step = "to_keep"
-			mod:echo(mod:localize("reload_in_keep"))
-			Managers.state.game_mode:start_specific_level(Managers.backend:get_level_variation_data().hub_level or "inn_level")
+			reload_trip.step = "to_hub"
+			mod:echo(mod:localize("reload_in_hub"))
+			Managers.state.game_mode:start_specific_level(RELOAD_LEVEL_KEY)
 		else
 			mod:echo(mod:localize("reload_blocked"))
 		end
@@ -234,7 +234,7 @@ mod.on_all_mods_loaded = function ()
 		add_development(INN_KEY, rooms)
 	end
 
-	-- Back to the inn after a reload in the keep
+	-- Back to the inn after a reload in the hub
 	if reload_trip.step == "reloading" then
 		reload_trip.step = nil
 
@@ -282,9 +282,9 @@ mod.on_game_state_changed = function (status, state_name)
 		rooms.forget()
 	end
 
-	-- In the keep on the way to a reload, the mods reload. Anywhere else, the trip is over.
-	if state_name == "StateIngame" and status == "enter" and reload_trip.step == "to_keep" then
-		if KEEP_KEYS[Managers.level_transition_handler:get_current_level_key()] then
+	-- In the hub on the way to a reload, the mods reload. Anywhere else, the trip is over.
+	if state_name == "StateIngame" and status == "enter" and reload_trip.step == "to_hub" then
+		if Managers.level_transition_handler:get_current_level_key() == RELOAD_LEVEL_KEY then
 			reload_trip.step = "reloading"
 			Managers.mod._reload_requested = true
 		else
