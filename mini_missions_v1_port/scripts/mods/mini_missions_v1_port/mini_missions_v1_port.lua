@@ -158,15 +158,9 @@ mod.on_game_state_changed = function (status, state_name)
 end
 
 -- When the players win, the host counts Not On Your Watch if no well was poisoned, and None the Wiser if no patrol went
--- for a player. The host's game mode ends every level here, before it tells the clients and before anyone saves. A win
--- by the flow's complete level node and one by an end of level area, such as Waterfront's ferry, both end here; only
--- the first goes through GameModeManager.complete_level.
-mod:hook_safe("GameModeAdventure", "ended", function (self, reason)
-	if reason ~= "won" then
-		return
-	end
-
-	local level_key = Managers.state.game_mode:level_key()
+-- for a player.
+mod:hook_safe("GameModeManager", "complete_level", function (self)
+	local level_key = self:level_key()
 
 	if level_key == well_watch.key and not a_well_was_destroyed() then
 		increment_difficulty_achievements(well_watch, "not_on_your_watch")
