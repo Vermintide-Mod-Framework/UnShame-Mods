@@ -71,16 +71,16 @@ mod:hook_safe(AreaDamageExtension, "hot_join_sync", function (self, peer_id)
 	end
 end)
 
--- The achievements have a part for each difficulty (difficulty_parts.lua)
-local DIFFICULTY_PARTS = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_parts")
+-- The achievements come in one for each difficulty (difficulty_achievements.lua)
+local DIFFICULTIES = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_achievements").difficulties
 
--- Counts the parts of a level's achievement for the difficulty the game is on and the ones below it
-local function increment_difficulty_parts(level, id)
+-- Counts a level's achievement for the difficulty the game is on and the ones below it
+local function increment_difficulty_achievements(level, id)
 	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
 
-	for _, part in ipairs(DIFFICULTY_PARTS) do
-		if difficulty_rank >= DifficultySettings[part.id].rank then
-			level:increment_achievement(id, part.id)
+	for _, entry in ipairs(DIFFICULTIES) do
+		if difficulty_rank >= DifficultySettings[entry.difficulty].rank then
+			level:increment_achievement(id .. "_" .. entry.suffix)
 		end
 	end
 end
@@ -125,9 +125,9 @@ mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
 	end
 end)
 
--- When the second warehouse is escaped in time, the host counts Coordinated Assault's parts. As with the game's own
--- timed challenges, if that completes it, the game tells each player to finish the level (display_completion_ui), and
--- keeps the counts only if the level is won.
+-- When the second warehouse is escaped in time, the host counts Coordinated Assault for the difficulty. As with the
+-- game's own timed challenges, the game then tells each player to finish the level (display_completion_ui), and keeps
+-- the counts only if the level is won.
 mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	if mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
 		return
@@ -136,7 +136,7 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	waterfront_speed_run.ended = Managers.time:time("game")
 
 	if warehouses_escaped_in_time() then
-		increment_difficulty_parts(levels.waterfront, "coordinated_assault")
+		increment_difficulty_achievements(levels.waterfront, "coordinated_assault")
 	end
 end)
 
@@ -157,15 +157,15 @@ mod.on_game_state_changed = function (status, state_name)
 	end
 end
 
--- When the players win, the host counts Not On Your Watch's parts if no well was poisoned, and None the Wiser's if no
--- patrol went for a player.
+-- When the players win, the host counts Not On Your Watch if no well was poisoned, and None the Wiser if no patrol went
+-- for a player.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
 	local level_key = self:level_key()
 
 	if level_key == well_watch.key and not a_well_was_destroyed() then
-		increment_difficulty_parts(well_watch, "not_on_your_watch")
+		increment_difficulty_achievements(well_watch, "not_on_your_watch")
 	elseif level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
-		increment_difficulty_parts(levels.waterfront, "none_the_wiser")
+		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
 	end
 end)
 
