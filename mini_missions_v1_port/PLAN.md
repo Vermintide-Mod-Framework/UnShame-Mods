@@ -1228,7 +1228,7 @@ asked for each level's name, description, icon, loading screen and other meta to
     the user's screenshots, so Vermintide 1's are back from the repo's history as
     `tools/vt1_loading_screen_well_watch.dds` and `_waterfront.dds`. The picture has no see-through parts now.
   - [x] A black border between the pictures, to try (the user asked, 2026-12-19): a 6 px bar along each line where
-    two pictures meet (`BORDER`), none at the edges. The mark is drawn over it.
+    two pictures meet (`BORDER`), none at the edges. The mark is drawn over it. Thicker since (the user asked): 12 px.
 - [x] Lobby browser pictures (2026-12-03): the list of games showed a "?" for the levels. Cut from the same pictures by
   `port_level_images.py --small-only`, 97 by 58 with a black edge, as Vermintide 2's small level pictures are, and
   declared as `small_level_image` and `small_level_image_material`. Well Watch's is cut from the user's screenshot of

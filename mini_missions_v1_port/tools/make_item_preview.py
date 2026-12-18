@@ -33,7 +33,7 @@ SQUARE_SIZE = 740
 SQUARE_TOP = 160
 
 # How wide the black border between the pictures is
-BORDER = 6
+BORDER = 12
 
 # A faded picture keeps this much of its brightness and of its colour. The rest of the brightness is DARK, a colour
 # value from 0 to 255.
