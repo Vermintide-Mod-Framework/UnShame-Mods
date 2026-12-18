@@ -19,7 +19,7 @@ return {
 		en = "Only the host can reload mods in The Red Moon Inn.",
 	},
 	reload_in_hub = {
-		en = "Going to the Chaos Wastes to reload mods.",
+		en = "Going to the Pilgrimage Chamber to reload mods.",
 	},
 	not_in_inn = {
 		en = "You are not in The Red Moon Inn.",
