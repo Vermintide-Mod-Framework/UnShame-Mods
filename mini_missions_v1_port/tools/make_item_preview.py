@@ -1,7 +1,8 @@
 """Makes the mod's Workshop picture, item_preview.png (512 by 512), from Vermintide 1's loading screens of the levels.
 
 A square is cut from each loading screen, from inside its stone frame, around what the level's map picture shows. The
-squares go in a grid with no space between them or to the edges. The missions that aren't available yet are faded.
+squares go in a grid with a black border between them and none at the edges. The missions that aren't available yet
+are faded.
 Vermintide's mark (tools/item_preview_icon.png) is drawn over the middle.
 
 Wheat and Chaff's and Black Powder's loading screens are the levels' own (loading_screen.dds). Well Watch's and
@@ -30,6 +31,9 @@ SIZE = 512
 # Each square is this big and starts this far down.
 SQUARE_SIZE = 740
 SQUARE_TOP = 160
+
+# How wide the black border between the pictures is
+BORDER = 6
 
 # A faded picture keeps this much of its brightness and of its colour. The rest of the brightness is DARK, a colour
 # value from 0 to 255.
@@ -79,6 +83,15 @@ def main():
         filters.append('[%d]%s[p%d]' % (i + 1, picture, i))
         filters.append('[%s][p%d]overlay=%d:%d:format=auto[c%d]' % (canvas, i, i % COLUMNS * tile, i // COLUMNS * tile, i))
         canvas = 'c%d' % i
+
+    # The black border between the pictures: a bar along each line where two of them meet
+    rows = (len(MISSIONS) + COLUMNS - 1) // COLUMNS
+    bars = ['drawbox=x=%d:y=0:w=%d:h=%d:color=black:t=fill' % (column * tile - BORDER // 2, BORDER, SIZE)
+        for column in range(1, COLUMNS)]
+    bars += ['drawbox=x=0:y=%d:w=%d:h=%d:color=black:t=fill' % (row * tile - BORDER // 2, SIZE, BORDER)
+        for row in range(1, rows)]
+    filters.append('[%s]%s[bordered]' % (canvas, ','.join(bars)))
+    canvas = 'bordered'
 
     # The icon is placed by the middle of its solid part
     x0, y0, x1, y1 = solid_box(ICON)
