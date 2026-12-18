@@ -157,13 +157,13 @@ local texts = {
 	},
 	-- Waterfront's achievements for not being noticed by a patrol, not Vermintide 1's
 	achievement_past_the_patrols_champion = {
-		en = "Past the Patrols (Champion)",
+		en = "None the Wiser (Champion)",
 	},
 	achievement_past_the_patrols_legend = {
-		en = "Past the Patrols (Legend)",
+		en = "None the Wiser (Legend)",
 	},
 	achievement_past_the_patrols_cataclysm = {
-		en = "Past the Patrols (Cataclysm)",
+		en = "None the Wiser (Cataclysm)",
 	},
 	achievement_past_the_patrols_description = {
 		en = "Complete Waterfront without a patrol noticing you.",
