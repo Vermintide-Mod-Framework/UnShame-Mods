@@ -70,7 +70,7 @@ local function open_menu(ui, unit, slot)
     if ui.current_view ~= "hero_view" then session.menu = nil end
 end
 
--- Keep both stock inventory grids filtered to this career's primary and secondary weapon categories.
+-- Keep the inventory grid filtered to this career's primary and secondary weapon categories.
 local function weapon_categories(func, window, ...)
     local categories = func(window, ...)
     if session.menu and window.parent and window.parent.helms_armory == session.menu then
@@ -104,7 +104,6 @@ function M.install(mod, level_running, is_preparing)
         end
         return gamepad
     end)
-    mod:hook("HeroWindowLoadoutInventory", "_create_item_categories", weapon_categories)
     mod:hook("HeroWindowLoadoutInventoryConsole", "_create_item_categories", weapon_categories)
     mod:hook("HeroViewStateOverview", "_set_loadout_item", function(func, overview, item, slot)
         local visit = overview.helms_armory
