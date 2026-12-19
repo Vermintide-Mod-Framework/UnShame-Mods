@@ -1,6 +1,6 @@
 return {
 	mod_description = {
-		en = "The Red Moon Inn description",
+		en = "Leave the cold and empty Keep and travel back to the cozy inn from Vermintide 1.",
 	},
 	-- The portal needs its own objective text because the inn has no waystone
 	objective_red_moon_inn_portal = {

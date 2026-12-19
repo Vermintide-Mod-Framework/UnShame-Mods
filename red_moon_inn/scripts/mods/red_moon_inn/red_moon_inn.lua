@@ -165,7 +165,8 @@ hook_always_on(LevelTransitionHandler, "deregister_network_state", function (fun
 	level_data.level_key = redirect(level_data.level_key)
 end)
 
-hook_always_on(StartGameWindowLobbyBrowser, "_valid_lobby", function (func, self, lobby_data, ...)
+-- Hooked by name, because the game only loads the lobby browser with its window
+hook_always_on("StartGameWindowLobbyBrowserConsole", "_valid_lobby", function (func, self, lobby_data, ...)
 	if not mod:is_enabled() and lobby_data.mission_id == INN_KEY then
 		return false
 	end
