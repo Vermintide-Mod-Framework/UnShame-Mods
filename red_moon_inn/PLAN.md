@@ -156,6 +156,8 @@ own copy of a door unit, with the interaction and an outline:
     Wastes portal does, and coming back switches it back. Bots leave in that hub (`no_bots_allowed`) and come back in
     the inn. The Chaos Wastes map (`dlc_morris_map`) is smaller still, but its game mode reads the current expedition.
   - A client can't take the party along, so a client still can't reload in the inn.
+  - Custom Missions Support now calls off a reload in any custom level, and calls the level's `on_reload` instead if
+    it has one. The inn's is the trip, which used to be the inn's own reload hook (2026-12-19).
   - Left as it is (the user, 2026-12-19): a second reload during the fade out of the inn isn't blocked, since the level
     key already reads `morris_hub` then. It would reload the mods while the inn is still loaded.
 - [x] For the user in the game: reload mods in the inn as host, alone and with a client.

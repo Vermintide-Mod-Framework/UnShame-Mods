@@ -378,3 +378,14 @@ Well Watch loads for both. The client's log says "Custom levels follow the host'
 3. If it is refused, have the client leave and join again, and try again.
 
 Note whether the vote is refused naming the client, and whether rejoining fixes it.
+
+### 9.3 A reload in a custom mission
+
+**Host:** Everything. **Client:** Everything.
+
+1. Host: start Well Watch. Once it's loaded, reload the mods.
+2. Client: reload the mods.
+3. Host: go back to the inn and reload the mods there.
+
+In Well Watch, both get "Leave the custom mission to reload mods." in chat and nothing reloads. In the inn, the host
+goes to the Pilgrimage Chamber, the mods reload there, and the host comes back to the inn.

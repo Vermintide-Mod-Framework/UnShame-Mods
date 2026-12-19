@@ -203,25 +203,16 @@ local RELOAD_LEVEL_KEY = "morris_hub"
 -- "reloading" while the mods reload there.
 local reload_trip = mod:persistent_table("reload_trip")
 
-mod:hook(ModManager, "_reload_mods", function (func, self, ...)
-	local handler = Managers.level_transition_handler
-
-	if handler and handler:get_current_level_key() == INN_KEY then
-		self._reload_requested = false
-
-		if Managers.player.is_server and Managers.state.game_mode then
-			reload_trip.step = "to_hub"
-			mod:echo(mod:localize("reload_in_hub"))
-			Managers.state.game_mode:start_specific_level(RELOAD_LEVEL_KEY)
-		else
-			mod:echo(mod:localize("reload_blocked"))
-		end
-
-		return
+-- Custom Missions Support calls off a reload asked for in the inn and calls this instead, as the inn's on_reload
+mod.reload_through_hub = function ()
+	if Managers.player.is_server and Managers.state.game_mode then
+		reload_trip.step = "to_hub"
+		mod:echo(mod:localize("reload_in_hub"))
+		Managers.state.game_mode:start_specific_level(RELOAD_LEVEL_KEY)
+	else
+		mod:echo(mod:localize("reload_blocked"))
 	end
-
-	return func(self, ...)
-end)
+end
 
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 

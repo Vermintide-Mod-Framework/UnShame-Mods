@@ -13,6 +13,10 @@ return {
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
 	dialogue = mod:dofile("levels/red_moon_inn/red_moon_inn/dialogue"),
+	-- A reload in the inn goes through the Pilgrimage Chamber (red_moon_inn.lua)
+	on_reload = function ()
+		mod.reload_through_hub()
+	end,
 
 	-- true keeps the level off the map
 	hidden = true,

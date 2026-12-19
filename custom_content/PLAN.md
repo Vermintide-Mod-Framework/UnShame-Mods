@@ -145,6 +145,8 @@ the game's `Localize` look up every text of a level mod's file, so its missions'
 
 - `loading_screen`: the material of the level's own loading screen, which the level mod's package has. This mod hooks
   the loading view to show it.
+- `on_reload`: a function this mod calls when a mod reload is asked for in the level, in place of the reload, which it
+  calls off in every custom level (see "Reloading the mods" below).
 - `package`: a package of the level mod that holds the level. vmb puts every level mod's levels in one package,
   `resource_packages/<mod>/levels`, and `levels.lua` sets this field. This mod loads it when one of those levels loads,
   and unloads it when the level is left (`level_packages.lua`).
@@ -192,6 +194,12 @@ taken out, since it has no levels until they are added again. A saved area that 
 A client that reloads in the host's game takes the host's order again from the host's lobby, which this mod keeps
 through the reload. Before, it went back to its own order, so with other level mods than the host's its votes and
 counts pointed at other levels (2026-12-19).
+
+A reload asked for while a custom level is loaded is called off, with "Leave the custom mission to reload mods." in
+chat (`reload.lua`, the user asked, 2026-12-19). The reload unloads every mod's packages, and the level is in its mod's
+package. A level whose definition has `on_reload` gets that function called instead, to reload its own way: the Red
+Moon Inn goes to the Pilgrimage Chamber, reloads there and comes back. Before, only the inn kept reloads out of its
+level, with a reload hook of its own.
 
 Levels added by mods that don't use this mod stay where they are in the lookups. Players then need the same mods in
 the same order for those levels, as before.

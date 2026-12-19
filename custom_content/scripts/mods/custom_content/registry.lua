@@ -37,7 +37,9 @@ local REQUIRED_SETTINGS = { "level_name", "display_name" }
 -- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
 -- mission_templates are the level's own mission templates by name, for its missions to use.
 -- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
+-- on_reload is called when a mod reload is asked for in the level, in place of the reload (reload.lua).
 local OWN_FIELDS = {
+	on_reload = true,
 	achievements = true,
 	conflict_settings = true,
 	dialogue = true,

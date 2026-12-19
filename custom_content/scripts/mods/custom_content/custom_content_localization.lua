@@ -57,4 +57,7 @@ return {
 	restart_after_subscribing = {
 		en = "Restart the game after subscribing to the mod on Steam Workshop.",
 	},
+	reload_in_custom_mission = {
+		en = "Leave the custom mission to reload mods.",
+	},
 }
