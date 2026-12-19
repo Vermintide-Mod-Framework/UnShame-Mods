@@ -524,6 +524,10 @@ local terror_events = {
 			"control_hordes",
 			enable = true
 		},
+		-- Not Vermintide 1's: the stopped end event can't turn the bots' carry mode off anymore
+		{
+			"disable_bots_in_carry_event"
+		},
 		{
 			"stop_master_event"
 		}

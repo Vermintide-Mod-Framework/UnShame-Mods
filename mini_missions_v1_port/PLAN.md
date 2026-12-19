@@ -901,6 +901,10 @@ Found in the user's test run (2026-12-07, the run from 23:46):
 - [x] For the user in the editor: reload Waterfront before saving it again.
 - [x] For the user in the game: the ferry's hordes start 20 s after the second area collapses, wherever the players
   wait, and keep coming with no gap.
+- [x] The bots' carry mode, which the warehouse turns on, is turned off by `docks_warehouse_stop_end_event` too
+  (2026-12-19). Only the end of `docks_warehouse_end_event` turned it off, so when the warehouse collapsed before that,
+  the bots kept it through the ferry: following the player furthest from the others and keeping their healing items.
+  Vermintide 1 has the same gap.
 
 ## Wheat and Chaff
 
