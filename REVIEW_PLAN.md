@@ -43,10 +43,12 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
   calls `use_own_order`). With other mission mods than the host's, votes, achievement counts and dialogue lines then
   point at the wrong level, or the client crashes. Only with developer mode. The fix would apply the host's order from
   the joined lobby again.
-- [ ] The level picture size fix in `registry.lua:335` hooks three classes of the legacy UI
+- [x] The level picture size fix in `registry.lua:335` hooks three classes of the legacy UI
   (`StartGameWindowSettings`, `StartGameWindowAdventureModeSettings`, `StartGameWindowTwitchGameSettings`). The current
   UI's matching function is in `StartGameWindowTwitchOverviewConsole`, which isn't hooked.
-  - Question: move the fix to the current UI's class and drop the legacy hooks? Not answered yet.
+  - Question: move the fix to the current UI's class and drop the legacy hooks? Answer: no. They stay, as they only
+    stop a crash (below). The user had legacy UI hooks that do more removed: The Last Stronghold's armory filter on the
+    legacy inventory (9e08d44f).
   - Checked: the current UI's windows don't need the fix. They set the picture without asking the atlas for its size.
     The three legacy windows do ask, and can get a custom mission. Both layouts keep the selected mission in the same
     saved table (`PlayerData.mission_selection.custom`, `start_game_state_settings_overview.lua:455`). So a player who
