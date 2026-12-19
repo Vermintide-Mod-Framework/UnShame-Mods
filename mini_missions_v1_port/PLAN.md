@@ -1489,15 +1489,19 @@ Six of the compiled textures were 33.5 MB each, about 200 MB in all: the levels'
   `global_specular_map_153eee00` and the diffuse map `global_diffuse_map_8863cee9` were the same file, byte for byte,
   in all five levels' `environment/textures`. Each is now once, in `levels/mini_missions_v1_port/environment/textures`
   (the Content links the whole `levels/mini_missions_v1_port` folder, so the editor finds it), and the five
-  `.shading_environment` files point there. The 30 per-level files are gone. About 142 MB less: four skies and four
-  specular maps. `convert_environment.py` still writes a level's own copies, so a level converted again needs the
-  same change.
+  `.shading_environment` files point there. The 30 per-level files are gone. `convert_environment.py` still writes a
+  level's own copies, so a level converted again needs the same change.
+  The estimate was 142 MB less, from the compiled sizes. The rebuild was 22 MB less (levels bundle 315 to 293 MB,
+  about 407 MB in all): the bundle is compressed, and a sky takes about 5 to 6 MB of it. So the skies aren't what
+  makes the mod big; the game assets the levels use are. More than half of the bundled units are only for Wheat and
+  Chaff, Black Powder and Man the Ramparts. The user chose to keep those three in the build (2026-12-19).
 - [ ] For the user in the editor: reload each level's environment before saving it, or the save writes back the old
   paths. Then the sky and the lighting look the same in the game.
 - [ ] To try: Vermintide 2's own HDR skies are `BC6H_UF16` (`skydome_military` is 5.6 MB with mips), about an eighth
   of `R16G16B16A16F`. Their sources are already BC6H, and there's no BC6H encoder on this machine. The SDK's texture
   compiler has NVIDIA's `nvtt.dll`, so it may compress a float source itself with `format = "BC6H_UF16"` and
-  `apply_processing = true`. A build would tell. BC6H is lossy, so the skies need a look for banding.
+  `apply_processing = true`. A build would tell. BC6H is lossy, so the skies need a look for banding. With the
+  bundle's own compression it would save only a few MB a sky, not seven eighths of 33.5 MB.
 
 ## Status
 
