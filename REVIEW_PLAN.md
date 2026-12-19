@@ -33,16 +33,16 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
 
 ## Custom Missions Support
 
-- Left as it is (the user): a client with an older copy of a level mod can crash. Lobbies, votes and joins only compare level keys, which
-  are the same in both copies. If the host's copy has an achievement or mission the client's doesn't, the host sends an
+- Left as it is (the user): a client with an older copy of a level mod can crash. Lobbies, votes and joins only compare
+  level keys, which are the same in both copies. If the host's copy has an achievement or mission the client's doesn't, the host sends an
   index the client has no entry for, and the client's statistics or mission code errors. The review suggests a short
   hash of each level's contents in the lobby data, with a different hash counting as a missing mission. Not run in the
   game. The review of the pull request said a statistic the client lacks makes a throwaway one. It doesn't:
   `_get_or_create_stat` calls `_create_stat`, which errors without a definition (`statistics_database.lua:301`).
-- [ ] A client that reloads mods in the host's game goes back to its own lookup order (`custom_content.lua:68` always
-  calls `use_own_order`). With other mission mods than the host's, votes, achievement counts and dialogue lines then
-  point at the wrong level, or the client crashes. Only with developer mode. The fix would apply the host's order from
-  the joined lobby again.
+- [x] A client that reloads mods in the host's game went back to its own lookup order (`custom_content.lua:68` always
+  called `use_own_order`). With other mission mods than the host's, votes, achievement counts and dialogue lines then
+  pointed at the wrong level, or the client crashed. Only with developer mode. Fixed: the host's lobby is kept through
+  the reload, and the client takes the host's order from it again. TEST_PLAN.md 9.1 checks it.
 - [x] The level picture size fix in `registry.lua:335` hooks three classes of the legacy UI
   (`StartGameWindowSettings`, `StartGameWindowAdventureModeSettings`, `StartGameWindowTwitchGameSettings`). The current
   UI's matching function is in `StartGameWindowTwitchOverviewConsole`, which isn't hooked.
@@ -64,8 +64,8 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
   first line of the Workshop description (258de371).
 - Left as it is (the user): a second reload during the fade out of the inn isn't blocked, since the level key already
   reads `morris_hub`. It would reload the mods while the inn is still loaded.
-- [ ] The comment above `on_all_mods_loaded` in `red_moon_inn.lua` says Custom Missions adds the inn before it runs.
-  VMF runs the inn's first. Nothing depends on it.
+- [x] The comment above `on_all_mods_loaded` in `red_moon_inn.lua` said Custom Missions adds the inn before it runs.
+  VMF runs the inn's first. Nothing depends on it. Fixed: the comment says so.
 
 ## Vermintide 1 Mini-Missions
 
@@ -75,22 +75,13 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
   the port has `step_delay` before its wait. Vermintide 1's event has the same order.
   - Question: is it the looping event or the one after the objective? Answer: the one-time escape after the barrels are
     in. The looping barrel waves have the delay.
-- [ ] Bots can stay in carry-event mode for the rest of Waterfront. The warehouse turns it on, and only the end of
-  `docks_warehouse_end_event` turns it off. If the players get out before that, `docks_warehouse_stop_end_event` stops
-  the event, and the mode stays on through the ferry. The fix would add `disable_bots_in_carry_event` to the stop
-  event. Vermintide 1 has the same gap. Well Watch turns it on and never off, as Vermintide 1 did.
+- [x] Bots could stay in carry-event mode for the rest of Waterfront. The warehouse turns it on, and only the end of
+  `docks_warehouse_end_event` turns it off. If the players got out before that, `docks_warehouse_stop_end_event`
+  stopped the event, and the mode stayed on through the ferry. Vermintide 1 has the same gap. Fixed: the stop event
+  turns the mode off too. Well Watch still turns it on and never off, as Vermintide 1 did.
   - Question: what does carry-event mode do? Answer: with three or more players up, bots go to the player furthest from
     the others instead of the one with the most people around. With two humans and two bots, each bot stays by one
     human. And a hurt bot never uses its healing item to free a spare one. Nothing breaks; the bots play a bit worse.
-
-## Other mods in the pull request
-
-- [ ] Custom Levels Testing's 21 test missions use the testing level's world but don't get its levels package, where
-  the world now is. Starting one should fail to load. The fix would give each test mission the testing level's
-  `package`.
-- [ ] The Last Stronghold's `level_settings.lua` sets `no_bots_allowed = true`, with a comment saying it keeps bots out.
-  The game never reads it for that, and bots still fill the party. What it does is stop nav tag volumes, so bots don't
-  walk around Globadier gas. The fix would drop it, or correct the comment if that's wanted.
 
 ## Found sound
 
@@ -105,4 +96,3 @@ The reviews traced these and found nothing wrong:
   dialogue lines staying in step, the Tome of Triumph stand.
 - Well Watch and Waterfront: terror event steps, compositions, breeds and spawners, the names the flow uses, missions,
   achievements and their hooks, the shared sky.
-- Test Level, Developer Tools, Unreal Tournament and The Last Stronghold's wiring.
