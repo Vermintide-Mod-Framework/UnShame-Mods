@@ -8,7 +8,7 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
 
 ## Status
 
-- [ ] The Custom Missions review of the pull request is still running.
+- [x] All reviews are in.
 - [ ] The new `vmb.exe` is built but not copied to `C:\Git\vmb`, since `vmb watch` was running. Stop watch, copy it and
   start watch again.
 
@@ -37,7 +37,8 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
   are the same in both copies. If the host's copy has an achievement or mission the client's doesn't, the host sends an
   index the client has no entry for, and the client's statistics or mission code errors. The review suggests a short
   hash of each level's contents in the lobby data, with a different hash counting as a missing mission. Not run in the
-  game.
+  game. The review of the pull request said a statistic the client lacks makes a throwaway one. It doesn't:
+  `_get_or_create_stat` calls `_create_stat`, which errors without a definition (`statistics_database.lua:301`).
 - [ ] A client that reloads mods in the host's game goes back to its own lookup order (`custom_content.lua:68` always
   calls `use_own_order`). With other mission mods than the host's, votes, achievement counts and dialogue lines then
   point at the wrong level, or the client crashes. Only with developer mode. The fix would apply the host's order from
