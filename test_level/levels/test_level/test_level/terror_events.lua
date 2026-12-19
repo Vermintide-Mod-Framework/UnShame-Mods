@@ -26,18 +26,6 @@ return {
 		-- 		flow_event_name = "my_level_courtyard_horde_done",
 		-- 	},
 		-- },
-		my_terror_event = {
-			{
-				"spawn_at_raw",
-				spawner_id = "spawner_manual_event_1",
-				breed_name = {
-					"skaven_rat_ogre",
-					"skaven_stormfiend",
-					"chaos_troll",
-					"chaos_spawn",
-				},
-			},
-		},
 	},
 	weighted_random_terror_events = {
 		-- Example: starts one of the terror events in the list. The numbers are their weights.
