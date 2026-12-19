@@ -1,0 +1,32 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_mesh"
+		node = "g_tunnels_wood_scaffold_frame_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_tunnels_wood_scaffold_frame_01"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_tunnels_wood_scaffold_frame_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_tunnels_wood_scaffold_frame_01"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

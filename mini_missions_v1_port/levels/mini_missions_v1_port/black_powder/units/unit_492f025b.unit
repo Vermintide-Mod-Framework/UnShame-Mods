@@ -1,0 +1,338 @@
+lod = [
+	{
+		bounding_volume = "g_unit_492f025b_0"
+		name = "lod_0"
+		orientation = "g_unit_492f025b_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_1"
+		name = "lod_1"
+		orientation = "g_unit_492f025b_1"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_2"
+		name = "lod_2"
+		orientation = "g_unit_492f025b_2"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_2"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_3"
+		name = "lod_3"
+		orientation = "g_unit_492f025b_3"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_3"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_4"
+		name = "lod_4"
+		orientation = "g_unit_492f025b_4"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_4"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_5"
+		name = "lod_5"
+		orientation = "g_unit_492f025b_5"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_5"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_6"
+		name = "lod_6"
+		orientation = "g_unit_492f025b_6"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_6"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_7"
+		name = "lod_7"
+		orientation = "g_unit_492f025b_7"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_7"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_8"
+		name = "lod_8"
+		orientation = "g_unit_492f025b_8"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_8"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_9"
+		name = "lod_9"
+		orientation = "g_unit_492f025b_9"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_9"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_492f025b_10"
+		name = "lod_10"
+		orientation = "g_unit_492f025b_10"
+		steps = [
+			{
+				renderables = [
+					"g_unit_492f025b_10"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_492f025b = "levels/mini_missions_v1_port/black_powder/units/unit_492f025b"
+}
+mesh = "levels/mini_missions_v1_port/black_powder/units/unit_492f025b"
+renderables = {
+	g_unit_492f025b_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_10 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_3 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_4 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_5 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_6 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_7 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_8 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_492f025b_9 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

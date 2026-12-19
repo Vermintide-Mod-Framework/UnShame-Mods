@@ -15,12 +15,14 @@ What the mod contains at the moment is in the code. `TODO.md` is what is not don
   effects (`skin_particles.lua`, `effects.lua`).
 - Each weapon has a folder of its own: the gameplay, the look (`skin.lua`) and the animations of its model.
 - `units/ut`, `ui/ut`, `wwise` and `texture_categories` are the assets, made by `tools/asset_conversion`. `resource_packages` says what is loaded.
-- `tools/` has the tools for converting UT2004's assets (`asset_conversion`) and for reading the game's own files (`game_data`), and the scripts
-  that start and drive Vermintide 2 and UT2004, run the in-game tests and compare pictures of the two.
-- `../unreal_tournament_extras` is a second mod that needs this one: UT's console commands as chat commands, the development commands
-  and the in-game tests. It is kept apart so that this mod is only the weapons and the movement. It reaches this mod's tables and functions
-  through `get_mod("unreal_tournament")`, so it must be below this mod in the launcher's load order, and its `.mod` file stops the game
-  with a message if it isn't.
+- `tools/` has the tools for converting UT2004's assets (`asset_conversion`) and for reading the game's own files (`game_data`), the script
+  that starts UT2004, and the one that compares pictures of the two games. The scripts that start and drive Vermintide 2 and run the in-game
+  tests are the Developer Tools mod's (`../dev_tools/tools`).
+- `../dev_tools` (Developer Tools) is a mod of its own: UT's console commands as chat commands, the development commands, and the in-game
+  test runner that other mods add their suites to. It needs nothing of this mod.
+- `development.lua` has this mod's development commands (`/ut_skin`), what it adds to Developer Tools' commands, and loads the weapons'
+  in-game tests (`tests/`). It is only loaded when Developer Tools is there, which is looked for once all mods are loaded, so the two
+  can be in either order.
 
 ## How it fits together
 
@@ -46,14 +48,14 @@ What the mod contains at the moment is in the code. `TODO.md` is what is not don
 
 ## Working on it
 
-- **Build** from the `mods` folder: `../vmb.exe build unreal_tournament unreal_tournament_extras -f . --rc ../vmb-rc`. The output has the
+- **Build** from the `mods` folder: `../vmb.exe build unreal_tournament -f . --rc ../vmb-rc`. The output has the
   compile errors: read it. A build with a Lua error still writes files, and a broken commit is easy to push.
 - **Build number.** `unreal_tournament.lua` echoes `Unreal Tournament loaded (build N)` when the mod loads. N is the number of commits plus one,
   so a commit carries its own number, and a screenshot says which build it is.
 - **Test in game.** The mod can be reloaded in game without a restart. The game's logs are in `%APPDATA%\Fatshark\Vermintide 2\console_logs` and
   its crash dumps in `crash_dumps`.
-- **Chat commands** are in the extras mod: UT's cheats (`cheats.lua`), changing a skin's numbers while playing (`/ut_skin`), and the commands of the
-  tests (`tests/runner.lua`).
+- **Chat commands**: UT's cheats and the commands of the tests are the Developer Tools mod's (`cheats.lua`, `runner.lua`); changing a skin's
+  numbers while playing (`/ut_skin`) is this mod's, in `development.lua`.
 - **Placing a model** (idle, inspect, third person) can be checked without the game: `tools/asset_conversion/preview_weapon.py`.
 - **Commit** each change, with the build number, and push.
 
@@ -80,8 +82,7 @@ Nothing checks that a weapon is listed everywhere it has to be, so go through ev
 4. **Look.** Its `skin.lua` calls `mod.weapon_skin.new` with the model's placement from UT's class (`PlayerViewOffset`, `PlayerViewPivot`,
    `DisplayFOV`), the animations, the third person, and the effects.
 5. **Loading.** Add its files to the list of files loaded in `unreal_tournament.lua`. They are loaded after the shared files.
-6. **Tests.** Add a suite to `../unreal_tournament_extras/scripts/mods/unreal_tournament_extras/tests/` and load it in
-   `unreal_tournament_extras.lua`.
+6. **Tests.** Add a suite to `scripts/mods/unreal_tournament/tests/` and load it in `development.lua`. It is added to the Developer Tools' runner (`../dev_tools/scripts/mods/dev_tools/runner.lua`).
 7. **Status.** Add a column for the weapon to `WEAPON_STATUS.md`, and what is left to `TODO.md`.
 
 ## Where things were learned

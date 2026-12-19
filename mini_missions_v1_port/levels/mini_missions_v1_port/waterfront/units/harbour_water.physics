@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_harbour_water"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_harbour_water"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

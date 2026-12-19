@@ -1,0 +1,368 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_wing_l_root"
+		node = "balrog_wing_l_root"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_wing_l_root"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_root"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_root"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_wing_l_elbow"
+		node = "balrog_wing_l_elbow"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_wing_l_elbow"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_wing_l_tip"
+		node = "balrog_wing_l_tip"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_l_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_wing_r_root"
+		node = "balrog_wing_r_root"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_wing_r_root"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_root"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_root"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_wing_r_elbow"
+		node = "balrog_wing_r_elbow"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_wing_r_elbow"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_wing_r_tip"
+		node = "balrog_wing_r_tip"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_wing_r_tip"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_tail_01"
+		node = "balrog_tail_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_tail_01"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_tail_01"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_tail_02"
+		node = "balrog_tail_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_tail_02"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_tail_02"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_tail_03"
+		node = "balrog_tail_03"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_tail_03"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_tail_03"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_balrog_tail_04"
+		node = "balrog_tail_04"
+		shapes = [
+			{
+				material = "default"
+				shape = "balrog_tail_04"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "balrog_tail_04"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_j_rightforearm"
+		node = "j_rightforearm"
+		shapes = [
+			{
+				material = "default"
+				shape = "j_rightforearm"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "hd_hit_j_head"
+		node = "j_head"
+		shapes = [
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "j_head"
+				template = "enemy_hit_box"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed_no_collision"
+	}
+]

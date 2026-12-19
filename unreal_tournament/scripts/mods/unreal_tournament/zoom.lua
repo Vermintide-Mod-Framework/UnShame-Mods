@@ -10,7 +10,7 @@ local mod = get_mod("unreal_tournament")
 --   zoom.register(template_name): the weapon zooms this way while it is in the player's hands.
 --   zoom.action(hand, allowed_chain_actions): the zoom's action, for the weapon's right button (action_two.default), on the hand of
 --       its other actions. A shot should be able to chain into it (action_two at any time).
---   zoom.zoomed: whether the zoom is in. It stays in in a third person view (an inspection, the extras' /freecamera), where the view
+--   zoom.zoomed: whether the zoom is in. It stays in in a third person view (an inspection, Developer Tools' /freecamera), where the view
 --       itself is not zoomed: zoom.in_view() is whether the first person view is zoomed, and zoom.magnification() how many times
 --       larger it is. zoom.toggled_at is the game time the zoom last went in or out, for a weapon that fades the view then.
 --   zoom.sound(skin, api): the zoom's sounds, for the weapon's skin to call every frame with its skin api (weapon_skin.lua).

@@ -1,0 +1,11 @@
+mod = [
+	"dev_tools"
+]
+
+package = [
+	"resource_packages/dev_tools/dev_tools"
+]
+
+lua = [
+	"scripts/mods/dev_tools/*"
+]

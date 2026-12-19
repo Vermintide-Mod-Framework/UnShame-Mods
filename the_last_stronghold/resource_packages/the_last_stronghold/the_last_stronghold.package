@@ -1,0 +1,18 @@
+mod = [
+	"the_last_stronghold"
+]
+
+package = [
+	"resource_packages/the_last_stronghold/the_last_stronghold"
+]
+
+lua = [
+	"scripts/mods/the_last_stronghold/*"
+	"levels/the_last_stronghold/the_last_stronghold/*"
+]
+
+material = [
+	"levels/the_last_stronghold/the_last_stronghold/level_image"
+	"levels/the_last_stronghold/the_last_stronghold/small_level_image"
+	"materials/ui/loading_screens/loading_screen_the_last_stronghold_the_last_stronghold"
+]

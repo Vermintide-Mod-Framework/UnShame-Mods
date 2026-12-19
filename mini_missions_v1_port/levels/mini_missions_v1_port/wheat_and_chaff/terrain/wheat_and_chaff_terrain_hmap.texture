@@ -1,0 +1,16 @@
+common = {
+	input = {
+		filename = "levels/mini_missions_v1_port/wheat_and_chaff/terrain/wheat_and_chaff_terrain_hmap"
+		format = "R16UNORM"
+		height = 1024
+		type = "IMAGE2D"
+		width = 1024
+	}
+	output = {
+		apply_processing = false
+		format = "R16UNORM"
+		mipmap_filter = "box"
+		mipmap_filter_wrap_mode = "clamp"
+		srgb = false
+	}
+}

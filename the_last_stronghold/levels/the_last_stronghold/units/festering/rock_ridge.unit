@@ -1,0 +1,77 @@
+lod = [
+	{
+		bounding_volume = "g_rock_cliff_wall_vertical_06_LOD000"
+		name = "g_rock_cliff_wall_vertical_06"
+		orientation = "g_rock_cliff_wall_vertical_06_LOD000"
+		steps = [
+			{
+				renderables = [
+					"g_rock_cliff_wall_vertical_06_LOD000"
+				]
+				visible_height_range = [
+					1
+					0.05
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "gs_rock_cliff_wall_vertical_06_LOD000"
+		name = "gs_rock_cliff_wall_vertical_06"
+		orientation = "gs_rock_cliff_wall_vertical_06_LOD000"
+		steps = [
+			{
+				renderables = [
+					"gs_rock_cliff_wall_vertical_06_LOD001"
+				]
+				visible_height_range = [
+					0.5
+					0.05
+				]
+			}
+			{
+				renderables = [
+					"gs_rock_cliff_wall_vertical_06_LOD000"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+		]
+	}
+]
+materials = {
+	default_material = "units/materials/d/default_material"
+	rock_formation_vertical_02 = "levels/the_last_stronghold/materials/rock_ridge_rock_formation_vertical_02"
+}
+mesh = "levels/the_last_stronghold/units/festering/rock_ridge"
+renderables = {
+	g_rock_cliff_wall_vertical_06_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		generate_uv_unwrap = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = true
+		viewport_visible = true
+	}
+	gs_rock_cliff_wall_vertical_06_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		generate_uv_unwrap = false
+		occluder = false
+		shadow_caster = true
+		surface_queries = true
+		viewport_visible = false
+	}
+	gs_rock_cliff_wall_vertical_06_LOD001 = {
+		always_keep = false
+		culling = "bounding_volume"
+		generate_uv_unwrap = false
+		occluder = false
+		shadow_caster = true
+		surface_queries = true
+		viewport_visible = false
+	}
+}

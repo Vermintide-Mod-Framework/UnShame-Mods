@@ -1,0 +1,56 @@
+
+data = {
+	gwnavgenexcluded = false
+	umbra_no_occ = true
+	umbra_not_target = true
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 2.69376
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			1.8041
+			1.54253
+			1.27364
+		]
+		projection_type = "perspective"
+		rotation = [
+			-0.101992
+			-0.221396
+			0.880859
+			0.405793
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.05
+	}
+	flow_framing = {
+		scale = 0.964506
+		x = 251.977
+		y = 259.828
+	}
+}
+materials = {
+	whitebox_cube = "units/materials/w/whitebox_cube"
+}
+renderables = {
+	g_whitebox_cube_1x1_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

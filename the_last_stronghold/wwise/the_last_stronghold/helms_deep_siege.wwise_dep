@@ -1,0 +1,8 @@
+win32 = {
+	banks = [
+		"wwise/the_last_stronghold/helms_deep_siege"
+	]
+	metadata = "wwise/the_last_stronghold/helms_deep_siege"
+	streams = [
+	]
+}

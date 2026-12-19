@@ -1,0 +1,47 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_unit_728206bf_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_728206bf_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_1"
+		node = "g_unit_728206bf_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_728206bf_1"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_2"
+		node = "g_unit_728206bf_2"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_728206bf_2"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

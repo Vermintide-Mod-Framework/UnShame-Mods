@@ -1,0 +1,10 @@
+material_contexts = {
+	surface_material = "wood_hollow"
+}
+parent_material = "shaders/env_standard"
+textures = {
+	texture_map_06d47a4f = "units/textures/detail_textures/detail_wood_01_nm"
+	texture_map_35e14de4 = "levels/mini_missions_v1_port/units/textures/m_549b228b_ma_b64fa9dd"
+	texture_map_ac93ba11 = "levels/mini_missions_v1_port/units/textures/m_549b228b_nm_b9b92350"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/units/textures/m_549b228b_df_0824b3ee"
+}

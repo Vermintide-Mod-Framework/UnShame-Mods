@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "actor_33eb8199"
+		node = "node_33eb8199"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_33eb8199"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

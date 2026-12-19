@@ -1,0 +1,40 @@
+lod = [
+	{
+		bounding_volume = "g_tunnels_wood_scaffold_frame_01"
+		name = "lod"
+		orientation = "g_tunnels_wood_scaffold_frame_01"
+		steps = [
+			{
+				renderables = [
+					"g_tunnels_wood_scaffold_frame_01"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_1abb13be = "units/materials/g/generic_metalbars_rust_01"
+	m_830103ba = "units/materials/g/generic_wood_beams_01_rotten"
+	m_fb5d2c6b = "units/materials/g/generic_rope_01"
+}
+mesh = "levels/mini_missions_v1_port/waterfront/units/tunnels_wood_scaffold_frame_01"
+renderables = {
+	g_tunnels_wood_scaffold_frame_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

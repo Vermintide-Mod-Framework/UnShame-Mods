@@ -1,0 +1,191 @@
+lod = [
+	{
+		bounding_volume = "g_rock_formation_cubic_02_LOD000"
+		name = "g_rock_formation_cubic_02"
+		orientation = "g_rock_formation_cubic_02_LOD000"
+		steps = [
+			{
+				renderables = [
+					"g_rock_formation_cubic_02_LOD003"
+				]
+				visible_height_range = [
+					0.25
+					0.05
+				]
+			}
+			{
+				renderables = [
+					"g_rock_formation_cubic_02_LOD002"
+				]
+				visible_height_range = [
+					0.5
+					0.25
+				]
+			}
+			{
+				renderables = [
+					"g_rock_formation_cubic_02_LOD001"
+				]
+				visible_height_range = [
+					0.75
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_rock_formation_cubic_02_LOD000"
+				]
+				visible_height_range = [
+					1
+					0.75
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "gs_rock_formation_cubic_02_LOD000"
+		name = "gs_rock_formation_cubic_02"
+		orientation = "gs_rock_formation_cubic_02_LOD000"
+		steps = [
+			{
+				renderables = [
+					"gs_rock_formation_cubic_02_LOD002"
+				]
+				visible_height_range = [
+					0.33
+					0.05
+				]
+			}
+			{
+				renderables = [
+					"gs_rock_formation_cubic_02_LOD001"
+				]
+				visible_height_range = [
+					0.67
+					0.33
+				]
+			}
+			{
+				renderables = [
+					"gs_rock_formation_cubic_02_LOD000"
+				]
+				visible_height_range = [
+					1
+					0.67
+				]
+			}
+		]
+	}
+]
+materials = {
+	default_material = "units/materials/d/default_material"
+	rock_formation_cubic_02 = "levels/the_last_stronghold/materials/rock_spire_a_rock_formation_cubic_02"
+}
+mesh = "levels/the_last_stronghold/units/festering/rock_spire_a"
+renderables = {
+	g_rock_formation_cubic_02_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_rock_formation_cubic_02_LOD001 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_rock_formation_cubic_02_LOD002 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_rock_formation_cubic_02_LOD003 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	gs_rock_formation_cubic_02_LOD000 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	gs_rock_formation_cubic_02_LOD001 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	gs_rock_formation_cubic_02_LOD002 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}

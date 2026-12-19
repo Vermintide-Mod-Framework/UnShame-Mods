@@ -1,0 +1,116 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "actor_9f577780"
+		node = "g_rock_formation_cubic_04_LOD002"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_rock_formation_cubic_04_LOD003"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "actor_50530989"
+		node = "rp_rock_formation_cubic_04"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_16"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_14"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_13"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_12"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_11"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_10"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_09"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_08"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_07"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_06"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_05"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_04"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_03"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_02"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_rock_formation_cubic_04_01"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]

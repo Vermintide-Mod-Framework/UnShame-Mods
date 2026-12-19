@@ -1,0 +1,47 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "actor_cef3d0fd"
+		node = "g_gameplay_empire_lever_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_gameplay_empire_lever_02"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_interaction"
+		node = "g_interaction"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_interaction"
+				template = "interact_collision_shape"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "g_gameplay_empire_lever_02_lever"
+		node = "g_gameplay_empire_lever_02_lever"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_gameplay_empire_lever_02_lever"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "keyframed"
+	}
+]

@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_harbour_water"
+		name = "lod"
+		orientation = "g_harbour_water"
+		steps = [
+			{
+				renderables = [
+					"g_harbour_water"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	harbour_water = "levels/mini_missions_v1_port/waterfront/units/harbour_water"
+}
+mesh = "levels/mini_missions_v1_port/waterfront/units/harbour_water"
+renderables = {
+	g_harbour_water = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

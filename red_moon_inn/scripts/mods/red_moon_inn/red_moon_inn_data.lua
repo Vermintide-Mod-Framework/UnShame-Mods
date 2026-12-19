@@ -13,13 +13,4 @@ return {
 			},
 		},
 	},
-	-- "ingame_ui" is the name VMF's own options menu uses for the in-game UI, which also draws the lobby browser
-	custom_gui_textures = {
-		textures = {
-			"level_image_red_moon_inn",
-		},
-		ui_renderer_injections = {
-			{ "ingame_ui", "materials/ui/level_images/red_moon_inn" },
-		},
-	},
 }

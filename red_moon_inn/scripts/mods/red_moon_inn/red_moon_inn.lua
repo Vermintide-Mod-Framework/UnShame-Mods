@@ -1,15 +1,21 @@
 local mod = get_mod("red_moon_inn")
 
--- This mod adds the inn as a new hub level, based on the keep's settings. When the mod is on and Replace The Keep is
--- set, the host loads the inn whenever the game would load the keep, including the event versions of the keep. The game
--- recognises a hub by its hub_level setting, which the inn keeps, so code that checks for the keep still works.
+-- This mod adds the inn as a new hub level, based on the keep's settings (level_settings.lua). When the mod is on and
+-- Replace The Keep is set, the host loads the inn whenever the game would load the keep, including the event versions of
+-- the keep.
 --
 -- Clients always load the level the host is in, so the option only matters for the host. Every player needs the mod,
--- because it adds the inn to the game's network lists. Players without the mod don't see lobbies in the inn. Players
--- with the mod turned off don't see them either, and leave if they end up in the inn anyway.
+-- and Custom Missions Support, which adds the inn to the game's network lists. Players without the mod don't see lobbies
+-- in the inn. Players with the mod turned off don't see them either, and leave if they end up in the inn anyway.
 
-local INN_KEY = "red_moon_inn"
-local INN_LEVEL = "levels/red_moon_inn/red_moon_inn/world"
+-- Adds the mod's levels
+local levels = mod:dofile("scripts/mods/red_moon_inn/levels")
+
+if not levels then
+	return
+end
+
+local INN_KEY = levels.red_moon_inn.key
 
 local KEEP_KEYS = {
 	inn_level = true,
@@ -19,88 +25,80 @@ local KEEP_KEYS = {
 	inn_level_sonnstill = true,
 }
 
--- These packages hold the keep's occlusion data, which hides parts of the inn, so the inn doesn't load them. It still
--- loads the keep's other packages, because they also contain the menu preview levels, the keep's dialogue and the
--- handbook.
-local TOME_PACKAGES = "^resource_packages/levels/tomes/"
+-- Keep lines that don't fit the inn, by their dialogue and line
+local DROPPED_LINES = {
+	-- Lohner on throwing practice dummies off the mountain
+	nik_keep_idle_pool_01 = { "nik_keep_idle_10" },
+	-- Lohner on preferring the Red Moon, and on the keep being more defensible than it
+	nik_keep_idle_pool_02 = { "nik_hub_idle_06", "nik_hub_idle_12" },
+}
 
--- The game sends these numbers between players, so players only agree on the inn's number if they have the same mods
--- that add to these lists, loaded in the same order.
-local function add_to_lookup(lookup, name)
-	if rawget(lookup, name) then
+-- Keep dialogues that don't fit the inn, by the name of the rule that starts them: Lohner's first welcome to the keep, and
+-- the banter about singing at night, where Bardin asks whether the keep is haunted
+local DROPPED_RULES = {
+	nik_hub_welcome = true,
+	nik_greeting_first_time = true,
+	pes_we_backstory_three_01 = true,
+}
+
+-- Whether the dialogue system is loading the inn's dialogue files
+local loading_inn_dialogue = false
+
+mod:hook("TagQueryDatabase", "define_rule", function (func, self, rule_definition, ...)
+	if loading_inn_dialogue and DROPPED_RULES[rule_definition.name] then
 		return
 	end
 
-	local index = #lookup + 1
-	lookup[index] = name
-	lookup[name] = index
-end
+	return func(self, rule_definition, ...)
+end)
 
-local function without_tomes(packages)
-	local kept = {}
+-- The lines of a dialogue are parallel lists, with their counts in fields ending in _n
+local LINE_LISTS = { "dialogue_animations", "face_animations", "localization_strings", "sound_events", "sound_events_duration" }
 
-	for _, package in ipairs(packages) do
-		if not package:find(TOME_PACKAGES) then
-			kept[#kept + 1] = package
+local function drop_line(dialogue, line)
+	for index, sound_event in ipairs(dialogue.sound_events) do
+		if sound_event == line then
+			for _, list_name in ipairs(LINE_LISTS) do
+				local list = dialogue[list_name]
+
+				if list and list[index] ~= nil then
+					table.remove(list, index)
+
+					local count_name = list_name .. "_n"
+
+					if dialogue[count_name] then
+						dialogue[count_name] = dialogue[count_name] - 1
+					end
+				end
+			end
+
+			return
 		end
 	end
-
-	return kept
 end
 
-local settings = table.clone(LevelSettings.inn_level)
-settings.level_name = INN_LEVEL
-settings.level_id = INN_KEY
-settings.packages = without_tomes(LevelSettings.inn_level.packages)
-settings.display_name = "level_name_red_moon_inn"
--- When players join or leave, the keep shows their paintings in three frames. The inn has no such frames and the game
--- would crash looking for them, so this is turned off.
-settings.use_keep_decorations = false
-LevelSettings[INN_KEY] = settings
+-- The inn has the keep's dialogue files (dialogue.lua). Some lines check whether the current level is the keep, so the
+-- dialogue system is told that it is. The dialogue system loads its own copy of the files, so dropping lines here
+-- leaves the keep's as they are.
+mod:hook("DialogueSystem", "init", function (func, self, entity_system_creation_context, ...)
+	loading_inn_dialogue = entity_system_creation_context.startup_data.level_key == INN_KEY
 
--- Its texture is registered in red_moon_inn_data.lua
-settings.level_image = "level_image_red_moon_inn"
+	func(self, entity_system_creation_context, ...)
 
-add_to_lookup(NetworkLookup.level_keys, INN_KEY)
-add_to_lookup(NetworkLookup.mission_ids, INN_KEY)
-
--- The portal needs its own objective text because the inn has no waystone
-local TEXTS = {
-	[settings.display_name] = "level_name",
-	objective_red_moon_inn_portal = "objective_portal",
-}
-
-mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	local text = TEXTS[text_id]
-
-	if text then
-		return mod:localize(text)
-	end
-
-	return func(self, text_id, ...)
-end)
-
-local LOADING_SCREEN = "red_moon_inn"
-
-mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index, game_difficulty,
-		optional_loading_ui_package_name, ...)
-	if level_key == INN_KEY then
-		optional_loading_ui_package_name = LOADING_SCREEN
-	end
-
-	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
-end)
-
--- The dialogue system picks its files by level name, so the inn is given the keep's files. Some lines check whether the
--- current level is the keep, so the dialogue system is told that it is.
-mod:hook("DialogueSystem", "init", function (func, self, ...)
-	DialogueSettings.level_specific_load_files[INN_KEY] = DialogueSettings.level_specific_load_files.inn_level
-	DialogueSettings.blocked_auto_load_files[INN_KEY] = true
-
-	func(self, ...)
+	loading_inn_dialogue = false
 
 	if self._global_context.current_level == INN_KEY then
 		self._global_context.current_level = "inn_level"
+
+		for dialogue_name, lines in pairs(DROPPED_LINES) do
+			local dialogue = self._dialogues[dialogue_name]
+
+			if dialogue then
+				for _, line in ipairs(lines) do
+					drop_line(dialogue, line)
+				end
+			end
+		end
 	end
 end)
 
@@ -167,7 +165,8 @@ hook_always_on(LevelTransitionHandler, "deregister_network_state", function (fun
 	level_data.level_key = redirect(level_data.level_key)
 end)
 
-hook_always_on(StartGameWindowLobbyBrowser, "_valid_lobby", function (func, self, lobby_data, ...)
+-- Hooked by name, because the game only loads the lobby browser with its window
+hook_always_on("StartGameWindowLobbyBrowserConsole", "_valid_lobby", function (func, self, lobby_data, ...)
 	if not mod:is_enabled() and lobby_data.mission_id == INN_KEY then
 		return false
 	end
@@ -195,26 +194,48 @@ for _, interaction_type in ipairs({ "forge_access", "loot_access" }) do
 	end)
 end
 
--- Reloading mods unloads this mod's package, which contains the inn's level. Doing that in the inn would crash the game,
--- so reloading is blocked there.
-mod:hook(ModManager, "_reload_mods", function (func, self, ...)
-	local handler = Managers.level_transition_handler
+-- Reloading mods unloads this mod's package, which contains the inn's level. Doing that in the inn would crash the game.
+-- So the host goes to the Chaos Wastes hub, reloads the mods there and comes back. It is a much smaller level than the
+-- keep. A client can't take the party along, so a client can't reload in the inn.
+local RELOAD_LEVEL_KEY = "morris_hub"
 
-	if handler and handler:get_current_level_key() == INN_KEY then
-		self._reload_requested = false
+-- The step of the trip, kept here as the reload makes the mod again: "to_hub" while the host goes to the hub,
+-- "reloading" while the mods reload there.
+local reload_trip = mod:persistent_table("reload_trip")
+
+-- Custom Missions Support calls off a reload asked for in the inn and calls this instead, as the inn's on_reload
+mod.reload_through_hub = function ()
+	if Managers.player.is_server and Managers.state.game_mode then
+		reload_trip.step = "to_hub"
+		mod:echo(mod:localize("reload_in_hub"))
+		Managers.state.game_mode:start_specific_level(RELOAD_LEVEL_KEY)
+	else
 		mod:echo(mod:localize("reload_blocked"))
-
-		return
 	end
-
-	return func(self, ...)
-end)
+end
 
 local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 
--- Used by the extras mod's chat commands
-mod.INN_KEY = INN_KEY
-mod.rooms = rooms
+-- The chat commands for testing are added only when the Developer Tools mod is there. It is looked for once all mods are
+-- loaded, so it can be anywhere in the load order.
+local add_development = mod:dofile("scripts/mods/red_moon_inn/development")
+
+-- This runs before Custom Missions Support registers the levels again, as VMF runs the mods loaded last first. Starting
+-- the inn only needs its LevelSettings entry, which is there from when the inn was added.
+mod.on_all_mods_loaded = function ()
+	if get_mod("dev_tools") then
+		add_development(INN_KEY, rooms)
+	end
+
+	-- Back to the inn after a reload in the hub
+	if reload_trip.step == "reloading" then
+		reload_trip.step = nil
+
+		if Managers.player.is_server and Managers.state.game_mode then
+			Managers.state.game_mode:start_specific_level(INN_KEY)
+		end
+	end
+end
 
 -- The rooms are updated in the game state's update, not the mod's. The mod's update runs at the start of the frame,
 -- before the game refreshes player positions, and moving a player out of a room fails then.
@@ -252,6 +273,16 @@ end)
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "exit" then
 		rooms.forget()
+	end
+
+	-- In the hub on the way to a reload, the mods reload. Anywhere else, the trip is over.
+	if state_name == "StateIngame" and status == "enter" and reload_trip.step == "to_hub" then
+		if Managers.level_transition_handler:get_current_level_key() == RELOAD_LEVEL_KEY then
+			reload_trip.step = "reloading"
+			Managers.mod._reload_requested = true
+		else
+			reload_trip.step = nil
+		end
 	end
 end
 

@@ -1,0 +1,20 @@
+parent_material = "shaders/characters/enemy/skin_emissive_darken"
+textures = {
+	texture_map_64cc5eb8 = "levels/the_last_stronghold/textures/balrog_boss_slot_20d717ec_df"
+	texture_map_861dbfdc = "levels/the_last_stronghold/textures/balrog_boss_slot_20d717ec_nm"
+	texture_map_b788717c = "levels/the_last_stronghold/textures/balrog_boss_slot_20d717ec_ma"
+}
+variables = {
+	base_intensity = {
+		type = "scalar"
+		value = 1
+	}
+	emissive_color = {
+		type = "vector3"
+		value = [
+			1
+			0.205
+			0.01
+		]
+	}
+}

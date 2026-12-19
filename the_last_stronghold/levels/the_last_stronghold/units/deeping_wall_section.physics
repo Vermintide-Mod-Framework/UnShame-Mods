@@ -1,0 +1,32 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "hd_wall"
+		node = "hd_wall"
+		shapes = [
+			{
+				material = "default"
+				shape = "hd_wall"
+				template = "default"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "actor_4bdf1a93"
+		node = "node_4bdf1a93"
+		shapes = [
+			{
+				material = "default"
+				shape = "node_4bdf1a93"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

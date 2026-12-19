@@ -1,0 +1,6 @@
+parent_material = "shaders/basic_alpha_masked_skinned"
+textures = {
+	texture_map_3968d594 = "levels/the_last_stronghold/textures/sauron_boss_armor_slot_b3bd5c03_ma"
+	texture_map_3c7cc1ab = "levels/the_last_stronghold/textures/sauron_boss_armor_slot_b3bd5c03_nm"
+	texture_map_b1e5220a = "levels/the_last_stronghold/textures/sauron_boss_armor_slot_b3bd5c03_df"
+}

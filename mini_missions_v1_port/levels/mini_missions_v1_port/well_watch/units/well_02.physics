@@ -1,0 +1,47 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "g_well_02_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_well_02_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_well_02_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_well_02_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_1"
+		node = "g_well_02_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_well_02_1"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

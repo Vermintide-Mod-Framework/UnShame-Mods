@@ -1,0 +1,16 @@
+common = {
+	input = {
+		filename = "levels/mini_missions_v1_port/waterfront/terrain/waterfront_terrain_02_mat0"
+		format = "R8G8B8A8"
+		height = 128
+		type = "IMAGE2D"
+		width = 128
+	}
+	output = {
+		apply_processing = true
+		format = "BC7"
+		mipmap_filter = "box"
+		mipmap_filter_wrap_mode = "clamp"
+		srgb = false
+	}
+}

@@ -1,0 +1,137 @@
+actors = [
+	{
+		enabled = false
+		mass = 0
+		name = "c_interaction"
+		node = "c_interaction"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_interaction"
+				template = "interact_collision_shape"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = false
+		mass = 0
+		name = "actor_9f577780"
+		node = "rp_prop_magnus_horn"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_bone_horn"
+				template = "detailed"
+				type = "mesh"
+			}
+			{
+				material = "default"
+				shape = "g_prop_magnus_horn"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = false
+		mass = 0
+		name = "actor_50530989"
+		node = "rp_prop_magnus_horn"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_09"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_08"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_07"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_06"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_04"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_03"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_05"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_02"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_015"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_014"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_013"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_012"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_011"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_010"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_prop_magnus_horn_01"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]
