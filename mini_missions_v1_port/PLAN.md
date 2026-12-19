@@ -10,7 +10,7 @@ had the name replaced in place (the same length). In the Modding Tools Content, 
 `resource_packages/levels/mini_missions_v1_port` packages, `mod_tools.package`, `level_settings_mod_tools.lua`,
 `dlc_settings.lua` and the `terror_events_*.lua` files were renamed with it. The level keys (Workshop id and level name)
 didn't change.
-- [ ] For the user: compile the project again in ToolCenter, and open each level once in the editor under its new path.
+- [x] For the user: compile the project again in ToolCenter, and open each level once in the editor under its new path.
 
 ## Converting a level
 
@@ -814,7 +814,7 @@ Found in the user's test run (2026-12-07, the run from 23:46):
   difficulty, in the level's `conflict_settings.lua`), with no spawners named and no horde music. The game then sends
   it from a hidden spawner 10 to 35 m from the players as a horde enemy, which targets any player, as the warehouse's
   elite squads come. The waterfront suite checked that a Chaos warrior from each hidden spawner lives.
-- [ ] For the user in the game: the Chaos warrior after each support and each barrel comes for the players.
+- [x] For the user in the game: the Chaos warrior after each support and each barrel comes for the players.
 - [x] A test suite for the spawners, `waterfront` (`tests/waterfront.lua`, run with `/test waterfront`), as the user asked
   (2026-12-17): the hidden spawners have the navmesh where they put enemies, a clan rat from every spawner and a Chaos
   warrior from every hidden spawner and the shipyard's live for 15 s. Its enemies are kept from the game's despawn of
@@ -898,8 +898,8 @@ Found in the user's test run (2026-12-07, the run from 23:46):
     Delay node (`166038fc`), so only the first start waits. `docks_end_event` is the waves again, as before, and ends
     with `docks_end_event_done`, which the flow turns into the next start. `docks_end_waves`, `regroup_delay` and the
     `run_func` step are gone. Changed in both the editor's flow and the game's in `world.level`.
-- [ ] For the user in the editor: reload Waterfront before saving it again.
-- [ ] For the user in the game: the ferry's hordes start 20 s after the second area collapses, wherever the players
+- [x] For the user in the editor: reload Waterfront before saving it again.
+- [x] For the user in the game: the ferry's hordes start 20 s after the second area collapses, wherever the players
   wait, and keep coming with no gap.
 
 ## Wheat and Chaff
@@ -1155,9 +1155,10 @@ Well Watch's `volume_20` should stop them). `volume_types.py` (red_moon_inn/tool
 - [x] Left as `default`, as in Vermintide 2's own levels: the locations, `start_area` and the sound volumes, which the
   flow and the game's scripts use by name.
 - [ ] For the user in the editor, for each level: generate the nav mesh again, which bakes the nav tags and writes the
-  level's `world_nav_tag_volumes.lua` (empty until now), and save. Well Watch's done (2026-12-02).
+  level's `world_nav_tag_volumes.lua` (empty until now), and save. Well Watch's done (2026-12-02), Waterfront's
+  (2026-12-19).
 - [ ] For the user in the game: the invisible walls (Well Watch's `volume_20`), and no enemies spawning in the
-  `NO_SPAWN` volumes. Well Watch's checked by the user (2026-12-02).
+  `NO_SPAWN` volumes. Well Watch's checked by the user (2026-12-02), Waterfront's (2026-12-19).
 
 ## In the game
 
@@ -1177,6 +1178,7 @@ asked for each level's name, description, icon, loading screen and other meta to
 - [ ] For the user in the editor: reload each level and save.
 - [ ] For the user in the game: 3 painting scraps spawn on each level, picking one up counts on the mission panel's
   counter and toward the painting achievements in the quest book, and their rewards can be claimed.
+  Both done for Well Watch and Waterfront (2026-12-19).
 
 - [x] Each level is added with `mod.levels:add`, which the Custom Missions mod provides, with its settings file,
   missions and terror events. The game knows them as `<Workshop id>_<level>`, the `key` of the level it returns. Without the
@@ -1295,9 +1297,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   what makes the flow poison it. If neither is dead, it counts each achievement whose difficulty the game is on or
   above. A well's poison cloud is no record: the flow turns it off 60 seconds after the well is destroyed. `harder` and
   `hardest` are Champion and Legend here, so the names say those.
-  - [ ] For the user in the game, alone: a win on Champion with no well poisoned completes the Champion one, a win on
+  - [x] For the user in the game, alone: a win on Champion with no well poisoned completes the Champion one, a win on
     Legend completes both, and a win on Veteran or with a well poisoned completes neither.
-  - [ ] With a client: the same win completes it in the client's book too, and both still have it after restarting
+  - [x] With a client: the same win completes it in the client's book too, and both still have it after restarting
     the game.
 - [x] Waterfront's achievements (the user asked, 2026-12-13), through Custom Missions' `achievements`: Vermintide 1's
   "Coordinated Assault (Nightmare)" and "(Cataclysm)", "Escape the second warehouse within 45 seconds of escaping the
@@ -1317,9 +1319,9 @@ asked for each level's name, description, icon, loading screen and other meta to
   complete the challenge.", `finish_level_to_complete_challenge`), as the Screaming Bell's timed challenge does, and a
   loss puts the counts back (Custom Missions keeps counts as the game does; the user asked, 2026-12-13). Before, the
   mod counted them on the win and sent the message itself.
-  - [ ] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
+  - [x] For the user in the game: escaping both within 45 seconds on Champion posts the message and counts the
     Champion one on the win, slower does neither, and losing after the message counts nothing.
-  - [ ] With a client: each player gets the message in their own chat, and the win completes it for both, counted
+  - [x] With a client: each player gets the message in their own chat, and the win completes it for both, counted
     once each. A player who already has it gets no message. A loss completes it for nobody. If the client leaves
     before the end, only the host has it. A client who joins after the second escape: note whether the win completes
     it for them, as the host sends the count once, to the players in the game then.
@@ -1334,7 +1336,7 @@ asked for each level's name, description, icon, loading screen and other meta to
   The host notes any patrol that has targets, after the template's update, and counts the achievements on the win if
   none has. Roaming packs that walk a route use the same template, with the group type `roaming_patrol`; they don't
   count, as they aren't the patrols the achievement is about. The note is cleared when a level starts.
-  - [ ] For the user in the game: a win with no patrol noticing completes it, and one where a patrol sees a player, or
+  - [x] For the user in the game: a win with no patrol noticing completes it, and one where a patrol sees a player, or
     a player hits one, doesn't.
 - [x] Each achievement is one, with a part for each difficulty, instead of one for each difficulty (the user asked,
   2026-12-18, for a shorter list in Okri's Challenges): Not On Your Watch, Coordinated Assault and None the Wiser, each
@@ -1359,7 +1361,7 @@ asked for each level's name, description, icon, loading screen and other meta to
   achievement of its difficulty and every one below it. `difficulty_parts.lua` is gone. The ids are the ones from
   before the parts (`not_on_your_watch_champion` and so on, `coordinated_assault_champion` and so on), so counts from
   then are back; None the Wiser's are new (`none_the_wiser_champion` and so on).
-  - [ ] For the user in the game: a Champion win completes the Champion one and posts its message, a Cataclysm win all
+  - [x] For the user in the game: a Champion win completes the Champion one and posts its message, a Cataclysm win all
     three.
 - [x] None the Wiser didn't count in the user's run of 2026-12-18 (Cataclysm, won with no message). Not the ferry's
   ending: Custom Missions turns every end area of a custom level into a countdown that calls
@@ -1397,10 +1399,10 @@ asked for each level's name, description, icon, loading screen and other meta to
   An area collapses when the last living player walks out of its player check volume (`all_alive_players_outside`
   only checks on an exit), so an area completed from outside never collapsed. The command now also fires the area's
   collapse event (`docks_shipyard_collapse`, `docks_warehouse_collapse`), as the user said (2026-12-13).
-  - [ ] For the user in the game: both areas complete and collapse as in play.
+  - [x] For the user in the game: both areas complete and collapse as in play.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no bosses or patrols in the four event levels. Well Watch's checked by the user
-  (2026-12-02).
+  (2026-12-02), Waterfront's (2026-12-19).
 
 ## Briefings
 
@@ -1460,7 +1462,8 @@ The heroes' lines in the levels and the one sound that still plays nothing, port
   line's length. The shipped files have the same strings as the source. Each level's `dialogue.lua` lists them, and
   its `level.lua` loads it.
 - [x] The texts, `mini_missions_v1_port_level_lines.lua`, written by the script. The localization file adds them.
-- [ ] For the user in the game: the heroes' lines in each level, with subtitles, and the music in Well Watch.
+- [ ] For the user in the game: the heroes' lines in each level, with subtitles, and the music in Well Watch. Well
+  Watch's and Waterfront's checked (2026-12-19).
 
 ## Closer stand-ins
 
@@ -1477,7 +1480,7 @@ reading each container, loop, fade and switch from the old format.
 - [x] `vmb generate` added `morris_common` to `levels.package`.
 - [ ] For the user in the editor: reload the four levels and save them, so the flow the game runs gets the new sound
   environments. In Wheat and Chaff and Black Powder, that flow has no sound environments at all yet. Then hear them in
-  the game.
+  the game. Done for Well Watch and Waterfront (2026-12-19).
 
 ## Download size
 
@@ -1496,7 +1499,7 @@ Six of the compiled textures were 33.5 MB each, about 200 MB in all: the levels'
   makes the mod big; the game assets the levels use are. More than half of the bundled units are only for Wheat and
   Chaff, Black Powder and Man the Ramparts. The user chose to keep those three in the build (2026-12-19).
 - [ ] For the user in the editor: reload each level's environment before saving it, or the save writes back the old
-  paths. Then the sky and the lighting look the same in the game.
+  paths. Then the sky and the lighting look the same in the game. Done for Well Watch and Waterfront (2026-12-19).
 - [ ] To try: Vermintide 2's own HDR skies are `BC6H_UF16` (`skydome_military` is 5.6 MB with mips), about an eighth
   of `R16G16B16A16F`. Their sources are already BC6H, and there's no BC6H encoder on this machine. The SDK's texture
   compiler has NVIDIA's `nvtt.dll`, so it may compress a float source itself with `format = "BC6H_UF16"` and

@@ -18,7 +18,7 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
   The sign and the loading screen are in vmb's places in the level's folder. The lobby browser's small picture is cut
   from the loading screen with `port_level_images.py --source`. The music bank is made with `vmb add soundbank` from
   Wwise's `red_moon_inn_music.bnk`, so its event's duration type is vmb's `"Unknown"` instead of `"Infinite"`.
-- [ ] For the user in the game: the inn still loads in place of the keep, with its name, sign and loading screen.
+- [x] For the user in the game: the inn still loads in place of the keep, with its name, sign and loading screen.
 - [x] While the mod is on and its Replace The Keep option is set (the default), the host loads the inn wherever it would load
   the keep, or one of the keeps it loads during events (`inn_level_celebrate`, `inn_level_halloween`, `inn_level_skulls`,
   `inn_level_sonnstill`), including when coming back from the Chaos Wastes and Versus hubs.
@@ -36,7 +36,7 @@ The inn replaces the keep. What the keep has comes from the Modding Tools Conten
   had just added Well Watch's tome, which loads with that mod and stays loaded, as the keep's would (the inn leaves out the
   keep's tome packages for that reason). The hero rooms are spawned at runtime and have no tomes; the view volume covers
   them, and the door blockers and fog voids that stand in for a room aren't occluders.
-- [ ] For the user in the game: that nothing in the inn is culled wrongly after coming back from Well Watch.
+- [x] For the user in the game: that nothing in the inn is culled wrongly after coming back from Well Watch.
 
 ## 2. Hero rooms
 
@@ -100,8 +100,8 @@ The keep's text-only interactables and paintings move the camera to the `menu_in
       (`GameModeManager.flow_cb_set_flow_object_set_enabled`), as the keep's nodes name `weather_sunny_day` for the set
       `flow_weather_sunny_day`. With the full name the inn crashed on load ("Object set flow_event_interaction does not
       exist", 2026-12-13).
-    - [ ] For the user in the editor: reload the level and save it, which writes the flow the game runs.
-    - [ ] For the user in the game: the stand shows, and using it opens the Tome of Triumph.
+    - [x] For the user in the editor: reload the level and save it, which writes the flow the game runs.
+    - [x] For the user in the game: the stand shows, and using it opens the Tome of Triumph.
 
 Left out:
 
@@ -136,15 +136,15 @@ own copy of a door unit, with the interaction and an outline:
   - [x] Lohner's lines, now the keep's.
   - [x] The sound and environment volumes.
   - [x] The room doors' stories.
-- [ ] The fur rug by the fireplace, which Vermintide 2 doesn't have: ported from Vermintide 1's bundle by
+- [x] The fur rug by the fireplace, which Vermintide 2 doesn't have: ported from Vermintide 1's bundle by
   `tools/port_unit.py`, as Fatshark allows Vermintide 1's assets in mods, and placed where Vermintide 1 has it, in place of the
-  wizard carpet that stood in for it. Built; to check in the game.
-- [ ] The 4 m beams. Vermintide 2 made `generic_wood_beam_4m_01/02/03` again as uneven logs that don't match Vermintide
+  wizard carpet that stood in for it. Checked in the game (2026-12-19).
+- [x] The 4 m beams. Vermintide 2 made `generic_wood_beam_4m_01/02/03` again as uneven logs that don't match Vermintide
   1's, so the inn used the wizard tower's square beams. Since 2026-12-15 it has Vermintide 1's own beams, ported with
   `tools/port_unit.py --solid --vt1-materials` as `levels/red_moon_inn/units/generic_wood_beam_4m_01/02/03` (the user
   asked). They share Vermintide 1's material as `m_549b228b`. The inn and the five rooms were swapped in place, and
   `INN_REPLACEMENTS` places them when the inn is converted again. For the user in the editor: reload each level and save;
-  for the inn, generate its nav mesh and bake Umbra first. Then check them in the game.
+  for the inn, generate its nav mesh and bake Umbra first. Then check them in the game. Done (2026-12-19).
 - [x] Building the mod: `vmb generate` lists the game files the mod uses, and `vmb build` builds it with them.
 - [x] Reloading mods in the inn (the user asked, 2026-12-18). A reload unloads the mod's package, which has the inn's
   level, so it used to be blocked in the inn. Now the host goes to the Chaos Wastes hub (`morris_hub`), the mods reload
@@ -156,7 +156,7 @@ own copy of a door unit, with the interaction and an outline:
     Wastes portal does, and coming back switches it back. Bots leave in that hub (`no_bots_allowed`) and come back in
     the inn. The Chaos Wastes map (`dlc_morris_map`) is smaller still, but its game mode reads the current expedition.
   - A client can't take the party along, so a client still can't reload in the inn.
-- [ ] For the user in the game: reload mods in the inn as host, alone and with a client.
+- [x] For the user in the game: reload mods in the inn as host, alone and with a client.
 
 ## Order
 
