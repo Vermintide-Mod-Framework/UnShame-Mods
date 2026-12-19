@@ -47,6 +47,11 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
   (`StartGameWindowSettings`, `StartGameWindowAdventureModeSettings`, `StartGameWindowTwitchGameSettings`). The current
   UI's matching function is in `StartGameWindowTwitchOverviewConsole`, which isn't hooked.
   - Question: move the fix to the current UI's class and drop the legacy hooks? Not answered yet.
+  - Checked: the current UI's windows don't need the fix. They set the picture without asking the atlas for its size.
+    The three legacy windows do ask, and can get a custom mission. Both layouts keep the selected mission in the same
+    saved table (`PlayerData.mission_selection.custom`, `start_game_state_settings_overview.lua:455`). So a player who
+    picks a custom mission in the current UI and then turns on the PC menu layout opens these windows with it, and
+    without the fix they crash. The fix was added with the mission vote's (06af517a), which is shared by both layouts.
 
 ## The Red Moon Inn
 
@@ -62,7 +67,7 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
 
 ## Vermintide 1 Mini-Missions
 
-- [ ] Waterfront's escape wait doesn't wait. `docks_warehouse_end_event` asks for the big wave, then waits up to 15 s
+- Left as it is (the user): Waterfront's escape wait doesn't wait. `docks_warehouse_end_event` asks for the big wave, then waits up to 15 s
   for it to thin out. A horde only starts spawning about 4 s after it's asked for, so with few enemies left from the
   barrel waves the wait passes at once, and the spice and Chaos waves come on top of the big wave. Every other wave in
   the port has `step_delay` before its wait. Vermintide 1's event has the same order.
