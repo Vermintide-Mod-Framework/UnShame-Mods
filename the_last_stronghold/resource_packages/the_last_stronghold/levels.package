@@ -44,6 +44,11 @@ material = [
 	"levels/the_last_stronghold/materials/slot_5ac5759b"
 	"shaders/basic_alpha_masked_skinned"
 	"shaders/characters/enemy/skin_emissive_darken"
+	"units/materials/c/cata_floor_tiles_01"
+	"units/materials/d/drachenfels_prop_table_01"
+	"units/materials/h/helmgart_vista_houses_01"
+	"units/materials/p/prop_skull_01"
+	"units/materials/t/tunnels_mud_wall_01"
 ]
 
 navdata = [
@@ -101,6 +106,19 @@ texture = [
 	"levels/the_last_stronghold/textures/sauron_flail_haft_slot_3582b8eb_nm"
 	"levels/the_last_stronghold/textures/slot_5ac5759b_df_e5dadc7c"
 	"levels/the_last_stronghold/textures/slot_5ac5759b_nm_28488d48"
+	"units/textures/c/cata_floor_tiles_01_df"
+	"units/textures/c/cata_floor_tiles_01_hm"
+	"units/textures/c/cata_floor_tiles_01_nm"
+	"units/textures/c/cata_wall_brick_01_hm"
+	"units/textures/c/cata_wall_brick_01_nm"
+	"units/textures/c/cem_brick_wall_02_hm"
+	"units/textures/c/cem_brick_wall_02_nm"
+	"units/textures/d/drachenfels_brick_wall_01_hm"
+	"units/textures/d/drachenfels_brick_wall_01_nm"
+	"units/textures/d/drachenfels_prop_table_01_df"
+	"units/textures/d/drachenfels_prop_table_01_nm"
+	"units/textures/p/prop_skull_01_df"
+	"units/textures/p/prop_skull_01_nm"
 ]
 
 unit = [
@@ -140,6 +158,9 @@ unit = [
 	"levels/the_last_stronghold/units/siege_ready_door"
 	"levels/the_last_stronghold/units/siege_tower_arch_door"
 	"levels/the_last_stronghold/units/siege_upper_arch_leaf"
+	"units/architecture/drachenfels/drachenfels_chair_02"
+	"units/props/farmlands/farmlands_prop_vegetable_box_01"
+	"units/props/generic/generic_prop_crate_02"
 ]
 
 wwise_bank = [
