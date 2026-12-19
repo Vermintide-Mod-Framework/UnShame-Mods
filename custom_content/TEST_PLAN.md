@@ -357,17 +357,17 @@ In a mode that votes for the next level:
 
 ## Session 9: reloading mods during a game
 
-The mod doesn't handle these. They are here to see what happens. A reload puts a player's missions back in their own
-order, and the host forgets which missions each player has.
+A client that reloads takes the host's order again. The host's reload isn't handled: the host forgets which missions
+each player has. 9.2 is here to see what happens.
 
 ### 9.1 The client reloads
 
 **Host:** Mini only. **Client:** Everything, in the host's keep.
 
 1. Client: reload the mods.
-2. Start Well Watch.
+2. Client: vote for Well Watch.
 
-Note whether it loads for both, and whether it is Well Watch.
+Well Watch loads for both. The client's log says "Custom levels follow the host's order" after the reload.
 
 ### 9.2 The host reloads
 

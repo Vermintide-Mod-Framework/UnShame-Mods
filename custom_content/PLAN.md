@@ -189,6 +189,9 @@ The map could be opened in that time, and it crashed drawing the selected missio
 (`Material level_image_well_watch not found in Gui`). So when this mod unloads, the levels get the game's pictures
 (`level_image_any`, and no small picture, which the game shows as its "any" one), and the Custom Missions area is
 taken out, since it has no levels until they are added again. A saved area that is missing falls back to Helmgart.
+A client that reloads in the host's game takes the host's order again from the host's lobby, which this mod keeps
+through the reload. Before, it went back to its own order, so with other level mods than the host's its votes and
+counts pointed at other levels (2026-12-19).
 
 Levels added by mods that don't use this mod stay where they are in the lookups. Players then need the same mods in
 the same order for those levels, as before.

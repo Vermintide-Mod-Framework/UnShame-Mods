@@ -23,6 +23,10 @@ local HOST_LOOKUPS_KEY = "custom_content_lookups"
 -- the lookups keep the custom names then, so their length no longer says where the game's entries end.
 local base_lengths = mod:persistent_table("base_lengths")
 
+-- The lobby of the host whose order a client follows, kept through mod reloads, so a reload in the host's game puts the
+-- host's order back. Empty while this player hosts.
+local host_lobby = mod:persistent_table("host_lobby")
+
 -- Returns the groups to fill: the levels', plus every lookup a level, the host or an earlier fill has names in.
 local function groups(host_lookups)
 	local lookup_names = {}
@@ -297,9 +301,50 @@ mod:hook(LobbyAux, "create_network_hash", function (func, ...)
 	return hash
 end)
 
+-- Puts the custom levels' names into the lookups in the order of the host of the lobby.
+local function use_host_order(lobby_client)
+	local host_lookups = {}
+
+	for lookup_name in string.gmatch(lobby_client:lobby_data(HOST_LOOKUPS_KEY) or "", "[^,]+") do
+		host_lookups[lookup_name] = true
+	end
+
+	table.clear(current_orders)
+
+	for _, group in ipairs(groups(host_lookups)) do
+		local key = lobby_data_key(group)
+		local host_list = (key == "custom_content" or host_lookups[group.lookups[1]]) and lobby_client:lobby_data(key) or ""
+
+		if group == DIALOGUES_GROUP then
+			use_host_dialogue_order(host_list)
+		else
+			use_order(group, host_order(group, host_list))
+		end
+	end
+
+	mod:info("Custom levels follow the host's order: %s", table.concat(current_orders.custom_content, ", "))
+end
+
+-- The host's order in a host's game, this player's own otherwise. A mod reload calls it once the levels are added.
+local function use_current_order()
+	if host_lobby.client then
+		use_host_order(host_lobby.client)
+	else
+		use_own_order()
+	end
+end
+
 -- A player who hosts uses their own order.
 mod:hook_safe(LobbyHost, "init", function ()
+	host_lobby.client = nil
 	use_own_order()
+end)
+
+-- Once the client leaves the host's lobby, there's no host order to go back to
+mod:hook_safe(LobbyClient, "destroy", function (self)
+	if host_lobby.client == self then
+		host_lobby.client = nil
+	end
 end)
 
 -- The host puts its lists in the lobby data.
@@ -326,31 +371,13 @@ end)
 -- It joins the host's lobby earlier, while it is still in its own game, and that join can still fail.
 mod:hook("NetworkClient", "init", function (func, self, server_peer_id, wanted_profile_index, wanted_party_index,
 	clear_peer_states, lobby_client, ...)
-	local host_lookups = {}
-
-	for lookup_name in string.gmatch(lobby_client:lobby_data(HOST_LOOKUPS_KEY) or "", "[^,]+") do
-		host_lookups[lookup_name] = true
-	end
-
-	table.clear(current_orders)
-
-	for _, group in ipairs(groups(host_lookups)) do
-		local key = lobby_data_key(group)
-		local host_list = (key == "custom_content" or host_lookups[group.lookups[1]]) and lobby_client:lobby_data(key) or ""
-
-		if group == DIALOGUES_GROUP then
-			use_host_dialogue_order(host_list)
-		else
-			use_order(group, host_order(group, host_list))
-		end
-	end
-
-	mod:info("Custom levels follow the host's order: %s", table.concat(current_orders.custom_content, ", "))
+	host_lobby.client = lobby_client
+	use_host_order(lobby_client)
 
 	return func(self, server_peer_id, wanted_profile_index, wanted_party_index, clear_peer_states, lobby_client, ...)
 end)
 
 return {
 	save_base_lengths = save_base_lengths,
-	use_own_order = use_own_order,
+	use_current_order = use_current_order,
 }
