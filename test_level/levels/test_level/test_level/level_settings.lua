@@ -4,12 +4,13 @@ return {
 	display_name = "level_test_level",
 	description_text = "level_test_level_description",
 	level_name = "levels/test_level/test_level/world",
-	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder. Overwrite
+	-- them with your own of the same size.
 	level_image = "level_image_test_level_test_level",
 	small_level_image = "level_image_test_level_test_level_small",
 
 	-- Overrides the default conflict directors with one from conflict_settings.lua's ConflictDirectors, such as
-	-- "disabled" for a level without any bosses or specials
+	-- "disabled" for a level without any bosses or specials, or with one from conflict_settings.lua
 	conflict_settings = "default",
 	-- "snow" puts snow on the heroes and the enemies
 	climate_type = "default",
@@ -17,6 +18,10 @@ return {
 	default_surface_material = "stone",
 	-- Mini patrols are a handful of enemies spawning and attacking, like a tiny horde
 	use_mini_patrols = false,
+	-- More packages to load with the level. The mod's levels package already has the level's resources.
+	-- With dependencies.externalize, list them in dependencies.packages in config.json instead. vmb generate then leaves
+	-- out what they have.
+	packages = {},
 
 	-- If set to "hand_placed", bosses spawn at the level's boss waypoints. If nil, they spawn according to the
 	-- recurring_distance boss settings below. "bypassed" spawns none
