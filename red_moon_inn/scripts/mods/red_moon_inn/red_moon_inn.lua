@@ -229,7 +229,8 @@ local rooms = mod:dofile("scripts/mods/red_moon_inn/rooms")
 -- loaded, so it can be anywhere in the load order.
 local add_development = mod:dofile("scripts/mods/red_moon_inn/development")
 
--- Custom Missions Support adds the inn again when all mods are loaded, before this runs, as it loads first.
+-- This runs before Custom Missions Support registers the levels again, as VMF runs the mods loaded last first. Starting
+-- the inn only needs its LevelSettings entry, which is there from when the inn was added.
 mod.on_all_mods_loaded = function ()
 	if get_mod("dev_tools") then
 		add_development(INN_KEY, rooms)
