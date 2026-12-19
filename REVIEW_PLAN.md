@@ -33,7 +33,7 @@ diff, as it has over 300 files, so it was reviewed from the local checkout again
 
 ## Custom Missions Support
 
-- [ ] A client with an older copy of a level mod can crash. Lobbies, votes and joins only compare level keys, which
+- Left as it is (the user): a client with an older copy of a level mod can crash. Lobbies, votes and joins only compare level keys, which
   are the same in both copies. If the host's copy has an achievement or mission the client's doesn't, the host sends an
   index the client has no entry for, and the client's statistics or mission code errors. The review suggests a short
   hash of each level's contents in the lobby data, with a different hash counting as a missing mission. Not run in the
