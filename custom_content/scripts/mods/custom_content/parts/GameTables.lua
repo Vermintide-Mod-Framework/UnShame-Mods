@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local game_tables = require("scripts/mods/custom_content/utils/game_tables")
+
 -- Sets up a list of horde variants as the game does: the dice that pick one by weight, and whether a variant has breeds
 -- that can't come out of horde spawners (conflict_settings.lua)
 local function set_up_horde_variants(variants)
@@ -101,33 +103,6 @@ local function game_table_at(path)
 	return game_table
 end
 
--- The other game tables a level can add to, in its game_tables: the key there and the game's table. The game sends
--- the names in these tables as indices in the network lookup named here, and the level's names go in it.
-local GAME_TABLES = {
-	{ key = "area_damage_templates", name = "AreaDamageTemplates.templates", network_lookup = "area_damage_templates" },
-	{
-		key = "explosion_templates",
-		name = "ExplosionTemplates",
-		network_lookup = "explosion_templates",
-		-- The game gives each its name (explosion_templates.lua), which explosions read
-		set_up = function (name, template)
-			template.name = name
-		end,
-	},
-	-- Buffs made of the game's buff functions, perks and icons. The game's set-up of its buffs is for talents' texts,
-	-- burn variants and DLCs' sub-buffs (buff_templates.lua), which a level's buff doesn't need.
-	{ key = "buff_templates", name = "BuffTemplates", network_lookup = "buff_templates" },
-	-- Each names the buff it gives every hero. The flow node Add Group Buff takes one by name.
-	{ key = "group_buff_templates", name = "GroupBuffTemplates", network_lookup = "group_buff_templates" },
-}
-
--- The network lookup of each game_tables key
-local GAME_TABLE_LOOKUPS = {}
-
-for _, game_table in ipairs(GAME_TABLES) do
-	GAME_TABLE_LOOKUPS[game_table.key] = game_table.network_lookup
-end
-
 -- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
 -- mod doesn't know is left alone, so a level made for a later version still loads.
 local function add_entries(known_tables, entries)
@@ -178,9 +153,8 @@ local GameTables = {}
 
 GameTables.__index = GameTables
 
--- network_lookups maps each game_tables key to the network lookup its names go in.
 function GameTables.new()
-	return setmetatable({ network_lookups = GAME_TABLE_LOOKUPS }, GameTables)
+	return setmetatable({}, GameTables)
 end
 
 -- Adds everything a level's record declares to the game's tables.
@@ -206,7 +180,7 @@ function GameTables:add_level(record)
 	end
 
 	add_entries(CONFLICT_TABLES, declared.conflict_settings or {})
-	add_entries(GAME_TABLES, declared.game_tables or {})
+	add_entries(game_tables, declared.game_tables or {})
 
 	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
 	if declared.dialogue then

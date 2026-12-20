@@ -17,7 +17,7 @@ local Map = require("scripts/mods/custom_content/parts/Map")
 local Progress = require("scripts/mods/custom_content/parts/Progress")
 
 local game_tables = GameTables.new()
-local lookups = Lookups.new(game_tables.network_lookups)
+local lookups = Lookups.new()
 
 mod:hook_safe(VMFMod, "init", function (owner)
 	owner.levels = ModLevels.new(owner)

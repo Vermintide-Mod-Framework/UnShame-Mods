@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local game_tables = require("scripts/mods/custom_content/utils/game_tables")
+
 -- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {
 	traits = true,
@@ -44,8 +46,8 @@ local function read_dialogue_lines(dialogue)
 end
 
 -- Returns the names a level adds to each network lookup. It logs an error for a lookup that levels can't add to. The
--- names in its game_tables go in the lookup that game_table_lookups gives for each key.
-local function collect_network_names(record, game_table_lookups)
+-- names in its game_tables go in each table's network lookup.
+local function collect_network_names(record)
 	local definition = record.definition
 	local settings = record.settings
 	local names = {}
@@ -97,9 +99,9 @@ local function collect_network_names(record, game_table_lookups)
 		end
 	end
 
-	for key, lookup_name in pairs(game_table_lookups) do
-		for name in pairs((definition.game_tables or {})[key] or {}) do
-			add(lookup_name, name)
+	for _, game_table in ipairs(game_tables) do
+		for name in pairs((definition.game_tables or {})[game_table.key] or {}) do
+			add(game_table.network_lookup, name)
 		end
 	end
 
@@ -145,11 +147,9 @@ local Lookups = {}
 
 Lookups.__index = Lookups
 
--- Hooks the lobby and the network so that the lookups follow the host. game_table_lookups maps each game_tables key to
--- the network lookup its names go in.
-function Lookups.new(game_table_lookups)
+-- Hooks the lobby and the network so that the lookups follow the host.
+function Lookups.new()
 	local self = setmetatable({
-		_game_table_lookups = game_table_lookups,
 		-- The names each registered level adds to each network lookup, by level key
 		_network_names = {},
 		-- The names of each registered level's dialogue lines, by level key. They go in the dialogues lookup as one block.
@@ -234,7 +234,7 @@ end
 
 -- Keeps the names a level adds to the network lookups and its dialogue lines.
 function Lookups:add_level(record)
-	self._network_names[record.key] = collect_network_names(record, self._game_table_lookups)
+	self._network_names[record.key] = collect_network_names(record)
 	self._dialogue_lines[record.key] = read_dialogue_lines(record.definition.dialogue)
 end
 
