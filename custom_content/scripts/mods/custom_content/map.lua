@@ -1,7 +1,7 @@
 local mod = get_mod("custom_content")
 
-local level_keys = mod:require("scripts/mods/custom_content/level_keys")
-local quest_book = mod:require("scripts/mods/custom_content/quest_book")
+local level_keys = require("scripts/mods/custom_content/level_keys")
+local quest_book = require("scripts/mods/custom_content/quest_book")
 
 -- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.

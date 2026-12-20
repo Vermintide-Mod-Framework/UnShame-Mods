@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local Level = mod:require("scripts/mods/custom_content/registry/Level")
+local Level = require("scripts/mods/custom_content/registry/Level")
 
 -- A mod's levels, as mod.levels. Levels can be added until all mods have loaded.
 local ModLevels = {}

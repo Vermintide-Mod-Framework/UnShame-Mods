@@ -3,12 +3,12 @@ local mod = get_mod("custom_content")
 -- Keeps the levels that mods add with mod.levels and adds them to the game once all mods have loaded. Their pictures,
 -- game table entries, statistics and achievements are added by their own modules.
 
-local ModLevels = mod:require("scripts/mods/custom_content/registry/ModLevels")
-local RegisteredLevel = mod:require("scripts/mods/custom_content/registry/RegisteredLevel")
-local statistics = mod:require("scripts/mods/custom_content/statistics")
-local achievements = mod:require("scripts/mods/custom_content/achievements/achievements")
-local game_tables = mod:require("scripts/mods/custom_content/game_tables")
-local pictures = mod:require("scripts/mods/custom_content/pictures")
+local ModLevels = require("scripts/mods/custom_content/registry/ModLevels")
+local RegisteredLevel = require("scripts/mods/custom_content/registry/RegisteredLevel")
+local statistics = require("scripts/mods/custom_content/statistics")
+local achievements = require("scripts/mods/custom_content/achievements/achievements")
+local game_tables = require("scripts/mods/custom_content/game_tables")
+local pictures = require("scripts/mods/custom_content/pictures")
 
 local registry = {}
 

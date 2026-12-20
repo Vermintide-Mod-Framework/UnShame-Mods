@@ -2,8 +2,8 @@ local mod = get_mod("custom_content")
 
 -- Builds a level's achievements from its definition and adds them to the game.
 
-local Achievement = mod:require("scripts/mods/custom_content/achievements/Achievement")
-local statistics = mod:require("scripts/mods/custom_content/statistics")
+local Achievement = require("scripts/mods/custom_content/achievements/Achievement")
+local statistics = require("scripts/mods/custom_content/statistics")
 
 -- Returns an achievement's parts, each with the name of the statistic it counts in, or nil if they are wrong. Each part
 -- needs an id of its own and a name. The part's id goes after a slash, so an achievement "a" with a part "b" and an

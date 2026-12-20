@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local level_keys = mod:require("scripts/mods/custom_content/level_keys")
+local level_keys = require("scripts/mods/custom_content/level_keys")
 
 -- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
 -- refuses votes for missions a player lacks. A client doesn't vote for a mission its host lacks. The lobby browser
