@@ -1,5 +1,6 @@
--- Adds a level's conflict settings and other game table entries to the game's tables, set up as the game sets up its
--- own.
+local mod = get_mod("custom_content")
+
+-- Adds what a level declares to the game's tables, set up as the game sets up its own.
 
 -- Sets up a list of horde variants as the game does: the dice that pick one by weight, and whether a variant has breeds
 -- that can't come out of horde spawners (conflict_settings.lua)
@@ -145,12 +146,67 @@ local function add_entries(known_tables, entries)
 	end
 end
 
--- Adds the conflict settings and game table entries of a level's record.
+-- Adds a level's terror events and random chunks. The game rolls a random chunk with its loaded_probability_table,
+-- which it adds to its own chunks at load (terror_event_blueprints.lua). The game gets copies with the table added.
+local function add_terror_events(record)
+	local declared, level_key = record.definition, record.key
+
+	TerrorEventBlueprints[level_key] = declared.terror_events
+
+	local game_chunks = declared.weighted_random_terror_events and {}
+
+	if game_chunks then
+		for chunk_name, chunk in pairs(declared.weighted_random_terror_events) do
+			-- Logs an error for a random chunk that names an event the level doesn't have.
+			for i = 1, #chunk, 2 do
+				if not declared.terror_events[chunk[i]] then
+					mod:error("Level '%s' of mod '%s' has a random terror event chunk '%s' with an event it doesn't have: '%s'.",
+						record.name, record.mod:get_name(), chunk_name, tostring(chunk[i]))
+				end
+			end
+
+			local game_chunk = table.shallow_copy(chunk)
+
+			game_chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
+			game_chunks[chunk_name] = game_chunk
+		end
+	end
+
+	WeightedRandomTerrorEvents[level_key] = game_chunks
+end
+
+-- Adds everything a level's record declares to the game's tables.
 local function add_level_entries(record)
-	local declared = record.definition
+	local declared, level_key = record.definition, record.key
+
+	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
+	for name, template in pairs(declared.mission_templates or {}) do
+		MissionTemplates[name] = template
+	end
+
+	-- Missions are added to the game's, named as the game names its own (settings/missions.lua). The game gets copies, so
+	-- the level's own tables stay as its mod wrote them.
+	for name, mission in pairs(declared.missions or {}) do
+		local game_mission = table.shallow_copy(mission)
+
+		game_mission.name = name
+		Missions[name] = game_mission
+	end
+
+	if declared.terror_events then
+		add_terror_events(record)
+	end
 
 	add_entries(CONFLICT_TABLES, declared.conflict_settings or {})
 	add_entries(GAME_TABLES, declared.game_tables or {})
+
+	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
+	if declared.dialogue then
+		DialogueSettings.level_specific_load_files[level_key] = declared.dialogue.files
+		DialogueSettings.blocked_auto_load_files[level_key] = declared.dialogue.block_auto_load_files or nil
+	end
+
+	LevelSettings[level_key] = record.settings
 end
 
 -- Sets up every horde that mods added to HordeCompositions from their scripts. It runs once all mods have loaded, so a

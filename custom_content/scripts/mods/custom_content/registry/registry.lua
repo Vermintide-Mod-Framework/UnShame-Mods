@@ -49,67 +49,12 @@ end)
 -- Adds a level's record to the game. Its key starts with its mod's Workshop id, so no game level or other mod's level
 -- has it.
 local function register(record)
-	local owner, declared_key, declared, level_key = record.mod, record.name, record.definition, record.key
-	local owner_name = owner:get_name()
-	local settings = record.settings
-
-	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
-	for name, template in pairs(declared.mission_templates or {}) do
-		MissionTemplates[name] = template
-	end
-
-	-- Missions are added to the game's, named as the game names its own (settings/missions.lua). The game gets copies, so
-	-- the level's own tables stay as its mod wrote them.
-	for name, mission in pairs(declared.missions or {}) do
-		local game_mission = table.shallow_copy(mission)
-
-		game_mission.name = name
-		Missions[name] = game_mission
-	end
-
-	texts.add_mod_texts(owner)
-	pictures.add_level_pictures(record)
-
-	-- Adds the level's terror events and random chunks.
-	if declared.terror_events then
-		TerrorEventBlueprints[level_key] = declared.terror_events
-
-		-- The game rolls a random chunk with its loaded_probability_table, which it adds to its own chunks at load
-		-- (terror_event_blueprints.lua). The game gets copies with the table added.
-		local game_chunks = declared.weighted_random_terror_events and {}
-
-		if game_chunks then
-			for chunk_name, chunk in pairs(declared.weighted_random_terror_events) do
-				-- Logs an error for a random chunk that names an event the level doesn't have.
-				for i = 1, #chunk, 2 do
-					if not declared.terror_events[chunk[i]] then
-						mod:error("Level '%s' of mod '%s' has a random terror event chunk '%s' with an event it doesn't have: '%s'.",
-							declared_key, owner_name, chunk_name, tostring(chunk[i]))
-					end
-				end
-
-				local game_chunk = table.shallow_copy(chunk)
-
-				game_chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
-				game_chunks[chunk_name] = game_chunk
-			end
-		end
-
-		WeightedRandomTerrorEvents[level_key] = game_chunks
-	end
-
 	game_tables.add_level_entries(record)
-
-	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
-	if declared.dialogue then
-		DialogueSettings.level_specific_load_files[level_key] = declared.dialogue.files
-		DialogueSettings.blocked_auto_load_files[level_key] = declared.dialogue.block_auto_load_files or nil
-	end
-
-	LevelSettings[level_key] = settings
-	registered_levels[level_key] = record
-	statistics.add_level(level_key)
+	texts.add_mod_texts(record.mod)
+	pictures.add_level_pictures(record)
+	statistics.add_level(record.key)
 	achievements.add_to_game(record.achievements)
+	registered_levels[record.key] = record
 end
 
 -- Sets up the hordes and registers the levels that mods added with mod.levels.
