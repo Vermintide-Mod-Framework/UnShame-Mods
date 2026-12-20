@@ -1,90 +1,49 @@
 # Custom Missions Support
 
-How Custom Missions connects level mods, VMF and the game.
+## How a level is registered
 
 ```mermaid
-flowchart LR
-    subgraph levelmod["Level mod"]
-        script["mod script"]
-        files["level.lua, missions, terror events,<br/>achievements, localization"]
-    end
+sequenceDiagram
+    participant VMF
+    participant LevelMod as Level mod
+    participant Registry as registry.lua
+    participant ModLevels
+    participant Level
+    participant RegisteredLevel
+    participant Game
 
-    subgraph vmf["VMF"]
-        vmfinit["VMFMod.init"]
-        vmfloc["vmf.initialize_mod_localization"]
-        vmfevents["on_all_mods_loaded, on_unload"]
-        vmfnet["network_register, on_user_joined"]
-        modmanager["ModManager._reload_mods"]
-    end
+    Note over VMF,Game: Loading mods. Custom Missions loads before the level mods.
+    VMF->>Registry: VMFMod.init(mod), hooked
+    Registry->>ModLevels: ModLevels.new(mod)
+    Registry-->>LevelMod: mod.levels
 
-    subgraph cm["Custom Missions"]
-        subgraph registryfolder["registry/"]
-            ModLevels["ModLevels<br/>(mod.levels)"]
-            Level["Level<br/>(public handle)"]
-            RegisteredLevel["RegisteredLevel<br/>(internal record)"]
-            registry["registry.lua"]
+    LevelMod->>ModLevels: mod.levels:add(name, definition)
+    ModLevels->>Level: Level.new(mod, name, definition)
+    Note right of Level: key = Workshop id .. "_" .. name
+    ModLevels->>RegisteredLevel: definition_problem(definition)
+    ModLevels->>RegisteredLevel: settings(key, definition)
+    ModLevels->>Game: LevelSettings[key]
+    Note right of Game: Early, so a mod's level can be the starting level
+    ModLevels-->>LevelMod: level
+    LevelMod->>ModLevels: update(name, fields) or remove(name)
+    ModLevels->>Game: LevelSettings[key] again, or cleared
+
+    Note over VMF,Game: All mods loaded
+    VMF->>Registry: on_all_mods_loaded, register_all()
+    loop each mod's ModLevels, in load order
+        Registry->>ModLevels: close(), levels()
+        loop each Level
+            Registry->>RegisteredLevel: definition_problem(level.definition)
+            Registry->>RegisteredLevel: RegisteredLevel.new(level, GAME_TABLE_LOOKUPS)
+            Note right of RegisteredLevel: Works out settings, achievements<br/>with statistics, network names<br/>and dialogue lines
+            Registry->>Game: LevelSettings, Missions, MissionTemplates,<br/>TerrorEventBlueprints, conflict and game tables,<br/>DialogueSettings, statistics, QuestSettings, pictures
+            Registry->>Registry: mod._registered_levels[key] = record
         end
-        texts["texts.lua"]
-        lookups["lookups.lua"]
-        lobbyhash["lobby_hash.lua"]
-        missing["missing.lua"]
-        map["map.lua"]
-        questbook["quest_book.lua"]
-        progress["progress.lua"]
-        ending["ending.lua"]
-        packages["level_packages.lua"]
-        reload["reload.lua"]
     end
 
-    subgraph game["Game"]
-        levelsettings["LevelSettings"]
-        gametables["Missions, MissionTemplates,<br/>TerrorEventBlueprints, conflict<br/>and game tables, DialogueSettings"]
-        stats["StatisticsDefinitions,<br/>QuestSettings"]
-        localizer["LocalizationManager"]
-        networklookup["NetworkLookup,<br/>LobbyAux network hash"]
-        lobby["LobbyHost, LobbyClient,<br/>LobbyInternal"]
-        votes["VoteManager, lobby browser,<br/>matchmaking, StateLoading"]
-        mapui["StartGameWindow...Console,<br/>ActPresentationUI, MissionVotingUI,<br/>LoadingView"]
-        book["HeroViewStateAchievements,<br/>AchievementManager"]
-        completion["StatisticsUtil, pickups"]
-        gamemode["GameModeAdventure"]
-        transition["LevelTransitionHandler"]
-    end
-
-    vmfinit -- "hook: gives every mod" --> ModLevels
-    script -- "mod.levels:add" --> ModLevels
-    ModLevels -- "returns" --> Level
-    script -- "increment_achievement" --> Level
-    files --> script
-    ModLevels -- "early settings" --> levelsettings
-
-    vmfevents -- "on_all_mods_loaded" --> registry
-    registry -- "asks for levels" --> ModLevels
-    registry -- "creates" --> RegisteredLevel
-    Level -- "finds its record" --> RegisteredLevel
-    registry --> levelsettings
-    registry --> gametables
-    registry --> stats
-    registry -- "hooks" --> mapui
-
-    vmfloc -- "hook: localization tables" --> texts
-    registry -- "level mod's texts" --> texts
-    texts -- "append_backend_localizations" --> localizer
-
-    RegisteredLevel -- "network names" --> lookups
-    lookups --> networklookup
-    lookups -- "hooks" --> lobby
-    lobbyhash -- "hooks" --> lobby
-
-    vmfnet --> missing
-    missing -- "hooks" --> votes
-
-    RegisteredLevel --> map
-    map -- "hooks" --> mapui
-    RegisteredLevel --> questbook
-    questbook -- "hooks" --> book
-    progress -- "hooks" --> completion
-    ending -- "hooks" --> gamemode
-    packages -- "hooks" --> transition
-    modmanager -- "hooked by" --> reload
+    Note over VMF,Game: Playing
+    LevelMod->>Level: level:increment_achievement(id, part_id)
+    Level->>Registry: mod._registered_levels[key]
+    Level->>RegisteredLevel: record:achievement(id), record:achievement_part(...)
+    Level->>Game: increment_stat, rpc_increment_stat to clients
 ```
