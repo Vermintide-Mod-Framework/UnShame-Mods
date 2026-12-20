@@ -187,8 +187,6 @@ function GameTables:add_level(record)
 		DialogueSettings.level_specific_load_files[level_key] = declared.dialogue.files
 		DialogueSettings.blocked_auto_load_files[level_key] = declared.dialogue.block_auto_load_files or nil
 	end
-
-	LevelSettings[level_key] = record.settings
 end
 
 return GameTables

@@ -21,12 +21,12 @@ test("the game gets named copies of a level's missions", function ()
 	expect_equal(mission.name, nil, "the level's own mission")
 end)
 
-test("a level's mission templates and settings are added", function ()
+test("a level's mission templates are added", function ()
 	local template = {}
-	local record = register({ mission_templates = { my_template = template } })
+
+	register({ mission_templates = { my_template = template } })
 
 	expect_equal(MissionTemplates.my_template, template)
-	expect_equal(LevelSettings["123_my_level"], record.settings)
 end)
 
 test("the game gets copies of a level's random chunks, with their dice", function ()
