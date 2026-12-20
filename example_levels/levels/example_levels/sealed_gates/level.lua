@@ -2,10 +2,10 @@ local mod = get_mod("example_levels")
 
 local terror_events = mod:dofile("levels/example_levels/sealed_gates/terror_events")
 
--- Sealed Gates's definition for Custom Missions. The level's settings are in level_settings.lua.
+-- Defines Sealed Gates for Custom Missions. The level's settings are in level_settings.lua.
 return {
 	level_settings = mod:dofile("levels/example_levels/sealed_gates/level_settings"),
-	-- The materials of the level's pictures and its loading screen
+	-- Sets the materials for the level's pictures and loading screen
 	level_image_material = "levels/example_levels/sealed_gates/level_image",
 	small_level_image_material = "levels/example_levels/sealed_gates/small_level_image",
 	loading_screen = "loading_screen_example_levels_sealed_gates",

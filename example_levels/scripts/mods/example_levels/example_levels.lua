@@ -8,7 +8,7 @@ if not levels then
 end
 
 mod.on_all_mods_loaded = function ()
-	-- The level's in-game tests and chat commands, when the Developer Tools mod is loaded
+	-- Adds the level's tests and chat commands when the Developer Tools mod is loaded
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
@@ -17,8 +17,8 @@ mod.on_all_mods_loaded = function ()
 	end
 end
 
--- Sends the level flow event barrel_picked_up when a player picks up an item from its limited item
--- spawner. Runs on the host. Only the first pickup from the spawner sends it, not a pickup of a dropped item.
+-- Sends the flow event barrel_picked_up when a player takes an item from a limited item spawner. Picking up a dropped
+-- item doesn't send it. Runs on the host.
 mod:hook(LimitedItemTrackSystem, "on_remove_extension", function (func, self, unit, extension_name)
 	local picked_up_from_spawner = false
 

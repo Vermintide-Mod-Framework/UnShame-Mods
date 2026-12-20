@@ -1,7 +1,6 @@
--- Sealed Gates' challenges, in Okri's Challenges. name and desc are text ids in the mod's localization file.
+-- These challenges show in Okri's Challenges. name and desc are text ids in the mod's localization file.
 return {
-	-- Seal the Deal, one for each difficulty: the second gate collapses within 15 seconds of the first. The level's terror
-	-- events time it. Each counts on its difficulty and the harder ones, and only if the level is won.
+	-- Adds Seal the Deal for Champion, Legend and Cataclysm. terror_events.lua times them.
 	{
 		id = "seal_the_deal_champion",
 		name = "sealed_gates_seal_the_deal_champion",

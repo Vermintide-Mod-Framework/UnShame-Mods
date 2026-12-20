@@ -1,11 +1,11 @@
--- Sealed Gates's terror events. The level's flow starts one by its name with Force Terror Event.
+-- The level's flow starts each of these terror events by its name with Force Terror Event.
 
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
--- The final event's settings, as Waterfront's
+-- These settings tune the final event and the overtime event
 local CONFIG = {
-	-- How many of the event's enemies may still be alive when a wait ends
+	-- A wait ends once fewer than this many of the event's enemies are alive
 	clan_rats_left = 14,
 	slaves_left = 10,
 	marauders_left = 3,
@@ -14,15 +14,15 @@ local CONFIG = {
 	fanatics_left = 4,
 	chaos_warriors_left = 1,
 
-	-- The longest a wait holds, in seconds
+	-- A wait ends after at most this many seconds
 	wave_wait = 20,
 	monster_wait = 25,
 
-	-- Delays, in seconds
+	-- These delays are in seconds
 	step_delay = 5, -- between spawning a wave and waiting for it
 	spice_delay = { 4, 7 }, -- between a wave's wait and the next wave
-	-- The monster event starts 6 s after the portal starts opening. These delays bring the second disablers at 60 s
-	-- and the monsters at 120 s, halfway when players stay within the fence.
+	-- The monster event starts 6 s after the portal starts opening. These delays make the second disablers come at
+	-- 60 s and the monsters at 120 s.
 	second_disablers_delay = 54, -- between the first and the second disablers
 	monsters_delay = 60, -- between the second disablers and the monsters
 }
@@ -69,7 +69,7 @@ local function overtime_left()
 		count_event_breed("chaos_warrior") < CONFIG.chaos_warriors_left
 end
 
--- Seal the Deal, one for each difficulty: ids in achievements.lua, which has their time limit and difficulties
+-- These are the ids of the Seal the Deal challenges in achievements.lua
 local SEAL_THE_DEAL = {
 	"seal_the_deal_champion",
 	"seal_the_deal_legend",
@@ -93,7 +93,7 @@ return {
         		},
         	},
         },
-		-- Starts when both barrels at a gate are in place. A horde from the spawn zones around the players.
+		-- Starts when both barrels at a gate are in place. Sends a horde from spawners around the players.
 		gate_a = {
 			{
 				"ambush_horde",
@@ -106,7 +106,7 @@ return {
 				composition_type = "event_medium",
 			},
 		},
-		-- Starts when the first barrel at a gate is in place. Two shielded Chaos warriors near the players.
+		-- Starts when the first barrel at a gate is in place. Spawns two shielded Chaos warriors near the players.
 		first_barrel = {
 			{
 				"spawn",
@@ -117,7 +117,7 @@ return {
 				breed_name = "chaos_bulwark",
 			},
 		},
-		-- Starts when gate A collapses. A vortex sorcerer at each of the vortex squad spawners.
+		-- Starts when gate A collapses. Spawns a vortex sorcerer at each vortex squad spawner.
 		vortex_squad = {
 			{
 				"spawn_at_raw",
@@ -140,7 +140,7 @@ return {
 				breed_name = "chaos_vortex_sorcerer",
 			},
 		},
-		-- Starts when gate B collapses. A ratling gunner at each of the firing squad spawners.
+		-- Starts when gate B collapses. Spawns a ratling gunner at each firing squad spawner.
 		firing_squad = {
 			{
 				"spawn_at_raw",
@@ -173,8 +173,7 @@ return {
 				breed_name = "skaven_ratling_gunner",
 			},
 		},
-		-- Seal the Deal, as the game's timed challenges. The flow starts this one when the first gate collapses, and the
-		-- next when the second does, which counts the challenge if it's within the time limit.
+		-- The flow starts seal_the_deal_start when the first gate collapses and seal_the_deal_end when the second does
 		seal_the_deal_start = {
 			{
 				"set_time_challenge",
@@ -203,17 +202,14 @@ return {
 				time_challenge_name = SEAL_THE_DEAL[3],
 			},
 		},
-		-- Starts when a player enters one of the ambush triggers. A big spice wave from spawners near the players.
+		-- Starts when a player enters one of the ambush triggers. Sends a big spice wave from spawners near the players.
 		ambush = {
 			{
 				"event_horde",
 				composition_type = "event_extra_spice_large",
 			},
 		},
-		-- The final event's waves, as Waterfront's ferry's. The flow starts this 17 s after the second gate collapses,
-		-- and again each time it ends, until the level ends. Three waves: rats with stormvermin, rats with shields, and
-		-- rats with a Chaos wave and berzerkers. A disabler comes 5 s into each wave, one of DISABLERS, at random.
-		-- The waves name no spawners, so the game sends them from spawners near the players.
+		-- The flow starts these final waves 17 s after the second gate collapses, and again each time they end
 		end_event = {
 			{
 				"set_master_event_running",
@@ -328,8 +324,7 @@ return {
 				flow_event_name = "end_event_done",
 			},
 		},
-		-- One of these starts at random when a player picks up a barrel from its spawner (barrel_pickup
-		-- below)
+		-- barrel_pickup starts one of these at random when a player takes a barrel from its spawner
 		barrel_berzerkers = {
 			{
 				"event_horde",
@@ -342,8 +337,8 @@ return {
 				composition_type = "event_small_fanatics",
 			},
 		},
-		-- Extra Chaos elites once the bar has run longer than its fastest fill. The flow starts this 240 s after the bar
-		-- starts, and again each time it ends, until the level ends. Berzerkers, then fanatics, then Chaos warriors.
+		-- Sends extra Chaos elites when the portal takes too long. The flow starts this 240 s after the bar starts, and
+		-- again each time it ends.
 		overtime_event = {
 			{
 				"event_horde",
@@ -389,10 +384,8 @@ return {
 				flow_event_name = "overtime_event_done",
 			},
 		},
-		-- The final event's specials and three monsters, as Waterfront's ferry's. The flow starts it 13 s after the
-		-- second gate collapses. One or two disablers, then one more, then the monsters, one at a time. Each
-		-- disabler is one of DISABLERS, at random. Each monster is one of END_MONSTERS, at random. The next monster
-		-- comes when fewer than two are alive, or after CONFIG.monster_wait.
+		-- The flow starts these final specials and monsters 13 s after the second gate collapses. Before each later
+		-- monster, the event waits CONFIG.step_delay, then up to CONFIG.monster_wait for fewer than two monsters alive.
 		end_ogre_event = {
 			{
 				"control_hordes",
@@ -459,7 +452,7 @@ return {
 		},
 	},
 	weighted_random_terror_events = {
-		-- Berzerkers or fanatics, even odds
+		-- Picks berzerkers or fanatics with even odds
 		barrel_pickup = {
 			"barrel_berzerkers",
 			1,

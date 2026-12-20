@@ -1,12 +1,12 @@
 local mod = get_mod("example_levels")
 
--- Chat commands for testing Sealed Gates alone, added when the Developer Tools mod is loaded. They do what the players
--- would, through the game's own systems, so the level's flow counts it as it does in play.
+-- Chat commands for testing Sealed Gates. They fill sockets through the game's socket code, so the level's flow runs
+-- as in play.
 
 local BARREL_SOCKET = "units/gameplay/explosive_barrel_socket_01"
 local BARREL_SPAWNER = "units/hub_elements/limited_item_track_spawner"
 
--- Where each gate's two sockets are, between their positions in world.level. A socket within GATE_RADIUS belongs to it.
+-- The point between each gate's two sockets in world.level. A socket within GATE_RADIUS of it belongs to that gate.
 local GATE_SOCKETS = {
 	a = { -70.74, 15.26, 2.21 },
 	b = { -6.82, -49.67, 0.91 },
@@ -19,7 +19,7 @@ local function level_units()
 	return Level.units(LevelHelper:current_level(world))
 end
 
--- The barrels lying in the level for a socket type, which a player would carry to a socket
+-- Returns the loose barrels that fit a socket type
 local function barrels_lying_around(socket_type)
 	local world = Managers.world:world("level_world")
 	local barrels = {}
@@ -41,8 +41,7 @@ local function is_gate_socket(socket_unit, gate)
 	return Vector3.distance(Unit.local_position(socket_unit, 0), Vector3(x, y, z)) <= GATE_RADIUS
 end
 
--- Fills the gates' barrel sockets with the barrels lying in the level, as the socket does when a barrel is carried or
--- thrown into it (flow_callback_objective_entered_socket_zone)
+-- Fills the gates' barrel sockets with loose barrels, as when a player carries or throws one in
 local function fill_gate_sockets(gates)
 	local filled, missing = 0, 0
 
@@ -77,7 +76,7 @@ end
 
 local function fill_sealed_gates_barrels(sealed_gates_key, gate)
 	if Managers.state.game_mode == nil or Managers.state.game_mode:level_key() ~= sealed_gates_key then
-		mod:echo("Only on Sealed Gates.")
+		mod:echo("This command only works on Sealed Gates.")
 		return
 	end
 
@@ -93,14 +92,14 @@ local function fill_sealed_gates_barrels(sealed_gates_key, gate)
 	elseif gate == nil then
 		gates = { "a", "b" }
 	else
-		mod:echo("Give a, b or nothing.")
+		mod:echo("Type a or b for one gate, or nothing for both.")
 		return
 	end
 
 	local filled, missing = fill_gate_sockets(gates)
 
 	if missing > 0 then
-		mod:echo("Put %d barrels in the sockets. %d sockets are still empty: the rest of the barrels aren't lying in "
+		mod:echo("Put %d barrels in the sockets. %d sockets are still empty because there are no more barrels lying in "
 			.. "the level.", filled, missing)
 	else
 		mod:echo("Put %d barrels in the sockets.", filled)
@@ -108,8 +107,8 @@ local function fill_sealed_gates_barrels(sealed_gates_key, gate)
 end
 
 return function (sealed_gates_key)
-	mod:command("sealed_gates_barrels", "[a | b] - puts barrels in a gate's sockets on Sealed Gates, or in both gates' "
-		.. "sockets. Host only", function (gate)
+	mod:command("sealed_gates_barrels", "[a | b] - puts barrels in the sockets of gate A, gate B, or both on "
+		.. "Sealed Gates. Host only", function (gate)
 		fill_sealed_gates_barrels(sealed_gates_key, gate)
 	end)
 end

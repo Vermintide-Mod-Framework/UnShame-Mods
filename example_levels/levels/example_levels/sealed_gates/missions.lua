@@ -1,4 +1,4 @@
--- Sealed Gates's missions. The level's flow starts one by its name with Start Mission. text is a text id in the mod's
+-- The level's flow starts each of these missions by its name with Start Mission. text is a text id in the mod's
 -- localization file.
 return {
 	sealed_gates_investigate_gate = {
@@ -11,7 +11,7 @@ return {
 		collect_amount = 4,
 		text = "sealed_gates_collapse_gates",
 	},
-	-- Shown from the second gate's collapse until the ritual's bar is full
+	-- Shows from the second gate's collapse until the portal is open
 	sealed_gates_open_portal = {
 		mission_template_name = "goal",
 		text = "sealed_gates_open_portal",

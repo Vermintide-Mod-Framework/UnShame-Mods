@@ -1,6 +1,6 @@
 return {
 	mod_description = {
-		en = "example_levels description",
+		en = "Adds Sealed Gates, an example mission for modders.",
 	},
 	level_sealed_gates = {
 		en = "Sealed Gates",

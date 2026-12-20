@@ -1,10 +1,8 @@
--- Sealed Gates's spawner tests: enemies that come out of the level's spawners aren't killed by the game. It is a suite of
--- the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod is loaded. Run it with
--- /test sealed_gates.
+-- Tests that the game doesn't kill enemies coming out of the spawners on Sealed Gates. Run it with /test sealed_gates.
 
--- How far above and below a spawner the game looks for the navmesh when an enemy appears there without a spawn animation
--- (BTSpawningAction.run)
+-- BTSpawningAction.run looks this far above and below an enemy for the navmesh when the enemy finishes spawning
 local ON_NAVMESH_DISTANCE = 0.5 -- m
+-- If the navmesh isn't that close, the enemy falls, and the game looks this far below it for the navmesh to land on
 local FALL_DISTANCE = 20 -- m
 -- How long the spawned enemies are watched: long enough for a climb or a fall
 local WATCH_TIME = 15 -- seconds
@@ -17,9 +15,7 @@ local function spawner_name(spawner)
 		Vector3.z(position))
 end
 
--- An enemy of the breed comes out of each spawner the filter picks, with the spawner's own animation, or none for a hidden
--- one. An enemy the game kills while nobody is near it, or that never comes out, is a failure, logged with its spawner, the
--- damage that killed it and where it died.
+-- Spawns the breed at each spawner that pick accepts. Fails for each enemy that never comes out or that the game kills.
 local function enemies_survive_spawning(breed_name, pick)
 	return function (t)
 		local enemies = t.on_main_thread(function ()
@@ -74,7 +70,7 @@ local function enemies_survive_spawning(breed_name, pick)
 				local unit = entry.unit
 
 				if unit and not killed[entry] and Unit.alive(unit) then
-					-- The damage it takes says what killed it
+					-- Keeps the last damage the enemy took, to log what killed it
 					local health_extension = ScriptUnit.has_extension(unit, "health_system")
 					local damages, length
 
@@ -136,12 +132,12 @@ local function hidden_spawner(spawner, spawner_system)
 	return spawner_system:hidden_spawners_lookup()[spawner]
 end
 
--- Adds the suite to the Developer Tools' runner, for the level by the key the game knows it by
+-- Adds the suite to the Developer Tools test runner. level_key is the level's key in LevelSettings.
 return function (runner, level_key)
 	runner.add_suite({
 		name = "sealed_gates",
 		level = level_key,
-		-- /test all leaves it out, so a run of the other mods' suites doesn't load this level
+		-- /test all skips this suite, so it doesn't load this level
 		not_in_all = true,
 		scenarios = {
 			{

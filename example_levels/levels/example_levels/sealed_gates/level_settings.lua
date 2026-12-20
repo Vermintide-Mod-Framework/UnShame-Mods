@@ -1,6 +1,5 @@
--- Sealed Gates's LevelSettings
 return {
-	-- Text ids in the mod's localization file
+	-- display_name and description_text are text ids in the mod's localization file
 	display_name = "level_sealed_gates",
 	description_text = "level_sealed_gates_description",
 	level_name = "levels/example_levels/sealed_gates/world",
@@ -9,18 +8,16 @@ return {
 	level_image = "level_image_example_levels_sealed_gates",
 	small_level_image = "level_image_example_levels_sealed_gates_small",
 
-	-- Overrides the default conflict directors with one of the game's, such as "disabled" for a level without any
-	-- bosses or specials, or with one from the level's conflict_settings.lua
+	-- Picks a conflict director from the game or from conflict_settings.lua. "disabled" stops the director from spawning
+	-- any enemies.
 	conflict_settings = "default",
 	-- "snow" puts snow on the heroes and the enemies
 	climate_type = "default",
-	-- Surface material for effects on surfaces without one
+	-- Effects use this material on surfaces that have none
 	default_surface_material = "stone",
-	-- Mini patrols are a handful of enemies spawning and attacking, like a tiny horde
+	-- true spawns small groups of enemies that attack the players
 	use_mini_patrols = false,
-	-- More packages to load with the level. The mod's levels package already has the level's resources.
-	-- With dependencies.externalize, list them in dependencies.packages in config.json instead. vmb generate then leaves
-	-- out what they have.
+	-- Loads these packages with the level
 	packages = {},
 
 	-- If set to "hand_placed", bosses spawn at the level's boss waypoints. If nil, they spawn according to the
@@ -40,37 +37,33 @@ return {
 		safe_dist = 50,
 	},
 
-	-- Sound settings
+	-- These set the level's sound
 	player_aux_bus_name = "environment_reverb_outside",
 	source_aux_bus_name = "environment_reverb_outside_source",
 	environment_state = "exterior",
 	ambient_sound_event = "silent_default_world_sound",
 
-	-- Environment settings for when players are knocked down
 	knocked_down_setting = "knocked_down",
-	-- Level particle effects, if any
+	-- Plays these particle effects on the camera
 	level_particle_effects = {},
-	-- Camera screen space effects, if any, like rain
+	-- Puts these screen effects on the camera, like rain
 	level_screen_effects = {},
-	-- Level locations, if any
+	-- Lists the level's location names
 	locations = {},
 
-	-- Weather variations of the level's environment, if any
-	-- environment_variations = {},
-	-- Lines spoken on the loading screen, if any
-	-- loading_screen_wwise_events = {},
+	-- Lists weather variations of the level's environment
+	-- Example: environment_variations = {},
+	-- Plays these lines on the loading screen
+	-- Example: loading_screen_wwise_events = {},
 
-	-- The loot counters on the map. Empty, as the level has no tomes or grimoires, so only the painting scraps show.
+	-- Lists the tomes and grimoires the map counts. This level has none.
 	loot_objectives = {},
 
-	-- Pickup settings for each difficulty (normal, hard, harder, hardest, cataclysm) if wanted, or use default as a
-	-- fallback
-	-- The amounts are Well Watch's
+	-- Sets the pickups for each difficulty. A difficulty that isn't listed uses default.
 	pickup_settings = {
 		default = {
-			-- Primary pickup spawners
 			primary = {
-				-- Small ammo only, no ammo crates
+				-- Spawns only small ammo, no ammo crates
 				ammo = {
 					all_ammo_small = 4,
 				},

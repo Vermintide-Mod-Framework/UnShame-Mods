@@ -1,4 +1,4 @@
--- Horn of Magnus's lines for reaching a gate, copied from its dialogue files
+-- The heroes' lines when they see a gate, copied from Horn of Magnus
 return function()
 	define_rule {
 		name = "pbw_objective_magnus_tower_seeing_gate",
