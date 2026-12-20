@@ -1,0 +1,22 @@
+level_image_example_levels_sealed_gates = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/example_levels/sealed_gates/level_image"
+	}
+	variables = {
+	}
+}
+level_image_example_levels_sealed_gates_masked = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui_gradient:DIFFUSE_MAP:MASKED"
+	textures = {
+		diffuse_map = "levels/example_levels/sealed_gates/level_image"
+	}
+	variables = {
+	}
+}

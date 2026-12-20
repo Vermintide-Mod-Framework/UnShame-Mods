@@ -8,26 +8,6 @@ local DIFFICULTIES = {
 	{ suffix = "cataclysm", difficulty = "cataclysm" },
 }
 
--- A level's achievements, one for each difficulty of each of these: { id = ..., name = ..., desc = ... }. Each posts the
--- game's "Finish the level to complete the challenge" message when it is counted, as the game's own challenges do.
-local function for_each_difficulty(declared)
-	local achievements = {}
-
-	for _, achievement in ipairs(declared) do
-		for _, entry in ipairs(DIFFICULTIES) do
-			achievements[#achievements + 1] = {
-				id = achievement.id .. "_" .. entry.suffix,
-				name = achievement.name .. "_" .. entry.suffix,
-				desc = achievement.desc,
-				display_completion_ui = true,
-			}
-		end
-	end
-
-	return achievements
-end
-
 return {
 	difficulties = DIFFICULTIES,
-	for_each_difficulty = for_each_difficulty,
 }

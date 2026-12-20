@@ -257,14 +257,16 @@ end
 
 -- Returns a level's achievements, each with the name of the statistic it counts in. If one of them is wrong, this
 -- logs an error and returns nil. An achievement with parts (requirements) has as its goal the number of its parts.
-local function level_achievements(owner_name, declared_key, level_key, declared)
+-- The statistic is named with the mod's name, the level's and the achievement's id. No two loaded mods have the same
+-- name, and the name is the same in a Toolcenter test run, so a level can write it in its flow.
+local function level_achievements(owner_name, declared_key, declared)
 	local achievements = {}
 	local ids = {}
 
 	for i, achievement in ipairs(declared) do
 		local id = achievement.id
 		local goal = achievement.goal or 1
-		local statistic = level_key .. "_" .. tostring(id)
+		local statistic = owner_name .. "_" .. declared_key .. "_" .. tostring(id)
 		local parts = achievement.requirements ~= nil and achievement_parts(statistic, achievement.requirements)
 
 		if type(id) ~= "string" or ids[id] or type(achievement.name) ~= "string" or type(goal) ~= "number"
@@ -285,6 +287,8 @@ local function level_achievements(owner_name, declared_key, level_key, declared)
 			goal = parts and #parts or goal,
 			requirements = parts or nil,
 			statistic = statistic,
+			time_limit = achievement.time_limit,
+			difficulty = achievement.difficulty,
 		}
 	end
 
@@ -354,6 +358,24 @@ local function add_statistic(...)
 	local name = path[#path]
 
 	parent[name] = { value = 0, name = name, database_name = table.concat(path, "/"), source = "player_data" }
+end
+
+-- Sets up a timed achievement for the game's time challenge steps in terror events, which take its statistic's name:
+-- set_time_challenge reads the time limit from QuestSettings and the difficulties it runs on from
+-- QuestSettings.allowed_difficulties, as the game's own timed challenges (quest_settings.lua). It runs on the
+-- achievement's difficulty and the ones above it, or on every difficulty without one.
+local function add_time_challenge(achievement)
+	local lowest_rank = achievement.difficulty and DifficultySettings[achievement.difficulty].rank
+	local difficulties = {}
+
+	for difficulty, settings in pairs(DifficultySettings) do
+		if not lowest_rank or settings.rank and settings.rank >= lowest_rank then
+			difficulties[difficulty] = true
+		end
+	end
+
+	QuestSettings[achievement.statistic] = achievement.time_limit
+	QuestSettings.allowed_difficulties[achievement.statistic] = difficulties
 end
 
 -- Adds the statistics the game keeps for each level in UnlockableLevels (statistics_definitions*.lua).
@@ -763,8 +785,7 @@ local function register(owner, declared_key, declared)
 		end
 	end
 
-	entry.achievements = declared.achievements and level_achievements(owner_name, declared_key, level_key,
-		declared.achievements)
+	entry.achievements = declared.achievements and level_achievements(owner_name, declared_key, declared.achievements)
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
 		entry.missions, entry.terror_events, entry.achievements)
 	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
@@ -816,6 +837,24 @@ local function register(owner, declared_key, declared)
 		TerrorEventBlueprints[level_key] = entry.terror_events
 		WeightedRandomTerrorEvents[level_key] = entry.weighted_random_terror_events
 
+		-- A time challenge step names one of the level's achievements, by its id. The game reads the challenge by the
+		-- achievement's statistic (add_time_challenge).
+		local statistics = {}
+
+		for _, achievement in ipairs(entry.achievements or {}) do
+			statistics[achievement.id] = achievement.statistic
+		end
+
+		for _, event in pairs(entry.terror_events) do
+			for _, element in ipairs(event) do
+				local statistic = element.time_challenge_name and statistics[element.time_challenge_name]
+
+				if statistic then
+					element.time_challenge_name = statistic
+				end
+			end
+		end
+
 		for chunk_name, chunk in pairs(entry.weighted_random_terror_events or {}) do
 			for i = 1, #chunk, 2 do
 				if not entry.terror_events[chunk[i]] then
@@ -846,6 +885,10 @@ local function register(owner, declared_key, declared)
 
 		for _, part in ipairs(achievement.requirements or {}) do
 			add_statistic(part.statistic)
+		end
+
+		if achievement.time_limit then
+			add_time_challenge(achievement)
 		end
 	end
 end

@@ -14,6 +14,7 @@ return {
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,
 	conflict_settings = mod:dofile("levels/mini_missions_v1_port/waterfront/conflict_settings"),
 	dialogue = mod:dofile("levels/mini_missions_v1_port/waterfront/dialogue"),
+	achievements = mod:dofile("levels/mini_missions_v1_port/waterfront/achievements"),
 
 	-- true keeps the level off the map
 	hidden = false,
@@ -21,20 +22,4 @@ return {
 	-- group = "my_group",
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 12,
-
-	-- One for each difficulty (difficulty_achievements.lua), counted in mini_missions_v1_port.lua. Vermintide 1's
-	-- challenge for the level is counted when the warehouses are escaped in time, None the Wiser when the level is won.
-	-- The game keeps the counts only if the level is won.
-	achievements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_achievements").for_each_difficulty({
-		{
-			id = "coordinated_assault",
-			name = "achievement_vt1_coordinated_assault",
-			desc = "achievement_vt1_coordinated_assault_description",
-		},
-		{
-			id = "none_the_wiser",
-			name = "achievement_none_the_wiser",
-			desc = "achievement_none_the_wiser_description",
-		},
-	}),
 }

@@ -28,10 +28,4 @@ return {
 		mission_template_name = "goal",
 		text = "docks_back_to_boat_mission_text",
 	},
-	-- Counted Vermintide 1's challenge of finishing quickly. The flow still starts it.
-	waterfront_speed_run = {
-		hidden = true,
-		mission_template_name = "goal",
-		text = "n/a",
-	},
 }

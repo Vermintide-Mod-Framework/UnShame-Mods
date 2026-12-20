@@ -4814,8 +4814,8 @@ editor_metadata = {
 				FromNode = "a1281108-e78c-58fa-91d2-22543e50c5bd"
 				Id = "51fb60e2-f6e0-5a89-bc6b-01e178fa259b"
 				Priority = 0
-				ToItem = "End Mission"
-				ToNode = "a516363d-b72e-52ea-b2c7-6960f51ad684"
+				ToItem = "In"
+				ToNode = "70e10000-0000-4000-8000-000000000301"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -7406,7 +7406,7 @@ editor_metadata = {
 				FromNode = "8f054f16-2462-541f-8857-1bc2c85e97bb"
 				Id = "39684125-a381-55df-9872-709c92f67a74"
 				Priority = 0
-				ToItem = "Start Mission"
+				ToItem = "In"
 				ToNode = "a516363d-b72e-52ea-b2c7-6960f51ad684"
 			}
 			{
@@ -9571,6 +9571,7 @@ editor_metadata = {
 					"f7b80f79-0a67-5113-b93d-f2ef8609710d"
 					"433a4056-0bbe-529e-a6a3-fe0b65ef56e2"
 					"a516363d-b72e-52ea-b2c7-6960f51ad684"
+					"70e10000-0000-4000-8000-000000000301"
 				]
 				Title = "Event: docks_warehouse_collapse"
 			}
@@ -36249,58 +36250,120 @@ editor_metadata = {
 				Width = 160
 			}
 			{
-				Class = "Stingray.Flow.LevelUnit"
+				Arguments = [
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "waterfront_coordinated_assault_start"
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
 				Id = "a516363d-b72e-52ea-b2c7-6960f51ad684"
 				InEvents = [
-					"End Mission"
-					"lua_mission_complete"
-					"lua_mission_failed"
-					"lua_mission_started"
-					"lua_reset_mission"
-					"Start Mission"
-					"Update Mission"
+					"In"
 				]
-				InVariableNames = [
-					"Client May Start"
-					"Mission Name"
-					"Only Once"
-				]
-				InVariables = [
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-					{
-						Class = "Stingray.Flow.InVariableString"
-						Value = "waterfront_speed_run"
-					}
-					{
-						Class = "Stingray.Flow.InVariableBoolean"
-					}
-				]
+				IsQuery = false
+				Name = "Force Terror Event"
 				NodeLocation = {
 					X = 13140
 					Y = 5660
 				}
 				OutEvents = [
-					"Mission Complete"
-					"Mission Failed"
-					"Mission Started"
+					"Out"
 				]
-				OutVariableNames = [
-					"Mission Is Started"
+				Resources = [
 				]
-				OutVariables = [
+				ReturnValues = [
 					{
-						Class = "Stingray.Flow.OutVariableBoolean"
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
 					}
 				]
-				SetUnit = {
-					Id = "802091d4-05e6-5421-88b8-cbbba67a130a"
+				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "waterfront_coordinated_assault_end"
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "70e10000-0000-4000-8000-000000000301"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 13140
+					Y = 5800
 				}
-				Type = "units/hub_elements/mission_unit"
-				Unit = {
-				}
-				Width = 220
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 160
 			}
 			{
 				Class = "Stingray.Flow.Trigger"

@@ -23,12 +23,5 @@ return {
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 11,
 
-	-- One for each difficulty (difficulty_achievements.lua), counted in mini_missions_v1_port.lua
-	achievements = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_achievements").for_each_difficulty({
-		{
-			id = "not_on_your_watch",
-			name = "achievement_vt1_not_on_your_watch",
-			desc = "achievement_vt1_not_on_your_watch_description",
-		},
-	}),
+	achievements = mod:dofile("levels/mini_missions_v1_port/well_watch/achievements"),
 }

@@ -1,0 +1,40 @@
+
+materials = {
+	default = "levels/honduras/farmlands/landscape_01"
+}
+mesh = "levels/example_levels/sealed_gates/terrain/terrain"
+terrains = {
+	terrain = {
+		base_material = "default"
+		height = [
+			0
+			1000
+		]
+		layers = [
+			{
+				file = "levels/example_levels/sealed_gates/terrain/terrain_hmap"
+				resolution = 2048
+				type = "hmap"
+			}
+			{
+				file = "levels/example_levels/sealed_gates/terrain/terrain_mat0"
+				resolution = 2048
+				type = "material"
+			}
+		]
+		node = "rp"
+		size = [
+			256
+			256
+		]
+		surface_properties = {
+			surface_material = {
+				alpha = "dirt"
+				base = "dirt"
+				blue = "dirt"
+				green = "dirt"
+				red = "dirt"
+			}
+		}
+	}
+}

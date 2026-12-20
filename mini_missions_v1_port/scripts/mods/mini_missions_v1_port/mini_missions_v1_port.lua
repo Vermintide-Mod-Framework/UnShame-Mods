@@ -103,42 +103,8 @@ local function a_well_was_destroyed()
 	return false
 end
 
--- Waterfront's achievements: Vermintide 1's "Coordinated Assault", escaping the second warehouse within 45 seconds of
--- escaping the first, and then winning, and "None the Wiser", winning without a patrol going for a player.
-local WATERFRONT_ESCAPE_SECONDS = 45
-
--- The level's flow starts the hidden mission waterfront_speed_run when the first warehouse collapses, and ends it when
--- the second does. Vermintide 1's goal missions kept how long they ran, and its achievements read that. Vermintide 2's
--- don't, so the game time when it starts and ends is noted, with the mission system of that game.
-local waterfront_speed_run = {}
-
-local function warehouses_escaped_in_time()
-	return waterfront_speed_run.ended ~= nil and
-		waterfront_speed_run.ended - waterfront_speed_run.started <= WATERFRONT_ESCAPE_SECONDS
-end
-
-mod:hook_safe("MissionSystem", "start_mission", function (self, mission_name)
-	if mission_name == "waterfront_speed_run" then
-		waterfront_speed_run.mission_system = self
-		waterfront_speed_run.started = Managers.time:time("game")
-		waterfront_speed_run.ended = nil
-	end
-end)
-
--- When the second warehouse is escaped in time, the host counts Coordinated Assault for the difficulty. As with the
--- game's own timed challenges, the game then tells each player to finish the level (display_completion_ui), and keeps
--- the counts only if the level is won.
-mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
-	if mission_name ~= "waterfront_speed_run" or waterfront_speed_run.mission_system ~= self then
-		return
-	end
-
-	waterfront_speed_run.ended = Managers.time:time("game")
-
-	if warehouses_escaped_in_time() then
-		increment_difficulty_achievements(levels.waterfront, "coordinated_assault")
-	end
-end)
+-- Waterfront's None the Wiser: winning without a patrol going for a player. Its Coordinated Assault is timed by its
+-- terror events (achievements.lua).
 
 -- Whether a patrol has gone for a player in this level. Only the host runs the enemies. A patrol has targets once one
 -- of its members sees a player or is hit by one, and then it goes into combat. Roaming packs that walk a route are

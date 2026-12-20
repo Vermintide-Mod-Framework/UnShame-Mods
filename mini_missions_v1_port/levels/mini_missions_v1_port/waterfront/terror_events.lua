@@ -79,6 +79,13 @@ local function chaos_spice_left()
 		count_event_breed("chaos_raider") < CONFIG.raiders_left
 end
 
+-- Coordinated Assault, one for each difficulty: ids in achievements.lua, which has their time limit and difficulties
+local COORDINATED_ASSAULT = {
+	"coordinated_assault_champion",
+	"coordinated_assault_legend",
+	"coordinated_assault_cataclysm",
+}
+
 -- The events keep the pacing's hordes off with control_hordes, which leaves the specials on. The pacing turns its
 -- hordes back on when it changes state, so each wave turns them off again.
 local terror_events = {
@@ -783,6 +790,36 @@ local terror_events = {
 			splines = {
 				"event_4"
 			}
+		},
+	},
+	-- Coordinated Assault, as the game's timed challenges. The flow starts this one when the first warehouse collapses,
+	-- and the next when the second does, which counts the challenge if it's within the time limit.
+	waterfront_coordinated_assault_start = {
+		{
+			"set_time_challenge",
+			time_challenge_name = COORDINATED_ASSAULT[1],
+		},
+		{
+			"set_time_challenge",
+			time_challenge_name = COORDINATED_ASSAULT[2],
+		},
+		{
+			"set_time_challenge",
+			time_challenge_name = COORDINATED_ASSAULT[3],
+		},
+	},
+	waterfront_coordinated_assault_end = {
+		{
+			"has_completed_time_challenge",
+			time_challenge_name = COORDINATED_ASSAULT[1],
+		},
+		{
+			"has_completed_time_challenge",
+			time_challenge_name = COORDINATED_ASSAULT[2],
+		},
+		{
+			"has_completed_time_challenge",
+			time_challenge_name = COORDINATED_ASSAULT[3],
 		},
 	},
 }

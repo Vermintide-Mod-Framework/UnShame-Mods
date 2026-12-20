@@ -489,7 +489,7 @@ port_sounds.py apply).
   end). Their hordes are Vermintide 2's (the user asked, 2026-12-03): Onslaught's warehouse horde is
   `event_extra_spice_medium` and the short levels' extra horde `event_extra_spice_small`, sized for each difficulty.
 - [x] Missions "Raid the Warehouses", "Raid The Next Warehouse", "Break The Support Pillars" (4), "Bomb The Skaven Tunnel"
-  (5), "Leave The Warehouse", "Return To The Ship", the hidden `waterfront_speed_run`, and Vermintide 2's
+  (5), "Leave The Warehouse", "Return To The Ship", and Vermintide 2's
   `forest_ambush_wait_for_boat`. Six locations with their names. Pickups: healing 11, 7, 6, 6; 4 ammo, 3 potions and 4
   grenades; surface `stone_wet`.
 - [x] Content setup for test runs: `terror_events_waterfront.lua`, `LevelSettings.waterfront` with `no_terror_events =
@@ -1314,9 +1314,12 @@ asked for each level's name, description, icon, loading screen and other meta to
   2's own challenges count only on a win without saying so.
   Vermintide 1 counted one when the game was won on its difficulty (`harder`, `hardest`) or higher and the hidden
   `waterfront_speed_run` mission had ended within 45 seconds of starting (`achievement_templates.lua`; 60 on consoles).
-  The level's flow starts that mission when the first of the shipyard and the warehouse collapses (a counter at 1) and
-  ends it when the second does (at 2). Vermintide 1's goal missions kept their start and end time; Vermintide 2's keep
-  none, so the game time is noted in `MissionSystem.start_mission` and `end_mission` for that mission.
+  Since 2026-12-20 it's timed as the game's own timed challenges are (the user asked). The level's flow starts the
+  terror event `waterfront_coordinated_assault_start` when the first of the shipyard and the warehouse collapses (a
+  counter at 1), and `waterfront_coordinated_assault_end` when the second does (at 2). They run the game's
+  `set_time_challenge` and `has_completed_time_challenge` steps for each difficulty's achievement. Its time limit and
+  difficulty are in `achievements.lua` (`time_limit`, `difficulty`). Before, the flow started and ended the hidden
+  `waterfront_speed_run` mission, and the mod noted the game time in `MissionSystem.start_mission` and `end_mission`.
   When the second warehouse is escaped in time, the host counts the achievements the difficulty counts right then, as
   the game's own timed challenges count theirs. They are marked `display_completion_ui`, so the game tells each player
   who hasn't completed them to finish the level to complete them ("'%s' objectives achieved. Finish the level to
@@ -1390,6 +1393,10 @@ asked for each level's name, description, icon, loading screen and other meta to
     complete right after the win, at 25, 35 and 51 of 258 on the list with the manager at 157, and their messages posted
     2 s later. Which of the earlier runs counted them without a message isn't known. The log was taken out (the user
     asked); the patrol log stays.
+- [x] Well Watch's achievements are in `achievements.lua` (2026-12-20), so Toolcenter has them too. The mod's Lua still
+  counts Not On Your Watch. Counting it in the level's flow was tried and undone (the user asked): the game's Get
+  Difficulty node has no outputs for `cataclysm_2` and `cataclysm_3`, so wins there would count nothing, and None the
+  Wiser needs the Lua anyway.
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it

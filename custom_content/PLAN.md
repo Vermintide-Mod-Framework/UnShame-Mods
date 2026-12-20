@@ -626,7 +626,12 @@ one has:
 - `icon`, one of the game's achievement icons (`gui_achievement_icons_atlas`). Without one the book shows the level's
   map picture;
 - `display_completion_ui`: when it is counted to its goal during the level, the game tells each player who hasn't
-  completed it to finish the level to complete it.
+  completed it to finish the level to complete it;
+- `time_limit`, in seconds, for one the level's terror events time, and `difficulty`, the easiest difficulty it counts
+  on (see below).
+
+vmb's levels keep the list in `achievements.lua`, which `level.lua` loads, so vmb's Toolcenter files can read it too
+(2026-12-20).
 
 `name`, `desc`, `icon`, `display_completion_ui` and `requirements` are named and work as the fields of the game's own
 achievement templates (the user asked, 2026-12-13; `desc` was `description` before). The game has no hidden
@@ -636,10 +641,14 @@ A level can have any number of them. If any of a level's achievements is wrong (
 below 1 or not a whole number, a part without an id or a name, a part id twice, or both a goal and parts), an error
 says so and the level is added without them.
 
-**Keeping count.** Each achievement counts in its own player statistic, named after the level's key and the
-achievement's id, and each part in its own, `<level key>_<id>/<part id>`. The slash keeps an achievement `gates` with
-a part `left` apart from an achievement `gates_left`. It was an underscore before 2026-12-18, so parts counted before
-then start again. An achievement is complete when its count
+**Keeping count.** Each achievement counts in its own player statistic, `<mod>_<level>_<id>`: the mod's name, the
+level's name as the mod gave it and the achievement's id. Each part counts in its own, `<mod>_<level>_<id>/<part id>`.
+No two loaded mods have the same name (the framework refuses the second, `duplicate_mod_name`), so no two levels'
+statistics do. vmb names them the same way in a Toolcenter test run, so a level's flow and terror events can use the
+full name and it works in both (the user asked, 2026-12-20). Before that the name started with the level's key, which
+has the Workshop id in the game and not in Toolcenter. Achievements counted before then start again. The slash keeps
+an achievement `gates` with a part `left` apart from an achievement `gates_left`. It was an underscore before
+2026-12-18, so parts counted before then start again. An achievement is complete when its count
 reaches its goal; one with parts counts how many of its parts have been counted. These statistics are created, kept
 and saved like the statistics for what the player beat (part 4). Their names go into the `statistics` network lookup
 with the level's other names (part 2), so the host can send them to clients.
@@ -647,11 +656,18 @@ with the level's other names (part 2), so the host can send them to clients.
 **Triggering them.** The host adds to the count for every player at once:
 
 - from the level's flow, with the game's "increment all players stats" node
-  (`flow_callback_increment_all_players_stats`), given the statistic's name, `<level key>_<id>`, or
-  `<level key>_<id>/<part id>` for a part;
+  (`flow_callback_increment_all_players_stats`), given the statistic's name, `<mod>_<level>_<id>`, or
+  `<mod>_<level>_<id>/<part id>` for a part;
 - from Lua, with `level:increment_achievement(id)` on the level `mod.levels:add` returned, or
   `level:increment_achievement(id, part_id)` for a part. It counts for the host and sends `rpc_increment_stat` to the
-  clients, as the flow node does. On a client it does nothing, so level code can call it everywhere.
+  clients, as the flow node does. On a client it does nothing, so level code can call it everywhere;
+- from the level's terror events, for one with a `time_limit`, as the game's own timed challenges (the user asked,
+  2026-12-20). The step `set_time_challenge` starts the time and `has_completed_time_challenge` counts it if it's
+  within the limit. Both take `time_challenge_name`, the achievement's id or its statistic's full name: this mod
+  changes an id to the full name when it adds the terror events. The game reads the limit from
+  `QuestSettings[<statistic>]` and the difficulties it runs on from `QuestSettings.allowed_difficulties[<statistic>]`,
+  so this mod adds both: the achievement's `difficulty` and the harder ones, or every difficulty without one. The step
+  crashes without them. Fields are taken as given, with no check.
 
 `level:achievement_completed(id)` says whether the player on this machine has completed an achievement, from the same
 statistic the book reads.
@@ -726,7 +742,7 @@ in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lu
   are shared by whichever category a tab shows, so `_populate_tab` sets this for Custom Missions and puts the game's
   settings and font size back for the others.
 - **The entries.** Each achievement is an `AchievementTemplates.achievements` template named after its statistic,
-  `<level key>_<id>`: its `name`, `desc`, `icon` and `display_completion_ui`, `completed` when its statistic reaches
+  `<mod>_<level>_<id>`: its `name`, `desc`, `icon` and `display_completion_ui`, `completed` when its statistic reaches
   its goal, and `progress` (count and goal) when its goal is above 1. The template needs an icon, so one that names none gets
   `achievement_trophy_01`, and its entry shows the level's map picture instead (the user asked, 2026-12-13). The book
   draws with the in-game UI's renderer, which has the level pictures' materials (part 3). A level picture is a
@@ -798,17 +814,16 @@ records what it would have been, so the question doesn't have to be worked out a
 ### What it would be for
 
 A level can count a challenge from its flow today, with the game's "Increment All Players Statistics" node and the
-statistic's full name, `<level key>_<id>`, for example `3848609062_well_watch_no_deaths` (part 6). That has four
-problems:
+statistic's full name, `<mod>_<level>_<id>`, for example `mini_missions_v1_port_well_watch_no_deaths` (part 6). That
+has two problems:
 
-- The Workshop id is typed into the level. A mod uploaded again as a new item has a new id, and every such node in
-  its levels has to be retyped.
 - A name with a typo, or a name the game doesn't know, stops the game with an error when the node fires
   (`StatisticsDatabase._create_stat`).
 - The game's node stops the game on a client (`send_rpc_clients` asserts it is the host), so the level's flow has to
   make sure only the host fires it.
-- In a Toolcenter test run the level's key has no Workshop id, so the full name is not a statistic there and the node
-  stops the test run, unless the level's `toolcenter.lua` adds a statistic of that exact name.
+
+Until 2026-12-20 the name started with the level's key, so it had the Workshop id typed into the level, and it wasn't
+a statistic in a Toolcenter test run, where the key has no Workshop id.
 
 No level counts a challenge from flow yet. Well Watch and Waterfront count theirs from Lua
 (`level:increment_achievement`), which has none of these problems.
@@ -846,10 +861,9 @@ modder who doesn't use vmb would have to place the file by hand.
 
 For:
 
-- A level's flow holds only the challenge's id. No Workshop id, and nothing to retype after a new upload.
+- A level's flow holds only the challenge's id, not the full name.
 - A wrong id is an error in the log, not a stopped game.
 - The node can sit anywhere in the flow. It ignores clients itself.
-- In a test run it does nothing, where the game's node stops the run.
 - The node is in the editor's menu under this mod's name, with its two inputs named.
 
 Against:
@@ -864,11 +878,10 @@ Against:
 ### A smaller way
 
 Keep the game's node, and make this mod accept the short name: when the game's node is given a name that is no
-statistic, and `<running level's key>_<name>` is one of the level's challenge statistics, count that one, on the host
-only. That is a hook on the game's `flow_callback_increment_all_players_stats`, in this mod alone, with no file for
-vmb to place. It removes the Workshop id and the client problem. It leaves the others: the node is still the game's,
-with one input for both the id and the part (`<id>/<part id>`), and a test run still needs `toolcenter.lua` to add
-the statistic.
+statistic, and `<mod>_<level>_<name>` for the running level is one of its challenge statistics, count that one, on
+the host only. That is a hook on the game's `flow_callback_increment_all_players_stats`, in this mod alone, with no
+file for vmb to place. It removes the client problem. It leaves the others: the node is still the game's, with one
+input for both the id and the part (`<id>/<part id>`), and a test run would need vmb to do the same.
 
 ### Not checked
 
