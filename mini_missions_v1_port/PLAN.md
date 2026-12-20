@@ -1397,13 +1397,13 @@ asked for each level's name, description, icon, loading screen and other meta to
   counts Not On Your Watch. Counting it in the level's flow was tried and undone (the user asked): the game's Get
   Difficulty node has no outputs for `cataclysm_2` and `cataclysm_3`, so wins there would count nothing, and None the
   Wiser needs the Lua anyway.
-- [ ] Not On Your Watch counts when the last defense ends, not on the win (the user asked, 2026-12-20). The terror
+- [x] Not On Your Watch counts when the last defense ends, not on the win (the user asked, 2026-12-20). The terror
   event's last step sends `courtyard_end`, and the level's flow then ends the `courtyard_defend` mission. The host
   checks the wells in `MissionSystem.end_mission` for that mission (clients run it too, from the host's RPC, so only
   the host counts). Its achievements are `display_completion_ui`, so the game posts "Finish the level to complete the
   challenge" then, and a loss puts the counts back, as with Coordinated Assault.
-  - [ ] For the user in the game: the message comes when the last defense ends with both wells standing, and not with
-    a well poisoned. The win completes it.
+  - [x] For the user in the game: the message comes when the last defense ends with both wells standing, and not with
+    a well poisoned. The win completes it. Verified by the user (2026-12-20).
 - [x] `/waterfront_objective shipyard | warehouse`, for testing Coordinated Assault alone (the user asked, 2026-12-13),
   added only when the Developer Tools mod is loaded (`dev_commands.lua`). The host does what players would, through the
   game's own systems, so the level's flow counts it as in play: `shipyard` hits each living weak point for 5 until it
