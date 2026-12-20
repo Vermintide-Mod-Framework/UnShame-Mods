@@ -121,8 +121,7 @@ local function build_level_settings(key, definition)
 end
 
 -- The registry's record of a level that a mod added: what's worked out from its definition, such as its settings,
--- achievements, network names and dialogue lines. A record doesn't change. The registry makes a new one when the
--- level is updated.
+-- achievements, network names and dialogue lines. A record doesn't change.
 local RegisteredLevel = {}
 
 RegisteredLevel.__index = RegisteredLevel

@@ -18,7 +18,7 @@ local mod = get_mod("custom_content")
 -- level_settings has the level's LevelSettings fields. The other fields are this mod's own.
 --
 -- add returns the level, whose key is the one the game knows it by: the mod's Workshop id and the given name, for
--- example "3846702734_my_level". mod.levels:get, update and remove find and change a level. The text ids are looked up
+-- example "3846702734_my_level". mod.levels:get finds a level the mod added. The text ids are looked up
 -- in the level mod's localization file. The levels are registered once all mods have loaded.
 --
 -- A level can have achievements. They are in Okri's Challenges, under Custom Missions, in the level's own part:

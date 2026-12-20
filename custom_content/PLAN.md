@@ -32,11 +32,10 @@ mod.levels:add("my_other_level", {
 - `mod.levels:add(name, definition)` adds a level and returns it: a table with `name`, `key` (the key the game knows
   it by), `mod` and `definition`. It is a table so that more can be added to it later.
 - `mod.levels:get(name)` returns a level the mod added.
-- `mod.levels:update(name, fields)` sets fields of its definition.
-- `mod.levels:remove(name)` removes it.
 
 The levels are registered in `on_all_mods_loaded`, as nothing in the game needs a level before that point. After that
-they can't be added, updated or removed, and trying logs an error.
+they can't be added, and trying logs an error. `update` and `remove` were taken out on 2026-12-20 (the user asked):
+no mod used them, and they made the registry track changes.
 
 This mod gives each mod its `levels` object by hooking `VMFMod.init`, which VMF runs before a mod's script. So it has to
 load before the level mods: in the launcher, level mods go below it. A level mod checks for `mod.levels` and logs an
