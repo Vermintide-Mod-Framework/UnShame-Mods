@@ -1,248 +1,16 @@
 local mod = get_mod("custom_content")
 
--- Adds declared levels to LevelSettings and creates the statistics the game keeps for every level.
+-- Keeps the levels that mods add with mod.levels and adds them to the game once all mods have loaded. Their pictures,
+-- game table entries, statistics and achievements are added by their own modules.
 
 local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
 local RegisteredLevel = mod:dofile("scripts/mods/custom_content/registry/RegisteredLevel")
 local statistics = mod:dofile("scripts/mods/custom_content/registry/statistics")
 local achievements = mod:dofile("scripts/mods/custom_content/achievements/achievements")
-
--- The files whose UI renderers draw mission pictures.
-local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
-
--- The file that creates the UI renderer which draws the small mission pictures: the in-game UI, for the lobby browser's
--- list of games.
-local SMALL_LEVEL_IMAGE_RENDERER_CREATOR = "ingame_ui"
-
-local vmf = get_mod("VMF")
+local game_tables = mod:dofile("scripts/mods/custom_content/game_tables")
 
 -- The registered levels' records by key
 mod._registered_levels = {}
-
--- Returns the map name of a level's group, or its mod's name if it has no group.
-mod._group_name = function (record)
-	return record.definition.group and Localize(record.definition.group) or record.mod:get_readable_name()
-end
-
--- Returns the groups of the given levels in map order. Each has a name and a list of level keys.
-mod._level_groups = function (level_keys)
-	local groups = {}
-	local by_key = {}
-
-	for _, level_key in ipairs(level_keys) do
-		local record = mod._registered_levels[level_key]
-		local group_text_id = record.definition.group
-		local key = group_text_id or record.mod
-		local group = by_key[key]
-
-		if not group then
-			group = {
-				name = mod._group_name(record),
-				text_id = group_text_id or mod._mod_name_text_id(record.mod),
-				-- Orders groups with the same name
-				id = group_text_id or record.mod:get_name(),
-				level_keys = {},
-			}
-			by_key[key] = group
-			groups[#groups + 1] = group
-		end
-
-		group.level_keys[#group.level_keys + 1] = level_key
-	end
-
-	table.sort(groups, function (a, b)
-		if a.name ~= b.name then
-			return a.name < b.name
-		end
-
-		return a.id < b.id
-	end)
-
-	for _, group in ipairs(groups) do
-		table.sort(group.level_keys, function (a, b)
-			local order_a = mod._registered_levels[a].definition.group_order or 0
-			local order_b = mod._registered_levels[b].definition.group_order or 0
-
-			if order_a ~= order_b then
-				return order_a < order_b
-			end
-
-			return a < b
-		end)
-	end
-
-	return groups
-end
-
--- The names of level pictures that come from mods, as a set.
-local own_level_images = {}
-
--- The vote and the settings windows read a mission picture's size from the atlas. A mod's own picture isn't in one, so
--- it gets the size of the game's mission pictures while they run.
-local function with_level_image_size(func, ...)
-	local get_atlas_settings = UIAtlasHelper.get_atlas_settings_by_texture_name
-	local size = get_atlas_settings("level_image_any").size
-
-	UIAtlasHelper.get_atlas_settings_by_texture_name = function (texture_name, ...)
-		if own_level_images[texture_name] then
-			return { size = size }
-		end
-
-		return get_atlas_settings(texture_name, ...)
-	end
-
-	func(...)
-
-	UIAtlasHelper.get_atlas_settings_by_texture_name = get_atlas_settings
-end
-
--- MissionVotingUI is hooked by name, because the game loads it with the HUD, after mods have loaded.
-mod:hook("MissionVotingUI", "_set_custom_game_presentation", with_level_image_size)
-
-for _, class_name in ipairs({ "StartGameWindowSettings", "StartGameWindowAdventureModeSettings",
-		"StartGameWindowTwitchGameSettings" }) do
-	mod:hook(class_name, "_set_selected_level", with_level_image_size)
-end
-
--- The loading view shows a level's own loading screen. The level's mod package has its material.
-mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
-		game_difficulty, optional_loading_ui_package_name, ...)
-	local record = mod._registered_levels[level_key]
-
-	if record and record.definition.loading_screen then
-		optional_loading_ui_package_name = record.definition.loading_screen
-	end
-
-	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
-end)
-
--- Sets up a list of horde variants as the game does: the dice that pick one by weight, and whether a variant has breeds
--- that can't come out of horde spawners (conflict_settings.lua)
-local function set_up_horde_variants(variants)
-	local weights = {}
-
-	for j, variant in ipairs(variants) do
-		weights[j] = variant.weight
-
-		for k = 1, #variant.breeds, 2 do
-			if not Breeds[variant.breeds[k]].can_use_horde_spawners then
-				variant.must_use_hidden_spawners = true
-			end
-		end
-	end
-
-	variants.loaded_probs = {
-		LoadedDice.create(weights),
-	}
-end
-
--- Sets up a director's horde and pack spawning settings as the game sets up its own (conflict_settings.lua): the dice
--- of its horde pacing compositions and of its pack overrides. A level puts these straight into its director, as nothing
--- looks them up by name. Ones the director takes from the game's tables are set up already.
-local function set_up_director_parts(director)
-	for _, variants in pairs(director.horde and director.horde.compositions_pacing or {}) do
-		if not variants.loaded_probs then
-			set_up_horde_variants(variants)
-		end
-	end
-
-	local pack_spawning = director.pack_spawning
-	local roaming_set = pack_spawning and not pack_spawning.disabled and pack_spawning.roaming_set
-	local override = roaming_set and roaming_set.breed_packs_override
-
-	if override and not roaming_set.breed_packs_override_loaded_dice then
-		local weights = {}
-
-		for i = 1, #override do
-			weights[i] = override[i][2]
-		end
-
-		roaming_set.breed_packs_override_loaded_dice = {
-			LoadedDice.create(weights),
-		}
-	end
-end
-
--- The conflict tables a level can add to, in set-up order. Directors come last, because finding a director's breeds
--- reads the horde wave compositions.
-local CONFLICT_TABLES = {
-	{
-		key = "horde_compositions",
-		name = "HordeCompositions",
-		-- A list of variants for each difficulty
-		set_up = function (_, composition)
-			for _, variants in ipairs(composition) do
-				set_up_horde_variants(variants)
-			end
-		end,
-	},
-	{
-		key = "horde_compositions_pacing",
-		name = "HordeCompositionsPacing",
-		set_up = function (_, variants)
-			set_up_horde_variants(variants)
-		end,
-	},
-	{ key = "horde_wave_compositions", name = "HordeWaveCompositions" },
-	{ key = "patrol_formations", name = "PatrolFormationSettings" },
-	{
-		key = "conflict_directors",
-		name = "ConflictDirectors",
-		-- Sets up the director, then lists the breeds it can spawn on each difficulty.
-		set_up = function (name, director)
-			director.name = name
-
-			set_up_director_parts(director)
-
-			director.contained_breeds = {}
-
-			for _, difficulty in ipairs(Difficulties) do
-				local breeds = {}
-
-				ConflictUtils.find_conflict_director_breeds(director, difficulty, breeds)
-				director.contained_breeds[difficulty] = breeds
-			end
-		end,
-	},
-}
-
--- The game's table at a path such as "AreaDamageTemplates.templates"
-local function game_table_at(path)
-	local game_table = _G
-
-	for name in string.gmatch(path, "[^.]+") do
-		game_table = rawget(game_table, name)
-	end
-
-	return game_table
-end
-
--- The other game tables a level can add to, in its game_tables: the key there and the game's table. The game sends
--- the names in these tables as indices in the network lookup named here, and the level's names go in it.
-local GAME_TABLES = {
-	{ key = "area_damage_templates", name = "AreaDamageTemplates.templates", network_lookup = "area_damage_templates" },
-	{
-		key = "explosion_templates",
-		name = "ExplosionTemplates",
-		network_lookup = "explosion_templates",
-		-- The game gives each its name (explosion_templates.lua), which explosions read
-		set_up = function (name, template)
-			template.name = name
-		end,
-	},
-	-- Buffs made of the game's buff functions, perks and icons. The game's set-up of its buffs is for talents' texts,
-	-- burn variants and DLCs' sub-buffs (buff_templates.lua), which a level's buff doesn't need.
-	{ key = "buff_templates", name = "BuffTemplates", network_lookup = "buff_templates" },
-	-- Each names the buff it gives every hero. The flow node Add Group Buff takes one by name.
-	{ key = "group_buff_templates", name = "GroupBuffTemplates", network_lookup = "group_buff_templates" },
-}
-
--- The network lookup of each game_tables key
-local GAME_TABLE_LOOKUPS = {}
-
-for _, game_table in ipairs(GAME_TABLES) do
-	GAME_TABLE_LOOKUPS[game_table.key] = game_table.network_lookup
-end
 
 -- The records of the levels mods add, in the order they were added
 local added_records = {}
@@ -256,7 +24,7 @@ local level_additions = {
 		return closed
 	end,
 	level_added = function (level)
-		local record, definition_error = RegisteredLevel.new(level, GAME_TABLE_LOOKUPS)
+		local record, definition_error = RegisteredLevel.new(level, game_tables.lookups)
 
 		if not record then
 			mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name, definition_error)
@@ -277,22 +45,6 @@ mod:hook_safe(VMFMod, "init", function (self)
 	self.levels = ModLevels.new(self, level_additions)
 end)
 
--- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
--- mod doesn't know is left alone, so a level made for a later version still loads.
-local function add_entries(known_tables, entries)
-	for _, known_table in ipairs(known_tables) do
-		local game_table = game_table_at(known_table.name)
-
-		for name, setting in pairs(entries[known_table.key] or {}) do
-			if known_table.set_up then
-				known_table.set_up(name, setting)
-			end
-
-			game_table[name] = setting
-		end
-	end
-end
-
 -- Adds a level's record to the game. Its key starts with its mod's Workshop id, so no game level or other mod's level
 -- has it.
 local function register(record)
@@ -312,24 +64,7 @@ local function register(record)
 	end
 
 	mod._add_mod_texts(owner)
-
-	-- A picture of the mod's own is given to every renderer that draws mission pictures. Without its material, a
-	-- renderer crashes when it draws the picture.
-	if declared.level_image_material then
-		vmf.custom_textures(owner, settings.level_image)
-		own_level_images[settings.level_image] = true
-
-		for _, creator in ipairs(LEVEL_IMAGE_RENDERER_CREATORS) do
-			vmf.inject_materials(owner, creator, declared.level_image_material)
-		end
-	end
-
-	-- The lobby browser shows "?" for a small picture the game doesn't know, and VMF's custom textures don't count, so
-	-- the picture is added to the game's own textures.
-	if declared.small_level_image_material and settings.small_level_image then
-		UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
-		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, declared.small_level_image_material)
-	end
+	mod._pictures.add_level_pictures(record)
 
 	-- Adds the level's terror events and random chunks.
 	if declared.terror_events then
@@ -349,8 +84,7 @@ local function register(record)
 		end
 	end
 
-	add_entries(CONFLICT_TABLES, declared.conflict_settings or {})
-	add_entries(GAME_TABLES, declared.game_tables or {})
+	game_tables.add_level_entries(record)
 
 	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
 	if declared.dialogue then
@@ -364,39 +98,9 @@ local function register(record)
 	achievements.add_to_game(record.achievements)
 end
 
--- Sets up every horde that mods added to HordeCompositions from their scripts. It runs once all mods have loaded, so a
--- horde two mods both add is set up once.
-local function set_up_hordes()
-	for _, composition in pairs(HordeCompositions) do
-		for _, variants in ipairs(composition) do
-			if not variants.loaded_probs then
-				set_up_horde_variants(variants)
-			end
-		end
-	end
-end
-
--- A mod reload unloads the level mods, and their pictures' materials with them, but LevelSettings keeps the levels
--- until every mod has loaded again and they are added again. A menu opened in between would crash on a mod's own
--- picture, so the levels get the game's pictures until then.
-local function use_game_pictures()
-	for level_key, record in pairs(mod._registered_levels) do
-		local settings = LevelSettings[level_key]
-
-		if record.definition.level_image_material then
-			settings.level_image = "level_image_any"
-		end
-
-		-- Without a small picture of its own, the game uses its "any" one.
-		if record.definition.small_level_image_material then
-			settings.small_level_image = nil
-		end
-	end
-end
-
 -- Sets up the hordes and registers the levels that mods added with mod.levels.
 local function register_all()
-	set_up_hordes()
+	game_tables.set_up_hordes()
 	closed = true
 
 	for _, record in ipairs(added_records) do
@@ -406,5 +110,4 @@ end
 
 return {
 	register_all = register_all,
-	use_game_pictures = use_game_pictures,
 }

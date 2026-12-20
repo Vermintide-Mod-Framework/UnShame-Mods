@@ -48,6 +48,11 @@ local mod = get_mod("custom_content")
 
 mod:dofile("scripts/mods/custom_content/texts")
 
+local pictures = mod:dofile("scripts/mods/custom_content/pictures")
+
+-- The registry adds each level's pictures
+mod._pictures = pictures
+
 local registry = mod:dofile("scripts/mods/custom_content/registry/registry")
 local lookups = mod:dofile("scripts/mods/custom_content/lookups")
 local quest_book = mod:dofile("scripts/mods/custom_content/quest_book")
@@ -75,7 +80,7 @@ end
 
 -- Menus can be opened while the mods reload, before the levels are added again.
 mod.on_unload = function ()
-	registry.use_game_pictures()
+	pictures.use_game_pictures()
 	map.remove_area()
 	quest_book.remove()
 end
