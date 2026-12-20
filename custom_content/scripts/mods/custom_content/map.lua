@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local level_keys = mod:dofile("scripts/mods/custom_content/registry/level_keys")
+
 -- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
 
@@ -851,7 +853,7 @@ local function mod_page_workshop_id(window)
 		return nil
 	end
 
-	return level_key:match("^(%d+)_")
+	return level_keys.workshop_id(level_key)
 end
 
 -- Returns the key of the custom mission the panel shows when the book shows achievements of it, for the Challenges
@@ -929,7 +931,7 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func
 
 		if is_pressed(button) then
 			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
-			Steam.open_url("https://steamcommunity.com/sharedfiles/filedetails/?id=" .. workshop_id)
+			Steam.open_url(level_keys.workshop_page(workshop_id))
 		end
 	end
 

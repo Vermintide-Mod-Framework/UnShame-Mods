@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local level_keys = mod:dofile("scripts/mods/custom_content/registry/level_keys")
+
 -- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
 -- refuses votes for missions a player lacks. A client doesn't vote for a mission its host lacks. The lobby browser
 -- lists lobbies on missions the player doesn't have, with a link to the Workshop page. A player can't join a lobby on
@@ -132,7 +134,7 @@ local function missing_workshop_id(lobby_data)
 				return nil
 			end
 
-			workshop_id = workshop_id or mission_id:match("^(%d+)_")
+			workshop_id = workshop_id or level_keys.workshop_id(mission_id)
 		end
 	end
 
@@ -287,7 +289,7 @@ mod:hook("StartGameWindowLobbyBrowserConsole", "_join", function (func, self, lo
 	local workshop_id = missing_workshop_id(lobby_data)
 
 	if workshop_id then
-		Steam.open_url("https://steamcommunity.com/sharedfiles/filedetails/?id=" .. workshop_id)
+		Steam.open_url(level_keys.workshop_page(workshop_id))
 		Managers.simple_popup:queue_popup(mod:localize("restart_after_subscribing"), Localize("popup_needs_restart_topic"),
 			"ok", Localize("popup_choice_ok"))
 
@@ -393,7 +395,7 @@ mod:hook("GameModeManager", "wanted_transition", function (func, self, ...)
 		if shown_missing_level_key ~= level_key then
 			shown_missing_level_key = level_key
 
-			local workshop_id = level_key:match("^(%d+)_")
+			local workshop_id = level_keys.workshop_id(level_key)
 
 			if workshop_id then
 				mod:echo(mod:localize("left_missing_workshop_mission", workshop_id))

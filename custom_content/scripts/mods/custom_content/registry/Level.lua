@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local level_keys = mod:dofile("scripts/mods/custom_content/registry/level_keys")
+
 -- A level that a mod added with mod.levels. It holds its name, key, mod and definition.
 local Level = {}
 
@@ -9,7 +11,7 @@ Level.__index = Level
 function Level.new(owner, name, definition)
 	return setmetatable({
 		name = name,
-		key = tostring(owner:get_internal_data("workshop_id")) .. "_" .. name,
+		key = level_keys.make(owner, name),
 		mod = owner,
 		definition = definition,
 	}, Level)
