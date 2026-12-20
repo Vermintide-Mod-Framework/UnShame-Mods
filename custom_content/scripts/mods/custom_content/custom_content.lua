@@ -48,7 +48,6 @@ local mod = get_mod("custom_content")
 
 mod:dofile("scripts/mods/custom_content/texts")
 
-local mod_levels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
 local registry = mod:dofile("scripts/mods/custom_content/registry/registry")
 local lookups = mod:dofile("scripts/mods/custom_content/lookups")
 local quest_book = mod:dofile("scripts/mods/custom_content/quest_book")
@@ -67,7 +66,7 @@ mod:dofile("scripts/mods/custom_content/reload")
 
 mod.on_all_mods_loaded = function ()
 	lookups.save_base_lengths()
-	registry.register_all(mod_levels.added_levels)
+	registry.register_all()
 	lookups.use_current_order()
 	map.setup()
 	quest_book.setup()

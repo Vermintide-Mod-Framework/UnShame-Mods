@@ -39,6 +39,17 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- the mod gave it.
 mod._registered_levels = {}
 
+local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
+
+-- The levels mods add with mod.levels, in order
+local added_levels = {}
+
+-- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
+-- before the mods that add levels.
+mod:hook_safe(VMFMod, "init", function (self)
+	self.levels = ModLevels.new(self, added_levels)
+end)
+
 -- Returns the map name of a level's group, or its mod's name if it has no group.
 mod._group_name = function (entry)
 	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
@@ -693,10 +704,10 @@ local function use_game_pictures()
 end
 
 -- Sets up the hordes and registers the levels that mods added with mod.levels.
-local function register_all(levels)
+local function register_all()
 	set_up_hordes()
 
-	for _, level in ipairs(levels) do
+	for _, level in ipairs(added_levels) do
 		register(level)
 	end
 end

@@ -5,6 +5,16 @@ local Level = {}
 
 Level.__index = Level
 
+-- Makes a level. Its key, which the game knows it by, is its mod's Workshop id and its name.
+function Level.new(owner, name, definition)
+	return setmetatable({
+		name = name,
+		key = tostring(owner:get_internal_data("workshop_id")) .. "_" .. name,
+		mod = owner,
+		definition = definition,
+	}, Level)
+end
+
 -- Returns the level's achievement with this id, or logs an error.
 function Level:_achievement(id)
 	local entry = mod._registered_levels[self.key]

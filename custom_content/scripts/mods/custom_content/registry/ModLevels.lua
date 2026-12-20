@@ -1,23 +1,19 @@
 local mod = get_mod("custom_content")
 
--- Gives every mod mod.levels, which adds, changes and removes the mod's levels until all mods have loaded.
-
 local vmf = get_mod("VMF")
 
 local Level = mod:dofile("scripts/mods/custom_content/registry/Level")
 
--- The levels mods add, in order
-local added_levels = {}
-
--- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod gave it.
-local function game_level_key(owner, name)
-	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. name
-end
-
--- A mod's levels, as mod.levels, by name. Each level is a Level.
+-- A mod's levels, as mod.levels, by name. Each level is a Level. Levels can be added, changed and removed until all
+-- mods have loaded.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels
+
+-- Makes a mod's levels. Each level it adds also goes in added_levels, the list of every mod's levels.
+function ModLevels.new(owner, added_levels)
+	return setmetatable({ _mod = owner, _levels = {}, _added_levels = added_levels }, ModLevels)
+end
 
 -- Returns a level that can still be changed, or nil with an error.
 function ModLevels:_changeable(name, action)
@@ -47,15 +43,10 @@ function ModLevels:add(name, definition)
 		return nil
 	end
 
-	local level = setmetatable({
-		name = name,
-		key = game_level_key(self._mod, name),
-		mod = self._mod,
-		definition = definition,
-	}, Level)
+	local level = Level.new(self._mod, name, definition)
 
 	self._levels[name] = level
-	added_levels[#added_levels + 1] = level
+	self._added_levels[#self._added_levels + 1] = level
 	mod._add_early_settings(level)
 
 	return level
@@ -87,17 +78,9 @@ function ModLevels:remove(name)
 
 	if level then
 		self._levels[name] = nil
-		table.remove(added_levels, table.find(added_levels, level))
+		table.remove(self._added_levels, table.find(self._added_levels, level))
 		LevelSettings[level.key] = nil
 	end
 end
 
--- VMF creates each mod before running its script, so every mod gets its levels object first. Custom Missions has to
--- load before the mods that add levels.
-mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = setmetatable({ _mod = self, _levels = {} }, ModLevels)
-end)
-
-return {
-	added_levels = added_levels,
-}
+return ModLevels
