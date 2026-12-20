@@ -103,6 +103,15 @@ local function a_well_was_destroyed()
 	return false
 end
 
+-- When the last defense ends, the level's flow ends courtyard_defend. The host then counts Not On Your Watch if no well
+-- was poisoned. As with the game's own challenges, the game tells each player to finish the level
+-- (display_completion_ui), and keeps the counts only if the level is won.
+mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
+	if mission_name == "courtyard_defend" and self.is_server and not a_well_was_destroyed() then
+		increment_difficulty_achievements(well_watch, "not_on_your_watch")
+	end
+end)
+
 -- Waterfront's None the Wiser: winning without a patrol going for a player. Its Coordinated Assault is timed by its
 -- terror events (achievements.lua).
 
@@ -155,14 +164,9 @@ mod.on_game_state_changed = function (status, state_name)
 	end
 end
 
--- When the players win, the host counts Not On Your Watch if no well was poisoned, and None the Wiser if no patrol went
--- for a player.
+-- When the players win, the host counts None the Wiser if no patrol went for a player
 mod:hook_safe("GameModeManager", "complete_level", function (self)
-	local level_key = self:level_key()
-
-	if level_key == well_watch.key and not a_well_was_destroyed() then
-		increment_difficulty_achievements(well_watch, "not_on_your_watch")
-	elseif level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
+	if self:level_key() == levels.waterfront.key and not a_patrol_went_for_a_player then
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
 	end
 end)
