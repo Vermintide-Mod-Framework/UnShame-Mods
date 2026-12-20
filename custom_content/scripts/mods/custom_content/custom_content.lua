@@ -46,32 +46,62 @@ local mod = get_mod("custom_content")
 -- with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the
 -- local player.
 
-local registry = require("scripts/mods/custom_content/registry/registry")
-local lookups = require("scripts/mods/custom_content/lookups")
-local quest_book = require("scripts/mods/custom_content/quest_book")
-local map = require("scripts/mods/custom_content/map")
-local progress = require("scripts/mods/custom_content/progress")
+local Registry = require("scripts/mods/custom_content/registry/Registry")
+local GameTables = require("scripts/mods/custom_content/GameTables")
+local Texts = require("scripts/mods/custom_content/Texts")
+local Pictures = require("scripts/mods/custom_content/Pictures")
+local Statistics = require("scripts/mods/custom_content/Statistics")
+local Achievements = require("scripts/mods/custom_content/achievements/Achievements")
+local Lookups = require("scripts/mods/custom_content/Lookups")
+local QuestBook = require("scripts/mods/custom_content/QuestBook")
+local Map = require("scripts/mods/custom_content/Map")
+local Progress = require("scripts/mods/custom_content/Progress")
+local LobbyHash = require("scripts/mods/custom_content/LobbyHash")
+local Missing = require("scripts/mods/custom_content/Missing")
+local Ending = require("scripts/mods/custom_content/Ending")
+local LevelPackages = require("scripts/mods/custom_content/LevelPackages")
+local Reload = require("scripts/mods/custom_content/Reload")
 
-require("scripts/mods/custom_content/lobby_hash")
-require("scripts/mods/custom_content/missing")
-require("scripts/mods/custom_content/ending")
-require("scripts/mods/custom_content/level_packages")
-require("scripts/mods/custom_content/reload")
+-- Every part is made here, while this mod loads, before the mods that add levels.
+local game_tables = GameTables.new()
+local registry = Registry.new(game_tables.network_lookups)
+local statistics = Statistics.new()
+
+-- The parts add each level to the game in this order.
+registry:set_parts({
+	game_tables,
+	Texts.new(registry),
+	Pictures.new(registry),
+	statistics,
+	Achievements.new(statistics),
+})
+
+local lookups = Lookups.new(registry)
+local quest_book = QuestBook.new(registry)
+local map = Map.new(registry, quest_book)
+local progress = Progress.new(registry)
+
+LobbyHash.new(registry)
+Missing.new(registry)
+Ending.new(registry)
+LevelPackages.new(registry)
+Reload.new(registry)
 
 mod.on_all_mods_loaded = function ()
-	lookups.save_base_lengths()
-	registry.register_all()
-	lookups.use_current_order()
-	map.setup()
-	quest_book.setup()
-	progress.add_test_commands()
+	lookups:save_base_lengths()
+	game_tables:set_up_hordes()
+	registry:register_all()
+	lookups:use_current_order()
+	map:setup()
+	quest_book:setup()
+	progress:add_test_commands()
 end
 
 -- Menus can be opened while the mods reload, before the levels are added again.
 mod.on_unload = function ()
-	registry.unload()
-	map.remove_area()
-	quest_book.remove()
+	registry:unload()
+	map:remove_area()
+	quest_book:remove()
 
 	-- The mod's files run again when it loads after a reload.
 	for path in pairs(package.loaded) do

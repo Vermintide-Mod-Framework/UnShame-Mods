@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local achievements = require("scripts/mods/custom_content/achievements/achievements")
+local achievement_builder = require("scripts/mods/custom_content/achievements/achievement_builder")
 
 -- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {
@@ -118,7 +118,7 @@ function RegisteredLevel.new(level, game_table_lookups)
 		settings = build_level_settings(level.key, level.definition),
 	}, RegisteredLevel)
 
-	self.achievements = achievements.build(level.mod:get_name(), level.name, level.definition.achievements)
+	self.achievements = achievement_builder.build(level.mod:get_name(), level.name, level.definition.achievements)
 	self.network_names = self:_collect_network_names(game_table_lookups)
 	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
 	self.dialogue_lines = read_dialogue_lines(level.definition.dialogue)

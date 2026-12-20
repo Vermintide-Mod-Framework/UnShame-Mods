@@ -1,7 +1,5 @@
 local mod = get_mod("custom_content")
 
--- Adds what a level declares to the game's tables, set up as the game sets up its own.
-
 -- Sets up a list of horde variants as the game does: the dice that pick one by weight, and whether a variant has breeds
 -- that can't come out of horde spawners (conflict_settings.lua)
 local function set_up_horde_variants(variants)
@@ -175,8 +173,18 @@ local function add_terror_events(record)
 	WeightedRandomTerrorEvents[level_key] = game_chunks
 end
 
+-- Adds what a level declares to the game's tables, set up as the game sets up its own.
+local GameTables = {}
+
+GameTables.__index = GameTables
+
+-- network_lookups maps each game_tables key to the network lookup its names go in.
+function GameTables.new()
+	return setmetatable({ network_lookups = GAME_TABLE_LOOKUPS }, GameTables)
+end
+
 -- Adds everything a level's record declares to the game's tables.
-local function add_level_entries(record)
+function GameTables:add_level(record)
 	local declared, level_key = record.definition, record.key
 
 	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
@@ -211,7 +219,7 @@ end
 
 -- Sets up every horde that mods added to HordeCompositions from their scripts. It runs once all mods have loaded, so a
 -- horde two mods both add is set up once.
-local function set_up_hordes()
+function GameTables:set_up_hordes()
 	for _, composition in pairs(HordeCompositions) do
 		for _, variants in ipairs(composition) do
 			if not variants.loaded_probs then
@@ -221,8 +229,4 @@ local function set_up_hordes()
 	end
 end
 
-return {
-	lookups = GAME_TABLE_LOOKUPS,
-	add_level_entries = add_level_entries,
-	set_up_hordes = set_up_hordes,
-}
+return GameTables

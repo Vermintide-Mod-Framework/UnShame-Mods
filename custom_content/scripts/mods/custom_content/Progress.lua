@@ -1,62 +1,18 @@
 local mod = get_mod("custom_content")
 
-local registered_levels = require("scripts/mods/custom_content/registered_levels")
-
--- Records what the player beat on custom missions with the game's own level completion code.
---
--- The statistics of custom missions have a database_name, so the game saves and loads them like its own.
-
 local function local_stats_id()
 	return PlayerUtils.unique_player_id(Network.peer_id(), 1)
 end
 
--- The game records a won mission only if it is in UnlockableLevels. The custom mission is put there while the game
--- records it. It is kept out the rest of the time, because quests and achievements count the missions in that list,
--- and the game sends a mission's index in it to the backend.
-mod:hook(StatisticsUtil, "register_complete_level", function (func, statistics_db, ...)
-	local level_key = LevelHelper:current_level_settings().level_id
-
-	if not registered_levels[level_key] then
-		return func(statistics_db, ...)
-	end
-
-	UnlockableLevels[#UnlockableLevels + 1] = level_key
-
-	func(statistics_db, ...)
-
-	table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
-end)
-
--- A painting scrap picked up counts toward the level's scraps and all scraps only on a level in UnlockableLevels, so
--- the custom mission is put there while the game records the pickup. All scraps are what the painting achievements
--- count.
-local pickup_client = InteractionDefinitions.pickup_object.client
-
-mod:hook(pickup_client, "stop", function (func, world, interactor_unit, interactable_unit, ...)
-	local level_key = Managers.state.game_mode:level_key()
-	local pickup_extension = ScriptUnit.has_extension(interactable_unit, "pickup_system")
-	local pickup_settings = pickup_extension and pickup_extension:get_pickup_settings()
-
-	if not registered_levels[level_key] or not pickup_settings or pickup_settings.type ~= "painting_scrap" then
-		return func(world, interactor_unit, interactable_unit, ...)
-	end
-
-	UnlockableLevels[#UnlockableLevels + 1] = level_key
-
-	func(world, interactor_unit, interactable_unit, ...)
-
-	table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
-end)
-
 -- Returns a custom level by its key or by the name its mod gave it, or nil with why.
-local function find_level(name)
-	if registered_levels[name] then
-		return registered_levels[name]
+local function find_level(registry, name)
+	if registry:find(name) then
+		return registry:find(name)
 	end
 
 	local found
 
-	for _, level in pairs(registered_levels) do
+	for _, level in registry:levels() do
 		if level.name == name then
 			if found then
 				return nil, string.format("More than one mod has a level named %s. Give its key.", name)
@@ -71,7 +27,7 @@ end
 
 -- For testing: completes or clears an achievement for the local player, sets its count, or marks one of its parts done
 -- or not done. In the keep the game saves it at once. In a mission it saves it when it saves the mission's result.
-local function change_achievement(level_name, achievement_id, count)
+local function change_achievement(registry, level_name, achievement_id, count)
 	local statistics_db = Managers.player and Managers.player:statistics_db()
 
 	if not statistics_db or not statistics_db.statistics[local_stats_id()] then
@@ -79,7 +35,7 @@ local function change_achievement(level_name, achievement_id, count)
 		return
 	end
 
-	local level, problem = find_level(level_name)
+	local level, problem = find_level(registry, level_name)
 
 	if not level then
 		mod:echo(problem)
@@ -159,16 +115,70 @@ local function change_achievement(level_name, achievement_id, count)
 		achievement:count(statistics_db, local_stats_id()), achievement.goal)
 end
 
+-- Records what the player beat on custom missions with the game's own level completion code.
+--
+-- The statistics of custom missions have a database_name, so the game saves and loads them like its own.
+local Progress = {}
+
+Progress.__index = Progress
+
+-- Hooks the game's level completion code. The registry has the custom missions.
+function Progress.new(registry)
+	local self = setmetatable({ _registry = registry }, Progress)
+
+	-- The game records a won mission only if it is in UnlockableLevels. The custom mission is put there while the game
+	-- records it. It is kept out the rest of the time, because quests and achievements count the missions in that list,
+	-- and the game sends a mission's index in it to the backend.
+	mod:hook(StatisticsUtil, "register_complete_level", function (func, statistics_db, ...)
+		local level_key = LevelHelper:current_level_settings().level_id
+
+		if not registry:find(level_key) then
+			return func(statistics_db, ...)
+		end
+
+		UnlockableLevels[#UnlockableLevels + 1] = level_key
+
+		func(statistics_db, ...)
+
+		table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
+	end)
+
+	-- A painting scrap picked up counts toward the level's scraps and all scraps only on a level in UnlockableLevels, so
+	-- the custom mission is put there while the game records the pickup. All scraps are what the painting achievements
+	-- count.
+	local pickup_client = InteractionDefinitions.pickup_object.client
+
+	mod:hook(pickup_client, "stop", function (func, world, interactor_unit, interactable_unit, ...)
+		local level_key = Managers.state.game_mode:level_key()
+		local pickup_extension = ScriptUnit.has_extension(interactable_unit, "pickup_system")
+		local pickup_settings = pickup_extension and pickup_extension:get_pickup_settings()
+
+		if not registry:find(level_key) or not pickup_settings or pickup_settings.type ~= "painting_scrap" then
+			return func(world, interactor_unit, interactable_unit, ...)
+		end
+
+		UnlockableLevels[#UnlockableLevels + 1] = level_key
+
+		func(world, interactor_unit, interactable_unit, ...)
+
+		table.remove(UnlockableLevels, table.find(UnlockableLevels, level_key))
+	end)
+
+	return self
+end
+
 -- The command is only there for players who have the Developer Tools mod.
-local function add_test_commands()
+function Progress:add_test_commands()
+	local registry = self._registry
+
 	if get_mod("dev_tools") then
 		mod:command("achievement", "<level> <achievement> [count or part] - completes or clears a custom level's "
 			.. "achievement for you. A count sets its count, and a part's id marks that part done or not done. "
 			.. "<level> is the level's key or name, such as well_watch.",
-			change_achievement)
+			function (...)
+				change_achievement(registry, ...)
+			end)
 	end
 end
 
-return {
-	add_test_commands = add_test_commands,
-}
+return Progress

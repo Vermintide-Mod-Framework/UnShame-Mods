@@ -1,9 +1,8 @@
 local mod = get_mod("custom_content")
 
--- Builds a level's achievements from its definition and adds them to the game.
+-- Builds a level's achievements from its definition.
 
 local Achievement = require("scripts/mods/custom_content/achievements/Achievement")
-local statistics = require("scripts/mods/custom_content/statistics")
 
 -- Returns an achievement's parts, each with the name of the statistic it counts in, or nil if they are wrong. Each part
 -- needs an id of its own and a name. The part's id goes after a slash, so an achievement "a" with a part "b" and an
@@ -72,37 +71,6 @@ local function build(owner_name, level_name, declared)
 	return achievements
 end
 
--- Sets the time limit and difficulties of a timed achievement, where the game's time challenge steps read them.
-local function add_time_challenge(achievement)
-	local lowest_rank = achievement.difficulty and DifficultySettings[achievement.difficulty].rank
-	local difficulties = {}
-
-	for difficulty, settings in pairs(DifficultySettings) do
-		if not lowest_rank or settings.rank and settings.rank >= lowest_rank then
-			difficulties[difficulty] = true
-		end
-	end
-
-	QuestSettings[achievement.statistic] = achievement.time_limit
-	QuestSettings.allowed_difficulties[achievement.statistic] = difficulties
-end
-
--- Adds the statistics of each achievement and its parts, and the time challenge of each timed one.
-local function add_to_game(achievements)
-	for _, achievement in ipairs(achievements) do
-		statistics.add(achievement.statistic)
-
-		for _, part in ipairs(achievement.requirements or {}) do
-			statistics.add(part.statistic)
-		end
-
-		if achievement.time_limit then
-			add_time_challenge(achievement)
-		end
-	end
-end
-
 return {
 	build = build,
-	add_to_game = add_to_game,
 }

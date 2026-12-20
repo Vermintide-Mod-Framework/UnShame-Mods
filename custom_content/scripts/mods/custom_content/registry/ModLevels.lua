@@ -14,7 +14,7 @@ end
 
 -- Adds a level and returns it.
 function ModLevels:add(name, definition)
-	if self._registry.is_closed() then
+	if self._registry:is_closed() then
 		self._mod:error("Level '%s' can't be added once all mods have loaded.", name)
 		return nil
 	end
@@ -24,10 +24,10 @@ function ModLevels:add(name, definition)
 		return nil
 	end
 
-	local level = Level.new(self._mod, name, definition)
+	local level = Level.new(self._mod, name, definition, self._registry)
 
 	self._levels[name] = level
-	self._registry.add_level(level)
+	self._registry:add_level(level)
 
 	return level
 end

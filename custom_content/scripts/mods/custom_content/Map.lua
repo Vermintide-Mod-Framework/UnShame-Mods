@@ -1,12 +1,7 @@
 local mod = get_mod("custom_content")
 
 local level_keys = require("scripts/mods/custom_content/level_keys")
-local quest_book = require("scripts/mods/custom_content/quest_book")
-local registered_levels = require("scripts/mods/custom_content/registered_levels")
 local level_groups = require("scripts/mods/custom_content/level_groups")
-
--- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
--- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
 
 local AREA_NAME = "workshop_levels"
 
@@ -70,10 +65,10 @@ local AREA_SETTINGS = {
 }
 
 -- Returns the keys of the levels shown on the map.
-local function visible_levels()
+local function visible_levels(registry)
 	local level_keys = {}
 
-	for level_key, level in pairs(registered_levels) do
+	for level_key, level in registry:levels() do
 		if not level.definition.hidden then
 			level_keys[#level_keys + 1] = level_key
 		end
@@ -87,27 +82,12 @@ end
 local AREA_IMAGE_MATERIAL = "materials/ui/level_images/custom_content_area"
 local AREA_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
--- Adds the area and its picture.
-local function setup()
-	AreaSettings[AREA_NAME] = AREA_SETTINGS
-
-	local vmf = get_mod("VMF")
-
-	vmf.custom_textures(mod, AREA_SETTINGS.level_image)
-	vmf.inject_materials(mod, AREA_IMAGE_RENDERER_CREATOR, AREA_IMAGE_MATERIAL)
-end
-
--- During a mod reload, this mod has no levels until every mod has loaded again, so the area is taken out until then.
-local function remove_area()
-	AreaSettings[AREA_NAME] = nil
-end
-
 -- Returns the lowest difficulty that every level was beaten on, or 0 without levels. The area tile's frame shows it,
 -- as the other areas' frames do.
-local function lowest_completed_difficulty(statistics_db, stats_id)
+local function lowest_completed_difficulty(registry, statistics_db, stats_id)
 	local lowest = math.huge
 
-	for _, level_key in ipairs(visible_levels()) do
+	for _, level_key in ipairs(visible_levels(registry)) do
 		lowest = math.min(lowest, LevelUnlockUtils.completed_level_difficulty_index(statistics_db, stats_id, level_key))
 	end
 
@@ -140,120 +120,6 @@ local function create_left_cover()
 	})
 end
 
-mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_setup_area_widgets", function (self)
-	if not AreaSettings[AREA_NAME] then
-		return
-	end
-
-	local definitions = local_require(AREA_DEFINITIONS)
-	local campaign_widget = self._area_widgets_by_name.main_campaign
-	local widget = UIWidget.init(definitions.main_campaign_widget)
-	local content = widget.content
-
-	content.icon = AREA_SETTINGS.level_image
-	content.locked = false
-	content.area_name = AREA_NAME
-	content.area_desc = AREA_SETTINGS.long_description_text
-	content.frame = UIWidgetUtils.get_level_frame_by_difficulty_index(lowest_completed_difficulty(self.statistics_db,
-		self._stats_id))
-
-	local num_columns = definitions.grid_settings[1]
-
-	widget.offset[1] = campaign_widget.offset[1] + AREA_GRID_GAP * 2 + AREA_STEP * (num_columns - 1)
-	widget.offset[2] = campaign_widget.offset[2]
-
-	local label = UIWidget.init(UIWidgets.create_simple_text(Localize(AREA_SETTINGS.display_name),
-		"area_root_main_campaign", nil, nil, {
-			font_size = 32,
-			font_type = "hell_shark_header",
-			horizontal_alignment = "center",
-			vertical_alignment = "top",
-			upper_case = true,
-			use_shadow = true,
-			text_color = Colors.get_color_table_with_alpha("font_title", 255),
-			offset = { 0, 0, 2 },
-		}))
-
-	label.offset[1] = widget.offset[1]
-	label.offset[2] = widget.offset[2] - 265
-
-	local active_area_widgets = self._active_area_widgets
-
-	active_area_widgets[#active_area_widgets + 1] = widget
-	self._widgets[#self._widgets + 1] = label
-	self._widgets[#self._widgets + 1] = create_left_cover()
-	self._selection_grid[#self._selection_grid + 1] = { widget }
-end)
-
--- The area has no video, so the video of the area picked before is removed. The area screen's black rectangles are
--- made clear instead, so that it shows the map's 3D background, as the mission screen does. The foreground one is
--- black until a video fades it out.
-mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_set_area_presentation_info", function (self, area_name)
-	local widgets_by_name = self._widgets_by_name
-	local is_custom_area = area_name == AREA_NAME
-
-	widgets_by_name.background.style.rect.color[1] = is_custom_area and 0 or 255
-
-	if is_custom_area then
-		self:_destroy_video_widget()
-
-		self._ui_animations.fade_in = nil
-		widgets_by_name.foreground.style.rect.color[1] = 0
-	end
-end)
-
--- Without levels to show, picking the area opens a pop-up instead of the mission screen. It says to subscribe to a
--- mission mod on the Steam Workshop, turn it on and put it below this mod in the launcher. Open Workshop opens the
--- game's Workshop page in the Steam overlay, and Back does nothing more; the pop-up closes on either.
-local WORKSHOP_URL = "https://steamcommunity.com/app/552500/workshop/"
-
-mod:hook(StartGameWindowAreaSelectionConsoleV2, "_on_select_button_pressed", function (func, self, ...)
-	if self._selected_area_name ~= AREA_NAME or #visible_levels() > 0 then
-		return func(self, ...)
-	end
-
-	if not self._custom_content_popup_id then
-		self._custom_content_popup_id = Managers.popup:queue_popup(mod:localize("custom_content_no_missions"),
-			mod:localize("custom_content_no_missions_title"), "open_workshop", mod:localize("custom_content_open_workshop"), "back",
-			Localize("menu_back"))
-	end
-
-	self:_play_sound("Play_hud_select")
-end)
-
--- The area screen takes no input while the pop-up is open, so the tile isn't picked again behind it.
-mod:hook(StartGameWindowAreaSelectionConsoleV2, "_handle_input", function (func, self, ...)
-	if self._custom_content_popup_id then
-		return
-	end
-
-	return func(self, ...)
-end)
-
-mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "update", function (self)
-	local popup_id = self._custom_content_popup_id
-	local result = popup_id and Managers.popup:query_result(popup_id)
-
-	if not result then
-		return
-	end
-
-	self._custom_content_popup_id = nil
-
-	if result == "open_workshop" and rawget(_G, "Steam") then
-		Steam.open_url(WORKSHOP_URL)
-	end
-end)
-
--- The pop-up goes when the area screen does.
-mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "on_exit", function (self)
-	if self._custom_content_popup_id then
-		Managers.popup:cancel_popup(self._custom_content_popup_id)
-
-		self._custom_content_popup_id = nil
-	end
-end)
-
 -- Mission screen
 
 local function is_custom_area(window)
@@ -262,11 +128,11 @@ end
 
 -- Returns the pages of the mission screen. A page is a list of rows, and a row has a label and up to four level keys.
 -- Each group starts a new row. A group's label is shown on its first row and again where it continues on a new page.
-local function build_pages()
+local function build_pages(registry)
 	local pages = {}
 	local page
 
-	for _, group in ipairs(level_groups.in_map_order(visible_levels())) do
+	for _, group in ipairs(level_groups.in_map_order(registry, visible_levels(registry))) do
 		local name = group.name
 		local level_keys = group.level_keys
 
@@ -478,26 +344,6 @@ local function change_page(window, page_index)
 	window:_play_sound("play_gui_equipment_inventory_next_click")
 end
 
--- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
--- objectives. Custom missions show them without the loot counters.
-mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
-	if not registered_levels[level_settings.level_id] or level_settings.loot_objectives then
-		return func(self, level_settings, ...)
-	end
-
-	local widgets_by_name = self._widgets_by_name
-
-	widgets_by_name.hero_tabs.content.visible = true
-	widgets_by_name.heros_completed_text.content.visible = true
-	table.clear(self._loot_object_widgets)
-
-	-- The width of a loot counter in the game's window, which the difficulty is placed by.
-	local entry_width = 175
-
-	self:_sync_completed_difficulty(0, entry_width, level_settings)
-	self:_sync_hero_completion(level_settings)
-end)
-
 -- Whether a level's pickups include painting scraps, on any difficulty
 local function spawns_painting_scraps(level_settings)
 	for _, settings in pairs(level_settings.pickup_settings or {}) do
@@ -512,63 +358,6 @@ local function spawns_painting_scraps(level_settings)
 
 	return false
 end
-
--- The painting scraps counter's total comes from the level's scrap achievements, which the game only makes for its own
--- levels, so a custom level's counter has none and shows "x0" as complete. A custom level that spawns scraps gets the
--- total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level). One that spawns none
--- gets no counter.
-mod:hook(StartGameWindowMissionSelectionConsole, "_calculate_paint_scrap_amount", function (func, self, level_settings)
-	if not registered_levels[level_settings.level_id] then
-		return func(self, level_settings)
-	end
-
-	if not spawns_painting_scraps(level_settings) then
-		return nil
-	end
-
-	return QuestSettings.scrap_count_level[#QuestSettings.scrap_count_level]
-end)
-
--- End screen
-
--- The victory screen shows the mission's picture and name, with its act's name above. For a level that isn't in an
--- act, the game skips this but still draws the screen with its placeholder texts. Custom missions are shown with
--- their group's name where the act's name goes. The rest is the game's start function.
--- The class is hooked by name, because the game only loads it with the end screens.
-mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous_completed_difficulty_index, ...)
-	local level = registered_levels[level_key]
-
-	if not level then
-		return func(self, level_key, previous_completed_difficulty_index, ...)
-	end
-
-	local level_settings = LevelSettings[level_key]
-	local widgets_by_name = self._widgets_by_name
-
-	self._presentation_aborted = nil
-
-	widgets_by_name.level.content.icon = level_settings.level_image
-	widgets_by_name.act_title.content.text = level_groups.group_name(level)
-	widgets_by_name.level_title.content.text = Localize(level_settings.display_name)
-
-	local first_time_completed, difficulty_index_completed = self:_setup_level(nil, level_key,
-		previous_completed_difficulty_index)
-	local animation_params = {
-		wwise_world = self.wwise_world,
-		level_key = level_key,
-		widget = widgets_by_name.level,
-		first_time = first_time_completed,
-		previous_difficulty_index = previous_completed_difficulty_index,
-		difficulty_index = difficulty_index_completed,
-		render_settings = self.render_settings,
-	}
-
-	self.animation_params = animation_params
-
-	self:start_presentation_animation(first_time_completed and "enter_first_time" or "enter", animation_params)
-
-	self.active = true
-end)
 
 -- Adds the pager's places to the window's layout before the window builds it.
 local function add_pager_scenegraph(scenegraph_definition)
@@ -849,10 +638,10 @@ end
 
 -- Returns the Workshop id of the mod of the custom mission the panel shows, which its key starts with, for the Mod
 -- Page button.
-local function mod_page_workshop_id(window)
+local function mod_page_workshop_id(registry, window)
 	local level_key = window._selected_level_id
 
-	if not is_custom_area(window) or not level_key or not registered_levels[level_key] then
+	if not is_custom_area(window) or not level_key or not registry:find(level_key) then
 		return nil
 	end
 
@@ -861,14 +650,14 @@ end
 
 -- Returns the key of the custom mission the panel shows when the book shows achievements of it, for the Challenges
 -- button, with how many of them are complete and how many the book shows
-local function challenges_level_key(window)
+local function challenges_level_key(registry, quest_book, window)
 	local level_key = window._selected_level_id
 
-	if not is_custom_area(window) or not level_key or not registered_levels[level_key] then
+	if not is_custom_area(window) or not level_key or not registry:find(level_key) then
 		return nil
 	end
 
-	local completed, total = quest_book.challenge_counts(level_key)
+	local completed, total = quest_book:challenge_counts(level_key)
 
 	if not total then
 		return nil
@@ -877,157 +666,378 @@ local function challenges_level_key(window)
 	return level_key, completed, total
 end
 
-mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
-	local scenegraph_definition = local_require(MISSION_DEFINITIONS).scenegraph_definition
+-- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
+-- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
+local Map = {}
 
-	add_pager_scenegraph(scenegraph_definition)
-	add_mod_page_button_scenegraph(scenegraph_definition)
+Map.__index = Map
 
-	func(self, ...)
+-- Hooks the map's screens. The registry has the levels' records, and the quest book has their achievements.
+function Map.new(registry, quest_book)
+	local self = setmetatable({ _registry = registry, _quest_book = quest_book }, Map)
 
-	self._custom_pager_widgets = create_pager_widgets()
-	self._custom_mod_page_button = create_mod_page_button()
-	self._custom_challenges_button = create_challenges_button()
-end)
+	-- Area screen
 
-mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
-	if area_name ~= AREA_NAME then
-		return func(self, area_name, ...)
-	end
-
-	self._is_dlc = false
-	self._custom_pages = build_pages()
-
-	layout_labels(self)
-	self._custom_page = find_page(self._custom_pages, self._parent:get_selected_level_id()) or 1
-
-	present_page(self)
-	self:_update_level_option()
-end)
-
--- The navigation grid was made with the page.
-mod:hook(StartGameWindowMissionSelectionConsole, "_setup_grid_navigation", function (func, self, ...)
-	if not is_custom_area(self) then
-		return func(self, ...)
-	end
-
-	self._current_row, self._current_column = self:_find_level_location_in_grid(self._selected_level_id)
-end)
-
-mod:hook(StartGameWindowMissionSelectionConsole, "_get_first_level_id", function (func, self, ...)
-	if not is_custom_area(self) then
-		return func(self, ...)
-	end
-
-	return first_level_on_page(self)
-end)
-
-mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
-	local workshop_id = mod_page_workshop_id(self)
-
-	if workshop_id then
-		local button = self._custom_mod_page_button
-
-		if UIUtils.is_button_hover_enter(button) then
-			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_hover")
-		end
-
-		if is_pressed(button) then
-			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
-			Steam.open_url(level_keys.workshop_page(workshop_id))
-		end
-	end
-
-	local challenges_key = challenges_level_key(self)
-
-	if challenges_key then
-		local button = self._custom_challenges_button
-
-		if UIUtils.is_button_hover_enter(button) then
-			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_hover")
-		end
-
-		if is_pressed(button) then
-			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
-			quest_book.open(challenges_key)
-
+	mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_setup_area_widgets", function (self)
+		if not AreaSettings[AREA_NAME] then
 			return
 		end
-	end
 
-	if shows_pager(self) then
-		local widgets = self._custom_pager_widgets
+		local definitions = local_require(AREA_DEFINITIONS)
+		local campaign_widget = self._area_widgets_by_name.main_campaign
+		local widget = UIWidget.init(definitions.main_campaign_widget)
+		local content = widget.content
+
+		content.icon = AREA_SETTINGS.level_image
+		content.locked = false
+		content.area_name = AREA_NAME
+		content.area_desc = AREA_SETTINGS.long_description_text
+		content.frame = UIWidgetUtils.get_level_frame_by_difficulty_index(lowest_completed_difficulty(registry,
+			self.statistics_db, self._stats_id))
+
+		local num_columns = definitions.grid_settings[1]
+
+		widget.offset[1] = campaign_widget.offset[1] + AREA_GRID_GAP * 2 + AREA_STEP * (num_columns - 1)
+		widget.offset[2] = campaign_widget.offset[2]
+
+		local label = UIWidget.init(UIWidgets.create_simple_text(Localize(AREA_SETTINGS.display_name),
+			"area_root_main_campaign", nil, nil, {
+				font_size = 32,
+				font_type = "hell_shark_header",
+				horizontal_alignment = "center",
+				vertical_alignment = "top",
+				upper_case = true,
+				use_shadow = true,
+				text_color = Colors.get_color_table_with_alpha("font_title", 255),
+				offset = { 0, 0, 2 },
+			}))
+
+		label.offset[1] = widget.offset[1]
+		label.offset[2] = widget.offset[2] - 265
+
+		local active_area_widgets = self._active_area_widgets
+
+		active_area_widgets[#active_area_widgets + 1] = widget
+		self._widgets[#self._widgets + 1] = label
+		self._widgets[#self._widgets + 1] = create_left_cover()
+		self._selection_grid[#self._selection_grid + 1] = { widget }
+	end)
+
+	-- The area has no video, so the video of the area picked before is removed. The area screen's black rectangles are
+	-- made clear instead, so that it shows the map's 3D background, as the mission screen does. The foreground one is
+	-- black until a video fades it out.
+	mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "_set_area_presentation_info", function (self, area_name)
+		local widgets_by_name = self._widgets_by_name
+		local is_custom_area = area_name == AREA_NAME
+
+		widgets_by_name.background.style.rect.color[1] = is_custom_area and 0 or 255
+
+		if is_custom_area then
+			self:_destroy_video_widget()
+
+			self._ui_animations.fade_in = nil
+			widgets_by_name.foreground.style.rect.color[1] = 0
+		end
+	end)
+
+	-- Without levels to show, picking the area opens a pop-up instead of the mission screen. It says to subscribe to a
+	-- mission mod on the Steam Workshop, turn it on and put it below this mod in the launcher. Open Workshop opens the
+	-- game's Workshop page in the Steam overlay, and Back does nothing more; the pop-up closes on either.
+	local WORKSHOP_URL = "https://steamcommunity.com/app/552500/workshop/"
+
+	mod:hook(StartGameWindowAreaSelectionConsoleV2, "_on_select_button_pressed", function (func, self, ...)
+		if self._selected_area_name ~= AREA_NAME or #visible_levels(registry) > 0 then
+			return func(self, ...)
+		end
+
+		if not self._custom_content_popup_id then
+			self._custom_content_popup_id = Managers.popup:queue_popup(mod:localize("custom_content_no_missions"),
+				mod:localize("custom_content_no_missions_title"), "open_workshop", mod:localize("custom_content_open_workshop"),
+				"back", Localize("menu_back"))
+		end
+
+		self:_play_sound("Play_hud_select")
+	end)
+
+	-- The area screen takes no input while the pop-up is open, so the tile isn't picked again behind it.
+	mod:hook(StartGameWindowAreaSelectionConsoleV2, "_handle_input", function (func, self, ...)
+		if self._custom_content_popup_id then
+			return
+		end
+
+		return func(self, ...)
+	end)
+
+	mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "update", function (self)
+		local popup_id = self._custom_content_popup_id
+		local result = popup_id and Managers.popup:query_result(popup_id)
+
+		if not result then
+			return
+		end
+
+		self._custom_content_popup_id = nil
+
+		if result == "open_workshop" and rawget(_G, "Steam") then
+			Steam.open_url(WORKSHOP_URL)
+		end
+	end)
+
+	-- The pop-up goes when the area screen does.
+	mod:hook_safe(StartGameWindowAreaSelectionConsoleV2, "on_exit", function (self)
+		if self._custom_content_popup_id then
+			Managers.popup:cancel_popup(self._custom_content_popup_id)
+
+			self._custom_content_popup_id = nil
+		end
+	end)
+
+	-- Mission screen
+
+	-- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
+	-- objectives. Custom missions show them without the loot counters.
+	mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
+		if not registry:find(level_settings.level_id) or level_settings.loot_objectives then
+			return func(self, level_settings, ...)
+		end
+
+		local widgets_by_name = self._widgets_by_name
+
+		widgets_by_name.hero_tabs.content.visible = true
+		widgets_by_name.heros_completed_text.content.visible = true
+		table.clear(self._loot_object_widgets)
+
+		-- The width of a loot counter in the game's window, which the difficulty is placed by.
+		local entry_width = 175
+
+		self:_sync_completed_difficulty(0, entry_width, level_settings)
+		self:_sync_hero_completion(level_settings)
+	end)
+
+	-- The painting scraps counter's total comes from the level's scrap achievements, which the game only makes for its
+	-- own levels, so a custom level's counter has none and shows "x0" as complete. A custom level that spawns scraps
+	-- gets the total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level). One that
+	-- spawns none gets no counter.
+	mod:hook(StartGameWindowMissionSelectionConsole, "_calculate_paint_scrap_amount", function (func, self,
+			level_settings)
+		if not registry:find(level_settings.level_id) then
+			return func(self, level_settings)
+		end
+
+		if not spawns_painting_scraps(level_settings) then
+			return nil
+		end
+
+		return QuestSettings.scrap_count_level[#QuestSettings.scrap_count_level]
+	end)
+
+	-- End screen
+
+	-- The victory screen shows the mission's picture and name, with its act's name above. For a level that isn't in an
+	-- act, the game skips this but still draws the screen with its placeholder texts. Custom missions are shown with
+	-- their group's name where the act's name goes. The rest is the game's start function.
+	-- The class is hooked by name, because the game only loads it with the end screens.
+	mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous_completed_difficulty_index, ...)
+		local level = registry:find(level_key)
+
+		if not level then
+			return func(self, level_key, previous_completed_difficulty_index, ...)
+		end
+
+		local level_settings = LevelSettings[level_key]
+		local widgets_by_name = self._widgets_by_name
+
+		self._presentation_aborted = nil
+
+		widgets_by_name.level.content.icon = level_settings.level_image
+		widgets_by_name.act_title.content.text = level_groups.group_name(level)
+		widgets_by_name.level_title.content.text = Localize(level_settings.display_name)
+
+		local first_time_completed, difficulty_index_completed = self:_setup_level(nil, level_key,
+			previous_completed_difficulty_index)
+		local animation_params = {
+			wwise_world = self.wwise_world,
+			level_key = level_key,
+			widget = widgets_by_name.level,
+			first_time = first_time_completed,
+			previous_difficulty_index = previous_completed_difficulty_index,
+			difficulty_index = difficulty_index_completed,
+			render_settings = self.render_settings,
+		}
+
+		self.animation_params = animation_params
+
+		self:start_presentation_animation(first_time_completed and "enter_first_time" or "enter", animation_params)
+
+		self.active = true
+	end)
+
+	mod:hook(StartGameWindowMissionSelectionConsole, "_create_ui_elements", function (func, self, ...)
+		local scenegraph_definition = local_require(MISSION_DEFINITIONS).scenegraph_definition
+
+		add_pager_scenegraph(scenegraph_definition)
+		add_mod_page_button_scenegraph(scenegraph_definition)
+
+		func(self, ...)
+
+		self._custom_pager_widgets = create_pager_widgets()
+		self._custom_mod_page_button = create_mod_page_button()
+		self._custom_challenges_button = create_challenges_button()
+	end)
+
+	mod:hook(StartGameWindowMissionSelectionConsole, "_setup_levels_by_area", function (func, self, area_name, ...)
+		if area_name ~= AREA_NAME then
+			return func(self, area_name, ...)
+		end
+
+		self._is_dlc = false
+		self._custom_pages = build_pages(registry)
+
+		layout_labels(self)
+		self._custom_page = find_page(self._custom_pages, self._parent:get_selected_level_id()) or 1
+
+		present_page(self)
+		self:_update_level_option()
+	end)
+
+	-- The navigation grid was made with the page.
+	mod:hook(StartGameWindowMissionSelectionConsole, "_setup_grid_navigation", function (func, self, ...)
+		if not is_custom_area(self) then
+			return func(self, ...)
+		end
+
+		self._current_row, self._current_column = self:_find_level_location_in_grid(self._selected_level_id)
+	end)
+
+	mod:hook(StartGameWindowMissionSelectionConsole, "_get_first_level_id", function (func, self, ...)
+		if not is_custom_area(self) then
+			return func(self, ...)
+		end
+
+		return first_level_on_page(self)
+	end)
+
+	mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
+		local workshop_id = mod_page_workshop_id(registry, self)
+
+		if workshop_id then
+			local button = self._custom_mod_page_button
+
+			if UIUtils.is_button_hover_enter(button) then
+				self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_hover")
+			end
+
+			if is_pressed(button) then
+				self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
+				Steam.open_url(level_keys.workshop_page(workshop_id))
+			end
+		end
+
+		local challenges_key = challenges_level_key(registry, quest_book, self)
+
+		if challenges_key then
+			local button = self._custom_challenges_button
+
+			if UIUtils.is_button_hover_enter(button) then
+				self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_hover")
+			end
+
+			if is_pressed(button) then
+				self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
+				quest_book:open(challenges_key)
+
+				return
+			end
+		end
+
+		if shows_pager(self) then
+			local widgets = self._custom_pager_widgets
+			local input_service = self._parent:window_input_service()
+			local page_index = self._custom_page
+			local num_pages = #self._custom_pages
+
+			if UIUtils.is_button_hover_enter(widgets.page_button_next) or
+				UIUtils.is_button_hover_enter(widgets.page_button_previous) then
+				self:_play_sound("play_gui_inventory_next_hover")
+			end
+
+			local next_pressed = is_pressed(widgets.page_button_next) or input_service:get("trigger_cycle_next")
+			local previous_pressed = is_pressed(widgets.page_button_previous) or input_service:get("trigger_cycle_previous")
+
+			if next_pressed and page_index < num_pages then
+				change_page(self, page_index + 1)
+
+				return
+			elseif previous_pressed and page_index > 1 then
+				change_page(self, page_index - 1)
+
+				return
+			end
+		end
+
+		return func(self, dt, t, ...)
+	end)
+
+	mod:hook_safe(StartGameWindowMissionSelectionConsole, "_update_animations", function (self, dt)
+		if shows_pager(self) then
+			UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_next, dt)
+			UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_previous, dt)
+		end
+	end)
+
+	mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
+		local draws_pager = shows_pager(self)
+		local draws_mod_page_button = mod_page_workshop_id(registry, self) ~= nil
+		local challenges_key, completed_challenges, challenges = challenges_level_key(registry, quest_book, self)
+		local draws_challenges_button = challenges_key ~= nil
+
+		if not draws_pager and not draws_mod_page_button and not draws_challenges_button then
+			return
+		end
+
+		local ui_top_renderer = self._ui_top_renderer
 		local input_service = self._parent:window_input_service()
-		local page_index = self._custom_page
-		local num_pages = #self._custom_pages
 
-		if UIUtils.is_button_hover_enter(widgets.page_button_next) or
-			UIUtils.is_button_hover_enter(widgets.page_button_previous) then
-			self:_play_sound("play_gui_inventory_next_hover")
+		-- The button's width has to be set before the pass places it.
+		if draws_challenges_button then
+			set_challenges_count(self, completed_challenges, challenges)
 		end
 
-		local next_pressed = is_pressed(widgets.page_button_next) or input_service:get("trigger_cycle_next")
-		local previous_pressed = is_pressed(widgets.page_button_previous) or input_service:get("trigger_cycle_previous")
+		UIRenderer.begin_pass(ui_top_renderer, self._ui_scenegraph, input_service, dt, nil, self._render_settings)
 
-		if next_pressed and page_index < num_pages then
-			change_page(self, page_index + 1)
-
-			return
-		elseif previous_pressed and page_index > 1 then
-			change_page(self, page_index - 1)
-
-			return
+		if draws_pager then
+			for _, widget in pairs(self._custom_pager_widgets) do
+				UIRenderer.draw_widget(ui_top_renderer, widget)
+			end
 		end
-	end
 
-	return func(self, dt, t, ...)
-end)
-
-mod:hook_safe(StartGameWindowMissionSelectionConsole, "_update_animations", function (self, dt)
-	if shows_pager(self) then
-		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_next, dt)
-		UIWidgetUtils.animate_arrow_button(self._custom_pager_widgets.page_button_previous, dt)
-	end
-end)
-
-mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
-	local draws_pager = shows_pager(self)
-	local draws_mod_page_button = mod_page_workshop_id(self) ~= nil
-	local challenges_key, completed_challenges, challenges = challenges_level_key(self)
-	local draws_challenges_button = challenges_key ~= nil
-
-	if not draws_pager and not draws_mod_page_button and not draws_challenges_button then
-		return
-	end
-
-	local ui_top_renderer = self._ui_top_renderer
-	local input_service = self._parent:window_input_service()
-
-	-- The button's width has to be set before the pass places it.
-	if draws_challenges_button then
-		set_challenges_count(self, completed_challenges, challenges)
-	end
-
-	UIRenderer.begin_pass(ui_top_renderer, self._ui_scenegraph, input_service, dt, nil, self._render_settings)
-
-	if draws_pager then
-		for _, widget in pairs(self._custom_pager_widgets) do
-			UIRenderer.draw_widget(ui_top_renderer, widget)
+		if draws_mod_page_button then
+			UIRenderer.draw_widget(ui_top_renderer, self._custom_mod_page_button)
 		end
-	end
 
-	if draws_mod_page_button then
-		UIRenderer.draw_widget(ui_top_renderer, self._custom_mod_page_button)
-	end
+		if draws_challenges_button then
+			UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_button)
+		end
 
-	if draws_challenges_button then
-		UIRenderer.draw_widget(ui_top_renderer, self._custom_challenges_button)
-	end
+		UIRenderer.end_pass(ui_top_renderer)
+	end)
 
-	UIRenderer.end_pass(ui_top_renderer)
-end)
+	return self
+end
 
-return {
-	setup = setup,
-	remove_area = remove_area,
-}
+-- Adds the area and its picture.
+function Map:setup()
+	AreaSettings[AREA_NAME] = AREA_SETTINGS
+
+	local vmf = get_mod("VMF")
+
+	vmf.custom_textures(mod, AREA_SETTINGS.level_image)
+	vmf.inject_materials(mod, AREA_IMAGE_RENDERER_CREATOR, AREA_IMAGE_MATERIAL)
+end
+
+-- During a mod reload, this mod has no levels until every mod has loaded again, so the area is taken out until then.
+function Map:remove_area()
+	AreaSettings[AREA_NAME] = nil
+end
+
+return Map
