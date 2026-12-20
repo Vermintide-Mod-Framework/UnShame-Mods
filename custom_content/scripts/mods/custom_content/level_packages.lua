@@ -7,10 +7,10 @@ local mod = get_mod("custom_content")
 -- resource that isn't loaded yet, so the package is loaded after the game's packages for the level.
 
 local function level_package(level_key)
-	local entry = mod._registered_levels[level_key]
+	local level = mod._registered_levels[level_key]
 
-	if entry and entry.package then
-		return entry.owner, entry.package
+	if level and level.definition.package then
+		return level.mod, level.definition.package
 	end
 end
 

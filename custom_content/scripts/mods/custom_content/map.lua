@@ -68,8 +68,8 @@ local AREA_SETTINGS = {
 local function visible_levels()
 	local level_keys = {}
 
-	for level_key, entry in pairs(mod._registered_levels) do
-		if not entry.hidden then
+	for level_key, level in pairs(mod._registered_levels) do
+		if not level.definition.hidden then
 			level_keys[#level_keys + 1] = level_key
 		end
 	end
@@ -531,9 +531,9 @@ end)
 -- their group's name where the act's name goes. The rest is the game's start function.
 -- The class is hooked by name, because the game only loads it with the end screens.
 mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous_completed_difficulty_index, ...)
-	local entry = mod._registered_levels[level_key]
+	local level = mod._registered_levels[level_key]
 
-	if not entry then
+	if not level then
 		return func(self, level_key, previous_completed_difficulty_index, ...)
 	end
 
@@ -543,7 +543,7 @@ mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous
 	self._presentation_aborted = nil
 
 	widgets_by_name.level.content.icon = level_settings.level_image
-	widgets_by_name.act_title.content.text = mod._group_name(entry)
+	widgets_by_name.act_title.content.text = mod._group_name(level)
 	widgets_by_name.level_title.content.text = Localize(level_settings.display_name)
 
 	local first_time_completed, difficulty_index_completed = self:_setup_level(nil, level_key,

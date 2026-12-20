@@ -54,13 +54,13 @@ local function find_level(name)
 
 	local found
 
-	for _, entry in pairs(mod._registered_levels) do
-		if entry.name == name then
+	for _, level in pairs(mod._registered_levels) do
+		if level.name == name then
 			if found then
 				return nil, string.format("More than one mod has a level named %s. Give its key.", name)
 			end
 
-			found = entry
+			found = level
 		end
 	end
 
@@ -77,26 +77,23 @@ local function change_achievement(level_name, achievement_id, count)
 		return
 	end
 
-	local entry, problem = find_level(level_name)
+	local level, problem = find_level(level_name)
 
-	if not entry then
+	if not level then
 		mod:echo(problem)
 		return
 	end
 
-	local achievement
-	local ids = {}
-
-	for _, level_achievement in ipairs(entry.achievements or {}) do
-		ids[#ids + 1] = level_achievement.id
-
-		if level_achievement.id == achievement_id then
-			achievement = level_achievement
-		end
-	end
+	local achievement = level:achievement(achievement_id)
 
 	if not achievement then
-		mod:echo("%s's achievements: %s.", entry.name, #ids > 0 and table.concat(ids, ", ") or "none")
+		local ids = {}
+
+		for i, level_achievement in ipairs(level.achievements) do
+			ids[i] = level_achievement.id
+		end
+
+		mod:echo("%s's achievements: %s.", level.name, #ids > 0 and table.concat(ids, ", ") or "none")
 		return
 	end
 
@@ -115,13 +112,7 @@ local function change_achievement(level_name, achievement_id, count)
 
 	if achievement.requirements then
 		-- With parts, the count is a part's id: it marks that part done, or not done if it is.
-		local part
-
-		for _, level_part in ipairs(achievement.requirements) do
-			if level_part.id == count then
-				part = level_part
-			end
-		end
+		local part = level:achievement_part(achievement, count)
 
 		if count and not part then
 			local part_ids = {}
@@ -162,7 +153,7 @@ local function change_achievement(level_name, achievement_id, count)
 
 	-- In the keep, this makes the game save the changed statistics.
 	Managers.backend:commit()
-	mod:echo("%s, %s: %d/%d. Okri's Challenges shows it when it next opens.", entry.name, achievement.id,
+	mod:echo("%s, %s: %d/%d. Okri's Challenges shows it when it next opens.", level.name, achievement.id,
 		mod._achievement_count(statistics_db, local_stats_id(), achievement), achievement.goal)
 end
 

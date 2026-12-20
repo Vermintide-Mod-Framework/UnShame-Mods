@@ -32,8 +32,8 @@ local host_lobby = mod:persistent_table("host_lobby")
 local function groups(host_lookups)
 	local lookup_names = {}
 
-	for _, entry in pairs(mod._registered_levels) do
-		for lookup_name in pairs(entry.network_names) do
+	for _, level in pairs(mod._registered_levels) do
+		for lookup_name in pairs(level.network_names) do
 			lookup_names[lookup_name] = true
 		end
 	end
@@ -73,11 +73,11 @@ end
 local function group_names(group)
 	local names = {}
 
-	for level_key, entry in pairs(mod._registered_levels) do
+	for level_key, level in pairs(mod._registered_levels) do
 		if group == LEVELS_GROUP then
 			names[level_key] = true
 		else
-			for _, name in ipairs(entry.network_names[group.lookups[1]] or {}) do
+			for _, name in ipairs(level.network_names[group.lookups[1]] or {}) do
 				names[name] = true
 			end
 		end
@@ -145,10 +145,10 @@ local function own_dialogue_blocks()
 	local game_length = base_length("dialogues")
 	local blocks = {}
 
-	for level_key, entry in pairs(mod._registered_levels) do
+	for level_key, level in pairs(mod._registered_levels) do
 		local lines = {}
 
-		for _, name in ipairs(entry.dialogue_lines) do
+		for _, name in ipairs(level.dialogue_lines) do
 			local index = rawget(lookup, name)
 
 			if not (index and index <= game_length) then

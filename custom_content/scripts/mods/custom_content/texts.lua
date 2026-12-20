@@ -48,8 +48,8 @@ mod:hook_safe(LocalizationManager, "init", function (self)
 
 	self:append_backend_localizations(resolve(mod, own_localization_table))
 
-	for _, entry in pairs(mod._registered_levels) do
-		owners[entry.owner] = true
+	for _, level in pairs(mod._registered_levels) do
+		owners[level.mod] = true
 	end
 
 	for owner in pairs(owners) do

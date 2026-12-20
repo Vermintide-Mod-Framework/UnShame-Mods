@@ -6,16 +6,16 @@ local mod = get_mod("custom_content")
 mod:hook(ModManager, "_reload_mods", function (func, self, ...)
 	local handler = Managers.level_transition_handler
 	local level_key = handler and handler:get_current_level_key()
-	local entry = level_key and mod._registered_levels[level_key]
+	local level = level_key and mod._registered_levels[level_key]
 
-	if not entry then
+	if not level then
 		return func(self, ...)
 	end
 
 	self._reload_requested = false
 
-	if entry.on_reload then
-		entry.on_reload()
+	if level.definition.on_reload then
+		level.definition.on_reload()
 	else
 		mod:echo(mod:localize("reload_in_custom_mission"))
 	end

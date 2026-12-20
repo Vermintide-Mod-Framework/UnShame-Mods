@@ -131,8 +131,8 @@ end
 local function groups_with_achievements()
 	local level_keys = {}
 
-	for level_key, entry in pairs(mod._registered_levels) do
-		if not entry.hidden and entry.achievements and #entry.achievements > 0 then
+	for level_key, level in pairs(mod._registered_levels) do
+		if not level.definition.hidden and #level.achievements > 0 then
 			level_keys[#level_keys + 1] = level_key
 		end
 	end
@@ -188,14 +188,15 @@ local function setup()
 		local entries = {}
 
 		for _, level_key in ipairs(group.level_keys) do
-			local entry = mod._registered_levels[level_key]
+			local level = mod._registered_levels[level_key]
 
 			-- A level without its own picture uses a game picture, which is already an atlas texture.
 			local level_image = LevelSettings[level_key].level_image
 
-			book.icons_by_level[level_key] = entry.level_image_material and add_book_icon(level_image) or level_image
+			book.icons_by_level[level_key] = level.definition.level_image_material and add_book_icon(level_image)
+				or level_image
 
-			for _, achievement in ipairs(entry.achievements) do
+			for _, achievement in ipairs(level.achievements) do
 				local template = create_template(achievement)
 
 				AchievementTemplates.achievements[template.id] = template

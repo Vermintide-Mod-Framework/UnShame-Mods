@@ -2,27 +2,8 @@ local mod = get_mod("custom_content")
 
 -- Adds declared levels to LevelSettings and creates the statistics the game keeps for every level.
 
--- These defaults suit a level whose resources come with its mod, in the mod's own package or in its package field. So
--- the level loads no game packages unless it lists them.
-local DEFAULT_SETTINGS = {
-	-- The game gives its own levels this when it starts. The loading screen picks its music by it.
-	mechanism = "adventure",
-	packages = {},
-	level_particle_effects = {},
-	level_screen_effects = {},
-	knocked_down_setting = "knocked_down",
-	player_aux_bus_name = "environment_reverb_outside",
-	source_aux_bus_name = "environment_reverb_outside_source",
-	environment_state = "exterior",
-	ambient_sound_event = "silent_default_world_sound",
-	locations = {},
-	level_image = "level_image_any",
-	loading_ui_package_name = "loading_screen_1",
-	description_text = "custom_content_empty",
-}
-
--- The LevelSettings fields every level needs
-local REQUIRED_SETTINGS = { "level_name", "display_name" }
+local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
+local RegisteredLevel = mod:dofile("scripts/mods/custom_content/registry/RegisteredLevel")
 
 -- The files whose UI renderers draw mission pictures.
 local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
@@ -35,13 +16,12 @@ local vmf = get_mod("VMF")
 
 local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
 
--- The custom levels by key. Each entry has the fields of the level's definition, the mod that declared it and the name
--- the mod gave it.
+-- The registered levels' records by key
 mod._registered_levels = {}
 
 -- Returns the map name of a level's group, or its mod's name if it has no group.
-mod._group_name = function (entry)
-	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
+mod._group_name = function (record)
+	return record.definition.group and Localize(record.definition.group) or record.mod:get_readable_name()
 end
 
 -- Returns the groups of the given levels in map order. Each has a name and a list of level keys.
@@ -50,16 +30,17 @@ mod._level_groups = function (level_keys)
 	local by_key = {}
 
 	for _, level_key in ipairs(level_keys) do
-		local entry = mod._registered_levels[level_key]
-		local key = entry.group or entry.owner
+		local record = mod._registered_levels[level_key]
+		local group_text_id = record.definition.group
+		local key = group_text_id or record.mod
 		local group = by_key[key]
 
 		if not group then
 			group = {
-				name = mod._group_name(entry),
-				text_id = entry.group or mod._mod_name_text_id(entry.owner),
+				name = mod._group_name(record),
+				text_id = group_text_id or mod._mod_name_text_id(record.mod),
 				-- Orders groups with the same name
-				id = entry.group or entry.owner:get_name(),
+				id = group_text_id or record.mod:get_name(),
 				level_keys = {},
 			}
 			by_key[key] = group
@@ -79,8 +60,8 @@ mod._level_groups = function (level_keys)
 
 	for _, group in ipairs(groups) do
 		table.sort(group.level_keys, function (a, b)
-			local order_a = mod._registered_levels[a].group_order or 0
-			local order_b = mod._registered_levels[b].group_order or 0
+			local order_a = mod._registered_levels[a].definition.group_order or 0
+			local order_b = mod._registered_levels[b].definition.group_order or 0
 
 			if order_a ~= order_b then
 				return order_a < order_b
@@ -91,170 +72,6 @@ mod._level_groups = function (level_keys)
 	end
 
 	return groups
-end
-
--- Loadout lookups. Levels never add to these.
-local LOADOUT_LOOKUPS = {
-	traits = true,
-	properties = true,
-	weapon_skins = true,
-	cosmetics = true,
-	hero_names = true,
-	equipment_slots = true,
-}
-
--- Collects the names a level adds to each network lookup. It logs an error for a lookup that levels can't add to.
-local function level_network_names(owner_name, level_key, declared, settings, missions, terror_events, achievements)
-	local names = {}
-
-	local function add(lookup_name, name)
-		names[lookup_name] = names[lookup_name] or {}
-		names[lookup_name][#names[lookup_name] + 1] = name
-	end
-
-	for lookup_name, list in pairs(declared or {}) do
-		if lookup_name == "dialogues" then
-			mod:error("Level '%s' of mod '%s' lists names for the network lookup 'dialogues'. Its lines are taken from its "
-				.. "dialogue files instead.", level_key, owner_name)
-		elseif LOADOUT_LOOKUPS[lookup_name] or type(rawget(NetworkLookup, lookup_name)) ~= "table" then
-			mod:error("Level '%s' of mod '%s' lists names for the network lookup '%s', which levels can't add to.",
-				level_key, owner_name, lookup_name)
-		else
-			for _, name in ipairs(list) do
-				add(lookup_name, name)
-			end
-		end
-	end
-
-	for name in pairs(missions or {}) do
-		add("mission_names", name)
-	end
-
-	for _, event in pairs(terror_events or {}) do
-		for _, element in ipairs(event) do
-			if element.flow_event_name and not element.disable_network_send then
-				add("terror_flow_events", element.flow_event_name)
-			end
-		end
-	end
-
-	for _, location in ipairs(settings.locations) do
-		add("locations", location)
-	end
-
-	if settings.music_won_state then
-		add("music_group_states", settings.music_won_state)
-	end
-
-	for _, achievement in ipairs(achievements or {}) do
-		add("statistics", achievement.statistic)
-
-		for _, part in ipairs(achievement.requirements or {}) do
-			add("statistics", part.statistic)
-		end
-	end
-
-	return names
-end
-
--- Returns the names of the lines in a level's dialogue files, sorted. The files are read as the dialogue system reads
--- them (tag_query_loader.lua), but only the lines' names are kept. A file that isn't loaded yet is skipped, such as a
--- game file whose lines the game's lookup already has.
-local function level_dialogue_lines(dialogue)
-	local names = {}
-	local environment = {
-		OP = {},
-		CombiningOP = {},
-		math = math,
-		define_rule = function () end,
-		add_dialogues = function (dialogues)
-			for name in pairs(dialogues) do
-				names[name] = true
-			end
-		end,
-	}
-
-	for _, file_name in ipairs(dialogue and dialogue.files or {}) do
-		if Application.can_get("lua", file_name) then
-			local file_function = dofile(file_name)
-
-			setfenv(file_function, environment)
-			file_function()
-		end
-	end
-
-	local lines = table.keys(names)
-
-	table.sort(lines)
-
-	return lines
-end
-
--- Returns an achievement's parts, each with the name of the statistic it counts in, or nil if they are wrong: each
--- part needs an id of its own and a name. The part's id goes after a slash, so an achievement "a" with a part "b" and
--- an achievement "a_b" count in different statistics.
-local function achievement_parts(achievement_statistic, declared)
-	if type(declared) ~= "table" or #declared == 0 then
-		return nil
-	end
-
-	local parts = {}
-	local ids = {}
-
-	for i, part in ipairs(declared) do
-		if type(part) ~= "table" or type(part.id) ~= "string" or ids[part.id] or type(part.name) ~= "string" then
-			return nil
-		end
-
-		ids[part.id] = true
-		parts[i] = {
-			id = part.id,
-			name = part.name,
-			statistic = achievement_statistic .. "/" .. part.id,
-		}
-	end
-
-	return parts
-end
-
--- Returns a level's achievements, each with the name of the statistic it counts in. If one of them is wrong, this
--- logs an error and returns nil. An achievement with parts (requirements) has as its goal the number of its parts.
--- The statistic is named with the mod's name, the level's and the achievement's id. No two loaded mods have the same
--- name, and the name is the same in a Toolcenter test run, so a level can write it in its flow.
-local function level_achievements(owner_name, declared_key, declared)
-	local achievements = {}
-	local ids = {}
-
-	for i, achievement in ipairs(declared) do
-		local id = achievement.id
-		local goal = achievement.goal or 1
-		local statistic = owner_name .. "_" .. declared_key .. "_" .. tostring(id)
-		local parts = achievement.requirements ~= nil and achievement_parts(statistic, achievement.requirements)
-
-		if type(id) ~= "string" or ids[id] or type(achievement.name) ~= "string" or type(goal) ~= "number"
-			or goal < 1 or goal % 1 ~= 0 or parts == nil or parts and achievement.goal ~= nil then
-			mod:error("Level '%s' of mod '%s' has a wrong achievement: each one needs an id of its own, a name, and "
-				.. "either a goal of 1 or more or parts (requirements), each with an id of its own and a name.",
-				declared_key, owner_name)
-			return nil
-		end
-
-		ids[id] = true
-		achievements[i] = {
-			id = id,
-			name = achievement.name,
-			desc = achievement.desc,
-			icon = achievement.icon,
-			display_completion_ui = achievement.display_completion_ui or false,
-			goal = parts and #parts or goal,
-			requirements = parts or nil,
-			statistic = statistic,
-			time_limit = achievement.time_limit,
-			difficulty = achievement.difficulty,
-		}
-	end
-
-	return achievements
 end
 
 -- Returns a player's count for an achievement. For one with parts, it's the number of parts done.
@@ -368,66 +185,23 @@ local function add_statistics(level_key)
 	end
 end
 
--- Returns what's wrong with a level's definition, or nil if it has level_settings with the required fields.
-local function definition_problem(declared)
-	if type(declared.level_settings) ~= "table" then
-		return "no level_settings table"
-	end
-
-	for _, field in ipairs(REQUIRED_SETTINGS) do
-		if declared.level_settings[field] == nil then
-			return string.format("no '%s' in level_settings", field)
-		end
-	end
-end
-
--- Returns a level's LevelSettings: the defaults, then its level_settings.
-local function level_settings(level_key, declared)
-	local settings = table.clone(DEFAULT_SETTINGS)
-
-	for field, value in pairs(declared.level_settings) do
-		settings[field] = value
-	end
-
-	settings.level_id = level_key
-
-	return settings
-end
-
--- Puts a level in LevelSettings as soon as its mod adds it, or updates it. The game reads the starting level's
--- settings while it boots, before all mods have loaded, and a mod can make one of its levels the starting level, as the
--- Red Moon Inn does. The level is set up fully once all mods have loaded.
-local function add_early_settings(level)
-	if definition_problem(level.definition) then
-		return
-	end
-
-	LevelSettings[level.key] = level_settings(level.key, level.definition)
-end
-
-local function remove_early_settings(level)
-	LevelSettings[level.key] = nil
-end
-
-local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
-
 -- Each mod's levels, in the order the mods loaded
 local all_mod_levels = {}
 
 -- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
 -- before the mods that add levels.
 mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = ModLevels.new(self, add_early_settings, remove_early_settings)
+	self.levels = ModLevels.new(self)
 	all_mod_levels[#all_mod_levels + 1] = self.levels
 end)
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
 		game_difficulty, optional_loading_ui_package_name, ...)
-	local entry = mod._registered_levels[level_key]
+	local record = mod._registered_levels[level_key]
 
-	if entry and entry.loading_screen then
-		optional_loading_ui_package_name = entry.loading_screen
+	if record and record.definition.loading_screen then
+		optional_loading_ui_package_name = record.definition.loading_screen
 	end
 
 	return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
@@ -554,6 +328,13 @@ local GAME_TABLES = {
 	{ key = "group_buff_templates", name = "GroupBuffTemplates", network_lookup = "group_buff_templates" },
 }
 
+-- The network lookup of each game_tables key
+local GAME_TABLE_LOOKUPS = {}
+
+for _, game_table in ipairs(GAME_TABLES) do
+	GAME_TABLE_LOOKUPS[game_table.key] = game_table.network_lookup
+end
+
 -- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
 -- mod doesn't know is left alone, so a level made for a later version still loads.
 local function add_entries(known_tables, entries)
@@ -573,43 +354,25 @@ end
 -- Adds a level that a mod declared, unless its definition is wrong. Its key starts with its mod's Workshop id, so no
 -- game level or other mod's level has it.
 local function register(level)
-	local owner, declared_key, declared, level_key = level.mod, level.name, level.definition, level.key
-	local owner_name = owner:get_name()
-	local problem = definition_problem(declared)
+	local problem = RegisteredLevel.definition_problem(level.definition)
 
 	if problem then
-		mod:error("Mod '%s' declares level '%s' with %s", owner_name, declared_key, problem)
+		mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name, problem)
 		return
 	end
 
-	local settings = level_settings(level_key, declared)
-	local entry = table.shallow_copy(declared)
-
-	entry.owner = owner
-	entry.name = declared_key
-
-	entry.achievements = declared.achievements and level_achievements(owner_name, declared_key, declared.achievements)
-	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
-		entry.missions, entry.terror_events, entry.achievements)
-	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
-	entry.dialogue_lines = level_dialogue_lines(entry.dialogue)
-
-	for _, game_table in ipairs(GAME_TABLES) do
-		local lookup_name = game_table.network_lookup
-
-		for name in pairs((entry.game_tables or {})[game_table.key] or {}) do
-			entry.network_names[lookup_name] = entry.network_names[lookup_name] or {}
-			table.insert(entry.network_names[lookup_name], name)
-		end
-	end
+	local record = RegisteredLevel.new(level, GAME_TABLE_LOOKUPS)
+	local owner, declared_key, declared, level_key = record.mod, record.name, record.definition, record.key
+	local owner_name = owner:get_name()
+	local settings = record.settings
 
 	-- Mission templates are added to the game's (mission_templates.lua). Missions name the template they use.
-	for name, template in pairs(entry.mission_templates or {}) do
+	for name, template in pairs(declared.mission_templates or {}) do
 		MissionTemplates[name] = template
 	end
 
 	-- Missions are added to the game's, named as the game names its own (settings/missions.lua).
-	for name, mission in pairs(entry.missions or {}) do
+	for name, mission in pairs(declared.missions or {}) do
 		mission.name = name
 		Missions[name] = mission
 	end
@@ -618,31 +381,31 @@ local function register(level)
 
 	-- A picture of the mod's own is given to every renderer that draws mission pictures. Without its material, a
 	-- renderer crashes when it draws the picture.
-	if entry.level_image_material then
+	if declared.level_image_material then
 		vmf.custom_textures(owner, settings.level_image)
 		own_level_images[settings.level_image] = true
 
 		for _, creator in ipairs(LEVEL_IMAGE_RENDERER_CREATORS) do
-			vmf.inject_materials(owner, creator, entry.level_image_material)
+			vmf.inject_materials(owner, creator, declared.level_image_material)
 		end
 	end
 
 	-- The lobby browser shows "?" for a small picture the game doesn't know, and VMF's custom textures don't count, so
 	-- the picture is added to the game's own textures.
-	if entry.small_level_image_material and settings.small_level_image then
+	if declared.small_level_image_material and settings.small_level_image then
 		UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
-		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, entry.small_level_image_material)
+		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, declared.small_level_image_material)
 	end
 
 	-- Adds the level's terror events and random chunks.
-	if entry.terror_events then
-		TerrorEventBlueprints[level_key] = entry.terror_events
-		WeightedRandomTerrorEvents[level_key] = entry.weighted_random_terror_events
+	if declared.terror_events then
+		TerrorEventBlueprints[level_key] = declared.terror_events
+		WeightedRandomTerrorEvents[level_key] = declared.weighted_random_terror_events
 
 		-- Logs an error for a random chunk that names an event the level doesn't have.
-		for chunk_name, chunk in pairs(entry.weighted_random_terror_events or {}) do
+		for chunk_name, chunk in pairs(declared.weighted_random_terror_events or {}) do
 			for i = 1, #chunk, 2 do
-				if not entry.terror_events[chunk[i]] then
+				if not declared.terror_events[chunk[i]] then
 					mod:error("Level '%s' of mod '%s' has a random terror event chunk '%s' with an event it doesn't have: '%s'.",
 						declared_key, owner_name, chunk_name, tostring(chunk[i]))
 				end
@@ -652,21 +415,20 @@ local function register(level)
 		end
 	end
 
-	add_entries(CONFLICT_TABLES, entry.conflict_settings or {})
-	add_entries(GAME_TABLES, entry.game_tables or {})
+	add_entries(CONFLICT_TABLES, declared.conflict_settings or {})
+	add_entries(GAME_TABLES, declared.game_tables or {})
 
 	-- The dialogue system reads these by the level's key when the level starts (dialogue_system.lua)
-	if entry.dialogue then
-		DialogueSettings.level_specific_load_files[level_key] = entry.dialogue.files
-		DialogueSettings.blocked_auto_load_files[level_key] = entry.dialogue.block_auto_load_files or nil
+	if declared.dialogue then
+		DialogueSettings.level_specific_load_files[level_key] = declared.dialogue.files
+		DialogueSettings.blocked_auto_load_files[level_key] = declared.dialogue.block_auto_load_files or nil
 	end
 
 	LevelSettings[level_key] = settings
-	mod._registered_levels[level_key] = entry
-	level.achievements = entry.achievements or {}
+	mod._registered_levels[level_key] = record
 	add_statistics(level_key)
 
-	for _, achievement in ipairs(entry.achievements or {}) do
+	for _, achievement in ipairs(record.achievements) do
 		add_statistic(achievement.statistic)
 
 		for _, part in ipairs(achievement.requirements or {}) do
@@ -695,15 +457,15 @@ end
 -- until every mod has loaded again and they are added again. A menu opened in between would crash on a mod's own
 -- picture, so the levels get the game's pictures until then.
 local function use_game_pictures()
-	for level_key, entry in pairs(mod._registered_levels) do
+	for level_key, record in pairs(mod._registered_levels) do
 		local settings = LevelSettings[level_key]
 
-		if entry.level_image_material then
+		if record.definition.level_image_material then
 			settings.level_image = "level_image_any"
 		end
 
 		-- Without a small picture of its own, the game uses its "any" one.
-		if entry.small_level_image_material then
+		if record.definition.small_level_image_material then
 			settings.small_level_image = nil
 		end
 	end
