@@ -185,57 +185,6 @@ local function add_statistics(level_key)
 	end
 end
 
--- The records of the levels mods add, in the order they were added
-local added_records = {}
-
--- Whether all mods have loaded, after which levels can't be added, changed or removed
-local closed = false
-
--- Puts a level in LevelSettings as soon as its mod adds or updates it, unless its definition is wrong. The game reads
--- the starting level's settings while it boots, before all mods have loaded, and a mod can make one of its levels the
--- starting level. The level is set up fully once all mods have loaded.
-local function write_early_settings(record)
-	if not record:validate() then
-		LevelSettings[record.key] = record:build_level_settings()
-	end
-end
-
--- Returns the index and record of a level in added_records
-local function find_added_record(level)
-	for i, record in ipairs(added_records) do
-		if record.key == level.key then
-			return i, record
-		end
-	end
-end
-
--- What each mod's levels tell the registry
-local level_changes = {
-	is_closed = function ()
-		return closed
-	end,
-	level_added = function (level)
-		local record = RegisteredLevel.new(level)
-
-		added_records[#added_records + 1] = record
-		write_early_settings(record)
-	end,
-	level_changed = function (level)
-		local _, record = find_added_record(level)
-
-		write_early_settings(record)
-	end,
-	level_removed = function (level)
-		table.remove(added_records, (find_added_record(level)))
-		LevelSettings[level.key] = nil
-	end,
-}
-
--- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
--- before the mods that add levels.
-mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = ModLevels.new(self, level_changes)
-end)
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
@@ -377,6 +326,51 @@ for _, game_table in ipairs(GAME_TABLES) do
 	GAME_TABLE_LOOKUPS[game_table.key] = game_table.network_lookup
 end
 
+-- The levels mods add, in the order they were added
+local added_levels = {}
+
+-- Each added level's record, by key, or what's wrong with its definition
+local records = {}
+local definition_errors = {}
+
+-- Whether all mods have loaded, after which levels can't be added, changed or removed
+local closed = false
+
+-- Makes a new record of a level from its definition as it is now. Its settings go in LevelSettings at once: the game
+-- reads the starting level's settings while it boots, before all mods have loaded, and a mod can make one of its
+-- levels the starting level.
+local function make_record(level)
+	local record, definition_error = RegisteredLevel.new(level, GAME_TABLE_LOOKUPS)
+
+	records[level.key] = record
+	definition_errors[level.key] = definition_error
+	LevelSettings[level.key] = record and record.settings
+end
+
+-- What each mod's levels tell the registry
+local level_changes = {
+	is_closed = function ()
+		return closed
+	end,
+	level_added = function (level)
+		added_levels[#added_levels + 1] = level
+		make_record(level)
+	end,
+	level_changed = make_record,
+	level_removed = function (level)
+		table.remove(added_levels, table.find(added_levels, level))
+		records[level.key] = nil
+		definition_errors[level.key] = nil
+		LevelSettings[level.key] = nil
+	end,
+}
+
+-- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
+-- before the mods that add levels.
+mod:hook_safe(VMFMod, "init", function (self)
+	self.levels = ModLevels.new(self, level_changes)
+end)
+
 -- Adds a level's entries to the game's tables and sets them up. An entry replaces one of the same name. A table this
 -- mod doesn't know is left alone, so a level made for a later version still loads.
 local function add_entries(known_tables, entries)
@@ -393,18 +387,9 @@ local function add_entries(known_tables, entries)
 	end
 end
 
--- Adds a level that a mod declared, unless its definition is wrong. Its key starts with its mod's Workshop id, so no
--- game level or other mod's level has it.
+-- Adds a level's record to the game. Its key starts with its mod's Workshop id, so no game level or other mod's level
+-- has it.
 local function register(record)
-	local problem = record:validate()
-
-	if problem then
-		mod:error("Mod '%s' declares level '%s' with %s", record.mod:get_name(), record.name, problem)
-		return
-	end
-
-	record:prepare(GAME_TABLE_LOOKUPS)
-
 	local owner, declared_key, declared, level_key = record.mod, record.name, record.definition, record.key
 	local owner_name = owner:get_name()
 	local settings = record.settings
@@ -519,8 +504,15 @@ local function register_all()
 	set_up_hordes()
 	closed = true
 
-	for _, record in ipairs(added_records) do
-		register(record)
+	for _, level in ipairs(added_levels) do
+		local record = records[level.key]
+
+		if record then
+			register(record)
+		else
+			mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name,
+				definition_errors[level.key])
+		end
 	end
 end
 
