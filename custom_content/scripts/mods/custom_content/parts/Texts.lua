@@ -3,7 +3,6 @@ local mod = get_mod("custom_content")
 local vmf = get_mod("VMF")
 
 local level_groups = require("scripts/mods/custom_content/utils/level_groups")
-local registry = require("scripts/mods/custom_content/registry")
 
 -- Returns each text of a mod's localization table in the player's language, by text id
 local function resolve(owner, localization_table)
@@ -34,8 +33,11 @@ function Texts.new()
 	local self = setmetatable({
 		-- Each mod's localization table, by mod name, as VMF loads it. This mod loads before the level mods.
 		_localization_tables = {},
+		-- The level mods whose texts have been added, as a set
+		_owners = {},
 	}, Texts)
 	local localization_tables = self._localization_tables
+	local owners = self._owners
 
 	mod:hook_safe(vmf, "initialize_mod_localization", function (owner, localization_table)
 		localization_tables[owner:get_name()] = localization_table
@@ -45,13 +47,7 @@ function Texts.new()
 
 	-- The options menu makes a new localization manager when the language changes, so the texts are added to it again
 	mod:hook_safe(LocalizationManager, "init", function (self)
-		local owners = {}
-
 		self:append_backend_localizations(resolve(mod, own_localization_table))
-
-		for _, level in registry:levels() do
-			owners[level.mod] = true
-		end
 
 		for owner in pairs(owners) do
 			add_mod_texts_to(self, localization_tables, owner)
@@ -66,6 +62,7 @@ end
 -- Adds every text in a level mod's localization file, and the mod's name
 function Texts:add_level(record)
 	add_mod_texts_to(Managers.localizer, self._localization_tables, record.mod)
+	self._owners[record.mod] = true
 end
 
 return Texts

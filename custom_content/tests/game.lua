@@ -162,6 +162,37 @@ function game.reset()
 	game.mod = game.new_mod("custom_content", "1000")
 	game.vmf = game.new_mod("VMF")
 	game.rpcs = {}
+	game.injected_materials = {}
+
+	function game.vmf.quick_localize(owner, text_id)
+		return owner:get_name() .. ":" .. text_id
+	end
+
+	function game.vmf.custom_textures()
+	end
+
+	function game.vmf.inject_materials(_, creator, material)
+		game.injected_materials[#game.injected_materials + 1] = { creator, material }
+	end
+
+	_G.UIAtlasHelper = {
+		add_standalone_texture_by_name = function ()
+		end,
+	}
+
+	-- A fake of the game's localization manager, which keeps what is appended to it
+	_G.LocalizationManager = {}
+	LocalizationManager.__index = LocalizationManager
+
+	function LocalizationManager.new()
+		return setmetatable({ texts = {} }, LocalizationManager)
+	end
+
+	function LocalizationManager:append_backend_localizations(texts)
+		for text_id, text in pairs(texts) do
+			self.texts[text_id] = text
+		end
+	end
 
 	local mods = { custom_content = game.mod, VMF = game.vmf }
 
@@ -249,6 +280,7 @@ function game.reset()
 	}
 
 	_G.Managers = {
+		localizer = LocalizationManager.new(),
 		state = {},
 		player = {
 			local_player = function ()
