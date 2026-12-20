@@ -18,8 +18,16 @@ function Level.new(owner, name, definition)
 	}, Level)
 end
 
--- Adds 1 to an achievement's count for every player in the game, or for one with parts (requirements), marks the part
--- of an id done. Only the host counts: on a client this does nothing.
+-- Adds 1 to an achievement's count for every player in the game, or for one with parts, marks a part done. Only the host
+-- counts, so on a client this does nothing. As with the game's own achievements, a count is kept only if the level is
+-- won. With display_completion_ui, the game tells each player who hasn't completed the achievement to finish the level
+-- once it reaches its goal.
+--
+-- In flow, the game's Increment All Players Statistics node does the same with the statistic "<mod>_<level>_<id>", or
+-- "<mod>_<level>_<id>/<part id>" for a part.
+--
+-- For testing, with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears
+-- an achievement for the local player.
 function Level:increment_achievement(id, part_id)
 	local record = registry:find(self.key)
 	local achievement = record and record:find_achievement(id)
