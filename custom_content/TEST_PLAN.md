@@ -323,9 +323,10 @@ Well Watch loads for both. The client's log says "Custom levels follow the host'
 
 1. Host: reload the mods.
 2. Host: pick Well Watch and press Play.
-3. If it is refused, have the client leave and join again, and try again.
+3. If it is refused, play a mission of the game, and back in the keep pick Well Watch again.
+4. If it is still refused, have the client leave and join again, and try again.
 
-Note whether the vote is refused naming the client, and whether rejoining fixes it.
+Note whether the vote is refused naming the client, and whether the level change or rejoining fixes it.
 
 ### 8.3 A reload in a custom mission
 
