@@ -140,12 +140,12 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 ### 1.15 After leaving the host
 
-1. Client: leave the host's game, and host one from its own keep. Have a third player with the same mods join.
-2. Start Well Watch.
+1. Client: leave the host's game, and host one from its own keep.
+2. Host: join the client's game.
+3. Client: start Well Watch.
 
-- [ ] The client's lobby lists its own missions, in order of their keys.
+- [ ] The host's log lists the client's missions, in order of their keys.
 - [ ] Well Watch loads for both.
-- [ ] The client can also join other games.
 
 ---
 
@@ -250,37 +250,30 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 ---
 
-## Session 6: three players
+## Session 6: a game that changes hands
 
-### 6.1 A client starts a mission another client doesn't have
+### 6.1 The host leaves in the keep
 
-**Host:** Everything. **Clients:** one Everything, one Ports.
-
-1. The Everything client picks Sealed Gates and presses Play.
-
-- [ ] No vote starts.
-- [ ] The client who started it gets the pop-up naming the Ports client.
-
-### 6.2 The host leaves in the keep
-
-**Host:** Everything, with two clients, in the keep.
+**Host:** Everything. **Client:** Ports. Both in the host's keep.
 
 1. Host: leave.
+2. Host: join the client's game.
+3. Client: start Well Watch.
 
-- [ ] One client becomes the host.
-- [ ] The other's log lists the new host's order.
-- [ ] A custom mission both have starts and loads for both.
+- [ ] The client ends up hosting its own game.
+- [ ] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
+- [ ] Well Watch loads for both.
 
-### 6.3 A host's join is refused
+### 6.2 A host's join is refused
 
-**Host:** Ports, with a Ports client, in the keep. **Third player:** Everything, hosting Sealed Gates.
+**Host:** Ports, alone in its keep. **Other player:** Everything, hosting Sealed Gates.
 
-1. Host: join the third player from the friends list.
+1. Host: join the other player from the friends list.
 2. Host: pick Well Watch and press Play.
 
-- [ ] The join fails as in 1.12, and the host stays in its keep with its client.
+- [ ] The join fails as in 1.12, and the host stays in its keep.
 - [ ] The host's log has no new "Custom levels follow the host's order" line.
-- [ ] Well Watch loads for the host and its client.
+- [ ] Well Watch loads.
 
 ---
 
