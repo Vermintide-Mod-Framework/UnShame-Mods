@@ -8,6 +8,9 @@ return {
 	level_pre_release_test_description = {
 		en = "",
 	},
+	example_levels = {
+		en = "Example Levels",
+	},
 	pre_release_test_investigate_gate = {
 		en = "Investigate one of the gates",
 	},

@@ -20,7 +20,7 @@ return {
 	-- true keeps the level off the map
 	hidden = false,
 	-- The text id of the level's row on the map. Without it, the row is named after the mod.
-	-- group = "my_group",
+	group = "example_levels",
 	-- Sorts the levels in a row
 	group_order = 0,
 }
