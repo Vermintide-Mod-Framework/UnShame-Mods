@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local achievements = mod:dofile("scripts/mods/custom_content/achievements/achievements")
+local achievements = mod:require("scripts/mods/custom_content/achievements/achievements")
 
 -- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {

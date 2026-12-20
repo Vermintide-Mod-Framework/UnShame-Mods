@@ -1,6 +1,7 @@
 local mod = get_mod("custom_content")
 
-local level_keys = mod:dofile("scripts/mods/custom_content/level_keys")
+local level_keys = mod:require("scripts/mods/custom_content/level_keys")
+local quest_book = mod:require("scripts/mods/custom_content/quest_book")
 
 -- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
@@ -920,7 +921,7 @@ local function challenges_level_key(window)
 		return nil
 	end
 
-	local completed, total = mod._quest_book.challenge_counts(level_key)
+	local completed, total = quest_book.challenge_counts(level_key)
 
 	if not total then
 		return nil
@@ -1001,7 +1002,7 @@ mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func
 
 		if is_pressed(button) then
 			self:_play_sound("play_gui_lobby_button_01_difficulty_confirm_click")
-			mod._quest_book.open(challenges_key)
+			quest_book.open(challenges_key)
 
 			return
 		end

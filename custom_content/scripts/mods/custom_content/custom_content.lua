@@ -46,23 +46,32 @@ local mod = get_mod("custom_content")
 -- with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the
 -- local player.
 
-mod:dofile("scripts/mods/custom_content/texts")
+-- What each of this mod's files returned, by path
+local loaded_files = {}
 
-local registry = mod:dofile("scripts/mods/custom_content/registry/registry")
-local lookups = mod:dofile("scripts/mods/custom_content/lookups")
-local quest_book = mod:dofile("scripts/mods/custom_content/quest_book")
+-- Runs one of this mod's files the first time it's asked for, and returns what it returned every time. mod:dofile runs
+-- a file again on each call, which would add its hooks again. A mod reload runs this file again, so the files run anew.
+function mod:require(path)
+	if loaded_files[path] == nil then
+		loaded_files[path] = self:dofile(path) or true
+	end
 
--- The map's Challenges button opens the book
-mod._quest_book = quest_book
+	return loaded_files[path]
+end
 
-local map = mod:dofile("scripts/mods/custom_content/map")
-local progress = mod:dofile("scripts/mods/custom_content/progress")
+mod:require("scripts/mods/custom_content/texts")
 
-mod:dofile("scripts/mods/custom_content/lobby_hash")
-mod:dofile("scripts/mods/custom_content/missing")
-mod:dofile("scripts/mods/custom_content/ending")
-mod:dofile("scripts/mods/custom_content/level_packages")
-mod:dofile("scripts/mods/custom_content/reload")
+local registry = mod:require("scripts/mods/custom_content/registry/registry")
+local lookups = mod:require("scripts/mods/custom_content/lookups")
+local quest_book = mod:require("scripts/mods/custom_content/quest_book")
+local map = mod:require("scripts/mods/custom_content/map")
+local progress = mod:require("scripts/mods/custom_content/progress")
+
+mod:require("scripts/mods/custom_content/lobby_hash")
+mod:require("scripts/mods/custom_content/missing")
+mod:require("scripts/mods/custom_content/ending")
+mod:require("scripts/mods/custom_content/level_packages")
+mod:require("scripts/mods/custom_content/reload")
 
 mod.on_all_mods_loaded = function ()
 	lookups.save_base_lengths()
