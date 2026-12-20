@@ -139,9 +139,13 @@ The fields only this mod reads:
   `DialogueSettings.blocked_auto_load_files` by the level's key, which the dialogue system reads when the level starts
   (`dialogue_system.lua`). A game DLC adds the same through its `dialogue_settings` and `blocked_auto_load_files`.
 
-`display_name`, `description_text` and `group` are text ids in the level mod's own localization file. This mod makes
-the game's `Localize` look up every text of a level mod's file, so its missions' and locations' texts work too
-(`mod_name` and `mod_description` excepted, which VMF reads for each mod).
+`display_name`, `description_text` and `group` are text ids in the level mod's own localization file. When a mod
+declares levels, this mod adds every text of its file to the game with `LocalizationManager:append_backend_localizations`,
+the table `Localize` checks before the game's strings files (the game puts the store's texts there). So its missions'
+and locations' texts work too. Each text is picked as VMF picks it: the player's language, else English. This mod
+gets each file's table by hooking `vmf.initialize_mod_localization`, as it loads before the level mods. The options menu
+makes a new localization manager on a language change, so the texts are added to it again. Until 2026-12-20 a hook on
+`LocalizationManager._base_lookup` searched the mods' files on every `Localize` call; the user had it replaced.
 
 - `loading_screen`: the material of the level's own loading screen, which the level mod's package has. This mod hooks
   the loading view to show it.

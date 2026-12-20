@@ -1,56 +1,50 @@
 local mod = get_mod("custom_content")
 
--- Lets the game's Localize find texts in this mod's and the level mods' localization files.
+-- Adds this mod's and the level mods' texts to the game's own table of extra texts, which Localize checks before the
+-- game's strings files.
 
 local vmf = get_mod("VMF")
 
--- The mod whose localization file has each text, by text id.
-local owners = {}
+-- Each mod's localization table, by mod name, as VMF loads it. This mod loads before the level mods.
+local localization_tables = {}
 
--- The mods that declare levels, as a set.
-local level_mods = {}
-
--- Texts every mod has, which VMF reads for each mod itself.
-local VMF_TEXTS = {
-	mod_name = true,
-	mod_description = true,
-}
-
--- Makes Localize look up a text in a mod's localization file.
-mod._add_text = function (text_id, owner)
-	owners[text_id] = owner
-end
-
--- Makes Localize look up every text in a level mod's localization file.
-mod._add_level_mod_texts = function (owner)
-	level_mods[owner] = true
-end
-
--- Texts this mod makes up while the game runs, such as the names of Okri's Challenges' parts, by text id
-local made_texts = {}
-
--- Makes Localize give a text for a text id of this mod's own
-mod._set_text = function (text_id, text)
-	made_texts[text_id] = text
-end
-
-mod:hook("LocalizationManager", "_base_lookup", function (func, self, text_id, ...)
-	if made_texts[text_id] then
-		return made_texts[text_id]
-	end
-
-	local owner = owners[text_id]
-	local text = owner and vmf.quick_localize(owner, text_id)
-
-	if not VMF_TEXTS[text_id] then
-		for level_mod in pairs(level_mods) do
-			text = text or vmf.quick_localize(level_mod, text_id)
-		end
-	end
-
-	if text then
-		return text
-	end
-
-	return func(self, text_id, ...)
+mod:hook_safe(vmf, "initialize_mod_localization", function (owner, localization_table)
+	localization_tables[owner:get_name()] = localization_table
 end)
+
+-- Every text this mod has added, by text id
+local added_texts = {}
+
+local function add_texts(texts)
+	for text_id, text in pairs(texts) do
+		added_texts[text_id] = text
+	end
+
+	Managers.localizer:append_backend_localizations(texts)
+end
+
+-- The options menu makes a new localization manager when the language changes, so the texts are added to it again
+mod:hook_safe(LocalizationManager, "init", function (self)
+	self:append_backend_localizations(added_texts)
+end)
+
+-- Adds a text from a mod's localization file
+mod._add_text = function (text_id, owner)
+	add_texts({ [text_id] = vmf.quick_localize(owner, text_id) })
+end
+
+-- Adds every text in a level mod's localization file
+mod._add_level_mod_texts = function (owner)
+	local texts = {}
+
+	for text_id in pairs(localization_tables[owner:get_name()] or {}) do
+		texts[text_id] = vmf.quick_localize(owner, text_id)
+	end
+
+	add_texts(texts)
+end
+
+-- Adds a text this mod makes while the game runs, such as the name of a part of Okri's Challenges
+mod._set_text = function (text_id, text)
+	add_texts({ [text_id] = text })
+end
