@@ -212,7 +212,7 @@ return {
 		},
 		-- The final event's waves, as Waterfront's ferry's. The flow starts this 17 s after the second gate collapses,
 		-- and again each time it ends, until the level ends. Three waves: rats with stormvermin, rats with shields, and
-		-- rats with a Chaos wave and berzerkers. Two disablers come 5 s into each wave, each one of DISABLERS, at random.
+		-- rats with a Chaos wave and berzerkers. A disabler comes 5 s into each wave, one of DISABLERS, at random.
 		-- The waves name no spawners, so the game sends them from spawners near the players.
 		end_event = {
 			{
@@ -247,10 +247,6 @@ return {
 				breed_name = DISABLERS,
 			},
 			{
-				"spawn_special",
-				breed_name = DISABLERS,
-			},
-			{
 				"continue_when",
 				duration = CONFIG.wave_wait,
 				condition = rats_left,
@@ -274,10 +270,6 @@ return {
 			{
 				"delay",
 				duration = CONFIG.step_delay,
-			},
-			{
-				"spawn_special",
-				breed_name = DISABLERS,
 			},
 			{
 				"spawn_special",
@@ -315,10 +307,6 @@ return {
 			{
 				"delay",
 				duration = CONFIG.step_delay,
-			},
-			{
-				"spawn_special",
-				breed_name = DISABLERS,
 			},
 			{
 				"spawn_special",
