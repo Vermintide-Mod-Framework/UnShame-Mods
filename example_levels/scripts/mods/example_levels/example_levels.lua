@@ -8,11 +8,12 @@ if not levels then
 end
 
 mod.on_all_mods_loaded = function ()
-	-- The level's in-game tests, for the Developer Tools mod's test runner when that mod is loaded
+	-- The level's in-game tests and chat commands, when the Developer Tools mod is loaded
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
 		mod:dofile("scripts/mods/example_levels/tests/spawners")(dev_tools.test_runner, levels.sealed_gates.key)
+		mod:dofile("scripts/mods/example_levels/dev_commands")(levels.sealed_gates.key)
 	end
 end
 
