@@ -11,7 +11,7 @@ local function game_level_key(owner, name)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. name
 end
 
-local Level = mod:dofile("scripts/mods/custom_content/Level")
+local Level = mod:dofile("scripts/mods/custom_content/registry/Level")
 
 -- A mod's levels, as mod.levels. Each level is a Level.
 local ModLevels = {}
