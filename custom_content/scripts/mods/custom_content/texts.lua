@@ -12,16 +12,7 @@ mod:hook_safe(vmf, "initialize_mod_localization", function (owner, localization_
 	localization_tables[owner:get_name()] = localization_table
 end)
 
--- Every text this mod has added, by text id
-local added_texts = {}
-
-local function append(texts)
-	for text_id, text in pairs(texts) do
-		added_texts[text_id] = text
-	end
-
-	Managers.localizer:append_backend_localizations(texts)
-end
+local own_localization_table = mod:dofile("scripts/mods/custom_content/custom_content_localization")
 
 -- Returns each text of a mod's localization table in the player's language, by text id
 local function resolve(owner, localization_table)
@@ -34,20 +25,34 @@ local function resolve(owner, localization_table)
 	return texts
 end
 
--- The options menu makes a new localization manager when the language changes, so the texts are added to it again
-mod:hook_safe(LocalizationManager, "init", function (self)
-	self:append_backend_localizations(added_texts)
-end)
-
 -- The text id of a level mod's name, for a map group without a text id of its own
 mod._mod_name_text_id = function (owner)
 	return "custom_content_mod_name_" .. owner:get_name()
 end
 
--- Adds every text in a level mod's localization file, and the mod's name
-mod._add_mod_texts = function (owner)
-	append(resolve(owner, localization_tables[owner:get_name()] or {}))
-	append({ [mod._mod_name_text_id(owner)] = owner:get_readable_name() })
+local function add_mod_texts(localizer, owner)
+	localizer:append_backend_localizations(resolve(owner, localization_tables[owner:get_name()] or {}))
+	localizer:append_backend_localizations({ [mod._mod_name_text_id(owner)] = owner:get_readable_name() })
 end
 
-append(resolve(mod, mod:dofile("scripts/mods/custom_content/custom_content_localization")))
+-- Adds every text in a level mod's localization file, and the mod's name
+mod._add_mod_texts = function (owner)
+	add_mod_texts(Managers.localizer, owner)
+end
+
+-- The options menu makes a new localization manager when the language changes, so the texts are added to it again
+mod:hook_safe(LocalizationManager, "init", function (self)
+	local owners = {}
+
+	self:append_backend_localizations(resolve(mod, own_localization_table))
+
+	for _, entry in pairs(mod._registered_levels) do
+		owners[entry.owner] = true
+	end
+
+	for owner in pairs(owners) do
+		add_mod_texts(self, owner)
+	end
+end)
+
+Managers.localizer:append_backend_localizations(resolve(mod, own_localization_table))
