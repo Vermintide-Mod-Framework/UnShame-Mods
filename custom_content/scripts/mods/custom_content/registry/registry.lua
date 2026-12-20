@@ -58,10 +58,13 @@ local function register(record)
 		MissionTemplates[name] = template
 	end
 
-	-- Missions are added to the game's, named as the game names its own (settings/missions.lua).
+	-- Missions are added to the game's, named as the game names its own (settings/missions.lua). The game gets copies, so
+	-- the level's own tables stay as its mod wrote them.
 	for name, mission in pairs(declared.missions or {}) do
-		mission.name = name
-		Missions[name] = mission
+		local game_mission = table.shallow_copy(mission)
+
+		game_mission.name = name
+		Missions[name] = game_mission
 	end
 
 	texts.add_mod_texts(owner)
@@ -70,19 +73,29 @@ local function register(record)
 	-- Adds the level's terror events and random chunks.
 	if declared.terror_events then
 		TerrorEventBlueprints[level_key] = declared.terror_events
-		WeightedRandomTerrorEvents[level_key] = declared.weighted_random_terror_events
 
-		-- Logs an error for a random chunk that names an event the level doesn't have.
-		for chunk_name, chunk in pairs(declared.weighted_random_terror_events or {}) do
-			for i = 1, #chunk, 2 do
-				if not declared.terror_events[chunk[i]] then
-					mod:error("Level '%s' of mod '%s' has a random terror event chunk '%s' with an event it doesn't have: '%s'.",
-						declared_key, owner_name, chunk_name, tostring(chunk[i]))
+		-- The game rolls a random chunk with its loaded_probability_table, which it adds to its own chunks at load
+		-- (terror_event_blueprints.lua). The game gets copies with the table added.
+		local game_chunks = declared.weighted_random_terror_events and {}
+
+		if game_chunks then
+			for chunk_name, chunk in pairs(declared.weighted_random_terror_events) do
+				-- Logs an error for a random chunk that names an event the level doesn't have.
+				for i = 1, #chunk, 2 do
+					if not declared.terror_events[chunk[i]] then
+						mod:error("Level '%s' of mod '%s' has a random terror event chunk '%s' with an event it doesn't have: '%s'.",
+							declared_key, owner_name, chunk_name, tostring(chunk[i]))
+					end
 				end
-			end
 
-			chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
+				local game_chunk = table.shallow_copy(chunk)
+
+				game_chunk.loaded_probability_table = LoadedDice.create_from_mixed(chunk)
+				game_chunks[chunk_name] = game_chunk
+			end
 		end
+
+		WeightedRandomTerrorEvents[level_key] = game_chunks
 	end
 
 	game_tables.add_level_entries(record)
