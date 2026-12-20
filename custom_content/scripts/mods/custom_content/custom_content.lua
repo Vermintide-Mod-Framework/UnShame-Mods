@@ -48,7 +48,7 @@ local mod = get_mod("custom_content")
 
 mod:dofile("scripts/mods/custom_content/texts")
 
-local mod_levels = mod:dofile("scripts/mods/custom_content/mod_levels")
+local mod_levels = mod:dofile("scripts/mods/custom_content/ModLevels")
 local registry = mod:dofile("scripts/mods/custom_content/registry")
 local lookups = mod:dofile("scripts/mods/custom_content/lookups")
 local quest_book = mod:dofile("scripts/mods/custom_content/quest_book")
