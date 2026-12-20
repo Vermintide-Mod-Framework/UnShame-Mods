@@ -114349,19 +114349,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 12.164091
-				Y = -20.071291
-				Z = 3.067765
+				X = -11.357909
+				Y = 27.161156
+				Z = 7.216968
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.644744
-				X = 0.221989
-				Y = 0.238112
-				Z = -0.691613
+				W = -0.965247
+				X = 0.049348
+				Y = -0.013113
+				Z = 0.256304
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.569467
+			TranslationSpeed = 0.3796
 		}
 	}
 	Triggers = [
@@ -140930,46 +140930,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/hub_elements/critter_spawner"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ce6ffe62-d528-4393-81b9-17d1bb4837f6"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "chr_critter_crow"
-			OverridePoses = {
-			}
-			Path = "units/beings/critters/chr_critter_crow/chr_critter_crow"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -14.564625
-				Y = 23.28998
-				Z = 1.115871
-			}
-			Rot = {
-				W = -0.90698
-				X = 0
-				Y = 0
-				Z = 0.421174
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/beings/critters/chr_critter_crow/chr_critter_crow"
 		}
 		{
 			Cameras = {
@@ -273098,36 +273058,6 @@ units = [
 			1
 		]
 		type = "units/hub_elements/critter_spawner"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "ce6ffe62-d528-4393-81b9-17d1bb4837f6"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "chr_critter_crow"
-		pos = [
-			-14.564625
-			23.28998
-			1.115871
-		]
-		rot = [
-			0
-			0
-			0.421174
-			-0.90698
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/beings/critters/chr_critter_crow/chr_critter_crow"
 	}
 	{
 		cameras = {

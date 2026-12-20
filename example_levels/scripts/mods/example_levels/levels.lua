@@ -7,7 +7,7 @@ if not mod.levels then
 end
 
 -- Game packages to load with the levels, from config.json
-local packages = { "resource_packages/levels/dlcs/carousel/farmlands_pvp_meta" }
+local packages = { "resource_packages/levels/honduras/farmlands_common", "resource_packages/levels/honduras/farmlands", "resource_packages/levels/dlcs/scorpion/alleys" }
 
 -- Adds the levels package and the game packages to a level. Custom Missions Support loads the game packages first.
 local function with_packages(definition)

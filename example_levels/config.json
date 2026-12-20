@@ -13,7 +13,9 @@
 		],
 		"exclude": [],
 		"packages": [
-			"resource_packages/levels/dlcs/carousel/farmlands_pvp_meta"
+			"resource_packages/levels/honduras/farmlands_common",
+			"resource_packages/levels/honduras/farmlands",
+			"resource_packages/levels/dlcs/scorpion/alleys"
 		]
 	}
 }
