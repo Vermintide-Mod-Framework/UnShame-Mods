@@ -96,7 +96,7 @@ test("counting a part the achievement doesn't have returns false", function ()
 end)
 
 test("the achievements part adds each achievement's and part's statistic", function ()
-	local Achievements = require("scripts/mods/custom_content/parts/Achievements")
+	local Achievements = require("scripts/mods/custom_content/registry_parts/Achievements")
 	local record = {
 		achievements = build({ { id = "gates", name = "g", requirements = { { id = "left", name = "l" } } } }),
 	}
@@ -110,7 +110,7 @@ test("the achievements part adds each achievement's and part's statistic", funct
 end)
 
 test("a timed achievement gets its time limit and the difficulties from its own up", function ()
-	local Achievements = require("scripts/mods/custom_content/parts/Achievements")
+	local Achievements = require("scripts/mods/custom_content/registry_parts/Achievements")
 	local record = { achievements = build({ { id = "fast", name = "f", time_limit = 60, difficulty = "hard" } }) }
 
 	Achievements.new():add_level(record)

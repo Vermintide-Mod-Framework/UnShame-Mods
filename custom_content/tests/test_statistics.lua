@@ -1,5 +1,5 @@
 test("a level gets the statistics the game keeps for each of its own levels", function ()
-	local Statistics = require("scripts/mods/custom_content/parts/Statistics")
+	local Statistics = require("scripts/mods/custom_content/registry_parts/Statistics")
 
 	Statistics.new():add_level({ key = "123_my_level" })
 

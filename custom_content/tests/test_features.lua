@@ -17,7 +17,7 @@ local function original_end_check(self)
 end
 
 test("a game level's end check is the game's own", function ()
-	require("scripts/mods/custom_content/hooks/ending")
+	require("scripts/mods/custom_content/features/ending")
 
 	local ended, reason = game.hook("evaluate_end_conditions")(original_end_check, game_mode("inn_level", true), true, 1, 0)
 
@@ -27,7 +27,7 @@ end)
 
 test("in a custom level, the end areas complete the level after a countdown", function ()
 	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
-	require("scripts/mods/custom_content/hooks/ending")
+	require("scripts/mods/custom_content/features/ending")
 
 	local completed = false
 
@@ -52,7 +52,7 @@ end)
 
 test("leaving the end areas starts the countdown again", function ()
 	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
-	require("scripts/mods/custom_content/hooks/ending")
+	require("scripts/mods/custom_content/features/ending")
 
 	local hook = game.hook("evaluate_end_conditions")
 	local mode = game_mode("123_my_level", true)
@@ -74,7 +74,7 @@ local function in_level(level_key)
 end
 
 test("a mod reload in a game level goes ahead", function ()
-	require("scripts/mods/custom_content/hooks/reload")
+	require("scripts/mods/custom_content/features/reload")
 	in_level("inn_level")
 
 	local reloaded = false
@@ -86,7 +86,7 @@ end)
 
 test("a mod reload in a custom level is called off", function ()
 	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
-	require("scripts/mods/custom_content/hooks/reload")
+	require("scripts/mods/custom_content/features/reload")
 	in_level("123_my_level")
 
 	local manager = { _reload_requested = true }
@@ -107,7 +107,7 @@ test("a custom level with on_reload does the reload its own way", function ()
 			called = true
 		end,
 	})
-	require("scripts/mods/custom_content/hooks/reload")
+	require("scripts/mods/custom_content/features/reload")
 	in_level("123_my_level")
 
 	game.hook("_reload_mods")(function () end, { _reload_requested = true })
@@ -128,7 +128,7 @@ test("a level with a package field waits for its package to load", function ()
 	end
 
 	helpers.registered_level(owner, "my_level", { package = "packages/my_level" })
-	require("scripts/mods/custom_content/hooks/level_packages")
+	require("scripts/mods/custom_content/features/level_packages")
 
 	local hook = game.hook("_level_packages_loaded")
 	local function game_packages_loaded()

@@ -11,7 +11,7 @@ local function register_with(part_path, fields)
 end
 
 test("a level mod's texts and its name are added", function ()
-	local Texts = require("scripts/mods/custom_content/parts/Texts")
+	local Texts = require("scripts/mods/custom_content/registry_parts/Texts")
 	local texts = Texts.new()
 	local owner = helpers.level_mod("my_mod", "123")
 
@@ -25,7 +25,7 @@ test("a level mod's texts and its name are added", function ()
 end)
 
 test("a new localization manager gets this mod's and the level mods' texts again", function ()
-	local Texts = require("scripts/mods/custom_content/parts/Texts")
+	local Texts = require("scripts/mods/custom_content/registry_parts/Texts")
 	local texts = Texts.new()
 	local owner = helpers.level_mod("my_mod", "123")
 
@@ -42,7 +42,7 @@ test("a new localization manager gets this mod's and the level mods' texts again
 end)
 
 test("a level's loading screen is used when it loads", function ()
-	register_with("scripts/mods/custom_content/parts/Pictures", { loading_screen = "my_loading_screen" })
+	register_with("scripts/mods/custom_content/registry_parts/Pictures", { loading_screen = "my_loading_screen" })
 
 	local function loaded(_, _, _, _, package_name)
 		return package_name
@@ -62,7 +62,7 @@ test("a level's own pictures are given to the renderers, and the game's are back
 	definition.level_settings.level_image = "my_image"
 	definition.level_settings.small_level_image = "my_small_image"
 
-	local pictures = require("scripts/mods/custom_content/parts/Pictures").new()
+	local pictures = require("scripts/mods/custom_content/registry_parts/Pictures").new()
 
 	require("scripts/mods/custom_content/registry"):set_parts({ pictures })
 	owner.levels:add("my_level", definition)
@@ -81,7 +81,7 @@ test("a level's own pictures are given to the renderers, and the game's are back
 end)
 
 test("a level without pictures of its own keeps its settings while the mods reload", function ()
-	local pictures = register_with("scripts/mods/custom_content/parts/Pictures")
+	local pictures = register_with("scripts/mods/custom_content/registry_parts/Pictures")
 
 	pictures:unload()
 

@@ -2,7 +2,7 @@ local helpers = dofile(game.mod_folder .. "/tests/helpers.lua")
 
 -- Makes the lookups part and gives it to the registry. The game's lookups start with one entry each.
 local function lookups_part()
-	local Lookups = require("scripts/mods/custom_content/parts/Lookups")
+	local Lookups = require("scripts/mods/custom_content/registry_parts/Lookups")
 	local lookups = Lookups.new()
 
 	NetworkLookup.level_keys = { "inn_level", inn_level = 1 }

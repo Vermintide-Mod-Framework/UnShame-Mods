@@ -2,7 +2,7 @@ local helpers = dofile(game.mod_folder .. "/tests/helpers.lua")
 
 -- Registers a level with the game tables part and returns its record.
 local function register(fields)
-	local GameTables = require("scripts/mods/custom_content/parts/GameTables")
+	local GameTables = require("scripts/mods/custom_content/registry_parts/GameTables")
 	local registry = require("scripts/mods/custom_content/registry")
 	local game_tables = GameTables.new()
 
@@ -115,7 +115,7 @@ test("a level's dialogue files are given to the dialogue system", function ()
 end)
 
 test("hordes that mods add from their scripts are set up once", function ()
-	local GameTables = require("scripts/mods/custom_content/parts/GameTables")
+	local GameTables = require("scripts/mods/custom_content/registry_parts/GameTables")
 	local set_up = { loaded_probs = "kept" }
 
 	Breeds.skaven_slave = { can_use_horde_spawners = true }
