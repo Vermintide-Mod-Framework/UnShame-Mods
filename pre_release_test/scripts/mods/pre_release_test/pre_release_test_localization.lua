@@ -6,7 +6,7 @@ return {
 		en = "Sealed Gates",
 	},
 	level_pre_release_test_description = {
-		en = "The hordes are pouring into this town through its gates. Collapse them and hold out until the portal opens.",
+		en = "The Skaven are using this town to transport supplies. Collapse its gates to cut off the route, then hold out until the portal opens.",
 	},
 	example_levels = {
 		en = "Example Levels",
