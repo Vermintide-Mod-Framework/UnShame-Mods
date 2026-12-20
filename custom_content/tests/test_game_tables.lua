@@ -113,17 +113,3 @@ test("a level's dialogue files are given to the dialogue system", function ()
 	expect_equal(DialogueSettings.level_specific_load_files["123_my_level"], { "dialogues/my_level" })
 	expect_equal(DialogueSettings.blocked_auto_load_files["123_my_level"], true)
 end)
-
-test("hordes that mods add from their scripts are set up once", function ()
-	local GameTables = require("scripts/mods/custom_content/registry_parts/GameTables")
-	local set_up = { loaded_probs = "kept" }
-
-	Breeds.skaven_slave = { can_use_horde_spawners = true }
-	HordeCompositions.from_script = { { { weight = 1, breeds = { "skaven_slave", 1 } } } }
-	HordeCompositions.set_up_already = { set_up }
-
-	GameTables.new():set_up_hordes()
-
-	expect_equal(HordeCompositions.from_script[1].loaded_probs, { { weights = { 1 } } })
-	expect_equal(set_up.loaded_probs, "kept")
-end)

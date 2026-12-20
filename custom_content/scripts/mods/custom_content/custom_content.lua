@@ -45,7 +45,6 @@ require("scripts/mods/custom_content/features/reload")
 
 mod.on_all_mods_loaded = function ()
 	lookups:save_base_lengths()
-	game_tables:set_up_hordes()
 	registry:register_all()
 	lookups:use_current_order()
 	map:setup()

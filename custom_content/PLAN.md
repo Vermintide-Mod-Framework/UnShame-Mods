@@ -164,9 +164,6 @@ one id at a time and made up the book's part names at runtime; the user had both
     it returns true. The package is loaded from there, so the game waits for it too.
   - It's unloaded before the game's packages, since it uses them.
 
-A mod can also add hordes to `HordeCompositions` from its script. This mod sets up their weights once all mods have
-loaded, as the game does for its own (`settings/conflict_settings.lua`). A horde two mods both add is set up once.
-
 ### Ending a mission
 
 In a custom level, players in the end areas complete the level after a countdown, like the game's portal end zones

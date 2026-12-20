@@ -191,16 +191,4 @@ function GameTables:add_level(record)
 	LevelSettings[level_key] = record.settings
 end
 
--- Sets up every horde that mods added to HordeCompositions from their scripts. It runs once all mods have loaded, so a
--- horde two mods both add is set up once.
-function GameTables:set_up_hordes()
-	for _, composition in pairs(HordeCompositions) do
-		for _, variants in ipairs(composition) do
-			if not variants.loaded_probs then
-				set_up_horde_variants(variants)
-			end
-		end
-	end
-end
-
 return GameTables
