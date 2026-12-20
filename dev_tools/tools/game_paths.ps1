@@ -1,4 +1,5 @@
-# Where the games are on this machine, for the scripts that start them (start_game.ps1, start_ut2004.ps1). The folders are in
+# Where the games are on this machine, for the scripts that start them (start_game.ps1, start_ut2004.ps1), and where the Vermintide 2
+# Modding Tools are, for Custom Missions' unit tests (custom_content/tests/run_tests.py). The folders are in
 # game_paths.json next to this file, which git ignores, as each machine has its own. game_paths.example.json shows what it holds: copy it
 # to game_paths.json and put the folders in.
 #

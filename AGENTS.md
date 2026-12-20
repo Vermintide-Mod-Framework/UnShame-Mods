@@ -31,3 +31,9 @@
           print(lua.lua_tolstring(state, -1, None).decode())
       lua.lua_settop(state, 0)
   ```
+
+## Unit tests
+
+- Custom Missions has unit tests in `custom_content/tests`. They run on the game's own Lua, outside the game, with a fake
+  of the game and VMF in `tests/game.lua`. Run them after changing its Lua: `python custom_content/tests/run_tests.py`.
+- The runner finds the Modding Tools through `vermintide2_modding_tools` in `dev_tools/tools/game_paths.json`.
