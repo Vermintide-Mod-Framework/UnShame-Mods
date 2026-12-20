@@ -368,11 +368,6 @@ local function add_statistics(level_key)
 	end
 end
 
--- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod gave it.
-local function game_level_key(owner, declared_key)
-	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
-end
-
 -- Returns what's wrong with a level's definition, or nil if it has level_settings with the required fields.
 local function definition_problem(declared)
 	if type(declared.level_settings) ~= "table" then
@@ -402,169 +397,13 @@ end
 -- Puts a level in LevelSettings as soon as its mod adds it, or updates it. The game reads the starting level's
 -- settings while it boots, before all mods have loaded, and a mod can make one of its levels the starting level, as the
 -- Red Moon Inn does. The level is set up fully once all mods have loaded.
-local function add_early_settings(level)
+mod._add_early_settings = function (level)
 	if definition_problem(level.definition) then
 		return
 	end
 
 	LevelSettings[level.key] = level_settings(level.key, level.definition)
 end
-
--- The levels mods add, in order. They are registered once all mods have loaded, and can't be changed after that.
-local added_levels = {}
-local levels_registered = false
-
--- A level from mod.levels.
-local Level = {}
-
-Level.__index = Level
-
--- Returns the level's achievement with this id, or logs an error.
-function Level:_achievement(id)
-	local entry = mod._registered_levels[self.key]
-
-	for _, level_achievement in ipairs(entry and entry.achievements or {}) do
-		if level_achievement.id == id then
-			return level_achievement
-		end
-	end
-
-	self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))
-end
-
--- Adds 1 to an achievement's count for every player in the game, or for one with parts (requirements), marks the part
--- of an id done. Only the host counts: on a client this does nothing.
-function Level:increment_achievement(id, part_id)
-	local achievement = self:_achievement(id)
-
-	if not achievement then
-		return
-	end
-
-	local statistic = achievement.statistic
-
-	if achievement.requirements then
-		statistic = nil
-
-		for _, part in ipairs(achievement.requirements) do
-			if part.id == part_id then
-				statistic = part.statistic
-			end
-		end
-
-		if not statistic then
-			self.mod:error("Achievement '%s' of level '%s' has no part '%s'.", id, self.name, tostring(part_id))
-			return
-		end
-	end
-
-	local network_manager = Managers.state.network
-	local player = Managers.player:local_player()
-
-	if not (network_manager and network_manager.is_server and player) then
-		return
-	end
-
-	-- As the game's Increment All Players Statistics flow node does
-	Managers.player:statistics_db():increment_stat(player:stats_id(), statistic)
-	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat", NetworkLookup.statistics[statistic])
-end
-
--- Whether the player on this machine has completed an achievement
-function Level:achievement_completed(id)
-	local achievement = self:_achievement(id)
-	local player = Managers.player:local_player()
-
-	if not (achievement and player) then
-		return false
-	end
-
-	return mod._achievement_count(Managers.player:statistics_db(), player:stats_id(), achievement) >= achievement.goal
-end
-
--- A mod's levels, as mod.levels. Each level holds its name, key, mod and definition, and has the methods of Level.
-local ModLevels = {}
-
-ModLevels.__index = ModLevels
-
--- Returns a level that can still be changed, or nil with an error.
-function ModLevels:_changeable(name, action)
-	if levels_registered then
-		self._mod:error("Level '%s' can't be %s once all mods have loaded.", name, action)
-		return nil
-	end
-
-	local level = self._levels[name]
-
-	if not level then
-		self._mod:error("Level '%s' can't be %s: the mod hasn't added it.", name, action)
-	end
-
-	return level
-end
-
--- Adds a level and returns it.
-function ModLevels:add(name, definition)
-	if levels_registered then
-		self._mod:error("Level '%s' can't be added once all mods have loaded.", name)
-		return nil
-	end
-
-	if self._levels[name] then
-		self._mod:error("Level '%s' is added already.", name)
-		return nil
-	end
-
-	local level = setmetatable({
-		name = name,
-		key = game_level_key(self._mod, name),
-		mod = self._mod,
-		definition = definition,
-	}, Level)
-
-	self._levels[name] = level
-	added_levels[#added_levels + 1] = level
-	add_early_settings(level)
-
-	return level
-end
-
--- Returns a level the mod added, or nil.
-function ModLevels:get(name)
-	return self._levels[name]
-end
-
--- Sets fields of a level's definition and returns the level.
-function ModLevels:update(name, fields)
-	local level = self:_changeable(name, "updated")
-
-	if level then
-		for field, value in pairs(fields) do
-			level.definition[field] = value
-		end
-
-		add_early_settings(level)
-	end
-
-	return level
-end
-
--- Removes a level the mod added.
-function ModLevels:remove(name)
-	local level = self:_changeable(name, "removed")
-
-	if level then
-		self._levels[name] = nil
-		table.remove(added_levels, table.find(added_levels, level))
-		LevelSettings[level.key] = nil
-	end
-end
-
--- VMF creates each mod before running its script, so every mod gets its levels object first. Custom Missions has to
--- load before the mods that add levels.
-mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = setmetatable({ _mod = self, _levels = {} }, ModLevels)
-end)
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
@@ -717,9 +556,9 @@ end
 
 -- Adds a level that a mod declared, unless its definition is wrong. Its key starts with its mod's Workshop id, so no
 -- game level or other mod's level has it.
-local function register(owner, declared_key, declared)
+local function register(level)
+	local owner, declared_key, declared, level_key = level.mod, level.name, level.definition, level.key
 	local owner_name = owner:get_name()
-	local level_key = game_level_key(owner, declared_key)
 	local problem = definition_problem(declared)
 
 	if problem then
@@ -853,15 +692,13 @@ local function use_game_pictures()
 	end
 end
 
--- Sets up the hordes and registers every level that mods added with mod.levels.
-local function register_all()
+-- Sets up the hordes and registers the levels that mods added with mod.levels.
+local function register_all(levels)
 	set_up_hordes()
 
-	for _, level in ipairs(added_levels) do
-		register(level.mod, level.name, level.definition)
+	for _, level in ipairs(levels) do
+		register(level)
 	end
-
-	levels_registered = true
 end
 
 return {
