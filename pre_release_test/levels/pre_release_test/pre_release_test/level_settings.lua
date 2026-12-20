@@ -66,7 +66,10 @@ return {
 		default = {
 			-- Primary pickup spawners
 			primary = {
-				ammo = 4,
+				-- Small ammo only, no ammo crates
+				ammo = {
+					all_ammo_small = 4,
+				},
 				grenades = 4,
 				painting_scrap = 3,
 				potions = 4,
@@ -81,7 +84,9 @@ return {
 			},
 			-- Bonus spawners (off the main path)
 			secondary = {
-				ammo = 3,
+				ammo = {
+					all_ammo_small = 3,
+				},
 				grenades = 4,
 				healing = 3,
 				potions = 6,
@@ -89,7 +94,9 @@ return {
 		},
 		normal = {
 			primary = {
-				ammo = 8,
+				ammo = {
+					all_ammo_small = 8,
+				},
 				grenades = 8,
 				painting_scrap = 3,
 				potions = 8,
@@ -103,7 +110,9 @@ return {
 				},
 			},
 			secondary = {
-				ammo = 6,
+				ammo = {
+					all_ammo_small = 6,
+				},
 				grenades = 8,
 				healing = 6,
 				potions = 12,
