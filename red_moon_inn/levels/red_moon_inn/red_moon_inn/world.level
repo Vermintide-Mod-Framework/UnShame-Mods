@@ -8538,19 +8538,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -2.16657
-				Y = 0.637117
-				Z = 4.320324
+				X = -4.79308
+				Y = -0.916128
+				Z = 2.339792
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.912243
-				X = 0.05073
-				Y = -0.022568
-				Z = 0.405868
+				W = -0.810257
+				X = -0.001171
+				Y = 0.000849
+				Z = 0.586072
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.168667
+			TranslationSpeed = 0.1686
 		}
 	}
 	Triggers = [
@@ -57044,7 +57044,7 @@ editor_metadata = {
 			Pos = {
 				X = -10.267901
 				Y = -11.05407
-				Z = 1.972999
+				Z = 0.964564
 			}
 			Rot = {
 				W = -0.928986
@@ -57055,7 +57055,7 @@ editor_metadata = {
 			Scl = {
 				X = 1
 				Y = 1
-				Z = 1.577277
+				Z = 2.35109
 			}
 			ScriptData = {
 				always_activated = true
@@ -106588,7 +106588,7 @@ units = [
 		pos = [
 			-10.267901
 			-11.05407
-			1.972999
+			0.964564
 		]
 		rot = [
 			0
@@ -106599,7 +106599,7 @@ units = [
 		scl = [
 			1
 			1
-			1.577277
+			2.35109
 		]
 		type = "units/gameplay/end_zone/end_zone_01_inn"
 	}
