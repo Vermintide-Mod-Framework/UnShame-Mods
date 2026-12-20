@@ -8,14 +8,13 @@ A session is one sitting with one set of mods and players.
 
 | Name here | Has |
 | --- | --- |
-| **Everything** | Custom Missions, Mini-Missions, Test Missions |
+| **Everything** | Custom Missions, Mini-Missions, Sealed Gates (Example Mission) |
 | **Mini only** | Custom Missions, Mini-Missions |
 | **No missions** | Custom Missions only |
 | **No mod** | The modded realm without Custom Missions |
 
-Mini-Missions has Well Watch and Waterfront. Test Missions is Custom Levels Testing, with Test Mission 1 to 20 and the
-Testing Level. So a Test Mission is a mission that Mini only doesn't have, and Well Watch is one that both Everything
-and Mini only have.
+Mini-Missions has Well Watch and Waterfront. Sealed Gates (Example Mission) has Sealed Gates. So Sealed Gates is a
+mission that Mini only doesn't have, and Well Watch is one that both Everything and Mini only have.
 
 ## The logs
 
@@ -42,7 +41,7 @@ and Mini only have.
 1. Client: join, then read the log.
 
 - [ ] The log lists the host's missions in order.
-- [ ] Each Test Mission's place holds `custom_content_missing_<number>`.
+- [ ] Sealed Gates' place holds `custom_content_missing_<number>`.
 
 ### 1.3 A mission both have
 
@@ -53,7 +52,7 @@ and Mini only have.
 
 ### 1.4 A mission the client doesn't have
 
-1. Host: pick a Test Mission and press Play.
+1. Host: pick Sealed Gates and press Play.
 
 - [ ] No vote starts.
 - [ ] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
@@ -62,7 +61,7 @@ and Mini only have.
 ### 1.5 After the client leaves
 
 1. Client: leave.
-2. Host: pick a Test Mission and press Play.
+2. Host: pick Sealed Gates and press Play.
 
 - [ ] The mission starts.
 
@@ -81,9 +80,9 @@ and Mini only have.
 
 - [ ] Each way gets the client into the running mission.
 
-### 1.8 The lobby browser, host on a Test Mission
+### 1.8 The lobby browser, host on Sealed Gates
 
-1. Host: start a Test Mission.
+1. Host: start Sealed Gates.
 2. Client: open the lobby browser and select the host's lobby.
 
 - [ ] The lobby is listed, with "Mission Not Downloaded" as its mission.
@@ -96,14 +95,14 @@ and Mini only have.
 
 1. Client: press Download.
 
-- [ ] Test Missions' Workshop page opens in the Steam overlay.
+- [ ] Sealed Gates' Workshop page opens in the Steam overlay.
 - [ ] A pop-up with the game's "needs restart" title says "Restart the game after subscribing to the mod on Steam
       Workshop.", with an OK button.
 - [ ] The client doesn't join.
 
-### 1.10 The lobby browser, Test Mission only picked
+### 1.10 The lobby browser, Sealed Gates only picked
 
-1. Host: in the keep, pick a Test Mission without starting it.
+1. Host: in the keep, pick Sealed Gates without starting it.
 2. Client: look at the lobby in the browser.
 
 - [ ] It is listed as in 1.8, but with the keep's status.
@@ -118,7 +117,7 @@ and Mini only have.
 
 ### 1.12 Friend join to a mission the client doesn't have
 
-1. Host: start a Test Mission.
+1. Host: start Sealed Gates.
 2. Client: join from the friends list.
 
 - [ ] The join fails with the pop-up "You don't have the mission this game is on."
@@ -127,14 +126,14 @@ and Mini only have.
 
 ### 1.13 Invite, and a mission only picked
 
-1. Host: invite the client while on a Test Mission.
-2. Host: go to the keep, pick a Test Mission without starting it. Client: join from the friends list.
+1. Host: invite the client while on Sealed Gates.
+2. Host: go to the keep, pick Sealed Gates without starting it. Client: join from the friends list.
 
 - [ ] Both fail as in 1.12.
 
 ### 1.14 Quickplay
 
-1. Host: start a Test Mission.
+1. Host: start Sealed Gates.
 2. Client: search with quickplay.
 
 - [ ] Quickplay never picks the host's lobby.
@@ -157,7 +156,7 @@ and Mini only have.
 ### 2.1 Joining
 
 - [ ] The client sees the host's lobby in the browser and joins it.
-- [ ] The client's log lists the host's missions first, then the Test Missions.
+- [ ] The client's log lists the host's missions first, then Sealed Gates.
 
 ### 2.2 A mission both have
 
@@ -167,7 +166,7 @@ and Mini only have.
 
 ### 2.3 A mission the host doesn't have
 
-1. Client: pick a Test Mission on the map and press Play.
+1. Client: pick Sealed Gates on the map and press Play.
 
 - [ ] The client gets the pop-up "The host doesn't have this mission."
 - [ ] Nothing happens for the host.
@@ -181,7 +180,7 @@ and Mini only have.
 **Host:** No missions. **Client:** Everything.
 
 - [ ] The client joins.
-- [ ] A Test Mission picked by the client gives the pop-up of 2.3.
+- [ ] Sealed Gates picked by the client gives the pop-up of 2.3.
 
 ### 3.2 The client has none
 
@@ -200,13 +199,11 @@ and Mini only have.
 
 - [ ] The client's log lists the host's missions, with no `custom_content_missing` in it.
 
-### 4.2 A long list of missions
+### 4.2 The mission last in order
 
-The Test Missions' keys are longer than one message can carry, so the list is sent in parts.
+1. Host: start the mission whose key is last in order.
 
-1. Host: start the mission whose key is last in order: the Testing Level.
-
-- [ ] The vote is allowed, and the Testing Level loads for both.
+- [ ] The vote is allowed, and the mission loads for both.
 
 ---
 
@@ -259,7 +256,7 @@ The Test Missions' keys are longer than one message can carry, so the list is se
 
 **Host:** Everything. **Clients:** one Everything, one Mini only.
 
-1. The Everything client picks a Test Mission and presses Play.
+1. The Everything client picks Sealed Gates and presses Play.
 
 - [ ] No vote starts.
 - [ ] The client who started it gets the pop-up naming the Mini only client.
@@ -276,7 +273,7 @@ The Test Missions' keys are longer than one message can carry, so the list is se
 
 ### 6.3 A host's join is refused
 
-**Host:** Mini only, with a Mini only client, in the keep. **Third player:** Everything, hosting a Test Mission.
+**Host:** Mini only, with a Mini only client, in the keep. **Third player:** Everything, hosting Sealed Gates.
 
 1. Host: join the third player from the friends list.
 2. Host: pick Well Watch and press Play.
@@ -345,7 +342,7 @@ In a mode that votes for the next level:
 
 ### 8.4 An invite accepted with the game closed
 
-**Host:** Everything, on a Test Mission. **Client:** Mini only, with the game closed.
+**Host:** Everything, on Sealed Gates. **Client:** Mini only, with the game closed.
 
 1. Host: invite the client.
 2. Client: accept the invite in Steam, so the game starts.
@@ -389,3 +386,64 @@ Note whether the vote is refused naming the client, and whether rejoining fixes 
 
 In Well Watch, both get "Leave the custom mission to reload mods." in chat and nothing reloads. In the inn, the host
 goes to the Pilgrimage Chamber, the mods reload there, and the host comes back to the inn.
+
+---
+
+## Session 10: what the host does for its clients in a mission
+
+The commands in 10.1 and 10.2 need the Developer Tools mod on the host. They do what players would, so the level's
+flow counts them as in play.
+
+### 10.1 Seal the Deal
+
+**Host:** Everything. **Client:** Everything. On Champion.
+
+1. Play Sealed Gates to the gates. Host: `/sealed_gates_barrels a`, then `/sealed_gates_barrels b` within 15 seconds.
+2. Win.
+
+- [ ] After the second gate, each player gets "'Seal the Deal (Champion)' objectives achieved. Finish the level to
+      complete the challenge." in chat.
+- [ ] After the win, each player's Okri's book has Seal the Deal (Champion) complete, under Example Missions.
+- [ ] Each still has it after restarting the game.
+- [ ] Again with the second gate more than 15 seconds after the first: no message, and nothing counted.
+- [ ] Again, losing after the message: nothing counted.
+
+### 10.2 Coordinated Assault
+
+**Host:** Everything. **Client:** Mini only. On Champion.
+
+1. Play Waterfront. Host: `/waterfront_objective shipyard`, then `/waterfront_objective warehouse` within 45 seconds.
+2. Win.
+
+- [ ] Each player gets the "objectives achieved" message for Coordinated Assault (Champion) after the second area.
+- [ ] After the win, each player's book has it complete, under Ubersreik: Mini-Missions.
+
+### 10.3 Not On Your Watch and None the Wiser
+
+**Host:** Everything. **Client:** Mini only. On Champion.
+
+1. Win Well Watch with both wells standing.
+2. Win Waterfront without a patrol noticing anyone.
+
+- [ ] The client gets Not On Your Watch's message when the last defense ends, and has it complete after the win.
+- [ ] The client has None the Wiser (Champion) complete after the Waterfront win.
+
+### 10.4 Dialogue lines in another order
+
+**Host:** Everything. **Client:** Everything plus Red Moon Inn, so the client's missions are in another order.
+
+1. Play Sealed Gates to the first gate.
+2. Play Well Watch.
+
+- [ ] At the gate, the heroes' lines about it play for both players, with subtitles.
+- [ ] In Well Watch, the heroes' lines and the music play for both players.
+
+### 10.5 Terror events and flow events in another order
+
+**Host:** Everything. **Client:** Everything plus Red Moon Inn.
+
+1. Play Waterfront to the end, and Sealed Gates to the portal.
+
+- [ ] The hordes, the patrols and the end events run as they do for the host alone.
+- [ ] The objectives on the client's screen change when the host's do.
+- [ ] The client's mission ends with the host's, with no error in its log.
