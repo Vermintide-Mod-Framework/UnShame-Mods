@@ -1,40 +1,39 @@
 # Custom Missions Support
 
-## How a level is registered
+## The registry
 
 ```mermaid
-sequenceDiagram
-    participant VMF
-    participant Mod as Level mod
-    participant Registry as registry
-    participant ModLevels
-    participant Level
-    participant Record as RegisteredLevel
-    participant Game
-
-    rect rgba(127, 127, 127, 0.1)
-    Note over VMF,Game: Mods load
-    VMF->>Registry: creates a mod
-    Registry->>ModLevels: new
-    ModLevels-->>Mod: mod.levels
-    Mod->>ModLevels: add
-    ModLevels->>Level: new
-    ModLevels->>Game: puts its settings in LevelSettings
-    ModLevels-->>Mod: the level
+flowchart LR
+    subgraph VMF
+        init["VMFMod.init"]
+        loaded["on_all_mods_loaded"]
     end
 
-    rect rgba(127, 127, 127, 0.1)
-    Note over VMF,Game: All mods loaded
-    VMF->>Registry: on_all_mods_loaded
-    Registry->>ModLevels: closes it, gets its levels
-    Registry->>Record: new, for each level
-    Registry->>Game: adds the level's missions, events and statistics
+    subgraph mod["Level mod"]
+        script["script"]
     end
 
-    rect rgba(127, 127, 127, 0.1)
-    Note over VMF,Game: The level is played
-    Mod->>Level: increment_achievement
-    Level->>Record: finds the achievement
-    Level->>Game: counts it
+    subgraph registryfolder["Custom Missions: registry/"]
+        registry["registry.lua"]
+        ModLevels["ModLevels<br/>one per mod"]
+        Level["Level<br/>one per level, public"]
+        Record["RegisteredLevel<br/>one per level, internal"]
     end
+
+    subgraph Game
+        settings["LevelSettings"]
+        tables["missions, terror events,<br/>statistics"]
+    end
+
+    init -- "hooked" --> registry
+    loaded --> registry
+    registry -- "makes" --> ModLevels
+    script -- "mod.levels:add" --> ModLevels
+    ModLevels -- "makes" --> Level
+    ModLevels -- "early" --> settings
+    registry -- "makes" --> Record
+    registry --> settings
+    registry --> tables
+    script -- "increment_achievement" --> Level
+    Level -- "finds" --> Record
 ```
