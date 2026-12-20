@@ -47,6 +47,7 @@ local mod = get_mod("custom_content")
 -- local player.
 
 local registry = require("scripts/mods/custom_content/registry")
+local ModLevels = require("scripts/mods/custom_content/registry/ModLevels")
 local GameTables = require("scripts/mods/custom_content/GameTables")
 local Texts = require("scripts/mods/custom_content/Texts")
 local Pictures = require("scripts/mods/custom_content/Pictures")
@@ -63,19 +64,25 @@ local statistics = Statistics.new()
 
 registry:set_game_table_lookups(game_tables.network_lookups)
 
+-- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
+-- before the mods that add levels.
+mod:hook_safe(VMFMod, "init", function (owner)
+	owner.levels = ModLevels.new(owner)
+end)
+
 -- The parts add each level to the game in this order.
 registry:set_parts({
 	game_tables,
-	Texts.new(registry),
-	Pictures.new(registry),
+	Texts.new(),
+	Pictures.new(),
 	statistics,
 	Achievements.new(statistics),
 })
 
-local lookups = Lookups.new(registry)
-local quest_book = QuestBook.new(registry)
-local map = Map.new(registry, quest_book)
-local progress = Progress.new(registry)
+local lookups = Lookups.new()
+local quest_book = QuestBook.new()
+local map = Map.new(quest_book)
+local progress = Progress.new()
 
 require("scripts/mods/custom_content/lobby_hash")
 require("scripts/mods/custom_content/missing")

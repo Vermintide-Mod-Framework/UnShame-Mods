@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registry = require("scripts/mods/custom_content/registry")
+
 -- The level keys and mission ids share one order. Every other lookup is its own group.
 local LEVELS_GROUP = { lookups = { "level_keys", "mission_ids" } }
 
@@ -39,10 +41,9 @@ local Lookups = {}
 
 Lookups.__index = Lookups
 
--- Hooks the lobby and the network so that the lookups follow the host. The registry has the levels' names.
-function Lookups.new(registry)
+-- Hooks the lobby and the network so that the lookups follow the host.
+function Lookups.new()
 	local self = setmetatable({
-		_registry = registry,
 		-- Each lookup's length before the custom levels' names, saved when names are first added. Kept through mod
 		-- reloads: the lookups keep the custom names then, so their length no longer says where the game's entries end.
 		_base_lengths = mod:persistent_table("base_lengths"),
@@ -126,7 +127,7 @@ end
 function Lookups:_groups(host_lookups)
 	local lookup_names = {}
 
-	for _, level in self._registry:levels() do
+	for _, level in registry:levels() do
 		for lookup_name in pairs(level.network_names) do
 			lookup_names[lookup_name] = true
 		end
@@ -167,7 +168,7 @@ end
 function Lookups:_group_names(group)
 	local names = {}
 
-	for level_key, level in self._registry:levels() do
+	for level_key, level in registry:levels() do
 		if group == LEVELS_GROUP then
 			names[level_key] = true
 		else
@@ -220,7 +221,7 @@ function Lookups:_own_dialogue_blocks()
 	local game_length = self:_base_length("dialogues")
 	local blocks = {}
 
-	for level_key, level in self._registry:levels() do
+	for level_key, level in registry:levels() do
 		local lines = {}
 
 		for _, name in ipairs(level.dialogue_lines) do

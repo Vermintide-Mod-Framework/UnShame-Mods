@@ -1,11 +1,13 @@
 local mod = get_mod("custom_content")
 
+local registry = require("scripts/mods/custom_content/registry")
+
 local function local_stats_id()
 	return PlayerUtils.unique_player_id(Network.peer_id(), 1)
 end
 
 -- Returns a custom level by its key or by the name its mod gave it, or nil with why.
-local function find_level(registry, name)
+local function find_level(name)
 	if registry:find(name) then
 		return registry:find(name)
 	end
@@ -27,7 +29,7 @@ end
 
 -- For testing: completes or clears an achievement for the local player, sets its count, or marks one of its parts done
 -- or not done. In the keep the game saves it at once. In a mission it saves it when it saves the mission's result.
-local function change_achievement(registry, level_name, achievement_id, count)
+local function change_achievement(level_name, achievement_id, count)
 	local statistics_db = Managers.player and Managers.player:statistics_db()
 
 	if not statistics_db or not statistics_db.statistics[local_stats_id()] then
@@ -35,7 +37,7 @@ local function change_achievement(registry, level_name, achievement_id, count)
 		return
 	end
 
-	local level, problem = find_level(registry, level_name)
+	local level, problem = find_level(level_name)
 
 	if not level then
 		mod:echo(problem)
@@ -122,9 +124,9 @@ local Progress = {}
 
 Progress.__index = Progress
 
--- Hooks the game's level completion code. The registry has the custom missions.
-function Progress.new(registry)
-	local self = setmetatable({ _registry = registry }, Progress)
+-- Hooks the game's level completion code.
+function Progress.new()
+	local self = setmetatable({}, Progress)
 
 	-- The game records a won mission only if it is in UnlockableLevels. The custom mission is put there while the game
 	-- records it. It is kept out the rest of the time, because quests and achievements count the missions in that list,
@@ -169,15 +171,10 @@ end
 
 -- The command is only there for players who have the Developer Tools mod.
 function Progress:add_test_commands()
-	local registry = self._registry
-
 	if get_mod("dev_tools") then
 		mod:command("achievement", "<level> <achievement> [count or part] - completes or clears a custom level's "
 			.. "achievement for you. A count sets its count, and a part's id marks that part done or not done. "
-			.. "<level> is the level's key or name, such as well_watch.",
-			function (...)
-				change_achievement(registry, ...)
-			end)
+			.. "<level> is the level's key or name, such as well_watch.", change_achievement)
 	end
 end
 

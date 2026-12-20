@@ -1,6 +1,5 @@
 local mod = get_mod("custom_content")
 
-local ModLevels = require("scripts/mods/custom_content/registry/ModLevels")
 local RegisteredLevel = require("scripts/mods/custom_content/registry/RegisteredLevel")
 
 -- Keeps the levels that mods add with mod.levels and adds them to the game once all mods have loaded. Its parts add a
@@ -9,9 +8,9 @@ local Registry = {}
 
 Registry.__index = Registry
 
--- Makes the registry and gives every mod mod.levels from now on.
+-- Makes an empty registry.
 function Registry.new()
-	local self = setmetatable({
+	return setmetatable({
 		_game_table_lookups = {},
 		-- The records of the levels mods add, in the order they were added
 		_added_records = {},
@@ -21,14 +20,6 @@ function Registry.new()
 		-- Whether all mods have loaded, after which levels can't be added
 		_closed = false,
 	}, Registry)
-
-	-- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
-	-- before the mods that add levels.
-	mod:hook_safe(VMFMod, "init", function (owner)
-		owner.levels = ModLevels.new(owner, self)
-	end)
-
-	return self
 end
 
 -- Sets the parts that add each level to the game, in the order they add it.

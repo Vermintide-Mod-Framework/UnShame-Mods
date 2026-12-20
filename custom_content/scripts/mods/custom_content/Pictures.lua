@@ -9,15 +9,16 @@ local SMALL_LEVEL_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
 local vmf = get_mod("VMF")
 
+local registry = require("scripts/mods/custom_content/registry")
+
 -- Adds the mission pictures and loading screens that levels have in their mods' packages.
 local Pictures = {}
 
 Pictures.__index = Pictures
 
--- Makes the part that adds pictures and hooks the windows that show them. The registry has the levels' records.
-function Pictures.new(registry)
+-- Makes the part that adds pictures and hooks the windows that show them.
+function Pictures.new()
 	local self = setmetatable({
-		_registry = registry,
 		-- The names of level pictures that come from mods, as a set.
 		_own_level_images = {},
 	}, Pictures)
@@ -92,7 +93,7 @@ end
 -- until every mod has loaded again and they are added again. A menu opened in between would crash on a mod's own
 -- picture, so the levels get the game's pictures until then.
 function Pictures:unload()
-	for level_key, record in self._registry:levels() do
+	for level_key, record in registry:levels() do
 		local settings = LevelSettings[level_key]
 
 		if record.definition.level_image_material then

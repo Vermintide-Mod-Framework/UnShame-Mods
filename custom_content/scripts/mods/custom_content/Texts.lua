@@ -3,6 +3,7 @@ local mod = get_mod("custom_content")
 local vmf = get_mod("VMF")
 
 local level_groups = require("scripts/mods/custom_content/level_groups")
+local registry = require("scripts/mods/custom_content/registry")
 
 -- Returns each text of a mod's localization table in the player's language, by text id
 local function resolve(owner, localization_table)
@@ -28,8 +29,8 @@ local Texts = {}
 
 Texts.__index = Texts
 
--- Makes the part that adds texts and adds this mod's own. The registry has the level mods.
-function Texts.new(registry)
+-- Makes the part that adds texts and adds this mod's own.
+function Texts.new()
 	local self = setmetatable({
 		-- Each mod's localization table, by mod name, as VMF loads it. This mod loads before the level mods.
 		_localization_tables = {},

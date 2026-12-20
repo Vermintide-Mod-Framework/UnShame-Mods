@@ -1,5 +1,7 @@
 -- Groups levels the way the map shows them. A level's group is its group field, or its mod if it has none.
 
+local registry = require("scripts/mods/custom_content/registry")
+
 -- The text id of a level mod's name, for a map group without a text id of its own
 local function mod_name_text_id(owner)
 	return "custom_content_mod_name_" .. owner:get_name()
@@ -10,9 +12,8 @@ local function group_name(record)
 	return record.definition.group and Localize(record.definition.group) or record.mod:get_readable_name()
 end
 
--- Returns the groups of the given levels in map order. Each has a name and a list of level keys. The registry has the
--- levels' records.
-local function in_map_order(registry, level_keys)
+-- Returns the groups of the given levels in map order. Each has a name and a list of level keys.
+local function in_map_order(level_keys)
 	local groups = {}
 	local by_key = {}
 

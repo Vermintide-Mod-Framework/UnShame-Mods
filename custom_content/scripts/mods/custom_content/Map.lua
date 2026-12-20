@@ -2,6 +2,7 @@ local mod = get_mod("custom_content")
 
 local level_keys = require("scripts/mods/custom_content/level_keys")
 local level_groups = require("scripts/mods/custom_content/level_groups")
+local registry = require("scripts/mods/custom_content/registry")
 
 local AREA_NAME = "workshop_levels"
 
@@ -65,7 +66,7 @@ local AREA_SETTINGS = {
 }
 
 -- Returns the keys of the levels shown on the map.
-local function visible_levels(registry)
+local function visible_levels()
 	local level_keys = {}
 
 	for level_key, level in registry:levels() do
@@ -84,10 +85,10 @@ local AREA_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
 -- Returns the lowest difficulty that every level was beaten on, or 0 without levels. The area tile's frame shows it,
 -- as the other areas' frames do.
-local function lowest_completed_difficulty(registry, statistics_db, stats_id)
+local function lowest_completed_difficulty(statistics_db, stats_id)
 	local lowest = math.huge
 
-	for _, level_key in ipairs(visible_levels(registry)) do
+	for _, level_key in ipairs(visible_levels()) do
 		lowest = math.min(lowest, LevelUnlockUtils.completed_level_difficulty_index(statistics_db, stats_id, level_key))
 	end
 
@@ -128,11 +129,11 @@ end
 
 -- Returns the pages of the mission screen. A page is a list of rows, and a row has a label and up to four level keys.
 -- Each group starts a new row. A group's label is shown on its first row and again where it continues on a new page.
-local function build_pages(registry)
+local function build_pages()
 	local pages = {}
 	local page
 
-	for _, group in ipairs(level_groups.in_map_order(registry, visible_levels(registry))) do
+	for _, group in ipairs(level_groups.in_map_order(visible_levels())) do
 		local name = group.name
 		local level_keys = group.level_keys
 
@@ -638,7 +639,7 @@ end
 
 -- Returns the Workshop id of the mod of the custom mission the panel shows, which its key starts with, for the Mod
 -- Page button.
-local function mod_page_workshop_id(registry, window)
+local function mod_page_workshop_id(window)
 	local level_key = window._selected_level_id
 
 	if not is_custom_area(window) or not level_key or not registry:find(level_key) then
@@ -650,7 +651,7 @@ end
 
 -- Returns the key of the custom mission the panel shows when the book shows achievements of it, for the Challenges
 -- button, with how many of them are complete and how many the book shows
-local function challenges_level_key(registry, quest_book, window)
+local function challenges_level_key(quest_book, window)
 	local level_key = window._selected_level_id
 
 	if not is_custom_area(window) or not level_key or not registry:find(level_key) then
@@ -672,9 +673,9 @@ local Map = {}
 
 Map.__index = Map
 
--- Hooks the map's screens. The registry has the levels' records, and the quest book has their achievements.
-function Map.new(registry, quest_book)
-	local self = setmetatable({ _registry = registry, _quest_book = quest_book }, Map)
+-- Hooks the map's screens. The quest book has the levels' achievements.
+function Map.new(quest_book)
+	local self = setmetatable({ _quest_book = quest_book }, Map)
 
 	-- Area screen
 
@@ -692,7 +693,7 @@ function Map.new(registry, quest_book)
 		content.locked = false
 		content.area_name = AREA_NAME
 		content.area_desc = AREA_SETTINGS.long_description_text
-		content.frame = UIWidgetUtils.get_level_frame_by_difficulty_index(lowest_completed_difficulty(registry,
+		content.frame = UIWidgetUtils.get_level_frame_by_difficulty_index(lowest_completed_difficulty(
 			self.statistics_db, self._stats_id))
 
 		local num_columns = definitions.grid_settings[1]
@@ -746,7 +747,7 @@ function Map.new(registry, quest_book)
 	local WORKSHOP_URL = "https://steamcommunity.com/app/552500/workshop/"
 
 	mod:hook(StartGameWindowAreaSelectionConsoleV2, "_on_select_button_pressed", function (func, self, ...)
-		if self._selected_area_name ~= AREA_NAME or #visible_levels(registry) > 0 then
+		if self._selected_area_name ~= AREA_NAME or #visible_levels() > 0 then
 			return func(self, ...)
 		end
 
@@ -891,7 +892,7 @@ function Map.new(registry, quest_book)
 		end
 
 		self._is_dlc = false
-		self._custom_pages = build_pages(registry)
+		self._custom_pages = build_pages()
 
 		layout_labels(self)
 		self._custom_page = find_page(self._custom_pages, self._parent:get_selected_level_id()) or 1
@@ -918,7 +919,7 @@ function Map.new(registry, quest_book)
 	end)
 
 	mod:hook(StartGameWindowMissionSelectionConsole, "_handle_input", function (func, self, dt, t, ...)
-		local workshop_id = mod_page_workshop_id(registry, self)
+		local workshop_id = mod_page_workshop_id(self)
 
 		if workshop_id then
 			local button = self._custom_mod_page_button
@@ -933,7 +934,7 @@ function Map.new(registry, quest_book)
 			end
 		end
 
-		local challenges_key = challenges_level_key(registry, quest_book, self)
+		local challenges_key = challenges_level_key(quest_book, self)
 
 		if challenges_key then
 			local button = self._custom_challenges_button
@@ -987,8 +988,8 @@ function Map.new(registry, quest_book)
 
 	mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, dt)
 		local draws_pager = shows_pager(self)
-		local draws_mod_page_button = mod_page_workshop_id(registry, self) ~= nil
-		local challenges_key, completed_challenges, challenges = challenges_level_key(registry, quest_book, self)
+		local draws_mod_page_button = mod_page_workshop_id(self) ~= nil
+		local challenges_key, completed_challenges, challenges = challenges_level_key(quest_book, self)
 		local draws_challenges_button = challenges_key ~= nil
 
 		if not draws_pager and not draws_mod_page_button and not draws_challenges_button then

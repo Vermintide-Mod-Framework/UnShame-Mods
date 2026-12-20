@@ -1,6 +1,7 @@
 local mod = get_mod("custom_content")
 
 local Level = require("scripts/mods/custom_content/registry/Level")
+local registry = require("scripts/mods/custom_content/registry")
 
 -- A mod's levels, as mod.levels. Levels can be added until all mods have loaded.
 local ModLevels = {}
@@ -8,13 +9,13 @@ local ModLevels = {}
 ModLevels.__index = ModLevels
 
 -- Makes a mod's levels. It tells the registry about each level the mod adds.
-function ModLevels.new(owner, registry)
-	return setmetatable({ _mod = owner, _levels = {}, _registry = registry }, ModLevels)
+function ModLevels.new(owner)
+	return setmetatable({ _mod = owner, _levels = {} }, ModLevels)
 end
 
 -- Adds a level and returns it.
 function ModLevels:add(name, definition)
-	if self._registry:is_closed() then
+	if registry:is_closed() then
 		self._mod:error("Level '%s' can't be added once all mods have loaded.", name)
 		return nil
 	end
@@ -24,10 +25,10 @@ function ModLevels:add(name, definition)
 		return nil
 	end
 
-	local level = Level.new(self._mod, name, definition, self._registry)
+	local level = Level.new(self._mod, name, definition)
 
 	self._levels[name] = level
-	self._registry:add_level(level)
+	registry:add_level(level)
 
 	return level
 end

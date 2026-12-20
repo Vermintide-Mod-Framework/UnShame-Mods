@@ -5,6 +5,7 @@ local mod = get_mod("custom_content")
 local outline = require("scripts/managers/achievements/achievements_outline")
 
 local level_groups = require("scripts/mods/custom_content/level_groups")
+local registry = require("scripts/mods/custom_content/registry")
 
 -- The category's name: "Custom Missions", as the map's area is named
 local CATEGORY_NAME = "custom_content_area_name"
@@ -94,7 +95,7 @@ local function add_to_achievement_manager(book)
 end
 
 -- The map's groups that have levels with achievements, in the map's order: each a name and its levels' keys
-local function groups_with_achievements(registry)
+local function groups_with_achievements()
 	local level_keys = {}
 
 	for level_key, level in registry:levels() do
@@ -103,7 +104,7 @@ local function groups_with_achievements(registry)
 		end
 	end
 
-	return level_groups.in_map_order(registry, level_keys)
+	return level_groups.in_map_order(level_keys)
 end
 
 -- One of the game's achievement templates for a custom achievement. Its id is the achievement's statistic, which this
@@ -242,10 +243,9 @@ local QuestBook = {}
 
 QuestBook.__index = QuestBook
 
--- Makes the book's category and hooks the book. The registry has the levels' records.
-function QuestBook.new(registry)
+-- Makes the book's category and hooks the book.
+function QuestBook.new()
 	local self = setmetatable({
-		_registry = registry,
 		-- What this mod has added to the book.
 		_book = {
 			category = nil,
@@ -414,11 +414,10 @@ end
 function QuestBook:setup()
 	self:remove()
 
-	local registry = self._registry
 	local book = self._book
 	local sub_categories = {}
 
-	for i, group in ipairs(groups_with_achievements(registry)) do
+	for i, group in ipairs(groups_with_achievements()) do
 		local entries = {}
 
 		for _, level_key in ipairs(group.level_keys) do
@@ -476,7 +475,7 @@ function QuestBook:challenge_counts(level_key)
 	end
 
 	local statistics_db = Managers.player:statistics_db()
-	local achievements = self._registry:find(level_key).achievements
+	local achievements = registry:find(level_key).achievements
 	local completed = 0
 
 	for _, achievement in ipairs(achievements) do
