@@ -1,6 +1,0 @@
-
-events = [
-	"lotr_siege_orc_cry"
-	"lotr_siege_march"
-	"lotr_siege_march_stop"
-]
