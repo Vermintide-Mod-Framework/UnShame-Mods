@@ -22,11 +22,11 @@ end
 -- the starting level's settings while it boots, before all mods have loaded, and a mod can make one of its levels the
 -- starting level. The level is set up fully once all mods have loaded.
 function ModLevels:_put_settings(level)
-	if RegisteredLevel.definition_problem(level.definition) then
+	if RegisteredLevel.validate(level.definition) then
 		return
 	end
 
-	LevelSettings[level.key] = RegisteredLevel.settings(level.key, level.definition)
+	LevelSettings[level.key] = RegisteredLevel.build_level_settings(level.key, level.definition)
 end
 
 -- Stops the levels from being added, changed or removed.

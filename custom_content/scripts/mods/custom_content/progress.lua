@@ -84,7 +84,7 @@ local function change_achievement(level_name, achievement_id, count)
 		return
 	end
 
-	local achievement = level:achievement(achievement_id)
+	local achievement = level:find_achievement(achievement_id)
 
 	if not achievement then
 		local ids = {}
@@ -112,7 +112,7 @@ local function change_achievement(level_name, achievement_id, count)
 
 	if achievement.requirements then
 		-- With parts, the count is a part's id: it marks that part done, or not done if it is.
-		local part = level:achievement_part(achievement, count)
+		local part = level:find_achievement_part(achievement, count)
 
 		if count and not part then
 			local part_ids = {}

@@ -19,7 +19,7 @@ end
 -- of an id done. Only the host counts: on a client this does nothing.
 function Level:increment_achievement(id, part_id)
 	local record = mod._registered_levels[self.key]
-	local achievement = record and record:achievement(id)
+	local achievement = record and record:find_achievement(id)
 
 	if not achievement then
 		self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))
@@ -29,7 +29,7 @@ function Level:increment_achievement(id, part_id)
 	local statistic = achievement.statistic
 
 	if achievement.requirements then
-		local part = record:achievement_part(achievement, part_id)
+		local part = record:find_achievement_part(achievement, part_id)
 
 		if not part then
 			self.mod:error("Achievement '%s' of level '%s' has no part '%s'.", id, self.name, tostring(part_id))
@@ -54,7 +54,7 @@ end
 -- Whether the player on this machine has completed an achievement
 function Level:achievement_completed(id)
 	local record = mod._registered_levels[self.key]
-	local achievement = record and record:achievement(id)
+	local achievement = record and record:find_achievement(id)
 
 	if not achievement then
 		self.mod:error("Level '%s' has no achievement '%s'.", self.name, tostring(id))

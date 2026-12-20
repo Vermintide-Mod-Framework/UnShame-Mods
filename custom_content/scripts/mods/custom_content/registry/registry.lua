@@ -354,7 +354,7 @@ end
 -- Adds a level that a mod declared, unless its definition is wrong. Its key starts with its mod's Workshop id, so no
 -- game level or other mod's level has it.
 local function register(level)
-	local problem = RegisteredLevel.definition_problem(level.definition)
+	local problem = RegisteredLevel.validate(level.definition)
 
 	if problem then
 		mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name, problem)

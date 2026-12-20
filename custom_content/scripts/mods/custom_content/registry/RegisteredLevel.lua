@@ -99,7 +99,7 @@ local RegisteredLevel = {}
 RegisteredLevel.__index = RegisteredLevel
 
 -- Returns what's wrong with a level's definition, or nil if it has level_settings with the required fields.
-function RegisteredLevel.definition_problem(definition)
+function RegisteredLevel.validate(definition)
 	local level_settings = definition.level_settings
 
 	if type(level_settings) ~= "table" then
@@ -114,7 +114,7 @@ function RegisteredLevel.definition_problem(definition)
 end
 
 -- Returns a level's LevelSettings: the defaults, then its level_settings.
-function RegisteredLevel.settings(key, definition)
+function RegisteredLevel.build_level_settings(key, definition)
 	local settings = table.clone(DEFAULT_SETTINGS)
 
 	for field, value in pairs(definition.level_settings) do
@@ -134,11 +134,11 @@ function RegisteredLevel.new(level, game_table_lookups)
 		key = level.key,
 		mod = level.mod,
 		definition = level.definition,
-		settings = RegisteredLevel.settings(level.key, level.definition),
+		settings = RegisteredLevel.build_level_settings(level.key, level.definition),
 	}, RegisteredLevel)
 
-	self.achievements = self:_achievements()
-	self.network_names = self:_network_names(game_table_lookups)
+	self.achievements = self:_build_achievements()
+	self.network_names = self:_collect_network_names(game_table_lookups)
 	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
 	self.dialogue_lines = read_dialogue_lines(self.definition.dialogue)
 
@@ -149,7 +149,7 @@ end
 -- logs an error and returns an empty list. An achievement with parts (requirements) has as its goal the number of its
 -- parts. The statistic is named with the mod's name, the level's and the achievement's id. No two loaded mods have the
 -- same name, and the name is the same in a Toolcenter test run, so a level can write it in its flow.
-function RegisteredLevel:_achievements()
+function RegisteredLevel:_build_achievements()
 	local owner_name = self.mod:get_name()
 	local achievements = {}
 	local ids = {}
@@ -188,7 +188,7 @@ end
 
 -- Collects the names the level adds to each network lookup. It logs an error for a lookup that levels can't add to.
 -- The names in its game_tables go in the lookup that game_table_lookups gives for each key.
-function RegisteredLevel:_network_names(game_table_lookups)
+function RegisteredLevel:_collect_network_names(game_table_lookups)
 	local definition = self.definition
 	local settings = self.settings
 	local names = {}
@@ -250,7 +250,7 @@ function RegisteredLevel:_network_names(game_table_lookups)
 end
 
 -- Returns the level's achievement with this id, or nil.
-function RegisteredLevel:achievement(id)
+function RegisteredLevel:find_achievement(id)
 	for _, achievement in ipairs(self.achievements) do
 		if achievement.id == id then
 			return achievement
@@ -259,7 +259,7 @@ function RegisteredLevel:achievement(id)
 end
 
 -- Returns an achievement's part with this id, or nil.
-function RegisteredLevel:achievement_part(achievement, part_id)
+function RegisteredLevel:find_achievement_part(achievement, part_id)
 	for _, part in ipairs(achievement.requirements or {}) do
 		if part.id == part_id then
 			return part
