@@ -141567,6 +141567,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/spawners/spawner_invis_wall_climb_10"
 		}
 		{
@@ -141604,6 +141606,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/spawners/spawner_invis_wall_climb_10"
 		}
@@ -142127,6 +142131,124 @@ editor_metadata = {
 }
 flow = {
 	nodes = [
+		{
+			id = "70e10000-0000-4000-8000-000000000119"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "70e10000-0000-4000-8000-000000000041:0"
+						node = "70e10000-0000-4000-8000-000000000041"
+					}
+				]
+			}
+			type = "relay"
+			variable_values = {
+				enabled = null
+				start_enabled = true
+			}
+		}
+		{
+			id = "70e10000-0000-4000-8000-000000000112"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "70e10000-0000-4000-8000-000000000117:0"
+						node = "70e10000-0000-4000-8000-000000000117"
+					}
+				]
+			}
+			type = "once"
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "70e10000-0000-4000-8000-000000000117"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "seal_the_deal_start"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "70e10000-0000-4000-8000-000000000118"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "seal_the_deal_end"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
 		{
 			id = "70e10000-0000-4000-8000-000000000108"
 			out_events = {
@@ -143234,11 +143356,6 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000902:0"
 						node = "70e10000-0000-4000-8000-000000000902"
 					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000903:0"
-						node = "70e10000-0000-4000-8000-000000000903"
-					}
 				]
 			}
 			type = "once"
@@ -143519,6 +143636,11 @@ flow = {
 						event = 0
 						id = "70e10000-0000-4000-8000-000000000106:0"
 						node = "70e10000-0000-4000-8000-000000000106"
+					}
+					{
+						event = 0
+						id = "70e10000-0000-4000-8000-000000000112:0"
+						node = "70e10000-0000-4000-8000-000000000112"
 					}
 				]
 			}
@@ -143846,6 +143968,11 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000107:0"
 						node = "70e10000-0000-4000-8000-000000000107"
 					}
+					{
+						event = 0
+						id = "70e10000-0000-4000-8000-000000000112:0"
+						node = "70e10000-0000-4000-8000-000000000112"
+					}
 				]
 			}
 			type = "delay"
@@ -143911,8 +144038,8 @@ flow = {
 				touched = [
 					{
 						event = 0
-						id = "70e10000-0000-4000-8000-000000000041:0"
-						node = "70e10000-0000-4000-8000-000000000041"
+						id = "70e10000-0000-4000-8000-000000000119:0"
+						node = "70e10000-0000-4000-8000-000000000119"
 					}
 					{
 						event = 1
@@ -143964,8 +144091,8 @@ flow = {
 				touched = [
 					{
 						event = 0
-						id = "70e10000-0000-4000-8000-000000000041:0"
-						node = "70e10000-0000-4000-8000-000000000041"
+						id = "70e10000-0000-4000-8000-000000000119:0"
+						node = "70e10000-0000-4000-8000-000000000119"
 					}
 					{
 						event = 1
@@ -144017,8 +144144,8 @@ flow = {
 				touched = [
 					{
 						event = 0
-						id = "70e10000-0000-4000-8000-000000000041:0"
-						node = "70e10000-0000-4000-8000-000000000041"
+						id = "70e10000-0000-4000-8000-000000000119:0"
+						node = "70e10000-0000-4000-8000-000000000119"
 					}
 					{
 						event = 1
@@ -144070,8 +144197,8 @@ flow = {
 				touched = [
 					{
 						event = 0
-						id = "70e10000-0000-4000-8000-000000000041:0"
-						node = "70e10000-0000-4000-8000-000000000041"
+						id = "70e10000-0000-4000-8000-000000000119:0"
+						node = "70e10000-0000-4000-8000-000000000119"
 					}
 					{
 						event = 1
@@ -144123,8 +144250,8 @@ flow = {
 				touched = [
 					{
 						event = 0
-						id = "70e10000-0000-4000-8000-000000000041:0"
-						node = "70e10000-0000-4000-8000-000000000041"
+						id = "70e10000-0000-4000-8000-000000000119:0"
+						node = "70e10000-0000-4000-8000-000000000119"
 					}
 					{
 						event = 1
@@ -144176,8 +144303,8 @@ flow = {
 				touched = [
 					{
 						event = 0
-						id = "70e10000-0000-4000-8000-000000000041:0"
-						node = "70e10000-0000-4000-8000-000000000041"
+						id = "70e10000-0000-4000-8000-000000000119:0"
+						node = "70e10000-0000-4000-8000-000000000119"
 					}
 					{
 						event = 1
@@ -144332,6 +144459,11 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000050:0"
 						node = "70e10000-0000-4000-8000-000000000050"
 					}
+					{
+						event = 0
+						id = "70e10000-0000-4000-8000-000000000118:0"
+						node = "70e10000-0000-4000-8000-000000000118"
+					}
 				]
 			}
 			type = "compare_node"
@@ -144457,6 +144589,41 @@ flow = {
 						event = 0
 						id = "70e10000-0000-4000-8000-000000000048:0"
 						node = "70e10000-0000-4000-8000-000000000048"
+					}
+					{
+						event = 2
+						id = "70e10000-0000-4000-8000-000000000119:2"
+						node = "70e10000-0000-4000-8000-000000000119"
+					}
+					{
+						event = 1
+						id = "195c6c1a-dd1a-432e-8818-1c500d892d78:1"
+						node = "195c6c1a-dd1a-432e-8818-1c500d892d78"
+					}
+					{
+						event = 1
+						id = "87d43378-5a46-422f-9063-bb7c2d6f5dae:1"
+						node = "87d43378-5a46-422f-9063-bb7c2d6f5dae"
+					}
+					{
+						event = 1
+						id = "ed4945b7-f136-4dbf-953d-7c8025726dc1:1"
+						node = "ed4945b7-f136-4dbf-953d-7c8025726dc1"
+					}
+					{
+						event = 1
+						id = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97:1"
+						node = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97"
+					}
+					{
+						event = 1
+						id = "eb1dbc19-7663-4908-b090-67a2103ef55b:1"
+						node = "eb1dbc19-7663-4908-b090-67a2103ef55b"
+					}
+					{
+						event = 1
+						id = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2:1"
+						node = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2"
 					}
 				]
 			}
@@ -146165,116 +146332,6 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				argument1 = "magnus_tower_seeing_gate"
-				argument1_name = "item_tag"
-				argument2 = null
-				argument2_name = null
-				argument3 = null
-				argument3_name = null
-				concept = "seen_item"
-				identifier = null
-				source = null
-			}
-			variables = [
-				{
-					name = "argument1"
-					type = "string"
-				}
-				{
-					name = "argument1_name"
-					type = "string"
-				}
-				{
-					name = "argument2"
-					type = "string"
-				}
-				{
-					name = "argument2_name"
-					type = "string"
-				}
-				{
-					name = "argument3"
-					type = "string"
-				}
-				{
-					name = "argument3_name"
-					type = "string"
-				}
-				{
-					name = "concept"
-					type = "string"
-				}
-				{
-					name = "identifier"
-					type = "string"
-				}
-				{
-					name = "source"
-					type = "unit"
-				}
-			]
-		}
-		{
-			id = "70e10000-0000-4000-8000-000000000903"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000904:0"
-						node = "70e10000-0000-4000-8000-000000000904"
-					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 5
-			}
-		}
-		{
-			flow_nodes_resource = "global"
-			id = "70e10000-0000-4000-8000-000000000904"
-			in_variables = {
-				argument1 = {
-					type = "string"
-				}
-				argument1_name = {
-					type = "string"
-				}
-				argument2 = {
-					type = "string"
-				}
-				argument2_name = {
-					type = "string"
-				}
-				argument3 = {
-					type = "string"
-				}
-				argument3_name = {
-					type = "string"
-				}
-				concept = {
-					type = "string"
-				}
-				identifier = {
-					type = "string"
-				}
-				source = {
-					node = "70e10000-0000-4000-8000-000000000901"
-					type = "unit"
-					variable = "playerunit"
-				}
-			}
-			name = "Trigger Dialogue Event"
-			query = false
-			return_values = [
-			]
-			type = "custom_script_node"
-			variable_values = {
-				argument1 = "magnus_tower_finding_explosives"
 				argument1_name = "item_tag"
 				argument2 = null
 				argument2_name = null

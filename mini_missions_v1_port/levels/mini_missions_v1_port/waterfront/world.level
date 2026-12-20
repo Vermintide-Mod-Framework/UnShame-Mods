@@ -497409,8 +497409,8 @@ flow = {
 					}
 					{
 						event = 0
-						id = "a516363d-b72e-52ea-b2c7-6960f51ad684:0"
-						node = "a516363d-b72e-52ea-b2c7-6960f51ad684"
+						id = "70e10000-0000-4000-8000-000000000301:0"
+						node = "70e10000-0000-4000-8000-000000000301"
 					}
 				]
 			}
@@ -506536,8 +506536,8 @@ flow = {
 						node = "433a4056-0bbe-529e-a6a3-fe0b65ef56e2"
 					}
 					{
-						event = 5
-						id = "a516363d-b72e-52ea-b2c7-6960f51ad684:5"
+						event = 0
+						id = "a516363d-b72e-52ea-b2c7-6960f51ad684:0"
 						node = "a516363d-b72e-52ea-b2c7-6960f51ad684"
 					}
 				]
@@ -510225,43 +510225,92 @@ flow = {
 			}
 		}
 		{
+			flow_nodes_resource = "global"
 			id = "a516363d-b72e-52ea-b2c7-6960f51ad684"
-			in_event_index = [
-				"End Mission"
-				"lua_mission_complete"
-				"lua_mission_failed"
-				"lua_mission_started"
-				"lua_reset_mission"
-				"Start Mission"
-				"Update Mission"
-			]
 			in_variables = {
-				client_may_start = {
-					type = "bool"
-				}
-				mission_name = {
+				event_type = {
 					type = "string"
 				}
-				only_once = {
-					type = "bool"
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
 				}
 			}
-			out_event_index = [
-				"Mission Complete"
-				"Mission Failed"
-				"Mission Started"
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
 			]
-			type = "level_unit"
+			type = "custom_script_node"
 			variable_values = {
-				client_may_start = null
-				mission_is_started = null
-				mission_name = "waterfront_speed_run"
-				only_once = null
-				set_unit = {
-					id = "802091d4-05e6-5421-88b8-cbbba67a130a"
-				}
-				unit = null
+				event_type = "waterfront_coordinated_assault_start"
+				new_seed = null
+				origin_unit = null
+				seed = null
 			}
+			variables = [
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "70e10000-0000-4000-8000-000000000301"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "waterfront_coordinated_assault_end"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
 		}
 		{
 			id = "b34ca041-8d63-46b5-ad00-26e588f2137f"

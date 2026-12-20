@@ -10160,7 +10160,7 @@ editor_metadata = {
 	Prototypes = [
 	]
 	Scatter = {
-		Dirty = true
+		Dirty = false
 		PoolSettings = {
 			"levels/mini_missions_v1_port/well_watch/scatter/scatter_0439ebdb7473f7a4" = {
 				ScaleFadeMethod = {
