@@ -56,14 +56,11 @@ mod:network_register("missions", function (sender, is_first_part, mission_list)
 	missions_by_peer[sender] = missions
 end)
 
+-- VMF calls on_user_left on every level change too, so a list stays until its player sends a new one.
 mod.on_user_joined = function (player)
 	for i, part in ipairs(own_mission_parts()) do
 		mod:network_send("missions", player.peer_id, i == 1, part)
 	end
-end
-
-mod.on_user_left = function (player)
-	missions_by_peer[player.peer_id] = nil
 end
 
 -- Votes

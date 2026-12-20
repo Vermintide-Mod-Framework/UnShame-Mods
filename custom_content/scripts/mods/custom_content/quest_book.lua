@@ -235,18 +235,14 @@ local function setup()
 	add_to_achievement_manager()
 end
 
--- The part of the Custom Missions category to pick once the book has opened, when this mod opened it for a level's
--- group
-local part_to_open
-
-mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
-	local result = func(self, ...)
+mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, params, ...)
+	local tab_state = params and type(params.start_state) == "table" and params.start_state[2]
+	local part_index = tab_state and tab_state.custom_content_part
+	local result = func(self, params, ...)
 
 	-- The book opens at the category's first part, so this switches to the level's part.
-	if part_to_open then
-		self:_on_tab_list_pressed(part_to_open, true)
-
-		part_to_open = nil
+	if part_index then
+		self:_on_tab_list_pressed(part_index, true)
 	end
 
 	return result
@@ -490,14 +486,13 @@ local function open(level_key)
 		return
 	end
 
-	part_to_open = part_index
-
+	-- The hero view passes menu_sub_state_name to the achievements view as start_state
 	Managers.ui:handle_transition("hero_view_force", {
 		menu_state_name = "achievements",
 		use_fade = true,
 		menu_sub_state_name = {
 			{ layout_name = "achievements" },
-			{ tab_index = category_index },
+			{ tab_index = category_index, custom_content_part = part_index },
 		},
 	})
 end
