@@ -39,17 +39,6 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- the mod gave it.
 mod._registered_levels = {}
 
-local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
-
--- The levels mods add with mod.levels, in order
-local added_levels = {}
-
--- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
--- before the mods that add levels.
-mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = ModLevels.new(self, added_levels)
-end)
-
 -- Returns the map name of a level's group, or its mod's name if it has no group.
 mod._group_name = function (entry)
 	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
@@ -408,13 +397,29 @@ end
 -- Puts a level in LevelSettings as soon as its mod adds it, or updates it. The game reads the starting level's
 -- settings while it boots, before all mods have loaded, and a mod can make one of its levels the starting level, as the
 -- Red Moon Inn does. The level is set up fully once all mods have loaded.
-mod._add_early_settings = function (level)
+local function add_early_settings(level)
 	if definition_problem(level.definition) then
 		return
 	end
 
 	LevelSettings[level.key] = level_settings(level.key, level.definition)
 end
+
+local function remove_early_settings(level)
+	LevelSettings[level.key] = nil
+end
+
+local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
+
+-- Each mod's levels, in the order the mods loaded
+local all_mod_levels = {}
+
+-- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
+-- before the mods that add levels.
+mod:hook_safe(VMFMod, "init", function (self)
+	self.levels = ModLevels.new(self, add_early_settings, remove_early_settings)
+	all_mod_levels[#all_mod_levels + 1] = self.levels
+end)
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
@@ -658,6 +663,7 @@ local function register(level)
 
 	LevelSettings[level_key] = settings
 	mod._registered_levels[level_key] = entry
+	level.achievements = entry.achievements or {}
 	add_statistics(level_key)
 
 	for _, achievement in ipairs(entry.achievements or {}) do
@@ -707,8 +713,12 @@ end
 local function register_all()
 	set_up_hordes()
 
-	for _, level in ipairs(added_levels) do
-		register(level)
+	for _, mod_levels in ipairs(all_mod_levels) do
+		mod_levels:close()
+
+		for _, level in ipairs(mod_levels:levels()) do
+			register(level)
+		end
 	end
 end
 

@@ -1,6 +1,7 @@
 local mod = get_mod("custom_content")
 
--- A level from mod.levels. It holds its name, key, mod and definition.
+-- A level from mod.levels. It holds its name, key, mod and definition, and once it's registered, its achievements with
+-- their statistics.
 local Level = {}
 
 Level.__index = Level
@@ -12,14 +13,13 @@ function Level.new(owner, name, definition)
 		key = tostring(owner:get_internal_data("workshop_id")) .. "_" .. name,
 		mod = owner,
 		definition = definition,
+		achievements = {},
 	}, Level)
 end
 
 -- Returns the level's achievement with this id, or logs an error.
 function Level:_achievement(id)
-	local entry = mod._registered_levels[self.key]
-
-	for _, level_achievement in ipairs(entry and entry.achievements or {}) do
+	for _, level_achievement in ipairs(self.achievements) do
 		if level_achievement.id == id then
 			return level_achievement
 		end
