@@ -1,27 +1,5 @@
 local mod = get_mod("custom_content")
 
--- These defaults suit a level whose resources come with its mod, in the mod's own package or in its package field. So
--- the level loads no game packages unless it lists them.
-local DEFAULT_SETTINGS = {
-	-- The game gives its own levels this when it starts. The loading screen picks its music by it.
-	mechanism = "adventure",
-	packages = {},
-	level_particle_effects = {},
-	level_screen_effects = {},
-	knocked_down_setting = "knocked_down",
-	player_aux_bus_name = "environment_reverb_outside",
-	source_aux_bus_name = "environment_reverb_outside_source",
-	environment_state = "exterior",
-	ambient_sound_event = "silent_default_world_sound",
-	locations = {},
-	level_image = "level_image_any",
-	loading_ui_package_name = "loading_screen_1",
-	description_text = "custom_content_empty",
-}
-
--- The LevelSettings fields every level needs
-local REQUIRED_SETTINGS = { "level_name", "display_name" }
-
 -- Loadout lookups. Levels never add to these.
 local LOADOUT_LOOKUPS = {
 	traits = true,
@@ -98,34 +76,6 @@ local RegisteredLevel = {}
 
 RegisteredLevel.__index = RegisteredLevel
 
--- Returns what's wrong with a level's definition, or nil if it has level_settings with the required fields.
-function RegisteredLevel.validate(definition)
-	local level_settings = definition.level_settings
-
-	if type(level_settings) ~= "table" then
-		return "no level_settings table"
-	end
-
-	for _, field in ipairs(REQUIRED_SETTINGS) do
-		if level_settings[field] == nil then
-			return string.format("no '%s' in level_settings", field)
-		end
-	end
-end
-
--- Returns a level's LevelSettings: the defaults, then its level_settings.
-function RegisteredLevel.build_level_settings(key, definition)
-	local settings = table.clone(DEFAULT_SETTINGS)
-
-	for field, value in pairs(definition.level_settings) do
-		settings[field] = value
-	end
-
-	settings.level_id = key
-
-	return settings
-end
-
 -- Makes the record of a level whose definition has no problem. game_table_lookups maps each game_tables key to the
 -- network lookup its names go in.
 function RegisteredLevel.new(level, game_table_lookups)
@@ -134,7 +84,7 @@ function RegisteredLevel.new(level, game_table_lookups)
 		key = level.key,
 		mod = level.mod,
 		definition = level.definition,
-		settings = RegisteredLevel.build_level_settings(level.key, level.definition),
+		settings = level:_build_level_settings(),
 	}, RegisteredLevel)
 
 	self.achievements = self:_build_achievements()

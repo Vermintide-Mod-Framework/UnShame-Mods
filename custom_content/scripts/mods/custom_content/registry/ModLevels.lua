@@ -1,7 +1,6 @@
 local mod = get_mod("custom_content")
 
 local Level = mod:dofile("scripts/mods/custom_content/registry/Level")
-local RegisteredLevel = mod:dofile("scripts/mods/custom_content/registry/RegisteredLevel")
 
 -- A mod's levels, as mod.levels. Levels can be added, changed and removed until it's closed.
 local ModLevels = {}
@@ -22,11 +21,11 @@ end
 -- the starting level's settings while it boots, before all mods have loaded, and a mod can make one of its levels the
 -- starting level. The level is set up fully once all mods have loaded.
 function ModLevels:_put_settings(level)
-	if RegisteredLevel.validate(level.definition) then
+	if level:_validate() then
 		return
 	end
 
-	LevelSettings[level.key] = RegisteredLevel.build_level_settings(level.key, level.definition)
+	LevelSettings[level.key] = level:_build_level_settings()
 end
 
 -- Stops the levels from being added, changed or removed.
