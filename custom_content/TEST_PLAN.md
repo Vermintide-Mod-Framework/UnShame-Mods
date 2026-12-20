@@ -9,12 +9,12 @@ A session is one sitting with one set of mods and players.
 | Name here | Has |
 | --- | --- |
 | **Everything** | Custom Missions, Mini-Missions, Sealed Gates (Example Mission) |
-| **Mini only** | Custom Missions, Mini-Missions |
+| **Ports** | Custom Missions, Mini-Missions |
 | **No missions** | Custom Missions only |
 | **No mod** | The modded realm without Custom Missions |
 
 Mini-Missions has Well Watch and Waterfront. Sealed Gates (Example Mission) has Sealed Gates. So Sealed Gates is a
-mission that Mini only doesn't have, and Well Watch is one that both Everything and Mini only have.
+mission that Ports doesn't have, and Well Watch is one that both Everything and Ports have.
 
 ## The logs
 
@@ -27,7 +27,7 @@ mission that Mini only doesn't have, and Well Watch is one that both Everything 
 
 ## Session 1: the host has more missions than the client
 
-**Host:** Everything. **Client:** Mini only.
+**Host:** Everything. **Client:** Ports.
 
 ### 1.1 Finding the host
 
@@ -151,7 +151,7 @@ mission that Mini only doesn't have, and Well Watch is one that both Everything 
 
 ## Session 2: the client has more missions than the host
 
-**Host:** Mini only. **Client:** Everything.
+**Host:** Ports. **Client:** Everything.
 
 ### 2.1 Joining
 
@@ -254,12 +254,12 @@ mission that Mini only doesn't have, and Well Watch is one that both Everything 
 
 ### 6.1 A client starts a mission another client doesn't have
 
-**Host:** Everything. **Clients:** one Everything, one Mini only.
+**Host:** Everything. **Clients:** one Everything, one Ports.
 
 1. The Everything client picks Sealed Gates and presses Play.
 
 - [ ] No vote starts.
-- [ ] The client who started it gets the pop-up naming the Mini only client.
+- [ ] The client who started it gets the pop-up naming the Ports client.
 
 ### 6.2 The host leaves in the keep
 
@@ -273,7 +273,7 @@ mission that Mini only doesn't have, and Well Watch is one that both Everything 
 
 ### 6.3 A host's join is refused
 
-**Host:** Mini only, with a Mini only client, in the keep. **Third player:** Everything, hosting Sealed Gates.
+**Host:** Ports, with a Ports client, in the keep. **Third player:** Everything, hosting Sealed Gates.
 
 1. Host: join the third player from the friends list.
 2. Host: pick Well Watch and press Play.
@@ -342,7 +342,7 @@ In a mode that votes for the next level:
 
 ### 8.4 An invite accepted with the game closed
 
-**Host:** Everything, on Sealed Gates. **Client:** Mini only, with the game closed.
+**Host:** Everything, on Sealed Gates. **Client:** Ports, with the game closed.
 
 1. Host: invite the client.
 2. Client: accept the invite in Steam, so the game starts.
@@ -359,7 +359,7 @@ each player has. 9.2 is here to see what happens.
 
 ### 9.1 The client reloads
 
-**Host:** Mini only. **Client:** Everything, in the host's keep.
+**Host:** Ports. **Client:** Everything, in the host's keep.
 
 1. Client: reload the mods.
 2. Client: vote for Well Watch.
@@ -368,7 +368,7 @@ Well Watch loads for both. The client's log says "Custom levels follow the host'
 
 ### 9.2 The host reloads
 
-**Host:** Everything. **Client:** Mini only, in the host's keep.
+**Host:** Everything. **Client:** Ports, in the host's keep.
 
 1. Host: reload the mods.
 2. Host: pick Well Watch and press Play.
@@ -410,7 +410,7 @@ flow counts them as in play.
 
 ### 10.2 Coordinated Assault
 
-**Host:** Everything. **Client:** Mini only. On Champion.
+**Host:** Everything. **Client:** Ports. On Champion.
 
 1. Play Waterfront. Host: `/waterfront_objective shipyard`, then `/waterfront_objective warehouse` within 45 seconds.
 2. Win.
@@ -420,7 +420,7 @@ flow counts them as in play.
 
 ### 10.3 Not On Your Watch and None the Wiser
 
-**Host:** Everything. **Client:** Mini only. On Champion.
+**Host:** Everything. **Client:** Ports. On Champion.
 
 1. Win Well Watch with both wells standing.
 2. Win Waterfront without a patrol noticing anyone.
