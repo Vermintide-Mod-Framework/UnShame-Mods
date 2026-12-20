@@ -64,10 +64,6 @@ local AREA_SETTINGS = {
 	exclude_from_area_selection = true,
 }
 
-for _, text_id in ipairs({ "custom_content_area_name", "custom_content_area_description", "custom_content_empty" }) do
-	mod._add_text(text_id, mod)
-end
-
 -- Returns the keys of the levels shown on the map.
 local function visible_levels()
 	local level_keys = {}

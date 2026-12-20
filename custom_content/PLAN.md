@@ -144,8 +144,11 @@ declares levels, this mod adds every text of its file to the game with `Localiza
 the table `Localize` checks before the game's strings files (the game puts the store's texts there). So its missions'
 and locations' texts work too. Each text is picked as VMF picks it: the player's language, else English. This mod
 gets each file's table by hooking `vmf.initialize_mod_localization`, as it loads before the level mods. The options menu
-makes a new localization manager on a language change, so the texts are added to it again. Until 2026-12-20 a hook on
-`LocalizationManager._base_lookup` searched the mods' files on every `Localize` call; the user had it replaced.
+makes a new localization manager on a language change, so the texts are added to it again. This mod's own file is
+added whole when it loads, and each level mod's name gets a text id (`custom_content_mod_name_<mod>`) for the map
+group of a mod without `group`, which Okri's Challenges names its part with. Until 2026-12-20 a hook on
+`LocalizationManager._base_lookup` searched the mods' files on every `Localize` call, and this mod added its own texts
+one id at a time and made up the book's part names at runtime; the user had both replaced.
 
 - `loading_screen`: the material of the level's own loading screen, which the level mod's package has. This mod hooks
   the loading view to show it.

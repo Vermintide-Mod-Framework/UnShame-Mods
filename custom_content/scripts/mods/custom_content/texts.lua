@@ -15,7 +15,7 @@ end)
 -- Every text this mod has added, by text id
 local added_texts = {}
 
-local function add_texts(texts)
+local function append(texts)
 	for text_id, text in pairs(texts) do
 		added_texts[text_id] = text
 	end
@@ -23,28 +23,31 @@ local function add_texts(texts)
 	Managers.localizer:append_backend_localizations(texts)
 end
 
+-- Returns each text of a mod's localization table in the player's language, by text id
+local function resolve(owner, localization_table)
+	local texts = {}
+
+	for text_id in pairs(localization_table) do
+		texts[text_id] = vmf.quick_localize(owner, text_id)
+	end
+
+	return texts
+end
+
 -- The options menu makes a new localization manager when the language changes, so the texts are added to it again
 mod:hook_safe(LocalizationManager, "init", function (self)
 	self:append_backend_localizations(added_texts)
 end)
 
--- Adds a text from a mod's localization file
-mod._add_text = function (text_id, owner)
-	add_texts({ [text_id] = vmf.quick_localize(owner, text_id) })
+-- The text id of a level mod's name, for a map group without a text id of its own
+mod._mod_name_text_id = function (owner)
+	return "custom_content_mod_name_" .. owner:get_name()
 end
 
--- Adds every text in a level mod's localization file
-mod._add_level_mod_texts = function (owner)
-	local texts = {}
-
-	for text_id in pairs(localization_tables[owner:get_name()] or {}) do
-		texts[text_id] = vmf.quick_localize(owner, text_id)
-	end
-
-	add_texts(texts)
+-- Adds every text in a level mod's localization file, and the mod's name
+mod._add_mod_texts = function (owner)
+	append(resolve(owner, localization_tables[owner:get_name()] or {}))
+	append({ [mod._mod_name_text_id(owner)] = owner:get_readable_name() })
 end
 
--- Adds a text this mod makes while the game runs, such as the name of a part of Okri's Challenges
-mod._set_text = function (text_id, text)
-	add_texts({ [text_id] = text })
-end
+append(resolve(mod, mod:dofile("scripts/mods/custom_content/custom_content_localization")))

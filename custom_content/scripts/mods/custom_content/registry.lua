@@ -92,6 +92,7 @@ mod._level_groups = function (level_keys)
 		if not group then
 			group = {
 				name = mod._group_name(entry),
+				text_id = entry.group or mod._mod_name_text_id(entry.owner),
 				-- Orders groups with the same name
 				id = entry.group or entry.owner:get_name(),
 				level_keys = {},
@@ -796,7 +797,7 @@ local function register(owner, declared_key, declared)
 		Missions[name] = mission
 	end
 
-	mod._add_level_mod_texts(owner)
+	mod._add_mod_texts(owner)
 
 	-- A picture of the mod's own is given to every renderer that draws mission pictures. Without its material, a
 	-- renderer crashes when it draws the picture.

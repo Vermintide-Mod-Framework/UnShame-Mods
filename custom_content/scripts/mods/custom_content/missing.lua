@@ -6,18 +6,6 @@ local mod = get_mod("custom_content")
 -- a mission they don't have, and a client leaves if the host loads one anyway.
 
 local JOIN_FAILED_REASON = "custom_mission_missing"
-local JOIN_FAILED_TEXT = "matchmaking_status_join_game_failed_" .. JOIN_FAILED_REASON
-
-local TEXT_IDS = {
-	JOIN_FAILED_TEXT,
-	"custom_content_join_failed_popup",
-	"custom_content_vote_refused",
-	"custom_content_host_lacks_mission",
-}
-
-for _, text_id in ipairs(TEXT_IDS) do
-	mod._add_text(text_id, mod)
-end
 
 -- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
 local missions_by_peer = {}

@@ -205,13 +205,8 @@ local function setup()
 			end
 		end
 
-		-- The book looks a part's name up as a text id, and a group's name is a text already
-		local text_id = "custom_content_book_group_" .. i
-
-		mod._set_text(text_id, group.name)
-
 		sub_categories[#sub_categories + 1] = {
-			name = text_id,
+			name = group.text_id,
 			sorting = i,
 			type = "achievements",
 			level_keys = group.level_keys,
