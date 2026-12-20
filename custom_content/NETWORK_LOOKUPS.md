@@ -1,7 +1,7 @@
 # The game's network lookups
 
 Paths to game code are relative to the game's `scripts` folder. How this mod keeps the lookups in step is in its
-`PLAN.md` (part 2) and `scripts/mods/custom_content/Lookups.lua`.
+`PLAN.md` (part 2) and `scripts/mods/custom_content/parts/Lookups.lua`.
 
 ## What they are
 
