@@ -27,7 +27,7 @@ function ModLevels:add(name, definition)
 	local level = Level.new(self._mod, name, definition)
 
 	self._levels[name] = level
-	self._registry.level_added(level)
+	self._registry.add_level(level)
 
 	return level
 end

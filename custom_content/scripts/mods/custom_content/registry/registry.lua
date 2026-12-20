@@ -5,9 +5,12 @@ local mod = get_mod("custom_content")
 
 local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
 local RegisteredLevel = mod:dofile("scripts/mods/custom_content/registry/RegisteredLevel")
-local statistics = mod:dofile("scripts/mods/custom_content/registry/statistics")
+local statistics = mod:dofile("scripts/mods/custom_content/statistics")
 local achievements = mod:dofile("scripts/mods/custom_content/achievements/achievements")
 local game_tables = mod:dofile("scripts/mods/custom_content/game_tables")
+local pictures = mod:dofile("scripts/mods/custom_content/pictures")
+
+local registry = {}
 
 -- The registered levels' records by key
 mod._registered_levels = {}
@@ -18,31 +21,30 @@ local added_records = {}
 -- Whether all mods have loaded, after which levels can't be added
 local closed = false
 
--- What each mod's levels tell the registry
-local level_additions = {
-	is_closed = function ()
-		return closed
-	end,
-	level_added = function (level)
-		local record, definition_error = RegisteredLevel.new(level, game_tables.lookups)
+-- Whether levels can no longer be added
+function registry.is_closed()
+	return closed
+end
 
-		if not record then
-			mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name, definition_error)
-			return
-		end
+-- Makes the record of a level a mod adds, or logs what's wrong with its definition. The level's settings go in
+-- LevelSettings at once: the game reads the starting level's settings while it boots, before all mods have loaded, and
+-- a mod can make one of its levels the starting level.
+function registry.add_level(level)
+	local record, definition_error = RegisteredLevel.new(level, game_tables.lookups)
 
-		added_records[#added_records + 1] = record
+	if not record then
+		mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name, definition_error)
+		return
+	end
 
-		-- The game reads the starting level's settings while it boots, before all mods have loaded, and a mod can make
-		-- one of its levels the starting level.
-		LevelSettings[record.key] = record.settings
-	end,
-}
+	added_records[#added_records + 1] = record
+	LevelSettings[record.key] = record.settings
+end
 
 -- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
 -- before the mods that add levels.
 mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = ModLevels.new(self, level_additions)
+	self.levels = ModLevels.new(self, registry)
 end)
 
 -- Adds a level's record to the game. Its key starts with its mod's Workshop id, so no game level or other mod's level
@@ -64,7 +66,7 @@ local function register(record)
 	end
 
 	mod._add_mod_texts(owner)
-	mod._pictures.add_level_pictures(record)
+	pictures.add_level_pictures(record)
 
 	-- Adds the level's terror events and random chunks.
 	if declared.terror_events then
@@ -99,7 +101,7 @@ local function register(record)
 end
 
 -- Sets up the hordes and registers the levels that mods added with mod.levels.
-local function register_all()
+function registry.register_all()
 	game_tables.set_up_hordes()
 	closed = true
 
@@ -108,6 +110,9 @@ local function register_all()
 	end
 end
 
-return {
-	register_all = register_all,
-}
+-- Gives the registered levels the game's pictures while the mods reload, as their own pictures are unloaded then.
+function registry.unload()
+	pictures.use_game_pictures()
+end
+
+return registry

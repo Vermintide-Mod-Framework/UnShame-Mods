@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local level_keys = mod:dofile("scripts/mods/custom_content/registry/level_keys")
+local level_keys = mod:dofile("scripts/mods/custom_content/level_keys")
 
 -- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.

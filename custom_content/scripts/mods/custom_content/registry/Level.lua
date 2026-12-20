@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local level_keys = mod:dofile("scripts/mods/custom_content/registry/level_keys")
+local level_keys = mod:dofile("scripts/mods/custom_content/level_keys")
 
 -- A level that a mod added with mod.levels. It holds its name, key, mod and definition.
 local Level = {}
