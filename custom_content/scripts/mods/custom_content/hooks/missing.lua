@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local level_keys = require("scripts/mods/custom_content/level_keys")
+local level_keys = require("scripts/mods/custom_content/utils/level_keys")
 local registry = require("scripts/mods/custom_content/registry")
 
 -- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and

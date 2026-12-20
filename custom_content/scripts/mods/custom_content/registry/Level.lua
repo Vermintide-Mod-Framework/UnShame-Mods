@@ -1,6 +1,6 @@
 local mod = get_mod("custom_content")
 
-local level_keys = require("scripts/mods/custom_content/level_keys")
+local level_keys = require("scripts/mods/custom_content/utils/level_keys")
 local registry = require("scripts/mods/custom_content/registry")
 
 -- A level that a mod added with mod.levels. It holds its name, key, mod and definition.

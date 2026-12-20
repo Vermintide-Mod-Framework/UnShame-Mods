@@ -4,7 +4,7 @@ local mod = get_mod("custom_content")
 -- book opens.
 local outline = require("scripts/managers/achievements/achievements_outline")
 
-local level_groups = require("scripts/mods/custom_content/level_groups")
+local level_groups = require("scripts/mods/custom_content/utils/level_groups")
 local registry = require("scripts/mods/custom_content/registry")
 
 -- The category's name: "Custom Missions", as the map's area is named

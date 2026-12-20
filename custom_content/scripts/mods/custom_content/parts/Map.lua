@@ -1,7 +1,7 @@
 local mod = get_mod("custom_content")
 
-local level_keys = require("scripts/mods/custom_content/level_keys")
-local level_groups = require("scripts/mods/custom_content/level_groups")
+local level_keys = require("scripts/mods/custom_content/utils/level_keys")
+local level_groups = require("scripts/mods/custom_content/utils/level_groups")
 local registry = require("scripts/mods/custom_content/registry")
 
 local AREA_NAME = "workshop_levels"

@@ -2,7 +2,7 @@ local mod = get_mod("custom_content")
 
 local vmf = get_mod("VMF")
 
-local level_groups = require("scripts/mods/custom_content/level_groups")
+local level_groups = require("scripts/mods/custom_content/utils/level_groups")
 local registry = require("scripts/mods/custom_content/registry")
 
 -- Returns each text of a mod's localization table in the player's language, by text id
