@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- Adds the mission pictures and loading screens that levels have in their mods' packages.
 
 -- The files whose UI renderers draw mission pictures.
@@ -44,7 +46,7 @@ end
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
 		game_difficulty, optional_loading_ui_package_name, ...)
-	local record = mod._registered_levels[level_key]
+	local record = registered_levels[level_key]
 
 	if record and record.definition.loading_screen then
 		optional_loading_ui_package_name = record.definition.loading_screen
@@ -80,7 +82,7 @@ end
 -- until every mod has loaded again and they are added again. A menu opened in between would crash on a mod's own
 -- picture, so the levels get the game's pictures until then.
 local function use_game_pictures()
-	for level_key, record in pairs(mod._registered_levels) do
+	for level_key, record in pairs(registered_levels) do
 		local settings = LevelSettings[level_key]
 
 		if record.definition.level_image_material then

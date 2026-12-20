@@ -2,6 +2,8 @@ local mod = get_mod("custom_content")
 
 local level_keys = require("scripts/mods/custom_content/level_keys")
 local quest_book = require("scripts/mods/custom_content/quest_book")
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+local level_groups = require("scripts/mods/custom_content/level_groups")
 
 -- Shows the custom levels on the map. The area screen gets a Custom Missions tile to the right of the area grid, like
 -- the Campaign tile on the left. Its mission screen shows the levels in rows by group, four rows to a page.
@@ -71,68 +73,13 @@ local AREA_SETTINGS = {
 local function visible_levels()
 	local level_keys = {}
 
-	for level_key, level in pairs(mod._registered_levels) do
+	for level_key, level in pairs(registered_levels) do
 		if not level.definition.hidden then
 			level_keys[#level_keys + 1] = level_key
 		end
 	end
 
 	return level_keys
-end
-
--- Returns the map name of a level's group, or its mod's name if it has no group.
-mod._group_name = function (record)
-	return record.definition.group and Localize(record.definition.group) or record.mod:get_readable_name()
-end
-
--- Returns the groups of the given levels in map order. Each has a name and a list of level keys.
-mod._level_groups = function (level_keys)
-	local groups = {}
-	local by_key = {}
-
-	for _, level_key in ipairs(level_keys) do
-		local record = mod._registered_levels[level_key]
-		local group_text_id = record.definition.group
-		local key = group_text_id or record.mod
-		local group = by_key[key]
-
-		if not group then
-			group = {
-				name = mod._group_name(record),
-				text_id = group_text_id or mod._mod_name_text_id(record.mod),
-				-- Orders groups with the same name
-				id = group_text_id or record.mod:get_name(),
-				level_keys = {},
-			}
-			by_key[key] = group
-			groups[#groups + 1] = group
-		end
-
-		group.level_keys[#group.level_keys + 1] = level_key
-	end
-
-	table.sort(groups, function (a, b)
-		if a.name ~= b.name then
-			return a.name < b.name
-		end
-
-		return a.id < b.id
-	end)
-
-	for _, group in ipairs(groups) do
-		table.sort(group.level_keys, function (a, b)
-			local order_a = mod._registered_levels[a].definition.group_order or 0
-			local order_b = mod._registered_levels[b].definition.group_order or 0
-
-			if order_a ~= order_b then
-				return order_a < order_b
-			end
-
-			return a < b
-		end)
-	end
-
-	return groups
 end
 
 -- The material of the area's picture, which is in this mod's package, and the file that creates the renderer that draws
@@ -319,7 +266,7 @@ local function build_pages()
 	local pages = {}
 	local page
 
-	for _, group in ipairs(mod._level_groups(visible_levels())) do
+	for _, group in ipairs(level_groups.in_map_order(visible_levels())) do
 		local name = group.name
 		local level_keys = group.level_keys
 
@@ -534,7 +481,7 @@ end
 -- The game's mission window only shows the completed difficulty and "Completed With" for missions with loot
 -- objectives. Custom missions show them without the loot counters.
 mod:hook(StartGameWindowMissionSelectionConsole, "_setup_mission_data", function (func, self, level_settings, ...)
-	if not mod._registered_levels[level_settings.level_id] or level_settings.loot_objectives then
+	if not registered_levels[level_settings.level_id] or level_settings.loot_objectives then
 		return func(self, level_settings, ...)
 	end
 
@@ -571,7 +518,7 @@ end
 -- total the game's levels show: the most scraps a level counts (QuestSettings.scrap_count_level). One that spawns none
 -- gets no counter.
 mod:hook(StartGameWindowMissionSelectionConsole, "_calculate_paint_scrap_amount", function (func, self, level_settings)
-	if not mod._registered_levels[level_settings.level_id] then
+	if not registered_levels[level_settings.level_id] then
 		return func(self, level_settings)
 	end
 
@@ -589,7 +536,7 @@ end)
 -- their group's name where the act's name goes. The rest is the game's start function.
 -- The class is hooked by name, because the game only loads it with the end screens.
 mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous_completed_difficulty_index, ...)
-	local level = mod._registered_levels[level_key]
+	local level = registered_levels[level_key]
 
 	if not level then
 		return func(self, level_key, previous_completed_difficulty_index, ...)
@@ -601,7 +548,7 @@ mod:hook("ActPresentationUI", "start", function (func, self, level_key, previous
 	self._presentation_aborted = nil
 
 	widgets_by_name.level.content.icon = level_settings.level_image
-	widgets_by_name.act_title.content.text = mod._group_name(level)
+	widgets_by_name.act_title.content.text = level_groups.group_name(level)
 	widgets_by_name.level_title.content.text = Localize(level_settings.display_name)
 
 	local first_time_completed, difficulty_index_completed = self:_setup_level(nil, level_key,
@@ -905,7 +852,7 @@ end
 local function mod_page_workshop_id(window)
 	local level_key = window._selected_level_id
 
-	if not is_custom_area(window) or not level_key or not mod._registered_levels[level_key] then
+	if not is_custom_area(window) or not level_key or not registered_levels[level_key] then
 		return nil
 	end
 
@@ -917,7 +864,7 @@ end
 local function challenges_level_key(window)
 	local level_key = window._selected_level_id
 
-	if not is_custom_area(window) or not level_key or not mod._registered_levels[level_key] then
+	if not is_custom_area(window) or not level_key or not registered_levels[level_key] then
 		return nil
 	end
 

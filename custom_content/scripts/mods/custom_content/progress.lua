@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- Records what the player beat on custom missions with the game's own level completion code.
 --
 -- The statistics of custom missions have a database_name, so the game saves and loads them like its own.
@@ -14,7 +16,7 @@ end
 mod:hook(StatisticsUtil, "register_complete_level", function (func, statistics_db, ...)
 	local level_key = LevelHelper:current_level_settings().level_id
 
-	if not mod._registered_levels[level_key] then
+	if not registered_levels[level_key] then
 		return func(statistics_db, ...)
 	end
 
@@ -35,7 +37,7 @@ mod:hook(pickup_client, "stop", function (func, world, interactor_unit, interact
 	local pickup_extension = ScriptUnit.has_extension(interactable_unit, "pickup_system")
 	local pickup_settings = pickup_extension and pickup_extension:get_pickup_settings()
 
-	if not mod._registered_levels[level_key] or not pickup_settings or pickup_settings.type ~= "painting_scrap" then
+	if not registered_levels[level_key] or not pickup_settings or pickup_settings.type ~= "painting_scrap" then
 		return func(world, interactor_unit, interactable_unit, ...)
 	end
 
@@ -48,13 +50,13 @@ end)
 
 -- Returns a custom level by its key or by the name its mod gave it, or nil with why.
 local function find_level(name)
-	if mod._registered_levels[name] then
-		return mod._registered_levels[name]
+	if registered_levels[name] then
+		return registered_levels[name]
 	end
 
 	local found
 
-	for _, level in pairs(mod._registered_levels) do
+	for _, level in pairs(registered_levels) do
 		if level.name == name then
 			if found then
 				return nil, string.format("More than one mod has a level named %s. Give its key.", name)

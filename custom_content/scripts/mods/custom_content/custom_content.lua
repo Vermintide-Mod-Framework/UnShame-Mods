@@ -46,8 +46,6 @@ local mod = get_mod("custom_content")
 -- with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the
 -- local player.
 
-require("scripts/mods/custom_content/texts")
-
 local registry = require("scripts/mods/custom_content/registry/registry")
 local lookups = require("scripts/mods/custom_content/lookups")
 local quest_book = require("scripts/mods/custom_content/quest_book")

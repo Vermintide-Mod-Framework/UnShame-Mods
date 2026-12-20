@@ -6,6 +6,9 @@ local mod = get_mod("custom_content")
 -- book opens.
 local outline = require("scripts/managers/achievements/achievements_outline")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+local level_groups = require("scripts/mods/custom_content/level_groups")
+
 -- The category's name: "Custom Missions", as the map's area is named
 local CATEGORY_NAME = "custom_content_area_name"
 
@@ -131,13 +134,13 @@ end
 local function groups_with_achievements()
 	local level_keys = {}
 
-	for level_key, level in pairs(mod._registered_levels) do
+	for level_key, level in pairs(registered_levels) do
 		if not level.definition.hidden and #level.achievements > 0 then
 			level_keys[#level_keys + 1] = level_key
 		end
 	end
 
-	return mod._level_groups(level_keys)
+	return level_groups.in_map_order(level_keys)
 end
 
 -- One of the game's achievement templates for a custom achievement. Its id is the achievement's statistic, which this
@@ -184,7 +187,7 @@ local function setup()
 		local entries = {}
 
 		for _, level_key in ipairs(group.level_keys) do
-			local level = mod._registered_levels[level_key]
+			local level = registered_levels[level_key]
 
 			-- A level without its own picture uses a game picture, which is already an atlas texture.
 			local level_image = LevelSettings[level_key].level_image
@@ -457,7 +460,7 @@ local function challenge_counts(level_key)
 	end
 
 	local statistics_db = Managers.player:statistics_db()
-	local achievements = mod._registered_levels[level_key].achievements
+	local achievements = registered_levels[level_key].achievements
 	local completed = 0
 
 	for _, achievement in ipairs(achievements) do

@@ -9,11 +9,10 @@ local statistics = require("scripts/mods/custom_content/statistics")
 local achievements = require("scripts/mods/custom_content/achievements/achievements")
 local game_tables = require("scripts/mods/custom_content/game_tables")
 local pictures = require("scripts/mods/custom_content/pictures")
+local texts = require("scripts/mods/custom_content/texts")
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
 
 local registry = {}
-
--- The registered levels' records by key
-mod._registered_levels = {}
 
 -- The records of the levels mods add, in the order they were added
 local added_records = {}
@@ -65,7 +64,7 @@ local function register(record)
 		Missions[name] = mission
 	end
 
-	mod._add_mod_texts(owner)
+	texts.add_mod_texts(owner)
 	pictures.add_level_pictures(record)
 
 	-- Adds the level's terror events and random chunks.
@@ -95,7 +94,7 @@ local function register(record)
 	end
 
 	LevelSettings[level_key] = settings
-	mod._registered_levels[level_key] = record
+	registered_levels[level_key] = record
 	statistics.add_level(level_key)
 	achievements.add_to_game(record.achievements)
 end

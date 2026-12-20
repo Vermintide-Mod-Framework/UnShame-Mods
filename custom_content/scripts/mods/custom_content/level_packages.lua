@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- Loads a level's package field. It's a package of the level's mod with the level in it. vmb puts a mod's levels in
 -- such a package, so they only load when one of them is played.
 --
@@ -7,7 +9,7 @@ local mod = get_mod("custom_content")
 -- resource that isn't loaded yet, so the package is loaded after the game's packages for the level.
 
 local function level_package(level_key)
-	local level = mod._registered_levels[level_key]
+	local level = registered_levels[level_key]
 
 	if level and level.definition.package then
 		return level.mod, level.definition.package

@@ -1,6 +1,7 @@
 local mod = get_mod("custom_content")
 
 local level_keys = require("scripts/mods/custom_content/level_keys")
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
 
 -- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
 -- refuses votes for missions a player lacks. A client doesn't vote for a mission its host lacks. The lobby browser
@@ -20,7 +21,7 @@ local function own_mission_parts()
 	local parts = {}
 	local part = ""
 
-	for level_key in pairs(mod._registered_levels) do
+	for level_key in pairs(registered_levels) do
 		if part ~= "" and #part + 1 + #level_key > MAX_PART_LENGTH then
 			parts[#parts + 1] = part
 			part = ""
@@ -75,7 +76,7 @@ end
 mod:hook("VoteManager", "can_start_vote", function (func, self, name, vote_data, ...)
 	local level_key = vote_data.mission_id or vote_data.level_key
 
-	if self.is_server and level_key and mod._registered_levels[level_key] then
+	if self.is_server and level_key and registered_levels[level_key] then
 		local names = players_without(level_key)
 
 		if #names > 0 then
@@ -104,7 +105,7 @@ end
 mod:hook("VoteManager", "request_vote", function (func, self, name, vote_data, ...)
 	local level_key = vote_data and (vote_data.mission_id or vote_data.level_key)
 
-	if not self.is_server and level_key and mod._registered_levels[level_key] and not host_has_mission(level_key) then
+	if not self.is_server and level_key and registered_levels[level_key] and not host_has_mission(level_key) then
 		self:rpc_requirement_failed(nil, NetworkLookup.voting_types[name], Localize("custom_content_host_lacks_mission"))
 
 		return

@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- Keeps the custom levels' names at the same indices in the network lookups as the host's.
 --
 -- The custom levels' names go after the game's entries. The host sorts its names and puts the lists in the lobby data.
@@ -32,7 +34,7 @@ local host_lobby = mod:persistent_table("host_lobby")
 local function groups(host_lookups)
 	local lookup_names = {}
 
-	for _, level in pairs(mod._registered_levels) do
+	for _, level in pairs(registered_levels) do
 		for lookup_name in pairs(level.network_names) do
 			lookup_names[lookup_name] = true
 		end
@@ -73,7 +75,7 @@ end
 local function group_names(group)
 	local names = {}
 
-	for level_key, level in pairs(mod._registered_levels) do
+	for level_key, level in pairs(registered_levels) do
 		if group == LEVELS_GROUP then
 			names[level_key] = true
 		else
@@ -145,7 +147,7 @@ local function own_dialogue_blocks()
 	local game_length = base_length("dialogues")
 	local blocks = {}
 
-	for level_key, level in pairs(mod._registered_levels) do
+	for level_key, level in pairs(registered_levels) do
 		local lines = {}
 
 		for _, name in ipairs(level.dialogue_lines) do

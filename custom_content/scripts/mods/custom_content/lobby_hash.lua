@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- Keeps players without this mod out of lobbies that have to do with a custom level, which would crash them.
 --
 -- A host publishes a second hash while its level, its selected mission or its hub is a custom one, and the game's hash
@@ -16,7 +18,7 @@ local function second_hash(hash)
 end
 
 local function is_custom_level(level_key)
-	return level_key ~= nil and mod._registered_levels[level_key] ~= nil
+	return level_key ~= nil and registered_levels[level_key] ~= nil
 end
 
 -- The host

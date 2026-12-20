@@ -5,6 +5,8 @@ local mod = get_mod("custom_content")
 
 local vmf = get_mod("VMF")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- Each mod's localization table, by mod name, as VMF loads it. This mod loads before the level mods.
 local localization_tables = {}
 
@@ -26,20 +28,20 @@ local function resolve(owner, localization_table)
 end
 
 -- The text id of a level mod's name, for a map group without a text id of its own
-mod._mod_name_text_id = function (owner)
+local function mod_name_text_id(owner)
 	return "custom_content_mod_name_" .. owner:get_name()
 end
 
-local function add_mod_texts(localizer, owner)
+local function add_mod_texts_to(localizer, owner)
 	local texts = resolve(owner, localization_tables[owner:get_name()] or {})
 
-	texts[mod._mod_name_text_id(owner)] = owner:get_readable_name()
+	texts[mod_name_text_id(owner)] = owner:get_readable_name()
 	localizer:append_backend_localizations(texts)
 end
 
 -- Adds every text in a level mod's localization file, and the mod's name
-mod._add_mod_texts = function (owner)
-	add_mod_texts(Managers.localizer, owner)
+local function add_mod_texts(owner)
+	add_mod_texts_to(Managers.localizer, owner)
 end
 
 -- The options menu makes a new localization manager when the language changes, so the texts are added to it again
@@ -48,13 +50,18 @@ mod:hook_safe(LocalizationManager, "init", function (self)
 
 	self:append_backend_localizations(resolve(mod, own_localization_table))
 
-	for _, level in pairs(mod._registered_levels) do
+	for _, level in pairs(registered_levels) do
 		owners[level.mod] = true
 	end
 
 	for owner in pairs(owners) do
-		add_mod_texts(self, owner)
+		add_mod_texts_to(self, owner)
 	end
 end)
 
 Managers.localizer:append_backend_localizations(resolve(mod, own_localization_table))
+
+return {
+	mod_name_text_id = mod_name_text_id,
+	add_mod_texts = add_mod_texts,
+}

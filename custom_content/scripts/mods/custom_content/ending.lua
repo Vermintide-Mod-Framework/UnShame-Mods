@@ -1,5 +1,7 @@
 local mod = get_mod("custom_content")
 
+local registered_levels = require("scripts/mods/custom_content/registered_levels")
+
 -- In a custom level, players in the end areas complete the level after a countdown, like the game's portal end zones.
 -- The game would win at once. An end area only counts once the level's flow turns it on, such as when a coach's door
 -- closes. Completing the level also sends the areas their "lua_level_completed_triggered" flow event.
@@ -7,7 +9,7 @@ local mod = get_mod("custom_content")
 require("scripts/settings/end_zone_settings")
 
 mod:hook("GameModeAdventure", "evaluate_end_conditions", function (func, self, round_started, dt, t, ...)
-	if not mod._registered_levels[self._level_key] or script_data.disable_gamemode_end then
+	if not registered_levels[self._level_key] or script_data.disable_gamemode_end then
 		return func(self, round_started, dt, t, ...)
 	end
 
