@@ -390,7 +390,7 @@ return {
 			},
 		},
 		-- The final event's specials and three monsters, as Waterfront's ferry's. The flow starts it 13 s after the
-		-- second gate collapses. Two or three disablers, then one or two more, then the monsters, one at a time. Each
+		-- second gate collapses. One or two disablers, then one more, then the monsters, one at a time. Each
 		-- disabler is one of DISABLERS, at random. Each monster is one of END_MONSTERS, at random. The next monster
 		-- comes when fewer than two are alive, or after CONFIG.monster_wait.
 		end_ogre_event = {
@@ -407,10 +407,6 @@ return {
 			},
 			{
 				"spawn_special",
-				breed_name = DISABLERS,
-			},
-			{
-				"spawn_special",
 				amount = { 0, 1 },
 				breed_name = DISABLERS,
 			},
@@ -420,11 +416,6 @@ return {
 			},
 			{
 				"spawn_special",
-				breed_name = DISABLERS,
-			},
-			{
-				"spawn_special",
-				amount = { 0, 1 },
 				breed_name = DISABLERS,
 			},
 			{
