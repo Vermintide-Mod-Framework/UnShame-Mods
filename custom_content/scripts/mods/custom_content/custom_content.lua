@@ -16,14 +16,11 @@ local QuestBook = require("scripts/mods/custom_content/parts/QuestBook")
 local Map = require("scripts/mods/custom_content/parts/Map")
 local Progress = require("scripts/mods/custom_content/parts/Progress")
 
--- Every part is made here, while this mod loads, before the mods that add levels.
 local game_tables = GameTables.new()
 local statistics = Statistics.new()
 
 registry:set_game_table_lookups(game_tables.network_lookups)
 
--- VMF creates each mod before running its script, so every mod gets mod.levels first. Custom Missions has to load
--- before the mods that add levels.
 mod:hook_safe(VMFMod, "init", function (owner)
 	owner.levels = ModLevels.new(owner)
 end)
