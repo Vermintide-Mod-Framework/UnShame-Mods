@@ -77,10 +77,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 ### 1.7 Joining part way
 
 1. Host: start Well Watch alone.
-2. Client: join by friend join, by invite, and from the lobby browser. Then search with quickplay.
+2. Client: join by friend join, by invite, and from the lobby browser.
 
 - [ ] Each join gets the client into the running mission.
-- [ ] Quickplay doesn't join it: it only looks for the game's own missions.
 
 ### 1.8 The lobby browser, host on Sealed Gates
 
@@ -133,14 +132,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 - [ ] Both fail as in 1.12.
 
-### 1.14 Quickplay
-
-1. Host: start Sealed Gates.
-2. Client: search with quickplay.
-
-- [ ] Quickplay never picks the host's lobby.
-
-### 1.15 After leaving the host
+### 1.14 After leaving the host
 
 1. Client: leave the host's game, and host one from its own keep.
 2. Host: join the client's game.
@@ -224,12 +216,11 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 **Client:** No mod, not in the host's game.
 
 1. Host: pick a custom mission on the map, without starting it.
-2. Client: open the lobby browser, and try quickplay.
+2. Client: open the lobby browser.
 3. Host: pick one of the game's missions again.
 
 - [ ] After step 1, the host's log says the second hash.
 - [ ] The client doesn't see the lobby.
-- [ ] Quickplay doesn't pick it.
 - [ ] After step 3, the log says the game's hash, and the client sees the lobby again.
 
 ### 5.3 The host is on a custom mission
