@@ -25,15 +25,15 @@ flowchart LR
         tables["missions, terror events,<br/>statistics"]
     end
 
-    init -- "hooked" --> registry
-    loaded --> registry
-    registry -- "makes" --> ModLevels
+    registry -- "hooks" --> init
+    init -- "gives each mod a" --> ModLevels
+    loaded -- "calls register_all" --> registry
     script -- "mod.levels:add" --> ModLevels
     ModLevels -- "makes" --> Level
-    ModLevels -- "early" --> settings
-    registry -- "makes" --> Record
-    registry --> settings
-    registry --> tables
+    ModLevels -- "writes at once" --> settings
+    registry -- "makes, at register_all" --> Record
+    registry -- "writes" --> settings
+    registry -- "adds to" --> tables
     script -- "increment_achievement" --> Level
-    Level -- "finds" --> Record
+    Level -- "reads achievements from" --> Record
 ```
