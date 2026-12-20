@@ -24,41 +24,6 @@ local DEFAULT_SETTINGS = {
 -- The LevelSettings fields every level needs
 local REQUIRED_SETTINGS = { "level_name", "display_name" }
 
--- The fields of a level's definition. level_settings holds the level's LevelSettings fields. This mod reads the others.
-local OWN_FIELDS = {
-	-- Called in place of a mod reload that's asked for in the level.
-	on_reload = true,
-	achievements = true,
-	-- Entries for the game's conflict tables, by table and name.
-	conflict_settings = true,
-	-- The level's dialogue files, and whether it leaves out the dialogue the game loads in every level.
-	dialogue = true,
-	-- Entries for other game tables, such as area damage templates, by table and name.
-	game_tables = true,
-	-- Mission templates for the level's missions, by name.
-	mission_templates = true,
-	-- A package of the level's mod that's loaded with the level.
-	package = true,
-	level_settings = true,
-	missions = true,
-	-- The level's names for each network lookup.
-	network_names = true,
-	-- The material of the level's loading screen.
-	loading_screen = true,
-	-- Keeps the level off the map.
-	hidden = true,
-	-- The text id of the level's row on the map. Levels with the same group share a row.
-	group = true,
-	-- Sorts the levels in a group.
-	group_order = true,
-	-- The materials that hold the level's picture and its small picture.
-	level_image_material = true,
-	small_level_image_material = true,
-	-- The level's terror events and random chunks.
-	terror_events = true,
-	weighted_random_terror_events = true,
-}
-
 -- The files whose UI renderers draw mission pictures.
 local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
 
@@ -70,8 +35,8 @@ local vmf = get_mod("VMF")
 
 local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
 
--- The custom levels by key. Each entry has the mod that declared the level, the name the mod gave it and the fields
--- from OWN_FIELDS.
+-- The custom levels by key. Each entry has the fields of the level's definition, the mod that declared it and the name
+-- the mod gave it.
 mod._registered_levels = {}
 
 -- Returns the map name of a level's group, or its mod's name if it has no group.
@@ -763,13 +728,10 @@ local function register(owner, declared_key, declared)
 	end
 
 	local settings = level_settings(level_key, declared)
-	local entry = { owner = owner, name = declared_key }
+	local entry = table.shallow_copy(declared)
 
-	for field, value in pairs(declared) do
-		if OWN_FIELDS[field] then
-			entry[field] = value
-		end
-	end
+	entry.owner = owner
+	entry.name = declared_key
 
 	entry.achievements = declared.achievements and level_achievements(owner_name, declared_key, declared.achievements)
 	entry.network_names = level_network_names(owner_name, declared_key, declared.network_names, settings,
