@@ -13,7 +13,8 @@ A session is one sitting with one set of mods and players.
 | **No missions** | Custom Missions only |
 | **No mod** | The modded realm without Custom Missions |
 
-Mini-Missions has Well Watch and Waterfront. Sealed Gates (Example Mission) has Sealed Gates. So Sealed Gates is a
+Mini-Missions has five missions: Well Watch and Waterfront are on the map, the other three are hidden from it but still
+in every list of missions. Sealed Gates (Example Mission) has Sealed Gates. So Sealed Gates is a
 mission that Ports doesn't have, and Well Watch is one that both Everything and Ports have.
 
 ## The logs
@@ -76,9 +77,10 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 ### 1.7 Joining part way
 
 1. Host: start Well Watch alone.
-2. Client: join by friend join, by invite, from the lobby browser, and through quickplay.
+2. Client: join by friend join, by invite, and from the lobby browser. Then search with quickplay.
 
-- [ ] Each way gets the client into the running mission.
+- [ ] Each join gets the client into the running mission.
+- [ ] Quickplay doesn't join it: it only looks for the game's own missions.
 
 ### 1.8 The lobby browser, host on Sealed Gates
 
@@ -201,7 +203,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 ### 4.2 The mission last in order
 
-1. Host: start the mission whose key is last in order.
+1. Host: start the mission whose key is last in order, Sealed Gates.
 
 - [ ] The vote is allowed, and the mission loads for both.
 
@@ -371,7 +373,7 @@ Note whether the vote is refused naming the client, and whether rejoining fixes 
 
 ### 9.3 A reload in a custom mission
 
-**Host:** Everything. **Client:** Everything.
+**Host:** Everything and Red Moon Inn, with Replace The Keep on. **Client:** Everything and Red Moon Inn.
 
 1. Host: start Well Watch. Once it's loaded, reload the mods.
 2. Client: reload the mods.
