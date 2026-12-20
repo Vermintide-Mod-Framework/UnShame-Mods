@@ -3,7 +3,7 @@ local mod = get_mod("custom_content")
 local RegisteredLevel = require("scripts/mods/custom_content/registry/RegisteredLevel")
 
 -- Keeps the levels that mods add with mod.levels and adds them to the game once all mods have loaded. Its parts add a
--- level's game table entries, texts, pictures, statistics and achievements.
+-- level's game table entries, network names, texts, pictures, statistics and achievements.
 local Registry = {}
 
 Registry.__index = Registry
@@ -11,7 +11,6 @@ Registry.__index = Registry
 -- Makes an empty registry.
 function Registry.new()
 	return setmetatable({
-		_game_table_lookups = {},
 		-- The records of the levels mods add, in the order they were added
 		_added_records = {},
 		-- The registered levels' records by key
@@ -27,11 +26,6 @@ function Registry:set_parts(parts)
 	self._parts = parts
 end
 
--- Sets the network lookup that the names of each game_tables key go in.
-function Registry:set_game_table_lookups(game_table_lookups)
-	self._game_table_lookups = game_table_lookups
-end
-
 -- Whether levels can no longer be added
 function Registry:is_closed()
 	return self._closed
@@ -41,7 +35,7 @@ end
 -- LevelSettings at once: the game reads the starting level's settings while it boots, before all mods have loaded, and
 -- a mod can make one of its levels the starting level.
 function Registry:add_level(level)
-	local record, definition_error = RegisteredLevel.new(level, self._game_table_lookups)
+	local record, definition_error = RegisteredLevel.new(level)
 
 	if not record then
 		mod:error("Mod '%s' declares level '%s' with %s", level.mod:get_name(), level.name, definition_error)

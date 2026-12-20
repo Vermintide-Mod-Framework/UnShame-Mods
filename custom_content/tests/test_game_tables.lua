@@ -6,7 +6,6 @@ local function register(fields)
 	local registry = require("scripts/mods/custom_content/registry")
 	local game_tables = GameTables.new()
 
-	registry:set_game_table_lookups(game_tables.network_lookups)
 	registry:set_parts({ game_tables })
 	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level", fields)
 

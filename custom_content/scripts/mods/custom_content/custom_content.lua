@@ -10,7 +10,7 @@ local GameTables = require("scripts/mods/custom_content/parts/GameTables")
 local Texts = require("scripts/mods/custom_content/parts/Texts")
 local Pictures = require("scripts/mods/custom_content/parts/Pictures")
 local Statistics = require("scripts/mods/custom_content/parts/Statistics")
-local Achievements = require("scripts/mods/custom_content/achievements/Achievements")
+local Achievements = require("scripts/mods/custom_content/parts/Achievements")
 local Lookups = require("scripts/mods/custom_content/parts/Lookups")
 local QuestBook = require("scripts/mods/custom_content/parts/QuestBook")
 local Map = require("scripts/mods/custom_content/parts/Map")
@@ -18,8 +18,7 @@ local Progress = require("scripts/mods/custom_content/parts/Progress")
 
 local game_tables = GameTables.new()
 local statistics = Statistics.new()
-
-registry:set_game_table_lookups(game_tables.network_lookups)
+local lookups = Lookups.new(game_tables.network_lookups)
 
 mod:hook_safe(VMFMod, "init", function (owner)
 	owner.levels = ModLevels.new(owner)
@@ -28,13 +27,13 @@ end)
 -- The parts add each level to the game in this order.
 registry:set_parts({
 	game_tables,
+	lookups,
 	Texts.new(),
 	Pictures.new(),
 	statistics,
 	Achievements.new(statistics),
 })
 
-local lookups = Lookups.new()
 local quest_book = QuestBook.new()
 local map = Map.new(quest_book)
 local progress = Progress.new()

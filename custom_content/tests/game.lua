@@ -33,6 +33,12 @@ function table.keys(source)
 	return keys
 end
 
+function table.clear(source)
+	for key in pairs(source) do
+		source[key] = nil
+	end
+end
+
 function table.find(source, value)
 	for index, entry in ipairs(source) do
 		if entry == value then
@@ -180,7 +186,18 @@ function game.reset()
 	_G.TerrorEventBlueprints = {}
 	_G.WeightedRandomTerrorEvents = {}
 	_G.DialogueSettings = { level_specific_load_files = {}, blocked_auto_load_files = {} }
-	_G.NetworkLookup = { statistics = {}, mission_names = {}, locations = {}, buff_templates = {}, traits = {} }
+	_G.NetworkLookup = {
+		level_keys = {},
+		mission_ids = {},
+		dialogues = {},
+		statistics = {},
+		mission_names = {},
+		locations = {},
+		terror_flow_events = {},
+		music_group_states = {},
+		buff_templates = {},
+		traits = {},
+	}
 	_G.LoadedDice = {
 		create = function (weights)
 			return { weights = weights }

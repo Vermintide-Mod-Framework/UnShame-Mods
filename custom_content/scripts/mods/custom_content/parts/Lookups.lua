@@ -1,6 +1,110 @@
 local mod = get_mod("custom_content")
 
-local registry = require("scripts/mods/custom_content/registry")
+-- Loadout lookups. Levels never add to these.
+local LOADOUT_LOOKUPS = {
+	traits = true,
+	properties = true,
+	weapon_skins = true,
+	cosmetics = true,
+	hero_names = true,
+	equipment_slots = true,
+}
+
+-- Returns the names of the lines in a level's dialogue files, sorted. The files are read as the dialogue system reads
+-- them (tag_query_loader.lua), but only the lines' names are kept. A file that isn't loaded yet is skipped, such as a
+-- game file whose lines the game's lookup already has.
+local function read_dialogue_lines(dialogue)
+	local names = {}
+	local environment = {
+		OP = {},
+		CombiningOP = {},
+		math = math,
+		define_rule = function () end,
+		add_dialogues = function (dialogues)
+			for name in pairs(dialogues) do
+				names[name] = true
+			end
+		end,
+	}
+
+	for _, file_name in ipairs(dialogue and dialogue.files or {}) do
+		if Application.can_get("lua", file_name) then
+			local file_function = dofile(file_name)
+
+			setfenv(file_function, environment)
+			file_function()
+		end
+	end
+
+	local lines = table.keys(names)
+
+	table.sort(lines)
+
+	return lines
+end
+
+-- Returns the names a level adds to each network lookup. It logs an error for a lookup that levels can't add to. The
+-- names in its game_tables go in the lookup that game_table_lookups gives for each key.
+local function collect_network_names(record, game_table_lookups)
+	local definition = record.definition
+	local settings = record.settings
+	local names = {}
+
+	local function add(lookup_name, name)
+		names[lookup_name] = names[lookup_name] or {}
+		names[lookup_name][#names[lookup_name] + 1] = name
+	end
+
+	for lookup_name, list in pairs(definition.network_names or {}) do
+		if lookup_name == "dialogues" then
+			mod:error("Level '%s' of mod '%s' lists names for the network lookup 'dialogues'. Its lines are taken from its "
+				.. "dialogue files instead.", record.name, record.mod:get_name())
+		elseif LOADOUT_LOOKUPS[lookup_name] or type(rawget(NetworkLookup, lookup_name)) ~= "table" then
+			mod:error("Level '%s' of mod '%s' lists names for the network lookup '%s', which levels can't add to.",
+				record.name, record.mod:get_name(), lookup_name)
+		else
+			for _, name in ipairs(list) do
+				add(lookup_name, name)
+			end
+		end
+	end
+
+	for name in pairs(definition.missions or {}) do
+		add("mission_names", name)
+	end
+
+	for _, event in pairs(definition.terror_events or {}) do
+		for _, element in ipairs(event) do
+			if element.flow_event_name and not element.disable_network_send then
+				add("terror_flow_events", element.flow_event_name)
+			end
+		end
+	end
+
+	for _, location in ipairs(settings.locations) do
+		add("locations", location)
+	end
+
+	if settings.music_won_state then
+		add("music_group_states", settings.music_won_state)
+	end
+
+	for _, achievement in ipairs(record.achievements) do
+		add("statistics", achievement.statistic)
+
+		for _, part in ipairs(achievement.requirements or {}) do
+			add("statistics", part.statistic)
+		end
+	end
+
+	for key, lookup_name in pairs(game_table_lookups) do
+		for name in pairs((definition.game_tables or {})[key] or {}) do
+			add(lookup_name, name)
+		end
+	end
+
+	return names
+end
 
 -- The level keys and mission ids share one order. Every other lookup is its own group.
 local LEVELS_GROUP = { lookups = { "level_keys", "mission_ids" } }
@@ -41,9 +145,15 @@ local Lookups = {}
 
 Lookups.__index = Lookups
 
--- Hooks the lobby and the network so that the lookups follow the host.
-function Lookups.new()
+-- Hooks the lobby and the network so that the lookups follow the host. game_table_lookups maps each game_tables key to
+-- the network lookup its names go in.
+function Lookups.new(game_table_lookups)
 	local self = setmetatable({
+		_game_table_lookups = game_table_lookups,
+		-- The names each registered level adds to each network lookup, by level key
+		_network_names = {},
+		-- The names of each registered level's dialogue lines, by level key. They go in the dialogues lookup as one block.
+		_dialogue_lines = {},
 		-- Each lookup's length before the custom levels' names, saved when names are first added. Kept through mod
 		-- reloads: the lookups keep the custom names then, so their length no longer says where the game's entries end.
 		_base_lengths = mod:persistent_table("base_lengths"),
@@ -122,13 +232,19 @@ function Lookups.new()
 	return self
 end
 
+-- Keeps the names a level adds to the network lookups and its dialogue lines.
+function Lookups:add_level(record)
+	self._network_names[record.key] = collect_network_names(record, self._game_table_lookups)
+	self._dialogue_lines[record.key] = read_dialogue_lines(record.definition.dialogue)
+end
+
 -- Returns the groups to fill. Besides the levels group and the dialogue group, every lookup that a level, the host or
 -- an earlier fill has names in is a group of its own.
 function Lookups:_groups(host_lookups)
 	local lookup_names = {}
 
-	for _, level in registry:levels() do
-		for lookup_name in pairs(level.network_names) do
+	for _, level_names in pairs(self._network_names) do
+		for lookup_name in pairs(level_names) do
 			lookup_names[lookup_name] = true
 		end
 	end
@@ -168,11 +284,11 @@ end
 function Lookups:_group_names(group)
 	local names = {}
 
-	for level_key, level in registry:levels() do
+	for level_key, level_names in pairs(self._network_names) do
 		if group == LEVELS_GROUP then
 			names[level_key] = true
 		else
-			for _, name in ipairs(level.network_names[group.lookups[1]] or {}) do
+			for _, name in ipairs(level_names[group.lookups[1]] or {}) do
 				names[name] = true
 			end
 		end
@@ -221,10 +337,10 @@ function Lookups:_own_dialogue_blocks()
 	local game_length = self:_base_length("dialogues")
 	local blocks = {}
 
-	for level_key, level in registry:levels() do
+	for level_key, level_lines in pairs(self._dialogue_lines) do
 		local lines = {}
 
-		for _, name in ipairs(level.dialogue_lines) do
+		for _, name in ipairs(level_lines) do
 			local index = rawget(lookup, name)
 
 			if not (index and index <= game_length) then
