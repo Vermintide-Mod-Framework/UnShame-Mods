@@ -2,45 +2,19 @@ local mod = get_mod("custom_content")
 
 local Level = mod:dofile("scripts/mods/custom_content/registry/Level")
 
--- A mod's levels, as mod.levels. Levels can be added, changed and removed until it's closed.
+-- A mod's levels, as mod.levels. Levels can be added, changed and removed until all mods have loaded.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels
 
--- Makes a mod's levels.
-function ModLevels.new(owner)
-	return setmetatable({
-		_mod = owner,
-		_levels = {},
-		_order = {},
-		_closed = false,
-	}, ModLevels)
-end
-
--- Puts a level in LevelSettings as soon as its mod adds or updates it, unless its definition is wrong. The game reads
--- the starting level's settings while it boots, before all mods have loaded, and a mod can make one of its levels the
--- starting level. The level is set up fully once all mods have loaded.
-function ModLevels:_put_settings(level)
-	if level:_validate() then
-		return
-	end
-
-	LevelSettings[level.key] = level:_build_level_settings()
-end
-
--- Stops the levels from being added, changed or removed.
-function ModLevels:close()
-	self._closed = true
-end
-
--- Returns the levels in the order they were added.
-function ModLevels:levels()
-	return self._order
+-- Makes a mod's levels. It tells the registry about each level the mod adds, changes or removes.
+function ModLevels.new(owner, registry)
+	return setmetatable({ _mod = owner, _levels = {}, _registry = registry }, ModLevels)
 end
 
 -- Returns a level that can still be changed, or nil with an error.
 function ModLevels:_changeable(name, action)
-	if self._closed then
+	if self._registry.is_closed() then
 		self._mod:error("Level '%s' can't be %s once all mods have loaded.", name, action)
 		return nil
 	end
@@ -56,7 +30,7 @@ end
 
 -- Adds a level and returns it.
 function ModLevels:add(name, definition)
-	if self._closed then
+	if self._registry.is_closed() then
 		self._mod:error("Level '%s' can't be added once all mods have loaded.", name)
 		return nil
 	end
@@ -69,8 +43,7 @@ function ModLevels:add(name, definition)
 	local level = Level.new(self._mod, name, definition)
 
 	self._levels[name] = level
-	self._order[#self._order + 1] = level
-	self:_put_settings(level)
+	self._registry.level_added(level)
 
 	return level
 end
@@ -89,7 +62,7 @@ function ModLevels:update(name, fields)
 			level.definition[field] = value
 		end
 
-		self:_put_settings(level)
+		self._registry.level_changed(level)
 	end
 
 	return level
@@ -101,8 +74,7 @@ function ModLevels:remove(name)
 
 	if level then
 		self._levels[name] = nil
-		table.remove(self._order, table.find(self._order, level))
-		LevelSettings[level.key] = nil
+		self._registry.level_removed(level)
 	end
 end
 

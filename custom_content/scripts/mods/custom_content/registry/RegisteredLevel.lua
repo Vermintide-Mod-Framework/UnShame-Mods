@@ -70,29 +70,84 @@ local function achievement_parts(achievement_statistic, declared)
 	return parts
 end
 
--- The registry's record of a level that a mod added. It holds what's worked out from the level's definition, such as
--- its settings, achievements, network names and dialogue lines.
+-- These defaults suit a level whose resources come with its mod, in the mod's own package or in its package field. So
+-- the level loads no game packages unless it lists them.
+local DEFAULT_SETTINGS = {
+	-- The game gives its own levels this when it starts. The loading screen picks its music by it.
+	mechanism = "adventure",
+	packages = {},
+	level_particle_effects = {},
+	level_screen_effects = {},
+	knocked_down_setting = "knocked_down",
+	player_aux_bus_name = "environment_reverb_outside",
+	source_aux_bus_name = "environment_reverb_outside_source",
+	environment_state = "exterior",
+	ambient_sound_event = "silent_default_world_sound",
+	locations = {},
+	level_image = "level_image_any",
+	loading_ui_package_name = "loading_screen_1",
+	description_text = "custom_content_empty",
+}
+
+-- The LevelSettings fields every level needs
+local REQUIRED_SETTINGS = { "level_name", "display_name" }
+
+-- The registry's record of a level that a mod added. It refers to the level's definition. Once the level is
+-- registered, it also holds what's worked out from the definition: its settings, achievements, network names and
+-- dialogue lines.
 local RegisteredLevel = {}
 
 RegisteredLevel.__index = RegisteredLevel
 
--- Makes the record of a level whose definition has no problem. game_table_lookups maps each game_tables key to the
--- network lookup its names go in.
-function RegisteredLevel.new(level, game_table_lookups)
-	local self = setmetatable({
+-- Makes the record of a level when its mod adds it.
+function RegisteredLevel.new(level)
+	return setmetatable({
 		name = level.name,
 		key = level.key,
 		mod = level.mod,
 		definition = level.definition,
-		settings = level:_build_level_settings(),
+		achievements = {},
+		network_names = {},
+		dialogue_lines = {},
 	}, RegisteredLevel)
+end
 
+-- Returns what's wrong with the level's definition, or nil if it has level_settings with the required fields.
+function RegisteredLevel:validate()
+	local level_settings = self.definition.level_settings
+
+	if type(level_settings) ~= "table" then
+		return "no level_settings table"
+	end
+
+	for _, field in ipairs(REQUIRED_SETTINGS) do
+		if level_settings[field] == nil then
+			return string.format("no '%s' in level_settings", field)
+		end
+	end
+end
+
+-- Returns the level's LevelSettings: the defaults, then its level_settings.
+function RegisteredLevel:build_level_settings()
+	local settings = table.clone(DEFAULT_SETTINGS)
+
+	for field, value in pairs(self.definition.level_settings) do
+		settings[field] = value
+	end
+
+	settings.level_id = self.key
+
+	return settings
+end
+
+-- Works out the level's settings, achievements, network names and dialogue lines from its definition, once it has no
+-- problem. game_table_lookups maps each game_tables key to the network lookup its names go in.
+function RegisteredLevel:prepare(game_table_lookups)
+	self.settings = self:build_level_settings()
 	self.achievements = self:_build_achievements()
 	self.network_names = self:_collect_network_names(game_table_lookups)
 	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
 	self.dialogue_lines = read_dialogue_lines(self.definition.dialogue)
-
-	return self
 end
 
 -- Returns the level's achievements, each with the name of the statistic it counts in. If one of them is wrong, this
