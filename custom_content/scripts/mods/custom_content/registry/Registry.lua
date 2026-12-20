@@ -9,11 +9,10 @@ local Registry = {}
 
 Registry.__index = Registry
 
--- Makes the registry and gives every mod mod.levels from now on. game_table_lookups maps each game_tables key to the
--- network lookup its names go in.
-function Registry.new(game_table_lookups)
+-- Makes the registry and gives every mod mod.levels from now on.
+function Registry.new()
 	local self = setmetatable({
-		_game_table_lookups = game_table_lookups,
+		_game_table_lookups = {},
 		-- The records of the levels mods add, in the order they were added
 		_added_records = {},
 		-- The registered levels' records by key
@@ -35,6 +34,11 @@ end
 -- Sets the parts that add each level to the game, in the order they add it.
 function Registry:set_parts(parts)
 	self._parts = parts
+end
+
+-- Sets the network lookup that the names of each game_tables key go in.
+function Registry:set_game_table_lookups(game_table_lookups)
+	self._game_table_lookups = game_table_lookups
 end
 
 -- Whether levels can no longer be added

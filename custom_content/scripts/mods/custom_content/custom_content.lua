@@ -46,7 +46,7 @@ local mod = get_mod("custom_content")
 -- with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the
 -- local player.
 
-local Registry = require("scripts/mods/custom_content/registry/Registry")
+local registry = require("scripts/mods/custom_content/registry")
 local GameTables = require("scripts/mods/custom_content/GameTables")
 local Texts = require("scripts/mods/custom_content/Texts")
 local Pictures = require("scripts/mods/custom_content/Pictures")
@@ -56,16 +56,12 @@ local Lookups = require("scripts/mods/custom_content/Lookups")
 local QuestBook = require("scripts/mods/custom_content/QuestBook")
 local Map = require("scripts/mods/custom_content/Map")
 local Progress = require("scripts/mods/custom_content/Progress")
-local lobby_hash = require("scripts/mods/custom_content/lobby_hash")
-local missing = require("scripts/mods/custom_content/missing")
-local ending = require("scripts/mods/custom_content/ending")
-local level_packages = require("scripts/mods/custom_content/level_packages")
-local reload = require("scripts/mods/custom_content/reload")
 
 -- Every part is made here, while this mod loads, before the mods that add levels.
 local game_tables = GameTables.new()
-local registry = Registry.new(game_tables.network_lookups)
 local statistics = Statistics.new()
+
+registry:set_game_table_lookups(game_tables.network_lookups)
 
 -- The parts add each level to the game in this order.
 registry:set_parts({
@@ -81,11 +77,11 @@ local quest_book = QuestBook.new(registry)
 local map = Map.new(registry, quest_book)
 local progress = Progress.new(registry)
 
-lobby_hash.add_hooks(registry)
-missing.add_hooks(registry)
-ending.add_hooks(registry)
-level_packages.add_hooks(registry)
-reload.add_hooks(registry)
+require("scripts/mods/custom_content/lobby_hash")
+require("scripts/mods/custom_content/missing")
+require("scripts/mods/custom_content/ending")
+require("scripts/mods/custom_content/level_packages")
+require("scripts/mods/custom_content/reload")
 
 mod.on_all_mods_loaded = function ()
 	lookups:save_base_lengths()
