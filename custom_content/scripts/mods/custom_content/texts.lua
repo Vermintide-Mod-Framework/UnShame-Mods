@@ -31,8 +31,10 @@ mod._mod_name_text_id = function (owner)
 end
 
 local function add_mod_texts(localizer, owner)
-	localizer:append_backend_localizations(resolve(owner, localization_tables[owner:get_name()] or {}))
-	localizer:append_backend_localizations({ [mod._mod_name_text_id(owner)] = owner:get_readable_name() })
+	local texts = resolve(owner, localization_tables[owner:get_name()] or {})
+
+	texts[mod._mod_name_text_id(owner)] = owner:get_readable_name()
+	localizer:append_backend_localizations(texts)
 end
 
 -- Adds every text in a level mod's localization file, and the mod's name
