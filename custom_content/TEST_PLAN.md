@@ -373,7 +373,7 @@ Note whether the vote is refused naming the client, and whether rejoining fixes 
 
 ### 9.3 A reload in a custom mission
 
-**Host:** Everything and Red Moon Inn, with Replace The Keep on. **Client:** Everything and Red Moon Inn.
+**Host:** Everything. **Client:** Everything.
 
 1. Host: start Well Watch. Once it's loaded, reload the mods.
 2. Client: reload the mods.
