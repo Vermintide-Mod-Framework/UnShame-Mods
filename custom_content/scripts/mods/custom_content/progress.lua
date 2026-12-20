@@ -108,11 +108,11 @@ local function change_achievement(level_name, achievement_id, count)
 		stat.dirty = true
 	end
 
-	local completed = mod._achievement_count(statistics_db, local_stats_id(), achievement) >= achievement.goal
+	local completed = achievement:is_completed(statistics_db, local_stats_id())
 
 	if achievement.requirements then
 		-- With parts, the count is a part's id: it marks that part done, or not done if it is.
-		local part = level:find_achievement_part(achievement, count)
+		local part = achievement:find_part(count)
 
 		if count and not part then
 			local part_ids = {}
@@ -154,7 +154,7 @@ local function change_achievement(level_name, achievement_id, count)
 	-- In the keep, this makes the game save the changed statistics.
 	Managers.backend:commit()
 	mod:echo("%s, %s: %d/%d. Okri's Challenges shows it when it next opens.", level.name, achievement.id,
-		mod._achievement_count(statistics_db, local_stats_id(), achievement), achievement.goal)
+		achievement:count(statistics_db, local_stats_id()), achievement.goal)
 end
 
 -- The command is only there for players who have the Developer Tools mod.

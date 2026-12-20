@@ -146,10 +146,6 @@ local function create_template(achievement)
 	local goal = achievement.goal
 	local parts = achievement.requirements
 
-	local function count(statistics_db, stats_id)
-		return mod._achievement_count(statistics_db, stats_id, achievement)
-	end
-
 	return {
 		id = achievement.statistic,
 		name = achievement.name,
@@ -157,10 +153,10 @@ local function create_template(achievement)
 		icon = achievement.icon or DEFAULT_ICON,
 		display_completion_ui = achievement.display_completion_ui,
 		completed = function (statistics_db, stats_id)
-			return count(statistics_db, stats_id) >= goal
+			return achievement:is_completed(statistics_db, stats_id)
 		end,
 		progress = goal > 1 and function (statistics_db, stats_id)
-			return { math.min(count(statistics_db, stats_id), goal), goal }
+			return { math.min(achievement:count(statistics_db, stats_id), goal), goal }
 		end or nil,
 		-- The parts, by name, and whether each is done, which the book lists under the achievement
 		requirements = parts and function (statistics_db, stats_id)
@@ -465,7 +461,7 @@ local function challenge_counts(level_key)
 	local completed = 0
 
 	for _, achievement in ipairs(achievements) do
-		if mod._achievement_count(statistics_db, player:stats_id(), achievement) >= achievement.goal then
+		if achievement:is_completed(statistics_db, player:stats_id()) then
 			completed = completed + 1
 		end
 	end

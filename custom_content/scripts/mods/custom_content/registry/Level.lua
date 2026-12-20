@@ -29,29 +29,9 @@ function Level:increment_achievement(id, part_id)
 		return
 	end
 
-	local statistic = achievement.statistic
-
-	if achievement.requirements then
-		local part = record:find_achievement_part(achievement, part_id)
-
-		if not part then
-			self.mod:error("Achievement '%s' of level '%s' has no part '%s'.", id, self.name, tostring(part_id))
-			return
-		end
-
-		statistic = part.statistic
+	if not achievement:increment(part_id) then
+		self.mod:error("Achievement '%s' of level '%s' has no part '%s'.", id, self.name, tostring(part_id))
 	end
-
-	local network_manager = Managers.state.network
-	local player = Managers.player:local_player()
-
-	if not (network_manager and network_manager.is_server and player) then
-		return
-	end
-
-	-- As the game's Increment All Players Statistics flow node does
-	Managers.player:statistics_db():increment_stat(player:stats_id(), statistic)
-	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat", NetworkLookup.statistics[statistic])
 end
 
 -- Whether the player on this machine has completed an achievement
@@ -70,7 +50,7 @@ function Level:achievement_completed(id)
 		return false
 	end
 
-	return mod._achievement_count(Managers.player:statistics_db(), player:stats_id(), achievement) >= achievement.goal
+	return achievement:is_completed(Managers.player:statistics_db(), player:stats_id())
 end
 
 return Level

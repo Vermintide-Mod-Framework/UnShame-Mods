@@ -4,6 +4,8 @@ local mod = get_mod("custom_content")
 
 local ModLevels = mod:dofile("scripts/mods/custom_content/registry/ModLevels")
 local RegisteredLevel = mod:dofile("scripts/mods/custom_content/registry/RegisteredLevel")
+local statistics = mod:dofile("scripts/mods/custom_content/registry/statistics")
+local achievements = mod:dofile("scripts/mods/custom_content/achievements/achievements")
 
 -- The files whose UI renderers draw mission pictures.
 local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
@@ -13,8 +15,6 @@ local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
 local SMALL_LEVEL_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
 local vmf = get_mod("VMF")
-
-local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", "dwarf_ranger" }
 
 -- The registered levels' records by key
 mod._registered_levels = {}
@@ -74,23 +74,6 @@ mod._level_groups = function (level_keys)
 	return groups
 end
 
--- Returns a player's count for an achievement. For one with parts, it's the number of parts done.
-mod._achievement_count = function (statistics_db, stats_id, achievement)
-	if not achievement.requirements then
-		return statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
-	end
-
-	local done = 0
-
-	for _, part in ipairs(achievement.requirements) do
-		if (statistics_db:get_persistent_stat(stats_id, part.statistic) or 0) > 0 then
-			done = done + 1
-		end
-	end
-
-	return done
-end
-
 -- The names of level pictures that come from mods, as a set.
 local own_level_images = {}
 
@@ -120,71 +103,6 @@ for _, class_name in ipairs({ "StartGameWindowSettings", "StartGameWindowAdventu
 		"StartGameWindowTwitchGameSettings" }) do
 	mod:hook(class_name, "_set_selected_level", with_level_image_size)
 end
-
--- Adds a statistic at a path in StatisticsDefinitions.player. Its database_name makes the game save it with the
--- player's progress and load it back.
-local function add_statistic(...)
-	local path = { ... }
-	local parent = StatisticsDefinitions.player
-
-	for i = 1, #path - 1 do
-		parent = parent[path[i]]
-	end
-
-	local name = path[#path]
-
-	parent[name] = { value = 0, name = name, database_name = table.concat(path, "/"), source = "player_data" }
-end
-
--- Sets the time limit and difficulties of a timed achievement, where the game's time challenge steps read them.
-local function add_time_challenge(achievement)
-	local lowest_rank = achievement.difficulty and DifficultySettings[achievement.difficulty].rank
-	local difficulties = {}
-
-	for difficulty, settings in pairs(DifficultySettings) do
-		if not lowest_rank or settings.rank and settings.rank >= lowest_rank then
-			difficulties[difficulty] = true
-		end
-	end
-
-	QuestSettings[achievement.statistic] = achievement.time_limit
-	QuestSettings.allowed_difficulties[achievement.statistic] = difficulties
-end
-
--- Adds the statistics the game keeps for each level in UnlockableLevels (statistics_definitions*.lua).
-local function add_statistics(level_key)
-	local player = StatisticsDefinitions.player
-
-	add_statistic("completed_levels", level_key)
-	add_statistic("played_levels_quickplay", level_key)
-	add_statistic("played_levels_weekly_event", level_key)
-	add_statistic("collected_grimoires", level_key)
-	add_statistic("collected_tomes", level_key)
-	add_statistic("collected_dice", level_key)
-	add_statistic("collected_painting_scraps", level_key)
-
-	for _, hero in ipairs(HEROES) do
-		add_statistic("completed_levels_" .. hero, level_key)
-	end
-
-	local difficulty_name = level_key .. "_difficulty_completed"
-	LevelDifficultyDBNames[level_key] = difficulty_name
-	add_statistic("completed_levels_difficulty", difficulty_name)
-
-	for career in pairs(player.completed_career_levels) do
-		player.completed_career_levels[career][level_key] = {}
-
-		for difficulty in pairs(DifficultySettings) do
-			add_statistic("completed_career_levels", career, level_key, difficulty)
-		end
-	end
-
-	-- Only some careers have a mission streak.
-	for career in pairs(player.mission_streak) do
-		add_statistic("mission_streak", career, level_key)
-	end
-end
-
 
 -- The loading view shows a level's own loading screen. The level's mod package has its material.
 mod:hook("LoadingView", "texture_resource_loaded", function (func, self, level_key, act_progression_index,
@@ -442,19 +360,8 @@ local function register(record)
 
 	LevelSettings[level_key] = settings
 	mod._registered_levels[level_key] = record
-	add_statistics(level_key)
-
-	for _, achievement in ipairs(record.achievements) do
-		add_statistic(achievement.statistic)
-
-		for _, part in ipairs(achievement.requirements or {}) do
-			add_statistic(part.statistic)
-		end
-
-		if achievement.time_limit then
-			add_time_challenge(achievement)
-		end
-	end
+	statistics.add_level(level_key)
+	achievements.add_to_game(record.achievements)
 end
 
 -- Sets up every horde that mods added to HordeCompositions from their scripts. It runs once all mods have loaded, so a
