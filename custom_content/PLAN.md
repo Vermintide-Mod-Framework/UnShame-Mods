@@ -43,7 +43,8 @@ error without it. A `_data.lua` field was considered too, but VMF drops the data
 would have to hook how VMF reads them. If this moves into VMF, `mod.levels` becomes one of VMF's and the load order no
 longer matters.
 
-This mod's own fields that other files of it use start with `_`, such as `mod._registered_levels`.
+This mod's files share nothing through `mod`. `custom_content.lua` makes the registry and the other parts and passes
+the registry to the ones that need the levels.
 
 ### Level keys
 
@@ -719,7 +720,7 @@ the quest book after all (the user asked, 2026-12-13).
 The custom levels' achievements are in the game's quest book, Okri's Challenges, under a "Custom Missions" category
 (the user asked, 2026-12-13). The mission panel has a Challenges button beside the Mod Page button for a mission with
 achievements, which opens the book at them (the user asked, as the painting scrap counter took the old counter's place
-in the panel's grid). The code is `quest_book.lua`, and the button is in `map.lua`. Checked in the shipped Lua
+in the panel's grid). The code is `QuestBook.lua`, and the button is in `Map.lua`. Checked in the shipped Lua
 (decompiled `hero_view_state_achievements.lua`, `achievement_manager.lua`, `achievements_outline.lua`,
 `backend_interface_loot_playfab.lua`), which is the same as the 6.12.1 source there.
 

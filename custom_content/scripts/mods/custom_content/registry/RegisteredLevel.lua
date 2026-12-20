@@ -120,7 +120,7 @@ function RegisteredLevel.new(level, game_table_lookups)
 
 	self.achievements = achievement_builder.build(level.mod:get_name(), level.name, level.definition.achievements)
 	self.network_names = self:_collect_network_names(game_table_lookups)
-	-- The level's lines go in the dialogues lookup as one block (lookups.lua)
+	-- The level's lines go in the dialogues lookup as one block (Lookups.lua)
 	self.dialogue_lines = read_dialogue_lines(level.definition.dialogue)
 
 	return self

@@ -2,6 +2,11 @@ local mod = get_mod("custom_content")
 
 local level_keys = require("scripts/mods/custom_content/level_keys")
 
+-- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
+-- refuses votes for missions a player lacks. A client doesn't vote for a mission its host lacks. The lobby browser
+-- lists lobbies on missions the player doesn't have, with a link to the Workshop page. A player can't join a lobby on
+-- a mission they don't have, and a client leaves if the host loads one anyway.
+
 local JOIN_FAILED_REASON = "custom_mission_missing"
 
 -- The list of missions is sent in parts of at most this many characters.
@@ -121,31 +126,10 @@ local function missing_host_level(level_transition_handler)
 	end
 end
 
--- Keeps players out of custom missions they don't have. The host knows which custom missions each player has, and
--- refuses votes for missions a player lacks. A client doesn't vote for a mission its host lacks. The lobby browser
--- lists lobbies on missions the player doesn't have, with a link to the Workshop page. A player can't join a lobby on
--- a mission they don't have, and a client leaves if the host loads one anyway.
-local Missing = {}
-
-Missing.__index = Missing
-
 -- Hooks the votes, the lobby browser and joining. The registry has this player's custom missions.
-function Missing.new(registry)
-	local self = setmetatable({
-		-- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have
-		-- none.
-		_missions_by_peer = {},
-		-- The lobby browser's own lobby finders. Matchmaking uses other ones, which still leave these lobbies out.
-		_browser_lobby_finders = setmetatable({}, { __mode = "k" }),
-		_updating_browser_lobby_finder = false,
-		_hooked_definitions = setmetatable({}, { __mode = "k" }),
-		-- The missing level whose chat message has been shown, so that it is shown once while the game is left.
-		_shown_missing_level_key = nil,
-	}, Missing)
-	local missing = self
-	local missions_by_peer = self._missions_by_peer
-	local browser_lobby_finders = self._browser_lobby_finders
-	local hooked_definitions = self._hooked_definitions
+local function add_hooks(registry)
+	-- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
+	local missions_by_peer = {}
 
 	-- Which missions each player has. The first part of a list replaces what the player sent before.
 
@@ -201,22 +185,26 @@ function Missing.new(registry)
 
 	-- The lobby browser
 
+	-- The lobby browser's own lobby finders. Matchmaking uses other ones, which still leave these lobbies out.
+	local browser_lobby_finders = setmetatable({}, { __mode = "k" })
+	local updating_browser_lobby_finder = false
+
 	mod:hook_safe("StartGameWindowLobbyBrowserConsole", "on_enter", function (self)
 		browser_lobby_finders[self._lobby_finder] = true
 	end)
 
 	mod:hook("LobbyFinder", "update", function (func, self, ...)
-		missing._updating_browser_lobby_finder = browser_lobby_finders[self] or false
+		updating_browser_lobby_finder = browser_lobby_finders[self] or false
 
 		func(self, ...)
 
-		missing._updating_browser_lobby_finder = false
+		updating_browser_lobby_finder = false
 	end)
 
 	-- The game leaves out lobbies on missions the player doesn't have. For the lobby browser, a lobby on a missing
 	-- custom mission is kept if it passes the game's other checks.
 	mod:hook("LobbyAux", "verify_lobby_data", function (func, lobby_data, ...)
-		if missing._updating_browser_lobby_finder and missing_workshop_id(lobby_data) then
+		if updating_browser_lobby_finder and missing_workshop_id(lobby_data) then
 			return func(as_in_keep(lobby_data), ...)
 		end
 
@@ -271,6 +259,7 @@ function Missing.new(registry)
 	-- The list's entries come from the browser's definitions file, which reads the mission's level settings. The file is
 	-- loaded once the browser's UI is.
 	local LOBBY_BROWSER_DEFINITIONS = "scripts/ui/views/lobby_browser_console_ui_definitions"
+	local hooked_definitions = setmetatable({}, { __mode = "k" })
 
 	mod:hook_safe("LobbyBrowserConsoleUI", "init", function ()
 		local definitions = package.loaded[LOBBY_BROWSER_DEFINITIONS]
@@ -396,14 +385,17 @@ function Missing.new(registry)
 		return func(self, ...)
 	end)
 
+	-- The missing level whose chat message has been shown, so that it is shown once while the game is left.
+	local shown_missing_level_key
+
 	mod:hook("GameModeManager", "wanted_transition", function (func, self, ...)
 		local level_key = Managers.level_transition_handler and missing_host_level(Managers.level_transition_handler)
 
 		if not level_key then
-			missing._shown_missing_level_key = nil
+			shown_missing_level_key = nil
 		else
-			if missing._shown_missing_level_key ~= level_key then
-				missing._shown_missing_level_key = level_key
+			if shown_missing_level_key ~= level_key then
+				shown_missing_level_key = level_key
 
 				local workshop_id = level_keys.workshop_id(level_key)
 
@@ -419,8 +411,8 @@ function Missing.new(registry)
 
 		return func(self, ...)
 	end)
-
-	return self
 end
 
-return Missing
+return {
+	add_hooks = add_hooks,
+}

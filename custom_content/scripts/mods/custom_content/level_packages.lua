@@ -1,5 +1,11 @@
 local mod = get_mod("custom_content")
 
+-- Loads a level's package field. It's a package of the level's mod with the level in it. vmb puts a mod's levels in
+-- such a package, so they only load when one of them is played.
+--
+-- The package may leave out game resources that the game loads with the level. The game crashes when a package uses a
+-- resource that isn't loaded yet, so the package is loaded after the game's packages for the level.
+
 local function level_package(registry, level_key)
 	local level = registry:find(level_key)
 
@@ -8,19 +14,8 @@ local function level_package(registry, level_key)
 	end
 end
 
--- Loads a level's package field. It's a package of the level's mod with the level in it. vmb puts a mod's levels in
--- such a package, so they only load when one of them is played.
---
--- The package may leave out game resources that the game loads with the level. The game crashes when a package uses a
--- resource that isn't loaded yet, so the package is loaded after the game's packages for the level.
-local LevelPackages = {}
-
-LevelPackages.__index = LevelPackages
-
 -- Hooks the game's level loading. The registry has the levels' package fields.
-function LevelPackages.new(registry)
-	local self = setmetatable({}, LevelPackages)
-
+local function add_hooks(registry)
 	-- The game calls this every frame while it loads a level, and waits until it returns true
 	mod:hook(LevelTransitionHandler, "_level_packages_loaded", function (func, self, level_key)
 		local loaded = func(self, level_key)
@@ -56,8 +51,8 @@ function LevelPackages.new(registry)
 
 		return func(self, level_key)
 	end)
-
-	return self
 end
 
-return LevelPackages
+return {
+	add_hooks = add_hooks,
+}
