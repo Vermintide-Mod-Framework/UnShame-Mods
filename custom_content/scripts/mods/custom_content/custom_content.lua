@@ -67,7 +67,7 @@ mod:dofile("scripts/mods/custom_content/reload")
 
 mod.on_all_mods_loaded = function ()
 	lookups.save_base_lengths()
-	registry.register_all(mod_levels.close())
+	registry.register_all(mod_levels.added_levels())
 	lookups.use_current_order()
 	map.setup()
 	quest_book.setup()
