@@ -821,24 +821,6 @@ local function register(owner, declared_key, declared)
 		TerrorEventBlueprints[level_key] = entry.terror_events
 		WeightedRandomTerrorEvents[level_key] = entry.weighted_random_terror_events
 
-		-- A time challenge step names one of the level's achievements, by its id. The game reads the challenge by the
-		-- achievement's statistic (add_time_challenge).
-		local statistics = {}
-
-		for _, achievement in ipairs(entry.achievements or {}) do
-			statistics[achievement.id] = achievement.statistic
-		end
-
-		for _, event in pairs(entry.terror_events) do
-			for _, element in ipairs(event) do
-				local statistic = element.time_challenge_name and statistics[element.time_challenge_name]
-
-				if statistic then
-					element.time_challenge_name = statistic
-				end
-			end
-		end
-
 		-- Logs an error for a random chunk that names an event the level doesn't have.
 		for chunk_name, chunk in pairs(entry.weighted_random_terror_events or {}) do
 			for i = 1, #chunk, 2 do

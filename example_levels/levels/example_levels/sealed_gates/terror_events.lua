@@ -69,11 +69,11 @@ local function overtime_left()
 		count_event_breed("chaos_warrior") < CONFIG.chaos_warriors_left
 end
 
--- These are the ids of the Seal the Deal challenges in achievements.lua
+-- The statistics of the Seal the Deal challenges in achievements.lua, named <mod>_<level>_<id>
 local SEAL_THE_DEAL = {
-	"seal_the_deal_champion",
-	"seal_the_deal_legend",
-	"seal_the_deal_cataclysm",
+	"example_levels_sealed_gates_seal_the_deal_champion",
+	"example_levels_sealed_gates_seal_the_deal_legend",
+	"example_levels_sealed_gates_seal_the_deal_cataclysm",
 }
 
 return {

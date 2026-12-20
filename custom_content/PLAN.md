@@ -663,8 +663,9 @@ with the level's other names (part 2), so the host can send them to clients.
   clients, as the flow node does. On a client it does nothing, so level code can call it everywhere;
 - from the level's terror events, for one with a `time_limit`, as the game's own timed challenges (the user asked,
   2026-12-20). The step `set_time_challenge` starts the time and `has_completed_time_challenge` counts it if it's
-  within the limit. Both take `time_challenge_name`, the achievement's id or its statistic's full name: this mod
-  changes an id to the full name when it adds the terror events. The game reads the limit from
+  within the limit. Both take `time_challenge_name`, the statistic's full name, `<mod>_<level>_<id>`, as the flow
+  node does. Until 2026-12-20 this mod also took the achievement's id and rewrote it to the full name in the level
+  mod's own terror events table; the user had that taken out. The game reads the limit from
   `QuestSettings[<statistic>]` and the difficulties it runs on from `QuestSettings.allowed_difficulties[<statistic>]`,
   so this mod adds both: the achievement's `difficulty` and the harder ones, or every difficulty without one. The step
   crashes without them. Fields are taken as given, with no check.
