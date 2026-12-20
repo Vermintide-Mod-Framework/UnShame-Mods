@@ -6,13 +6,15 @@ local vmf = get_mod("VMF")
 
 local Level = mod:dofile("scripts/mods/custom_content/registry/Level")
 
+-- The levels mods add, in order
+local added_levels = {}
+
 -- Returns the key the game knows a mod's level by: the mod's Workshop id and the key the mod gave it.
 local function game_level_key(owner, name)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. name
 end
 
--- A mod's levels, as mod.levels. Each level is a Level. _levels has them by name, and _order in the order they were
--- added.
+-- A mod's levels, as mod.levels, by name. Each level is a Level.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels
@@ -53,7 +55,7 @@ function ModLevels:add(name, definition)
 	}, Level)
 
 	self._levels[name] = level
-	self._order[#self._order + 1] = level
+	added_levels[#added_levels + 1] = level
 	mod._add_early_settings(level)
 
 	return level
@@ -85,7 +87,7 @@ function ModLevels:remove(name)
 
 	if level then
 		self._levels[name] = nil
-		table.remove(self._order, table.find(self._order, level))
+		table.remove(added_levels, table.find(added_levels, level))
 		LevelSettings[level.key] = nil
 	end
 end
@@ -93,24 +95,9 @@ end
 -- VMF creates each mod before running its script, so every mod gets its levels object first. Custom Missions has to
 -- load before the mods that add levels.
 mod:hook_safe(VMFMod, "init", function (self)
-	self.levels = setmetatable({ _mod = self, _levels = {}, _order = {} }, ModLevels)
+	self.levels = setmetatable({ _mod = self, _levels = {} }, ModLevels)
 end)
 
 return {
-	-- Returns every mod's levels, in the order the mods loaded and added them
-	added_levels = function ()
-		local levels = {}
-		local mod_names = vmf.mods_unloading_order
-
-		-- The mods that loaded before this one have no mod.levels
-		for i = #mod_names, 1, -1 do
-			local mod_levels = vmf.mods[mod_names[i]].levels
-
-			for _, level in ipairs(mod_levels and mod_levels._order or {}) do
-				levels[#levels + 1] = level
-			end
-		end
-
-		return levels
-	end,
+	added_levels = added_levels,
 }
