@@ -279,63 +279,28 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 ---
 
-## Session 7: a custom hub
+## Session 7: other cases
 
-**Host:** Custom Missions and Red Moon Inn, with its Replace The Keep setting.
-
-### 7.1 Replace The Keep off
-
-- [ ] In the keep, the host's log says the game's hash.
-- [ ] During one of the game's missions, it still does.
-- [ ] A No mod player sees the lobby and joins it.
-
-### 7.2 Replace The Keep on
-
-- [ ] In the inn, the log says the second hash.
-- [ ] With one of the game's missions picked, and during it, it still does.
-- [ ] A No mod player doesn't see the lobby.
-- [ ] A player with Custom Missions and Red Moon Inn sees it and joins.
-
-### 7.3 Turning it on and off
-
-1. In the keep, turn Replace The Keep on, then off.
-
-- [ ] The log says the second hash, then the game's.
-
-### 7.4 Left as it is
-
-These two are known and not handled.
-
-- A player with Custom Missions but without Red Moon Inn joins during one of the game's missions. When the host goes to
-  the inn afterwards, the player leaves, and its chat says "You left the game: the host started a mission you don't
-  have. It is Workshop item <number>."
-- The host turns Replace The Keep on while players are in its game. A player with Custom Missions and without Red Moon
-  Inn leaves with the chat message. A No mod player would crash.
-
----
-
-## Session 8: other cases
-
-### 8.1 A level mod that doesn't use Custom Missions
+### 7.1 A level mod that doesn't use Custom Missions
 
 Both players have it, in the same load order, plus mission mods that do use Custom Missions.
 
 - [ ] Its level loads for both.
 - [ ] The custom missions load for both.
 
-### 8.2 A mission that was never uploaded
+### 7.2 A mission that was never uploaded
 
 **Host:** on a custom mission whose mod has no Workshop id. **Client:** without that mod.
 
 - [ ] The lobby is not listed in the client's browser.
 
-### 8.3 The vote for the next level
+### 7.3 The vote for the next level
 
 In a mode that votes for the next level:
 
 - [ ] A custom level a player doesn't have is refused as in 1.4.
 
-### 8.4 An invite accepted with the game closed
+### 7.4 An invite accepted with the game closed
 
 **Host:** Everything, on Sealed Gates. **Client:** Ports, with the game closed.
 
@@ -347,12 +312,12 @@ In a mode that votes for the next level:
 
 ---
 
-## Session 9: reloading mods during a game
+## Session 8: reloading mods during a game
 
 A client that reloads takes the host's order again. The host's reload isn't handled: the host forgets which missions
-each player has. 9.2 is here to see what happens.
+each player has. 8.2 is here to see what happens.
 
-### 9.1 The client reloads
+### 8.1 The client reloads
 
 **Host:** Ports. **Client:** Everything, in the host's keep.
 
@@ -361,7 +326,7 @@ each player has. 9.2 is here to see what happens.
 
 Well Watch loads for both. The client's log says "Custom levels follow the host's order" after the reload.
 
-### 9.2 The host reloads
+### 8.2 The host reloads
 
 **Host:** Everything. **Client:** Ports, in the host's keep.
 
@@ -371,25 +336,23 @@ Well Watch loads for both. The client's log says "Custom levels follow the host'
 
 Note whether the vote is refused naming the client, and whether rejoining fixes it.
 
-### 9.3 A reload in a custom mission
+### 8.3 A reload in a custom mission
 
 **Host:** Everything. **Client:** Everything.
 
 1. Host: start Well Watch. Once it's loaded, reload the mods.
 2. Client: reload the mods.
-3. Host: go back to the inn and reload the mods there.
 
-In Well Watch, both get "Leave the custom mission to reload mods." in chat and nothing reloads. In the inn, the host
-goes to the Pilgrimage Chamber, the mods reload there, and the host comes back to the inn.
+Both get "Leave the custom mission to reload mods." in chat and nothing reloads.
 
 ---
 
-## Session 10: what the host does for its clients in a mission
+## Session 9: what the host does for its clients in a mission
 
-The commands in 10.1 and 10.2 need the Developer Tools mod on the host. They do what players would, so the level's
+The commands in 9.1 and 9.2 need the Developer Tools mod on the host. They do what players would, so the level's
 flow counts them as in play.
 
-### 10.1 Seal the Deal
+### 9.1 Seal the Deal
 
 **Host:** Everything. **Client:** Everything. On Champion.
 
@@ -403,7 +366,7 @@ flow counts them as in play.
 - [ ] Again with the second gate more than 15 seconds after the first: no message, and nothing counted.
 - [ ] Again, losing after the message: nothing counted.
 
-### 10.2 Coordinated Assault
+### 9.2 Coordinated Assault
 
 **Host:** Everything. **Client:** Ports. On Champion.
 
@@ -413,7 +376,7 @@ flow counts them as in play.
 - [ ] Each player gets the "objectives achieved" message for Coordinated Assault (Champion) after the second area.
 - [ ] After the win, each player's book has it complete, under Ubersreik: Mini-Missions.
 
-### 10.3 Not On Your Watch and None the Wiser
+### 9.3 Not On Your Watch and None the Wiser
 
 **Host:** Everything. **Client:** Ports. On Champion.
 
@@ -423,9 +386,9 @@ flow counts them as in play.
 - [ ] The client gets Not On Your Watch's message when the last defense ends, and has it complete after the win.
 - [ ] The client has None the Wiser (Champion) complete after the Waterfront win.
 
-### 10.4 Dialogue lines in another order
+### 9.4 Dialogue lines
 
-**Host:** Everything. **Client:** Everything plus Red Moon Inn, so the client's missions are in another order.
+**Host:** Everything. **Client:** Everything.
 
 1. Play Sealed Gates to the first gate.
 2. Play Well Watch.
@@ -433,9 +396,9 @@ flow counts them as in play.
 - [ ] At the gate, the heroes' lines about it play for both players, with subtitles.
 - [ ] In Well Watch, the heroes' lines and the music play for both players.
 
-### 10.5 Terror events and flow events in another order
+### 9.5 Terror events and flow events
 
-**Host:** Everything. **Client:** Everything plus Red Moon Inn.
+**Host:** Everything. **Client:** Everything.
 
 1. Play Waterfront to the end, and Sealed Gates to the portal.
 
