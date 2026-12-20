@@ -1524,6 +1524,17 @@ Six of the compiled textures were 33.5 MB each, about 200 MB in all: the levels'
   `apply_processing = true`. A build would tell. BC6H is lossy, so the skies need a look for banding. With the
   bundle's own compression it would save only a few MB a sky, not seven eighths of 33.5 MB.
 
+## Release
+
+- [ ] Right before release, publish the mod again as a new Workshop item, so Steam shows it as new (the user asked,
+  2026-12-20). The item it has now is 3848609062. What names that id and needs the new one:
+  - `mini_missions_v1_port/itemV2.cfg`: `published_id`.
+  - Custom Missions' Workshop description, `custom_content/itemV2.cfg`: the Mission Mods link
+    `https://steamcommunity.com/sharedfiles/filedetails/?id=3848609062`. Then a full upload of Custom Missions.
+  - On Steam: the new item needs Custom Missions Support in its Required Items.
+  - The game knows the levels by `<Workshop id>_<level>` keys, like `3848609062_waterfront`, so those change with it.
+    Nothing in the repo names them.
+
 ## Status
 
 All four levels are converted up to the user's steps (2026-12-01): for each, the nav mesh in the editor, then a test
