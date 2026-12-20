@@ -2,7 +2,7 @@
 local mod = get_mod("example_levels")
 
 if not mod.levels then
-	mod:error("`example_levels` mod must be lower than Custom Missions Support in your launcher's load order.")
+	mod:error("`Example Levels` mod must be lower than Custom Missions Support in your launcher's load order.")
 	return nil
 end
 
