@@ -1,0 +1,19 @@
+{
+	"levels": {
+		"pre_release_test": {}
+	},
+	"soundbanks": {},
+	"ignored_dirs": [],
+	"dependencies": {
+		"bundle": true,
+		"externalize": true,
+		"include": [],
+		"include_with_levels": [
+			"wwise/level_magnus_tower"
+		],
+		"exclude": [],
+		"packages": [
+			"resource_packages/levels/dlcs/carousel/farmlands_pvp_meta"
+		]
+	}
+}

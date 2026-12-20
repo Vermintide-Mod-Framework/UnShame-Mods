@@ -1,0 +1,24 @@
+
+Components = [
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/weave/beasts/beasts_leaves_scatter_03"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/weave/beasts/beasts_leaves_scatter_04"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/weave/beasts/beasts_leaves_scatter_06"
+	}
+]
