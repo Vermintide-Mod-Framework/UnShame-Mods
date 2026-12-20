@@ -27,7 +27,7 @@ local texts = {
 	level_black_powder_description = {
 		en = "The resistance doesn't lack guns, but we need more gunpowder.",
 	},
-	-- The texts shown over the levels' objectives (their units' tutorial_text_id), which Vermintide 2 doesn't have
+	-- Texts shown over the objectives. Vermintide 2 doesn't have them.
 	courtyard_defend_well = {
 		en = "Defend the well",
 	},
@@ -140,8 +140,8 @@ local texts = {
 	achievement_vt1_not_on_your_watch_description = {
 		en = "Complete Well Watch without either of the wells being poisoned.",
 	},
-	-- Waterfront's achievements: Vermintide 1's "Coordinated Assault", and one for not being noticed by a patrol, one
-	-- for each difficulty
+	-- Waterfront's achievements, one for each difficulty. Coordinated Assault is from Vermintide 1, and None the Wiser is
+	-- new.
 	achievement_vt1_coordinated_assault_champion = {
 		en = "Coordinated Assault (Champion)",
 	},
@@ -173,7 +173,7 @@ local texts = {
 	level_man_the_ramparts_description = {
 		en = "I need you to deal with a Skaven Bell. The bloody thing is a danger to us all. A Skaven bell is not to be trifled with.",
 	},
-	-- The texts shown over Man the Ramparts' objectives (their units' tutorial_text_id), which Vermintide 2 doesn't have
+	-- Texts shown over Man the Ramparts' objectives. Vermintide 2 doesn't have them.
 	mission_city_walls_destroy_chain = {
 		en = "Anchor Point",
 	},

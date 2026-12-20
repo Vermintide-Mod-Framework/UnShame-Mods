@@ -9,7 +9,8 @@ local CONFIG = {
 	marauders_left = 3,
 	fanatics_left = 3,
 
-	-- The longest a wait holds, in seconds: for a well attack's slaves, a Chaos wave and the Rat Ogres
+	-- How long each wait holds at most, in seconds. The waits are for a well attack's slaves, a Chaos wave and the Rat
+	-- Ogres.
 	slave_wait = 30,
 	chaos_wait = 20,
 	rat_ogre_wait = 120,
@@ -1045,7 +1046,7 @@ local terror_events = {
 	}
 }
 
--- The chunks the flow picks an event from (Vermintide 1's, in its terror_event_blueprints.lua)
+-- The chunks the flow picks an event from, as in Vermintide 1's terror_event_blueprints.lua.
 local weighted_random_terror_events = {
 	courtyard_events = {
 		"courtyard_rolling_event",

@@ -1,13 +1,12 @@
--- Waterfront's tests: the hidden spawners are on the navmesh, and enemies that come out of the level's spawners aren't killed by
--- the game for being off the navmesh. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it
--- to when that mod is loaded. Run it with /test waterfront.
+-- Waterfront's in-game tests. The mod adds this suite to the Developer Tools test runner when that mod is loaded. Run it
+-- with /test waterfront.
 
 -- The Developer Tools' runner, which the suite is added to
 local runner
 
--- How far above and below a spawner the game looks for the navmesh when an enemy appears there without a spawn animation
--- (BTSpawningAction.run): on it within this, the enemy stands there; below it within the fall distance, it falls there; with
--- none, it is killed.
+-- How far BTSpawningAction looks for the navmesh from an enemy's position when its spawning finishes. With the navmesh
+-- within 0.5 m above or below, the enemy stands on it. With the navmesh up to 20 m below, it falls there. Otherwise the
+-- game kills it.
 local ON_NAVMESH_DISTANCE = 0.5 -- m
 local FALL_DISTANCE = 20 -- m
 -- How long the spawned enemies are watched: long enough for a climb or a fall
@@ -91,7 +90,8 @@ local function enemies_survive_spawning(breed_name, pick)
 						spawned_func = function (unit)
 							entry.unit = unit
 
-							-- The game removes enemies far from every player, and most spawners are
+							-- The game removes enemies far from every player. This keeps the enemy from being removed while
+							-- it is watched.
 							local blackboard = BLACKBOARDS[unit]
 
 							if blackboard then
@@ -116,8 +116,8 @@ local function enemies_survive_spawning(breed_name, pick)
 				local unit = entry.unit
 
 				if unit and not killed[entry] and Unit.alive(unit) then
-					-- The damage it takes, which says what killed it. The game's own kills (off the navmesh, kill volumes) are the
-					-- enemy hurting itself, which its last_damage_data leaves out.
+					-- Reads the damage it takes, to tell what killed it. The game's own kills count as the enemy hurting
+					-- itself, which last_damage_data leaves out.
 					local health_extension = ScriptUnit.has_extension(unit, "health_system")
 					local damages, length
 
@@ -178,8 +178,7 @@ local function any_spawner()
 	return true
 end
 
--- The spawners that send other enemies than rats: the hidden ones, and those of the ids the waves name for elite squads and
--- Chaos waves
+-- Enemies other than rats come from the hidden spawners and from the spawners that elite squads and Chaos waves use.
 local CHAOS_SPAWNER_IDS = {
 	docks_shipyard_event = true,
 }
@@ -188,14 +187,14 @@ local function chaos_spawner(spawner, spawner_system)
 	return spawner_system:hidden_spawners_lookup()[spawner] or CHAOS_SPAWNER_IDS[Unit.get_data(spawner, "terror_event_id")]
 end
 
--- Adds the suite to the Developer Tools' runner. The level is Waterfront by the key the game knows it by.
+-- Adds the suite to the Developer Tools runner. level_key is Waterfront's level key.
 return function (test_runner, level_key)
 	runner = test_runner
 
 	runner.add_suite({
 		name = "waterfront",
 		level = level_key,
-		-- (/test all leaves it out, so a run of the other mods' suites doesn't load this level)
+		-- /test all skips this suite so it doesn't load the level.
 		not_in_all = true,
 		scenarios = {
 			{

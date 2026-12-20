@@ -1,5 +1,5 @@
--- Waterfront's missions. Their names are Vermintide 1's (its missions.lua), and so are their texts, which the mod's
--- localization has in English. The flow also starts forest_ambush_wait_for_boat, which Vermintide 2 has.
+-- Waterfront's missions. Their names and texts come from Vermintide 1's missions.lua, and the mod's localization has
+-- the texts in English. The flow also starts forest_ambush_wait_for_boat, which Vermintide 2 has.
 
 return {
 	docks_start_goal = {

@@ -1,6 +1,5 @@
--- Waterfront's terror events, as a level's terror events file: it returns the events and the random event chunks (it
--- has none). They start from Vermintide 1's events (its terror_event_blueprints.lua) and Grimalackt's Onslaught changes
--- to them. The changes from those are in the mod's PLAN.md.
+-- Waterfront's terror events. They start from Vermintide 1's events and Grimalackt's Onslaught changes to them, and the
+-- mod's PLAN.md lists what is changed from those. The level has no random event chunks.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_waterfront.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
@@ -79,11 +78,11 @@ local function chaos_spice_left()
 		count_event_breed("chaos_raider") < CONFIG.raiders_left
 end
 
--- Coordinated Assault, one for each difficulty: ids in achievements.lua, which has their time limit and difficulties
+-- The statistics of Coordinated Assault in achievements.lua, one for each difficulty, named <mod>_<level>_<id>
 local COORDINATED_ASSAULT = {
-	"coordinated_assault_champion",
-	"coordinated_assault_legend",
-	"coordinated_assault_cataclysm",
+	"mini_missions_v1_port_waterfront_coordinated_assault_champion",
+	"mini_missions_v1_port_waterfront_coordinated_assault_legend",
+	"mini_missions_v1_port_waterfront_coordinated_assault_cataclysm",
 }
 
 -- The events keep the pacing's hordes off with control_hordes, which leaves the specials on. The pacing turns its
@@ -431,7 +430,7 @@ local terror_events = {
 			flow_event_name = "docks_warehouse_end"
 		}
 	},
-	-- Vermintide 1's. Nothing in the flow starts it.
+	-- This event is Vermintide 1's, but nothing in the flow starts it.
 	docks_warehouse_extra_spice_event = {
 		{
 			"set_master_event_running",
@@ -539,8 +538,8 @@ local terror_events = {
 			"stop_master_event"
 		}
 	},
-	-- Onslaught's, with large spice waves instead of small ones. The waves between the areas: the flow starts it again each
-	-- time it ends, three in a row, then after an 18 s pause.
+	-- The waves between the areas. This is Onslaught's event with large spice waves instead of small ones. The flow
+	-- starts it again each time it ends, three times in a row, then again after an 18 s pause.
 	docks_extra_spice_event = {
 		{
 			"event_horde",
@@ -566,10 +565,10 @@ local terror_events = {
 			flow_event_name = "docks_extra_spice_event_done"
 		}
 	},
-	-- The ferry's waves. The flow starts this 10 s after the ferry, so the players have 20 s from the second area's
-	-- collapse to regroup, and again each time it ends, until the level ends. Three waves: rats with stormvermin, rats
-	-- with shields, and rats with a Chaos wave and berzerkers. The waves name no spawners, so the game sends them from
-	-- spawners near the players.
+	-- The ferry's waves. The flow starts this 10 s after the ferry's trip starts, and again each time it ends until the
+	-- level ends. That gives the players 20 s to regroup after the second area collapses. The first wave is rats with
+	-- stormvermin, the second is rats with shields, and the third is rats with a Chaos wave and berzerkers. The waves
+	-- name no spawners, so the game sends them from spawners near the players.
 	docks_end_event = {
 		{
 			"set_master_event_running",
@@ -736,10 +735,9 @@ local terror_events = {
 			breed_name = END_MONSTERS,
 		}
 	},
-	-- Not Vermintide 1's: a Chaos warrior for each support broken in the shipyard and each barrel placed in the
-	-- warehouse, which the flow starts it for. It comes as a horde of one (conflict_settings.lua) that names no spawners,
-	-- so it comes from a hidden spawner 10 to 35 m from the players and goes for them, as the elite squads do. With no
-	-- horde music.
+	-- Not Vermintide 1's. The flow starts this for each support broken in the shipyard and each barrel placed in the
+	-- warehouse, and it sends one Chaos warrior. The horde names no spawners, so the warrior comes from a hidden spawner
+	-- 10 to 35 m from the players and goes for them, as the elite squads do. It comes with no horde music.
 	waterfront_objective_chaos_warrior = {
 		{
 			"event_horde",

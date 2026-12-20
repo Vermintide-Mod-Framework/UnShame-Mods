@@ -1,11 +1,9 @@
--- Well Watch's tests: rats keep attacking a well, the hidden spawners are on the navmesh, enemies from the event's spawners
--- and the event's waves reach the players, and the end coach completes the level. It is a suite of the Developer Tools mod's test runner (dev_tools), which the mod adds it to when that mod
--- is loaded. Run it with /test well_watch.
+-- Well Watch's in-game tests. The mod adds this suite to the Developer Tools test runner when that mod is loaded. Run it
+-- with /test well_watch.
 --
--- For the well attacks, slave rats are spawned around the well nearest to the player and pick their targets as the game's rats do. They are the
--- rats that attack wells: clan rats leave wells alone (their breed's perception_exceptions), in Vermintide 1 too. The test counts
--- each rat's hits on the well. Every few seconds it logs, for each rat, what its next attack needs: its target, whether
--- it sees the target, whether it has a slot at it, its attack cooldown and how far away the target is.
+-- For the well attacks, slave rats are spawned around the well nearest to the player and pick their targets as the
+-- game's rats do. Clan rats ignore wells through their breed's perception_exceptions, as in Vermintide 1. The test counts
+-- each rat's hits on the well, and every few seconds it logs what each rat's next attack needs.
 
 -- The Developer Tools' runner, which the suite is added to
 local runner
@@ -179,16 +177,16 @@ local function keeps_attacking(breed_name, count)
 	end
 end
 
--- The ambush spawners, which elite squads and Chaos waves come from, and the ones the rat waves come from
+-- Elite squads and Chaos waves come from the ambush spawners, and rat waves come from the others.
 local AMBUSH_SPAWNERS = { "courtyard_a_ambush", "courtyard_b_ambush" }
 local RAT_SPAWNERS = { "courtyard_vermin", "courtyard_a", "courtyard_b", "courtyard_c" }
 -- How long an enemy has to reach the player, and how near counts as reached. An enemy stops some way off to attack, and others
 -- crowd it. Slave rats go for the wells instead, so near a well counts too.
 local REACH_TIME = 60 -- seconds
 local REACH_DISTANCE = 7 -- m
--- How far above and below a spawner the game looks for the navmesh when an enemy appears there without a spawn animation
--- (BTSpawningAction.run): on it within this, the enemy stands there; below it within the fall distance, it falls there; with
--- none, it is killed.
+-- How far BTSpawningAction looks for the navmesh from an enemy's position when its spawning finishes. With the navmesh
+-- within 0.5 m above or below, the enemy stands on it. With the navmesh up to 20 m below, it falls there. Otherwise the
+-- game kills it.
 local ON_NAVMESH_DISTANCE = 0.5 -- m
 local FALL_DISTANCE = 20 -- m
 
@@ -651,14 +649,14 @@ local function leaving_coach_starts_over(t)
 	move_player_to(t, start)
 end
 
--- Adds the suite to the Developer Tools' runner. The level is Well Watch by the key the game knows it by.
+-- Adds the suite to the Developer Tools runner. level_key is Well Watch's level key.
 return function (test_runner, level_key)
 	runner = test_runner
 
 	runner.add_suite({
 		name = "well_watch",
 		level = level_key,
-		-- (/test all leaves it out, so a run of the other mods' suites doesn't load this level)
+		-- /test all skips this suite so it doesn't load the level.
 		not_in_all = true,
 		scenarios = {
 			{

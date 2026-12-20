@@ -1,5 +1,5 @@
--- Man the Ramparts' settings from Vermintide 1 (its level_settings.lua). The mod declares the level with them, and
--- editor test runs add them to the Content's LevelSettings.man_the_ramparts (level_settings_mod_tools.lua).
+-- Man the Ramparts' settings, from Vermintide 1's level_settings.lua. The mod declares the level with them, and editor
+-- test runs add them to LevelSettings.man_the_ramparts.
 
 return {
 	-- Text ids in the mod's localization file
@@ -32,9 +32,9 @@ return {
 		"location_city_wall_tower_3",
 		"location_city_wall_tower_4",
 	},
-	-- Vermintide 1's pickups for each difficulty, by Vermintide 2's difficulty names. Other difficulties take default.
 	-- The loot counters on the map. Empty, as the level has no tomes or grimoires, so only the painting scraps show.
 	loot_objectives = {},
+	-- Vermintide 1's pickups for each difficulty, by Vermintide 2's difficulty names. Other difficulties take default.
 	-- Vermintide 2 has no lorebook pages. Instead, 3 painting scraps spawn at the lorebook pages' spawners, as many as on
 	-- Vermintide 2's own maps.
 	pickup_settings = {

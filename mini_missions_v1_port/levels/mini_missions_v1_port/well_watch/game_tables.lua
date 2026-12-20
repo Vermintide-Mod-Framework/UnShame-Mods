@@ -1,9 +1,8 @@
--- Well Watch's entries in the game's other tables: the poisoned wells' cloud
+-- Adds the poisoned wells' cloud to the game's tables.
 return {
-	-- When a well is destroyed, the level's flow starts the poison cloud of a poison_wind unit. Vermintide 2 still has
-	-- that unit, but not the area damage template its data names, so the template is Vermintide 1's. It is Vermintide 1's
-	-- poison cloud, which damages players inside it every interval, except that it never ends. Its effects use the client
-	-- code of Vermintide 2's globadier cloud, which is Vermintide 1's poison cloud's.
+	-- When a well is destroyed, the level's flow turns on the cloud of a poison_wind unit. Vermintide 2 doesn't have the
+	-- area damage template that the unit names, so this is Vermintide 1's template. It is a poison cloud that damages
+	-- players inside it every interval and never ends. Its effects use the client code of the globadier cloud.
 	area_damage_templates = {
 		area_dot_damage_courtyard_well_hack = {
 			server = {

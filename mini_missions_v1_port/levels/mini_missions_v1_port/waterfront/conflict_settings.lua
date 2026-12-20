@@ -1,4 +1,4 @@
--- Waterfront's horde: one Chaos warrior on every difficulty. The game's compositions have a list of variants for each
+-- This horde is one Chaos warrior on every difficulty. The game's compositions have a list of variants for each
 -- of its 8 difficulty ranks.
 local one_chaos_warrior = {}
 

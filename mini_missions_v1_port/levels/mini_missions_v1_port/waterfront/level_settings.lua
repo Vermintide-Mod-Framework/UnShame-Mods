@@ -1,4 +1,4 @@
--- Waterfront's settings from Vermintide 1 (its level_settings.lua)
+-- Waterfront's settings, from Vermintide 1's level_settings.lua.
 
 return {
 	-- Text ids in the mod's localization file
@@ -8,7 +8,7 @@ return {
 	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
 	level_image = "level_image_mini_missions_v1_port_waterfront",
 	small_level_image = "level_image_mini_missions_v1_port_waterfront_small",
-	-- No boss events: the ferry's ogres and the patrol after the first area come from the level's own terror events
+	-- No boss events. The level's terror events send the ferry's monsters and the patrols.
 	boss_spawning_method = "bypassed",
 	default_surface_material = "stone_wet",
 	-- Lohner's briefing on the loading screen, from the mod's sound bank. The game plays one of these at random.
@@ -26,9 +26,9 @@ return {
 		"location_docks_shipyard",
 		"location_docks_warehouse",
 	},
-	-- Vermintide 1's pickups for each difficulty, by Vermintide 2's difficulty names. Other difficulties take default.
 	-- The loot counters on the map. Empty, as the level has no tomes or grimoires, so only the painting scraps show.
 	loot_objectives = {},
+	-- Vermintide 1's pickups for each difficulty, by Vermintide 2's difficulty names. Other difficulties take default.
 	-- Vermintide 2 has no lorebook pages. Instead, 3 painting scraps spawn at the lorebook pages' spawners, as many as on
 	-- Vermintide 2's own maps.
 	pickup_settings = {

@@ -1,5 +1,5 @@
--- Well Watch's missions. Their names are Vermintide 1's (its missions.lua), and so are their texts, which the mod's
--- localization has in English.
+-- Well Watch's missions. Their names and texts come from Vermintide 1's missions.lua, and the mod's localization has
+-- the texts in English.
 
 return {
 	courtyard_defend = {

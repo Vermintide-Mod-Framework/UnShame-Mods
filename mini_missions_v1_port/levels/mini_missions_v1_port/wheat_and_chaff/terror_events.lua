@@ -1,8 +1,8 @@
 -- Wheat and Chaff's terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, from its terror_event_blueprints.lua; those that Grimalackt's Onslaught changes (his
--- onslaught.lua for Vermintide 1) are Onslaught's, on every difficulty. Vermintide 2 has every step they use; the horde
--- Vermintide 1 calls large is Vermintide 2's event_large. The flow also starts farm_event_brutal and farm_event_shit,
--- which Vermintide 1 doesn't have either, from nodes that nothing reaches.
+-- The events are Vermintide 1's, from its terror_event_blueprints.lua. Those that Grimalackt's Onslaught changes are
+-- Onslaught's, on every difficulty. Vermintide 2 has every step they use, and the horde Vermintide 1 calls large is
+-- Vermintide 2's event_large. The flow also names farm_event_brutal and farm_event_shit, which exist nowhere, but
+-- nothing reaches those nodes.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_wheat_and_chaff.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed

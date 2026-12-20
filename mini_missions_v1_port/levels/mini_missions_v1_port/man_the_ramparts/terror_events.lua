@@ -1,6 +1,6 @@
 -- Man the Ramparts' terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, from its terror_event_blueprints.lua; those that Grimalackt's Onslaught changes (his
--- onslaught.lua for Vermintide 1) are Onslaught's, on every difficulty. Vermintide 2 has every step they use.
+-- The events are Vermintide 1's, from its terror_event_blueprints.lua. Those that Grimalackt's Onslaught changes are
+-- Onslaught's, on every difficulty. Vermintide 2 has every step they use.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_man_the_ramparts.lua returns
 -- it.
 
@@ -435,7 +435,7 @@ local terror_events = {
 	},
 }
 
--- The chunks the flow picks an event from (Vermintide 1's, in its terror_event_blueprints.lua)
+-- The chunks the flow picks an event from, as in Vermintide 1's terror_event_blueprints.lua.
 local weighted_random_terror_events = {
 	city_wall_a = {
 		"city_wall_a",

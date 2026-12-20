@@ -1,14 +1,14 @@
 -- Black Powder's terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, from its terror_event_blueprints.lua, as they were but for the specials bursts' step
--- (Vermintide 2 has every step they use). Grimalackt's Onslaught change is added at the end, on every difficulty.
+-- The events are Vermintide 1's, from its terror_event_blueprints.lua, and only the specials bursts are changed.
+-- Vermintide 2 has every step they use. Grimalackt's Onslaught change is added at the end, on every difficulty.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_black_powder.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
 local count_event_breed = TerrorEventUtils.count_event_breed
 
 local terror_events = {
-	-- Vermintide 1's specials bursts. Vermintide 1 wrote the amount as { 2, 3 } after "spawn", which Vermintide 2's
-	-- spawn ignores, so these are spawn_special steps with the amount as amount.
+	-- Vermintide 1's specials bursts. Vermintide 1's spawn step ignored the amount after "spawn" and spawned one special.
+	-- These spawn_special steps spawn the amount, picking one of its numbers at random.
 	generic_specials_fun_a = {
 		{
 			"spawn_special",
@@ -1893,7 +1893,7 @@ table.insert(terror_events.bridge_event_horde_a, 26, {
 	breed_name = "skaven_rat_ogre",
 })
 
--- The chunk the flow picks an event from (Vermintide 1's, in its terror_event_blueprints.lua)
+-- The chunk the flow picks an event from, as in Vermintide 1's terror_event_blueprints.lua.
 local weighted_random_terror_events = {
 	generic_special_fun = {
 		"generic_specials_fun_a",
