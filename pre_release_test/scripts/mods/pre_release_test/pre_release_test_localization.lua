@@ -3,10 +3,10 @@ return {
 		en = "pre_release_test description",
 	},
 	level_pre_release_test = {
-		en = "Pre Release Test",
+		en = "Sealed Gates",
 	},
 	level_pre_release_test_description = {
-		en = "",
+		en = "The hordes are pouring into this town through its gates. Collapse them and hold out until the portal opens.",
 	},
 	example_levels = {
 		en = "Example Levels",
