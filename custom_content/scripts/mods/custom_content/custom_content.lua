@@ -17,7 +17,6 @@ local Map = require("scripts/mods/custom_content/parts/Map")
 local Progress = require("scripts/mods/custom_content/parts/Progress")
 
 local game_tables = GameTables.new()
-local statistics = Statistics.new()
 local lookups = Lookups.new(game_tables.network_lookups)
 
 mod:hook_safe(VMFMod, "init", function (owner)
@@ -30,8 +29,8 @@ registry:set_parts({
 	lookups,
 	Texts.new(),
 	Pictures.new(),
-	statistics,
-	Achievements.new(statistics),
+	Statistics.new(),
+	Achievements.new(),
 })
 
 local quest_book = QuestBook.new()

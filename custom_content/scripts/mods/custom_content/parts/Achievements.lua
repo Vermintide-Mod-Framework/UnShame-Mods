@@ -1,11 +1,12 @@
+local statistics = require("scripts/mods/custom_content/utils/statistics")
+
 -- Adds a level's achievements to the game.
 local Achievements = {}
 
 Achievements.__index = Achievements
 
--- Makes the part that adds achievements. Their statistics go in the given statistics.
-function Achievements.new(statistics)
-	return setmetatable({ _statistics = statistics }, Achievements)
+function Achievements.new()
+	return setmetatable({}, Achievements)
 end
 
 -- Sets the time limit and difficulties of a timed achievement, where the game's time challenge steps read them.
@@ -26,10 +27,10 @@ end
 -- Adds the statistics of each of a level's achievements and its parts, and the time challenge of each timed one.
 function Achievements:add_level(record)
 	for _, achievement in ipairs(record.achievements) do
-		self._statistics:add(achievement.statistic)
+		statistics.add(achievement.statistic)
 
 		for _, part in ipairs(achievement.requirements or {}) do
-			self._statistics:add(part.statistic)
+			statistics.add(part.statistic)
 		end
 
 		if achievement.time_limit then

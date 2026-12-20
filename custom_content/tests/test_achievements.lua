@@ -96,13 +96,12 @@ test("counting a part the achievement doesn't have returns false", function ()
 end)
 
 test("the achievements part adds each achievement's and part's statistic", function ()
-	local Statistics = require("scripts/mods/custom_content/parts/Statistics")
 	local Achievements = require("scripts/mods/custom_content/parts/Achievements")
 	local record = {
 		achievements = build({ { id = "gates", name = "g", requirements = { { id = "left", name = "l" } } } }),
 	}
 
-	Achievements.new(Statistics.new()):add_level(record)
+	Achievements.new():add_level(record)
 
 	local player = StatisticsDefinitions.player
 
@@ -111,11 +110,10 @@ test("the achievements part adds each achievement's and part's statistic", funct
 end)
 
 test("a timed achievement gets its time limit and the difficulties from its own up", function ()
-	local Statistics = require("scripts/mods/custom_content/parts/Statistics")
 	local Achievements = require("scripts/mods/custom_content/parts/Achievements")
 	local record = { achievements = build({ { id = "fast", name = "f", time_limit = 60, difficulty = "hard" } }) }
 
-	Achievements.new(Statistics.new()):add_level(record)
+	Achievements.new():add_level(record)
 
 	expect_equal(QuestSettings.my_mod_my_level_fast, 60)
 	expect_equal(QuestSettings.allowed_difficulties.my_mod_my_level_fast, { hard = true, cataclysm = true })
