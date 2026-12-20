@@ -24,43 +24,42 @@ local DEFAULT_SETTINGS = {
 -- The LevelSettings fields every level needs
 local REQUIRED_SETTINGS = { "level_name", "display_name" }
 
--- The fields of a level's definition. level_settings holds the level's LevelSettings fields. The others are only read
--- by this mod:
--- hidden keeps the level off the map. group is the text id of the row the map shows it in, and levels of other mods
--- with the same id are in the same row. group_order sorts the levels in a group. level_image_material is the material
--- that holds the level's picture, and small_level_image_material the one that holds its small picture. terror_events
--- and weighted_random_terror_events are the level's terror events and random chunks. missions are the level's missions.
--- network_names lists the level's names by network lookup.
--- loading_screen is the material of the level's loading screen. achievements are the level's achievements.
--- conflict_settings are the entries the level adds to the game's conflict tables (CONFLICT_TABLES), by table and name.
--- game_tables are its entries in other game tables (GAME_TABLES), such as area damage templates, by table and name.
--- dialogue has the level's dialogue files and whether the game's dialogue for every level is kept out of it.
--- mission_templates are the level's own mission templates by name, for its missions to use.
--- package is a package of the level's mod with the level in it. It's loaded with the level (level_packages.lua).
--- on_reload is called when a mod reload is asked for in the level, in place of the reload (reload.lua).
+-- The fields of a level's definition. level_settings holds the level's LevelSettings fields. This mod reads the others.
 local OWN_FIELDS = {
+	-- Called in place of a mod reload that's asked for in the level.
 	on_reload = true,
 	achievements = true,
+	-- Entries for the game's conflict tables, by table and name.
 	conflict_settings = true,
+	-- The level's dialogue files, and whether it leaves out the dialogue the game loads in every level.
 	dialogue = true,
+	-- Entries for other game tables, such as area damage templates, by table and name.
 	game_tables = true,
+	-- Mission templates for the level's missions, by name.
 	mission_templates = true,
+	-- A package of the level's mod that's loaded with the level.
 	package = true,
 	level_settings = true,
 	missions = true,
+	-- The level's names for each network lookup.
 	network_names = true,
+	-- The material of the level's loading screen.
 	loading_screen = true,
+	-- Keeps the level off the map.
 	hidden = true,
+	-- The text id of the level's row on the map. Levels with the same group share a row.
 	group = true,
+	-- Sorts the levels in a group.
 	group_order = true,
+	-- The materials that hold the level's picture and its small picture.
 	level_image_material = true,
 	small_level_image_material = true,
+	-- The level's terror events and random chunks.
 	terror_events = true,
 	weighted_random_terror_events = true,
 }
 
--- The files that create the UI renderers which draw mission pictures: the in-game UI (the map, the victory screen, the
--- lobby browser and the mission vote) and the level end view's score screen.
+-- The files whose UI renderers draw mission pictures.
 local LEVEL_IMAGE_RENDERER_CREATORS = { "ingame_ui", "level_end_view_base" }
 
 -- The file that creates the UI renderer which draws the small mission pictures: the in-game UI, for the lobby browser's
@@ -75,14 +74,12 @@ local HEROES = { "bright_wizard", "wood_elf", "empire_soldier", "witch_hunter", 
 -- from OWN_FIELDS.
 mod._registered_levels = {}
 
--- The name of a level's group on the map: the text of its group id, or the name of the level's mod
+-- Returns the map name of a level's group, or its mod's name if it has no group.
 mod._group_name = function (entry)
 	return entry.group and Localize(entry.group) or entry.owner:get_readable_name()
 end
 
--- The map's groups of the levels, in the map's order: each a name and its levels' keys. Levels with the same group id
--- are in one group, whichever mods they're from. A level without one is in its mod's group. Groups are sorted by name,
--- and the levels in a group by group_order.
+-- Returns the groups of the given levels in map order. Each has a name and a list of level keys.
 mod._level_groups = function (level_keys)
 	local groups = {}
 	local by_key = {}
@@ -140,8 +137,7 @@ local LOADOUT_LOOKUPS = {
 	equipment_slots = true,
 }
 
--- Collects a level's network names by lookup: the ones it lists, plus its missions, flow events, locations, music
--- won state and achievement statistics. Loadout lookups and lookups the game doesn't have are skipped.
+-- Collects the names a level adds to each network lookup. It logs an error for a lookup that levels can't add to.
 local function level_network_names(owner_name, level_key, declared, settings, missions, terror_events, achievements)
 	local names = {}
 
@@ -295,8 +291,7 @@ local function level_achievements(owner_name, declared_key, declared)
 	return achievements
 end
 
--- An achievement's count for a player: how many of its parts are done, for one with parts, otherwise its statistic.
--- A part is done once it has been counted.
+-- Returns a player's count for an achievement. For one with parts, it's the number of parts done.
 mod._achievement_count = function (statistics_db, stats_id, achievement)
 	if not achievement.requirements then
 		return statistics_db:get_persistent_stat(stats_id, achievement.statistic) or 0
@@ -313,7 +308,7 @@ mod._achievement_count = function (statistics_db, stats_id, achievement)
 	return done
 end
 
--- The names of the levels' pictures that are their mods' own, as keys.
+-- The names of level pictures that come from mods, as a set.
 local own_level_images = {}
 
 -- The vote and the settings windows read a mission picture's size from the atlas. A mod's own picture isn't in one, so
@@ -335,7 +330,7 @@ local function with_level_image_size(func, ...)
 	UIAtlasHelper.get_atlas_settings_by_texture_name = get_atlas_settings
 end
 
--- The classes are hooked by name, because the game only loads them with the windows.
+-- MissionVotingUI is hooked by name, because the game loads it with the HUD, after mods have loaded.
 mod:hook("MissionVotingUI", "_set_custom_game_presentation", with_level_image_size)
 
 for _, class_name in ipairs({ "StartGameWindowSettings", "StartGameWindowAdventureModeSettings",
@@ -343,10 +338,8 @@ for _, class_name in ipairs({ "StartGameWindowSettings", "StartGameWindowAdventu
 	mod:hook(class_name, "_set_selected_level", with_level_image_size)
 end
 
--- Adds a statistic definition at a path in StatisticsDefinitions.player. With a database_name, the game keeps the
--- statistic's value in the player's progress: in the Modded Realm it saves it with its own and reads it back
--- (managers/backend/statistics_database.lua). The name is the path, which no other statistic has. The source is the
--- one the game gives the statistics of its DLC levels.
+-- Adds a statistic at a path in StatisticsDefinitions.player. Its database_name makes the game save it with the
+-- player's progress and load it back.
 local function add_statistic(...)
 	local path = { ... }
 	local parent = StatisticsDefinitions.player
@@ -360,10 +353,7 @@ local function add_statistic(...)
 	parent[name] = { value = 0, name = name, database_name = table.concat(path, "/"), source = "player_data" }
 end
 
--- Sets up a timed achievement for the game's time challenge steps in terror events, which take its statistic's name:
--- set_time_challenge reads the time limit from QuestSettings and the difficulties it runs on from
--- QuestSettings.allowed_difficulties, as the game's own timed challenges (quest_settings.lua). It runs on the
--- achievement's difficulty and the ones above it, or on every difficulty without one.
+-- Sets the time limit and difficulties of a timed achievement, where the game's time challenge steps read them.
 local function add_time_challenge(achievement)
 	local lowest_rank = achievement.difficulty and DifficultySettings[achievement.difficulty].rank
 	local difficulties = {}
@@ -417,8 +407,7 @@ local function game_level_key(owner, declared_key)
 	return tostring(owner:get_internal_data("workshop_id")) .. "_" .. declared_key
 end
 
--- Returns what's wrong with a level's definition, or nil: no level_settings table with the required settings. Fields
--- this mod doesn't know are left alone, so a level made for a later version still loads.
+-- Returns what's wrong with a level's definition, or nil if it has level_settings with the required fields.
 local function definition_problem(declared)
 	if type(declared.level_settings) ~= "table" then
 		return "no level_settings table"
@@ -464,7 +453,7 @@ local Level = {}
 
 Level.__index = Level
 
--- The level's achievement of an id, or nil with an error in the level mod's log
+-- Returns the level's achievement with this id, or logs an error.
 function Level:_achievement(id)
 	local entry = mod._registered_levels[self.key]
 
@@ -510,7 +499,7 @@ function Level:increment_achievement(id, part_id)
 		return
 	end
 
-	-- As the game's "increment all players stats" flow node does
+	-- As the game's Increment All Players Statistics flow node does
 	Managers.player:statistics_db():increment_stat(player:stats_id(), statistic)
 	network_manager.network_transmit:send_rpc_clients("rpc_increment_stat", NetworkLookup.statistics[statistic])
 end
@@ -527,8 +516,7 @@ function Level:achievement_completed(id)
 	return mod._achievement_count(Managers.player:statistics_db(), player:stats_id(), achievement) >= achievement.goal
 end
 
--- A mod's levels, as mod.levels. Each level is a table: name, the mod's key for it; key, the key the game knows it by;
--- mod; and definition, its fields. It has the methods of Level.
+-- A mod's levels, as mod.levels. Each level holds its name, key, mod and definition, and has the methods of Level.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels
@@ -671,11 +659,8 @@ local function set_up_director_parts(director)
 	end
 end
 
--- The game's conflict tables a level can add to, in the order their new entries are set up: the key in the level's
--- conflict_settings and the game's table. Each new entry gets the set-up the game gives its own (horde_compositions.lua
--- and conflict_settings.lua). Directors come last, since their breeds come from the other tables. Only tables the game
--- looks entries up in by name are here: a director's horde, pacing, intensity, boss, specials, roaming and pack spawning
--- settings go straight into the director.
+-- The conflict tables a level can add to, in set-up order. Directors come last, because finding a director's breeds
+-- reads the horde wave compositions.
 local CONFLICT_TABLES = {
 	{
 		key = "horde_compositions",
@@ -699,7 +684,7 @@ local CONFLICT_TABLES = {
 	{
 		key = "conflict_directors",
 		name = "ConflictDirectors",
-		-- Its parts, then the breeds it can spawn on each difficulty, which the game loads with the level
+		-- Sets up the director, then lists the breeds it can spawn on each difficulty.
 		set_up = function (name, director)
 			director.name = name
 
@@ -831,8 +816,7 @@ local function register(owner, declared_key, declared)
 		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, entry.small_level_image_material)
 	end
 
-	-- Terror events are set up as the game does its own (terror_event_blueprints.lua). Where the game stops on a random
-	-- chunk that names an event the level doesn't have, this logs an error.
+	-- Adds the level's terror events and random chunks.
 	if entry.terror_events then
 		TerrorEventBlueprints[level_key] = entry.terror_events
 		WeightedRandomTerrorEvents[level_key] = entry.weighted_random_terror_events
@@ -855,6 +839,7 @@ local function register(owner, declared_key, declared)
 			end
 		end
 
+		-- Logs an error for a random chunk that names an event the level doesn't have.
 		for chunk_name, chunk in pairs(entry.weighted_random_terror_events or {}) do
 			for i = 1, #chunk, 2 do
 				if not entry.terror_events[chunk[i]] then
@@ -923,7 +908,7 @@ local function use_game_pictures()
 	end
 end
 
--- Adds the levels from the custom_content table of every mod.
+-- Sets up the hordes and registers every level that mods added with mod.levels.
 local function register_all()
 	set_up_hordes()
 

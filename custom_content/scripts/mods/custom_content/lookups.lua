@@ -27,7 +27,8 @@ local base_lengths = mod:persistent_table("base_lengths")
 -- host's order back. Empty while this player hosts.
 local host_lobby = mod:persistent_table("host_lobby")
 
--- Returns the groups to fill: the levels', plus every lookup a level, the host or an earlier fill has names in.
+-- Returns the groups to fill. Besides the levels group and the dialogue group, every lookup that a level, the host or
+-- an earlier fill has names in is a group of its own.
 local function groups(host_lookups)
 	local lookup_names = {}
 
@@ -94,7 +95,7 @@ local current_orders = {}
 -- A table with as many entries as level_keys has before the custom levels. The lobby hash only reads its length.
 local base_level_keys
 
--- Saves the level lookups' lengths before custom levels are added. The lobby hash needs them.
+-- Saves the lengths of the level lookups before custom levels are added. The lobby hash uses the length of level_keys.
 local function save_base_lengths()
 	base_lengths.level_keys = base_lengths.level_keys or #NetworkLookup.level_keys
 	base_lengths.mission_ids = base_lengths.mission_ids or #NetworkLookup.mission_ids
@@ -124,8 +125,8 @@ local function replace_entries(lookup, first_index, names)
 	end
 end
 
--- Puts a group's names into its lookups. An untouched lookup stays untouched while the group has no names. The lobby
--- list is what a host puts in the lobby data for the group, its names unless given.
+-- Puts a group's names into its lookups. A lookup that never had custom names is left alone. A host puts lobby_list in
+-- the lobby data, or the names without one.
 local function use_order(group, order, lobby_list)
 	for _, lookup_name in ipairs(group.lookups) do
 		if #order > 0 or base_lengths[lookup_name] then
@@ -325,7 +326,7 @@ local function use_host_order(lobby_client)
 	mod:info("Custom levels follow the host's order: %s", table.concat(current_orders.custom_content, ", "))
 end
 
--- The host's order in a host's game, this player's own otherwise. A mod reload calls it once the levels are added.
+-- Uses the host's order in a host's game, and this player's own order otherwise.
 local function use_current_order()
 	if host_lobby.client then
 		use_host_order(host_lobby.client)

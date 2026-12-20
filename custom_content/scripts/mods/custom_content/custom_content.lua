@@ -3,7 +3,9 @@ local mod = get_mod("custom_content")
 -- Adds the levels that other mods declare to the game and the map, and keeps their network indices the same as the
 -- host's.
 --
--- Every mod gets mod.levels, so this mod has to load before the mods that add levels:
+-- This mod gives every mod mod.levels as VMF creates it, so it has to load before the mods that add levels.
+--
+-- Example: a mod adds a level.
 --
 --   local my_level = mod.levels:add("my_level", {
 --     level_settings = {
@@ -34,13 +36,12 @@ local mod = get_mod("custom_content")
 -- name, desc, icon, display_completion_ui and requirements are the fields of the game's own achievements. An
 -- achievement is complete once it has been counted goal times (1 by default). With a goal above 1 the book shows its
 -- progress. One with parts (requirements) is complete once each part has been counted, and the book lists its parts.
--- The icon is one of the game's achievement icons; without one, the book shows the level's map picture. The host counts
--- one for every player in the game with my_level:increment_achievement("no_deaths"), or a part with
--- my_level:increment_achievement("gates", "left"), or from the level's flow with the game's "increment all players
--- stats" node and the statistic "<mod>_<level>_<id>", or "<mod>_<level>_<id>/<part id>" for a part, such as
--- "my_mod_my_level_no_deaths". As with the game's own, a count is kept only if the level is won. With
--- display_completion_ui, an achievement counted to its goal during the level makes the game tell each player who
--- hasn't completed it to finish the level to complete it.
+-- The icon is one of the game's achievement icons; without one, the book shows the level's map picture.
+-- The host counts an achievement for every player with my_level:increment_achievement("no_deaths"), or a part with
+-- my_level:increment_achievement("gates", "left"). In flow, use the game's Increment All Players Statistics node with
+-- the statistic "<mod>_<level>_<id>", or "<mod>_<level>_<id>/<part id>" for a part. As with the game's own, a count is
+-- kept only if the level is won. With display_completion_ui, an achievement counted to its goal during the level makes
+-- the game tell each player who hasn't completed it to finish the level to complete it.
 -- my_level:achievement_completed("no_deaths") says whether the player on this machine has completed it. For testing,
 -- with the Developer Tools mod loaded, the chat command /achievement my_level no_deaths completes or clears it for the
 -- local player.

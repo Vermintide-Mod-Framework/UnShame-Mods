@@ -8,7 +8,7 @@ return {
 	custom_content_area_description = {
 		en = "Player-made missions from the Steam Workshop.",
 	},
-	-- Okri's Challenges says this on a complete custom achievement, where the game's say "Reward Claimed"
+	-- Shown on a complete custom achievement, where game achievements show "Reward Claimed".
 	custom_content_achievement_completed = {
 		en = "Completed",
 	},
@@ -23,7 +23,7 @@ return {
 	custom_content_open_workshop = {
 		en = "Open Workshop",
 	},
-	-- Fills a text the game always shows, where this mod shows nothing.
+	-- An empty text for game fields this mod leaves blank.
 	custom_content_empty = {
 		en = "",
 	},
@@ -37,13 +37,13 @@ return {
 		en = "Couldn't join: you don't have the host's mission.",
 	},
 	custom_content_join_failed_popup = {
-		en = "You don't have the mission this game is on.",
+		en = "You don't have the mission this game is on. Get it from the Steam Workshop to join.",
 	},
 	left_missing_workshop_mission = {
-		en = "You left the game: the host started a mission you don't have. It is Workshop item %s.",
+		en = "You left the game because the host started a mission you don't have. Subscribe to Workshop item %s to play it.",
 	},
 	left_missing_mission = {
-		en = "You left the game: the host started a mission you don't have.",
+		en = "You left the game because the host started a mission you don't have.",
 	},
 	mission_not_installed = {
 		en = "Mission Not Downloaded",

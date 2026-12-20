@@ -1,7 +1,6 @@
 local mod = get_mod("custom_content")
 
--- Lets the game's Localize show texts from mods' localization files: this mod's own, and every text of the mods that
--- declare levels, such as their level names, missions and locations.
+-- Lets the game's Localize find texts in this mod's and the level mods' localization files.
 
 local vmf = get_mod("VMF")
 

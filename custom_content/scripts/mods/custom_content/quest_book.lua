@@ -1,10 +1,6 @@
 local mod = get_mod("custom_content")
 
--- Puts the custom levels' achievements in the game's quest book (Okri's Challenges): a Custom Missions category, with a
--- part for each of the map's groups that has levels with achievements, as the book's Levels category has a part for each
--- of the game's campaigns. Each achievement is one of the game's achievement templates, named after its statistic, so
--- the book shows it as it shows the game's own: done once its count reaches its goal, with a progress bar when the
--- goal is above 1, and the list of its parts when it has parts (requirements).
+-- Adds a Custom Missions category to Okri's Challenges, with a part for each map group that has achievements.
 
 -- The book's categories (managers/achievements/achievements_outline.lua). The game reads this same table whenever the
 -- book opens.
@@ -17,8 +13,7 @@ local CATEGORY_NAME = "custom_content_area_name"
 -- (gui_achievement_icons_atlas). Its entry shows the level's map picture instead.
 local DEFAULT_ICON = "achievement_trophy_01"
 
--- The category this mod added, the custom achievements and their levels' keys, by template id, the names of the level
--- pictures' book icons, and each level's icon, while they are in the book
+-- What this mod has added to the book.
 local book = {
 	category = nil,
 	achievements = {},
@@ -27,11 +22,8 @@ local book = {
 	icons_by_level = {},
 }
 
--- The book draws its list masked, so that what is scrolled out of it is cut off, and a picture is only masked when the
--- game knows its masked material: an atlas texture's. A level's picture is a texture of its own, which the game draws
--- unmasked, past the list's edge. So for the book, each level picture is also an atlas texture of one picture, named
--- <level_image>_book, drawn with the picture's material and, masked, with the masked material its material file has
--- beside it, <level_image>_masked (vmb writes both).
+-- The game masks only atlas textures. Each level picture is added as an atlas texture of one picture, so the book's
+-- list cuts it off when it's scrolled out.
 local function add_book_icon(level_image)
 	local name = level_image .. "_book"
 
@@ -53,7 +45,7 @@ end
 -- are taken out of its lists when they are taken out, and put in, as it would put them, when they are added while it
 -- runs, as after a mod reload.
 
--- Takes the items of a list of the manager's that are custom templates out, and returns how many are left
+-- Removes the custom templates from one of the manager's lists and returns the new length.
 local function remove_custom_templates(list)
 	for i = #list, 1, -1 do
 		if book.achievements[list[i].id] then
@@ -198,7 +190,7 @@ local function setup()
 		for _, level_key in ipairs(group.level_keys) do
 			local entry = mod._registered_levels[level_key]
 
-			-- A level without a picture of its own shows one of the game's, which is an atlas texture already.
+			-- A level without its own picture uses a game picture, which is already an atlas texture.
 			local level_image = LevelSettings[level_key].level_image
 
 			book.icons_by_level[level_key] = entry.level_image_material and add_book_icon(level_image) or level_image
@@ -250,7 +242,7 @@ local part_to_open
 mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
 	local result = func(self, ...)
 
-	-- The book has opened on the Custom Missions category at its first part; this picks the level's group's.
+	-- The book opens at the category's first part, so this switches to the level's part.
 	if part_to_open then
 		self:_on_tab_list_pressed(part_to_open, true)
 
@@ -260,12 +252,8 @@ mod:hook("HeroViewStateAchievements", "on_enter", function (func, self, ...)
 	return result
 end)
 
--- A part's name in the list of a category's parts wraps onto a second line when it is too long, which runs over the
--- next part. The game's own names all fit. A group's name can be any length, so in Custom Missions' list a name is
--- kept on one line and its font made smaller until it fits, as the book's title does (dynamic_font_size). The width is
--- the part's, less the 40 pixels the text starts in and as much on the right, for the part's side detail. A tab shows
--- one category's list and then another's, so the game's settings are put back for the others. The game keeps the
--- smaller size a fitted text is drawn at in its style, so the style's own size is noted and put back too.
+-- Group names can be any length, so in Custom Missions a part's name stays on one line and shrinks to fit. Other
+-- categories get the game's settings back.
 local PART_NAME_STYLES = { "text", "text_hover", "text_selected", "text_shadow" }
 local PART_NAME_MARGIN = 40
 
@@ -331,11 +319,8 @@ mod:hook("HeroViewStateAchievements", "_populate_tab", function (func, self, wid
 	end
 end)
 
--- Where a level's map picture goes in an entry: in the icon frame's dark opening. The frame (achievement_left, 172 by
--- 181) is drawn 50 pixels left of the entry, its middle at the entry's. Its opening is an octagon 127 by 128, from 28
--- pixels in from the frame's left and 26 down from its top, with each corner cut 26 pixels at 45 degrees. The map
--- picture's own octagon cuts its corners more, so the picture is drawn 153 pixels wide, which fills the opening's
--- corners, and only the part inside the opening is drawn.
+-- A level's map picture goes in the dark octagon opening of an entry's icon frame. The picture is drawn larger than
+-- the opening to fill its corners, and only the part inside the opening is shown.
 local FRAME_OFFSET_X = -50
 local FRAME_SIZE = { 172, 181 }
 local OPENING = { left = 28, top = 26, width = 127, height = 128, corner = 26 }
@@ -381,7 +366,7 @@ UIPasses.custom_content_level_picture = {
 	end,
 }
 
--- The parts of an entry's widget that show its reward (achievement_widget_definition.lua): a custom achievement has none
+-- The styles that show an entry's reward. Custom achievements have none, so they're hidden.
 local REWARD_STYLES = {
 	"reward_background",
 	"reward_swirl",
@@ -393,10 +378,8 @@ local REWARD_STYLES = {
 	"reward_frame",
 }
 
--- A custom achievement's entry shows its level's map picture as its icon, unless it names one, and has no reward. The
--- entry's progress frame is drawn unless draw_bar is false, which the game leaves at true for an achievement without
--- progress, so it is turned off for one without a goal above 1. Where a claimed one says "Reward Claimed", a complete
--- one says "Completed".
+-- A custom achievement's entry shows its level's map picture as its icon, unless it names one, and hides the reward. A
+-- complete one says "Completed" in place of "Reward Claimed".
 mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 	for _, widget in ipairs(self._achievement_widgets or {}) do
 		local content, style = widget.content, widget.style

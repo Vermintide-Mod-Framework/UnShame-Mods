@@ -48,8 +48,8 @@ local function has_custom_level(lobby_host)
 		or has_custom_hub()
 end
 
--- The game writes the hash into the lobby's data once, when the lobby is made. This sets it whenever it should be the
--- other one.
+-- The game writes the hash into the lobby's data once, when the lobby is made. This writes the second hash while the
+-- host has a custom level, and the game's hash again once it doesn't.
 mod:hook_safe(LobbyHost, "update", function (self)
 	if self.state ~= LobbyState.JOINED then
 		return
@@ -92,7 +92,7 @@ mod:hook("LobbyInternal", "get_lobby", function (func, ...)
 	return lobby_data
 end)
 
--- The data of the lobby a player is joining, which the join checks the hash in
+-- The join reads the lobby's hash here.
 mod:hook(LobbyClient, "lobby_data", function (func, self, key, ...)
 	local value = func(self, key, ...)
 
@@ -103,7 +103,7 @@ mod:hook(LobbyClient, "lobby_data", function (func, self, key, ...)
 	return value
 end)
 
--- A lobby's whole data by its id, which invites and joins through the friends list start from
+-- Invites and friends-list joins read the lobby's data here.
 mod:hook("LobbyInternal", "get_lobby_data_from_id", function (func, ...)
 	local lobby_data = func(...)
 
@@ -114,7 +114,7 @@ mod:hook("LobbyInternal", "get_lobby_data_from_id", function (func, ...)
 	return lobby_data
 end)
 
--- A lobby's data by its id, which the loading screen checks the hash in
+-- The loading screen reads the lobby's hash here.
 mod:hook("LobbyInternal", "get_lobby_data_from_id_by_key", function (func, id, key, ...)
 	local value = func(id, key, ...)
 

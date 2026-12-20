@@ -2,8 +2,7 @@ local mod = get_mod("custom_content")
 
 -- Records what the player beat on custom missions with the game's own level completion code.
 --
--- The game keeps it. The custom missions' statistics have a database_name (registry.lua), so the game saves their
--- values with the player's progress and reads them back, as it does for its own.
+-- The statistics of custom missions have a database_name, so the game saves and loads them like its own.
 
 local function local_stats_id()
 	return PlayerUtils.unique_player_id(Network.peer_id(), 1)
@@ -131,7 +130,7 @@ local function change_achievement(level_name, achievement_id, count)
 				part_ids[i] = level_part.id
 			end
 
-			mod:echo("Its parts: %s.", table.concat(part_ids, ", "))
+			mod:echo("%s's parts: %s.", achievement.id, table.concat(part_ids, ", "))
 			return
 		end
 
@@ -170,9 +169,9 @@ end
 -- The command is only there for players who have the Developer Tools mod.
 local function add_test_commands()
 	if get_mod("dev_tools") then
-		mod:command("achievement", "<level> <achievement> [count or part] - completes a custom level's achievement for "
-			.. "you, or clears it if it is complete; with a count, sets its count; for one with parts, with a part's "
-			.. "id, marks that part done or not done. The level is its key or its name, such as well_watch",
+		mod:command("achievement", "<level> <achievement> [count or part] - completes or clears a custom level's "
+			.. "achievement for you. A count sets its count, and a part's id marks that part done or not done. "
+			.. "<level> is the level's key or name, such as well_watch.",
 			change_achievement)
 	end
 end

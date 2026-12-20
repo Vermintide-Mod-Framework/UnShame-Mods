@@ -22,8 +22,7 @@ end
 -- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
 local missions_by_peer = {}
 
--- A network message can't carry more than 500 characters, so the list of missions is sent in parts of at most this
--- many, which leaves room for how the message is packed.
+-- The list of missions is sent in parts of at most this many characters.
 local MAX_PART_LENGTH = 400
 
 -- Returns this player's mission keys as comma-separated parts.
@@ -224,7 +223,7 @@ mod:hook("LobbyBrowserConsoleUI", "_remove_invalid_lobbies", function (func, sel
 	return valid_lobbies, valid_lobbies_by_id
 end)
 
--- The "joinable" filter checks the rest of the lobby.
+-- The browser's "joinable" filter still checks everything except the missing mission.
 mod:hook("StartGameWindowLobbyBrowserConsole", "_valid_lobby", function (func, self, lobby_data, ...)
 	if missing_workshop_id(lobby_data) then
 		return func(self, as_in_keep(lobby_data), ...)
@@ -233,7 +232,7 @@ mod:hook("StartGameWindowLobbyBrowserConsole", "_valid_lobby", function (func, s
 	return func(self, lobby_data, ...)
 end)
 
--- Joining a lobby on a missing mission opens its Workshop page, which always works.
+-- A lobby on a missing mission counts as joinable, because joining it opens the mission's Workshop page.
 mod:hook("StartGameWindowLobbyBrowserConsole", "is_lobby_joinable", function (func, self, lobby_data, ...)
 	if missing_workshop_id(lobby_data) then
 		return true, "tutorial_no_text"

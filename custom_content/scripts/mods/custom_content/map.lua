@@ -38,11 +38,8 @@ local MOD_PAGE_BUTTON_POSITION = { -20, -20, 10 }
 local MOD_PAGE_ICON = "icon_redirect"
 local MOD_PAGE_HOVER_ICON = "icon_redirect_hover"
 
--- The Challenges button sits under the Mod Page button, for a mission with achievements in Okri's Challenges, and
--- opens the book at them. It is the skull book of the book's own buttons, white line art like the Mod Page button's
--- icon, shrunk to its size, with the book's glowing version under the cursor. Left of it, how many of the mission's
--- achievements are complete, X/Y, which is part of the button. The button's width is set to the count's each time it
--- is drawn.
+-- The Challenges button sits under the Mod Page button and opens Okri's Challenges at the mission's achievements. Its
+-- X/Y count is part of the button.
 local CHALLENGES_ICON_SIZE = MOD_PAGE_BUTTON_SIZE
 local CHALLENGES_COUNT_GAP = 8
 local CHALLENGES_BUTTON_POSITION = { MOD_PAGE_BUTTON_POSITION[1], MOD_PAGE_BUTTON_POSITION[2] - MOD_PAGE_BUTTON_SIZE[2] - 10,
@@ -59,8 +56,7 @@ local AREA_SETTINGS = {
 	area_type = "custom_content_empty",
 	-- vmb's default Workshop preview, made by tools/make_area_picture.py
 	level_image = "level_image_custom_content_area",
-	-- The area screen plays this when the area is hovered or picked. It is Bogenhafen's, which the Carousel, Celebrate
-	-- and Dwarf Fest areas use too.
+	-- This is the Bogenhafen area sound, which the Carousel, Celebrate and Dwarf Fest areas also use.
 	menu_sound_event = "Play_hud_menu_area_bogenhafen",
 	sort_order = 1000,
 	acts = {},
@@ -90,8 +86,7 @@ end
 local AREA_IMAGE_MATERIAL = "materials/ui/level_images/custom_content_area"
 local AREA_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
--- Adds the area, with its picture, which renderers draw as they draw a level's own picture. Without levels to show,
--- picking it tells the player how to get some.
+-- Adds the area and its picture.
 local function setup()
 	AreaSettings[AREA_NAME] = AREA_SETTINGS
 
@@ -309,10 +304,8 @@ local function find_page(pages, level_key)
 	end
 end
 
--- Returns where row labels can go, as x positions from where the rows start:
--- where the game starts a label, the furthest left a label may start (the left edge of the menu area), the furthest
--- right a label may end with four levels still fitting before the mission panel, and how far right of a label's end
--- its first level is placed.
+-- Returns the x positions that limit where row labels can start and end. It also returns how far right of a label's
+-- end the row's first level goes.
 local function label_limits(window)
 	local definitions = local_require(MISSION_DEFINITIONS)
 	local scenegraph = definitions.scenegraph_definition
@@ -618,8 +611,7 @@ local function add_mod_page_button_scenegraph(scenegraph_definition)
 	}
 end
 
--- The count's colour: the game's orange for hovered text under the cursor, otherwise green when all are complete, as
--- the mission panel's loot counters are, and white when not
+-- Returns orange on hover, green when all are complete, and white otherwise.
 local function challenges_count_color(content)
 	if content.button_hotspot.is_hover then
 		return "font_title"
@@ -645,8 +637,7 @@ local function set_challenges_count(window, completed, total)
 		count_width
 end
 
--- The Challenges button: the count, the skull book, its glowing version under the cursor, and "Okri's Challenges" as
--- its tooltip, like the Mod Page button's. Hidden while a gamepad is in use, as the Mod Page button is.
+-- Creates the Challenges button, with "Okri's Challenges" as its tooltip. The game hides it while a gamepad is in use.
 local function create_challenges_button()
 	local count_style = {
 		font_size = 22,
@@ -740,9 +731,8 @@ local function create_challenges_button()
 	})
 end
 
--- The Mod Page button: the icon, its hover version under the cursor, and "Mod Page" as its tooltip, in the style of
--- the versus lobby's tooltips. The game hides it while a gamepad is in use, as it does buttons made with
--- disable_with_gamepad.
+-- The Mod Page button shows the redirect icon, with "Open Workshop Page" as its tooltip. The game hides it while a
+-- gamepad is in use.
 local function create_mod_page_button()
 	return UIWidget.init({
 		scenegraph_id = "custom_content_mod_page_button",
@@ -1012,7 +1002,7 @@ mod:hook_safe(StartGameWindowMissionSelectionConsole, "_draw", function (self, d
 	local ui_top_renderer = self._ui_top_renderer
 	local input_service = self._parent:window_input_service()
 
-	-- Before the pass, which places the button by its width
+	-- The button's width has to be set before the pass places it.
 	if draws_challenges_button then
 		set_challenges_count(self, completed_challenges, challenges)
 	end
