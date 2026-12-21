@@ -146,11 +146,13 @@ local function barrel_in_spawner()
 	end
 end
 
--- How far from a barrel the player stands to pick it up. The game reaches things up to 2.5 m from the camera.
-local PICKUP_DISTANCE = 1.2 -- m
--- How high above its origin the player looks at a barrel
-local BARREL_MIDDLE_HEIGHT = 0.4 -- m
--- The enemies of the terror events that barrel_pickup picks from: barrel_berzerkers and barrel_fanatics
+-- How far from a barrel the player tries to stand to pick it up. The game reaches things up to 2.5 m from the camera
+-- (INTERACT_RAY_DISTANCE).
+local PICKUP_DISTANCES = { 1.2, 0.8, 1.6 } -- m
+-- How far above and below a spot the navmesh is looked for
+local NAVMESH_SEARCH_HEIGHT = 2 -- m
+-- The terror events that barrel_pickup picks from, and their enemies
+local BARREL_EVENTS = { barrel_berzerkers = true, barrel_fanatics = true }
 local BARREL_EVENT_BREEDS = { "chaos_berzerker", "chaos_fanatic" }
 -- How long the test waits for the enemies of a barrel pickup to come, and watches that none come after the second
 local ENEMY_WAIT = 30 -- seconds
@@ -165,43 +167,78 @@ local function barrel_event_enemies()
 	return count
 end
 
--- Puts the player next to the barrel that barrel() returns, looking at it, where the game offers to pick it up. It
--- tries eight places around the barrel and returns whether one worked. The barrel is read on the main thread, where
--- the engine's calls take it.
+-- Describes what the player's interaction ray hits, as the game casts it (GenericUnitInteractorExtension.update), and
+-- what the game offers to interact with, for the log of a spot where the barrel isn't offered.
+local function describe_aim(player, barrel)
+	local first_person_extension = ScriptUnit.extension(player, "first_person_system")
+	local physics_world = World.get_data(Managers.world:world("level_world"), "physics_world")
+	local hits, hits_n = PhysicsWorld.immediate_raycast(physics_world, first_person_extension:current_position(),
+		Quaternion.forward(first_person_extension:current_rotation()), INTERACT_RAY_DISTANCE, "all", "collision_filter",
+		"filter_ray_interaction")
+	local hit_names = {}
+
+	for i = 1, hits_n or 0 do
+		local actor = hits[i][4]
+		local hit_unit = actor and Actor.unit(actor)
+
+		hit_names[i] = string.format("%s at %.2f m", hit_unit == barrel and "the barrel" or hit_unit == player and "the player"
+			or hit_unit and ScriptUnit.has_extension(hit_unit, "interactable_system") and "something interactable" or "the level",
+			hits[i][2])
+	end
+
+	local can_interact, fail_reason, interaction_type, target = ScriptUnit.extension(player, "interactor_system"):can_interact()
+
+	return string.format("the ray hits %s; the game offers %s (%s, %s, %s)", #hit_names > 0 and table.concat(hit_names, ", ")
+		or "nothing", target == barrel and "the barrel" or target and "something else" or "nothing", tostring(can_interact),
+		tostring(fail_reason), tostring(interaction_type))
+end
+
+-- Puts the player next to the barrel that barrel() returns, looking at the middle of it, where the game offers to pick
+-- it up. It tries eight places around the barrel at each distance and returns whether one worked. The barrel is read on
+-- the main thread, where the engine's calls take it.
 local function stand_by(t, runner, barrel)
-	for i = 0, 7 do
-		local placed = t.on_main_thread(function ()
-			local nav_world = Managers.state.entity:system("ai_system"):nav_world()
-			local center = Unit.world_position(barrel(), 0)
-			local angle = i * math.pi / 4
-			local position = center + Vector3(math.cos(angle), math.sin(angle), 0) * PICKUP_DISTANCE
-			local on_navmesh, altitude = GwNavQueries.triangle_from_position(nav_world, position, 1, 1)
+	for _, distance in ipairs(PICKUP_DISTANCES) do
+		for i = 0, 7 do
+			local placed = t.on_main_thread(function ()
+				local nav_world = Managers.state.entity:system("ai_system"):nav_world()
+				local pose = Unit.box(barrel())
+				local middle = Matrix4x4.translation(pose)
+				local angle = i * math.pi / 4
+				local position = middle + Vector3(math.cos(angle), math.sin(angle), 0) * distance
+				local on_navmesh, altitude = GwNavQueries.triangle_from_position(nav_world, position, NAVMESH_SEARCH_HEIGHT,
+					NAVMESH_SEARCH_HEIGHT)
 
-			if not on_navmesh then
-				return nil
-			end
+				if not on_navmesh then
+					return nil
+				end
 
-			position = Vector3(Vector3.x(position), Vector3.y(position), altitude)
+				position = Vector3(Vector3.x(position), Vector3.y(position), altitude)
 
-			local to_barrel = center - position
+				local to_barrel = middle - position
 
-			runner.move_player(t.unit(), position, math.deg(math.atan2(-Vector3.x(to_barrel), Vector3.y(to_barrel))))
+				runner.move_player(t.unit(), position, math.deg(math.atan2(-Vector3.x(to_barrel), Vector3.y(to_barrel))))
 
-			return { Vector3.x(center), Vector3.y(center), Vector3.z(center) + BARREL_MIDDLE_HEIGHT }
-		end)
-
-		if placed then
-			t.wait(0.3)
-			t.aim_at_point(unpack(placed))
-
-			local offered = t.on_main_thread(function ()
-				local can_interact, _, _, unit = ScriptUnit.extension(t.unit(), "interactor_system"):can_interact()
-
-				return can_interact and unit == barrel()
+				return { Vector3.x(middle), Vector3.y(middle), Vector3.z(middle) }
 			end)
 
-			if offered then
-				return true
+			if placed then
+				t.wait(0.3)
+				t.aim_at_point(unpack(placed))
+
+				local offered = t.on_main_thread(function ()
+					local player = t.unit()
+					local can_interact, _, _, unit = ScriptUnit.extension(player, "interactor_system"):can_interact()
+
+					return can_interact and unit == barrel() or describe_aim(player, barrel())
+				end)
+
+				if offered == true then
+					return true
+				end
+
+				t.log("%.1f m away, spot %d: %s", distance, i + 1, offered)
+			else
+				t.log("%.1f m away, spot %d: no navmesh", distance, i + 1)
 			end
 		end
 	end
@@ -244,15 +281,15 @@ local function barrel_brings_enemies_once(runner)
 			return
 		end
 
-		-- The barrel events need terror events and hordes, which the test runner turns off.
-		local terror_events_disabled = script_data.ai_terror_events_disabled
+		-- The test runner turns terror events and hordes off. Hordes are let back on, and of the terror events only the
+		-- barrel events, so the level's other events don't bring berzerkers too.
 		local horde_spawning_disabled = script_data.ai_horde_spawning_disabled
 
-		script_data.ai_terror_events_disabled = false
 		script_data.ai_horde_spawning_disabled = false
 
 		local barrel_events = 0
 		local start_random_event = TerrorEventMixer.start_random_event
+		local start_event = TerrorEventMixer.start_event
 
 		TerrorEventMixer.start_random_event = function (event_chunk_name, ...)
 			if event_chunk_name == "barrel_pickup" then
@@ -262,9 +299,25 @@ local function barrel_brings_enemies_once(runner)
 			return start_random_event(event_chunk_name, ...)
 		end
 
+		TerrorEventMixer.start_event = function (event_name, ...)
+			if not BARREL_EVENTS[event_name] then
+				return start_event(event_name, ...)
+			end
+
+			local terror_events_disabled = script_data.ai_terror_events_disabled
+
+			script_data.ai_terror_events_disabled = false
+
+			local result = start_event(event_name, ...)
+
+			script_data.ai_terror_events_disabled = terror_events_disabled
+
+			return result
+		end
+
 		t.after(function ()
 			TerrorEventMixer.start_random_event = start_random_event
-			script_data.ai_terror_events_disabled = terror_events_disabled
+			TerrorEventMixer.start_event = start_event
 			script_data.ai_horde_spawning_disabled = horde_spawning_disabled
 		end)
 
