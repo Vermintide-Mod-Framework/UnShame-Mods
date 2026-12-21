@@ -171,13 +171,18 @@ local function barrel_picked_up_once(t)
 		LevelHelper.flow_event = flow_event
 	end)
 
+	-- The barrels come out once a player reaches a gate, and its volume sends gate_investigated.
+	t.on_main_thread(function ()
+		flow_event(LevelHelper, Managers.world:world("level_world"), "gate_investigated")
+	end)
+
 	local spawner, id
 
 	if not t.wait_until(function ()
 		spawner, id = barrel_in_spawner()
 
 		return spawner ~= nil
-	end, 30, "a barrel in a spawner") then
+	end, 10, "a barrel in a spawner") then
 		t.skip("no barrel in a spawner")
 	end
 
