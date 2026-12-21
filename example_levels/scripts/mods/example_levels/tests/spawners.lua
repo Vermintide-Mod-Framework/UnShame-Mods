@@ -1,5 +1,5 @@
 -- Tests the spawners on Sealed Gates: the game doesn't kill enemies coming out of them, and a barrel taken from its
--- spawner sends barrel_picked_up once. Run it with /test sealed_gates.
+-- spawner brings enemies only the first time. Run it with /test sealed_gates.
 
 -- BTSpawningAction.run looks this far above and below an enemy for the navmesh when the enemy finishes spawning
 local ON_NAVMESH_DISTANCE = 0.5 -- m
@@ -146,72 +146,202 @@ local function barrel_in_spawner()
 	end
 end
 
--- Takes a barrel as the game does when a player picks it up: marks it as taken, then removes it.
-local function pick_up(barrel)
-	ScriptUnit.extension(barrel, "limited_item_track_system"):mark_for_transformation()
-	Managers.state.unit_spawner:mark_for_deletion(barrel)
+-- How far from a barrel the player stands to pick it up. The game reaches things up to 2.5 m from the camera.
+local PICKUP_DISTANCE = 1.2 -- m
+-- How high above its origin the player looks at a barrel
+local BARREL_MIDDLE_HEIGHT = 0.4 -- m
+-- The enemies of the terror events that barrel_pickup picks from: barrel_berzerkers and barrel_fanatics
+local BARREL_EVENT_BREEDS = { "chaos_berzerker", "chaos_fanatic" }
+-- How long the test waits for the enemies of a barrel pickup to come, and watches that none come after the second
+local ENEMY_WAIT = 30 -- seconds
+
+local function barrel_event_enemies()
+	local count = 0
+
+	for _, breed_name in ipairs(BARREL_EVENT_BREEDS) do
+		count = count + (Managers.state.conflict:count_units_by_breed(breed_name) or 0)
+	end
+
+	return count
 end
 
--- Takes a barrel from its spawner, drops it and takes it again. A dropped barrel is a new unit with the same spawner
--- and id, so it is made with the spawner's own code and the taken barrel's id. Only the first pickup sends
--- barrel_picked_up.
-local function barrel_picked_up_once(t)
-	local sent = 0
-	local flow_event = LevelHelper.flow_event
+-- Puts the player next to the barrel that barrel() returns, looking at it, where the game offers to pick it up. It
+-- tries eight places around the barrel and returns whether one worked. The barrel is read on the main thread, where
+-- the engine's calls take it.
+local function stand_by(t, runner, barrel)
+	for i = 0, 7 do
+		local placed = t.on_main_thread(function ()
+			local nav_world = Managers.state.entity:system("ai_system"):nav_world()
+			local center = Unit.world_position(barrel(), 0)
+			local angle = i * math.pi / 4
+			local position = center + Vector3(math.cos(angle), math.sin(angle), 0) * PICKUP_DISTANCE
+			local on_navmesh, altitude = GwNavQueries.triangle_from_position(nav_world, position, 1, 1)
 
-	LevelHelper.flow_event = function (self, world, event_name, ...)
-		if event_name == "barrel_picked_up" then
-			sent = sent + 1
+			if not on_navmesh then
+				return nil
+			end
+
+			position = Vector3(Vector3.x(position), Vector3.y(position), altitude)
+
+			local to_barrel = center - position
+
+			runner.move_player(t.unit(), position, math.deg(math.atan2(-Vector3.x(to_barrel), Vector3.y(to_barrel))))
+
+			return { Vector3.x(center), Vector3.y(center), Vector3.z(center) + BARREL_MIDDLE_HEIGHT }
+		end)
+
+		if placed then
+			t.wait(0.3)
+			t.aim_at_point(unpack(placed))
+
+			local offered = t.on_main_thread(function ()
+				local can_interact, _, _, unit = ScriptUnit.extension(t.unit(), "interactor_system"):can_interact()
+
+				return can_interact and unit == barrel()
+			end)
+
+			if offered then
+				return true
+			end
+		end
+	end
+
+	return false
+end
+
+-- Picks up the barrel the player looks at, as a player does: presses interact and holds it until the barrel is taken.
+-- Returns whether it was taken.
+local function pick_up(t, taken)
+	t.set_input("interacting", true)
+	t.tap("interact")
+
+	local done = t.wait_until(taken, 5, "the barrel picked up")
+
+	t.set_input("interacting", nil)
+
+	return done
+end
+
+-- The character takes a barrel from its spawner, throws it down and picks it up again. The first pickup starts
+-- barrel_pickup, which brings berzerkers or fanatics. The second one starts nothing.
+local function barrel_brings_enemies_once(runner)
+	return function (t)
+		-- The barrels come out once a player reaches a gate, and its volume sends gate_investigated. It is sent while
+		-- terror events are still off, so the gate's own events don't run.
+		t.on_main_thread(function ()
+			LevelHelper:flow_event(Managers.world:world("level_world"), "gate_investigated")
+		end)
+
+		local spawner, id
+
+		if not t.wait_until(function ()
+			spawner, id = barrel_in_spawner()
+
+			return spawner ~= nil
+		end, 10, "a barrel in a spawner") then
+			t.expect(false, "no barrel came out of a spawner")
+
+			return
 		end
 
-		return flow_event(self, world, event_name, ...)
+		-- The barrel events need terror events and hordes, which the test runner turns off.
+		local terror_events_disabled = script_data.ai_terror_events_disabled
+		local horde_spawning_disabled = script_data.ai_horde_spawning_disabled
+
+		script_data.ai_terror_events_disabled = false
+		script_data.ai_horde_spawning_disabled = false
+
+		local barrel_events = 0
+		local start_random_event = TerrorEventMixer.start_random_event
+
+		TerrorEventMixer.start_random_event = function (event_chunk_name, ...)
+			if event_chunk_name == "barrel_pickup" then
+				barrel_events = barrel_events + 1
+			end
+
+			return start_random_event(event_chunk_name, ...)
+		end
+
+		t.after(function ()
+			TerrorEventMixer.start_random_event = start_random_event
+			script_data.ai_terror_events_disabled = terror_events_disabled
+			script_data.ai_horde_spawning_disabled = horde_spawning_disabled
+		end)
+
+		local function taken()
+			return spawner.items[id] == true
+		end
+
+		local function barrel()
+			return spawner.items[id]
+		end
+
+		local enemies_before = t.on_main_thread(barrel_event_enemies)
+
+		if not stand_by(t, runner, barrel) then
+			t.expect(false, "the player can't reach the barrel")
+
+			return
+		end
+
+		if not pick_up(t, taken) then
+			t.expect(false, "the player didn't pick up the barrel")
+
+			return
+		end
+
+		t.expect(barrel_events == 1, "the first pickup started barrel_pickup %d times", barrel_events)
+
+		local enemies_came = t.wait_until(function ()
+			return barrel_event_enemies() > enemies_before
+		end, ENEMY_WAIT, "berzerkers or fanatics")
+
+		t.expect(enemies_came, "no berzerkers or fanatics came after the first pickup")
+
+		-- The carried barrel can only be thrown. It lands as a new barrel in the same slot of its spawner.
+		t.look(-30, 0)
+		t.press("action_one")
+
+		local landed = t.wait_until(function ()
+			local item = spawner.items[id]
+
+			return item ~= nil and item ~= true and Unit.alive(item)
+		end, 5, "the thrown barrel to land")
+
+		if not landed then
+			t.expect(false, "the thrown barrel isn't back in its spawner's slot")
+
+			return
+		end
+
+		-- It rolls a little after it lands.
+		t.wait(2)
+
+		local enemies_after_first = t.on_main_thread(barrel_event_enemies)
+
+		if not stand_by(t, runner, barrel) then
+			t.expect(false, "the player can't reach the thrown barrel")
+
+			return
+		end
+
+		if not pick_up(t, taken) then
+			t.expect(false, "the player didn't pick up the thrown barrel")
+
+			return
+		end
+
+		t.wait(ENEMY_WAIT)
+
+		local enemies_after_second = t.on_main_thread(barrel_event_enemies)
+
+		t.expect(barrel_events == 1, "picking up the thrown barrel started barrel_pickup again")
+		t.expect(enemies_after_second <= enemies_after_first,
+			"%d more berzerkers or fanatics came after picking up the thrown barrel",
+			enemies_after_second - enemies_after_first)
+		t.log("%d berzerkers or fanatics came after the first pickup, %d after the second",
+			enemies_after_first - enemies_before, math.max(enemies_after_second - enemies_after_first, 0))
 	end
-
-	t.after(function ()
-		LevelHelper.flow_event = flow_event
-	end)
-
-	-- The barrels come out once a player reaches a gate, and its volume sends gate_investigated.
-	t.on_main_thread(function ()
-		flow_event(LevelHelper, Managers.world:world("level_world"), "gate_investigated")
-	end)
-
-	local spawner, id
-
-	if not t.wait_until(function ()
-		spawner, id = barrel_in_spawner()
-
-		return spawner ~= nil
-	end, 10, "a barrel in a spawner") then
-		t.expect(false, "no barrel came out of a spawner")
-
-		return
-	end
-
-	local function taken()
-		return spawner.items[id] == true
-	end
-
-	t.on_main_thread(function ()
-		pick_up(spawner.items[id])
-	end)
-	t.expect(t.wait_until(taken, 2, "the barrel taken"), "the barrel wasn't taken")
-	t.expect(sent == 1, "barrel_picked_up was sent %d times for the first pickup", sent)
-
-	local dropped = t.on_main_thread(function ()
-		local spawn_func = LimitedItemTrackSpawnerTemplates[spawner.template_name].spawn_func
-		local unit = spawn_func(spawner.world, spawner.unit, { id = id })
-
-		return { unit = unit, in_slot = spawner.items[id] == unit }
-	end)
-
-	t.expect(dropped.in_slot, "the dropped barrel isn't in its spawner's slot")
-
-	t.on_main_thread(function ()
-		pick_up(dropped.unit)
-	end)
-	t.expect(t.wait_until(taken, 2, "the dropped barrel taken"), "the dropped barrel wasn't taken")
-	t.expect(sent == 1, "barrel_picked_up was sent again for a dropped barrel")
 end
 
 -- Adds the suite to the Developer Tools test runner. level_key is the level's key in LevelSettings.
@@ -231,8 +361,8 @@ return function (runner, level_key)
 				run = enemies_survive_spawning("chaos_warrior", hidden_spawner),
 			},
 			{
-				name = "a barrel sends barrel_picked_up when taken from its spawner, not after a drop",
-				run = barrel_picked_up_once,
+				name = "a barrel from its spawner brings berzerkers or fanatics, not again after a drop",
+				run = barrel_brings_enemies_once(runner),
 			},
 		},
 	})
