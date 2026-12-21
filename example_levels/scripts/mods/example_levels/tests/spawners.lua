@@ -1,4 +1,5 @@
--- Tests that the game doesn't kill enemies coming out of the spawners on Sealed Gates. Run it with /test sealed_gates.
+-- Tests the spawners on Sealed Gates: the game doesn't kill enemies coming out of them, and a barrel taken from its
+-- spawner sends barrel_picked_up once. Run it with /test sealed_gates.
 
 -- BTSpawningAction.run looks this far above and below an enemy for the navmesh when the enemy finishes spawning
 local ON_NAVMESH_DISTANCE = 0.5 -- m
@@ -132,6 +133,80 @@ local function hidden_spawner(spawner, spawner_system)
 	return spawner_system:hidden_spawners_lookup()[spawner]
 end
 
+-- Returns a barrel that is still in its spawner, as the spawner's extension and the barrel's id in it.
+local function barrel_in_spawner()
+	local limited_item_system = Managers.state.entity:system("limited_item_track_system")
+
+	for _, spawner in pairs(limited_item_system.spawners) do
+		for id, item in pairs(spawner.items) do
+			if type(item) ~= "boolean" and Unit.alive(item) then
+				return spawner, id
+			end
+		end
+	end
+end
+
+-- Takes a barrel as the game does when a player picks it up: marks it as taken, then removes it.
+local function pick_up(barrel)
+	ScriptUnit.extension(barrel, "limited_item_track_system"):mark_for_transformation()
+	Managers.state.unit_spawner:mark_for_deletion(barrel)
+end
+
+-- Takes a barrel from its spawner, drops it and takes it again. A dropped barrel is a new unit with the same spawner
+-- and id, so it is made with the spawner's own code and the taken barrel's id. Only the first pickup sends
+-- barrel_picked_up.
+local function barrel_picked_up_once(t)
+	local sent = 0
+	local flow_event = LevelHelper.flow_event
+
+	LevelHelper.flow_event = function (self, world, event_name, ...)
+		if event_name == "barrel_picked_up" then
+			sent = sent + 1
+		end
+
+		return flow_event(self, world, event_name, ...)
+	end
+
+	t.after(function ()
+		LevelHelper.flow_event = flow_event
+	end)
+
+	local spawner, id
+
+	if not t.wait_until(function ()
+		spawner, id = barrel_in_spawner()
+
+		return spawner ~= nil
+	end, 30, "a barrel in a spawner") then
+		t.skip("no barrel in a spawner")
+	end
+
+	local function taken()
+		return spawner.items[id] == true
+	end
+
+	t.on_main_thread(function ()
+		pick_up(spawner.items[id])
+	end)
+	t.expect(t.wait_until(taken, 2, "the barrel taken"), "the barrel wasn't taken")
+	t.expect(sent == 1, "barrel_picked_up was sent %d times for the first pickup", sent)
+
+	local dropped = t.on_main_thread(function ()
+		local spawn_func = LimitedItemTrackSpawnerTemplates[spawner.template_name].spawn_func
+		local unit = spawn_func(spawner.world, spawner.unit, { id = id })
+
+		return { unit = unit, in_slot = spawner.items[id] == unit }
+	end)
+
+	t.expect(dropped.in_slot, "the dropped barrel isn't in its spawner's slot")
+
+	t.on_main_thread(function ()
+		pick_up(dropped.unit)
+	end)
+	t.expect(t.wait_until(taken, 2, "the dropped barrel taken"), "the dropped barrel wasn't taken")
+	t.expect(sent == 1, "barrel_picked_up was sent again for a dropped barrel")
+end
+
 -- Adds the suite to the Developer Tools test runner. level_key is the level's key in LevelSettings.
 return function (runner, level_key)
 	runner.add_suite({
@@ -147,6 +222,10 @@ return function (runner, level_key)
 			{
 				name = "chaos warriors from the hidden spawners aren't killed",
 				run = enemies_survive_spawning("chaos_warrior", hidden_spawner),
+			},
+			{
+				name = "a barrel sends barrel_picked_up when taken from its spawner, not after a drop",
+				run = barrel_picked_up_once,
 			},
 		},
 	})
