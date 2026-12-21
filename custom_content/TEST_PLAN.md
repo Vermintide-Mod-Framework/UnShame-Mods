@@ -180,7 +180,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 **Host:** Everything. **Client:** No missions.
 
-- [ ] The client sees the host's lobby in the keep and joins it.
+- [ ] The client joins the host's keep from the friends list.
 - [ ] Any custom mission picked by the host is refused, naming the client.
 
 ---
@@ -208,7 +208,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 **Host:** Everything, in the keep, with no mission picked. **Client:** No mod.
 
 - [ ] The host's log says the game's hash.
-- [ ] The client sees the lobby and joins it.
+- [ ] The client joins the host's keep from the friends list.
 - [ ] Any custom mission the host picks is refused, naming the client.
 
 ### 5.2 The host picks a custom mission
