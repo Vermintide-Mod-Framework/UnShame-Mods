@@ -183,7 +183,9 @@ local function barrel_picked_up_once(t)
 
 		return spawner ~= nil
 	end, 10, "a barrel in a spawner") then
-		t.skip("no barrel in a spawner")
+		t.expect(false, "no barrel came out of a spawner")
+
+		return
 	end
 
 	local function taken()
