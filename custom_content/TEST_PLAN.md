@@ -33,9 +33,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 ### 1.1 Finding the host
 
 1. Host: stay in the keep with no mission picked.
-2. Client: open the lobby browser.
+2. Client: join the host's keep from the friends list.
 
-- [ ] The client sees the host's lobby and can join it.
+- [x] The client joins.
 
 ### 1.2 The level order
 
