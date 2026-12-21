@@ -54,6 +54,32 @@ test("a level's loading screen is used when it loads", function ()
 	expect_equal(hook(loaded, {}, "inn_level", 1, "hard", "game_screen"), "game_screen")
 end)
 
+test("a level's own picture gets the size of the game's mission pictures while the vote window sets it", function ()
+	local level_settings = helpers.definition().level_settings
+	local game_size = { size = { 168, 168 } }
+
+	level_settings.level_image = "my_image"
+	UIAtlasHelper.get_atlas_settings_by_texture_name = function (texture_name)
+		return texture_name == "level_image_any" and game_size or nil
+	end
+
+	local get_atlas_settings = UIAtlasHelper.get_atlas_settings_by_texture_name
+
+	register_with("scripts/mods/custom_content/registry_parts/Pictures",
+		{ level_image_material = "my_material", level_settings = level_settings })
+
+	local own_settings, other_settings
+
+	game.hook("_set_custom_game_presentation")(function ()
+		own_settings = UIAtlasHelper.get_atlas_settings_by_texture_name("my_image")
+		other_settings = UIAtlasHelper.get_atlas_settings_by_texture_name("other_image")
+	end)
+
+	expect_equal(own_settings, { size = game_size.size })
+	expect_equal(other_settings, nil)
+	expect(UIAtlasHelper.get_atlas_settings_by_texture_name == get_atlas_settings, "the game's function is back")
+end)
+
 test("a level's own pictures are given to the renderers, and the game's are back while the mods reload", function ()
 	local definition_fields = { level_image_material = "my_material", small_level_image_material = "my_small_material" }
 	local owner = helpers.level_mod("my_mod", "123")

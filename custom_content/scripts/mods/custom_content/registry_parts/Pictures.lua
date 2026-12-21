@@ -11,6 +11,20 @@ local vmf = get_mod("VMF")
 
 local registry = require("scripts/mods/custom_content/registry")
 
+-- Returns whether a picture is a level's own, from its mod's package. The name comes from the level's definition,
+-- because a mod reload sets the level's settings to the game's picture.
+local function is_own_level_image(texture_name)
+	for _, record in registry:levels() do
+		local declared = record.definition
+
+		if declared.level_image_material and declared.level_settings.level_image == texture_name then
+			return true
+		end
+	end
+
+	return false
+end
+
 -- Adds the mission pictures and loading screens that levels have in their mods' packages.
 local Pictures = {}
 
@@ -18,11 +32,7 @@ Pictures.__index = Pictures
 
 -- Makes the part that adds pictures and hooks the windows that show them.
 function Pictures.new()
-	local self = setmetatable({
-		-- The names of level pictures that come from mods, as a set.
-		_own_level_images = {},
-	}, Pictures)
-	local own_level_images = self._own_level_images
+	local self = setmetatable({}, Pictures)
 
 	-- The vote and the settings windows read a mission picture's size from the atlas. A mod's own picture isn't in one,
 	-- so it gets the size of the game's mission pictures while they run.
@@ -31,7 +41,7 @@ function Pictures.new()
 		local size = get_atlas_settings("level_image_any").size
 
 		UIAtlasHelper.get_atlas_settings_by_texture_name = function (texture_name, ...)
-			if own_level_images[texture_name] then
+			if is_own_level_image(texture_name) then
 				return { size = size }
 			end
 
@@ -74,7 +84,6 @@ function Pictures:add_level(record)
 	-- renderer crashes when it draws the picture.
 	if declared.level_image_material then
 		vmf.custom_textures(owner, settings.level_image)
-		self._own_level_images[settings.level_image] = true
 
 		for _, creator in ipairs(LEVEL_IMAGE_RENDERER_CREATORS) do
 			vmf.inject_materials(owner, creator, declared.level_image_material)
