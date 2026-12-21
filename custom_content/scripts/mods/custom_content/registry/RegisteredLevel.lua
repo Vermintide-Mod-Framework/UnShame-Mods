@@ -46,6 +46,8 @@ local function build_level_settings(key, definition)
 	end
 
 	settings.level_id = key
+	-- The lobby browser's mission filter lists only unlockable levels. It lists the levels the map shows.
+	settings.unlockable = not definition.hidden
 
 	return settings
 end

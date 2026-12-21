@@ -16,6 +16,18 @@ test("an added level gets its key, and its settings go in LevelSettings at once"
 	expect_equal(owner.levels:get("my_level"), level)
 end)
 
+test("the lobby browser's mission filter lists the levels the map shows", function ()
+	local owner = helpers.level_mod("my_mod", "123")
+	local hidden = helpers.definition()
+
+	hidden.hidden = true
+	owner.levels:add("my_level", helpers.definition())
+	owner.levels:add("my_hidden_level", hidden)
+
+	expect_equal(LevelSettings["123_my_level"].unlockable, true)
+	expect_equal(LevelSettings["123_my_hidden_level"].unlockable, false)
+end)
+
 test("a level's own settings win over the defaults", function ()
 	local owner = helpers.level_mod("my_mod", "123")
 	local definition = helpers.definition()
