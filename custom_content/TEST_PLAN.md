@@ -339,7 +339,8 @@ A client that reloads takes the host's order again. A host that reloads keeps wh
 1. Client: reload the mods.
 2. Client: vote for Well Watch.
 
-Well Watch loads for both. The client's log says "Custom levels follow the host's order" after the reload.
+- [ ] Well Watch loads for both.
+- [ ] The client's log says "Custom levels follow the host's order" after the reload.
 
 ### 8.2 The host reloads
 
@@ -359,7 +360,8 @@ Well Watch loads for both. The client's log says "Custom levels follow the host'
 1. Host: start Well Watch. Once it's loaded, reload the mods.
 2. Client: reload the mods.
 
-Both get "Leave the custom mission to reload mods." in chat and nothing reloads.
+- [ ] Both get "Leave the custom mission to reload mods." in chat.
+- [ ] Nothing reloads.
 
 ---
 
