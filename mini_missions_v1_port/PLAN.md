@@ -88,11 +88,7 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 ## Release
 
-- [ ] Right before release, publish the mod again as a new Workshop item, so Steam shows it as new. The item it has now
-  is 3848609062. These name that id and need the new one:
-  - `mini_missions_v1_port/itemV2.cfg`: `published_id`.
-  - Custom Missions' Workshop description, `custom_content/itemV2.cfg`: the Mission Mods link
-    `https://steamcommunity.com/sharedfiles/filedetails/?id=3848609062`. Then a full upload of Custom Missions.
-  - On Steam: the new item needs Custom Missions Support in its Required Items.
-  - The game knows the levels by `<Workshop id>_<level>` keys, like `3848609062_waterfront`, so those change with it.
-    Nothing in the repo names them.
+- [x] Publish the mod again as a new Workshop item, so Steam shows it as new. It is 3861289194, and the old one is
+  3848609062. Custom Missions' description links the new one.
+- [ ] Upload Custom Missions, so its Workshop description has the new link.
+- [ ] On Steam, give the new item Custom Missions Support in its Required Items.
