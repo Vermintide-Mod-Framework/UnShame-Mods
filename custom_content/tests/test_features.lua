@@ -143,7 +143,7 @@ test("a level with a package field waits for its package to load", function ()
 	expect_equal(hook(game_packages_loaded, {}, "123_my_level"), true, "once the package has loaded")
 end)
 
--- The host and one other player, with the other player's peer id
+-- The host's lobby, with one other player in it, by their peer id. The game may not have added them as a player yet.
 local function host_with_client(peer_id)
 	_G.Network = {
 		peer_id = function ()
@@ -151,12 +151,27 @@ local function host_with_client(peer_id)
 		end,
 	}
 
-	Managers.player.human_players = function ()
-		return {
-			{ peer_id = "host", name = function () return "Host" end },
-			{ peer_id = peer_id, name = function () return "Client" end },
-		}
-	end
+	_G.Steam = {
+		user_name = function (user_peer_id)
+			return user_peer_id == peer_id and "Client" or "Host"
+		end,
+	}
+
+	local lobby_members = {
+		members_map = function ()
+			return { host = true, [peer_id] = true }
+		end,
+	}
+
+	Managers.state.network = {
+		lobby = function ()
+			return {
+				members = function ()
+					return lobby_members
+				end,
+			}
+		end,
+	}
 end
 
 -- Asks the host's vote check for a vote for a mission. Returns whether it's allowed, and the refusal's message.
@@ -207,4 +222,16 @@ test("the host keeps the players' missions through a mod reload", function ()
 	require(missing)
 
 	expect_equal(host_vote("123_my_level"), true)
+end)
+
+test("a player still joining the host's game counts as not having the mission", function ()
+	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
+	require("scripts/mods/custom_content/features/missing")
+	host_with_client("joining")
+
+	local allowed, message = host_vote("123_my_level")
+
+	expect_equal(allowed, false)
+	expect(message and string.find(message, "Client", 1, true), "the refusal names the player")
+	expect_equal(host_vote("inn_level"), true, "a mission of the game")
 end)

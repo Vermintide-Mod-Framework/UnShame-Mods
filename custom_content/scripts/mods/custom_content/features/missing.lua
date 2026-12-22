@@ -36,17 +36,19 @@ end
 -- They are kept through a mod reload, since the players don't send them again then.
 local missions_by_peer = mod:persistent_table("missions_by_peer")
 
--- Returns the names of the other human players who don't have a mission.
+-- Returns the names of the other players in the lobby who don't have a mission. A player who is still joining is in the
+-- lobby before the game adds them as a player, and they haven't sent their missions yet.
 local function players_without(level_key)
 	local names = {}
 	local own_peer_id = Network.peer_id()
+	local network = Managers.state.network
+	local lobby = network and network:lobby()
 
-	for _, player in pairs(Managers.player:human_players()) do
-		local peer_id = player.peer_id
+	for peer_id in pairs(lobby and lobby:members():members_map() or {}) do
 		local missions = missions_by_peer[peer_id]
 
 		if peer_id ~= own_peer_id and not (missions and missions[level_key]) then
-			names[#names + 1] = player:name()
+			names[#names + 1] = Steam.user_name(peer_id)
 		end
 	end
 

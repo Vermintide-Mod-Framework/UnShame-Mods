@@ -241,6 +241,17 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 - [ ] The client gets the pop-up "The host doesn't have this mission."
 - [ ] Nothing happens for the host.
 
+### 5.5 The host changes the mission while the client joins
+
+**Host:** Everything. **Client:** No mod.
+
+1. Host: pick Military and press Play.
+2. Client: join from the friends list.
+3. Host: while the client is loading, pick Well Watch and press Play.
+
+- [ ] Well Watch is refused, naming the client.
+- [ ] The client gets into the host's game and doesn't crash.
+
 ---
 
 ## Session 6: a game that changes hands

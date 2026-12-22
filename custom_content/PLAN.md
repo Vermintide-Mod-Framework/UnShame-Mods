@@ -383,9 +383,11 @@ without this mod has none. VMF's `on_user_left` also comes when a level changes,
 through a mod reload, since the players don't send them again then.
 
 **Votes.** Every mission vote goes through the host's `VoteManager.can_start_vote`, with the mission in the vote's
-data (`mission_id`, or `level_key` for the vote that switches the game mode). For a custom mission that one of the human
-players doesn't have, the host refuses the vote the way the game's vote templates do
-(`_trigger_can_vote_fail_reply`): the player who started it gets a popup naming the players without the mission.
+data (`mission_id`, or `level_key` for the vote that switches the game mode). For a custom mission that one of the
+players in the lobby doesn't have, the host refuses the vote the way the game's vote templates do
+(`_trigger_can_vote_fail_reply`): the player who started it gets a popup naming the players without the mission. The
+lobby's members are checked, not the game's players, since a player who is still joining is in the lobby before the
+game adds them as a player. Until their missions come, they count as having none.
 
 **A client's vote for a mission the host doesn't have** (2026-12-07). Any player can start a vote from the map. A
 client's vote sends the mission as its index, and a host without the mission can't look it up
