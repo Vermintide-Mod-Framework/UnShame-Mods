@@ -3,7 +3,8 @@ import os, struct, zlib
 # Reads the bundles of Vermintide 1 (<game dir>/bundle).
 # A bundle is a header of 12 bytes and then zlib chunks; a chunk that is 64 KB long is stored as it is.
 # What they hold starts with the number of resources, 256 bytes, and a table of the resources: a type and a name,
-# as hashes, 16 bytes each in the first bundles and 20 (with flags) in the patches.
+# as hashes, 16 bytes each in the first bundles and 20 (with flags) in the patches. Vermintide 2's mod bundles are read too:
+# their table has 24 bytes an entry.
 # Each resource follows as its type, name, number of variants and stream offset, the variants' language and sizes, and their data.
 # A patch of a bundle is a file of the same name with ".patch_NNN" after it, and the last patch that has a resource has its newest version.
 # Names are hashed with the 64 bit MurmurHash of the engine, and the bundles hold the hashes only.
@@ -65,14 +66,15 @@ def chunks(path):
 
 
 def _table_entry_size(data, count):
-    """16 or 20: the first resource after the table starts with the type and name of the table's first entry."""
-    for entry_size in (16, 20):
+    """16, 20 or 24: the first resource after the table starts with the type and name of the table's first entry. Vermintide
+    2's mod bundles have 24 bytes an entry."""
+    for entry_size in (16, 20, 24):
         pos = 0x104 + entry_size * count
 
         if data[pos:pos + 16] == data[0x104:0x114]:
             return entry_size
 
-    raise ValueError('the table of resources is not 16 or 20 bytes an entry')
+    raise ValueError('the table of resources is not 16, 20 or 24 bytes an entry')
 
 
 def types(path):
@@ -83,7 +85,7 @@ def types(path):
         data += chunk
         count = struct.unpack_from('<I', data, 0)[0]
 
-        if len(data) >= 0x104 + 20 * count + 16:
+        if len(data) >= 0x104 + 24 * count + 16:
             break
 
     entry_size = _table_entry_size(data, count)

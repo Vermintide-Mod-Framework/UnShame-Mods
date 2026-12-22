@@ -1,0 +1,38 @@
+
+Components = [
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/brushes/brush_rock_gravel_01"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/brushes/brush_rock_gravel_03"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/brushes/brush_rock_pebble_01"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/brushes/brush_rock_pebble_04"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/brushes/brush_rock_pebble_05"
+	}
+]

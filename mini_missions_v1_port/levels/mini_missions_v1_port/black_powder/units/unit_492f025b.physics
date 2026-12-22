@@ -1,0 +1,167 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_unit_492f025b_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_1"
+		node = "g_unit_492f025b_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_1"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_2"
+		node = "g_unit_492f025b_2"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_2"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_3"
+		node = "g_unit_492f025b_3"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_3"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_4"
+		node = "g_unit_492f025b_4"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_4"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_5"
+		node = "g_unit_492f025b_5"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_5"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_6"
+		node = "g_unit_492f025b_6"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_6"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_7"
+		node = "g_unit_492f025b_7"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_7"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_8"
+		node = "g_unit_492f025b_8"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_8"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_9"
+		node = "g_unit_492f025b_9"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_9"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_10"
+		node = "g_unit_492f025b_10"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_492f025b_10"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

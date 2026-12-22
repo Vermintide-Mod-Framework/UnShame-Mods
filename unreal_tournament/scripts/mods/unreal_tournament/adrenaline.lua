@@ -168,7 +168,7 @@ function adrenaline.sync(player_unit)
 	end
 end
 
--- Fills a player's adrenaline: on the host, or by asking the host (the extras mod's recharge)
+-- Fills a player's adrenaline: on the host, or by asking the host (/recharge, development.lua)
 function adrenaline.fill(player_unit)
 	if is_host() then
 		adrenaline.give(player_unit, CONFIG.max)

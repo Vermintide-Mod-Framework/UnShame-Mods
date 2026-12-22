@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" SchemaVersion="89">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="nik_loading_screen_courtyard_01" ID="{F280F8F3-F4D3-5157-81B9-6FA80EEDB0F9}">
+					<ChildrenList>
+						<Action Name="" ID="{12F41CC1-D1B7-5964-8725-BE19856628FB}" ShortID="1834622858">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_courtyard_01" ID="{16358550-5121-54CB-988A-5C3958E9BEA9}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_docks_01" ID="{DE326DD4-D9F6-594A-9513-178E1C424881}">
+					<ChildrenList>
+						<Action Name="" ID="{9B70013E-933C-55F4-AE00-6855DA542FCA}" ShortID="902321137">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_docks_01" ID="{D903D11C-5F80-5649-A174-13CA8EE1B237}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_docks_02" ID="{8D57F5B0-327E-521F-B064-CA60EB616F3A}">
+					<ChildrenList>
+						<Action Name="" ID="{DB2FD52F-233E-507C-B9CF-638D2E8169B4}" ShortID="902321138">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_docks_02" ID="{E5F8F6DA-C0D3-571B-A601-256BC4182C58}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_farm_01" ID="{37D64E65-646D-5A0E-BF32-C06978AB8F77}">
+					<ChildrenList>
+						<Action Name="" ID="{9A5327DD-42F9-5F59-BF80-4B2A3441BC7C}" ShortID="752895355">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_farm_01" ID="{CD5CDF72-6CE3-5E52-8964-44F633A38897}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_farm_02" ID="{3D70E0AA-2B9D-53A7-BFD7-22B3DCEB56A9}">
+					<ChildrenList>
+						<Action Name="" ID="{236A3FE6-3C69-5C24-81F5-F9A4080A02AF}" ShortID="752895352">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_farm_02" ID="{CE3851C8-AF45-594F-B259-6F55A8B126A4}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_bridge_01" ID="{C11202DC-AE4B-51A5-90C5-FAA38B210661}">
+					<ChildrenList>
+						<Action Name="" ID="{E47838A9-B770-5C23-96C8-4CE0A5DB2558}" ShortID="3172393250">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_bridge_01" ID="{5552D804-2DB0-5F0F-8841-6773A66BC391}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_bridge_02" ID="{F4044391-37AB-586F-BE68-FA0DA747C342}">
+					<ChildrenList>
+						<Action Name="" ID="{ACDB1A11-59D1-52C4-9E43-EC66B75EBA9D}" ShortID="3172393249">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_bridge_02" ID="{60A47BC6-28A0-5BE8-A6E6-98B00ABEB6D0}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_bridge_03" ID="{EA3CAE0F-347E-5B99-AFC2-1B900365009E}">
+					<ChildrenList>
+						<Action Name="" ID="{01140ACD-881A-51B6-83F9-EFFA6E39FD6F}" ShortID="3172393248">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_bridge_03" ID="{8B513E66-2AFC-5476-ADFB-D0008561F78F}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_bridge_04" ID="{4F3F2053-7847-574E-9C02-FBC00DB8E2BC}">
+					<ChildrenList>
+						<Action Name="" ID="{E79B3334-04D7-5F1C-BC1A-E4247531492E}" ShortID="3172393255">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_bridge_04" ID="{F24350F7-F305-5CDF-B6C1-38B24B21A6B8}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_city_wall_01" ID="{88077EFD-94DA-54A2-BFBD-D5AEA1F3ECEE}">
+					<ChildrenList>
+						<Action Name="" ID="{76840C1D-F155-59AD-9E56-892DF9DE9371}" ShortID="2957616753">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_city_wall_01" ID="{050AC912-11F1-5E71-A753-2036F9A267DA}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="nik_loading_screen_city_wall_02" ID="{79F3BF6B-B250-59B9-9E80-605FCA8F2602}">
+					<ChildrenList>
+						<Action Name="" ID="{2D79060B-5292-5FD0-B549-AAEDF70CD993}" ShortID="2957616754">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="nik_loading_screen_city_wall_02" ID="{AA558121-537A-5260-BF1D-A8FC347A3FF7}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

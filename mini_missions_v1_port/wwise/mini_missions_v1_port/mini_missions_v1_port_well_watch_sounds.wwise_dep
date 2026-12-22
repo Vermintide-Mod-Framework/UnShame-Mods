@@ -1,0 +1,9 @@
+
+win32 = {
+	banks = [
+		"wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
+	]
+	metadata = "wwise/mini_missions_v1_port/mini_missions_v1_port_well_watch_sounds"
+	streams = [
+	]
+}

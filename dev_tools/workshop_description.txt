@@ -1,0 +1,32 @@
+Chat commands for testing, and an in-game test runner that other mods add their tests to.
+
+[h1]Chat Commands[/h1]
+[list]
+[*][b]/god[/b] - take no damage.
+[*][b]/allammo[/b] - fill your ammo.
+[*][b]/fly[/b], [b]/ghost[/b] - fly where you look, through walls with ghost. [b]/walk[/b] ends both.
+[*][b]/suicide[/b] - die at once.
+[*][b]/addbots[/b], [b]/killbots[/b] - add or remove hero bots.
+[*][b]/hud[/b] - hide the HUD, crosshair and weapon. [b]/hud 1[/b] keeps the weapon.
+[*][b]/freecamera[/b] - a third person camera you can turn around your character.
+[*][b]/slomo[/b] - change the game speed. 0 stops time.
+[*][b]/recharge[/b] - fill your career skill.
+[/list]
+
+[h1]Development[/h1]
+[list]
+[*][b]/level[/b] - load any level, with an optional weather and difficulty.
+[*][b]/test[/b] - run the in-game tests other mods add.
+[*][b]/equip[/b] - equip the weapon of a test suite, switching career if needed. [b]/equip back[/b] puts your loadout back.
+[*][b]/quiet[/b] - no enemies, and nothing hurts you.
+[*][b]/spawn[/b] - spawn an enemy ahead of you.
+[*][b]/tp[/b] - move to a point.
+[*][b]/where[/b] - show where you stand.
+[*][b]/probe[/b] - show how far the level is above and around you.
+[*][b]/3p[/b] - switch the third person view on or off.
+[/list]
+
+[h1]Links[/h1]
+[list]
+[*][url=https://github.com/Vermintide-Mod-Framework/UnShame-Mods/tree/master/dev_tools]Source Code[/url]
+[/list]

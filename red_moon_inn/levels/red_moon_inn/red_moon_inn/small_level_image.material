@@ -1,0 +1,11 @@
+level_image_red_moon_inn_red_moon_inn_small = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/red_moon_inn/red_moon_inn/small_level_image"
+	}
+	variables = {
+	}
+}

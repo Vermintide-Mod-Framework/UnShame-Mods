@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "stone"
+}
+parent_material = "shaders/basic_backdrop"
+textures = {
+	texture_map_396aacf1 = "units/textures/c/city_wall_rocks_01_df"
+	texture_map_4fb4d9e2 = "units/textures/d/default_texture_nm"
+}

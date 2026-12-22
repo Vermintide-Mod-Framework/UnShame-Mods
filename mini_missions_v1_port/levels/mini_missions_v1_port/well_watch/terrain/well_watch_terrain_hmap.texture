@@ -1,0 +1,17 @@
+
+common = {
+	input = {
+		filename = "levels/mini_missions_v1_port/well_watch/terrain/well_watch_terrain_hmap"
+		format = "R16UNORM"
+		height = 128
+		type = "IMAGE2D"
+		width = 128
+	}
+	output = {
+		apply_processing = false
+		format = "R16UNORM"
+		mipmap_filter = "box"
+		mipmap_filter_wrap_mode = "clamp"
+		srgb = false
+	}
+}

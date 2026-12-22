@@ -1,0 +1,21 @@
+{
+	"levels": {
+		"sealed_gates": {}
+	},
+	"soundbanks": {},
+	"ignored_dirs": [],
+	"dependencies": {
+		"bundle": true,
+		"externalize": true,
+		"include": [],
+		"include_with_levels": [
+			"wwise/level_magnus_tower"
+		],
+		"exclude": [],
+		"packages": [
+			"resource_packages/levels/honduras/farmlands_common",
+			"resource_packages/levels/honduras/farmlands",
+			"resource_packages/levels/dlcs/scorpion/alleys"
+		]
+	}
+}

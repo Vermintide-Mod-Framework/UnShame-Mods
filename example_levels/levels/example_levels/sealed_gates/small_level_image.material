@@ -1,0 +1,11 @@
+level_image_example_levels_sealed_gates_small = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/example_levels/sealed_gates/small_level_image"
+	}
+	variables = {
+	}
+}

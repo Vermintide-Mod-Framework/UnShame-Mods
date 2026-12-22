@@ -1,0 +1,30 @@
+{
+	"levels": {
+		"red_moon_inn": {}
+	},
+	"soundbanks": {
+		"red_moon_inn_music": {
+			"file": "tools/red_moon_inn_music/GeneratedSoundBanks/Windows/red_moon_inn_music.bnk"
+		}
+	},
+	"ignored_dirs": [],
+	"dependencies": {
+		"bundle": true,
+		"externalize": true,
+		"include": [],
+		"include_with_levels": [],
+		"exclude": [
+			"wwise/bow",
+			"wwise/crossbow",
+			"wwise/handgun",
+			"wwise/one_handed_daggers",
+			"wwise/one_handed_swords",
+			"wwise/pistol",
+			"wwise/repeating_handgun_pistol"
+		],
+		"packages": [
+			"resource_packages/levels/inn_dependencies",
+			"resource_packages/levels/inn"
+		]
+	}
+}

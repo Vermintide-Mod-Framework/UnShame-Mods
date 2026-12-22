@@ -987,7 +987,7 @@ local function new(def)
 		end
 	end
 
-	-- Development commands (the extras mod's /ut_skin): print what the skin does, play an animation, or set a number of the definition.
+	-- Development commands (/ut_skin, development.lua): print what the skin does, play an animation, or set a number of the definition.
 	function self.command(command, name, value)
 		if command == "debug" then
 			debug_enabled = not debug_enabled

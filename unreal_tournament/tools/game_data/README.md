@@ -14,5 +14,3 @@ they only read the game's files.
   is a write to address 0: the engine's own way of stopping.
 
 They need Python with `zstandard` (bundles), `pefile` and `capstone` (engine): `pip install zstandard pefile capstone`.
-
-The game's data are Fatshark's: the tools are for reading them, and nothing from them belongs in a published mod.

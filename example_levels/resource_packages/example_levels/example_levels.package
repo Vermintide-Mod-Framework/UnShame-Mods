@@ -1,0 +1,18 @@
+mod = [
+	"example_levels"
+]
+
+package = [
+	"resource_packages/example_levels/example_levels"
+]
+
+lua = [
+	"scripts/mods/example_levels/*"
+	"levels/example_levels/sealed_gates/*"
+]
+
+material = [
+	"levels/example_levels/sealed_gates/level_image"
+	"levels/example_levels/sealed_gates/small_level_image"
+	"materials/ui/loading_screens/loading_screen_example_levels_sealed_gates"
+]

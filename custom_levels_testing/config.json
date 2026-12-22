@@ -1,0 +1,15 @@
+{
+	"levels": {
+		"testing_level": {}
+	},
+	"soundbanks": {},
+	"ignored_dirs": [],
+	"dependencies": {
+		"bundle": true,
+		"externalize": false,
+		"include": [],
+		"include_with_levels": [],
+		"exclude": [],
+		"packages": []
+	}
+}

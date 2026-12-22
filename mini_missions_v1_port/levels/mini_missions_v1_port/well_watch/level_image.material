@@ -1,0 +1,22 @@
+level_image_mini_missions_v1_port_well_watch = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/mini_missions_v1_port/well_watch/level_image"
+	}
+	variables = {
+	}
+}
+level_image_mini_missions_v1_port_well_watch_masked = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui_gradient:DIFFUSE_MAP:MASKED"
+	textures = {
+		diffuse_map = "levels/mini_missions_v1_port/well_watch/level_image"
+	}
+	variables = {
+	}
+}

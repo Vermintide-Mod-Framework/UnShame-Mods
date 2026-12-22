@@ -1,0 +1,24 @@
+local mod = get_mod("mini_missions_v1_port")
+
+local terror_events = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/terror_events")
+
+-- Man the Ramparts' definition for Custom Missions
+return {
+	level_settings = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/level_settings"),
+	-- The materials of the level's pictures and its loading screen
+	level_image_material = "levels/mini_missions_v1_port/man_the_ramparts/level_image",
+	small_level_image_material = "levels/mini_missions_v1_port/man_the_ramparts/small_level_image",
+	loading_screen = "loading_screen_mini_missions_v1_port_man_the_ramparts",
+	missions = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/missions"),
+	terror_events = terror_events.terror_events,
+	weighted_random_terror_events = terror_events.weighted_random_terror_events,
+	conflict_settings = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/conflict_settings"),
+	dialogue = mod:dofile("levels/mini_missions_v1_port/man_the_ramparts/dialogue"),
+
+	-- true keeps the level off the map
+	hidden = true,
+	-- The text id of the level's row on the map. Without it, the row is named after the mod.
+	-- group = "my_group",
+	-- Sorts the levels in a row: Vermintide 1's map order
+	group_order = 7,
+}

@@ -1,0 +1,11 @@
+level_image_mini_missions_v1_port_waterfront_small = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/mini_missions_v1_port/waterfront/small_level_image"
+	}
+	variables = {
+	}
+}

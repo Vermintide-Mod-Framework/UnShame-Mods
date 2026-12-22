@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" SchemaVersion="89">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="nik_loading_screen_courtyard_01" ID="{16358550-5121-54CB-988A-5C3958E9BEA9}" ShortID="2309219311">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_courtyard_01" ID="{69B21C41-630A-533D-B0B0-0E3ECFA20F37}" ShortID="1052780379">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_courtyard_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_courtyard_01" ID="{69B21C41-630A-533D-B0B0-0E3ECFA20F37}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_docks_01" ID="{D903D11C-5F80-5649-A174-13CA8EE1B237}" ShortID="766744860">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_docks_01" ID="{977FD3D5-01E1-5F6D-8DD5-D72BD3E8D877}" ShortID="1688842904">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_docks_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_docks_01" ID="{977FD3D5-01E1-5F6D-8DD5-D72BD3E8D877}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_docks_02" ID="{E5F8F6DA-C0D3-571B-A601-256BC4182C58}" ShortID="766744863">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_docks_02" ID="{4D018EA0-275F-592A-A55E-49B0ECA1A8EC}" ShortID="1688842907">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_docks_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_docks_02" ID="{4D018EA0-275F-592A-A55E-49B0ECA1A8EC}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_farm_01" ID="{CD5CDF72-6CE3-5E52-8964-44F633A38897}" ShortID="2461615688">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_farm_01" ID="{B59E008B-999D-5665-9944-E0BD2BF168DC}" ShortID="1632781036">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_farm_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_farm_01" ID="{B59E008B-999D-5665-9944-E0BD2BF168DC}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_farm_02" ID="{CE3851C8-AF45-594F-B259-6F55A8B126A4}" ShortID="2461615691">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_farm_02" ID="{BBC767DF-2AC9-5542-AC30-C2FFDF71C6E4}" ShortID="1632781039">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_farm_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_farm_02" ID="{BBC767DF-2AC9-5542-AC30-C2FFDF71C6E4}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_bridge_01" ID="{5552D804-2DB0-5F0F-8841-6773A66BC391}" ShortID="1829195493">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_bridge_01" ID="{FD84CE73-CAB4-5334-A87F-42F3F520CEE4}" ShortID="3420174321">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_bridge_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_bridge_01" ID="{FD84CE73-CAB4-5334-A87F-42F3F520CEE4}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_bridge_02" ID="{60A47BC6-28A0-5BE8-A6E6-98B00ABEB6D0}" ShortID="1829195494">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_bridge_02" ID="{D0072D79-4590-5446-9FE8-311C38B71DAA}" ShortID="3420174322">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_bridge_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_bridge_02" ID="{D0072D79-4590-5446-9FE8-311C38B71DAA}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_bridge_03" ID="{8B513E66-2AFC-5476-ADFB-D0008561F78F}" ShortID="1829195495">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_bridge_03" ID="{B219472C-660A-57A5-A342-50DA5944F067}" ShortID="3420174323">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_bridge_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_bridge_03" ID="{B219472C-660A-57A5-A342-50DA5944F067}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_bridge_04" ID="{F24350F7-F305-5CDF-B6C1-38B24B21A6B8}" ShortID="1829195488">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_bridge_04" ID="{A83343C3-5B5A-526D-8456-04EB1C9495BE}" ShortID="3420174324">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_bridge_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_bridge_04" ID="{A83343C3-5B5A-526D-8456-04EB1C9495BE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_city_wall_01" ID="{050AC912-11F1-5E71-A753-2036F9A267DA}" ShortID="703561664">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_city_wall_01" ID="{57558FA7-F8DE-53C2-BC88-E766A46E1747}" ShortID="4165175540">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_city_wall_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_city_wall_01" ID="{57558FA7-F8DE-53C2-BC88-E766A46E1747}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="nik_loading_screen_city_wall_02" ID="{AA558121-537A-5260-BF1D-A8FC347A3FF7}" ShortID="703561667">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="npc_vo" ID="{AEBB738A-2B57-5856-AA71-DCEA88533BBD}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="nik_loading_screen_city_wall_02" ID="{68FB723B-B9FE-5DC7-BE59-35B0EBDD653A}" ShortID="4165175543">
+							<Language>SFX</Language>
+							<AudioFile>nik_loading_screen_city_wall_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="nik_loading_screen_city_wall_02" ID="{68FB723B-B9FE-5DC7-BE59-35B0EBDD653A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
