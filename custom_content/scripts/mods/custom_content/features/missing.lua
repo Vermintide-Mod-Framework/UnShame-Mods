@@ -142,12 +142,17 @@ mod:network_register("missions", function (sender, is_first_part, mission_list)
 	missions_by_peer[sender] = missions
 end)
 
--- VMF calls on_user_left on every level change too, so a list stays until its player sends a new one.
 mod.on_user_joined = function (player)
 	for i, part in ipairs(own_mission_parts()) do
 		mod:network_send("missions", player.peer_id, i == 1, part)
 	end
 end
+
+-- The host forgets a player's list when the player leaves its game, as it forgets their other data. A player who comes
+-- back without this mod then has none. VMF's on_user_left isn't used, as VMF also calls it when a level changes.
+mod:hook_safe("ProfileSynchronizer", "clear_peer_data", function (self, peer_id)
+	missions_by_peer[peer_id] = nil
+end)
 
 -- Votes
 

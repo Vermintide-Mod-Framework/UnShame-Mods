@@ -142,3 +142,52 @@ test("a level with a package field waits for its package to load", function ()
 
 	expect_equal(hook(game_packages_loaded, {}, "123_my_level"), true, "once the package has loaded")
 end)
+
+-- The host and one other player, with the other player's peer id
+local function host_with_client(peer_id)
+	_G.Network = {
+		peer_id = function ()
+			return "host"
+		end,
+	}
+
+	Managers.player.human_players = function ()
+		return {
+			{ peer_id = "host", name = function () return "Host" end },
+			{ peer_id = peer_id, name = function () return "Client" end },
+		}
+	end
+end
+
+-- Asks the host's vote check for a vote for a mission. Returns whether it's allowed, and the refusal's message.
+local function host_vote(level_key)
+	local message
+	local vote_manager = {
+		is_server = true,
+		_trigger_can_vote_fail_reply = function (_, _, _, refusal)
+			message = refusal
+		end,
+	}
+	local allowed = game.hook("can_start_vote")(function ()
+		return true
+	end, vote_manager, "game_settings_vote", { mission_id = level_key })
+
+	return allowed, message
+end
+
+test("a player who left the host's game no longer counts as having its missions", function ()
+	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
+	require("scripts/mods/custom_content/features/missing")
+	host_with_client("client")
+
+	game.mod.network.missions("client", true, "123_my_level")
+
+	expect_equal(host_vote("123_my_level"), true, "while the player has sent the mission")
+
+	game.hook("clear_peer_data")({}, "client")
+
+	local allowed, message = host_vote("123_my_level")
+
+	expect_equal(allowed, false, "after the player left")
+	expect(message and string.find(message, "Client", 1, true), "the refusal names the player")
+end)
