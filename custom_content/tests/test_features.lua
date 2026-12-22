@@ -143,8 +143,13 @@ test("a level with a package field waits for its package to load", function ()
 	expect_equal(hook(game_packages_loaded, {}, "123_my_level"), true, "once the package has loaded")
 end)
 
--- The host's lobby, with one other player in it, by their peer id. The game may not have added them as a player yet.
-local function host_with_client(peer_id)
+-- The host's lobby, with one other player in it, by their peer id. A player who is still joining isn't a player of the
+-- game yet.
+local function host_with_client(peer_id, is_joining)
+	Managers.player.player_from_peer_id = function (_, player_peer_id)
+		return player_peer_id == peer_id and not is_joining and {} or nil
+	end
+
 	_G.Network = {
 		peer_id = function ()
 			return "host"
@@ -224,14 +229,29 @@ test("the host keeps the players' missions through a mod reload", function ()
 	expect_equal(host_vote("123_my_level"), true)
 end)
 
-test("a player still joining the host's game counts as not having the mission", function ()
+test("a vote for a custom mission is refused while a player is still joining the host's game", function ()
 	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
 	require("scripts/mods/custom_content/features/missing")
-	host_with_client("joining")
+	host_with_client("joining", true)
 
 	local allowed, message = host_vote("123_my_level")
 
 	expect_equal(allowed, false)
-	expect(message and string.find(message, "Client", 1, true), "the refusal names the player")
+	expect(message and string.find(message, "custom_content_vote_players_joining\nClient", 1, true),
+		"the refusal says the player is still joining")
+	expect(not string.find(message, "custom_content_vote_refused", 1, true),
+		"the refusal doesn't say the player lacks the mission")
 	expect_equal(host_vote("inn_level"), true, "a mission of the game")
+end)
+
+test("a player in the host's game who never sent missions counts as not having the mission", function ()
+	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
+	require("scripts/mods/custom_content/features/missing")
+	host_with_client("client")
+
+	local allowed, message = host_vote("123_my_level")
+
+	expect_equal(allowed, false)
+	expect(message and string.find(message, "custom_content_vote_refused\nClient", 1, true),
+		"the refusal names the player")
 end)

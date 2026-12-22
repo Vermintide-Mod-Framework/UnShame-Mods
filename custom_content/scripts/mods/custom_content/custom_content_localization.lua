@@ -30,6 +30,9 @@ return {
 	custom_content_vote_refused = {
 		en = "These players don't have this mission:",
 	},
+	custom_content_vote_players_joining = {
+		en = "These players are still joining:",
+	},
 	custom_content_host_lacks_mission = {
 		en = "The host doesn't have this mission.",
 	},

@@ -207,9 +207,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 **Host:** Everything, in the keep, with no mission picked. **Client:** No mod.
 
-- [ ] The host's log says the game's hash.
-- [ ] The client joins the host's keep from the friends list.
-- [ ] Any custom mission the host picks is refused, naming the client.
+- [x] The host's log says the game's hash.
+- [x] The client joins the host's keep from the friends list.
+- [x] Any custom mission the host picks is refused, naming the client.
 
 ### 5.2 The host picks a custom mission
 
@@ -238,8 +238,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Client: pick any custom mission on the map and press Play.
 
-- [ ] The client gets the pop-up "The host doesn't have this mission."
-- [ ] Nothing happens for the host.
+- [x] The client gets the pop-up "The host doesn't have this mission."
+- [x] Nothing happens for the host.
 
 ### 5.5 The host changes the mission while the client joins
 
@@ -249,8 +249,20 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Client: join from the friends list.
 3. Host: while the client is loading, pick Well Watch and press Play.
 
-- [ ] Well Watch is refused, naming the client.
-- [ ] The client gets into the host's game and doesn't crash.
+- [ ] Well Watch is refused. The pop-up names the client as still joining.
+- [x] The client gets into the host's game and doesn't crash.
+
+### 5.6 The host picks a mission the client has while the client joins
+
+**Host:** Everything. **Client:** Ports.
+
+1. Host: pick Military and press Play.
+2. Client: join from the friends list.
+3. Host: while the client is loading, pick Well Watch and press Play.
+4. Host: once the client is in the game, pick Well Watch and press Play again.
+
+- [ ] After step 3, Well Watch is refused. The pop-up names the client as still joining.
+- [ ] After step 4, the vote runs, and Well Watch loads for both.
 
 ---
 
@@ -264,9 +276,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Host: join the client's game.
 3. Client: start Well Watch.
 
-- [ ] The client ends up hosting its own game.
-- [ ] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
-- [ ] Well Watch loads for both.
+- [x] The client ends up hosting its own game.
+- [x] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
+- [x] Well Watch loads for both.
 
 ### 6.2 A host's join is refused
 

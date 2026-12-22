@@ -36,10 +36,12 @@ end
 -- They are kept through a mod reload, since the players don't send them again then.
 local missions_by_peer = mod:persistent_table("missions_by_peer")
 
--- Returns the names of the other players in the lobby who don't have a mission. A player who is still joining is in the
--- lobby before the game adds them as a player, and they haven't sent their missions yet.
+-- Returns the names of the other players in the lobby who don't have a mission, then the names of those who are still
+-- joining. A player who is still joining is in the lobby before the game adds them as a player, and they haven't sent
+-- their missions yet.
 local function players_without(level_key)
-	local names = {}
+	local missing_names = {}
+	local joining_names = {}
 	local own_peer_id = Network.peer_id()
 	local network = Managers.state.network
 	local lobby = network and network:lobby()
@@ -48,11 +50,15 @@ local function players_without(level_key)
 		local missions = missions_by_peer[peer_id]
 
 		if peer_id ~= own_peer_id and not (missions and missions[level_key]) then
-			names[#names + 1] = Steam.user_name(peer_id)
+			if missions or Managers.player:player_from_peer_id(peer_id) then
+				missing_names[#missing_names + 1] = Steam.user_name(peer_id)
+			else
+				joining_names[#joining_names + 1] = Steam.user_name(peer_id)
+			end
 		end
 	end
 
-	return names
+	return missing_names, joining_names
 end
 
 -- Returns whether this client's host has a custom mission. A host lists its custom missions in the lobby data, and a
@@ -163,11 +169,20 @@ mod:hook("VoteManager", "can_start_vote", function (func, self, name, vote_data,
 	local level_key = vote_data.mission_id or vote_data.level_key
 
 	if self.is_server and level_key and registry:find(level_key) then
-		local names = players_without(level_key)
+		local missing_names, joining_names = players_without(level_key)
+		local reasons = {}
 
-		if #names > 0 then
-			self:_trigger_can_vote_fail_reply(name, vote_data,
-				Localize("custom_content_vote_refused") .. "\n" .. table.concat(names, "\n"))
+		if #missing_names > 0 then
+			reasons[#reasons + 1] = Localize("custom_content_vote_refused") .. "\n" .. table.concat(missing_names, "\n")
+		end
+
+		if #joining_names > 0 then
+			reasons[#reasons + 1] = Localize("custom_content_vote_players_joining") .. "\n"
+				.. table.concat(joining_names, "\n")
+		end
+
+		if #reasons > 0 then
+			self:_trigger_can_vote_fail_reply(name, vote_data, table.concat(reasons, "\n\n"))
 
 			return false
 		end

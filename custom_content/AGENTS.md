@@ -394,7 +394,8 @@ mod.levels:add("my_other_level", {
   vote templates do (`_trigger_can_vote_fail_reply`). The player who started it gets a popup naming the players
   without the mission.
 - The lobby's members are checked, not the game's players. A player who is still joining is in the lobby before the
-  game adds them as a player. Until their missions come, they count as having none.
+  game adds them as a player, and their missions come after that. So a vote for a custom mission is refused while a
+  player is joining, and the popup names them as still joining.
 
 #### A client's vote for a mission the host doesn't have
 
