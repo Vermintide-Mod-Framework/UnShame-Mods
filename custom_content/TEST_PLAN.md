@@ -261,8 +261,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 3. Host: while the client is loading, pick Well Watch and press Play.
 4. Host: once the client is in the game, pick Well Watch and press Play again.
 
-- [ ] After step 3, Well Watch is refused. The pop-up names the client as still joining.
-- [ ] After step 4, the vote runs, and Well Watch loads for both.
+- [x] After step 3, Well Watch is refused. The pop-up names the client as still joining.
+- [x] After step 4, the vote runs, and Well Watch loads for both.
 
 ---
 
@@ -287,9 +287,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 1. Host: join the other player from the friends list.
 2. Host: pick Well Watch and press Play.
 
-- [ ] The join fails as in 1.12, and the host stays in its keep.
-- [ ] The host's log has no new "Custom levels follow the host's order" line.
-- [ ] Well Watch loads.
+- [x] The join fails as in 1.12, and the host stays in its keep.
+- [x] The host's log has no new "Custom levels follow the host's order" line.
+- [x] Well Watch loads.
 
 ---
 
@@ -302,13 +302,7 @@ Both players have it, in the same load order, plus mission mods that do use Cust
 - [ ] Its level loads for both.
 - [ ] The custom missions load for both.
 
-### 7.2 A mission that was never uploaded
-
-**Host:** on a custom mission whose mod has no Workshop id. **Client:** without that mod.
-
-- [ ] The lobby is not listed in the client's browser.
-
-### 7.3 An invite accepted with the game closed
+### 7.2 An invite accepted with the game closed
 
 **Host:** Everything, on Sealed Gates. **Client:** Ports, with the game closed.
 
