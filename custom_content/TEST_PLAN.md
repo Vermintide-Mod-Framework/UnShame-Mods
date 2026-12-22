@@ -313,8 +313,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 Both players have it, in the same load order, plus mission mods that do use Custom Missions.
 
-- [ ] Its level loads for both.
-- [ ] The custom missions load for both.
+- [x] Its level loads for both.
+- [x] The custom missions load for both.
 
 ### 7.2 An invite accepted with the game closed
 
@@ -323,8 +323,8 @@ Both players have it, in the same load order, plus mission mods that do use Cust
 1. Host: invite the client.
 2. Client: accept the invite in Steam, so the game starts.
 
-- [ ] The loading screen shows the pop-up "You don't have the mission this game is on."
-- [ ] After the pop-up, the client is in its own keep.
+- [x] The loading screen shows the pop-up "You don't have the mission this game is on."
+- [x] After the pop-up, the client is in its own keep.
 
 ---
 
