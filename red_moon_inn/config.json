@@ -13,7 +13,15 @@
 		"externalize": true,
 		"include": [],
 		"include_with_levels": [],
-		"exclude": [],
+		"exclude": [
+			"wwise/bow",
+			"wwise/crossbow",
+			"wwise/handgun",
+			"wwise/one_handed_daggers",
+			"wwise/one_handed_swords",
+			"wwise/pistol",
+			"wwise/repeating_handgun_pistol"
+		],
 		"packages": [
 			"resource_packages/levels/inn_dependencies",
 			"resource_packages/levels/inn"

@@ -444,25 +444,11 @@ unit = [
 ]
 
 wwise_bank = [
-	"wwise/bow"
-	"wwise/crossbow"
-	"wwise/handgun"
-	"wwise/one_handed_daggers"
-	"wwise/one_handed_swords"
-	"wwise/pistol"
 	"wwise/red_moon_inn/red_moon_inn_music"
-	"wwise/repeating_handgun_pistol"
 ]
 
 wwise_dep = [
-	"wwise/bow"
-	"wwise/crossbow"
-	"wwise/handgun"
-	"wwise/one_handed_daggers"
-	"wwise/one_handed_swords"
-	"wwise/pistol"
 	"wwise/red_moon_inn/red_moon_inn_music"
-	"wwise/repeating_handgun_pistol"
 ]
 
 wwise_metadata = [
