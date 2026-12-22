@@ -1,4 +1,4 @@
--- Well Watch's terror events and random event chunks. The changes from Vermintide 1's are in the mod's PLAN.md.
+-- Well Watch's terror events and random event chunks. The changes from Vermintide 1's are in the mod's AGENTS.md.
 
 local count_event_breed = TerrorEventUtils.count_event_breed
 

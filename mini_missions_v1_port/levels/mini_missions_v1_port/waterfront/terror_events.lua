@@ -1,5 +1,5 @@
 -- Waterfront's terror events. They start from Vermintide 1's events and Grimalackt's Onslaught changes to them, and the
--- mod's PLAN.md lists what is changed from those. The level has no random event chunks.
+-- mod's AGENTS.md lists what is changed from those. The level has no random event chunks.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_waterfront.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
