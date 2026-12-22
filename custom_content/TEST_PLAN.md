@@ -41,8 +41,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Client: join, then read the log.
 
-- [ ] The log lists the host's missions in order.
-- [ ] Sealed Gates' place holds `custom_content_missing_<number>`.
+- [x] The log lists the host's missions in order.
+- [x] Sealed Gates' place holds `custom_content_missing_<number>`.
 
 ### 1.3 A mission both have
 
@@ -64,73 +64,73 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 1. Client: leave.
 2. Host: pick Sealed Gates and press Play.
 
-- [ ] The mission starts.
+- [x] The mission starts.
 
 ### 1.6 The win is recorded for both
 
 1. Win Well Watch. Back in the keep, each player hovers Well Watch on their own map.
 
-- [ ] Each one's map shows Well Watch completed, with their own career.
-- [ ] The client's record is for Well Watch, not another mission.
-- [ ] Each still has it after restarting the game.
+- [x] Each one's map shows Well Watch completed, with their own career.
+- [x] The client's record is for Well Watch, not another mission.
+- [x] Each still has it after restarting the game.
 
 ### 1.7 Joining part way
 
 1. Host: start Well Watch alone.
 2. Client: join by friend join, by invite, and from the lobby browser.
 
-- [ ] Each join gets the client into the running mission.
+- [x] Each join gets the client into the running mission.
 
 ### 1.8 The lobby browser, host on Sealed Gates
 
 1. Host: start Sealed Gates.
 2. Client: open the lobby browser and select the host's lobby.
 
-- [ ] The lobby is listed, with "Mission Not Downloaded" as its mission.
-- [ ] Its details show the same name and the game's generic mission picture.
-- [ ] Its status says it is playing.
-- [ ] The join button says "Download".
-- [ ] The browser's filters keep or drop it as they would a lobby in the keep.
+- [x] The lobby is listed, with "Mission Not Downloaded" as its mission.
+- [x] Its details show the same name and the game's generic mission picture.
+- [x] Its status says it is playing.
+- [x] The join button says "Download".
+- [x] The browser's filters keep or drop it as they would a lobby in the keep.
 
 ### 1.9 Download
 
 1. Client: press Download.
 
-- [ ] Sealed Gates' Workshop page opens in the Steam overlay.
-- [ ] A pop-up with the game's "needs restart" title says "Restart the game after subscribing to the mod on Steam
+- [x] Sealed Gates' Workshop page opens in the Steam overlay.
+- [x] A pop-up with the game's "needs restart" title says "Restart the game after subscribing to the mod on Steam
       Workshop.", with an OK button.
-- [ ] The client doesn't join.
+- [x] The client doesn't join.
 
 ### 1.10 The lobby browser, Sealed Gates only picked
 
 1. Host: in the keep, pick Sealed Gates without starting it.
 2. Client: look at the lobby in the browser.
 
-- [ ] It is listed as in 1.8, but with the keep's status.
+- [x] It is listed as in 1.8, but with the keep's status.
 
 ### 1.11 The lobby browser, host on Well Watch
 
 1. Host: start Well Watch.
 2. Client: look at the lobby in the browser.
 
-- [ ] It shows Well Watch's own name and picture.
-- [ ] The join button says "Join".
+- [x] It shows Well Watch's own name and picture.
+- [x] The join button says "Join".
 
 ### 1.12 Friend join to a mission the client doesn't have
 
 1. Host: start Sealed Gates.
 2. Client: join from the friends list.
 
-- [ ] The join fails with the pop-up "You don't have the mission this game is on."
-- [ ] The chat says "Couldn't join: you don't have the host's mission."
-- [ ] The client stays where it was.
+- [x] The join fails with the pop-up "You don't have the mission this game is on."
+- [x] The chat says "Couldn't join: you don't have the host's mission."
+- [x] The client stays where it was.
 
 ### 1.13 Invite, and a mission only picked
 
 1. Host: invite the client while on Sealed Gates.
 2. Host: go to the keep, pick Sealed Gates without starting it. Client: join from the friends list.
 
-- [ ] Both fail as in 1.12.
+- [x] Both fail as in 1.12.
 
 ### 1.14 After leaving the host
 
@@ -138,8 +138,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Host: join the client's game.
 3. Client: start Well Watch.
 
-- [ ] The host's log lists the client's missions, in order of their keys.
-- [ ] Well Watch loads for both.
+- [x] The host's log lists the client's missions, in order of their keys.
+- [x] Well Watch loads for both.
 
 ---
 
@@ -149,8 +149,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 ### 2.1 Joining
 
-- [ ] The client sees the host's lobby in the browser and joins it.
-- [ ] The client's log lists the host's missions first, then Sealed Gates.
+- [x] The client sees the host's lobby in the browser and joins it.
+- [x] The client's log lists the host's missions first, then Sealed Gates.
 
 ### 2.2 A mission both have
 
@@ -162,8 +162,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Client: pick Sealed Gates on the map and press Play.
 
-- [ ] The client gets the pop-up "The host doesn't have this mission."
-- [ ] Nothing happens for the host.
+- [x] The client gets the pop-up "The host doesn't have this mission."
+- [x] Nothing happens for the host.
 
 ---
 
@@ -173,15 +173,15 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 **Host:** No missions. **Client:** Everything.
 
-- [ ] The client joins.
-- [ ] Sealed Gates picked by the client gives the pop-up of 2.3.
+- [x] The client joins.
+- [x] Sealed Gates picked by the client gives the pop-up of 2.3.
 
 ### 3.2 The client has none
 
 **Host:** Everything. **Client:** No missions.
 
-- [ ] The client joins the host's keep from the friends list.
-- [ ] Any custom mission picked by the host is refused, naming the client.
+- [x] The client joins the host's keep from the friends list.
+- [x] Any custom mission picked by the host is refused, naming the client.
 
 ---
 
@@ -191,13 +191,13 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 ### 4.1 The level order
 
-- [ ] The client's log lists the host's missions, with no `custom_content_missing` in it.
+- [x] The client's log lists the host's missions, with no `custom_content_missing` in it.
 
 ### 4.2 The mission last in order
 
 1. Host: start the mission whose key is last in order, Sealed Gates.
 
-- [ ] The vote is allowed, and the mission loads for both.
+- [x] The vote is allowed, and the mission loads for both.
 
 ---
 
@@ -219,18 +219,18 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Client: open the lobby browser, with the filter set to show unjoinable lobbies.
 3. Host: pick one of the game's missions again.
 
-- [ ] After step 1, the host's log says the second hash.
-- [ ] The client doesn't see the lobby.
-- [ ] After step 3, the log says the game's hash, and the client sees the lobby again.
+- [x] After step 1, the host's log says the second hash.
+- [x] The client doesn't see the lobby.
+- [x] After step 3, the log says the game's hash, and the client sees the lobby again.
 
 ### 5.3 The host is on a custom mission
 
 1. Host: start a custom mission.
 2. Client: try a friend join, and an invite.
 
-- [ ] The host's log says the second hash from when the mission is picked until the host is back in the keep.
-- [ ] The client doesn't see the lobby.
-- [ ] The friend join and the invite fail with the game's own hash mismatch pop-up.
+- [x] The host's log says the second hash from when the mission is picked until the host is back in the keep.
+- [x] The client doesn't see the lobby.
+- [x] The friend join and the invite fail with the game's own hash mismatch pop-up.
 
 ### 5.4 The host doesn't have Custom Missions
 
@@ -389,8 +389,8 @@ flow counts them as in play.
 1. Play Sealed Gates to the first gate.
 2. Play Well Watch.
 
-- [ ] At the gate, the heroes' lines about it play for both players, with subtitles.
-- [ ] In Well Watch, the heroes' lines and the music play for both players.
+- [x] At the gate, the heroes' lines about it play for both players, with subtitles.
+- [x] In Well Watch, the heroes' lines and the music play for both players.
 
 ### 9.5 Terror events and flow events
 
@@ -398,6 +398,6 @@ flow counts them as in play.
 
 1. Play Waterfront to the end, and Sealed Gates to the portal.
 
-- [ ] The hordes, the patrols and the end events run as they do for the host alone.
-- [ ] The objectives on the client's screen change when the host's do.
-- [ ] The client's mission ends with the host's, with no error in its log.
+- [x] The hordes, the patrols and the end events run as they do for the host alone.
+- [x] The objectives on the client's screen change when the host's do.
+- [x] The client's mission ends with the host's, with no error in its log.
