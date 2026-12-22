@@ -48,23 +48,23 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Host: pick Well Watch and press Play.
 
-- [ ] A vote runs.
-- [ ] Well Watch loads for both. It is Well Watch, not another mission.
+- [x] A vote runs.
+- [x] Well Watch loads for both. It is Well Watch, not another mission.
 
 ### 1.4 A mission the client doesn't have
 
 1. Host: pick Sealed Gates and press Play.
 
-- [ ] No vote starts.
-- [ ] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
-- [ ] Nothing happens for the client.
+- [x] No vote starts.
+- [x] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
+- [x] Nothing happens for the client.
 
 ### 1.5 After the client leaves
 
 1. Client: leave.
 2. Host: pick Sealed Gates and press Play.
 
-- [ ] The mission starts.
+- [x] The mission starts.
 
 ### 1.6 The win is recorded for both
 
@@ -209,7 +209,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 - [x] The host's log says the game's hash.
 - [x] The client joins the host's keep from the friends list.
-- [ ] Any custom mission the host picks is refused, naming the client.
+- [x] Any custom mission the host picks is refused, naming the client.
 
 ### 5.2 The host picks a custom mission
 
@@ -275,8 +275,8 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 5. Host: while the client is loading, pick Well Watch and press Play.
 6. Host: once the client is in the game, pick Well Watch and press Play again.
 
-- [ ] After step 5, Well Watch is refused. The pop-up names the client as still joining.
-- [ ] After step 6, Well Watch is refused. The pop-up names the client as not having the mission.
+- [x] After step 5, Well Watch is refused. The pop-up names the client as still joining.
+- [x] After step 6, Well Watch is refused. The pop-up names the client as not having the mission.
 
 ---
 
@@ -290,9 +290,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Host: join the client's game.
 3. Client: start Well Watch.
 
-- [ ] The client ends up hosting its own game.
-- [ ] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
-- [ ] Well Watch loads for both.
+- [x] The client ends up hosting its own game.
+- [x] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
+- [x] Well Watch loads for both.
 
 ### 6.2 A host's join is refused
 
