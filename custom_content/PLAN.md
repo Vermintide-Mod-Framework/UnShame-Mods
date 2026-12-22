@@ -383,7 +383,7 @@ without this mod has none. VMF's `on_user_left` also comes when a level changes,
 through a mod reload, since the players don't send them again then.
 
 **Votes.** Every mission vote goes through the host's `VoteManager.can_start_vote`, with the mission in the vote's
-data (`mission_id`, or `level_key` for the vote for the next level). For a custom mission that one of the human
+data (`mission_id`, or `level_key` for the vote that switches the game mode). For a custom mission that one of the human
 players doesn't have, the host refuses the vote the way the game's vote templates do
 (`_trigger_can_vote_fail_reply`): the player who started it gets a popup naming the players without the mission.
 

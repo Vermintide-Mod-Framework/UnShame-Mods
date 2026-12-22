@@ -285,13 +285,7 @@ Both players have it, in the same load order, plus mission mods that do use Cust
 
 - [ ] The lobby is not listed in the client's browser.
 
-### 7.3 The vote for the next level
-
-In a mode that votes for the next level:
-
-- [ ] A custom level a player doesn't have is refused as in 1.4.
-
-### 7.4 An invite accepted with the game closed
+### 7.3 An invite accepted with the game closed
 
 **Host:** Everything, on Sealed Gates. **Client:** Ports, with the game closed.
 
