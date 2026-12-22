@@ -216,7 +216,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 **Client:** No mod, not in the host's game.
 
 1. Host: pick a custom mission on the map, without starting it.
-2. Client: open the lobby browser.
+2. Client: open the lobby browser, with the filter set to show unjoinable lobbies.
 3. Host: pick one of the game's missions again.
 
 - [ ] After step 1, the host's log says the second hash.
