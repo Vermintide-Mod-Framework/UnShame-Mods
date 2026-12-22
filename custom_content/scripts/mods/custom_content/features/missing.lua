@@ -33,7 +33,8 @@ local function own_mission_parts()
 end
 
 -- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
-local missions_by_peer = {}
+-- They are kept through a mod reload, since the players don't send them again then.
+local missions_by_peer = mod:persistent_table("missions_by_peer")
 
 -- Returns the names of the other human players who don't have a mission.
 local function players_without(level_key)

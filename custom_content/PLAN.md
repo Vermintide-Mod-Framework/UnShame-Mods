@@ -379,7 +379,8 @@ on both sides once the other side, with this mod, answers. There each player sen
 custom levels, with `mod:network_send`. A message can't carry a string longer than 500 characters, so the keys are
 sent in parts of at most 400 characters, and the first part replaces what the player sent before. The host forgets a
 player's keys when the player leaves its game (`ProfileSynchronizer.clear_peer_data`), so a player who comes back
-without this mod has none. VMF's `on_user_left` also comes when a level changes, so it isn't used.
+without this mod has none. VMF's `on_user_left` also comes when a level changes, so it isn't used. The keys are kept
+through a mod reload, since the players don't send them again then.
 
 **Votes.** Every mission vote goes through the host's `VoteManager.can_start_vote`, with the mission in the vote's
 data (`mission_id`, or `level_key` for the vote for the next level). For a custom mission that one of the human

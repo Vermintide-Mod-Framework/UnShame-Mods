@@ -191,3 +191,20 @@ test("a player who left the host's game no longer counts as having its missions"
 	expect_equal(allowed, false, "after the player left")
 	expect(message and string.find(message, "Client", 1, true), "the refusal names the player")
 end)
+
+test("the host keeps the players' missions through a mod reload", function ()
+	local missing = "scripts/mods/custom_content/features/missing"
+
+	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
+	require(missing)
+	host_with_client("client")
+
+	game.mod.network.missions("client", true, "123_my_level")
+
+	-- The reload runs the file again, and VMF takes the old hooks away
+	package.loaded[missing] = nil
+	game.mod.hooks = {}
+	require(missing)
+
+	expect_equal(host_vote("123_my_level"), true)
+end)

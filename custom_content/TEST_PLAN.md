@@ -305,8 +305,7 @@ In a mode that votes for the next level:
 
 ## Session 8: reloading mods during a game
 
-A client that reloads takes the host's order again. The host's reload isn't handled: the host forgets which missions
-each player has. 8.2 is here to see what happens.
+A client that reloads takes the host's order again. A host that reloads keeps which missions each player has.
 
 ### 8.1 The client reloads
 
@@ -322,11 +321,11 @@ Well Watch loads for both. The client's log says "Custom levels follow the host'
 **Host:** Everything. **Client:** Ports, in the host's keep.
 
 1. Host: reload the mods.
-2. Host: pick Well Watch and press Play.
-3. If it is refused, play a mission of the game, and back in the keep pick Well Watch again.
-4. If it is still refused, have the client leave and join again, and try again.
+2. Host: pick Sealed Gates and press Play.
+3. Host: pick Well Watch and press Play.
 
-Note whether the vote is refused naming the client, and whether the level change or rejoining fixes it.
+- [ ] Sealed Gates is refused, naming the client.
+- [ ] The vote for Well Watch runs, and Well Watch loads for both.
 
 ### 8.3 A reload in a custom mission
 
