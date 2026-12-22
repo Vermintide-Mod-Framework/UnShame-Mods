@@ -48,16 +48,16 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Host: pick Well Watch and press Play.
 
-- [ ] A vote runs.
-- [ ] Well Watch loads for both. It is Well Watch, not another mission.
+- [x] A vote runs.
+- [x] Well Watch loads for both. It is Well Watch, not another mission.
 
 ### 1.4 A mission the client doesn't have
 
 1. Host: pick Sealed Gates and press Play.
 
-- [ ] No vote starts.
-- [ ] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
-- [ ] Nothing happens for the client.
+- [x] No vote starts.
+- [x] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
+- [x] Nothing happens for the client.
 
 ### 1.5 After the client leaves
 
