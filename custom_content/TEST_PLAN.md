@@ -1,6 +1,6 @@
 # Custom Missions: host and client test plan
 
-Nothing here has been run yet. Tick a box when you see what it says.
+Tick a box when you see what it says.
 
 A session is one sitting with one set of mods and players.
 
