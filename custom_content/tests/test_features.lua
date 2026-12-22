@@ -144,8 +144,8 @@ test("a level with a package field waits for its package to load", function ()
 end)
 
 -- The host's lobby, with one other player in it, by their peer id. A player who is still joining isn't a player of the
--- game yet.
-local function host_with_client(peer_id, is_joining)
+-- game yet. A host that leaves its game and hosts a new one has a new lobby id.
+local function host_with_client(peer_id, is_joining, lobby_id)
 	Managers.player.player_from_peer_id = function (_, player_peer_id)
 		return player_peer_id == peer_id and not is_joining and {} or nil
 	end
@@ -171,6 +171,9 @@ local function host_with_client(peer_id, is_joining)
 	Managers.state.network = {
 		lobby = function ()
 			return {
+				id = function ()
+					return lobby_id or "lobby"
+				end,
 				members = function ()
 					return lobby_members
 				end,
@@ -210,6 +213,25 @@ test("a player who left the host's game no longer counts as having its missions"
 
 	expect_equal(allowed, false, "after the player left")
 	expect(message and string.find(message, "Client", 1, true), "the refusal names the player")
+end)
+
+test("a host that leaves its game forgets the players' missions from it", function ()
+	helpers.registered_level(helpers.level_mod("my_mod", "123"), "my_level")
+	require("scripts/mods/custom_content/features/missing")
+	host_with_client("client", false, "first game")
+
+	game.mod.network.missions("client", true, "123_my_level")
+
+	expect_equal(host_vote("123_my_level"), true, "in the game the player sent the mission in")
+
+	-- The host leaves without the game clearing the player's data, hosts again, and the player joins again
+	host_with_client("client", true, "second game")
+
+	local allowed, message = host_vote("123_my_level")
+
+	expect_equal(allowed, false, "in the host's next game")
+	expect(message and string.find(message, "custom_content_vote_players_joining\nClient", 1, true),
+		"the refusal says the player is still joining")
 end)
 
 test("the host keeps the players' missions through a mod reload", function ()

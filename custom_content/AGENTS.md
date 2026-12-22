@@ -385,6 +385,9 @@ mod.levels:add("my_other_level", {
   player who comes back without this mod has none.
 - VMF's `on_user_left` also comes when a level changes, so it isn't used.
 - The keys are kept through a mod reload, since the players don't send them again then.
+- The game doesn't clear a player's data when the host itself leaves its game. So the keys are kept with the id of
+  the lobby they were sent in, and a new lobby starts with none. A player who joined the host's earlier game counts as
+  still joining until they send their keys again.
 
 #### Votes
 

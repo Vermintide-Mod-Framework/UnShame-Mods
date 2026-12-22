@@ -32,9 +32,25 @@ local function own_mission_parts()
 	return parts
 end
 
--- The keys of each other player's custom missions, as a set, by peer id. Players who haven't sent theirs have none.
--- They are kept through a mod reload, since the players don't send them again then.
-local missions_by_peer = mod:persistent_table("missions_by_peer")
+-- The keys of each other player's custom missions, as a set, by peer id, and the id of the lobby they were sent in.
+-- Players who haven't sent theirs have none. They are kept through a mod reload, since the players don't send them
+-- again then.
+local mission_lists = mod:persistent_table("mission_lists")
+
+-- Returns the other players' missions in the current lobby. Lists from another lobby are dropped, such as those of a
+-- game this player hosted before. The game doesn't clear a player's data when the host leaves its own game.
+local function missions_by_peer()
+	local network = Managers.state.network
+	local lobby = network and network:lobby()
+	local lobby_id = lobby and lobby:id()
+
+	if not mission_lists.by_peer or lobby_id and lobby_id ~= mission_lists.lobby_id then
+		mission_lists.lobby_id = lobby_id
+		mission_lists.by_peer = {}
+	end
+
+	return mission_lists.by_peer
+end
 
 -- Returns the names of the other players in the lobby who don't have a mission, then the names of those who are still
 -- joining. A player who is still joining is in the lobby before the game adds them as a player, and they haven't sent
@@ -46,8 +62,10 @@ local function players_without(level_key)
 	local network = Managers.state.network
 	local lobby = network and network:lobby()
 
+	local lists = missions_by_peer()
+
 	for peer_id in pairs(lobby and lobby:members():members_map() or {}) do
-		local missions = missions_by_peer[peer_id]
+		local missions = lists[peer_id]
 
 		if peer_id ~= own_peer_id and not (missions and missions[level_key]) then
 			if missions or Managers.player:player_from_peer_id(peer_id) then
@@ -142,13 +160,14 @@ end
 -- Which missions each player has. The first part of a list replaces what the player sent before.
 
 mod:network_register("missions", function (sender, is_first_part, mission_list)
-	local missions = not is_first_part and missions_by_peer[sender] or {}
+	local lists = missions_by_peer()
+	local missions = not is_first_part and lists[sender] or {}
 
 	for level_key in string.gmatch(mission_list, "[^,]+") do
 		missions[level_key] = true
 	end
 
-	missions_by_peer[sender] = missions
+	lists[sender] = missions
 end)
 
 mod.on_user_joined = function (player)
@@ -160,7 +179,7 @@ end
 -- The host forgets a player's list when the player leaves its game, as it forgets their other data. A player who comes
 -- back without this mod then has none. VMF's on_user_left isn't used, as VMF also calls it when a level changes.
 mod:hook_safe("ProfileSynchronizer", "clear_peer_data", function (self, peer_id)
-	missions_by_peer[peer_id] = nil
+	missions_by_peer()[peer_id] = nil
 end)
 
 -- Votes

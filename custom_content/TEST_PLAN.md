@@ -156,7 +156,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Each player in turn picks Well Watch and presses Play.
 
-- [ ] A vote runs each time, and Well Watch loads for both.
+- [x] A vote runs each time, and Well Watch loads for both.
 
 ### 2.3 A mission the host doesn't have
 
@@ -249,7 +249,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Client: join from the friends list.
 3. Host: while the client is loading, pick Well Watch and press Play.
 
-- [ ] Well Watch is refused. The pop-up names the client as still joining.
+- [x] Well Watch is refused. The pop-up names the client as still joining.
 - [x] The client gets into the host's game and doesn't crash.
 
 ### 5.6 The host picks a mission the client has while the client joins
@@ -263,6 +263,20 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 - [x] After step 3, Well Watch is refused. The pop-up names the client as still joining.
 - [x] After step 4, the vote runs, and Well Watch loads for both.
+
+### 5.7 A client comes back without the mod after the host left its game
+
+**Host:** Everything. **Client:** Ports, then no mod.
+
+1. Client: join the host from the friends list, and wait until it's in the host's keep.
+2. Host: leave the game, so it hosts a new one.
+3. Client: quit the game, turn off the mods in the launcher, and start the game again.
+4. Client: join the host from the friends list.
+5. Host: while the client is loading, pick Well Watch and press Play.
+6. Host: once the client is in the game, pick Well Watch and press Play again.
+
+- [ ] After step 5, Well Watch is refused. The pop-up names the client as still joining.
+- [ ] After step 6, Well Watch is refused. The pop-up names the client as not having the mission.
 
 ---
 
