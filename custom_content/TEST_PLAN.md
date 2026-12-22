@@ -48,23 +48,23 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 1. Host: pick Well Watch and press Play.
 
-- [x] A vote runs.
-- [x] Well Watch loads for both. It is Well Watch, not another mission.
+- [ ] A vote runs.
+- [ ] Well Watch loads for both. It is Well Watch, not another mission.
 
 ### 1.4 A mission the client doesn't have
 
 1. Host: pick Sealed Gates and press Play.
 
-- [x] No vote starts.
-- [x] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
-- [x] Nothing happens for the client.
+- [ ] No vote starts.
+- [ ] The host gets a pop-up: "These players don't have this mission:" with the client's name under it.
+- [ ] Nothing happens for the client.
 
 ### 1.5 After the client leaves
 
 1. Client: leave.
 2. Host: pick Sealed Gates and press Play.
 
-- [x] The mission starts.
+- [ ] The mission starts.
 
 ### 1.6 The win is recorded for both
 
@@ -209,7 +209,7 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 
 - [x] The host's log says the game's hash.
 - [x] The client joins the host's keep from the friends list.
-- [x] Any custom mission the host picks is refused, naming the client.
+- [ ] Any custom mission the host picks is refused, naming the client.
 
 ### 5.2 The host picks a custom mission
 
@@ -290,9 +290,9 @@ mission that Ports doesn't have, and Well Watch is one that both Everything and 
 2. Host: join the client's game.
 3. Client: start Well Watch.
 
-- [x] The client ends up hosting its own game.
-- [x] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
-- [x] Well Watch loads for both.
+- [ ] The client ends up hosting its own game.
+- [ ] The host's log lists the client's missions, with `custom_content_missing` nowhere in it.
+- [ ] Well Watch loads for both.
 
 ### 6.2 A host's join is refused
 
