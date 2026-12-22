@@ -339,8 +339,8 @@ A client that reloads takes the host's order again. A host that reloads keeps wh
 1. Client: reload the mods.
 2. Client: vote for Well Watch.
 
-- [ ] Well Watch loads for both.
-- [ ] The client's log says "Custom levels follow the host's order" after the reload.
+- [x] Well Watch loads for both.
+- [x] The client's log says "Custom levels follow the host's order" after the reload.
 
 ### 8.2 The host reloads
 
@@ -350,8 +350,8 @@ A client that reloads takes the host's order again. A host that reloads keeps wh
 2. Host: pick Sealed Gates and press Play.
 3. Host: pick Well Watch and press Play.
 
-- [ ] Sealed Gates is refused, naming the client.
-- [ ] The vote for Well Watch runs, and Well Watch loads for both.
+- [x] Sealed Gates is refused, naming the client.
+- [x] The vote for Well Watch runs, and Well Watch loads for both.
 
 ### 8.3 A reload in a custom mission
 
@@ -360,8 +360,8 @@ A client that reloads takes the host's order again. A host that reloads keeps wh
 1. Host: start Well Watch. Once it's loaded, reload the mods.
 2. Client: reload the mods.
 
-- [ ] Both get "Leave the custom mission to reload mods." in chat.
-- [ ] Nothing reloads.
+- [x] Both get "Leave the custom mission to reload mods." in chat.
+- [x] Nothing reloads.
 
 ---
 
@@ -377,12 +377,12 @@ flow counts them as in play.
 1. Play Sealed Gates to the gates. Host: `/sealed_gates_barrels a`, then `/sealed_gates_barrels b` within 15 seconds.
 2. Win.
 
-- [ ] After the second gate, each player gets "'Seal the Deal (Champion)' objectives achieved. Finish the level to
+- [x] After the second gate, each player gets "'Seal the Deal (Champion)' objectives achieved. Finish the level to
       complete the challenge." in chat.
-- [ ] After the win, each player's Okri's book has Seal the Deal (Champion) complete, under Example Missions.
-- [ ] Each still has it after restarting the game.
-- [ ] Again with the second gate more than 15 seconds after the first: no message, and nothing counted.
-- [ ] Again, losing after the message: nothing counted.
+- [x] After the win, each player's Okri's book has Seal the Deal (Champion) complete, under Example Missions.
+- [x] Each still has it after restarting the game.
+- [x] Again with the second gate more than 15 seconds after the first: no message, and nothing counted.
+- [x] Again, losing after the message: nothing counted.
 
 ### 9.2 Coordinated Assault
 
@@ -391,8 +391,8 @@ flow counts them as in play.
 1. Play Waterfront. Host: `/waterfront_objective shipyard`, then `/waterfront_objective warehouse` within 45 seconds.
 2. Win.
 
-- [ ] Each player gets the "objectives achieved" message for Coordinated Assault (Champion) after the second area.
-- [ ] After the win, each player's book has it complete, under Ubersreik: Mini-Missions.
+- [x] Each player gets the "objectives achieved" message for Coordinated Assault (Champion) after the second area.
+- [x] After the win, each player's book has it complete, under Ubersreik: Mini-Missions.
 
 ### 9.3 Not On Your Watch and None the Wiser
 
@@ -401,8 +401,8 @@ flow counts them as in play.
 1. Win Well Watch with both wells standing.
 2. Win Waterfront without a patrol noticing anyone.
 
-- [ ] The client gets Not On Your Watch's message when the last defense ends, and has it complete after the win.
-- [ ] The client has None the Wiser (Champion) complete after the Waterfront win.
+- [x] The client gets Not On Your Watch's message when the last defense ends, and has it complete after the win.
+- [x] The client has None the Wiser (Champion) complete after the Waterfront win.
 
 ### 9.4 Dialogue lines
 
