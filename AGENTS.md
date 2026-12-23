@@ -1,5 +1,18 @@
 # Working on these mods
 
+## Backwards compatibility
+
+- Every change to a released mod has to be backwards compatible.
+- Custom Missions has to keep working with every level mod made for an earlier version of it, without the level mod
+  being changed or built again. Those mods aren't all ours, so uploading them together with it isn't a way around this.
+- When Custom Missions needs something new from a level, it's an optional field in the level's definition. A level
+  without the field works as it did before.
+- Fields, and what they do, aren't renamed, removed or changed. The same goes for what level mods call, such as
+  `mod.levels:add`.
+- Players in one game can have different versions of a mod. So the messages and lobby data they send each other keep
+  working between versions.
+- Saved progress is kept. So level keys and the names of statistics and settings stay the same.
+
 ## The game's menus
 
 - The game has two menu layouts: the legacy UI and the current UI. There's no "PC UI": the game's "PC menu layout"
