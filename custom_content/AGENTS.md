@@ -91,13 +91,16 @@ mod.levels:add("my_other_level", {
     crashed. While they set the picture, this mod gives it the size of the game's mission pictures (`level_image_any`,
     168 by 168).
 - `small_level_image_material` is the material that holds a small picture of the mod's own. This mod adds the material
-  to the in-game UI's renderer.
-  - It adds the picture to the game's atlas textures (`UIAtlasHelper._ui_atlas_settings`), as an atlas of one picture.
-    The game doesn't count VMF's custom textures as its own.
-  - The game only masks atlas textures. The lobby browser's list drew the picture past its edge when it was added as
-    one that isn't in an atlas (`UIAtlasHelper.add_standalone_texture_by_name`).
-  - The material file also has a masked material, `<small_level_image>_masked`, as the big picture's does (see "The
-    entries"). Every level is taken to have it. vmb writes it for new levels.
+  to the in-game UI's renderer. It also adds the picture's name to the game's own textures, as the game doesn't count
+  VMF's custom textures.
+- `small_level_image_masked` says that the material file also has a masked material, `<small_level_image>_masked`, as the
+  big picture's does (see "The entries"). vmb writes both for new levels.
+  - With it, this mod adds the picture as an atlas of one picture (`UIAtlasHelper._ui_atlas_settings`). The game only
+    masks atlas textures, so the lobby browser's list then cuts the picture off when it's scrolled.
+  - Without it, this mod adds the picture as one that isn't in an atlas
+    (`UIAtlasHelper.add_standalone_texture_by_name`), and the list draws it past its edge.
+  - It's a field because levels made with vmb 2.0.0 don't have the masked material, and drawing with a missing material
+    crashes.
 - `group` is the text id of the map row the mission is in. Missions of any mods with the same id share the row, named
   by the id's text. Without it, the mission is in its mod's row, named after the mod.
 - `group_order` sorts the missions in a group. Missions without it come first, then they are sorted by key.

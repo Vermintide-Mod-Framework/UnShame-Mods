@@ -9,6 +9,8 @@ return {
 	level_image_material = "levels/example_levels/sealed_gates/level_image",
 	small_level_image_material = "levels/example_levels/sealed_gates/small_level_image",
 	loading_screen = "loading_screen_example_levels_sealed_gates",
+	-- The small picture has a masked material too, which cuts it off at the edge of the lobby browser's list
+	small_level_image_masked = true,
 	missions = mod:dofile("levels/example_levels/sealed_gates/missions"),
 	mission_templates = mod:dofile("levels/example_levels/sealed_gates/mission_templates"),
 	terror_events = terror_events.terror_events,

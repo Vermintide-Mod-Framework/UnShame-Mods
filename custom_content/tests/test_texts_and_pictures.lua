@@ -100,15 +100,40 @@ test("a level's own pictures are given to the renderers, and the game's are back
 		{ "ingame_ui", "my_small_material" },
 	})
 
-	local small_image = UIAtlasHelper._ui_atlas_settings.my_small_image
-
-	expect_equal(small_image.material_name, "my_small_image")
-	expect_equal(small_image.masked_material_name, "my_small_image_masked")
-
 	pictures:unload()
 
 	expect_equal(LevelSettings["123_my_level"].level_image, "level_image_any")
 	expect_equal(LevelSettings["123_my_level"].small_level_image, nil)
+end)
+
+-- Registers a level with a small picture of its own.
+local function register_small_picture(masked)
+	local level_settings = helpers.definition().level_settings
+
+	level_settings.small_level_image = "my_small_image"
+
+	register_with("scripts/mods/custom_content/registry_parts/Pictures", {
+		small_level_image_material = "my_small_material",
+		small_level_image_masked = masked,
+		level_settings = level_settings,
+	})
+end
+
+test("a small picture with a masked material is an atlas texture, which the game can mask", function ()
+	register_small_picture(true)
+
+	local atlas_settings = UIAtlasHelper._ui_atlas_settings.my_small_image
+
+	expect_equal(atlas_settings.material_name, "my_small_image")
+	expect_equal(atlas_settings.masked_material_name, "my_small_image_masked")
+	expect_equal(game.standalone_textures.my_small_image, nil)
+end)
+
+test("a small picture of a level that doesn't say it has a masked material is drawn without one", function ()
+	register_small_picture(nil)
+
+	expect_equal(UIAtlasHelper._ui_atlas_settings.my_small_image, nil)
+	expect_equal(game.standalone_textures.my_small_image, true)
 end)
 
 test("a level without pictures of its own keeps its settings while the mods reload", function ()

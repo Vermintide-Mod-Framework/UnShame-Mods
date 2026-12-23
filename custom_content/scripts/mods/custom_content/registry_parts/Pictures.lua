@@ -92,9 +92,16 @@ function Pictures:add_level(record)
 	end
 
 	-- The lobby browser shows "?" for a small picture the game doesn't know, and VMF's custom textures don't count, so
-	-- the picture is added to the game's atlas textures. The browser's list then cuts it off when it's scrolled out.
+	-- the picture is added to the game's own textures. One with a masked material is added as an atlas texture, so the
+	-- browser's list cuts it off when it's scrolled out. Older levels don't have a masked material, and the game would
+	-- crash drawing with it.
 	if declared.small_level_image_material and settings.small_level_image then
-		picture_atlas.add(settings.small_level_image, settings.small_level_image)
+		if declared.small_level_image_masked then
+			picture_atlas.add(settings.small_level_image, settings.small_level_image)
+		else
+			UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
+		end
+
 		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, declared.small_level_image_material)
 	end
 end

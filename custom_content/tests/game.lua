@@ -175,8 +175,13 @@ function game.reset()
 		game.injected_materials[#game.injected_materials + 1] = { creator, material }
 	end
 
+	game.standalone_textures = {}
+
 	_G.UIAtlasHelper = {
 		_ui_atlas_settings = {},
+		add_standalone_texture_by_name = function (texture_name)
+			game.standalone_textures[texture_name] = true
+		end,
 	}
 
 	-- A fake of the game's localization manager, which keeps what is appended to it
