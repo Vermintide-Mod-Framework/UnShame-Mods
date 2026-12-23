@@ -176,8 +176,7 @@ function game.reset()
 	end
 
 	_G.UIAtlasHelper = {
-		add_standalone_texture_by_name = function ()
-		end,
+		_ui_atlas_settings = {},
 	}
 
 	-- A fake of the game's localization manager, which keeps what is appended to it

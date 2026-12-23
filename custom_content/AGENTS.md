@@ -90,9 +90,14 @@ mod.levels:add("my_other_level", {
     (`UIAtlasHelper.get_atlas_settings_by_texture_name`). A picture of a mod's own doesn't have them, and those windows
     crashed. While they set the picture, this mod gives it the size of the game's mission pictures (`level_image_any`,
     168 by 168).
-- `small_level_image_material` is the material that holds a small picture of the mod's own. This mod adds the
-  picture's name to the game's textures that aren't in an atlas (`UIAtlasHelper.add_standalone_texture_by_name`), as
-  VMF's custom textures aren't counted there. It adds the material to the in-game UI's renderer.
+- `small_level_image_material` is the material that holds a small picture of the mod's own. This mod adds the material
+  to the in-game UI's renderer.
+  - It adds the picture to the game's atlas textures (`UIAtlasHelper._ui_atlas_settings`), as an atlas of one picture.
+    The game doesn't count VMF's custom textures as its own.
+  - The game only masks atlas textures. The lobby browser's list drew the picture past its edge when it was added as
+    one that isn't in an atlas (`UIAtlasHelper.add_standalone_texture_by_name`).
+  - The material file also has a masked material, `<small_level_image>_masked`, as the big picture's does (see "The
+    entries"). Every level is taken to have it. vmb writes it for new levels.
 - `group` is the text id of the map row the mission is in. Missions of any mods with the same id share the row, named
   by the id's text. Without it, the mission is in its mod's row, named after the mod.
 - `group_order` sorts the missions in a group. Missions without it come first, then they are sorted by key.

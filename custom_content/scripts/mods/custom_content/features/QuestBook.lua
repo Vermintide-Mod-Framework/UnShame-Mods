@@ -5,6 +5,7 @@ local mod = get_mod("custom_content")
 local outline = require("scripts/managers/achievements/achievements_outline")
 
 local level_groups = require("scripts/mods/custom_content/utils/level_groups")
+local picture_atlas = require("scripts/mods/custom_content/utils/picture_atlas")
 local registry = require("scripts/mods/custom_content/registry")
 
 -- The category's name: "Custom Missions", as the map's area is named
@@ -14,18 +15,11 @@ local CATEGORY_NAME = "custom_content_area_name"
 -- (gui_achievement_icons_atlas). Its entry shows the level's map picture instead.
 local DEFAULT_ICON = "achievement_trophy_01"
 
--- The game masks only atlas textures. Each level picture is added as an atlas texture of one picture, so the book's
--- list cuts it off when it's scrolled out.
+-- Adds a level picture as an atlas texture, so the book's list cuts it off when it's scrolled out.
 local function add_book_icon(book, level_image)
 	local name = level_image .. "_book"
 
-	UIAtlasHelper._ui_atlas_settings[name] = {
-		texture_name = name,
-		uv00 = { 0, 0 },
-		uv11 = { 1, 1 },
-		material_name = level_image,
-		masked_material_name = level_image .. "_masked",
-	}
+	picture_atlas.add(name, level_image)
 	book.icons[name] = true
 
 	return name

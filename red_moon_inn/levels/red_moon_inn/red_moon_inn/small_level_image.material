@@ -9,3 +9,14 @@ level_image_red_moon_inn_red_moon_inn_small = {
 	variables = {
 	}
 }
+level_image_red_moon_inn_red_moon_inn_small_masked = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui_gradient:DIFFUSE_MAP:MASKED"
+	textures = {
+		diffuse_map = "levels/red_moon_inn/red_moon_inn/small_level_image"
+	}
+	variables = {
+	}
+}

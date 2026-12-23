@@ -9,6 +9,7 @@ local SMALL_LEVEL_IMAGE_RENDERER_CREATOR = "ingame_ui"
 
 local vmf = get_mod("VMF")
 
+local picture_atlas = require("scripts/mods/custom_content/utils/picture_atlas")
 local registry = require("scripts/mods/custom_content/registry")
 
 -- Returns whether a picture is a level's own, from its mod's package. The name comes from the level's definition,
@@ -91,9 +92,9 @@ function Pictures:add_level(record)
 	end
 
 	-- The lobby browser shows "?" for a small picture the game doesn't know, and VMF's custom textures don't count, so
-	-- the picture is added to the game's own textures.
+	-- the picture is added to the game's atlas textures. The browser's list then cuts it off when it's scrolled out.
 	if declared.small_level_image_material and settings.small_level_image then
-		UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
+		picture_atlas.add(settings.small_level_image, settings.small_level_image)
 		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, declared.small_level_image_material)
 	end
 end

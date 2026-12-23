@@ -100,6 +100,11 @@ test("a level's own pictures are given to the renderers, and the game's are back
 		{ "ingame_ui", "my_small_material" },
 	})
 
+	local small_image = UIAtlasHelper._ui_atlas_settings.my_small_image
+
+	expect_equal(small_image.material_name, "my_small_image")
+	expect_equal(small_image.masked_material_name, "my_small_image_masked")
+
 	pictures:unload()
 
 	expect_equal(LevelSettings["123_my_level"].level_image, "level_image_any")
