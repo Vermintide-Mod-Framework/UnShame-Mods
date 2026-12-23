@@ -175,12 +175,14 @@ function game.reset()
 		game.injected_materials[#game.injected_materials + 1] = { creator, material }
 	end
 
-	game.standalone_textures = {}
-
 	_G.UIAtlasHelper = {
 		_ui_atlas_settings = {},
-		add_standalone_texture_by_name = function (texture_name)
-			game.standalone_textures[texture_name] = true
+	}
+
+	-- A fake gui is a table of its materials by name.
+	_G.Gui = {
+		material = function (gui, name)
+			return gui[name]
 		end,
 	}
 

@@ -74,6 +74,20 @@ function Pictures.new()
 		return func(self, level_key, act_progression_index, game_difficulty, optional_loading_ui_package_name, ...)
 	end)
 
+	-- The lobby browser's list draws a small picture with its masked material, which cuts it off when it's scrolled out.
+	-- Older levels don't have one, and drawing with a missing material crashes, so theirs stay unmasked.
+	mod:hook_safe("LobbyBrowserConsoleUI", "_create_ui_elements", function (browser)
+		for _, record in registry:levels() do
+			local picture = record.settings.small_level_image
+			local masked_material = picture and picture .. "_masked"
+
+			if record.definition.small_level_image_material and picture
+					and Gui.material(browser._ui_renderer.gui, masked_material) then
+				picture_atlas.add(picture, picture, masked_material)
+			end
+		end
+	end)
+
 	return self
 end
 
@@ -92,16 +106,9 @@ function Pictures:add_level(record)
 	end
 
 	-- The lobby browser shows "?" for a small picture the game doesn't know, and VMF's custom textures don't count, so
-	-- the picture is added to the game's own textures. One with a masked material is added as an atlas texture, so the
-	-- browser's list cuts it off when it's scrolled out. Older levels don't have a masked material, and the game would
-	-- crash drawing with it.
+	-- the picture is added to the game's atlas textures. It has no masked material until the browser finds one.
 	if declared.small_level_image_material and settings.small_level_image then
-		if declared.small_level_image_masked then
-			picture_atlas.add(settings.small_level_image, settings.small_level_image)
-		else
-			UIAtlasHelper.add_standalone_texture_by_name(settings.small_level_image)
-		end
-
+		picture_atlas.add(settings.small_level_image, settings.small_level_image, settings.small_level_image)
 		vmf.inject_materials(owner, SMALL_LEVEL_IMAGE_RENDERER_CREATOR, declared.small_level_image_material)
 	end
 end

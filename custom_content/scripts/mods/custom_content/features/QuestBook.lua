@@ -19,7 +19,7 @@ local DEFAULT_ICON = "achievement_trophy_01"
 local function add_book_icon(book, level_image)
 	local name = level_image .. "_book"
 
-	picture_atlas.add(name, level_image)
+	picture_atlas.add(name, level_image, level_image .. "_masked")
 	book.icons[name] = true
 
 	return name

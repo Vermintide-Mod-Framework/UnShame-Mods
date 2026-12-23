@@ -9,8 +9,6 @@ return {
 	level_image_material = "levels/mini_missions_v1_port/waterfront/level_image",
 	small_level_image_material = "levels/mini_missions_v1_port/waterfront/small_level_image",
 	loading_screen = "loading_screen_mini_missions_v1_port_waterfront",
-	-- The small picture has a masked material too, which cuts it off at the edge of the lobby browser's list
-	small_level_image_masked = true,
 	missions = mod:dofile("levels/mini_missions_v1_port/waterfront/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,

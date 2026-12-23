@@ -9,8 +9,6 @@ return {
 	level_image_material = "levels/red_moon_inn/red_moon_inn/level_image",
 	small_level_image_material = "levels/red_moon_inn/red_moon_inn/small_level_image",
 	loading_screen = "loading_screen_red_moon_inn_red_moon_inn",
-	-- The small picture has a masked material too, which cuts it off at the edge of the lobby browser's list
-	small_level_image_masked = true,
 	missions = mod:dofile("levels/red_moon_inn/red_moon_inn/missions"),
 	terror_events = terror_events.terror_events,
 	weighted_random_terror_events = terror_events.weighted_random_terror_events,

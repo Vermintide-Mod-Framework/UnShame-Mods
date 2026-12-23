@@ -106,34 +106,32 @@ test("a level's own pictures are given to the renderers, and the game's are back
 	expect_equal(LevelSettings["123_my_level"].small_level_image, nil)
 end)
 
--- Registers a level with a small picture of its own.
-local function register_small_picture(masked)
+-- Registers a level with a small picture of its own, opens the lobby browser with a gui that has the given materials,
+-- and returns the picture's atlas settings.
+local function small_picture_in_browser(materials)
 	local level_settings = helpers.definition().level_settings
 
 	level_settings.small_level_image = "my_small_image"
 
-	register_with("scripts/mods/custom_content/registry_parts/Pictures", {
-		small_level_image_material = "my_small_material",
-		small_level_image_masked = masked,
-		level_settings = level_settings,
-	})
+	register_with("scripts/mods/custom_content/registry_parts/Pictures",
+		{ small_level_image_material = "my_small_material", level_settings = level_settings })
+	game.hook("_create_ui_elements")({ _ui_renderer = { gui = materials } })
+
+	return UIAtlasHelper._ui_atlas_settings.my_small_image
 end
 
-test("a small picture with a masked material is an atlas texture, which the game can mask", function ()
-	register_small_picture(true)
-
-	local atlas_settings = UIAtlasHelper._ui_atlas_settings.my_small_image
+test("the lobby browser masks a small picture that has a masked material", function ()
+	local atlas_settings = small_picture_in_browser({ my_small_image = {}, my_small_image_masked = {} })
 
 	expect_equal(atlas_settings.material_name, "my_small_image")
 	expect_equal(atlas_settings.masked_material_name, "my_small_image_masked")
-	expect_equal(game.standalone_textures.my_small_image, nil)
 end)
 
-test("a small picture of a level that doesn't say it has a masked material is drawn without one", function ()
-	register_small_picture(nil)
+test("the lobby browser draws an older level's small picture with the only material it has", function ()
+	local atlas_settings = small_picture_in_browser({ my_small_image = {} })
 
-	expect_equal(UIAtlasHelper._ui_atlas_settings.my_small_image, nil)
-	expect_equal(game.standalone_textures.my_small_image, true)
+	expect_equal(atlas_settings.material_name, "my_small_image")
+	expect_equal(atlas_settings.masked_material_name, "my_small_image")
 end)
 
 test("a level without pictures of its own keeps its settings while the mods reload", function ()

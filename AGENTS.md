@@ -5,8 +5,8 @@
 - Every change to a released mod has to be backwards compatible.
 - Custom Missions has to keep working with every level mod made for an earlier version of it, without the level mod
   being changed or built again. Those mods aren't all ours, so uploading them together with it isn't a way around this.
-- When Custom Missions needs something new from a level, it's an optional field in the level's definition. A level
-  without the field works as it did before.
+- When Custom Missions can use something new from a level, it checks whether the level has it. A level without it works
+  as it did before.
 - Fields, and what they do, aren't renamed, removed or changed. The same goes for what level mods call, such as
   `mod.levels:add`.
 - Players in one game can have different versions of a mod. So the messages and lobby data they send each other keep
