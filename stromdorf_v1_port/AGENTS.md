@@ -56,11 +56,19 @@ Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 38630
   the same gizmos. Vermintide 2's walk routes, which the levels don't have, so `event_patrol` is 0.
 - `music_won_state = "won_boat"` (The Courier) is left out. Vermintide 2's music has no such state.
 
+## Units whose names aren't known
+
+- `unit_42486349` is a tower and its broken pieces. It has no collision, as in Vermintide 1. It never breaks in these
+  levels, so its flow isn't ported.
+- `unit_cb474ee7` is a decal of faint moving streaks on the roofs and other surfaces of Reaching Out. The mesh and the
+  shader are those of Vermintide 2's `decal_ember_04_afterglow`. The textures and values are Vermintide 1's. Vermintide
+  2's shader has no `angle_threshold`, which was 0.8.
+
 ## Left out of the levels
 
 - The object set `render_static_shadows` (The Courier).
 - Two stories the flow never plays: 0 in The Courier and 8 in Reaching Out.
-- The breaking tower `4248634958b5f07c`, the effect planes `cb474ee7…` and some particle effects.
+- 11 particle effects in The Courier and 83 in Reaching Out. `missing.txt` has their places and the smaller things.
 
 ## Pictures
 

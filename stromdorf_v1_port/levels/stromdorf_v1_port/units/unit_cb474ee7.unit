@@ -1,0 +1,59 @@
+data = {
+	LevelEditor = {
+		is_gizmo_unit = true
+	}
+}
+materials = {
+	editor_mesh_mtr = "shaders/hub_element"
+	projector = "levels/stromdorf_v1_port/units/unit_cb474ee7"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_cb474ee7"
+renderables = {
+	editor_mesh = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_projector = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	preview_mesh = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+}
+visibility_groups = {
+	gizmo = [
+		"editor_mesh"
+	]
+	preview_mesh = [
+		"preview_mesh"
+	]
+}

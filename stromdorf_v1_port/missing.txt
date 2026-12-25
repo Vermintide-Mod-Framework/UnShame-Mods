@@ -1,0 +1,175 @@
+What Stromdorf's two levels have in Vermintide 1 and don't have in this port.
+
+Names Vermintide 1 only has as hashes are written as hashes. Positions are in meters.
+
+
+The Courier
+===========
+
+Particle effects (11), which no tool converts:
+  1b38c73856d9453c (x10)
+    at -316.50 127.00 -0.60
+    at -315.00 109.75 -0.60
+    at -323.00 101.75 -0.60
+    at -301.25 144.25 -0.60
+    at -293.50 163.00 -0.60
+    at -278.00 127.75 -0.60
+    at -266.50 105.50 1.83
+    at -257.75 118.00 3.02
+    at -253.00 98.75 4.31
+    at -291.72 148.35 -2.38
+  a9a0c245db34f2b9
+    at 329.00 -299.00 0.37
+
+Other:
+  The object set render_static_shadows.
+  One story, which the flow never plays.
+  The victory music state won_boat, which Vermintide 2 does not have.
+  The settings of one box light. The unit keeps its own light.
+
+Poses of units' moved parts. The parts are where the unit has them:
+  levels/stromdorf_v1_port/units/unit_ff6194a0 (x2)
+  units/hub_elements/bot_jump_assist (x6)
+  units/ladders/ladder_catacombs_6m (x1)
+  units/ladders/ladder_skaven_12m (x1)
+  units/ladders/ladder_skaven_6m (x1)
+  units/navigation/enemy_teleporter (x3)
+  units/props/ferry_lady_boat/prop_ferry_lady_boat (x1)
+  units/props/generic/generic_prop_wood_crate_openable_01 (x1)
+  units/props/generic/generic_prop_wood_drawer_01 (x2)
+
+Script data whose key is not known:
+  b0d09cc7 (x7)
+  b8453cfe (x4)
+  bdf4c383 (x11)
+
+Names of volumes. The volumes are in the level, under new names:
+  4eb496c4
+  5bde43f7
+  6161d250
+  d1a1aff3
+  decb5d27
+
+
+Reaching Out
+============
+
+Particle effects (83), which no tool converts:
+  05037c38149d863d (x21)
+    at 155.50 -173.50 0.43
+    at 141.75 -172.75 0.91
+    at 125.50 -151.25 1.66
+    at 117.25 -154.25 1.72
+    at 153.25 -140.16 1.66
+    at 151.50 -140.00 2.18
+    at 150.00 -125.54 7.00
+    at 163.00 -121.25 6.58
+    at 168.00 -186.25 -0.85
+    at 134.25 -185.75 -0.15
+    at 28.75 -38.81 4.83
+    at 16.00 -58.00 4.06
+    at -4.58 -62.99 3.88
+    at 99.00 -184.75 -0.58
+    at 117.25 -198.00 -1.91
+    at 100.25 -151.75 2.75
+    at 65.75 -157.75 0.81
+    at 169.25 -223.50 -2.90
+    at 201.25 -219.75 -2.90
+    at 221.25 -194.75 -2.90
+    at 99.94 -25.31 9.75
+  1b38c73856d9453c (x61)
+    at 104.00 -40.00 9.65
+    at 82.00 -87.00 7.65
+    at 88.00 -128.79 3.24
+    at 88.10 -164.79 1.32
+    at 111.42 -176.35 -0.05
+    at 127.82 -182.67 -0.05
+    at 141.34 -192.86 -0.05
+    at 164.54 -186.44 -1.40
+    at 186.14 -194.69 -2.23
+    at 72.23 -110.76 5.97
+    at 93.96 -77.45 7.65
+    at 98.50 -98.83 7.65
+    at 59.50 -123.50 6.15
+    at 78.00 -113.25 6.09
+    at 94.25 -80.00 7.79
+    at 103.96 -26.63 9.85
+    at 85.83 -33.82 10.40
+    at 99.08 -52.84 9.01
+    at 105.66 20.98 10.49
+    at 101.08 -1.99 11.50
+    at 88.37 48.54 8.94
+    at 36.77 -20.88 7.26
+    at 61.63 -23.54 10.10
+    at -13.45 30.18 3.95
+    at 84.80 -164.99 1.12
+    at 137.23 -56.65 9.83
+    at 66.50 -85.50 7.80
+    at 79.00 -72.25 8.24
+    at 76.75 -95.25 6.64
+    at 77.50 -114.48 5.73
+    at 89.25 7.25 10.48
+    at 95.75 -17.75 9.72
+    at 97.50 -63.25 8.51
+    at 10.00 -55.50 3.00
+    at 21.25 -43.00 4.47
+    at 14.75 -36.29 5.28
+    at -11.40 -83.00 3.49
+    at 2.25 -6.25 4.19
+    at 103.59 7.07 10.56
+    at 115.88 -25.51 11.19
+    at 53.75 -107.67 6.14
+    at 98.64 -106.01 7.42
+    at 80.74 -41.73 9.69
+    at 64.20 27.31 10.30
+    at 51.72 18.96 10.36
+    at 65.24 1.99 10.63
+    at 55.37 -12.54 10.04
+    at 44.21 -12.67 7.56
+    at 29.97 -18.84 5.51
+    at 28.97 -42.42 3.98
+    at 4.93 -9.49 4.10
+    at -9.04 28.84 3.60
+    at 148.70 -175.16 0.04
+    at 102.96 -158.73 0.26
+    at 70.92 -163.01 0.25
+    at 79.37 -194.93 0.22
+    at 167.74 -201.31 -3.22
+    at 81.34 23.53 10.73
+    at 90.85 17.11 10.48
+    at 101.00 35.36 10.47
+    at 48.75 13.00 10.36
+  d821beede8cb63bd
+    at -17.32 -30.77 2.11
+
+Other:
+  One story, which the flow never plays.
+
+Poses of units' moved parts. The parts are where the unit has them:
+  units/hub_elements/bot_jump_assist (x1)
+  units/ladders/ladder_skaven_6m (x3)
+  units/navigation/enemy_teleporter (x3)
+  units/props/generic/generic_prop_crate_open_01 (x10)
+  units/props/generic/generic_prop_wood_crate_openable_01 (x1)
+  units/props/generic/generic_prop_wood_drawer_01 (x4)
+
+Script data whose key is not known:
+  b0d09cc7 (x10)
+  b8453cfe
+  bdf4c383 (x8)
+  d5a7e92a 88a824e8
+
+Names of volumes. The volumes are in the level, under new names:
+  007bc844
+  0438976c
+  04807068
+  06259d37
+  48f35839
+  556c220a
+  6161d250
+  7ec6a060
+  8900b6b8
+  8a68972c
+  aa48bb5e
+  b42e06f3
+  c58238ab

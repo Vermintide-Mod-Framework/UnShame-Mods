@@ -1,0 +1,51 @@
+material_contexts = {
+	surface_material = ""
+}
+parent_material = "shaders/decals/decal_emissive_embers"
+textures = {
+	albedo_mask = "fx/textures/generic_mask_01"
+	scroller2 = "fx/textures/tiling_streaks_01"
+	texture_map_93129ec5 = "fx/textures/tiling_clouds_06"
+}
+variables = {
+	color = {
+		type = "vector3"
+		value = [
+			0.02
+			0.025
+			0.03
+		]
+	}
+	material_variable_1508ea72 = {
+		type = "scalar"
+		value = 2
+	}
+	material_variable_19977295 = {
+		type = "vector2"
+		value = [
+			0
+			1.815
+		]
+	}
+	material_variable_4131b815 = {
+		type = "vector2"
+		value = [
+			1.993
+			2.943
+		]
+	}
+	material_variable_aad00fa0 = {
+		type = "vector2"
+		value = [
+			4
+			1.041
+		]
+	}
+	material_variable_d29691d5 = {
+		type = "vector2"
+		value = [
+			-0.127
+			0.393
+		]
+	}
+}

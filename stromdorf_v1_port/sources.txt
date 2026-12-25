@@ -268,6 +268,8 @@ fx/textures/tiling_clouds_fire_03.png
 fx/textures/tiling_clouds_fire_03.texture
 fx/textures/tiling_grunge_01.png
 fx/textures/tiling_grunge_01.texture
+fx/textures/tiling_streaks_01.png
+fx/textures/tiling_streaks_01.texture
 fx/textures/water_splash_h_foam.png
 fx/textures/water_splash_h_foam.texture
 fx/textures/watersplash_01.png
@@ -407,6 +409,7 @@ shaders/characters/player/outfit_ds.material
 shaders/characters/player/skin.material
 shaders/decals/decal_basic.material
 shaders/decals/decal_blood_without_fade_over_time.material
+shaders/decals/decal_emissive_embers.material
 shaders/decals/decal_painted_symbols.material
 shaders/decals/decal_soot.material
 shaders/env_blend_parallax_tint.material
