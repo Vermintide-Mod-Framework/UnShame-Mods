@@ -48,102 +48,6 @@ lod = [
 		]
 	}
 	{
-		bounding_volume = "g_unit_42486349_3"
-		name = "lod_3"
-		orientation = "g_unit_42486349_3"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_3"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_4"
-		name = "lod_4"
-		orientation = "g_unit_42486349_4"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_4"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_5"
-		name = "lod_5"
-		orientation = "g_unit_42486349_5"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_5"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_6"
-		name = "lod_6"
-		orientation = "g_unit_42486349_6"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_6"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_7"
-		name = "lod_7"
-		orientation = "g_unit_42486349_7"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_7"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_8"
-		name = "lod_8"
-		orientation = "g_unit_42486349_8"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_8"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
 		bounding_volume = "g_unit_42486349_9"
 		name = "lod_9"
 		orientation = "g_unit_42486349_9"
@@ -151,102 +55,6 @@ lod = [
 			{
 				renderables = [
 					"g_unit_42486349_9"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_10"
-		name = "lod_10"
-		orientation = "g_unit_42486349_10"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_10"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_11"
-		name = "lod_11"
-		orientation = "g_unit_42486349_11"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_11"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_12"
-		name = "lod_12"
-		orientation = "g_unit_42486349_12"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_12"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_13"
-		name = "lod_13"
-		orientation = "g_unit_42486349_13"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_13"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_14"
-		name = "lod_14"
-		orientation = "g_unit_42486349_14"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_14"
-				]
-				visible_height_range = [
-					1
-					0.01
-				]
-			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_42486349_15"
-		name = "lod_15"
-		orientation = "g_unit_42486349_15"
-		steps = [
-			{
-				renderables = [
-					"g_unit_42486349_15"
 				]
 				visible_height_range = [
 					1
@@ -314,10 +122,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_11 = {
 		always_keep = false
@@ -328,10 +136,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_12 = {
 		always_keep = false
@@ -342,10 +150,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_13 = {
 		always_keep = false
@@ -356,10 +164,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_14 = {
 		always_keep = false
@@ -370,10 +178,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_15 = {
 		always_keep = false
@@ -384,10 +192,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_16 = {
 		always_keep = false
@@ -426,10 +234,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_4 = {
 		always_keep = false
@@ -440,10 +248,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_5 = {
 		always_keep = false
@@ -454,10 +262,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_6 = {
 		always_keep = false
@@ -468,10 +276,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_7 = {
 		always_keep = false
@@ -482,10 +290,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_8 = {
 		always_keep = false
@@ -496,10 +304,10 @@ renderables = {
 		not_target = false
 		occluder = false
 		particle_mesh_spawning = false
-		shadow_caster = true
+		shadow_caster = false
 		surface_queries = true
 		umbra_updated = true
-		viewport_visible = true
+		viewport_visible = false
 	}
 	g_unit_42486349_9 = {
 		always_keep = false
@@ -515,4 +323,20 @@ renderables = {
 		umbra_updated = true
 		viewport_visible = true
 	}
+}
+visibility_groups = {
+	shards = [
+		"g_unit_42486349_3"
+		"g_unit_42486349_4"
+		"g_unit_42486349_5"
+		"g_unit_42486349_6"
+		"g_unit_42486349_7"
+		"g_unit_42486349_8"
+		"g_unit_42486349_10"
+		"g_unit_42486349_11"
+		"g_unit_42486349_12"
+		"g_unit_42486349_13"
+		"g_unit_42486349_14"
+		"g_unit_42486349_15"
+	]
 }
