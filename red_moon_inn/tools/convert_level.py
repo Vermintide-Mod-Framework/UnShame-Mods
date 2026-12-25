@@ -76,9 +76,12 @@ FOUND_NAMES = [
 # Units of the inn that Vermintide 2 doesn't have, and the unit of Vermintide 2 that is used instead
 SKYDOME = 'units/skydome/skydome_hdr'
 
-# Unit data that two copies of a unit in one place may differ in and still be one unit: Vermintide 1 gives each unit a
-# smart object id of its own
-IGNORED_COPY_DATA = {'smart_object_id'}
+# Unit data that two copies of a unit in one place may differ in and still be one unit. Vermintide 1 gives each unit a
+# smart object id of its own, and some copies have no collision.
+IGNORED_COPY_DATA = {'smart_object_id', 'disable_physics'}
+
+# Two units whose positions, rotations and scales differ by less than this are in the same place
+SAME_PLACE = 0.0005
 
 # Nodes whose poses in the level are kept. A bot jump assist's destination node is where bots land. A ledge's poses
 # place its boxes
@@ -558,30 +561,46 @@ class Converter:
 
     def without_duplicates(self, units, index):
         """The units without copies of others: the same unit in the same place, which the editor's level check reports
-        as duplicate units whatever their settings. A copy with the same settings, or settings that differ only in
-        IGNORED_COPY_DATA, is left out. A copy with other settings of its own (as a spawner with another terror event id)
-        is kept, a millimetre higher, so the check doesn't take it for the other."""
-        kept, first, out_of = [], {}, {}
+        as duplicate units whatever their settings. Vermintide 1's copies can be a tenth of a millimetre apart. A copy with
+        the same settings, or settings that differ only in IGNORED_COPY_DATA, is left out. The unit that's kept collides
+        if either of them does. A copy with other settings of its own (as a spawner with another terror event id) is kept,
+        a millimetre higher, so the check doesn't take it for the other."""
+        kept, of_type, out_of = [], collections.defaultdict(list), {}
 
         def settings(u):
             data = {k: v for k, v in u['data'].items() if k not in IGNORED_COPY_DATA}
             return json.dumps([data, u['lights']], sort_keys=True)
 
+        def find_same(u):
+            pose = u['pos'] + u['rot'] + u['scl']
+
+            for i in of_type[u['type']]:
+                other = kept[i]
+
+                if all(abs(v - w) < SAME_PLACE for v, w in zip(pose, other['pos'] + other['rot'] + other['scl'])):
+                    return i
+
+            return None
+
         for k, u in enumerate(units):
-            key = json.dumps([u['type'], [round(v, 4) for v in u['pos'] + u['rot'] + u['scl']]])
+            same = find_same(u)
 
-            while key in first and settings(kept[first[key]]) != settings(u):
+            while same is not None and settings(kept[same]) != settings(u):
                 self.notes.append('%s is in the same place as %s, with settings of its own: it is moved 1 mm up.' % (
-                    u['name'], kept[first[key]]['name']))
+                    u['name'], kept[same]['name']))
                 u['pos'][2] += 0.001
-                key = json.dumps([u['type'], [round(v, 4) for v in u['pos'] + u['rot'] + u['scl']]])
+                same = find_same(u)
 
-            if key in first:
-                self.notes.append('%s is a copy of %s, in the same place: it is left out.' % (u['name'], kept[first[key]]['name']))
-                out_of[k] = first[key]
+            if same is not None:
+                self.notes.append('%s is a copy of %s, in the same place: it is left out.' % (u['name'], kept[same]['name']))
+                out_of[k] = same
+
+                if not u['data'].get('disable_physics'):
+                    kept[same]['data'].pop('disable_physics', None)
+
                 continue
 
-            first[key] = len(kept)
+            of_type[u['type']].append(len(kept))
             out_of[k] = len(kept)
             kept.append(u)
 
