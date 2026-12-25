@@ -68,8 +68,6 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 ## Man the Ramparts
 
-- [ ] Three stories don't change the intensity of their light (`light_7`, `light_8` and `light_21`), as they do in
-  Vermintide 1. The level was converted before `port_flow.py` could convert these curves.
 - [ ] Left out: four kinds of huge planes (`7a770f7e` x14, `9ba58fa3` x5, `ed31b313` x2, `ef4e6b65` x4), whose
   materials aren't in any of Vermintide 1's bundles. The stories animate them, and the stories' 28 curves on them are
   left out too. The scatter of one unknown kind (687 instances) and the ivy brushes on it are left out.

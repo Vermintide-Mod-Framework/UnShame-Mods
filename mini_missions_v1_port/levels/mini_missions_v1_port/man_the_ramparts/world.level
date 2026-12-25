@@ -67891,10 +67891,121 @@ editor_metadata = {
 		}
 		{
 			Curves = [
+				{
+					Id = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					LeftBehavior = "Constant"
+					PropertyPath = [
+						"light_7"
+						"lights"
+						"omni"
+						"intensity"
+					]
+					RightBehavior = "Constant"
+					TrackId = "ad2dd0c1-f093-5594-b1a8-3422d87816d7"
+					Type = "UnitPropertyCurveModel"
+				}
 			]
 			End = 1.233333
 			Id = "bbeee913-c89a-5c37-be93-01a717aa9bf1"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "cda72a52-aba9-56fe-95b7-b17dadeb4ac9"
+					KeyType = "Spline"
+					Step = false
+					Time = 0
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "4b2fb7d5-25a7-53c2-9dc3-969fb7c8b293"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.033333
+					Value0 = 11
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "c2eec4fa-e509-585f-ab2e-7bb99ba5cf5a"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.066667
+					Value0 = 0.225522
+					Value1 = -1.62587
+					Value2 = -1.62587
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "df86b271-a9db-553b-b1e5-20ead455e076"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.133333
+					Value0 = 11
+					Value1 = -1.423267
+					Value2 = -1.423267
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "15fa2828-a03c-5da4-b515-7f2aa3cd26cb"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.166667
+					Value0 = 0.000388
+					Value1 = -2.265059
+					Value2 = -2.265059
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "027d1164-bb21-553e-b609-54cdda7381b7"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.233333
+					Value0 = 11
+					Value1 = -2.760718
+					Value2 = -2.760718
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "f126f00f-c281-5581-8234-9da6cebbbd42"
+					Duration = 0
+					Id = "045ae875-5155-597f-96ef-dbf916ebb798"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.5
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 				{
 					AnimationId = ""
 					BlendSet = ""
@@ -67943,6 +68054,14 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					Id = "ad2dd0c1-f093-5594-b1a8-3422d87816d7"
+					Name = "light_7"
+					Unit = {
+						Id = "295f296b-e75a-5934-a472-d79812e98e94"
+						Index = 0
+					}
+				}
 				{
 					EventName = "end"
 					Id = "ea222cb8-1b35-510a-80f5-f7445d9f5528"
@@ -68016,6 +68135,19 @@ editor_metadata = {
 					RightBehavior = "Constant"
 					TrackId = "b97ba3a5-ecff-5d3a-912a-3a350e97c15c"
 					Type = "UnitNodeCurveModel"
+				}
+				{
+					Id = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					LeftBehavior = "Constant"
+					PropertyPath = [
+						"light_8"
+						"lights"
+						"omni"
+						"intensity"
+					]
+					RightBehavior = "Constant"
+					TrackId = "0459d24f-334a-5705-8b4c-3aebda68d9e0"
+					Type = "UnitPropertyCurveModel"
 				}
 			]
 			End = 10
@@ -68514,6 +68646,104 @@ editor_metadata = {
 				{
 					AnimationId = ""
 					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "54bc540e-a33b-53a6-b38f-63fb9c60c8fd"
+					KeyType = "Spline"
+					Step = false
+					Time = 0
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "1c290314-fcd7-5eef-a21d-7f73612158bc"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.033333
+					Value0 = 11
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "908a2257-cabd-5fdd-b815-c29a9742d69b"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.066667
+					Value0 = 0.225522
+					Value1 = -1.62587
+					Value2 = -1.62587
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "3e916922-06bf-5ab5-9de2-497d601b5596"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.133333
+					Value0 = 11
+					Value1 = -1.423267
+					Value2 = -1.423267
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "8f4ff7c9-f6c6-51cd-8718-07cafa913eed"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.166667
+					Value0 = 0.000388
+					Value1 = -2.265059
+					Value2 = -2.265059
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "74b43699-a038-504f-b337-4f48afe030d1"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.233333
+					Value0 = 11
+					Value1 = -2.760718
+					Value2 = -2.760718
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "99f5d1b2-d702-5c94-afd6-d1cd6eb3c850"
+					Duration = 0
+					Id = "7b5ab0ff-b5b3-58e1-8b7b-9f2be2a024e0"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.5
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
 					Duration = 0
 					Id = "2cd48d6c-4f2b-556d-a191-92c930abc05a"
 					KeyType = "NoCurve"
@@ -68568,6 +68798,14 @@ editor_metadata = {
 					}
 				}
 				{
+					Id = "0459d24f-334a-5705-8b4c-3aebda68d9e0"
+					Name = "light_8"
+					Unit = {
+						Id = "69a73bbe-6750-5670-8dc7-b6f705f91fe2"
+						Index = 0
+					}
+				}
+				{
 					EventName = "impact"
 					Id = "4188d0cd-311e-5ee1-b884-35983d01415b"
 					Name = "impact"
@@ -68581,10 +68819,107 @@ editor_metadata = {
 		}
 		{
 			Curves = [
+				{
+					Id = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					LeftBehavior = "Constant"
+					PropertyPath = [
+						"light_21"
+						"lights"
+						"omni"
+						"intensity"
+					]
+					RightBehavior = "Constant"
+					TrackId = "0bf2c311-fe11-5a09-aeca-a11c995276a0"
+					Type = "UnitPropertyCurveModel"
+				}
 			]
 			End = 10
 			Id = "6287e111-79ea-5710-8c58-1a6942084ffc"
 			Keys = [
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					Duration = 0
+					Id = "4e17108c-b8f3-5089-8a81-25d7e8d636b9"
+					KeyType = "Spline"
+					Step = false
+					Time = 0
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					Duration = 0
+					Id = "9eee9266-272a-547e-bb73-31338ccbca5c"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.033333
+					Value0 = 11
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					Duration = 0
+					Id = "3d600956-52c4-528c-aa75-f5baac287967"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.066667
+					Value0 = 0.225522
+					Value1 = -1.62587
+					Value2 = -1.62587
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					Duration = 0
+					Id = "2eb060c8-5ecf-580c-bc15-0e8f0ab7cb65"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.133333
+					Value0 = 10
+					Value1 = -1.423267
+					Value2 = -1.423267
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					Duration = 0
+					Id = "9f9d8f20-5a3f-5a2b-9418-1fc3851f21ca"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.233333
+					Value0 = 11
+					Value1 = -2.760718
+					Value2 = -2.760718
+					Value3 = 0
+				}
+				{
+					AnimationId = ""
+					BlendSet = ""
+					CurveId = "55146adb-0a83-58ac-b408-97785f0acfc7"
+					Duration = 0
+					Id = "a54c8043-edb3-5a8e-af66-a9437b20ad09"
+					KeyType = "Spline"
+					Step = false
+					Time = 0.366667
+					Value0 = 0
+					Value1 = 0
+					Value2 = 0
+					Value3 = 0
+				}
 				{
 					AnimationId = ""
 					BlendSet = ""
@@ -68633,6 +68968,14 @@ editor_metadata = {
 				LoopMode = "None"
 			}
 			Tracks = [
+				{
+					Id = "0bf2c311-fe11-5a09-aeca-a11c995276a0"
+					Name = "light_21"
+					Unit = {
+						Id = "715f847e-bfad-5855-8860-32fa0e5dfe53"
+						Index = 0
+					}
+				}
 				{
 					EventName = "end"
 					Id = "51fedc81-95ea-57e6-85d4-cc5e125013d0"
@@ -485547,6 +485890,60 @@ stories = [
 		animations = [
 		]
 		curves = [
+			{
+				curve_type = "cubic"
+				left_behavior = "constant"
+				property_path = [
+					"light_7"
+					"lights"
+					"omni"
+					"intensity"
+				]
+				right_behavior = "constant"
+				step = [
+					false
+					false
+					false
+					false
+					false
+					false
+					false
+				]
+				times = [
+					0
+					0.033333
+					0.066667
+					0.133333
+					0.166667
+					0.233333
+					0.5
+				]
+				type = "unit_property"
+				unit_id = "295f296b-e75a-5934-a472-d79812e98e94"
+				values = [
+					0
+					0
+					0
+					11
+					0
+					0
+					0.225522
+					-1.62587
+					-1.62587
+					11
+					-1.423267
+					-1.423267
+					0.000388
+					-2.265059
+					-2.265059
+					11
+					-2.760718
+					-2.760718
+					0
+					0
+					0
+				]
+			}
 		]
 		end = 1.233333
 		events = [
@@ -485569,6 +485966,9 @@ stories = [
 		name = "story_vt1_7"
 		start = 0
 		unit_ids = [
+			{
+				unit_id = "295f296b-e75a-5934-a472-d79812e98e94"
+			}
 		]
 	}
 	{
@@ -485846,6 +486246,60 @@ stories = [
 					0
 				]
 			}
+			{
+				curve_type = "cubic"
+				left_behavior = "constant"
+				property_path = [
+					"light_8"
+					"lights"
+					"omni"
+					"intensity"
+				]
+				right_behavior = "constant"
+				step = [
+					false
+					false
+					false
+					false
+					false
+					false
+					false
+				]
+				times = [
+					0
+					0.033333
+					0.066667
+					0.133333
+					0.166667
+					0.233333
+					0.5
+				]
+				type = "unit_property"
+				unit_id = "69a73bbe-6750-5670-8dc7-b6f705f91fe2"
+				values = [
+					0
+					0
+					0
+					11
+					0
+					0
+					0.225522
+					-1.62587
+					-1.62587
+					11
+					-1.423267
+					-1.423267
+					0.000388
+					-2.265059
+					-2.265059
+					11
+					-2.760718
+					-2.760718
+					0
+					0
+					0
+				]
+			}
 		]
 		end = 10
 		events = [
@@ -485871,12 +486325,64 @@ stories = [
 			{
 				unit_id = "bd26916d-7a24-5c0c-8ce8-8f1d8549fa05"
 			}
+			{
+				unit_id = "69a73bbe-6750-5670-8dc7-b6f705f91fe2"
+			}
 		]
 	}
 	{
 		animations = [
 		]
 		curves = [
+			{
+				curve_type = "cubic"
+				left_behavior = "constant"
+				property_path = [
+					"light_21"
+					"lights"
+					"omni"
+					"intensity"
+				]
+				right_behavior = "constant"
+				step = [
+					false
+					false
+					false
+					false
+					false
+					false
+				]
+				times = [
+					0
+					0.033333
+					0.066667
+					0.133333
+					0.233333
+					0.366667
+				]
+				type = "unit_property"
+				unit_id = "715f847e-bfad-5855-8860-32fa0e5dfe53"
+				values = [
+					0
+					0
+					0
+					11
+					0
+					0
+					0.225522
+					-1.62587
+					-1.62587
+					10
+					-1.423267
+					-1.423267
+					11
+					-2.760718
+					-2.760718
+					0
+					0
+					0
+				]
+			}
 		]
 		end = 10
 		events = [
@@ -485899,6 +486405,9 @@ stories = [
 		name = "story_vt1_9"
 		start = 0
 		unit_ids = [
+			{
+				unit_id = "715f847e-bfad-5855-8860-32fa0e5dfe53"
+			}
 		]
 	}
 ]
