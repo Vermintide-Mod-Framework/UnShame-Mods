@@ -62,6 +62,13 @@ def corners(volume):
     return out
 
 
+def same_corners(volume, other):
+    """Whether two volumes of a compiled level have their corners in the same places."""
+    ours, theirs = corners(volume), corners(other)
+
+    return len(ours) == len(theirs) and all(min(math.dist(c, o) for o in theirs) < CORNER_TOLERANCE for c in ours)
+
+
 def nav_tag_types(text):
     """The types of the volumes in a world_nav_tag_volumes.lua: {volume name: type}."""
     out = {}
@@ -123,7 +130,9 @@ def level_volume_types(level, content_dir, nav_tag_text=None):
             if k is None:
                 raise ValueError('the level has no volume %s' % name)
 
-            if k in out:
+            # A volume with the same corners as an invisible wall looks like the wall. The other volume is the wall then.
+            if k in out and not any(out.get(other) == out[k] and same_corners(volumes[other], volumes[k])
+                                    for other in range(len(volumes)) if other != k):
                 raise ValueError('%s is both %s and %s' % (name, out[k], volume_type))
 
             out[k] = volume_type
