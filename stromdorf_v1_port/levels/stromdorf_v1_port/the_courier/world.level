@@ -970879,88 +970879,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "79ed490e-0770-51bc-9d15-acbfc584cb3f"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "rock_formation_clean_01_vt1_6661"
-			OverridePoses = {
-			}
-			Path = "units/rock/rock_clean/rock_formation_clean_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -386.39788818359375
-				Y = 50.251861572265625
-				Z = -1.1807740201950074
-			}
-			Rot = {
-				W = -0.6117250323295593
-				X = 0
-				Y = 0
-				Z = 0.7910709381103516
-			}
-			Scl = {
-				X = 1.8551700115203857
-				Y = 1.8551700115203857
-				Z = 1.8551700115203857
-			}
-			ScriptData = {
-				disable_physics = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/rock/rock_clean/rock_formation_clean_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "82d977b1-11c5-5540-b7f8-fe7bb52a277f"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "rock_formation_clean_01_vt1_6662"
-			OverridePoses = {
-			}
-			Path = "units/rock/rock_clean/rock_formation_clean_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -391.29351806640625
-				Y = 42.362510681152344
-				Z = -1.181771993637085
-			}
-			Rot = {
-				W = -0.9909499883651733
-				X = 0
-				Y = 0
-				Z = -0.1342339813709259
-			}
-			Scl = {
-				X = 1.8551700115203857
-				Y = 1.8551700115203857
-				Z = 1.8551700115203857
-			}
-			ScriptData = {
-				disable_physics = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/rock/rock_clean/rock_formation_clean_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "6b271636-f479-5940-a74b-c92848790bc0"
 			Layer = "Default"
 			Lights = {
@@ -971039,47 +970957,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/rock/rock_clean/rock_formation_clean_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "9225bcf7-5e94-52be-98ae-3e6c9344a95f"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "town_house_05_vt1_6665"
-			OverridePoses = {
-			}
-			Path = "units/architecture/town/town_house_05"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -386.436279296875
-				Y = 74.92353820800781
-				Z = 2.88234281539917
-			}
-			Rot = {
-				W = 0.3559360206127167
-				X = 0
-				Y = 0
-				Z = 0.9345099925994873
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				disable_physics = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/town/town_house_05"
 		}
 		{
 			Cameras = {
@@ -971203,47 +971080,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/vegetation/veg_tree_elm/veg_tree_elm_large_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "021bc236-c01c-583b-a966-2feebb816e87"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "town_veg_tree_dead_01_vt1_6669"
-			OverridePoses = {
-			}
-			Path = "units/vegetation/town/town_veg_tree_dead_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -381.34307861328125
-				Y = 83.87348175048828
-				Z = 3.8023319244384766
-			}
-			Rot = {
-				W = -0.8512769341468811
-				X = 0
-				Y = 0
-				Z = -0.5247160196304321
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				disable_physics = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/vegetation/town/town_veg_tree_dead_01"
 		}
 		{
 			Cameras = {
@@ -971900,47 +971736,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/rock/rock_stone_wall/rock_stone_pile_02_moss"
-		}
-		{
-			Cameras = {
-			}
-			Id = "834e49b2-9bbf-5a1a-b4ec-da1a816a3bf3"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_wood_log_4m_01_vt1_6686"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/generic_wood_log_4m_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -371.02313232421875
-				Y = 111.51290130615234
-				Z = -0.5880669951438904
-			}
-			Rot = {
-				W = -0.5521250367164612
-				X = 0.5641769766807556
-				Y = -0.46371302008628845
-				Z = 0.40228500962257385
-			}
-			Scl = {
-				X = 0.8827399611473083
-				Y = 0.8827399611473083
-				Z = 0.8827399611473083
-			}
-			ScriptData = {
-				disable_physics = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/generic_wood_log_4m_01"
 		}
 		{
 			Cameras = {
@@ -972874,47 +972669,6 @@ editor_metadata = {
 				X = 0.02582099847495556
 				Y = -0.018657000735402107
 				Z = 0.5853809714317322
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				disable_physics = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/docks/docks_wood_scaffold_log_01"
-		}
-		{
-			Cameras = {
-			}
-			Id = "7799abe0-27cc-5f4c-912a-0b74a4397f77"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "docks_wood_scaffold_log_01_vt1_6710"
-			OverridePoses = {
-			}
-			Path = "units/architecture/docks/docks_wood_scaffold_log_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -348.32037353515625
-				Y = 127.04222869873047
-				Z = -2.0712739696502687
-			}
-			Rot = {
-				W = -0.7267939448356628
-				X = 0.023163998499512672
-				Y = -0.021866999566555023
-				Z = 0.6861169934272766
 			}
 			Scl = {
 				X = 1
@@ -1906049,68 +1905803,6 @@ units = [
 		data = {
 			disable_physics = true
 		}
-		id = "79ed490e-0770-51bc-9d15-acbfc584cb3f"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "rock_formation_clean_01_vt1_6661"
-		pos = [
-			-386.39788818359375
-			50.251861572265625
-			-1.1807740201950074
-		]
-		rot = [
-			0
-			0
-			0.7910709381103516
-			-0.6117250323295593
-		]
-		scl = [
-			1.8551700115203857
-			1.8551700115203857
-			1.8551700115203857
-		]
-		type = "units/rock/rock_clean/rock_formation_clean_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-		}
-		id = "82d977b1-11c5-5540-b7f8-fe7bb52a277f"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "rock_formation_clean_01_vt1_6662"
-		pos = [
-			-391.29351806640625
-			42.362510681152344
-			-1.181771993637085
-		]
-		rot = [
-			0
-			0
-			-0.1342339813709259
-			-0.9909499883651733
-		]
-		scl = [
-			1.8551700115203857
-			1.8551700115203857
-			1.8551700115203857
-		]
-		type = "units/rock/rock_clean/rock_formation_clean_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-		}
 		id = "6b271636-f479-5940-a74b-c92848790bc0"
 		lights = {
 		}
@@ -1906166,37 +1905858,6 @@ units = [
 			1.8551700115203857
 		]
 		type = "units/rock/rock_clean/rock_formation_clean_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-		}
-		id = "9225bcf7-5e94-52be-98ae-3e6c9344a95f"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "town_house_05_vt1_6665"
-		pos = [
-			-386.436279296875
-			74.92353820800781
-			2.88234281539917
-		]
-		rot = [
-			0
-			0
-			0.9345099925994873
-			0.3559360206127167
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/town/town_house_05"
 	}
 	{
 		cameras = {
@@ -1906290,37 +1905951,6 @@ units = [
 			1
 		]
 		type = "units/vegetation/veg_tree_elm/veg_tree_elm_large_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-		}
-		id = "021bc236-c01c-583b-a966-2feebb816e87"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "town_veg_tree_dead_01_vt1_6669"
-		pos = [
-			-381.34307861328125
-			83.87348175048828
-			3.8023319244384766
-		]
-		rot = [
-			0
-			0
-			-0.5247160196304321
-			-0.8512769341468811
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/vegetation/town/town_veg_tree_dead_01"
 	}
 	{
 		cameras = {
@@ -1906817,37 +1906447,6 @@ units = [
 			1
 		]
 		type = "units/rock/rock_stone_wall/rock_stone_pile_02_moss"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-		}
-		id = "834e49b2-9bbf-5a1a-b4ec-da1a816a3bf3"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_wood_log_4m_01_vt1_6686"
-		pos = [
-			-371.02313232421875
-			111.51290130615234
-			-0.5880669951438904
-		]
-		rot = [
-			0.5641769766807556
-			-0.46371302008628845
-			0.40228500962257385
-			-0.5521250367164612
-		]
-		scl = [
-			0.8827399611473083
-			0.8827399611473083
-			0.8827399611473083
-		]
-		type = "units/architecture/generic/generic_wood_log_4m_01"
 	}
 	{
 		cameras = {
@@ -1907556,37 +1907155,6 @@ units = [
 			-0.018657000735402107
 			0.5853809714317322
 			-0.8101329803466797
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/docks/docks_wood_scaffold_log_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-		}
-		id = "7799abe0-27cc-5f4c-912a-0b74a4397f77"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "docks_wood_scaffold_log_01_vt1_6710"
-		pos = [
-			-348.32037353515625
-			127.04222869873047
-			-2.0712739696502687
-		]
-		rot = [
-			0.023163998499512672
-			-0.021866999566555023
-			0.6861169934272766
-			-0.7267939448356628
 		]
 		scl = [
 			1
