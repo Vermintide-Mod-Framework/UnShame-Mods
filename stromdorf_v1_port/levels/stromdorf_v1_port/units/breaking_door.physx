@@ -1,0 +1,1235 @@
+<PhysX30Collection version="3.3.4" >
+	<UpVector >0 0 0</UpVector>
+	<Scale >
+		<Length >0</Length>
+		<Mass >0</Mass>
+		<Speed >0</Speed>
+	</Scale>
+	<PxConvexMesh >
+		<Id >2356703540016</Id>
+		<points > -0.115902 -0.00842104 -0.0394521 0.130313 0.00882462 -0.0393888&#x0A;&#x09;&#x09;&#x09;0.130605 -0.00842103 -0.0394522 0.149112 0.00866856 0.0395923&#x0A;&#x09;&#x09;&#x09;-0.116393 -0.00842104 0.0395923 -0.158126 0.00882462 0.00320952</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703541888</Id>
+		<points > 0.5081 -0.0185629 0.044777 -0.565506 -0.0194506 0.0381301&#x0A;&#x09;&#x09;&#x09;0.541885 -0.0145558 -0.0640652 0.55559 0.0191234 0.0660377&#x0A;&#x09;&#x09;&#x09;-0.565506 -0.00224746 -0.0393931 0.555588 0.0191215 0.0660463&#x0A;&#x09;&#x09;&#x09;0.562872 0.00586915 -0.066178 0.540808 -0.0145415 0.0640401&#x0A;&#x09;&#x09;&#x09;0.554305 -0.0130233 -0.0644761</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703536064</Id>
+		<points > 0.0642168 -0.035824 0.0548248 0.0642168 -0.035824 0.245561&#x0A;&#x09;&#x09;&#x09;-0.0679339 -0.035824 0.245561 -0.0691185 -0.035824 -0.245701&#x0A;&#x09;&#x09;&#x09;0.0456334 -0.035824 -0.0430065 0.0642168 0.0358844 0.245561&#x0A;&#x09;&#x09;&#x09;0.0642168 0.0358844 0.0428508 0.0487573 0.0358844 -0.038535&#x0A;&#x09;&#x09;&#x09;-0.0131613 0.0358844 -0.16679 -0.0691185 0.0358844 -0.245701&#x0A;&#x09;&#x09;&#x09;-0.0679339 0.0358844 0.245561</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703540432</Id>
+		<points > 0.136351 0.0358844 0.538941 0.136351 -0.035824 0.538941&#x0A;&#x09;&#x09;&#x09;0.145042 0.0254885 -0.53909 0.145042 0.0254944 -0.53909&#x0A;&#x09;&#x09;&#x09;0.136387 -0.035824 -0.53909 -0.00745526 -0.035824 0.538941&#x0A;&#x09;&#x09;&#x09;-0.131378 -0.035824 -0.539092 -0.00745526 0.0358844 0.538941&#x0A;&#x09;&#x09;&#x09;0.127527 0.0358844 -0.539089 -0.140034 0.0358844 -0.527988&#x0A;&#x09;&#x09;&#x09;-0.140743 0.0358844 0.0473524 -0.149309 -0.0255585 0.0474597&#x0A;&#x09;&#x09;&#x09;-0.149309 -0.025102 -0.536741</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703540848</Id>
+		<points > 0.139259 -0.035824 0.382826 0.0138246 -0.035824 0.695109&#x0A;&#x09;&#x09;&#x09;-0.0483428 -0.035824 0.660562 -0.148321 -0.035824 0.382788&#x0A;&#x09;&#x09;&#x09;-0.139205 -0.035824 -0.695119 0.138742 -0.035824 -0.695119&#x0A;&#x09;&#x09;&#x09;0.0138246 0.0358844 0.695109 0.139259 0.0358844 0.382826&#x0A;&#x09;&#x09;&#x09;0.129703 0.0358844 -0.695119 -0.148333 0.0358844 -0.695119&#x0A;&#x09;&#x09;&#x09;-0.148306 0.0358844 0.382866 -0.0585905 0.0358844 0.654864&#x0A;&#x09;&#x09;&#x09;0.16011 0.0231722 -0.225258 0.156088 -0.0255362 -0.107964&#x0A;&#x09;&#x09;&#x09;0.14801 0.0270168 -0.695119 -0.148307 0.0358751 0.382862&#x0A;&#x09;&#x09;&#x09;-0.157441 -0.0254354 -0.695119</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703541472</Id>
+		<points > 0.072678 0.0358844 0.149007 0.0345167 0.0358844 -0.1271&#x0A;&#x09;&#x09;&#x09;-0.00139666 0.0358844 -0.257739 -0.0601455 0.0358844 -0.35947&#x0A;&#x09;&#x09;&#x09;-0.056362 0.0358844 0.35933 0.072678 0.0358844 0.35933&#x0A;&#x09;&#x09;&#x09;0.072678 -0.0378791 0.210075 0.0107716 -0.0394087 -0.236569&#x0A;&#x09;&#x09;&#x09;-0.0654248 -0.025571 0.35933 -0.0718126 0.0255285 -0.131662&#x0A;&#x09;&#x09;&#x09;0.072678 -0.035831 0.35933 -0.0602204 -0.0358209 -0.35947</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703536896</Id>
+		<points > 0.0699821 -0.035824 0.472414 -0.0674138 -0.035824 0.787493&#x0A;&#x09;&#x09;&#x09;-0.155961 -0.035824 0.743861 -0.149209 -0.035824 -0.790106&#x0A;&#x09;&#x09;&#x09;0.148962 -0.035824 -0.778492 -0.059934 0.0358844 0.773785&#x0A;&#x09;&#x09;&#x09;0.055253 0.0358844 0.509636 0.13822 0.0358844 0.151917&#x0A;&#x09;&#x09;&#x09;0.147288 0.0358844 -0.778557 -0.149211 0.0358844 -0.790106&#x0A;&#x09;&#x09;&#x09;-0.155886 0.0358844 0.726484 0.148962 -0.0253611 0.128051&#x0A;&#x09;&#x09;&#x09;0.148962 0.0261251 -0.778492</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703537312</Id>
+		<points > -0.153271 -0.0335591 0.788354 0.0208682 -0.0335327 0.788354&#x0A;&#x09;&#x09;&#x09;0.0149558 0.0369696 0.788354 -0.152943 0.0353556 0.788354&#x0A;&#x09;&#x09;&#x09;0.134465 -0.0338608 -0.785357 0.143445 0.0270311 -0.785357&#x0A;&#x09;&#x09;&#x09;0.151682 -0.0244182 -0.198362 -0.153185 0.0360904 -0.785357&#x0A;&#x09;&#x09;&#x09;-0.161821 -0.0243454 -0.785357 -0.0220723 -0.13621 0.486702&#x0A;&#x09;&#x09;&#x09;-0.102597 -0.127543 0.375356 -0.143625 -0.0347206 -0.785357&#x0A;&#x09;&#x09;&#x09;0.107886 -0.127333 0.380866 0.0308402 -0.13621 0.488745&#x0A;&#x09;&#x09;&#x09;0.0344186 0.13631 0.488098 0.115054 0.127892 0.377339&#x0A;&#x09;&#x09;&#x09;0.125304 0.0369477 -0.785357 -0.104408 0.126721 0.371007&#x0A;&#x09;&#x09;&#x09;-0.0170847 0.13631 0.490124 0.145813 0.0504186 0.422012&#x0A;&#x09;&#x09;&#x09;0.121063 0.124543 0.380891 0.134484 0.0364491 0.737285&#x0A;&#x09;&#x09;&#x09;-0.108128 -0.124674 0.380111 0.125856 -0.117702 0.386662&#x0A;&#x09;&#x09;&#x09;0.143541 -0.0244031 0.735585 0.0288472 -0.0347071 0.784986</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703543344</Id>
+		<points > -0.684006 0.0181182 0.0394636 0.722917 -0.0193586 0.0661805&#x0A;&#x09;&#x09;&#x09;0.722916 -0.00571794 0.066042 -0.684006 0.0181363 0.0394634&#x0A;&#x09;&#x09;&#x09;-0.72647 0.0192493 -0.0016411 0.71579 -0.0191688 -0.066108&#x0A;&#x09;&#x09;&#x09;0.722917 -0.0193586 -0.0306847 0.668156 0.0185424 -0.0444232&#x0A;&#x09;&#x09;&#x09;-0.684014 0.0181381 0.0394556</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703542304</Id>
+		<points > -0.562865 0.0186222 0.0394592 0.579576 -0.0194081 0.066214&#x0A;&#x09;&#x09;&#x09;0.579574 -0.00571884 0.0660431 -0.562865 0.0186402 0.039459&#x0A;&#x09;&#x09;&#x09;0.572519 -0.0191733 -0.0661068 0.579576 -0.0194082 -0.0307918&#x0A;&#x09;&#x09;&#x09;-0.58222 0.0192665 -0.039514 0.525742 0.0185403 -0.0444187&#x0A;&#x09;&#x09;&#x09;-0.562867 0.0186419 0.0394511</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703535440</Id>
+		<points > -0.0389161 -0.035824 0.0870847 0.0255952 -0.035824 0.0868302&#x0A;&#x09;&#x09;&#x09;0.0256014 0.0358844 0.0868302 -0.0424837 0.0359714 0.0870988&#x0A;&#x09;&#x09;&#x09;0.00501029 0.0358844 -0.0779766 -0.00221288 -0.035828 -0.0872378&#x0A;&#x09;&#x09;&#x09;0.03634 -0.0255588 -0.0676541 0.03634 0.025612 -0.0676541</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703537936</Id>
+		<points > -0.0890431 0.0358832 -0.371198 -0.0677315 -0.000235185 -0.371198&#x0A;&#x09;&#x09;&#x09;-0.0890583 -0.035824 -0.371198 -0.099535 0.0353298 -0.371198&#x0A;&#x09;&#x09;&#x09;-0.0980145 0.0250789 0.388796 0.0983712 0.0355133 0.38316&#x0A;&#x09;&#x09;&#x09;0.0715472 -0.035824 -0.0602883 0.0918135 -0.035824 0.347556&#x0A;&#x09;&#x09;&#x09;-0.0890477 -0.035824 0.357592 0.106848 0.00416306 0.366883&#x0A;&#x09;&#x09;&#x09;0.0857623 -0.000139087 -0.0269815 0.0731671 0.03581 -0.0589215&#x0A;&#x09;&#x09;&#x09;-0.0093154 2.93856e-005 -0.258409</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703542720</Id>
+		<points > -0.137463 0.0358844 0.38976 0.013064 0.0358844 0.472118&#x0A;&#x09;&#x09;&#x09;0.139401 0.0358844 0.472118 0.142196 0.0358844 -0.40804&#x0A;&#x09;&#x09;&#x09;0.0682853 0.0358844 -0.46546 -0.133573 0.0358844 -0.406068&#x0A;&#x09;&#x09;&#x09;0.14219 -0.035824 -0.40605 0.139401 -0.035824 0.472118&#x0A;&#x09;&#x09;&#x09;0.0193885 -0.035824 0.472118 -0.137503 -0.035824 0.386277&#x0A;&#x09;&#x09;&#x09;-0.133559 -0.035824 -0.406083 0.0571128 -0.035824 -0.472108&#x0A;&#x09;&#x09;&#x09;-0.146467 0.0255669 0.312951</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703536688</Id>
+		<points > 0.103586 -0.0253303 -0.400591 0.103586 0.0256041 -0.400591&#x0A;&#x09;&#x09;&#x09;0.0934013 0.0254969 0.400591 -0.0671539 0.0358844 0.400591&#x0A;&#x09;&#x09;&#x09;0.0809119 0.0358844 -0.400591 -0.110106 -0.035824 0.120391&#x0A;&#x09;&#x09;&#x09;0.0212897 -0.035824 -0.373193 0.0669764 -0.035824 -0.400591&#x0A;&#x09;&#x09;&#x09;0.0847659 -0.035824 0.400591 -0.0673038 -0.035824 0.400591&#x0A;&#x09;&#x09;&#x09;-0.0903187 -0.035824 0.350862 -0.102532 0.0358844 0.106281&#x0A;&#x09;&#x09;&#x09;0.0264677 0.0358844 -0.378304 0.0636298 0.0358844 -0.400591&#x0A;&#x09;&#x09;&#x09;-0.0950948 0.0358844 0.340229</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703542928</Id>
+		<points > 0.152347 0.0256173 -0.421396 0.152347 0.0344601 0.450643&#x0A;&#x09;&#x09;&#x09;0.152347 -0.0278707 0.574698 -0.0690912 -0.0358096 -0.580107&#x0A;&#x09;&#x09;&#x09;0.142824 -0.0362185 -0.418236 0.151117 -0.0358283 0.574655&#x0A;&#x09;&#x09;&#x09;-0.147024 -0.0351636 0.564073 -0.147758 0.0358844 0.564046&#x0A;&#x09;&#x09;&#x09;0.140164 0.0358844 0.574265 0.143288 0.0358844 0.541836&#x0A;&#x09;&#x09;&#x09;-0.05817 0.0358844 -0.583862 -0.144328 0.0358844 -0.373526&#x0A;&#x09;&#x09;&#x09;-0.154988 0.0358844 0.32744 -0.150481 -0.0204623 0.56395&#x0A;&#x09;&#x09;&#x09;-0.153475 -0.0258781 -0.370929 -0.162492 -0.0297427 0.184519</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703541680</Id>
+		<points > 0.0892707 0.0356925 0.277677 0.0433604 0.0358847 0.000387549&#x0A;&#x09;&#x09;&#x09;-0.0106259 0.0359706 -0.214072 -0.0895882 0.0358844 -0.359211&#x0A;&#x09;&#x09;&#x09;-0.0832274 0.0350437 0.327165 -0.0895681 -0.0358241 -0.359211&#x0A;&#x09;&#x09;&#x09;0.00679917 -0.0358507 -0.162951 0.0231521 -0.0358244 -0.0979756&#x0A;&#x09;&#x09;&#x09;0.0933342 -0.03557 0.32573 -0.0832156 -0.0351693 0.327161&#x0A;&#x09;&#x09;&#x09;0.0936364 0.0339872 0.304602 -0.0815156 -0.0307933 0.358061&#x0A;&#x09;&#x09;&#x09;-0.0815267 0.0331232 0.358061 -0.101213 0.0255881 0.000361529&#x0A;&#x09;&#x09;&#x09;-0.101209 -0.0255302 0.000260786 0.0789365 -0.0308509 0.359071&#x0A;&#x09;&#x09;&#x09;0.0789365 0.0308601 0.359071 0.0936364 0.0327388 0.32503</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703538560</Id>
+		<points > 0.130688 0.0366029 -0.234502 0.0510462 0.0364956 -0.328398&#x0A;&#x09;&#x09;&#x09;-0.146247 0.0358842 -0.306693 -0.143689 0.0350455 0.316115&#x0A;&#x09;&#x09;&#x09;0.133548 0.0358845 0.30041 0.041949 -0.0362832 -0.33592&#x0A;&#x09;&#x09;&#x09;0.130699 -0.036377 -0.231276 0.133548 -0.0358241 0.30041&#x0A;&#x09;&#x09;&#x09;-0.143671 -0.0351707 0.316115 -0.146263 -0.0358289 -0.315106&#x0A;&#x09;&#x09;&#x09;0.142065 -0.0220244 0.323132 0.1421 0.0220278 0.323226&#x0A;&#x09;&#x09;&#x09;-0.143627 -0.0253603 0.327424 0.11917 0.0303988 0.335616&#x0A;&#x09;&#x09;&#x09;-0.12698 0.0318177 0.335886 -0.137745 -0.0205044 0.333269&#x0A;&#x09;&#x09;&#x09;0.124772 -0.0307918 0.332541 0.124756 0.030843 0.332599</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703538144</Id>
+		<points > 0.147641 -0.0360986 -0.717804 0.156668 -0.0358375 0.717993&#x0A;&#x09;&#x09;&#x09;-0.168554 -0.0351099 0.706451 0.0395568 -0.0358222 -0.545141&#x0A;&#x09;&#x09;&#x09;0.156668 0.0358848 0.717993 0.147641 0.0358848 -0.717804&#x0A;&#x09;&#x09;&#x09;0.0429899 0.0358848 -0.550626 -0.139922 0.0358848 0.000867665&#x0A;&#x09;&#x09;&#x09;-0.158095 0.0358848 0.706821 -0.148984 -0.0255694 0.000867863&#x0A;&#x09;&#x09;&#x09;0.020925 -0.034451 -0.51537</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703537104</Id>
+		<points > -0.153719 0.0307336 -0.228207 0.130272 0.0273347 0.845733&#x0A;&#x09;&#x09;&#x09;0.15498 0.0272326 0.845733 0.15498 0.0307379 -0.845723&#x0A;&#x09;&#x09;&#x09;-0.153818 0.0314784 -0.58744 0.15498 -0.0296374 -0.842535&#x0A;&#x09;&#x09;&#x09;0.143517 0.0255088 0.845733 0.145784 -0.030747 -0.834782</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703537728</Id>
+		<points > -0.684122 -0.0194792 -0.0394424 0.700556 -0.0145581 -0.0640361&#x0A;&#x09;&#x09;&#x09;0.667984 -0.0185629 0.0447769 -0.678202 -0.021881 0.0278843&#x0A;&#x09;&#x09;&#x09;-0.726567 -0.00223829 -0.00146377 0.715491 0.0191438 0.0659547&#x0A;&#x09;&#x09;&#x09;0.722755 0.00586927 -0.0661782 -0.684526 -0.0193154 0.0394478&#x0A;&#x09;&#x09;&#x09;0.715488 0.01914 0.0659628 -0.68453 -0.0193139 -0.0394496&#x0A;&#x09;&#x09;&#x09;0.700691 -0.0145417 0.0640388 -0.684162 -0.0194631 0.0394469&#x0A;&#x09;&#x09;&#x09;0.714248 -0.0128747 -0.0644206</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703538768</Id>
+		<points > -0.128752 -0.00884603 0.0394521 0.161767 -0.00884603 0.0394521&#x0A;&#x09;&#x09;&#x09;0.155458 0.00839646 0.0393841 -0.170941 0.00839957 -0.0014767&#x0A;&#x09;&#x09;&#x09;0.155457 0.00839963 0.0393774 0.15105 0.00826824 -0.0396324&#x0A;&#x09;&#x09;&#x09;-0.129485 -0.00884603 -0.0396324</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703540224</Id>
+		<points > 0.034245 0.0358844 0.490719 -0.15236 0.0358844 -0.218082&#x0A;&#x09;&#x09;&#x09;-0.161409 -0.0255643 -0.218035 0.0198329 -0.0304809 0.473149&#x0A;&#x09;&#x09;&#x09;0.0362124 0.030836 0.50102 0.0569703 -0.035824 0.474144&#x0A;&#x09;&#x09;&#x09;-0.150838 -0.035824 -0.501159 -0.0623307 -0.035824 -0.438476&#x0A;&#x09;&#x09;&#x09;0.109394 -0.035824 -0.252161 0.131973 -0.035824 -0.172795&#x0A;&#x09;&#x09;&#x09;0.145021 -0.035824 0.466224 0.105177 0.0358844 -0.254978&#x0A;&#x09;&#x09;&#x09;-0.054962 0.0358844 -0.452161 -0.150841 0.0358844 -0.499381&#x0A;&#x09;&#x09;&#x09;0.145094 0.0358844 0.467892 0.036199 -0.0319898 0.50102&#x0A;&#x09;&#x09;&#x09;0.135964 -0.0307329 0.500244 0.15393 -0.0191468 0.500104&#x0A;&#x09;&#x09;&#x09;0.147797 0.0203312 0.500152 0.141033 0.0256072 -0.170119&#x0A;&#x09;&#x09;&#x09;-0.150842 0.0358786 -0.499382 0.154289 -0.022006 0.490503</points>
+	</PxConvexMesh>
+	<PxConvexMesh >
+		<Id >2356703537520</Id>
+		<points > -0.145926 -0.035824 -0.500075 -0.153158 -0.0255602 -0.180251&#x0A;&#x09;&#x09;&#x09;-0.153158 0.0256207 -0.180251 -0.145926 0.0358844 -0.500075&#x0A;&#x09;&#x09;&#x09;0.150746 0.0358844 -0.529493 -0.0749272 0.0358844 -0.538284&#x0A;&#x09;&#x09;&#x09;-0.0113823 0.0358844 0.538429 0.101559 0.0358844 0.399072&#x0A;&#x09;&#x09;&#x09;0.14579 0.0358844 0.295435 -0.0113823 -0.035824 0.538429&#x0A;&#x09;&#x09;&#x09;-0.0749272 -0.035824 -0.538284 0.143198 -0.035824 -0.529787&#x0A;&#x09;&#x09;&#x09;0.0993459 -0.035824 0.401777 -0.10746 -0.0301584 -0.539551&#x0A;&#x09;&#x09;&#x09;-0.107459 0.0302189 -0.539551 0.152278 0.0256173 -0.529434&#x0A;&#x09;&#x09;&#x09;0.154974 -0.025535 0.291044</points>
+	</PxConvexMesh>
+	<PxMaterial >
+		<Id >2356704194672</Id>
+		<DynamicFriction >0.3</DynamicFriction>
+		<StaticFriction >0.3</StaticFriction>
+		<Restitution >0.5</Restitution>
+		<FrictionCombineMode >eAVERAGE</FrictionCombineMode>
+		<RestitutionCombineMode >eAVERAGE</RestitutionCombineMode>
+	</PxMaterial>
+	<PxRigidDynamic >
+		<Id >2356704660784</Id>
+		<Name >c_shard_18</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.29634 0.0416873 2.01463</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703540016</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00448552 -0.000200818 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_18RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.0323685 0.0239224 0.00946641 0.999145 0.0071161 0.000179117 -0.0038563</CMassLocalPose>
+		<Mass >124.641</Mass>
+		<MassSpaceInertiaTensor >0.0468561 0.722129 0.680008</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704655728</Id>
+		<Name >c_shard_19</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.597446 -0.035733 2.01463</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703541888</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00112864 0.00017104 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_19RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.000168408 -0.00220759 0.00410475 0.999989 0.163903 -0.00426997 0.00409083</CMassLocalPose>
+		<Mass >1152.17</Mass>
+		<MassSpaceInertiaTensor >1.16141 83.4507 82.4138</MassSpaceInertiaTensor>
+		<LinearVelocity >1 -3 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704655360</Id>
+		<Name >c_shard_10</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.870214 0.00613302 0.829631</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703536064</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00243879 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_10RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.00118685 0.0503174 0.00273948 0.998729 -0.00737722 0.000169269 0.0498285</CMassLocalPose>
+		<Mass >1785.33</Mass>
+		<MassSpaceInertiaTensor >26.7923 28.2454 2.98048</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704654992</Id>
+		<Name >c_shard_11</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.798737 0.00613302 0.53625</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703540432</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00209548 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_11RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.000178621 0.0277776 -0.000900324 0.999614 0.0121265 0.0001705 -0.0467329</CMassLocalPose>
+		<Mass >9678.64</Mass>
+		<MassSpaceInertiaTensor >852.751 904.891 60.2575</MassSpaceInertiaTensor>
+		<LinearVelocity >1 3 1</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704654624</Id>
+		<Name >c_shard_12</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.493113 0.00613302 0.69237</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703540848</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.000627531 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_12RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-5.13786e-005 -0.00197937 0.000448677 0.999998 -0.00170509 -4.78242e-006 -0.066074</CMassLocalPose>
+		<Mass >13454.1</Mass>
+		<MassSpaceInertiaTensor >1826.32 1914.15 99.2454</MassSpaceInertiaTensor>
+		<LinearVelocity >1 -3 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704654256</Id>
+		<Name >c_shard_13</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.272691 0.00613302 0.716118</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703541472</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 -0.000431183 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_13RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.00205374 0.035786 -0.0173556 0.999207 -0.00648473 0.00110393 0.0606618</CMassLocalPose>
+		<Mass >2604.75</Mass>
+		<MassSpaceInertiaTensor >89.5809 91.5914 4.11239</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704653888</Id>
+		<Name >c_shard_14</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.0953 0.00613302 0.786222</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703536896</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00351988 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_14RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >2.16182e-005 -0.022403 0.000431546 0.999749 -0.0115035 1.15043e-005 -0.0863065</CMassLocalPose>
+		<Mass >14599.9</Mass>
+		<MassSpaceInertiaTensor >2545.22 2635.72 102.907</MassSpaceInertiaTensor>
+		<LinearVelocity >1 2.5 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704653520</Id>
+		<Name >c_shard_15</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.4062 0.00504988 0.782608</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703537312</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00501317 -2.48473e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_15RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >9.24935e-005 6.1792e-005 0.00500884 0.999988 0.00141893 0.000400318 0.0769842</CMassLocalPose>
+		<Mass >37528.1</Mass>
+		<MassSpaceInertiaTensor >6104.81 6248.55 363.195</MassSpaceInertiaTensor>
+		<LinearVelocity >1 4 0</LinearVelocity>
+		<AngularVelocity >0.0174533 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704653152</Id>
+		<Name >c_shard_16</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.725763 0.031051 0.450391</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703543344</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00174497 -0.000149731 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_16RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.0345273 0.00614849 -0.0095268 0.99934 0.287787 0.00189846 0.00159801</CMassLocalPose>
+		<Mass >936.078</Mass>
+		<MassSpaceInertiaTensor >0.750193 93.8586 93.1847</MassSpaceInertiaTensor>
+		<LinearVelocity >1 -3 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704652784</Id>
+		<Name >c_shard_17</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.584726 0.031051 2.01463</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703542304</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00106754 -0.000149731 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_17RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.029247 -0.000679494 -0.0117427 0.999503 0.191508 0.00300995 -0.00410927</CMassLocalPose>
+		<Mass >881.53</Mass>
+		<MassSpaceInertiaTensor >0.811136 63.6546 62.9141</MassSpaceInertiaTensor>
+		<LinearVelocity >1 3.5 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704652416</Id>
+		<Name >c_shard_09</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.984204 0.00613303 0.988618</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703535440</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00298629 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_09RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.007488 -0.0787614 -0.0236644 0.996585 0.00571033 -0.000323373 0.0144268</CMassLocalPose>
+		<Mass >298.768</Mass>
+		<MassSpaceInertiaTensor >0.765379 0.717871 0.19294</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704652048</Id>
+		<Name >c_shard_08</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.552369 0.00613302 1.44612</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703537936</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.000912136 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_08RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.00108981 0.0476872 0.0069345 0.998838 -0.00967066 -0.00039375 0.0651755</CMassLocalPose>
+		<Mass >3739.83</Mass>
+		<MassSpaceInertiaTensor >132.883 140.514 10.5549</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704193984</Id>
+		<Name >c_shard_07</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.804576 0.00613302 1.48108</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703542720</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00212352 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_07RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.000170018 0.00280795 -0.000823695 0.999996 0.00630332 5.64172e-005 0.00660511</CMassLocalPose>
+		<Mass >8880.8</Mass>
+		<MassSpaceInertiaTensor >588.408 640.903 60.0852</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704193616</Id>
+		<Name >c_shard_06</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.05286 0.00613303 1.45356</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703536688</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00331606 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >4294967295 4294967295 4294967295 4294967295</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_06RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.00144537 -0.0464889 -0.00553158 0.998902 0.0144661 -0.000815843 0.0515784</CMassLocalPose>
+		<Mass >4298.02</Mass>
+		<MassSpaceInertiaTensor >195.493 204.182 12.1251</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704193248</Id>
+		<Name >c_shard_05</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.41459 0.00613302 1.93602</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703542928</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00505346 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_05RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.000489463 0.00425173 -0.00399788 0.999983 0.00241335 -0.000278289 0.0434099</CMassLocalPose>
+		<Mass >11310.2</Mass>
+		<MassSpaceInertiaTensor >1075.76 1153.48 86.9915</MassSpaceInertiaTensor>
+		<LinearVelocity >1 3 2</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704192880</Id>
+		<Name >c_shard_04</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.16257 0.00613303 2.15274</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703541680</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.003843 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_04RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.000293093 0.0575529 0.0019532 0.99834 -0.0177359 5.55552e-005 0.0750975</CMassLocalPose>
+		<Mass >3111.12</Mass>
+		<MassSpaceInertiaTensor >101.611 105.77 6.73535</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704192512</Id>
+		<Name >c_shard_03</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.795852 0.00613302 2.17743</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703538560</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00208162 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_03RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.000328368 0.0154318 0.000303011 0.999881 -0.00404494 -8.28756e-006 0.0110479</CMassLocalPose>
+		<Mass >6439.76</Mass>
+		<MassSpaceInertiaTensor >225.525 263.742 43.6899</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704192144</Id>
+		<Name >c_shard_02</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.501497 0.0062205 1.79273</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703538144</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.000667792 -3.04683e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_02RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >2.74071e-005 -0.036371 -0.00116426 0.999338 0.01888 0.000152166 0.140326</CMassLocalPose>
+		<Mass >12089.6</Mass>
+		<MassSpaceInertiaTensor >1553.61 1628.58 85.1314</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704191776</Id>
+		<Name >c_shard_01</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.18881 0.00103637 1.66647</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703537104</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 -0.000834078 -5.56762e-006 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_01RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.0070252 0.01238 -0.0383252 0.999164 0.0636245 0.0142797 -0.310192</CMassLocalPose>
+		<Mass >3465.08</Mass>
+		<MassSpaceInertiaTensor >380.01 395.458 16.1324</MassSpaceInertiaTensor>
+		<LinearVelocity >1 -1.5 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704191408</Id>
+		<Name >c_shard_21</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.757325 -0.035733 0.450391</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703537728</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00189656 0.00017104 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_21RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >-0.0175156 -0.00151511 0.00432962 0.999836 0.158897 -0.00585523 0.00427027</CMassLocalPose>
+		<Mass >1629.05</Mass>
+		<MassSpaceInertiaTensor >1.57821 232.628 231.223</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704191040</Id>
+		<Name >c_shard_20</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.31293 -0.0463693 2.01463</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703538768</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.0045652 0.000222128 0</LocalPose>
+				<SimulationFilterData >4294967295 4294967295 4294967295 4294967295</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_20RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.0332492 -0.0255039 0.00810144 0.999089 0.0100603 9.49293e-005 0.00442419</CMassLocalPose>
+		<Mass >139.289</Mass>
+		<MassSpaceInertiaTensor >0.0515092 0.994339 0.948201</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704190672</Id>
+		<Name >c_shard_23</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -1.10032 0.00613302 2.01188</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703540224</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 0.00354402 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_23RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >0.00032776 0.0960286 -0.00232357 0.995376 0.0163369 0.000195766 -0.00925171</CMassLocalPose>
+		<Mass >6885.6</Mass>
+		<MassSpaceInertiaTensor >451.71 476.208 30.1928</MassSpaceInertiaTensor>
+		<LinearVelocity >1 0 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+	<PxRigidDynamic >
+		<Id >2356704190304</Id>
+		<Name >c_shard_22</Name>
+		<ActorFlags >eVISUALIZATION</ActorFlags>
+		<DominanceGroup >0</DominanceGroup>
+		<OwnerClient >0</OwnerClient>
+		<GlobalPose >0 0 0 1 -0.188806 0.00613302 0.537159</GlobalPose>
+		<Shapes >
+			<PxShape >
+				<Geometry >
+					<PxConvexMeshGeometry >
+						<Scale >
+							<Scale >1 1 1</Scale>
+							<Rotation >0 0 0 1</Rotation>
+						</Scale>
+						<ConvexMesh >2356703537520</ConvexMesh>
+					</PxConvexMeshGeometry>
+				</Geometry>
+				<LocalPose >0 0 0 1 -0.000834097 -3.00459e-005 0</LocalPose>
+				<SimulationFilterData >131074 1 0 0</SimulationFilterData>
+				<QueryFilterData >0 0 0 0</QueryFilterData>
+				<Materials >
+					<PxMaterialRef >2356704194672</PxMaterialRef>
+				</Materials>
+				<ContactOffset >0.000212891</ContactOffset>
+				<RestOffset >0</RestOffset>
+				<Flags >eSIMULATION_SHAPE|eSCENE_QUERY_SHAPE|eVISUALIZATION</Flags>
+				<Name >c_shard_22RigidBodyShape1</Name>
+			</PxShape>
+		</Shapes>
+		<CMassLocalPose >4.55042e-005 0.0249686 0.00151626 0.999687 0.0135568 0.000135622 -0.0851428</CMassLocalPose>
+		<Mass >9040.34</Mass>
+		<MassSpaceInertiaTensor >688.704 738.253 57.097</MassSpaceInertiaTensor>
+		<LinearVelocity >1 -5 0</LinearVelocity>
+		<AngularVelocity >0 0.0174533 0</AngularVelocity>
+		<MinCCDAdvanceCoefficient >0.15</MinCCDAdvanceCoefficient>
+		<MaxDepenetrationVelocity >1e+032</MaxDepenetrationVelocity>
+		<LinearDamping >0</LinearDamping>
+		<AngularDamping >2.9</AngularDamping>
+		<MaxAngularVelocity >7</MaxAngularVelocity>
+		<SleepThreshold >5e-007</SleepThreshold>
+		<StabilizationThreshold >24.059</StabilizationThreshold>
+		<WakeCounter >0.4</WakeCounter>
+		<SolverIterationCounts >
+			<minPositionIters >8</minPositionIters>
+			<minVelocityIters >4</minVelocityIters>
+		</SolverIterationCounts>
+		<ContactReportThreshold >3.40282e+038</ContactReportThreshold>
+	</PxRigidDynamic>
+</PhysX30Collection>

@@ -1,0 +1,1337 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_mesh_0"
+		node = "g_unit_73e1088b_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_73e1088b_0"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_unit_73e1088b_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_73e1088b_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_1"
+		node = "g_unit_73e1088b_1"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_1"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_2"
+		node = "g_unit_73e1088b_2"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_2"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_3"
+		node = "g_unit_73e1088b_3"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_3"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_4"
+		node = "g_unit_73e1088b_4"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_4"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_5"
+		node = "g_unit_73e1088b_5"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_5"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_6"
+		node = "g_unit_73e1088b_6"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_6"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_7"
+		node = "g_unit_73e1088b_7"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_7"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_8"
+		node = "g_unit_73e1088b_8"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_8"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_9"
+		node = "g_unit_73e1088b_9"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_9"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_10"
+		node = "g_unit_73e1088b_10"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_10"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_11"
+		node = "g_unit_73e1088b_11"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_11"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_12"
+		node = "g_unit_73e1088b_12"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_12"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_13"
+		node = "g_unit_73e1088b_13"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_13"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_14"
+		node = "g_unit_73e1088b_14"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_14"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_15"
+		node = "g_unit_73e1088b_15"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_15"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_16"
+		node = "g_unit_73e1088b_16"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_16"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_17"
+		node = "g_unit_73e1088b_17"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_17"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_18"
+		node = "g_unit_73e1088b_18"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_18"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_19"
+		node = "g_unit_73e1088b_19"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_19"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_20"
+		node = "g_unit_73e1088b_20"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_20"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_21"
+		node = "g_unit_73e1088b_21"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_21"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_22"
+		node = "g_unit_73e1088b_22"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_22"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_23"
+		node = "g_unit_73e1088b_23"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_23"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_24"
+		node = "g_unit_73e1088b_24"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_24"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_25"
+		node = "g_unit_73e1088b_25"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_25"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_26"
+		node = "g_unit_73e1088b_26"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_26"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_27"
+		node = "g_unit_73e1088b_27"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_27"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_28"
+		node = "g_unit_73e1088b_28"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_28"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_29"
+		node = "g_unit_73e1088b_29"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_29"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_30"
+		node = "g_unit_73e1088b_30"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_30"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_31"
+		node = "g_unit_73e1088b_31"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_31"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_32"
+		node = "g_unit_73e1088b_32"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_32"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_33"
+		node = "g_unit_73e1088b_33"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_33"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_34"
+		node = "g_unit_73e1088b_34"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_34"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_35"
+		node = "g_unit_73e1088b_35"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_35"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_36"
+		node = "g_unit_73e1088b_36"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_36"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_37"
+		node = "g_unit_73e1088b_37"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_37"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_38"
+		node = "g_unit_73e1088b_38"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_38"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_39"
+		node = "g_unit_73e1088b_39"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_39"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_40"
+		node = "g_unit_73e1088b_40"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_40"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_41"
+		node = "g_unit_73e1088b_41"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_41"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_42"
+		node = "g_unit_73e1088b_42"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_42"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_43"
+		node = "g_unit_73e1088b_43"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_43"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_44"
+		node = "g_unit_73e1088b_44"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_44"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_45"
+		node = "g_unit_73e1088b_45"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_45"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_46"
+		node = "g_unit_73e1088b_46"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_46"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_47"
+		node = "g_unit_73e1088b_47"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_47"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_48"
+		node = "g_unit_73e1088b_48"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_48"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_49"
+		node = "g_unit_73e1088b_49"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_49"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_50"
+		node = "g_unit_73e1088b_50"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_50"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_51"
+		node = "g_unit_73e1088b_51"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_51"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_52"
+		node = "g_unit_73e1088b_52"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_52"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_53"
+		node = "g_unit_73e1088b_53"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_53"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_54"
+		node = "g_unit_73e1088b_54"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_54"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_55"
+		node = "g_unit_73e1088b_55"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_55"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_56"
+		node = "g_unit_73e1088b_56"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_56"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_57"
+		node = "g_unit_73e1088b_57"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_57"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_58"
+		node = "g_unit_73e1088b_58"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_58"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_59"
+		node = "g_unit_73e1088b_59"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_59"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_60"
+		node = "g_unit_73e1088b_60"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_60"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_61"
+		node = "g_unit_73e1088b_61"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_61"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_62"
+		node = "g_unit_73e1088b_62"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_62"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_63"
+		node = "g_unit_73e1088b_63"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_63"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_64"
+		node = "g_unit_73e1088b_64"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_64"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_65"
+		node = "g_unit_73e1088b_65"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_65"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_66"
+		node = "g_unit_73e1088b_66"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_66"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_67"
+		node = "g_unit_73e1088b_67"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_67"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_68"
+		node = "g_unit_73e1088b_68"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_68"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_69"
+		node = "g_unit_73e1088b_69"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_69"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_70"
+		node = "g_unit_73e1088b_70"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_70"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_71"
+		node = "g_unit_73e1088b_71"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_71"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_72"
+		node = "g_unit_73e1088b_72"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_72"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_73"
+		node = "g_unit_73e1088b_73"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_73"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_74"
+		node = "g_unit_73e1088b_74"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_74"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_75"
+		node = "g_unit_73e1088b_75"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_75"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_76"
+		node = "g_unit_73e1088b_76"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_76"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_77"
+		node = "g_unit_73e1088b_77"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_77"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_78"
+		node = "g_unit_73e1088b_78"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_78"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_79"
+		node = "g_unit_73e1088b_79"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_79"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_80"
+		node = "g_unit_73e1088b_80"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_80"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_81"
+		node = "g_unit_73e1088b_81"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_81"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_82"
+		node = "g_unit_73e1088b_82"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_82"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_83"
+		node = "g_unit_73e1088b_83"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_83"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_84"
+		node = "g_unit_73e1088b_84"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_84"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_85"
+		node = "g_unit_73e1088b_85"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_85"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_86"
+		node = "g_unit_73e1088b_86"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_86"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+	{
+		enabled = false
+		mass = 1
+		name = "g_unit_73e1088b_87"
+		node = "g_unit_73e1088b_87"
+		shapes = [
+			{
+				material = "wood"
+				shape = "g_unit_73e1088b_87"
+				template = "minor"
+				type = "convex_computed"
+			}
+		]
+		template = "dynamic"
+	}
+]

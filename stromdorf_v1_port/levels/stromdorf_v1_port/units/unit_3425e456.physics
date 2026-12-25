@@ -44,4 +44,19 @@ actors = [
 		]
 		template = "static"
 	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_interaction"
+		node = "g_unit_3425e456_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_3425e456_1"
+				template = "interact_collision_shape"
+				type = "box"
+			}
+		]
+		template = "static"
+	}
 ]

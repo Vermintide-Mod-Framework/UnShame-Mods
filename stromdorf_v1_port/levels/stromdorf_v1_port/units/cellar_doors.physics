@@ -1,0 +1,62 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_door_01"
+		node = "c_door_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_door_01"
+				template = "destructible_collision"
+				type = "box"
+			}
+		]
+		template = "keyframed"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_door_02"
+		node = "c_door_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_door_02"
+				template = "destructible_collision"
+				type = "box"
+			}
+		]
+		template = "keyframed"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "g_generic_cellar_door_interactable_01_door_01"
+		node = "g_generic_cellar_door_interactable_01_door_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_generic_cellar_door_interactable_01_door_01"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "keyframed"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "g_generic_cellar_door_interactable_01_door_02"
+		node = "g_generic_cellar_door_interactable_01_door_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_generic_cellar_door_interactable_01_door_02"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "keyframed"
+	}
+]

@@ -1,0 +1,713 @@
+nodes = [
+	{
+		id = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+		out_events = {
+			out = [
+				{
+					event = 2
+					id = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30:2"
+					node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				}
+			]
+		}
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		id = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+		in_event_index = [
+			"Client Hot Join"
+			"Client State Changed"
+			"Create"
+			"Set False"
+			"Set In Value"
+			"Set True"
+		]
+		in_variables = {
+			client_hot_join_event = {
+				type = "string"
+			}
+			client_state_changed_event = {
+				type = "string"
+			}
+			in_value = {
+				type = "bool"
+			}
+			is_game_object = {
+				type = "bool"
+			}
+			state_name = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		out_event_index = [
+			"Changed"
+			"Created"
+			"Set"
+		]
+		out_events = {
+			changed = [
+				{
+					event = 0
+					id = "dfc10d2c-8071-503a-9554-f32a65e12de5:0"
+					node = "dfc10d2c-8071-503a-9554-f32a65e12de5"
+				}
+			]
+			set = [
+				{
+					event = 0
+					id = "2ec4229b-1cd1-568d-ad6f-71e97671db41:0"
+					node = "2ec4229b-1cd1-568d-ad6f-71e97671db41"
+				}
+			]
+		}
+		out_variables = {
+			out_value = {
+				type = "bool"
+			}
+		}
+		type = "flow_subroutine"
+		variable_values = {
+			client_hot_join_event = "lua_state_hot_join"
+			client_state_changed_event = "lua_state_change"
+			flow = "subflow/networked_boolean"
+			in_value = true
+			state_name = "interaction"
+		}
+	}
+	{
+		id = "0573f07f-6045-5b48-a09c-7fa59b8224fd"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30:0"
+					node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_hot_join"
+		}
+	}
+	{
+		id = "3440e2d8-e5e9-5be9-812f-1bd1331f3bd6"
+		out_events = {
+			out = [
+				{
+					event = 1
+					id = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30:1"
+					node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_change"
+		}
+	}
+	{
+		id = "dfc10d2c-8071-503a-9554-f32a65e12de5"
+		in_variables = {
+			a = {
+				node = "ae0a008e-f48d-5aeb-ba5e-16f31d64c7f4"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "a6eae730-e37f-539f-8e53-424180aa8150:0"
+					node = "a6eae730-e37f-539f-8e53-424180aa8150"
+				}
+				{
+					event = 0
+					id = "ded79d1a-9efc-5802-b28b-283660cc9226:0"
+					node = "ded79d1a-9efc-5802-b28b-283660cc9226"
+				}
+				{
+					event = 0
+					id = "d6dbdf99-35cf-530c-a2bd-afd1b6e0a70b:0"
+					node = "d6dbdf99-35cf-530c-a2bd-afd1b6e0a70b"
+				}
+			]
+			unequal = [
+				{
+					event = 0
+					id = "e229f4ad-972a-5a1d-85c8-8e1561149b61:0"
+					node = "e229f4ad-972a-5a1d-85c8-8e1561149b61"
+				}
+				{
+					event = 0
+					id = "9a55e147-1a33-54a2-9445-dbca66b0edb0:0"
+					node = "9a55e147-1a33-54a2-9445-dbca66b0edb0"
+				}
+				{
+					event = 0
+					id = "d612c1cd-6889-50d3-95c8-0f2caa94b416:0"
+					node = "d612c1cd-6889-50d3-95c8-0f2caa94b416"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "ae0a008e-f48d-5aeb-ba5e-16f31d64c7f4"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "2ec4229b-1cd1-568d-ad6f-71e97671db41"
+		in_variables = {
+			a = {
+				node = "ca13d838-c7c1-545f-8bd1-4e8058d410c2"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			unequal = [
+				{
+					event = 0
+					id = "1f68b696-aab0-5133-bbe6-4d1f52281303:0"
+					node = "1f68b696-aab0-5133-bbe6-4d1f52281303"
+				}
+				{
+					event = 0
+					id = "34ec173b-76dc-599f-9ed8-be709c7d5492:0"
+					node = "34ec173b-76dc-599f-9ed8-be709c7d5492"
+				}
+				{
+					event = 0
+					id = "9b5b51c1-e3e6-582a-9f9f-652f1fe65404:0"
+					node = "9b5b51c1-e3e6-582a-9f9f-652f1fe65404"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "ca13d838-c7c1-545f-8bd1-4e8058d410c2"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "a6851936-0557-5b21-8e28-e42f60d343a7"
+		out_events = {
+			out = [
+				{
+					event = 5
+					id = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30:5"
+					node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "enable_interaction"
+		}
+	}
+	{
+		id = "a74defcc-f81b-5f2b-927f-8c8697289dfc"
+		out_events = {
+			out = [
+				{
+					event = 3
+					id = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30:3"
+					node = "bb06553e-d1d3-5d64-b29a-472b6e4bdc30"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "disable_interaction"
+		}
+	}
+	{
+		id = "eb676f06-2851-56ae-af96-1fc2065fb7ae"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "205cf117-dd03-50e1-b064-c45a6adabe65:0"
+					node = "205cf117-dd03-50e1-b064-c45a6adabe65"
+				}
+				{
+					event = 0
+					id = "96deba97-00c9-52d7-bcbd-c694b5b30664:0"
+					node = "96deba97-00c9-52d7-bcbd-c694b5b30664"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_interaction_stopped_smartobject_SUCCESS"
+		}
+	}
+	{
+		flow_nodes_resource = "core/wwise/wwise"
+		id = "205cf117-dd03-50e1-b064-c45a6adabe65"
+		in_variables = {
+			existing_source_id = {
+				type = "float"
+			}
+			name = {
+				type = "string"
+			}
+			position = {
+				type = "vector3"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+			unit_node = {
+				type = "string"
+			}
+			use_occlusion = {
+				type = "bool"
+			}
+		}
+		name = "Wwise Trigger Event"
+		query = false
+		return_values = [
+			{
+				name = "playing_id"
+				type = "float"
+			}
+			{
+				name = "source_id"
+				type = "float"
+			}
+		]
+		type = "custom_script_node"
+		variable_values = {
+			name = "Play_emitter_generic_lever"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "position"
+				type = "vector3"
+			}
+			{
+				name = "name"
+				type = "string"
+			}
+			{
+				name = "existing_source_id"
+				type = "float"
+			}
+			{
+				name = "unit_node"
+				type = "string"
+			}
+			{
+				name = "use_occlusion"
+				type = "bool"
+			}
+		]
+	}
+	{
+		id = "96deba97-00c9-52d7-bcbd-c694b5b30664"
+		type = "level_flow_event"
+		variable_values = {
+			event = "interact_success"
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/script_data_set_bool"
+		id = "a6eae730-e37f-539f-8e53-424180aa8150"
+		in_variables = {
+			scriptdata = {
+				type = "string"
+			}
+			table = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+			value = {
+				type = "bool"
+			}
+		}
+		name = "Set Script Data - Boolean"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			scriptdata = "interaction_enabled"
+			value = true
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "scriptdata"
+				type = "string"
+			}
+			{
+				name = "table"
+				type = "string"
+			}
+			{
+				name = "value"
+				type = "bool"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "ded79d1a-9efc-5802-b28b-283660cc9226"
+		in_variables = {
+			color = {
+				type = "string"
+			}
+			method = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Change Outline Params"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			method = "within_distance"
+		}
+		variables = [
+			{
+				name = "color"
+				type = "string"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "method"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "d6dbdf99-35cf-530c-a2bd-afd1b6e0a70b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_interaction"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/script_data_set_bool"
+		id = "e229f4ad-972a-5a1d-85c8-8e1561149b61"
+		in_variables = {
+			scriptdata = {
+				type = "string"
+			}
+			table = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+			value = {
+				type = "bool"
+			}
+		}
+		name = "Set Script Data - Boolean"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			scriptdata = "interaction_enabled"
+			value = false
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "scriptdata"
+				type = "string"
+			}
+			{
+				name = "table"
+				type = "string"
+			}
+			{
+				name = "value"
+				type = "bool"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "9a55e147-1a33-54a2-9445-dbca66b0edb0"
+		in_variables = {
+			color = {
+				type = "string"
+			}
+			method = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Change Outline Params"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			method = "never"
+		}
+		variables = [
+			{
+				name = "color"
+				type = "string"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "method"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d612c1cd-6889-50d3-95c8-0f2caa94b416"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_interaction"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/script_data_set_bool"
+		id = "1f68b696-aab0-5133-bbe6-4d1f52281303"
+		in_variables = {
+			scriptdata = {
+				type = "string"
+			}
+			table = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+			value = {
+				type = "bool"
+			}
+		}
+		name = "Set Script Data - Boolean"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			scriptdata = "interaction_enabled"
+			value = false
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "scriptdata"
+				type = "string"
+			}
+			{
+				name = "table"
+				type = "string"
+			}
+			{
+				name = "value"
+				type = "bool"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "global"
+		id = "34ec173b-76dc-599f-9ed8-be709c7d5492"
+		in_variables = {
+			color = {
+				type = "string"
+			}
+			method = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Change Outline Params"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			method = "never"
+		}
+		variables = [
+			{
+				name = "color"
+				type = "string"
+			}
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "method"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "9b5b51c1-e3e6-582a-9f9f-652f1fe65404"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "8e985de8-8f65-5026-b95d-cf4f07b6b25b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_interaction"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+]

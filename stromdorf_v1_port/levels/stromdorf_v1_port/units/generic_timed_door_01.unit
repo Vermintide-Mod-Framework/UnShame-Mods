@@ -1,0 +1,43 @@
+data = {
+	gwnavgenexcluded = true
+	umbra_dynamic = true
+}
+lod = [
+	{
+		bounding_volume = "g_generic_timed_door_01"
+		name = "lod"
+		orientation = "g_generic_timed_door_01"
+		steps = [
+			{
+				renderables = [
+					"g_generic_timed_door_01"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_3d1d4958 = "units/materials/g/generic_floor_wood_planks_01"
+	m_402af942 = "units/materials/g/generic_floor_wood_planks_01"
+}
+mesh = "levels/stromdorf_v1_port/units/generic_timed_door_01"
+renderables = {
+	g_generic_timed_door_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

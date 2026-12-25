@@ -1,3 +1,6 @@
+data = {
+	umbra_dynamic = true
+}
 lod = [
 	{
 		bounding_volume = "g_unit_81392cab_0"
@@ -99,4 +102,10 @@ renderables = {
 		umbra_updated = true
 		viewport_visible = true
 	}
+}
+visibility_groups = {
+	whole = [
+		"g_unit_81392cab_0"
+		"g_unit_81392cab_1"
+	]
 }

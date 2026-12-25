@@ -1,0 +1,3158 @@
+nodes = [
+	{
+		id = "db79de2f-b468-5931-be66-026997dcc949"
+		out_events = {
+			out = [
+				{
+					event = 2
+					id = "7aca1179-5588-56c1-be33-51c7d1e6d686:2"
+					node = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+				}
+				{
+					event = 0
+					id = "5a222313-5910-5d73-90b1-f4e83b4c1170:0"
+					node = "5a222313-5910-5d73-90b1-f4e83b4c1170"
+				}
+			]
+		}
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		id = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+		in_event_index = [
+			"Client Hot Join"
+			"Client State Changed"
+			"Create"
+			"Set False"
+			"Set In Value"
+			"Set True"
+		]
+		in_variables = {
+			client_hot_join_event = {
+				type = "string"
+			}
+			client_state_changed_event = {
+				type = "string"
+			}
+			in_value = {
+				type = "bool"
+			}
+			is_game_object = {
+				type = "bool"
+			}
+			state_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		out_event_index = [
+			"Changed"
+			"Created"
+			"Set"
+		]
+		out_events = {
+			changed = [
+				{
+					event = 0
+					id = "843daf14-827f-503d-95f9-634baf90bb0b:0"
+					node = "843daf14-827f-503d-95f9-634baf90bb0b"
+				}
+			]
+			set = [
+				{
+					event = 0
+					id = "2cd20722-512c-5e67-a06a-95cfb307d03c:0"
+					node = "2cd20722-512c-5e67-a06a-95cfb307d03c"
+				}
+			]
+		}
+		out_variables = {
+			out_value = {
+				type = "bool"
+			}
+		}
+		type = "flow_subroutine"
+		variable_values = {
+			client_hot_join_event = "lua_state_hot_join"
+			client_state_changed_event = "lua_state_change"
+			flow = "subflow/networked_boolean"
+			in_value = false
+			state_name = "state"
+		}
+	}
+	{
+		id = "b37f8edd-7192-5d9f-b209-f85067800d8c"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "7aca1179-5588-56c1-be33-51c7d1e6d686:0"
+					node = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_hot_join"
+		}
+	}
+	{
+		id = "a3b12b98-7861-5d1b-8488-23652bb4116e"
+		out_events = {
+			out = [
+				{
+					event = 1
+					id = "7aca1179-5588-56c1-be33-51c7d1e6d686:1"
+					node = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_change"
+		}
+	}
+	{
+		id = "843daf14-827f-503d-95f9-634baf90bb0b"
+		in_variables = {
+			a = {
+				node = "bc0b4860-144d-5ca5-a71e-0ad44a751fb7"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "e6dafd22-3080-5f02-b082-94ddb0e9bed0:0"
+					node = "e6dafd22-3080-5f02-b082-94ddb0e9bed0"
+				}
+				{
+					event = 0
+					id = "ec1eee56-7d96-550c-9038-09e69699d61d:0"
+					node = "ec1eee56-7d96-550c-9038-09e69699d61d"
+				}
+				{
+					event = 0
+					id = "4fbf819f-a579-5b1f-b2ad-5296830dc721:0"
+					node = "4fbf819f-a579-5b1f-b2ad-5296830dc721"
+				}
+				{
+					event = 0
+					id = "19a0639c-301f-5111-83ce-64b4c5375282:0"
+					node = "19a0639c-301f-5111-83ce-64b4c5375282"
+				}
+				{
+					event = 0
+					id = "b66932db-23bd-5ca2-8496-77b658616bc0:0"
+					node = "b66932db-23bd-5ca2-8496-77b658616bc0"
+				}
+				{
+					event = 0
+					id = "b4a1dac9-3773-55c6-9eee-fb5429c52825:0"
+					node = "b4a1dac9-3773-55c6-9eee-fb5429c52825"
+				}
+				{
+					event = 0
+					id = "8e34eee0-8d03-5373-afa2-e013e98fd337:0"
+					node = "8e34eee0-8d03-5373-afa2-e013e98fd337"
+				}
+				{
+					event = 0
+					id = "85f63dec-62c7-5004-816d-1fee2c1f9e59:0"
+					node = "85f63dec-62c7-5004-816d-1fee2c1f9e59"
+				}
+				{
+					event = 0
+					id = "affb29d6-1e1a-5377-8d81-f60eef8b2f7e:0"
+					node = "affb29d6-1e1a-5377-8d81-f60eef8b2f7e"
+				}
+				{
+					event = 0
+					id = "22bd48c3-bf42-53b4-8f33-c14d2f2b86fa:0"
+					node = "22bd48c3-bf42-53b4-8f33-c14d2f2b86fa"
+				}
+				{
+					event = 0
+					id = "7ccafbf8-f7f4-567f-8cf6-63d3cfed99d8:0"
+					node = "7ccafbf8-f7f4-567f-8cf6-63d3cfed99d8"
+				}
+				{
+					event = 0
+					id = "c4ea44ba-5462-5da7-85d8-31994a38d9c3:0"
+					node = "c4ea44ba-5462-5da7-85d8-31994a38d9c3"
+				}
+				{
+					event = 0
+					id = "df4bf33e-11fe-5b56-b7c4-145d77b0ce1e:0"
+					node = "df4bf33e-11fe-5b56-b7c4-145d77b0ce1e"
+				}
+				{
+					event = 0
+					id = "f0c053ea-aca7-5c6b-89df-4caf70f27374:0"
+					node = "f0c053ea-aca7-5c6b-89df-4caf70f27374"
+				}
+				{
+					event = 0
+					id = "97097aa5-68d2-5c80-827c-be6b05df5b64:0"
+					node = "97097aa5-68d2-5c80-827c-be6b05df5b64"
+				}
+				{
+					event = 0
+					id = "5b701f0e-ae0a-532e-bec0-fc0f86c36e7a:0"
+					node = "5b701f0e-ae0a-532e-bec0-fc0f86c36e7a"
+				}
+				{
+					event = 0
+					id = "097d4276-38c0-5f77-aff1-b0569ca6934b:0"
+					node = "097d4276-38c0-5f77-aff1-b0569ca6934b"
+				}
+				{
+					event = 0
+					id = "d1651c79-214a-59ea-b41b-3644346ce485:0"
+					node = "d1651c79-214a-59ea-b41b-3644346ce485"
+				}
+				{
+					event = 0
+					id = "28035c9d-905f-5cbb-b805-ccbeec2425e9:0"
+					node = "28035c9d-905f-5cbb-b805-ccbeec2425e9"
+				}
+				{
+					event = 0
+					id = "0a956031-a0c8-5f70-bc8e-ddab78249b1f:0"
+					node = "0a956031-a0c8-5f70-bc8e-ddab78249b1f"
+				}
+				{
+					event = 0
+					id = "224b3f42-0563-5b72-97eb-5c9438cbcf66:0"
+					node = "224b3f42-0563-5b72-97eb-5c9438cbcf66"
+				}
+				{
+					event = 0
+					id = "22d978d4-8fb8-5984-bb15-0c67e2f214f8:0"
+					node = "22d978d4-8fb8-5984-bb15-0c67e2f214f8"
+				}
+				{
+					event = 0
+					id = "22d36d81-a641-5b30-ae20-2ff5029e8ce8:0"
+					node = "22d36d81-a641-5b30-ae20-2ff5029e8ce8"
+				}
+				{
+					event = 0
+					id = "ad3652b7-d7bb-5e69-9689-2d6a75f8b794:0"
+					node = "ad3652b7-d7bb-5e69-9689-2d6a75f8b794"
+				}
+				{
+					event = 0
+					id = "9024ebb1-b114-5993-bcad-6edd8fcff1a6:0"
+					node = "9024ebb1-b114-5993-bcad-6edd8fcff1a6"
+				}
+				{
+					event = 0
+					id = "edcf5500-6113-5435-a1f4-9cd2cb47e831:0"
+					node = "edcf5500-6113-5435-a1f4-9cd2cb47e831"
+				}
+				{
+					event = 0
+					id = "a4f74a85-2505-5ae4-9e00-fa4de3b75f6d:0"
+					node = "a4f74a85-2505-5ae4-9e00-fa4de3b75f6d"
+				}
+				{
+					event = 0
+					id = "bed66c9c-d033-51a9-b8f7-46e80fb4299e:0"
+					node = "bed66c9c-d033-51a9-b8f7-46e80fb4299e"
+				}
+				{
+					event = 0
+					id = "2264c405-8965-595b-a037-3d251d36b83b:0"
+					node = "2264c405-8965-595b-a037-3d251d36b83b"
+				}
+				{
+					event = 0
+					id = "15e62696-712b-5927-9fd6-42dc51923e9e:0"
+					node = "15e62696-712b-5927-9fd6-42dc51923e9e"
+				}
+				{
+					event = 0
+					id = "cc9ba0a2-8ada-5a4d-882d-ad63922ea40f:0"
+					node = "cc9ba0a2-8ada-5a4d-882d-ad63922ea40f"
+				}
+				{
+					event = 0
+					id = "97f1ff7c-91de-5ec1-908a-5e9cf3e4ea60:0"
+					node = "97f1ff7c-91de-5ec1-908a-5e9cf3e4ea60"
+				}
+				{
+					event = 0
+					id = "ce4a2422-5c11-5363-a68d-79fbb3ec40fe:0"
+					node = "ce4a2422-5c11-5363-a68d-79fbb3ec40fe"
+				}
+				{
+					event = 0
+					id = "5a23c2d7-ff5b-5cbb-b176-a36a29830022:0"
+					node = "5a23c2d7-ff5b-5cbb-b176-a36a29830022"
+				}
+				{
+					event = 0
+					id = "2be0e2a9-c16c-5a24-9fe5-b02d74de8bd0:0"
+					node = "2be0e2a9-c16c-5a24-9fe5-b02d74de8bd0"
+				}
+				{
+					event = 0
+					id = "90343f13-e179-5b00-a1e0-d100089df5bb:0"
+					node = "90343f13-e179-5b00-a1e0-d100089df5bb"
+				}
+				{
+					event = 0
+					id = "b79a9efd-ae97-50e1-9c54-6a6318082fbb:0"
+					node = "b79a9efd-ae97-50e1-9c54-6a6318082fbb"
+				}
+				{
+					event = 0
+					id = "3297d671-1f75-5f78-990d-2effc5ee436c:0"
+					node = "3297d671-1f75-5f78-990d-2effc5ee436c"
+				}
+				{
+					event = 0
+					id = "8269e71f-593c-5031-8c33-f2bd3fe20bde:0"
+					node = "8269e71f-593c-5031-8c33-f2bd3fe20bde"
+				}
+				{
+					event = 0
+					id = "ea699043-1068-5fce-8f73-59f2fceeeaca:0"
+					node = "ea699043-1068-5fce-8f73-59f2fceeeaca"
+				}
+				{
+					event = 0
+					id = "b9f00c41-89be-5d64-a01a-8f3afcff531d:0"
+					node = "b9f00c41-89be-5d64-a01a-8f3afcff531d"
+				}
+				{
+					event = 0
+					id = "5256ca7b-b701-587b-ba48-ccab97f9e0d4:0"
+					node = "5256ca7b-b701-587b-ba48-ccab97f9e0d4"
+				}
+				{
+					event = 0
+					id = "9f504228-4c55-568e-8e0b-d023d0a4aa50:0"
+					node = "9f504228-4c55-568e-8e0b-d023d0a4aa50"
+				}
+				{
+					event = 0
+					id = "2eac940f-4e9c-59c9-b761-8d72ba92c150:0"
+					node = "2eac940f-4e9c-59c9-b761-8d72ba92c150"
+				}
+				{
+					event = 0
+					id = "01a23d3a-22e5-59a0-8c8a-0190209ee7cb:0"
+					node = "01a23d3a-22e5-59a0-8c8a-0190209ee7cb"
+				}
+				{
+					event = 0
+					id = "1d453726-f61a-59c8-8d70-902985269f5f:0"
+					node = "1d453726-f61a-59c8-8d70-902985269f5f"
+				}
+				{
+					event = 0
+					id = "c0856ddc-ccde-522e-b373-ba8148362a61:0"
+					node = "c0856ddc-ccde-522e-b373-ba8148362a61"
+				}
+				{
+					event = 0
+					id = "17495bf5-306a-5734-b420-39b8ad1698a9:0"
+					node = "17495bf5-306a-5734-b420-39b8ad1698a9"
+				}
+				{
+					event = 0
+					id = "5720886e-3980-5348-acd9-6b652ef46bdb:0"
+					node = "5720886e-3980-5348-acd9-6b652ef46bdb"
+				}
+				{
+					event = 0
+					id = "551cd754-3138-531a-be4e-9639e9759a33:0"
+					node = "551cd754-3138-531a-be4e-9639e9759a33"
+				}
+				{
+					event = 0
+					id = "e086bc26-40c8-5011-976b-01cd902e2699:0"
+					node = "e086bc26-40c8-5011-976b-01cd902e2699"
+				}
+				{
+					event = 0
+					id = "1813f972-08ee-5bd2-b3d2-0b92b04b310e:0"
+					node = "1813f972-08ee-5bd2-b3d2-0b92b04b310e"
+				}
+				{
+					event = 0
+					id = "c06e69f4-5682-5971-8bd8-abc25faf37f2:0"
+					node = "c06e69f4-5682-5971-8bd8-abc25faf37f2"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "bc0b4860-144d-5ca5-a71e-0ad44a751fb7"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "2cd20722-512c-5e67-a06a-95cfb307d03c"
+		in_variables = {
+			a = {
+				node = "92a92a6b-8399-54b4-9da1-45e7f2bca89c"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "82de759a-76ea-5711-8d3a-40f4105c44f2:0"
+					node = "82de759a-76ea-5711-8d3a-40f4105c44f2"
+				}
+				{
+					event = 0
+					id = "25107e07-64d5-556f-ace6-004f254286cd:0"
+					node = "25107e07-64d5-556f-ace6-004f254286cd"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "92a92a6b-8399-54b4-9da1-45e7f2bca89c"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "54e6687c-b034-53fc-a664-af393a6cb2b9"
+		out_events = {
+			out = [
+				{
+					event = 5
+					id = "7aca1179-5588-56c1-be33-51c7d1e6d686:5"
+					node = "7aca1179-5588-56c1-be33-51c7d1e6d686"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "force_destroy"
+		}
+	}
+	{
+		id = "e6dafd22-3080-5f02-b082-94ddb0e9bed0"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "whole"
+			visible = false
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "ec1eee56-7d96-550c-9038-09e69699d61d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_generic_wood_door_interactable_01"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		id = "4fbf819f-a579-5b1f-b2ad-5296830dc721"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "destroyed"
+			visible = true
+		}
+	}
+	{
+		id = "19a0639c-301f-5111-83ce-64b4c5375282"
+		in_variables = {
+			time = {
+				type = "float"
+			}
+		}
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "bbba6738-73d7-5925-a614-415ddd56773d:0"
+					node = "bbba6738-73d7-5925-a614-415ddd56773d"
+				}
+				{
+					event = 0
+					id = "cfb162bf-82d8-5c04-b424-a102698219a0:0"
+					node = "cfb162bf-82d8-5c04-b424-a102698219a0"
+				}
+				{
+					event = 0
+					id = "b99c4a85-46a7-5c9b-9735-1c77a5d3545d:0"
+					node = "b99c4a85-46a7-5c9b-9735-1c77a5d3545d"
+				}
+				{
+					event = 0
+					id = "1de792e9-ce36-5eb1-8599-492c9174fe67:0"
+					node = "1de792e9-ce36-5eb1-8599-492c9174fe67"
+				}
+				{
+					event = 0
+					id = "23f84e8c-ffe1-5dfa-8032-d7ed7b80cfe8:0"
+					node = "23f84e8c-ffe1-5dfa-8032-d7ed7b80cfe8"
+				}
+				{
+					event = 0
+					id = "4b38d800-97fd-5282-a9bb-d198f8cbe6e4:0"
+					node = "4b38d800-97fd-5282-a9bb-d198f8cbe6e4"
+				}
+				{
+					event = 0
+					id = "e5a5f7d9-d853-5dff-9815-6387beecfca3:0"
+					node = "e5a5f7d9-d853-5dff-9815-6387beecfca3"
+				}
+				{
+					event = 0
+					id = "31d47623-c70f-565b-9563-d8f845a9ec47:0"
+					node = "31d47623-c70f-565b-9563-d8f845a9ec47"
+				}
+				{
+					event = 0
+					id = "09a44762-5966-5841-a51c-6c859fd8bc91:0"
+					node = "09a44762-5966-5841-a51c-6c859fd8bc91"
+				}
+				{
+					event = 0
+					id = "0680b5c4-868b-5d3e-abb8-6b8d00e7d83d:0"
+					node = "0680b5c4-868b-5d3e-abb8-6b8d00e7d83d"
+				}
+				{
+					event = 0
+					id = "59856bbf-b379-5fda-844b-a1bee2119dfa:0"
+					node = "59856bbf-b379-5fda-844b-a1bee2119dfa"
+				}
+				{
+					event = 0
+					id = "79472817-44fc-5cd8-9671-4592a3694e80:0"
+					node = "79472817-44fc-5cd8-9671-4592a3694e80"
+				}
+				{
+					event = 0
+					id = "793f15d4-921b-5117-9d90-960ff903cb1b:0"
+					node = "793f15d4-921b-5117-9d90-960ff903cb1b"
+				}
+				{
+					event = 0
+					id = "8aa79850-099f-5d2e-a2d1-9ce915417cd7:0"
+					node = "8aa79850-099f-5d2e-a2d1-9ce915417cd7"
+				}
+				{
+					event = 0
+					id = "61d09ae7-4f66-5d29-b7b7-136db186decd:0"
+					node = "61d09ae7-4f66-5d29-b7b7-136db186decd"
+				}
+				{
+					event = 0
+					id = "5adf1a4f-20a0-54c8-9df9-7f02ae28804d:0"
+					node = "5adf1a4f-20a0-54c8-9df9-7f02ae28804d"
+				}
+				{
+					event = 0
+					id = "c56fa32b-5b02-5765-be24-a4763020cabc:0"
+					node = "c56fa32b-5b02-5765-be24-a4763020cabc"
+				}
+				{
+					event = 0
+					id = "f04048d3-3425-5668-ae49-4c15019cb47c:0"
+					node = "f04048d3-3425-5668-ae49-4c15019cb47c"
+				}
+				{
+					event = 0
+					id = "5c8717af-b003-5b2d-9821-ec36946d9547:0"
+					node = "5c8717af-b003-5b2d-9821-ec36946d9547"
+				}
+				{
+					event = 0
+					id = "3a26352f-8966-582c-aaeb-3cc956240cdb:0"
+					node = "3a26352f-8966-582c-aaeb-3cc956240cdb"
+				}
+				{
+					event = 0
+					id = "7c194f00-8f07-509c-869f-aca72bd8fa60:0"
+					node = "7c194f00-8f07-509c-869f-aca72bd8fa60"
+				}
+				{
+					event = 0
+					id = "fcacaa34-fd7e-50a9-bb47-395befc71e22:0"
+					node = "fcacaa34-fd7e-50a9-bb47-395befc71e22"
+				}
+				{
+					event = 0
+					id = "f70fd1f5-5fcc-53e4-a08c-563eabf0c21f:0"
+					node = "f70fd1f5-5fcc-53e4-a08c-563eabf0c21f"
+				}
+			]
+		}
+		type = "delay"
+		variable_values = {
+			time = 15
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "b66932db-23bd-5ca2-8496-77b658616bc0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_01"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "bbba6738-73d7-5925-a614-415ddd56773d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_01"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "b4a1dac9-3773-55c6-9eee-fb5429c52825"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_02"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "cfb162bf-82d8-5c04-b424-a102698219a0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_02"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "8e34eee0-8d03-5373-afa2-e013e98fd337"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_03"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "b99c4a85-46a7-5c9b-9735-1c77a5d3545d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_03"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "85f63dec-62c7-5004-816d-1fee2c1f9e59"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_04"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "1de792e9-ce36-5eb1-8599-492c9174fe67"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_04"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "affb29d6-1e1a-5377-8d81-f60eef8b2f7e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_05"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "23f84e8c-ffe1-5dfa-8032-d7ed7b80cfe8"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_05"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "22bd48c3-bf42-53b4-8f33-c14d2f2b86fa"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_06"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "4b38d800-97fd-5282-a9bb-d198f8cbe6e4"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_06"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "7ccafbf8-f7f4-567f-8cf6-63d3cfed99d8"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_07"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "e5a5f7d9-d853-5dff-9815-6387beecfca3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_07"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "c4ea44ba-5462-5da7-85d8-31994a38d9c3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_08"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "31d47623-c70f-565b-9563-d8f845a9ec47"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_08"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "df4bf33e-11fe-5b56-b7c4-145d77b0ce1e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_09"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "09a44762-5966-5841-a51c-6c859fd8bc91"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_09"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "f0c053ea-aca7-5c6b-89df-4caf70f27374"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_10"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "0680b5c4-868b-5d3e-abb8-6b8d00e7d83d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_10"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "97097aa5-68d2-5c80-827c-be6b05df5b64"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_11"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "59856bbf-b379-5fda-844b-a1bee2119dfa"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_11"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "5b701f0e-ae0a-532e-bec0-fc0f86c36e7a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_12"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "79472817-44fc-5cd8-9671-4592a3694e80"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_12"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "097d4276-38c0-5f77-aff1-b0569ca6934b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_13"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "793f15d4-921b-5117-9d90-960ff903cb1b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_13"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "d1651c79-214a-59ea-b41b-3644346ce485"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_14"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "8aa79850-099f-5d2e-a2d1-9ce915417cd7"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_14"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "28035c9d-905f-5cbb-b805-ccbeec2425e9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_15"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "61d09ae7-4f66-5d29-b7b7-136db186decd"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_15"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "0a956031-a0c8-5f70-bc8e-ddab78249b1f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_16"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "5adf1a4f-20a0-54c8-9df9-7f02ae28804d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_16"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "224b3f42-0563-5b72-97eb-5c9438cbcf66"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_17"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "c56fa32b-5b02-5765-be24-a4763020cabc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_17"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "22d978d4-8fb8-5984-bb15-0c67e2f214f8"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_18"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "f04048d3-3425-5668-ae49-4c15019cb47c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_18"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "22d36d81-a641-5b30-ae20-2ff5029e8ce8"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_19"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "5c8717af-b003-5b2d-9821-ec36946d9547"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_19"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "ad3652b7-d7bb-5e69-9689-2d6a75f8b794"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_20"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "3a26352f-8966-582c-aaeb-3cc956240cdb"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_20"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "9024ebb1-b114-5993-bcad-6edd8fcff1a6"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_21"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "7c194f00-8f07-509c-869f-aca72bd8fa60"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_21"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "edcf5500-6113-5435-a1f4-9cd2cb47e831"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_22"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "fcacaa34-fd7e-50a9-bb47-395befc71e22"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_22"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "a4f74a85-2505-5ae4-9e00-fa4de3b75f6d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_23"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "f70fd1f5-5fcc-53e4-a08c-563eabf0c21f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_shard_23"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "core/wwise/wwise"
+		id = "bed66c9c-d033-51a9-b8f7-46e80fb4299e"
+		in_variables = {
+			existing_source_id = {
+				type = "float"
+			}
+			name = {
+				type = "string"
+			}
+			position = {
+				type = "vector3"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+			unit_node = {
+				type = "string"
+			}
+			use_occlusion = {
+				type = "bool"
+			}
+		}
+		name = "Wwise Trigger Event"
+		query = false
+		return_values = [
+			{
+				name = "playing_id"
+				type = "float"
+			}
+			{
+				name = "source_id"
+				type = "float"
+			}
+		]
+		type = "custom_script_node"
+		variable_values = {
+			name = "Play_props_break_door_hit"
+			unit_node = "rp_center"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "position"
+				type = "vector3"
+			}
+			{
+				name = "name"
+				type = "string"
+			}
+			{
+				name = "existing_source_id"
+				type = "float"
+			}
+			{
+				name = "unit_node"
+				type = "string"
+			}
+			{
+				name = "use_occlusion"
+				type = "bool"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "core/wwise/wwise"
+		id = "2264c405-8965-595b-a037-3d251d36b83b"
+		in_variables = {
+			existing_source_id = {
+				type = "float"
+			}
+			name = {
+				type = "string"
+			}
+			position = {
+				type = "vector3"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+			unit_node = {
+				type = "string"
+			}
+			use_occlusion = {
+				type = "bool"
+			}
+		}
+		name = "Wwise Trigger Event"
+		query = false
+		return_values = [
+			{
+				name = "playing_id"
+				type = "float"
+			}
+			{
+				name = "source_id"
+				type = "float"
+			}
+		]
+		type = "custom_script_node"
+		variable_values = {
+			name = "Play_props_break_door_break"
+			unit_node = "rp_center"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "position"
+				type = "vector3"
+			}
+			{
+				name = "name"
+				type = "string"
+			}
+			{
+				name = "existing_source_id"
+				type = "float"
+			}
+			{
+				name = "unit_node"
+				type = "string"
+			}
+			{
+				name = "use_occlusion"
+				type = "bool"
+			}
+		]
+	}
+	{
+		id = "15e62696-712b-5927-9fd6-42dc51923e9e"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_01"
+		}
+	}
+	{
+		id = "cc9ba0a2-8ada-5a4d-882d-ad63922ea40f"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_02"
+		}
+	}
+	{
+		id = "97f1ff7c-91de-5ec1-908a-5e9cf3e4ea60"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_03"
+		}
+	}
+	{
+		id = "ce4a2422-5c11-5363-a68d-79fbb3ec40fe"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_04"
+		}
+	}
+	{
+		id = "5a23c2d7-ff5b-5cbb-b176-a36a29830022"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_05"
+		}
+	}
+	{
+		id = "2be0e2a9-c16c-5a24-9fe5-b02d74de8bd0"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_06"
+		}
+	}
+	{
+		id = "90343f13-e179-5b00-a1e0-d100089df5bb"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_07"
+		}
+	}
+	{
+		id = "b79a9efd-ae97-50e1-9c54-6a6318082fbb"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_08"
+		}
+	}
+	{
+		id = "3297d671-1f75-5f78-990d-2effc5ee436c"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_09"
+		}
+	}
+	{
+		id = "8269e71f-593c-5031-8c33-f2bd3fe20bde"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_10"
+		}
+	}
+	{
+		id = "ea699043-1068-5fce-8f73-59f2fceeeaca"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_11"
+		}
+	}
+	{
+		id = "b9f00c41-89be-5d64-a01a-8f3afcff531d"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_12"
+		}
+	}
+	{
+		id = "5256ca7b-b701-587b-ba48-ccab97f9e0d4"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_13"
+		}
+	}
+	{
+		id = "9f504228-4c55-568e-8e0b-d023d0a4aa50"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_14"
+		}
+	}
+	{
+		id = "2eac940f-4e9c-59c9-b761-8d72ba92c150"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_15"
+		}
+	}
+	{
+		id = "01a23d3a-22e5-59a0-8c8a-0190209ee7cb"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_16"
+		}
+	}
+	{
+		id = "1d453726-f61a-59c8-8d70-902985269f5f"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_17"
+		}
+	}
+	{
+		id = "c0856ddc-ccde-522e-b373-ba8148362a61"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_18"
+		}
+	}
+	{
+		id = "17495bf5-306a-5734-b420-39b8ad1698a9"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_19"
+		}
+	}
+	{
+		id = "5720886e-3980-5348-acd9-6b652ef46bdb"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_20"
+		}
+	}
+	{
+		id = "551cd754-3138-531a-be4e-9639e9759a33"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_21"
+		}
+	}
+	{
+		id = "e086bc26-40c8-5011-976b-01cd902e2699"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_22"
+		}
+	}
+	{
+		id = "1813f972-08ee-5bd2-b3d2-0b92b04b310e"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "c_shard_23"
+		}
+	}
+	{
+		id = "c06e69f4-5682-5971-8bd8-abc25faf37f2"
+		type = "level_flow_event"
+		variable_values = {
+			event = "destroyed"
+		}
+	}
+	{
+		id = "82de759a-76ea-5711-8d3a-40f4105c44f2"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "whole"
+			visible = false
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "25107e07-64d5-556f-ace6-004f254286cd"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_generic_wood_door_interactable_01"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		id = "5a222313-5910-5d73-90b1-f4e83b4c1170"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "db79de2f-b468-5931-be66-026997dcc949"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "destroyed"
+			visible = false
+		}
+	}
+]

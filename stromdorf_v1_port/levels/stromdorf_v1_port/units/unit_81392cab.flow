@@ -1,0 +1,712 @@
+nodes = [
+	{
+		id = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+		out_events = {
+			out = [
+				{
+					event = 2
+					id = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b:2"
+					node = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+				}
+			]
+		}
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		id = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+		in_event_index = [
+			"Client Hot Join"
+			"Client State Changed"
+			"Create"
+			"Set False"
+			"Set In Value"
+			"Set True"
+		]
+		in_variables = {
+			client_hot_join_event = {
+				type = "string"
+			}
+			client_state_changed_event = {
+				type = "string"
+			}
+			in_value = {
+				type = "bool"
+			}
+			is_game_object = {
+				type = "bool"
+			}
+			state_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		out_event_index = [
+			"Changed"
+			"Created"
+			"Set"
+		]
+		out_events = {
+			changed = [
+				{
+					event = 0
+					id = "46686e38-566d-53e7-a253-e8dd2aefa195:0"
+					node = "46686e38-566d-53e7-a253-e8dd2aefa195"
+				}
+			]
+			set = [
+				{
+					event = 0
+					id = "afe91b96-b318-5ef3-9160-5130dcd622bc:0"
+					node = "afe91b96-b318-5ef3-9160-5130dcd622bc"
+				}
+			]
+		}
+		out_variables = {
+			out_value = {
+				type = "bool"
+			}
+		}
+		type = "flow_subroutine"
+		variable_values = {
+			client_hot_join_event = "lua_state_hot_join"
+			client_state_changed_event = "lua_state_change"
+			flow = "subflow/networked_boolean"
+			in_value = false
+			state_name = "state"
+		}
+	}
+	{
+		id = "e5168013-9203-5abb-84fd-0ca6b14a2afe"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b:0"
+					node = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_hot_join"
+		}
+	}
+	{
+		id = "64aa92dd-b2fa-53ef-b1b2-0c8e6efc655e"
+		out_events = {
+			out = [
+				{
+					event = 1
+					id = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b:1"
+					node = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_change"
+		}
+	}
+	{
+		id = "46686e38-566d-53e7-a253-e8dd2aefa195"
+		in_variables = {
+			a = {
+				node = "095cea98-ad18-5c2b-a94d-b013e4aeb0ee"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "905fbc0a-a35a-54bb-8123-86885d5b96e5:0"
+					node = "905fbc0a-a35a-54bb-8123-86885d5b96e5"
+				}
+				{
+					event = 0
+					id = "f74797c5-facc-5b4b-8563-1393857a3dbc:0"
+					node = "f74797c5-facc-5b4b-8563-1393857a3dbc"
+				}
+				{
+					event = 0
+					id = "7832121e-d01c-52be-a51d-f79034a4d567:0"
+					node = "7832121e-d01c-52be-a51d-f79034a4d567"
+				}
+				{
+					event = 0
+					id = "344785a5-6717-5c82-a72e-354dfef33dfe:0"
+					node = "344785a5-6717-5c82-a72e-354dfef33dfe"
+				}
+				{
+					event = 0
+					id = "031ede41-3723-5619-9265-2b0b22c8191a:0"
+					node = "031ede41-3723-5619-9265-2b0b22c8191a"
+				}
+				{
+					event = 0
+					id = "e2a4c4e5-4b23-5c4a-9a56-0220c3304da9:0"
+					node = "e2a4c4e5-4b23-5c4a-9a56-0220c3304da9"
+				}
+				{
+					event = 0
+					id = "5f6989f8-06ff-5dd4-9ffe-74a91af5ae09:0"
+					node = "5f6989f8-06ff-5dd4-9ffe-74a91af5ae09"
+				}
+				{
+					event = 0
+					id = "1ea6d913-935d-5038-ba0a-757157f8b7d3:0"
+					node = "1ea6d913-935d-5038-ba0a-757157f8b7d3"
+				}
+				{
+					event = 0
+					id = "aed8eb28-93f8-5fe5-ab06-2239156108c4:0"
+					node = "aed8eb28-93f8-5fe5-ab06-2239156108c4"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "095cea98-ad18-5c2b-a94d-b013e4aeb0ee"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "afe91b96-b318-5ef3-9160-5130dcd622bc"
+		in_variables = {
+			a = {
+				node = "957d11a2-502a-5361-b40d-eb5b2367067a"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "07549d24-ec86-5974-b682-a5ab85f00987:0"
+					node = "07549d24-ec86-5974-b682-a5ab85f00987"
+				}
+				{
+					event = 0
+					id = "9ec9cf23-44b2-559e-97b2-874c65d0e604:0"
+					node = "9ec9cf23-44b2-559e-97b2-874c65d0e604"
+				}
+				{
+					event = 0
+					id = "5ae46a32-0204-5760-be11-29cd7755e1d2:0"
+					node = "5ae46a32-0204-5760-be11-29cd7755e1d2"
+				}
+				{
+					event = 0
+					id = "2dbc42f9-0446-5747-8b71-4d068849d82d:0"
+					node = "2dbc42f9-0446-5747-8b71-4d068849d82d"
+				}
+				{
+					event = 0
+					id = "3cf1171a-d21b-5b68-b039-bd3096b0a264:0"
+					node = "3cf1171a-d21b-5b68-b039-bd3096b0a264"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "957d11a2-502a-5361-b40d-eb5b2367067a"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "08e3e619-c4fe-5e24-88e5-3efbedfe1e75"
+		out_events = {
+			out = [
+				{
+					event = 5
+					id = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b:5"
+					node = "467c9cae-b7a4-5ae1-a595-ac0bcef3691b"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "window_broken"
+		}
+	}
+	{
+		id = "905fbc0a-a35a-54bb-8123-86885d5b96e5"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "whole"
+			visible = false
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "f74797c5-facc-5b4b-8563-1393857a3dbc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_mesh_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "7832121e-d01c-52be-a51d-f79034a4d567"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_mesh_1"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "344785a5-6717-5c82-a72e-354dfef33dfe"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_detailed_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "031ede41-3723-5619-9265-2b0b22c8191a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_detailed_1"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "core/wwise/wwise"
+		id = "e2a4c4e5-4b23-5c4a-9a56-0220c3304da9"
+		in_variables = {
+			existing_source_id = {
+				type = "float"
+			}
+			name = {
+				type = "string"
+			}
+			position = {
+				type = "vector3"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+			unit_node = {
+				type = "string"
+			}
+			use_occlusion = {
+				type = "bool"
+			}
+		}
+		name = "Wwise Trigger Event"
+		query = false
+		return_values = [
+			{
+				name = "playing_id"
+				type = "float"
+			}
+			{
+				name = "source_id"
+				type = "float"
+			}
+		]
+		type = "custom_script_node"
+		variable_values = {
+			name = "Play_glass_generic"
+			unit_node = "g_unit_81392cab_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "position"
+				type = "vector3"
+			}
+			{
+				name = "name"
+				type = "string"
+			}
+			{
+				name = "existing_source_id"
+				type = "float"
+			}
+			{
+				name = "unit_node"
+				type = "string"
+			}
+			{
+				name = "use_occlusion"
+				type = "bool"
+			}
+		]
+	}
+	{
+		id = "5f6989f8-06ff-5dd4-9ffe-74a91af5ae09"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_glass_dynamic"
+			linked = false
+			object = "g_unit_81392cab_0"
+		}
+	}
+	{
+		id = "1ea6d913-935d-5038-ba0a-757157f8b7d3"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_glass_dynamic"
+			linked = false
+			object = "g_unit_81392cab_1"
+		}
+	}
+	{
+		id = "aed8eb28-93f8-5fe5-ab06-2239156108c4"
+		type = "level_flow_event"
+		variable_values = {
+			event = "window_destroyed"
+		}
+	}
+	{
+		id = "07549d24-ec86-5974-b682-a5ab85f00987"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "whole"
+			visible = false
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "9ec9cf23-44b2-559e-97b2-874c65d0e604"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_mesh_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "5ae46a32-0204-5760-be11-29cd7755e1d2"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_mesh_1"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "2dbc42f9-0446-5747-8b71-4d068849d82d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_detailed_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "3cf1171a-d21b-5b68-b039-bd3096b0a264"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "e8ed4695-16f2-5fff-8941-e1d0aa4b00ab"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_detailed_1"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+]

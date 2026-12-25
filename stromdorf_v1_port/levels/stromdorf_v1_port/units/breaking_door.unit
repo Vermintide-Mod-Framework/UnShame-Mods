@@ -1,0 +1,683 @@
+data = {
+	gwnavgenexcluded = true
+	umbra_dynamic = true
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 7.20336
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			-6.36468
+			-3.90866
+			5.67668
+		]
+		projection_type = "perspective"
+		rotation = [
+			0.261043
+			-0.123021
+			0.40817
+			-0.866095
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.16875
+	}
+	flow_framing = {
+		scale = 0.267356
+		x = 8.23346
+		y = 914.498
+	}
+}
+lod = [
+	{
+		bounding_volume = "c_generic_wood_door_interactable_01"
+		name = "lod"
+		orientation = "rp_door"
+		steps = [
+			{
+				renderables = [
+					"g_gameplay_interactable_door_01"
+				]
+				visible_height_range = [
+					1
+					0.85
+				]
+			}
+			{
+				renderables = [
+					"g_gameplay_interactable_door_01_lod1"
+				]
+				visible_height_range = [
+					0.85
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_gameplay_interactable_door_01_lod2"
+				]
+				visible_height_range = [
+					0.5
+					0.05
+				]
+			}
+			{
+				renderables = [
+					"g_gameplay_interactable_door_01_lod3"
+				]
+				visible_height_range = [
+					0.05
+					0
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "h_culling_volume"
+		name = "lod_debris"
+		orientation = "rp_gameplay_interactable_door_01"
+		steps = [
+			{
+				renderables = [
+					"g_combined_parts"
+				]
+				visible_height_range = [
+					1
+					0.95
+				]
+			}
+			{
+				renderables = [
+					"g_combined_parts_lod1"
+				]
+				visible_height_range = [
+					0.95
+					0.05
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_iron = "units/materials/g/generic_gameplay_door_01_iron"
+	m_iron_skinned = "units/materials/g/generic_gameplay_door_01_skinned_iron"
+	m_physics = "shaders/physics"
+	m_wood = "units/materials/g/generic_gameplay_door_01"
+	m_wood_skinned = "units/materials/g/generic_gameplay_door_01_skinned"
+}
+mesh = "units/architecture/generic/doors/generic_wood_door_interactable_01"
+renderables = {
+	c_door_area = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_generic_wood_door_interactable_01 = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = true
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_hinges = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_interactable_back = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_interactable_front = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_push_area_back = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_push_area_front = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_03 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_04 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_05 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_06 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_07 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_08 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_09 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_10 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_11 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_12 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_13 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_14 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_15 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_16 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_17 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_18 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_19 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_20 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_21 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_22 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_shard_23 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_combined_parts = {
+		always_keep = false
+		culling = "h_culling_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_combined_parts_lod1 = {
+		always_keep = false
+		culling = "h_culling_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_gameplay_interactable_door_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_gameplay_interactable_door_01_lod1 = {
+		always_keep = false
+		culling = "g_gameplay_interactable_door_01"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_gameplay_interactable_door_01_lod2 = {
+		always_keep = false
+		culling = "g_gameplay_interactable_door_01"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_gameplay_interactable_door_01_lod3 = {
+		always_keep = false
+		culling = "g_gameplay_interactable_door_01"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+	h_culling_volume = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}
+visibility_groups = {
+	destroyed = [
+		"g_combined_parts"
+		"g_combined_parts_lod1"
+	]
+	whole = [
+		"g_gameplay_interactable_door_01"
+		"g_gameplay_interactable_door_01_lod1"
+		"g_gameplay_interactable_door_01_lod2"
+		"g_gameplay_interactable_door_01_lod3"
+	]
+}

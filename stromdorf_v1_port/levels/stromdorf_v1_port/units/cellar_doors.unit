@@ -1,0 +1,221 @@
+data = {
+	degrees_0_25 = 25
+	door_state = 1
+	extensions = [
+		"SimpleDoorExtension"
+		"ProjectileLinkerExtension"
+	]
+	gwnavgenexcluded = true
+	navtag_volume = {
+		mesh_name = "c_umbra"
+		padding_x = 0
+		padding_y = 0
+		padding_z = 0
+	}
+	umbra_no_occ = true
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 12.7417
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			-12.4475
+			-1.64532
+			4.16818
+		]
+		projection_type = "perspective"
+		rotation = [
+			0.090406
+			-0.081083
+			0.662739
+			-0.738938
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.05
+	}
+	flow_framing = {
+		scale = 0.962443
+		x = -2464.03
+		y = -1063.04
+	}
+}
+lod = [
+	{
+		bounding_volume = "c_interact_block"
+		name = "lod"
+		orientation = "c_interact_block"
+		steps = [
+			{
+				renderables = [
+					"g_generic_cellar_door_interactable_01_door_01"
+					"g_generic_cellar_door_interactable_01_door_02"
+				]
+				visible_height_range = [
+					1
+					0
+				]
+			}
+		]
+	}
+]
+materials = {
+	default_material = "shaders/shadow"
+	iron_trim1 = "units/materials/g/generic_metalbars_rust_01"
+	wood_planks2 = "units/materials/g/generic_floor_wood_planks_01"
+}
+mesh = "units/props/generic/generic_cellar_door_interactable_01"
+renderables = {
+	c_door_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_door_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_interact = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_interact_block = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_open_door_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_open_door_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_umbra = {
+		always_keep = true
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_generic_cellar_door_interactable_01_door_01 = {
+		always_keep = false
+		culling = "c_interact_block"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_generic_cellar_door_interactable_01_door_02 = {
+		always_keep = false
+		culling = "c_interact_block"
+		double_sided = false
+		generate_uv_unwrap = false
+		keep_uv_and_colors = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}
+simple_animation_groups = {
+	anim_doors = [
+		"ap_generic_cellar_door_interactable_01_door_01"
+		"ap_generic_cellar_door_interactable_01_door_02"
+	]
+}
+visibility_groups = {
+	umbra = [
+		"c_umbra"
+	]
+}

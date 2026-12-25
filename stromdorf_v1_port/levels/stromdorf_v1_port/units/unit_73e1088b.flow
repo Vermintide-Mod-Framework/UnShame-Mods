@@ -1,0 +1,7309 @@
+nodes = [
+	{
+		id = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+		out_events = {
+			out = [
+				{
+					event = 2
+					id = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899:2"
+					node = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+				}
+				{
+					event = 0
+					id = "f0251175-65d3-58d2-8fe9-5e2e779f4df8:0"
+					node = "f0251175-65d3-58d2-8fe9-5e2e779f4df8"
+				}
+			]
+		}
+		type = "unit_spawned"
+		variable_values = {
+		}
+	}
+	{
+		id = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+		in_event_index = [
+			"Client Hot Join"
+			"Client State Changed"
+			"Create"
+			"Set False"
+			"Set In Value"
+			"Set True"
+		]
+		in_variables = {
+			client_hot_join_event = {
+				type = "string"
+			}
+			client_state_changed_event = {
+				type = "string"
+			}
+			in_value = {
+				type = "bool"
+			}
+			is_game_object = {
+				type = "bool"
+			}
+			state_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		out_event_index = [
+			"Changed"
+			"Created"
+			"Set"
+		]
+		out_events = {
+			changed = [
+				{
+					event = 0
+					id = "104962db-bbfe-5393-a55a-ee709701cd9f:0"
+					node = "104962db-bbfe-5393-a55a-ee709701cd9f"
+				}
+			]
+			set = [
+				{
+					event = 0
+					id = "b10cbdc3-029a-5bff-8ada-c389a0c7a559:0"
+					node = "b10cbdc3-029a-5bff-8ada-c389a0c7a559"
+				}
+			]
+		}
+		out_variables = {
+			out_value = {
+				type = "bool"
+			}
+		}
+		type = "flow_subroutine"
+		variable_values = {
+			client_hot_join_event = "lua_state_hot_join"
+			client_state_changed_event = "lua_state_change"
+			flow = "subflow/networked_boolean"
+			in_value = false
+			state_name = "state"
+		}
+	}
+	{
+		id = "31f0d099-8022-5156-829d-c1969d196a4a"
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899:0"
+					node = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_hot_join"
+		}
+	}
+	{
+		id = "8814435d-0078-5ac8-88b5-67cc025bd71d"
+		out_events = {
+			out = [
+				{
+					event = 1
+					id = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899:1"
+					node = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "lua_state_change"
+		}
+	}
+	{
+		id = "104962db-bbfe-5393-a55a-ee709701cd9f"
+		in_variables = {
+			a = {
+				node = "ed484e29-5a1b-5f25-9e43-08e63cb62133"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "87d13300-453a-5f16-966d-7699dbef3b95:0"
+					node = "87d13300-453a-5f16-966d-7699dbef3b95"
+				}
+				{
+					event = 0
+					id = "1f7b96f2-8bd4-5fd0-9c8d-163d1d4c0521:0"
+					node = "1f7b96f2-8bd4-5fd0-9c8d-163d1d4c0521"
+				}
+				{
+					event = 0
+					id = "40afe9d7-2ff5-5b36-8b71-d2ba50a18644:0"
+					node = "40afe9d7-2ff5-5b36-8b71-d2ba50a18644"
+				}
+				{
+					event = 0
+					id = "885cfe09-ebed-5fc9-8e95-962489037654:0"
+					node = "885cfe09-ebed-5fc9-8e95-962489037654"
+				}
+				{
+					event = 0
+					id = "01e26cb4-63c6-5899-b8dd-ece012dcf28d:0"
+					node = "01e26cb4-63c6-5899-b8dd-ece012dcf28d"
+				}
+				{
+					event = 0
+					id = "e5c41288-ab2b-574c-8a3d-01a272739df9:0"
+					node = "e5c41288-ab2b-574c-8a3d-01a272739df9"
+				}
+				{
+					event = 0
+					id = "78766fa0-94cd-5f81-bdb7-922c0ae1f660:0"
+					node = "78766fa0-94cd-5f81-bdb7-922c0ae1f660"
+				}
+				{
+					event = 0
+					id = "34501ac0-7a15-5add-95ee-95bdcc75b264:0"
+					node = "34501ac0-7a15-5add-95ee-95bdcc75b264"
+				}
+				{
+					event = 0
+					id = "7ae55cf2-5089-585b-8ebe-895c6be31da3:0"
+					node = "7ae55cf2-5089-585b-8ebe-895c6be31da3"
+				}
+				{
+					event = 0
+					id = "62e1f313-0942-57c6-b51a-322f16522149:0"
+					node = "62e1f313-0942-57c6-b51a-322f16522149"
+				}
+				{
+					event = 0
+					id = "66010195-078e-5c4d-bc15-0abcd087bec3:0"
+					node = "66010195-078e-5c4d-bc15-0abcd087bec3"
+				}
+				{
+					event = 0
+					id = "50586683-ae7c-5b7f-8201-eb7ba5352ec9:0"
+					node = "50586683-ae7c-5b7f-8201-eb7ba5352ec9"
+				}
+				{
+					event = 0
+					id = "39e414d0-9485-5a3c-907e-6e31de0bc86a:0"
+					node = "39e414d0-9485-5a3c-907e-6e31de0bc86a"
+				}
+				{
+					event = 0
+					id = "7db31568-486d-5bee-8559-deb964ef50cf:0"
+					node = "7db31568-486d-5bee-8559-deb964ef50cf"
+				}
+				{
+					event = 0
+					id = "9fa00c1d-6c45-5cfc-b6cd-4a158ac83691:0"
+					node = "9fa00c1d-6c45-5cfc-b6cd-4a158ac83691"
+				}
+				{
+					event = 0
+					id = "dbf7cbed-399f-5c91-ac8a-2ced44baa750:0"
+					node = "dbf7cbed-399f-5c91-ac8a-2ced44baa750"
+				}
+				{
+					event = 0
+					id = "1176f324-b62a-5149-aa75-79cdc62fe2b7:0"
+					node = "1176f324-b62a-5149-aa75-79cdc62fe2b7"
+				}
+				{
+					event = 0
+					id = "699f969e-a17f-5673-b4ba-cd8ae9badbc9:0"
+					node = "699f969e-a17f-5673-b4ba-cd8ae9badbc9"
+				}
+				{
+					event = 0
+					id = "060bc333-d67f-5cf6-a0df-b94578d64731:0"
+					node = "060bc333-d67f-5cf6-a0df-b94578d64731"
+				}
+				{
+					event = 0
+					id = "725f2768-68e7-5049-b75c-59921745f985:0"
+					node = "725f2768-68e7-5049-b75c-59921745f985"
+				}
+				{
+					event = 0
+					id = "81554d45-e354-596f-8bc0-191283662319:0"
+					node = "81554d45-e354-596f-8bc0-191283662319"
+				}
+				{
+					event = 0
+					id = "d175f6f3-1fc6-58bc-899d-0c671d3eca77:0"
+					node = "d175f6f3-1fc6-58bc-899d-0c671d3eca77"
+				}
+				{
+					event = 0
+					id = "123050ac-e86b-55a8-97ee-df0072e3d290:0"
+					node = "123050ac-e86b-55a8-97ee-df0072e3d290"
+				}
+				{
+					event = 0
+					id = "677c3ffe-0764-5463-a06a-9644716d21f2:0"
+					node = "677c3ffe-0764-5463-a06a-9644716d21f2"
+				}
+				{
+					event = 0
+					id = "7109226d-a20d-5279-b4d5-6eb8c9823a40:0"
+					node = "7109226d-a20d-5279-b4d5-6eb8c9823a40"
+				}
+				{
+					event = 0
+					id = "cfe6d896-3026-549f-9821-5c295e209ac6:0"
+					node = "cfe6d896-3026-549f-9821-5c295e209ac6"
+				}
+				{
+					event = 0
+					id = "a057125f-0829-5707-9b16-8cdda9779191:0"
+					node = "a057125f-0829-5707-9b16-8cdda9779191"
+				}
+				{
+					event = 0
+					id = "b656e090-e802-5bfc-a74a-1df9aab6edce:0"
+					node = "b656e090-e802-5bfc-a74a-1df9aab6edce"
+				}
+				{
+					event = 0
+					id = "3476f4ac-53b2-51ff-b77c-bf53be28b9f0:0"
+					node = "3476f4ac-53b2-51ff-b77c-bf53be28b9f0"
+				}
+				{
+					event = 0
+					id = "e7555119-52dd-5fd3-ab71-c46c08b3b1c8:0"
+					node = "e7555119-52dd-5fd3-ab71-c46c08b3b1c8"
+				}
+				{
+					event = 0
+					id = "8114fee5-90dd-5770-8d31-8ddcc6ebec86:0"
+					node = "8114fee5-90dd-5770-8d31-8ddcc6ebec86"
+				}
+				{
+					event = 0
+					id = "4a6d8f3c-3d49-560b-85e7-fa3d2d091232:0"
+					node = "4a6d8f3c-3d49-560b-85e7-fa3d2d091232"
+				}
+				{
+					event = 0
+					id = "efde957a-a232-5599-b356-d9e1bc23663e:0"
+					node = "efde957a-a232-5599-b356-d9e1bc23663e"
+				}
+				{
+					event = 0
+					id = "8f24af8e-a3d9-516c-8659-1412f7c183e9:0"
+					node = "8f24af8e-a3d9-516c-8659-1412f7c183e9"
+				}
+				{
+					event = 0
+					id = "26245601-ae15-5aad-93c1-3444b2623856:0"
+					node = "26245601-ae15-5aad-93c1-3444b2623856"
+				}
+				{
+					event = 0
+					id = "ce9dce80-6391-5789-9b54-1f0dd07d0bac:0"
+					node = "ce9dce80-6391-5789-9b54-1f0dd07d0bac"
+				}
+				{
+					event = 0
+					id = "84ac5027-244c-5478-8217-ab12812f3162:0"
+					node = "84ac5027-244c-5478-8217-ab12812f3162"
+				}
+				{
+					event = 0
+					id = "6304c89f-67a9-5f21-8341-75646192094a:0"
+					node = "6304c89f-67a9-5f21-8341-75646192094a"
+				}
+				{
+					event = 0
+					id = "6d9ba1cf-fb78-560d-845a-94703ac5dc0d:0"
+					node = "6d9ba1cf-fb78-560d-845a-94703ac5dc0d"
+				}
+				{
+					event = 0
+					id = "88c5765f-67f9-54d9-9aee-a3c5d53ff73a:0"
+					node = "88c5765f-67f9-54d9-9aee-a3c5d53ff73a"
+				}
+				{
+					event = 0
+					id = "74aa4e3a-6978-5b0b-9ab4-4f3d81d48fff:0"
+					node = "74aa4e3a-6978-5b0b-9ab4-4f3d81d48fff"
+				}
+				{
+					event = 0
+					id = "bd983eec-d45d-51bb-a631-d49614f3f3ea:0"
+					node = "bd983eec-d45d-51bb-a631-d49614f3f3ea"
+				}
+				{
+					event = 0
+					id = "a77b4a75-d923-52dc-9f8f-be1d45e4c274:0"
+					node = "a77b4a75-d923-52dc-9f8f-be1d45e4c274"
+				}
+				{
+					event = 0
+					id = "958c6134-ee03-540b-8119-42e5e296ad9f:0"
+					node = "958c6134-ee03-540b-8119-42e5e296ad9f"
+				}
+				{
+					event = 0
+					id = "cc8f6cf4-dd6a-5b09-8f5b-27b66a98b041:0"
+					node = "cc8f6cf4-dd6a-5b09-8f5b-27b66a98b041"
+				}
+				{
+					event = 0
+					id = "3bb013be-3d8a-5c2a-b198-82c9b904ed08:0"
+					node = "3bb013be-3d8a-5c2a-b198-82c9b904ed08"
+				}
+				{
+					event = 0
+					id = "fe4cb11c-5cd7-5cfa-9276-5285f92070c3:0"
+					node = "fe4cb11c-5cd7-5cfa-9276-5285f92070c3"
+				}
+				{
+					event = 0
+					id = "e9bf0dc9-46d1-58c3-ae65-839ae3567224:0"
+					node = "e9bf0dc9-46d1-58c3-ae65-839ae3567224"
+				}
+				{
+					event = 0
+					id = "ccba7d5d-4245-5507-b0f3-83e88a43b835:0"
+					node = "ccba7d5d-4245-5507-b0f3-83e88a43b835"
+				}
+				{
+					event = 0
+					id = "5c28bb5d-f44e-5344-a0e2-a6912f40106c:0"
+					node = "5c28bb5d-f44e-5344-a0e2-a6912f40106c"
+				}
+				{
+					event = 0
+					id = "7c7be7de-86cb-5562-be97-b605758bb818:0"
+					node = "7c7be7de-86cb-5562-be97-b605758bb818"
+				}
+				{
+					event = 0
+					id = "cd26e380-3bcc-5362-aad1-4115b099d968:0"
+					node = "cd26e380-3bcc-5362-aad1-4115b099d968"
+				}
+				{
+					event = 0
+					id = "7a7acd5a-d13d-5937-a2e3-6ee2ff7a62c2:0"
+					node = "7a7acd5a-d13d-5937-a2e3-6ee2ff7a62c2"
+				}
+				{
+					event = 0
+					id = "ee7de8a8-04af-57ad-a80c-30e7152867fd:0"
+					node = "ee7de8a8-04af-57ad-a80c-30e7152867fd"
+				}
+				{
+					event = 0
+					id = "186dd8e8-71b0-530d-aedb-7d12e65553ce:0"
+					node = "186dd8e8-71b0-530d-aedb-7d12e65553ce"
+				}
+				{
+					event = 0
+					id = "efb89ade-dbb0-5ac0-be0c-2cfb1f2fbb2b:0"
+					node = "efb89ade-dbb0-5ac0-be0c-2cfb1f2fbb2b"
+				}
+				{
+					event = 0
+					id = "9a6a3704-5fce-5f8d-b345-f6eb53be8c85:0"
+					node = "9a6a3704-5fce-5f8d-b345-f6eb53be8c85"
+				}
+				{
+					event = 0
+					id = "6a3e0d68-5833-50af-9c1c-e91e9df871ad:0"
+					node = "6a3e0d68-5833-50af-9c1c-e91e9df871ad"
+				}
+				{
+					event = 0
+					id = "31ab4ca1-db30-5b1c-b184-4ae6466aea1c:0"
+					node = "31ab4ca1-db30-5b1c-b184-4ae6466aea1c"
+				}
+				{
+					event = 0
+					id = "9cca2a16-6bd3-5ecd-96ab-d9d44465a63b:0"
+					node = "9cca2a16-6bd3-5ecd-96ab-d9d44465a63b"
+				}
+				{
+					event = 0
+					id = "5948c49a-f81f-5ab7-b446-bef74101c340:0"
+					node = "5948c49a-f81f-5ab7-b446-bef74101c340"
+				}
+				{
+					event = 0
+					id = "add7afd4-b4d5-5c33-b3c2-3905ed7cb420:0"
+					node = "add7afd4-b4d5-5c33-b3c2-3905ed7cb420"
+				}
+				{
+					event = 0
+					id = "d1620b81-7ade-5b59-8d08-35b108bc40e7:0"
+					node = "d1620b81-7ade-5b59-8d08-35b108bc40e7"
+				}
+				{
+					event = 0
+					id = "a91c683d-a3b2-5dc5-9e8a-9d14058ca7b5:0"
+					node = "a91c683d-a3b2-5dc5-9e8a-9d14058ca7b5"
+				}
+				{
+					event = 0
+					id = "83d2a8e4-107e-5825-87c5-0a6a95ed0494:0"
+					node = "83d2a8e4-107e-5825-87c5-0a6a95ed0494"
+				}
+				{
+					event = 0
+					id = "d1d671d9-20d0-5519-8f3c-8169edff3107:0"
+					node = "d1d671d9-20d0-5519-8f3c-8169edff3107"
+				}
+				{
+					event = 0
+					id = "ee438301-65c1-57c5-aa19-237c64e0409f:0"
+					node = "ee438301-65c1-57c5-aa19-237c64e0409f"
+				}
+				{
+					event = 0
+					id = "17313864-f38f-56f9-a55b-6732a4aa7b12:0"
+					node = "17313864-f38f-56f9-a55b-6732a4aa7b12"
+				}
+				{
+					event = 0
+					id = "49930fc2-cf7c-57a8-b420-9cb504a8ac4e:0"
+					node = "49930fc2-cf7c-57a8-b420-9cb504a8ac4e"
+				}
+				{
+					event = 0
+					id = "74023c4e-5813-5077-890e-59cef7f54b67:0"
+					node = "74023c4e-5813-5077-890e-59cef7f54b67"
+				}
+				{
+					event = 0
+					id = "89e0c471-e5a7-5e12-9641-015a1e741071:0"
+					node = "89e0c471-e5a7-5e12-9641-015a1e741071"
+				}
+				{
+					event = 0
+					id = "5c196c46-7212-5dc4-92df-94ad7aee5648:0"
+					node = "5c196c46-7212-5dc4-92df-94ad7aee5648"
+				}
+				{
+					event = 0
+					id = "07f5fbe2-1a19-5d93-9477-fb94d49812fc:0"
+					node = "07f5fbe2-1a19-5d93-9477-fb94d49812fc"
+				}
+				{
+					event = 0
+					id = "d444715f-f408-5967-a3c2-b517b16b197d:0"
+					node = "d444715f-f408-5967-a3c2-b517b16b197d"
+				}
+				{
+					event = 0
+					id = "be746f41-a36b-562b-a8c6-2c8c04e485a0:0"
+					node = "be746f41-a36b-562b-a8c6-2c8c04e485a0"
+				}
+				{
+					event = 0
+					id = "f26c62a7-8e0e-58f2-9405-53e744c5b87c:0"
+					node = "f26c62a7-8e0e-58f2-9405-53e744c5b87c"
+				}
+				{
+					event = 0
+					id = "f741ed5d-a057-5a78-b071-833668376dbb:0"
+					node = "f741ed5d-a057-5a78-b071-833668376dbb"
+				}
+				{
+					event = 0
+					id = "9926812d-b563-53ac-8b0b-921ce0ca27b9:0"
+					node = "9926812d-b563-53ac-8b0b-921ce0ca27b9"
+				}
+				{
+					event = 0
+					id = "29d84d64-20f7-51f4-8169-a8931ce012f5:0"
+					node = "29d84d64-20f7-51f4-8169-a8931ce012f5"
+				}
+				{
+					event = 0
+					id = "cf8bde26-4e78-53c9-801f-2913111b105b:0"
+					node = "cf8bde26-4e78-53c9-801f-2913111b105b"
+				}
+				{
+					event = 0
+					id = "b7e86590-3b8f-5ed8-b170-15e14673c788:0"
+					node = "b7e86590-3b8f-5ed8-b170-15e14673c788"
+				}
+				{
+					event = 0
+					id = "0051d9a2-7153-5b45-ac3b-1f9f80666f6c:0"
+					node = "0051d9a2-7153-5b45-ac3b-1f9f80666f6c"
+				}
+				{
+					event = 0
+					id = "83fab220-e149-5919-b754-64b310199cf7:0"
+					node = "83fab220-e149-5919-b754-64b310199cf7"
+				}
+				{
+					event = 0
+					id = "2d50caff-f689-535b-b5d4-2536f9b49b96:0"
+					node = "2d50caff-f689-535b-b5d4-2536f9b49b96"
+				}
+				{
+					event = 0
+					id = "16851bb3-4151-5131-97e0-7b594ef7615a:0"
+					node = "16851bb3-4151-5131-97e0-7b594ef7615a"
+				}
+				{
+					event = 0
+					id = "02fdcbfe-13b0-5ebb-a34d-0761e0bc03ad:0"
+					node = "02fdcbfe-13b0-5ebb-a34d-0761e0bc03ad"
+				}
+				{
+					event = 0
+					id = "473bacac-2e39-5713-92a1-6b6ff3861ea3:0"
+					node = "473bacac-2e39-5713-92a1-6b6ff3861ea3"
+				}
+				{
+					event = 0
+					id = "2fc336fe-2c2c-54a1-b2fc-7b3978d0c4e5:0"
+					node = "2fc336fe-2c2c-54a1-b2fc-7b3978d0c4e5"
+				}
+				{
+					event = 0
+					id = "b1fd69a7-443a-55b0-8be3-257954536fdc:0"
+					node = "b1fd69a7-443a-55b0-8be3-257954536fdc"
+				}
+				{
+					event = 0
+					id = "bf23a56f-fc16-5e03-b4e6-4a89bf6cb304:0"
+					node = "bf23a56f-fc16-5e03-b4e6-4a89bf6cb304"
+				}
+				{
+					event = 0
+					id = "55964704-65db-509e-9eae-ef87a3382d19:0"
+					node = "55964704-65db-509e-9eae-ef87a3382d19"
+				}
+				{
+					event = 0
+					id = "c531d5e4-63fc-5ad6-8241-843fc880c936:0"
+					node = "c531d5e4-63fc-5ad6-8241-843fc880c936"
+				}
+				{
+					event = 0
+					id = "c06a1a0e-4c34-54af-8e97-e831fa5ab0f8:0"
+					node = "c06a1a0e-4c34-54af-8e97-e831fa5ab0f8"
+				}
+				{
+					event = 0
+					id = "6088cb97-b8b6-5e7a-8a4f-2885b534b906:0"
+					node = "6088cb97-b8b6-5e7a-8a4f-2885b534b906"
+				}
+				{
+					event = 0
+					id = "fe1fed1d-d1fc-5809-8f9e-1ce92bb91990:0"
+					node = "fe1fed1d-d1fc-5809-8f9e-1ce92bb91990"
+				}
+				{
+					event = 0
+					id = "f6adae63-9ea1-5ab1-9458-04e9b779e7e9:0"
+					node = "f6adae63-9ea1-5ab1-9458-04e9b779e7e9"
+				}
+				{
+					event = 0
+					id = "a4da77da-6dbb-5b51-9d0c-9bf23a5800f4:0"
+					node = "a4da77da-6dbb-5b51-9d0c-9bf23a5800f4"
+				}
+				{
+					event = 0
+					id = "e9779388-780d-5255-bef4-12fe3009a4dc:0"
+					node = "e9779388-780d-5255-bef4-12fe3009a4dc"
+				}
+				{
+					event = 0
+					id = "8124ea2c-de59-58fa-aa92-42f2c2dca3e6:0"
+					node = "8124ea2c-de59-58fa-aa92-42f2c2dca3e6"
+				}
+				{
+					event = 0
+					id = "a0dfdac4-8365-50a6-974e-539d769c1c27:0"
+					node = "a0dfdac4-8365-50a6-974e-539d769c1c27"
+				}
+				{
+					event = 0
+					id = "da920371-70a3-5d7a-ac1e-257db5e5ceda:0"
+					node = "da920371-70a3-5d7a-ac1e-257db5e5ceda"
+				}
+				{
+					event = 0
+					id = "ba0799eb-f9b0-5b28-b1db-72c49c0faf16:0"
+					node = "ba0799eb-f9b0-5b28-b1db-72c49c0faf16"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "ed484e29-5a1b-5f25-9e43-08e63cb62133"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "b10cbdc3-029a-5bff-8ada-c389a0c7a559"
+		in_variables = {
+			a = {
+				node = "205702b3-bda9-5339-8ec7-89da79c655bc"
+				type = "bool"
+				variable = "value"
+			}
+			b = {
+				node = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+				type = "bool"
+				variable = "out_value"
+			}
+		}
+		out_events = {
+			equal = [
+				{
+					event = 0
+					id = "fc4dcd16-bdd0-538f-a6d5-ac0a6b8c45d8:0"
+					node = "fc4dcd16-bdd0-538f-a6d5-ac0a6b8c45d8"
+				}
+				{
+					event = 0
+					id = "816cd37b-8bac-5107-a5c4-84e005bd8794:0"
+					node = "816cd37b-8bac-5107-a5c4-84e005bd8794"
+				}
+				{
+					event = 0
+					id = "98554c8e-2ddd-5677-979b-78f46e528891:0"
+					node = "98554c8e-2ddd-5677-979b-78f46e528891"
+				}
+			]
+		}
+		type = "compare_objects"
+		variable_values = {
+		}
+	}
+	{
+		id = "205702b3-bda9-5339-8ec7-89da79c655bc"
+		out_variables = {
+			value = {
+				type = "bool"
+			}
+		}
+		type = "boolean_data"
+		variable_values = {
+			set = true
+		}
+	}
+	{
+		id = "f464b76c-8628-5929-9d70-579ecd76b9f6"
+		out_events = {
+			out = [
+				{
+					event = 5
+					id = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899:5"
+					node = "e33ec6e6-dec8-51c1-b4cd-7f8a3d584899"
+				}
+			]
+		}
+		type = "external_event"
+		variable_values = {
+			event_name = "destroy"
+		}
+	}
+	{
+		id = "87d13300-453a-5f16-966d-7699dbef3b95"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "whole"
+			visible = false
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "1f7b96f2-8bd4-5fd0-9c8d-163d1d4c0521"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_mesh_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "40afe9d7-2ff5-5b36-8b71-d2ba50a18644"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_detailed_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		id = "885cfe09-ebed-5fc9-8e95-962489037654"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "destroyed"
+			visible = true
+		}
+	}
+	{
+		id = "01e26cb4-63c6-5899-b8dd-ece012dcf28d"
+		in_variables = {
+			time = {
+				type = "float"
+			}
+		}
+		out_events = {
+			out = [
+				{
+					event = 0
+					id = "560fecf0-3e6c-5f24-bf52-a3a354158e3a:0"
+					node = "560fecf0-3e6c-5f24-bf52-a3a354158e3a"
+				}
+				{
+					event = 0
+					id = "51dd9739-d0e6-55fe-900d-c33fe4c49369:0"
+					node = "51dd9739-d0e6-55fe-900d-c33fe4c49369"
+				}
+				{
+					event = 0
+					id = "771c0f7c-eb5e-55ce-b86d-03d1b3c646b9:0"
+					node = "771c0f7c-eb5e-55ce-b86d-03d1b3c646b9"
+				}
+				{
+					event = 0
+					id = "1836741a-9d7e-54f9-9260-d80514cc5b43:0"
+					node = "1836741a-9d7e-54f9-9260-d80514cc5b43"
+				}
+				{
+					event = 0
+					id = "57542170-5737-5ddf-a2a6-fd76f0d80d91:0"
+					node = "57542170-5737-5ddf-a2a6-fd76f0d80d91"
+				}
+				{
+					event = 0
+					id = "52cce998-e30a-558b-bade-3f3c81072904:0"
+					node = "52cce998-e30a-558b-bade-3f3c81072904"
+				}
+				{
+					event = 0
+					id = "d1e39655-41ee-5ac2-943e-96e97164d630:0"
+					node = "d1e39655-41ee-5ac2-943e-96e97164d630"
+				}
+				{
+					event = 0
+					id = "a53ef93c-a645-57f8-b4c6-b5acd6d89545:0"
+					node = "a53ef93c-a645-57f8-b4c6-b5acd6d89545"
+				}
+				{
+					event = 0
+					id = "661976b7-471e-57f7-8703-d8f59e042df5:0"
+					node = "661976b7-471e-57f7-8703-d8f59e042df5"
+				}
+				{
+					event = 0
+					id = "535a563f-9e47-5efd-a7f9-2306dc135ea6:0"
+					node = "535a563f-9e47-5efd-a7f9-2306dc135ea6"
+				}
+				{
+					event = 0
+					id = "f82b61f1-2cf6-566a-b160-7dd492677ac4:0"
+					node = "f82b61f1-2cf6-566a-b160-7dd492677ac4"
+				}
+				{
+					event = 0
+					id = "9cb4280c-9a14-5e07-abb5-acef36ae72fb:0"
+					node = "9cb4280c-9a14-5e07-abb5-acef36ae72fb"
+				}
+				{
+					event = 0
+					id = "326408f3-085e-5e91-8b48-29f8b1f181e5:0"
+					node = "326408f3-085e-5e91-8b48-29f8b1f181e5"
+				}
+				{
+					event = 0
+					id = "a43717b0-f98a-5ded-887f-62bdf673c01d:0"
+					node = "a43717b0-f98a-5ded-887f-62bdf673c01d"
+				}
+				{
+					event = 0
+					id = "046d4ff7-be34-5e26-929b-acdc17b04324:0"
+					node = "046d4ff7-be34-5e26-929b-acdc17b04324"
+				}
+				{
+					event = 0
+					id = "d3d98edc-03ee-58be-a48f-25e2839939be:0"
+					node = "d3d98edc-03ee-58be-a48f-25e2839939be"
+				}
+				{
+					event = 0
+					id = "a475d4ec-d766-59c2-8f7a-b520f3f44386:0"
+					node = "a475d4ec-d766-59c2-8f7a-b520f3f44386"
+				}
+				{
+					event = 0
+					id = "ddcc1eaa-7ca5-52ed-b62f-1b1818b1d27e:0"
+					node = "ddcc1eaa-7ca5-52ed-b62f-1b1818b1d27e"
+				}
+				{
+					event = 0
+					id = "94bff39e-2c31-56a4-b97a-5ba27623231c:0"
+					node = "94bff39e-2c31-56a4-b97a-5ba27623231c"
+				}
+				{
+					event = 0
+					id = "d46e572b-520e-5a39-bc23-d8130a9fec1e:0"
+					node = "d46e572b-520e-5a39-bc23-d8130a9fec1e"
+				}
+				{
+					event = 0
+					id = "af64a7b7-3915-598e-8f4a-f9a74c211727:0"
+					node = "af64a7b7-3915-598e-8f4a-f9a74c211727"
+				}
+				{
+					event = 0
+					id = "c4afb318-f183-5867-abd9-200e6ed94fe5:0"
+					node = "c4afb318-f183-5867-abd9-200e6ed94fe5"
+				}
+				{
+					event = 0
+					id = "700d4b38-579a-5712-bff8-f4625455e13b:0"
+					node = "700d4b38-579a-5712-bff8-f4625455e13b"
+				}
+				{
+					event = 0
+					id = "4810d55d-757d-53e3-9160-d3a1959d83cd:0"
+					node = "4810d55d-757d-53e3-9160-d3a1959d83cd"
+				}
+				{
+					event = 0
+					id = "569dfd85-b155-52ba-ada5-1ff84a01ee98:0"
+					node = "569dfd85-b155-52ba-ada5-1ff84a01ee98"
+				}
+				{
+					event = 0
+					id = "24c66a92-3d4e-58c2-9356-b092dc1045c4:0"
+					node = "24c66a92-3d4e-58c2-9356-b092dc1045c4"
+				}
+				{
+					event = 0
+					id = "c8ef957e-b84b-583a-832c-78977ed3dc85:0"
+					node = "c8ef957e-b84b-583a-832c-78977ed3dc85"
+				}
+				{
+					event = 0
+					id = "927ce4db-05c4-5b6a-a0b4-86bafba47f7f:0"
+					node = "927ce4db-05c4-5b6a-a0b4-86bafba47f7f"
+				}
+				{
+					event = 0
+					id = "778c0ce6-2535-52a9-a6ff-c7a9f2a85633:0"
+					node = "778c0ce6-2535-52a9-a6ff-c7a9f2a85633"
+				}
+				{
+					event = 0
+					id = "3f2d318e-8d39-5f9a-9450-df179d81632c:0"
+					node = "3f2d318e-8d39-5f9a-9450-df179d81632c"
+				}
+				{
+					event = 0
+					id = "e4ac2b85-4392-5030-839d-8643e55fe5f7:0"
+					node = "e4ac2b85-4392-5030-839d-8643e55fe5f7"
+				}
+				{
+					event = 0
+					id = "c5b0f8e6-504b-535b-881a-43118ced2b7a:0"
+					node = "c5b0f8e6-504b-535b-881a-43118ced2b7a"
+				}
+				{
+					event = 0
+					id = "729db9c6-349f-51ef-8bd6-eb2e09744bc0:0"
+					node = "729db9c6-349f-51ef-8bd6-eb2e09744bc0"
+				}
+				{
+					event = 0
+					id = "3a45bccd-3668-5f8b-92c8-f1b378627b2e:0"
+					node = "3a45bccd-3668-5f8b-92c8-f1b378627b2e"
+				}
+				{
+					event = 0
+					id = "f18da5f2-a174-5a93-ad8f-27de3045d270:0"
+					node = "f18da5f2-a174-5a93-ad8f-27de3045d270"
+				}
+				{
+					event = 0
+					id = "5dffa6b6-6577-5a3c-9d3f-e025727d993d:0"
+					node = "5dffa6b6-6577-5a3c-9d3f-e025727d993d"
+				}
+				{
+					event = 0
+					id = "9919d406-2826-507c-b64c-12f31b4a852a:0"
+					node = "9919d406-2826-507c-b64c-12f31b4a852a"
+				}
+				{
+					event = 0
+					id = "161440af-5af5-5572-b1e3-7dd8470c872c:0"
+					node = "161440af-5af5-5572-b1e3-7dd8470c872c"
+				}
+				{
+					event = 0
+					id = "c5bb19fc-1209-5a7d-bd70-f659fe5420e0:0"
+					node = "c5bb19fc-1209-5a7d-bd70-f659fe5420e0"
+				}
+				{
+					event = 0
+					id = "70caf465-c537-5d4b-8f52-47548d175eaf:0"
+					node = "70caf465-c537-5d4b-8f52-47548d175eaf"
+				}
+				{
+					event = 0
+					id = "5854b63a-2e1a-58d6-a358-a9dae471f8ae:0"
+					node = "5854b63a-2e1a-58d6-a358-a9dae471f8ae"
+				}
+				{
+					event = 0
+					id = "55ef7fbe-3164-5178-8c9d-d054eb2942bc:0"
+					node = "55ef7fbe-3164-5178-8c9d-d054eb2942bc"
+				}
+				{
+					event = 0
+					id = "5a6a0a07-e108-5424-8d52-62a7924cd71c:0"
+					node = "5a6a0a07-e108-5424-8d52-62a7924cd71c"
+				}
+				{
+					event = 0
+					id = "face93ff-c185-5e0c-bbec-ec604280c51c:0"
+					node = "face93ff-c185-5e0c-bbec-ec604280c51c"
+				}
+				{
+					event = 0
+					id = "148028f6-8690-5674-ac5d-a61db085d239:0"
+					node = "148028f6-8690-5674-ac5d-a61db085d239"
+				}
+				{
+					event = 0
+					id = "d4fe104d-b8f6-5e73-ad22-34fac6a31802:0"
+					node = "d4fe104d-b8f6-5e73-ad22-34fac6a31802"
+				}
+				{
+					event = 0
+					id = "baae0a7b-f017-53e0-97c4-9f57cbbde87e:0"
+					node = "baae0a7b-f017-53e0-97c4-9f57cbbde87e"
+				}
+				{
+					event = 0
+					id = "1486892c-4471-5757-9b9f-6fb2a73802f0:0"
+					node = "1486892c-4471-5757-9b9f-6fb2a73802f0"
+				}
+				{
+					event = 0
+					id = "01dd5234-ab22-5b9e-ac7c-15899553834d:0"
+					node = "01dd5234-ab22-5b9e-ac7c-15899553834d"
+				}
+				{
+					event = 0
+					id = "405283df-65c1-569a-a5cc-568cf881b48b:0"
+					node = "405283df-65c1-569a-a5cc-568cf881b48b"
+				}
+				{
+					event = 0
+					id = "02057a67-cb58-5d49-aba9-c573e52710ee:0"
+					node = "02057a67-cb58-5d49-aba9-c573e52710ee"
+				}
+				{
+					event = 0
+					id = "09fe7f27-d335-51c1-bdd5-313da7c247fd:0"
+					node = "09fe7f27-d335-51c1-bdd5-313da7c247fd"
+				}
+				{
+					event = 0
+					id = "fcaf83c6-4f0c-579d-a992-ba049043f279:0"
+					node = "fcaf83c6-4f0c-579d-a992-ba049043f279"
+				}
+				{
+					event = 0
+					id = "e3a60b05-28e7-5dfe-8b73-9af8d7c54e36:0"
+					node = "e3a60b05-28e7-5dfe-8b73-9af8d7c54e36"
+				}
+				{
+					event = 0
+					id = "61c83e22-dedb-53ab-ac13-1d4cdb4b65be:0"
+					node = "61c83e22-dedb-53ab-ac13-1d4cdb4b65be"
+				}
+				{
+					event = 0
+					id = "d059c7f2-26a9-50f5-97c4-3d1715eb824e:0"
+					node = "d059c7f2-26a9-50f5-97c4-3d1715eb824e"
+				}
+				{
+					event = 0
+					id = "dfd88a16-3691-569d-9d79-9f6253267a9a:0"
+					node = "dfd88a16-3691-569d-9d79-9f6253267a9a"
+				}
+				{
+					event = 0
+					id = "2a91e3c7-77e5-54cb-86a7-38aad6d34fdb:0"
+					node = "2a91e3c7-77e5-54cb-86a7-38aad6d34fdb"
+				}
+				{
+					event = 0
+					id = "32582373-9dde-564d-aa18-9f5f1bfd7f0e:0"
+					node = "32582373-9dde-564d-aa18-9f5f1bfd7f0e"
+				}
+				{
+					event = 0
+					id = "a60b79e1-6e5d-5323-8749-03ba7c4a42e3:0"
+					node = "a60b79e1-6e5d-5323-8749-03ba7c4a42e3"
+				}
+				{
+					event = 0
+					id = "0f8fe445-d979-5308-9556-4037181cab8f:0"
+					node = "0f8fe445-d979-5308-9556-4037181cab8f"
+				}
+				{
+					event = 0
+					id = "f5e3f4f0-75ad-5066-91a9-1ba68a049418:0"
+					node = "f5e3f4f0-75ad-5066-91a9-1ba68a049418"
+				}
+				{
+					event = 0
+					id = "d2772fe8-0d72-50c4-8880-6b267ea0d47d:0"
+					node = "d2772fe8-0d72-50c4-8880-6b267ea0d47d"
+				}
+				{
+					event = 0
+					id = "be633422-216e-5a65-88d9-c87472840b0b:0"
+					node = "be633422-216e-5a65-88d9-c87472840b0b"
+				}
+				{
+					event = 0
+					id = "a81c1e80-e792-585a-ae56-1f92c8cd7388:0"
+					node = "a81c1e80-e792-585a-ae56-1f92c8cd7388"
+				}
+				{
+					event = 0
+					id = "b517aa55-9664-56bb-af7a-396d5a065cf4:0"
+					node = "b517aa55-9664-56bb-af7a-396d5a065cf4"
+				}
+				{
+					event = 0
+					id = "95fd5eaa-159d-542d-b1b0-0ebd8ad61462:0"
+					node = "95fd5eaa-159d-542d-b1b0-0ebd8ad61462"
+				}
+				{
+					event = 0
+					id = "7b0876be-69d6-528c-b4fe-ee87e70072ed:0"
+					node = "7b0876be-69d6-528c-b4fe-ee87e70072ed"
+				}
+				{
+					event = 0
+					id = "500aa0fb-c9fd-5bcb-8793-dcfb93bf5dba:0"
+					node = "500aa0fb-c9fd-5bcb-8793-dcfb93bf5dba"
+				}
+				{
+					event = 0
+					id = "b4ee26b8-80fb-5a19-a5c5-67b795948e43:0"
+					node = "b4ee26b8-80fb-5a19-a5c5-67b795948e43"
+				}
+				{
+					event = 0
+					id = "4f363ca4-d0b8-528f-adfe-753e7f468cf0:0"
+					node = "4f363ca4-d0b8-528f-adfe-753e7f468cf0"
+				}
+				{
+					event = 0
+					id = "cb466461-b305-5988-81a4-61438815b138:0"
+					node = "cb466461-b305-5988-81a4-61438815b138"
+				}
+				{
+					event = 0
+					id = "020b7cad-a3be-53cf-807b-79de1f743ee7:0"
+					node = "020b7cad-a3be-53cf-807b-79de1f743ee7"
+				}
+				{
+					event = 0
+					id = "2200eb4f-021b-5a49-a6e1-eb0beace579d:0"
+					node = "2200eb4f-021b-5a49-a6e1-eb0beace579d"
+				}
+				{
+					event = 0
+					id = "3e437f1e-7760-5d23-8d90-1db592433058:0"
+					node = "3e437f1e-7760-5d23-8d90-1db592433058"
+				}
+				{
+					event = 0
+					id = "c46ff559-eaab-5c00-91c7-ef96eaae0d39:0"
+					node = "c46ff559-eaab-5c00-91c7-ef96eaae0d39"
+				}
+				{
+					event = 0
+					id = "49861a24-bc53-5200-82a9-bee73e372c03:0"
+					node = "49861a24-bc53-5200-82a9-bee73e372c03"
+				}
+				{
+					event = 0
+					id = "2dec6658-eacd-5c5b-a4cb-1bcb502a921c:0"
+					node = "2dec6658-eacd-5c5b-a4cb-1bcb502a921c"
+				}
+				{
+					event = 0
+					id = "34fe35a7-d231-5fe0-8f09-5a2479a10b97:0"
+					node = "34fe35a7-d231-5fe0-8f09-5a2479a10b97"
+				}
+				{
+					event = 0
+					id = "dcf4cba7-e9f7-5661-bdb7-b207d1cf323e:0"
+					node = "dcf4cba7-e9f7-5661-bdb7-b207d1cf323e"
+				}
+				{
+					event = 0
+					id = "b586bc6e-29c3-5dc5-b3c8-f7fa1950e8bc:0"
+					node = "b586bc6e-29c3-5dc5-b3c8-f7fa1950e8bc"
+				}
+				{
+					event = 0
+					id = "b6c9b286-2158-5610-a3be-d6c53c93a20b:0"
+					node = "b6c9b286-2158-5610-a3be-d6c53c93a20b"
+				}
+				{
+					event = 0
+					id = "4bbab5a9-042f-592e-833e-ef03be5d103f:0"
+					node = "4bbab5a9-042f-592e-833e-ef03be5d103f"
+				}
+				{
+					event = 0
+					id = "8468d01b-a390-532d-bad9-7d1eb6dc63e0:0"
+					node = "8468d01b-a390-532d-bad9-7d1eb6dc63e0"
+				}
+				{
+					event = 0
+					id = "abc30f66-8409-5dfe-9392-b9ae45ce30be:0"
+					node = "abc30f66-8409-5dfe-9392-b9ae45ce30be"
+				}
+				{
+					event = 0
+					id = "43b7155c-05ba-5deb-a3f0-fd44749d9acc:0"
+					node = "43b7155c-05ba-5deb-a3f0-fd44749d9acc"
+				}
+				{
+					event = 0
+					id = "584eac9a-76e7-5f50-89c4-22694343fb48:0"
+					node = "584eac9a-76e7-5f50-89c4-22694343fb48"
+				}
+			]
+		}
+		type = "delay"
+		variable_values = {
+			time = 15
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "e5c41288-ab2b-574c-8a3d-01a272739df9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_1"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "560fecf0-3e6c-5f24-bf52-a3a354158e3a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_1"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "78766fa0-94cd-5f81-bdb7-922c0ae1f660"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_2"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "51dd9739-d0e6-55fe-900d-c33fe4c49369"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_2"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "34501ac0-7a15-5add-95ee-95bdcc75b264"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_3"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "771c0f7c-eb5e-55ce-b86d-03d1b3c646b9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_3"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "7ae55cf2-5089-585b-8ebe-895c6be31da3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_4"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "1836741a-9d7e-54f9-9260-d80514cc5b43"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_4"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "62e1f313-0942-57c6-b51a-322f16522149"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_5"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "57542170-5737-5ddf-a2a6-fd76f0d80d91"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_5"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "66010195-078e-5c4d-bc15-0abcd087bec3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_6"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "52cce998-e30a-558b-bade-3f3c81072904"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_6"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "50586683-ae7c-5b7f-8201-eb7ba5352ec9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_7"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d1e39655-41ee-5ac2-943e-96e97164d630"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_7"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "39e414d0-9485-5a3c-907e-6e31de0bc86a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_8"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "a53ef93c-a645-57f8-b4c6-b5acd6d89545"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_8"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "7db31568-486d-5bee-8559-deb964ef50cf"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_9"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "661976b7-471e-57f7-8703-d8f59e042df5"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_9"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "9fa00c1d-6c45-5cfc-b6cd-4a158ac83691"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_10"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "535a563f-9e47-5efd-a7f9-2306dc135ea6"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_10"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "dbf7cbed-399f-5c91-ac8a-2ced44baa750"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_11"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "f82b61f1-2cf6-566a-b160-7dd492677ac4"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_11"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "1176f324-b62a-5149-aa75-79cdc62fe2b7"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_12"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "9cb4280c-9a14-5e07-abb5-acef36ae72fb"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_12"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "699f969e-a17f-5673-b4ba-cd8ae9badbc9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_13"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "326408f3-085e-5e91-8b48-29f8b1f181e5"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_13"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "060bc333-d67f-5cf6-a0df-b94578d64731"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_14"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "a43717b0-f98a-5ded-887f-62bdf673c01d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_14"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "725f2768-68e7-5049-b75c-59921745f985"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_15"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "046d4ff7-be34-5e26-929b-acdc17b04324"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_15"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "81554d45-e354-596f-8bc0-191283662319"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_16"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d3d98edc-03ee-58be-a48f-25e2839939be"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_16"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "d175f6f3-1fc6-58bc-899d-0c671d3eca77"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_17"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "a475d4ec-d766-59c2-8f7a-b520f3f44386"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_17"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "123050ac-e86b-55a8-97ee-df0072e3d290"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_18"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "ddcc1eaa-7ca5-52ed-b62f-1b1818b1d27e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_18"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "677c3ffe-0764-5463-a06a-9644716d21f2"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_19"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "94bff39e-2c31-56a4-b97a-5ba27623231c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_19"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "7109226d-a20d-5279-b4d5-6eb8c9823a40"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_20"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d46e572b-520e-5a39-bc23-d8130a9fec1e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_20"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "cfe6d896-3026-549f-9821-5c295e209ac6"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_21"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "af64a7b7-3915-598e-8f4a-f9a74c211727"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_21"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "a057125f-0829-5707-9b16-8cdda9779191"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_22"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "c4afb318-f183-5867-abd9-200e6ed94fe5"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_22"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "b656e090-e802-5bfc-a74a-1df9aab6edce"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_23"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "700d4b38-579a-5712-bff8-f4625455e13b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_23"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "3476f4ac-53b2-51ff-b77c-bf53be28b9f0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_24"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "4810d55d-757d-53e3-9160-d3a1959d83cd"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_24"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "e7555119-52dd-5fd3-ab71-c46c08b3b1c8"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_25"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "569dfd85-b155-52ba-ada5-1ff84a01ee98"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_25"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "8114fee5-90dd-5770-8d31-8ddcc6ebec86"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_26"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "24c66a92-3d4e-58c2-9356-b092dc1045c4"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_26"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "4a6d8f3c-3d49-560b-85e7-fa3d2d091232"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_27"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "c8ef957e-b84b-583a-832c-78977ed3dc85"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_27"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "efde957a-a232-5599-b356-d9e1bc23663e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_28"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "927ce4db-05c4-5b6a-a0b4-86bafba47f7f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_28"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "8f24af8e-a3d9-516c-8659-1412f7c183e9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_29"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "778c0ce6-2535-52a9-a6ff-c7a9f2a85633"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_29"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "26245601-ae15-5aad-93c1-3444b2623856"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_30"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "3f2d318e-8d39-5f9a-9450-df179d81632c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_30"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "ce9dce80-6391-5789-9b54-1f0dd07d0bac"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_31"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "e4ac2b85-4392-5030-839d-8643e55fe5f7"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_31"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "84ac5027-244c-5478-8217-ab12812f3162"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_32"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "c5b0f8e6-504b-535b-881a-43118ced2b7a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_32"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "6304c89f-67a9-5f21-8341-75646192094a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_33"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "729db9c6-349f-51ef-8bd6-eb2e09744bc0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_33"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "6d9ba1cf-fb78-560d-845a-94703ac5dc0d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_34"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "3a45bccd-3668-5f8b-92c8-f1b378627b2e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_34"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "88c5765f-67f9-54d9-9aee-a3c5d53ff73a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_35"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "f18da5f2-a174-5a93-ad8f-27de3045d270"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_35"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "74aa4e3a-6978-5b0b-9ab4-4f3d81d48fff"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_36"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "5dffa6b6-6577-5a3c-9d3f-e025727d993d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_36"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "bd983eec-d45d-51bb-a631-d49614f3f3ea"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_37"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "9919d406-2826-507c-b64c-12f31b4a852a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_37"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "a77b4a75-d923-52dc-9f8f-be1d45e4c274"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_38"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "161440af-5af5-5572-b1e3-7dd8470c872c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_38"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "958c6134-ee03-540b-8119-42e5e296ad9f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_39"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "c5bb19fc-1209-5a7d-bd70-f659fe5420e0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_39"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "cc8f6cf4-dd6a-5b09-8f5b-27b66a98b041"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_40"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "70caf465-c537-5d4b-8f52-47548d175eaf"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_40"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "3bb013be-3d8a-5c2a-b198-82c9b904ed08"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_41"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "5854b63a-2e1a-58d6-a358-a9dae471f8ae"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_41"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "fe4cb11c-5cd7-5cfa-9276-5285f92070c3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_42"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "55ef7fbe-3164-5178-8c9d-d054eb2942bc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_42"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "e9bf0dc9-46d1-58c3-ae65-839ae3567224"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_43"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "5a6a0a07-e108-5424-8d52-62a7924cd71c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_43"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "ccba7d5d-4245-5507-b0f3-83e88a43b835"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_44"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "face93ff-c185-5e0c-bbec-ec604280c51c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_44"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "5c28bb5d-f44e-5344-a0e2-a6912f40106c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_45"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "148028f6-8690-5674-ac5d-a61db085d239"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_45"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "7c7be7de-86cb-5562-be97-b605758bb818"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_46"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d4fe104d-b8f6-5e73-ad22-34fac6a31802"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_46"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "cd26e380-3bcc-5362-aad1-4115b099d968"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_47"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "baae0a7b-f017-53e0-97c4-9f57cbbde87e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_47"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "7a7acd5a-d13d-5937-a2e3-6ee2ff7a62c2"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_48"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "1486892c-4471-5757-9b9f-6fb2a73802f0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_48"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "ee7de8a8-04af-57ad-a80c-30e7152867fd"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_49"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "01dd5234-ab22-5b9e-ac7c-15899553834d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_49"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "186dd8e8-71b0-530d-aedb-7d12e65553ce"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_50"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "405283df-65c1-569a-a5cc-568cf881b48b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_50"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "efb89ade-dbb0-5ac0-be0c-2cfb1f2fbb2b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_51"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "02057a67-cb58-5d49-aba9-c573e52710ee"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_51"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "9a6a3704-5fce-5f8d-b345-f6eb53be8c85"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_52"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "09fe7f27-d335-51c1-bdd5-313da7c247fd"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_52"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "6a3e0d68-5833-50af-9c1c-e91e9df871ad"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_53"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "fcaf83c6-4f0c-579d-a992-ba049043f279"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_53"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "31ab4ca1-db30-5b1c-b184-4ae6466aea1c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_54"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "e3a60b05-28e7-5dfe-8b73-9af8d7c54e36"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_54"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "9cca2a16-6bd3-5ecd-96ab-d9d44465a63b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_55"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "61c83e22-dedb-53ab-ac13-1d4cdb4b65be"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_55"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "5948c49a-f81f-5ab7-b446-bef74101c340"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_56"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d059c7f2-26a9-50f5-97c4-3d1715eb824e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_56"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "add7afd4-b4d5-5c33-b3c2-3905ed7cb420"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_57"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "dfd88a16-3691-569d-9d79-9f6253267a9a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_57"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "d1620b81-7ade-5b59-8d08-35b108bc40e7"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_58"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "2a91e3c7-77e5-54cb-86a7-38aad6d34fdb"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_58"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "a91c683d-a3b2-5dc5-9e8a-9d14058ca7b5"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_59"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "32582373-9dde-564d-aa18-9f5f1bfd7f0e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_59"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "83d2a8e4-107e-5825-87c5-0a6a95ed0494"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_60"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "a60b79e1-6e5d-5323-8749-03ba7c4a42e3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_60"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "d1d671d9-20d0-5519-8f3c-8169edff3107"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_61"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "0f8fe445-d979-5308-9556-4037181cab8f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_61"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "ee438301-65c1-57c5-aa19-237c64e0409f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_62"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "f5e3f4f0-75ad-5066-91a9-1ba68a049418"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_62"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "17313864-f38f-56f9-a55b-6732a4aa7b12"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_63"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "d2772fe8-0d72-50c4-8880-6b267ea0d47d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_63"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "49930fc2-cf7c-57a8-b420-9cb504a8ac4e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_64"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "be633422-216e-5a65-88d9-c87472840b0b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_64"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "74023c4e-5813-5077-890e-59cef7f54b67"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_65"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "a81c1e80-e792-585a-ae56-1f92c8cd7388"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_65"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "89e0c471-e5a7-5e12-9641-015a1e741071"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_66"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "b517aa55-9664-56bb-af7a-396d5a065cf4"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_66"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "5c196c46-7212-5dc4-92df-94ad7aee5648"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_67"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "95fd5eaa-159d-542d-b1b0-0ebd8ad61462"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_67"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "07f5fbe2-1a19-5d93-9477-fb94d49812fc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_68"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "7b0876be-69d6-528c-b4fe-ee87e70072ed"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_68"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "d444715f-f408-5967-a3c2-b517b16b197d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_69"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "500aa0fb-c9fd-5bcb-8793-dcfb93bf5dba"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_69"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "be746f41-a36b-562b-a8c6-2c8c04e485a0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_70"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "b4ee26b8-80fb-5a19-a5c5-67b795948e43"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_70"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "f26c62a7-8e0e-58f2-9405-53e744c5b87c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_71"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "4f363ca4-d0b8-528f-adfe-753e7f468cf0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_71"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "f741ed5d-a057-5a78-b071-833668376dbb"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_72"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "cb466461-b305-5988-81a4-61438815b138"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_72"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "9926812d-b563-53ac-8b0b-921ce0ca27b9"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_73"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "020b7cad-a3be-53cf-807b-79de1f743ee7"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_73"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "29d84d64-20f7-51f4-8169-a8931ce012f5"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_74"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "2200eb4f-021b-5a49-a6e1-eb0beace579d"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_74"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "cf8bde26-4e78-53c9-801f-2913111b105b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_75"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "3e437f1e-7760-5d23-8d90-1db592433058"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_75"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "b7e86590-3b8f-5ed8-b170-15e14673c788"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_76"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "c46ff559-eaab-5c00-91c7-ef96eaae0d39"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_76"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "0051d9a2-7153-5b45-ac3b-1f9f80666f6c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_77"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "49861a24-bc53-5200-82a9-bee73e372c03"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_77"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "83fab220-e149-5919-b754-64b310199cf7"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_78"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "2dec6658-eacd-5c5b-a4cb-1bcb502a921c"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_78"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "2d50caff-f689-535b-b5d4-2536f9b49b96"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_79"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "34fe35a7-d231-5fe0-8f09-5a2479a10b97"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_79"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "16851bb3-4151-5131-97e0-7b594ef7615a"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_80"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "dcf4cba7-e9f7-5661-bdb7-b207d1cf323e"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_80"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "02fdcbfe-13b0-5ebb-a34d-0761e0bc03ad"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_81"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "b586bc6e-29c3-5dc5-b3c8-f7fa1950e8bc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_81"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "473bacac-2e39-5713-92a1-6b6ff3861ea3"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_82"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "b6c9b286-2158-5610-a3be-d6c53c93a20b"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_82"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "2fc336fe-2c2c-54a1-b2fc-7b3978d0c4e5"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_83"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "4bbab5a9-042f-592e-833e-ef03be5d103f"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_83"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "b1fd69a7-443a-55b0-8be3-257954536fdc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_84"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "8468d01b-a390-532d-bad9-7d1eb6dc63e0"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_84"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "bf23a56f-fc16-5e03-b4e6-4a89bf6cb304"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_85"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "abc30f66-8409-5dfe-9392-b9ae45ce30be"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_85"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "55964704-65db-509e-9eae-ef87a3382d19"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_86"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "43b7155c-05ba-5deb-a3f0-fd44749d9acc"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_86"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_spawn_actor"
+		id = "c531d5e4-63fc-5ad6-8241-843fc880c936"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Spawn Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_87"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "584eac9a-76e7-5f50-89c4-22694343fb48"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "g_unit_73e1088b_87"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "core/wwise/wwise"
+		id = "c06a1a0e-4c34-54af-8e97-e831fa5ab0f8"
+		in_variables = {
+			existing_source_id = {
+				type = "float"
+			}
+			name = {
+				type = "string"
+			}
+			position = {
+				type = "vector3"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+			unit_node = {
+				type = "string"
+			}
+			use_occlusion = {
+				type = "bool"
+			}
+		}
+		name = "Wwise Trigger Event"
+		query = false
+		return_values = [
+			{
+				name = "playing_id"
+				type = "float"
+			}
+			{
+				name = "source_id"
+				type = "float"
+			}
+		]
+		type = "custom_script_node"
+		variable_values = {
+			name = "Play_props_break_door_break"
+			unit_node = "g_unit_73e1088b_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "position"
+				type = "vector3"
+			}
+			{
+				name = "name"
+				type = "string"
+			}
+			{
+				name = "existing_source_id"
+				type = "float"
+			}
+			{
+				name = "unit_node"
+				type = "string"
+			}
+			{
+				name = "use_occlusion"
+				type = "bool"
+			}
+		]
+	}
+	{
+		id = "6088cb97-b8b6-5e7a-8a4f-2885b534b906"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_1"
+		}
+	}
+	{
+		id = "fe1fed1d-d1fc-5809-8f9e-1ce92bb91990"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_13"
+		}
+	}
+	{
+		id = "f6adae63-9ea1-5ab1-9458-04e9b779e7e9"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_25"
+		}
+	}
+	{
+		id = "a4da77da-6dbb-5b51-9d0c-9bf23a5800f4"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_37"
+		}
+	}
+	{
+		id = "e9779388-780d-5255-bef4-12fe3009a4dc"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_49"
+		}
+	}
+	{
+		id = "8124ea2c-de59-58fa-aa92-42f2c2dca3e6"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_61"
+		}
+	}
+	{
+		id = "a0dfdac4-8365-50a6-974e-539d769c1c27"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_73"
+		}
+	}
+	{
+		id = "da920371-70a3-5d7a-ac1e-257db5e5ceda"
+		in_variables = {
+			effect = {
+				type = "string"
+			}
+			linked = {
+				type = "bool"
+			}
+			object = {
+				type = "id"
+			}
+			offset = {
+				type = "vector3"
+			}
+			orphaned_policy = {
+				type = "string"
+			}
+			rotation_offset = {
+				type = "quaternion"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		type = "particle_effect"
+		variable_values = {
+			effect = "fx/hit_wood_hollow_slash"
+			linked = false
+			object = "g_unit_73e1088b_85"
+		}
+	}
+	{
+		id = "ba0799eb-f9b0-5b28-b1db-72c49c0faf16"
+		type = "level_flow_event"
+		variable_values = {
+			event = "destroyed"
+		}
+	}
+	{
+		id = "fc4dcd16-bdd0-538f-a6d5-ac0a6b8c45d8"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "whole"
+			visible = false
+		}
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "816cd37b-8bac-5107-a5c4-84e005bd8794"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_mesh_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		flow_nodes_resource = "script_flow_nodes/foundation/physics_destroy_actor"
+		id = "98554c8e-2ddd-5677-979b-78f46e528891"
+		in_variables = {
+			actor_name = {
+				type = "string"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+		}
+		name = "Destroy Actor"
+		query = false
+		return_values = [
+		]
+		type = "custom_script_node"
+		variable_values = {
+			actor_name = "c_detailed_0"
+		}
+		variables = [
+			{
+				name = "unit"
+				type = "unit"
+			}
+			{
+				name = "actor_name"
+				type = "string"
+			}
+		]
+	}
+	{
+		id = "f0251175-65d3-58d2-8fe9-5e2e779f4df8"
+		in_variables = {
+			group = {
+				type = "id"
+			}
+			unit = {
+				node = "caca2ad5-0f3f-52ad-ba55-a1e53b9cf17b"
+				type = "unit"
+				variable = "unit"
+			}
+			visible = {
+				type = "bool"
+			}
+		}
+		type = "set_unit_visibility"
+		variable_values = {
+			group = "destroyed"
+			visible = false
+		}
+	}
+]

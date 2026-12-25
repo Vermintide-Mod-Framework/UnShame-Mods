@@ -1,3 +1,21 @@
+data = {
+	extensions = [
+		"GenericUnitInteractableExtension"
+		"GenericOutlineExtension"
+	]
+	interaction_data = {
+		hud_description = "interaction_lever"
+		hud_interaction_action = "interaction_action_pull"
+		interact_actor = "c_interaction"
+		interaction_length = 0
+		interaction_type = "smartobject"
+		interactor_animation = "interaction_start"
+		interactor_animation_time_variable = "revive_time"
+		only_once = false
+	}
+	interaction_enabled = true
+	umbra_dynamic = true
+}
 lod = [
 	{
 		bounding_volume = "g_unit_3425e456_0"

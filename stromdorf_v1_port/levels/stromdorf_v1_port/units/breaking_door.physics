@@ -1,0 +1,228 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_generic_wood_door_interactable_01"
+		node = "g_gameplay_interactable_door_01"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_gameplay_interactable_door_01"
+				template = "destructible_collision"
+				type = "box"
+			}
+		]
+		template = "keyframed"
+	}
+]
+physx_scene = {
+	actors = {
+		c_shard_01 = {
+			enabled = false
+			shapes = {
+				c_shard_01RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_02 = {
+			enabled = false
+			shapes = {
+				c_shard_02RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_03 = {
+			enabled = false
+			shapes = {
+				c_shard_03RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_04 = {
+			enabled = false
+			shapes = {
+				c_shard_04RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_05 = {
+			enabled = false
+			shapes = {
+				c_shard_05RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_06 = {
+			enabled = false
+			shapes = {
+				c_shard_06RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_07 = {
+			enabled = false
+			shapes = {
+				c_shard_07RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_08 = {
+			enabled = false
+			shapes = {
+				c_shard_08RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_09 = {
+			enabled = false
+			shapes = {
+				c_shard_09RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_10 = {
+			enabled = false
+			shapes = {
+				c_shard_10RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_11 = {
+			enabled = false
+			shapes = {
+				c_shard_11RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_12 = {
+			enabled = false
+			shapes = {
+				c_shard_12RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_13 = {
+			enabled = false
+			shapes = {
+				c_shard_13RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_14 = {
+			enabled = false
+			shapes = {
+				c_shard_14RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_15 = {
+			enabled = false
+			shapes = {
+				c_shard_15RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_16 = {
+			enabled = false
+			shapes = {
+				c_shard_16RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_17 = {
+			enabled = false
+			shapes = {
+				c_shard_17RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_18 = {
+			enabled = false
+			shapes = {
+				c_shard_18RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_19 = {
+			enabled = false
+			shapes = {
+				c_shard_19RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_20 = {
+			enabled = false
+			shapes = {
+				c_shard_20RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_21 = {
+			enabled = false
+			shapes = {
+				c_shard_21RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_22 = {
+			enabled = false
+			shapes = {
+				c_shard_22RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+		c_shard_23 = {
+			enabled = false
+			shapes = {
+				c_shard_23RigidBodyShape1 = {
+					material = "wood"
+					template = "minor"
+				}
+			}
+		}
+	}
+}

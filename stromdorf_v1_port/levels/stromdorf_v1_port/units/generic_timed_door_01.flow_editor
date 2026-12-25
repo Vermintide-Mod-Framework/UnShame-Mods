@@ -1,0 +1,260 @@
+Connections = [
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "e97a8ab9-d301-5992-b580-24af6634186b"
+		Id = "aae3f48e-bf06-5f59-b674-4bedf6e589c3"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "384d2314-7c9a-5151-8694-739ec019b25b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "83319852-1b1b-50be-b4cc-786cfe4a65ba"
+		Id = "000a247b-55cb-5cdb-9c65-f9b0fb2f254b"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "f955ad6f-dbb5-5b95-9933-9fcd4e383341"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "83319852-1b1b-50be-b4cc-786cfe4a65ba"
+		Id = "4723aeb0-4262-56f3-b146-07337b0a3a05"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "2e3708d9-5ac7-5ee2-8223-d8c8aef06867"
+	}
+]
+Groups = [
+]
+Nodes = [
+	{
+		Class = "Stingray.Flow.UnitSpawned"
+		Id = "6ba7007c-d799-54be-9eea-86bb9f41253a"
+		NodeLocation = {
+			X = 0
+			Y = 0
+		}
+		Out = {
+		}
+		Unit = {
+		}
+		Width = 240
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Position"
+				Type = "vector3"
+				Variable = {
+					Class = "Stingray.Flow.InVariableVector3"
+				}
+			}
+			{
+				Name = "Name"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "Play_props_timed_door_moving_loop_small"
+				}
+			}
+			{
+				Name = "ExistingSourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+				}
+			}
+			{
+				Name = "UnitNode"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+				}
+			}
+			{
+				Name = "UseOcclusion"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Audio/Wwise"
+		EnumArguments = [
+		]
+		FlowNodesResource = "core/wwise/wwise"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "384d2314-7c9a-5151-8694-739ec019b25b"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Wwise Trigger Event"
+		NodeLocation = {
+			X = 680
+			Y = 0
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "PlayingId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+			{
+				Name = "SourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 160
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "started"
+		}
+		Id = "e97a8ab9-d301-5992-b580-24af6634186b"
+		NodeLocation = {
+			X = 0
+			Y = 170
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "ended"
+		}
+		Id = "83319852-1b1b-50be-b4cc-786cfe4a65ba"
+		NodeLocation = {
+			X = 0
+			Y = 340
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Position"
+				Type = "vector3"
+				Variable = {
+					Class = "Stingray.Flow.InVariableVector3"
+				}
+			}
+			{
+				Name = "Name"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "Stop_props_timed_door_moving_loop_small"
+				}
+			}
+			{
+				Name = "ExistingSourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+				}
+			}
+			{
+				Name = "UnitNode"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+				}
+			}
+			{
+				Name = "UseOcclusion"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Audio/Wwise"
+		EnumArguments = [
+		]
+		FlowNodesResource = "core/wwise/wwise"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "f955ad6f-dbb5-5b95-9933-9fcd4e383341"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Wwise Trigger Event"
+		NodeLocation = {
+			X = 680
+			Y = 170
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "PlayingId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+			{
+				Name = "SourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 160
+	}
+	{
+		Class = "Stingray.Flow.LevelFlowEvent"
+		Event = {
+			Value = "door_open"
+		}
+		Id = "2e3708d9-5ac7-5ee2-8223-d8c8aef06867"
+		In = {
+		}
+		NodeLocation = {
+			X = 680
+			Y = 340
+		}
+		Width = 220
+	}
+]

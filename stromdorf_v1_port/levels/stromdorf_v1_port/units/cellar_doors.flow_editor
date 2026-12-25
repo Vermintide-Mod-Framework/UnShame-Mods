@@ -1,0 +1,1065 @@
+Connections = [
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "43ca51a5-fc32-552c-bdb0-e0d6e4290631"
+		Id = "a77852ac-5fe5-5ec8-a8ef-2495b56adde5"
+		Priority = 0
+		ToItem = "Client Hot Join"
+		ToNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "bb66b319-9c43-5a1e-ab44-800444af828b"
+		Id = "fc592c04-1aa2-5138-ae1a-eeec12f3b61f"
+		Priority = 0
+		ToItem = "Client State Changed"
+		ToNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "77633acd-4de6-50fa-82b2-f2fb12483830"
+		Id = "227eab61-22f2-5d24-98e1-5ed4021192a6"
+		Priority = 0
+		ToItem = "Create"
+		ToNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "4f01c754-22f0-5aac-bf57-8992c9c2cff6"
+		Id = "33c3ff99-811a-58cf-93c2-ead54aaed9be"
+		ToItem = "A"
+		ToNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Type = "Bool"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Out Value"
+		FromNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+		Id = "8ea7dde1-abab-5c32-9438-01cfab71c16e"
+		ToItem = "B"
+		ToNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Type = "Bool"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Changed"
+		FromNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+		Id = "aafcaceb-e919-5c58-8b85-497447776bfb"
+		Priority = 0
+		ToItem = "Compare"
+		ToNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Value"
+		FromNode = "d5b28355-7cb1-57c4-973f-a6842c657e28"
+		Id = "ed8a20ca-dabb-5b47-a5a3-980060bceb68"
+		ToItem = "A"
+		ToNode = "284d551c-c0b7-5aae-8d76-d768fa680c85"
+		Type = "Bool"
+	}
+	{
+		Class = "Stingray.Flow.VariableConnection"
+		FromItem = "Out Value"
+		FromNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+		Id = "78aa6c81-b682-5f30-b334-8b3ab8d10971"
+		ToItem = "B"
+		ToNode = "284d551c-c0b7-5aae-8d76-d768fa680c85"
+		Type = "Bool"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Set"
+		FromNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+		Id = "642904fa-8bd9-5f41-8692-33cca2b6b58f"
+		Priority = 0
+		ToItem = "Compare"
+		ToNode = "284d551c-c0b7-5aae-8d76-d768fa680c85"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "9591dd47-d4f4-5441-a6fd-050ab1b42649"
+		Id = "77dea6fb-547c-5f84-9293-c5c47fd596fc"
+		Priority = 0
+		ToItem = "Set True"
+		ToNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "32a30fdc-7aa3-55ca-9124-94377175c2e8"
+		Id = "331f9b59-557a-5299-815b-bb2dc416f5c0"
+		Priority = 0
+		ToItem = "Set False"
+		ToNode = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Out"
+		FromNode = "77633acd-4de6-50fa-82b2-f2fb12483830"
+		Id = "abf1ddb0-1987-55c9-a6ff-89353c14d60d"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "fec7470f-a457-5239-9c6a-8e80feab2f7b"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "7a483d65-f81a-5922-b8eb-4fdf00afa14e"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "65110358-ecae-5935-8122-49c64b437e55"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "a6ce0c57-aec0-5557-8cec-855486886f49"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "f5ab41f7-29f4-549d-b42a-8658668612fb"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "89e65514-a449-552e-8dd5-6123118d982c"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "92e59682-6114-5f37-9052-bc5c8e682285"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "7fa2dc3b-fbd0-5791-8b1c-ef57eddccbcf"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "fe7cf654-03e1-584c-94ea-08fd07fe6153"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Unequal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "45fd30e3-5bab-5acb-b195-8bab9526e23e"
+		Priority = 0
+		ToItem = "Reverse"
+		ToNode = "65110358-ecae-5935-8122-49c64b437e55"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Unequal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "2a4d1291-a7a3-509c-acf7-033efce7dee7"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "8056944a-1951-584a-93d9-5aa874932c89"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Unequal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "35740079-077b-59a9-b85e-d9780ddae564"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "d3183fb1-6199-56a3-a6fd-b480ea8bd37a"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Unequal"
+		FromNode = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		Id = "825a6b92-5c31-58c6-9b31-4cb74b9e13f0"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "930a6a9c-3178-5805-8e53-b17b93e88980"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "284d551c-c0b7-5aae-8d76-d768fa680c85"
+		Id = "cb1ff1dd-66ac-56b3-9d31-b8e8d3273003"
+		Priority = 0
+		ToItem = "Play"
+		ToNode = "acb0eaf1-9c15-5be8-887f-1bb715ee9511"
+	}
+	{
+		Class = "Stingray.Flow.EventConnection"
+		FromItem = "Equal"
+		FromNode = "284d551c-c0b7-5aae-8d76-d768fa680c85"
+		Id = "db3e1fc6-6eef-57f8-b7cd-1809decbb8c7"
+		Priority = 0
+		ToItem = "In"
+		ToNode = "6856a976-1c77-5bb6-a86e-984c395e7ae9"
+	}
+]
+Groups = [
+]
+Nodes = [
+	{
+		Class = "Stingray.Flow.UnitSpawned"
+		Id = "77633acd-4de6-50fa-82b2-f2fb12483830"
+		NodeLocation = {
+			X = 0
+			Y = 0
+		}
+		Out = {
+		}
+		Unit = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.FlowSubroutine"
+		Disable = {
+		}
+		Enable = {
+		}
+		Flow = {
+			Value = "subflow/networked_boolean"
+		}
+		Id = "3cd4f596-f5ad-5a4b-964e-7824ede3e4df"
+		InEvents = [
+			"Client Hot Join"
+			"Client State Changed"
+			"Create"
+			"Set False"
+			"Set In Value"
+			"Set True"
+		]
+		InVariableNames = [
+			"Client Hot Join Event"
+			"Client State Changed Event"
+			"In Value"
+			"is_game_object"
+			"State Name"
+			"Unit"
+		]
+		InVariables = [
+			{
+				Class = "Stingray.Flow.InVariableString"
+				Value = "lua_state_hot_join"
+			}
+			{
+				Class = "Stingray.Flow.InVariableString"
+				Value = "lua_state_change"
+			}
+			{
+				Class = "Stingray.Flow.InVariableBoolean"
+				Value = false
+			}
+			{
+				Class = "Stingray.Flow.InVariableBoolean"
+			}
+			{
+				Class = "Stingray.Flow.InVariableString"
+				Value = "state"
+			}
+			{
+				Class = "Stingray.Flow.InVariableUnit"
+				UseMyUnit = true
+			}
+		]
+		NodeLocation = {
+			X = 340
+			Y = 0
+		}
+		OutEvents = [
+			"Changed"
+			"Created"
+			"Set"
+		]
+		OutVariableNames = [
+			"Out Value"
+		]
+		OutVariables = [
+			{
+				Class = "Stingray.Flow.OutVariableBoolean"
+			}
+		]
+		Width = 220
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "lua_state_hot_join"
+		}
+		Id = "43ca51a5-fc32-552c-bdb0-e0d6e4290631"
+		NodeLocation = {
+			X = 0
+			Y = 170
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "lua_state_change"
+		}
+		Id = "bb66b319-9c43-5a1e-ab44-800444af828b"
+		NodeLocation = {
+			X = 0
+			Y = 340
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		A = {
+		}
+		B = {
+		}
+		Class = "Stingray.Flow.CompareObjects"
+		Compare = {
+		}
+		Equal = {
+		}
+		Id = "e57127c2-0b92-5b2b-9ce5-18c8ef9e306e"
+		NodeLocation = {
+			X = 680
+			Y = 0
+		}
+		Unequal = {
+		}
+		Width = 180
+	}
+	{
+		Class = "Stingray.Flow.BooleanData"
+		Id = "4f01c754-22f0-5aac-bf57-8992c9c2cff6"
+		NodeLocation = {
+			X = 340
+			Y = 170
+		}
+		Set = {
+			Value = true
+		}
+		Value = {
+		}
+		Width = 200
+	}
+	{
+		A = {
+		}
+		B = {
+		}
+		Class = "Stingray.Flow.CompareObjects"
+		Compare = {
+		}
+		Equal = {
+		}
+		Id = "284d551c-c0b7-5aae-8d76-d768fa680c85"
+		NodeLocation = {
+			X = 680
+			Y = 170
+		}
+		Unequal = {
+		}
+		Width = 180
+	}
+	{
+		Class = "Stingray.Flow.BooleanData"
+		Id = "d5b28355-7cb1-57c4-973f-a6842c657e28"
+		NodeLocation = {
+			X = 340
+			Y = 340
+		}
+		Set = {
+			Value = true
+		}
+		Value = {
+		}
+		Width = 200
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "open"
+		}
+		Id = "9591dd47-d4f4-5441-a6fd-050ab1b42649"
+		NodeLocation = {
+			X = 0
+			Y = 510
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.ExternalEvent"
+		EventName = {
+			Value = "close"
+		}
+		Id = "32a30fdc-7aa3-55ca-9124-94377175c2e8"
+		NodeLocation = {
+			X = 0
+			Y = 680
+		}
+		Out = {
+		}
+		Width = 240
+	}
+	{
+		Class = "Stingray.Flow.SetUnitVisibility"
+		Group = {
+			Value = "umbra"
+		}
+		Id = "fec7470f-a457-5239-9c6a-8e80feab2f7b"
+		In = {
+		}
+		NodeLocation = {
+			X = 1020
+			Y = 0
+		}
+		Out = {
+		}
+		Unit = {
+			UseMyUnit = true
+		}
+		Visible = {
+			Value = false
+		}
+		Width = 160
+	}
+	{
+		Class = "Stingray.Flow.SimpleAnimationPlayFromCurrent"
+		FastForward = {
+		}
+		From = {
+			Value = 0
+		}
+		Group = {
+			Value = "anim_doors"
+		}
+		Id = "65110358-ecae-5935-8122-49c64b437e55"
+		Loop = {
+			Value = false
+		}
+		NodeLocation = {
+			X = 1360
+			Y = 0
+		}
+		Pause = {
+		}
+		Play = {
+		}
+		ReachedBeginning = {
+		}
+		ReachedEnd = {
+		}
+		Reverse = {
+		}
+		Rewind = {
+		}
+		Speed = {
+			Value = 1
+		}
+		To = {
+			Value = 25
+		}
+		Unit = {
+			UseMyUnit = true
+		}
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Speed"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+					Value = 2
+				}
+			}
+			{
+				Name = "Frames"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+					Value = 0
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Bulldozer"
+		EnumArguments = [
+			{
+				Enums = [
+					"closed"
+					"open_forward"
+				]
+				Name = "NewDoorState"
+				Type = "enum"
+				Variable = {
+					Class = "Stingray.Flow.CustomScriptNode+InCustomScriptNodeEnum"
+					Enums = [
+						"closed"
+						"open_forward"
+					]
+					Value = "open_forward"
+				}
+			}
+		]
+		FlowNodesResource = "global"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "f5ab41f7-29f4-549d-b42a-8658668612fb"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Set Door State and Duration"
+		NodeLocation = {
+			X = 1020
+			Y = 170
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Position"
+				Type = "vector3"
+				Variable = {
+					Class = "Stingray.Flow.InVariableVector3"
+				}
+			}
+			{
+				Name = "Name"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "Play_props_cellar_door_open_01"
+				}
+			}
+			{
+				Name = "ExistingSourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+				}
+			}
+			{
+				Name = "UnitNode"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "c_door_01"
+				}
+			}
+			{
+				Name = "UseOcclusion"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Audio/Wwise"
+		EnumArguments = [
+		]
+		FlowNodesResource = "core/wwise/wwise"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "92e59682-6114-5f37-9052-bc5c8e682285"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Wwise Trigger Event"
+		NodeLocation = {
+			X = 1020
+			Y = 340
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "PlayingId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+			{
+				Name = "SourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Position"
+				Type = "vector3"
+				Variable = {
+					Class = "Stingray.Flow.InVariableVector3"
+				}
+			}
+			{
+				Name = "Name"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "Play_props_cellar_door_open_02"
+				}
+			}
+			{
+				Name = "ExistingSourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+				}
+			}
+			{
+				Name = "UnitNode"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "c_door_02"
+				}
+			}
+			{
+				Name = "UseOcclusion"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Audio/Wwise"
+		EnumArguments = [
+		]
+		FlowNodesResource = "core/wwise/wwise"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "fe7cf654-03e1-584c-94ea-08fd07fe6153"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Wwise Trigger Event"
+		NodeLocation = {
+			X = 1020
+			Y = 510
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "PlayingId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+			{
+				Name = "SourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Speed"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+					Value = 2
+				}
+			}
+			{
+				Name = "Frames"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+					Value = 0
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Bulldozer"
+		EnumArguments = [
+			{
+				Enums = [
+					"closed"
+					"open_forward"
+				]
+				Name = "NewDoorState"
+				Type = "enum"
+				Variable = {
+					Class = "Stingray.Flow.CustomScriptNode+InCustomScriptNodeEnum"
+					Enums = [
+						"closed"
+						"open_forward"
+					]
+					Value = "closed"
+				}
+			}
+		]
+		FlowNodesResource = "global"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "8056944a-1951-584a-93d9-5aa874932c89"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Set Door State and Duration"
+		NodeLocation = {
+			X = 1020
+			Y = 680
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Position"
+				Type = "vector3"
+				Variable = {
+					Class = "Stingray.Flow.InVariableVector3"
+				}
+			}
+			{
+				Name = "Name"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "Play_props_cellar_door_close_01"
+				}
+			}
+			{
+				Name = "ExistingSourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+				}
+			}
+			{
+				Name = "UnitNode"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "c_door_01"
+				}
+			}
+			{
+				Name = "UseOcclusion"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Audio/Wwise"
+		EnumArguments = [
+		]
+		FlowNodesResource = "core/wwise/wwise"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "d3183fb1-6199-56a3-a6fd-b480ea8bd37a"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Wwise Trigger Event"
+		NodeLocation = {
+			X = 1020
+			Y = 850
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "PlayingId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+			{
+				Name = "SourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Position"
+				Type = "vector3"
+				Variable = {
+					Class = "Stingray.Flow.InVariableVector3"
+				}
+			}
+			{
+				Name = "Name"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "Play_props_cellar_door_close_02"
+				}
+			}
+			{
+				Name = "ExistingSourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+				}
+			}
+			{
+				Name = "UnitNode"
+				Type = "string"
+				Variable = {
+					Class = "Stingray.Flow.InVariableString"
+					Value = "c_door_02"
+				}
+			}
+			{
+				Name = "UseOcclusion"
+				Type = "bool"
+				Variable = {
+					Class = "Stingray.Flow.InVariableBoolean"
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Audio/Wwise"
+		EnumArguments = [
+		]
+		FlowNodesResource = "core/wwise/wwise"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "930a6a9c-3178-5805-8e53-b17b93e88980"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Wwise Trigger Event"
+		NodeLocation = {
+			X = 1020
+			Y = 1020
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+			{
+				Name = "PlayingId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+			{
+				Name = "SourceId"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.OutVariableFloat"
+				}
+			}
+		]
+		Width = 160
+	}
+	{
+		Class = "Stingray.Flow.SimpleAnimationPlayFromCurrent"
+		FastForward = {
+		}
+		From = {
+			Value = 0
+		}
+		Group = {
+			Value = "anim_doors"
+		}
+		Id = "acb0eaf1-9c15-5be8-887f-1bb715ee9511"
+		Loop = {
+			Value = false
+		}
+		NodeLocation = {
+			X = 1360
+			Y = 170
+		}
+		Pause = {
+		}
+		Play = {
+		}
+		ReachedBeginning = {
+		}
+		ReachedEnd = {
+		}
+		Reverse = {
+		}
+		Rewind = {
+		}
+		Speed = {
+			Value = 1
+		}
+		To = {
+			Value = 25
+		}
+		Unit = {
+			UseMyUnit = true
+		}
+		Width = 160
+	}
+	{
+		Arguments = [
+			{
+				Name = "Unit"
+				Type = "unit"
+				Variable = {
+					Class = "Stingray.Flow.InVariableUnit"
+					UseMyUnit = true
+				}
+			}
+			{
+				Name = "Speed"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+					Value = 2
+				}
+			}
+			{
+				Name = "Frames"
+				Type = "float"
+				Variable = {
+					Class = "Stingray.Flow.InVariableFloat"
+					Value = 0
+				}
+			}
+		]
+		Class = "Stingray.Flow.CustomScriptNode"
+		CustomCategory = "Bulldozer"
+		EnumArguments = [
+			{
+				Enums = [
+					"closed"
+					"open_forward"
+				]
+				Name = "NewDoorState"
+				Type = "enum"
+				Variable = {
+					Class = "Stingray.Flow.CustomScriptNode+InCustomScriptNodeEnum"
+					Enums = [
+						"closed"
+						"open_forward"
+					]
+					Value = "open_forward"
+				}
+			}
+		]
+		FlowNodesResource = "global"
+		FlowNodesResourceKey = "flow_nodes_resource"
+		Id = "6856a976-1c77-5bb6-a86e-984c395e7ae9"
+		InEvents = [
+			"In"
+		]
+		IsQuery = false
+		Name = "Set Door State and Duration"
+		NodeLocation = {
+			X = 1020
+			Y = 1190
+		}
+		OutEvents = [
+			"Out"
+		]
+		Resources = [
+		]
+		ReturnValues = [
+		]
+		Width = 160
+	}
+]
