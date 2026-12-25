@@ -135,6 +135,8 @@ Steps for one level:
 - `port_unit.py` can't read skinned units.
 - Vermintide 2's raw terrain images have their rows the other way along y than Vermintide 1's compiled samples.
   `port_terrain.py` turns the terrain north to south for that.
+- Vermintide 2's terrain shader blends in a normal map called the large tile, even when the material has no texture for
+  it. The ground is black then. `port_terrain.py` sets its strength to 0 when Vermintide 1's material has none.
 - `port_flow.py` leaves out a node that makes a particle effect the level doesn't have. A level with such a node
   doesn't compile.
 

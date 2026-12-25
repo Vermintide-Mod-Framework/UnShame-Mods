@@ -44,12 +44,19 @@ OTHER_SLOTS = {
     0x9450374b: 'texture_map_2f29fb19',  # Large Tile: detail_stone_02_nm
 }
 
-# Vermintide 1's material variables that Vermintide 2's terrain shader has: (32 bit hash, Vermintide 1's number of values,
-# Vermintide 2's variable and type). UV Tile has two values in Vermintide 1, and one for each layer in Vermintide 2.
-VARIABLES = [
-    (0x70733edd, 2, 'material_variable', 'vector4'),  # UV Tile
-    (0xb607670e, 1, 'material_variable_2768b54a', 'scalar'),  # Green Sharpness
+# Vermintide 2's terrain shader has some of Vermintide 1's material variables, under the same names
+UV_TILE = 'material_variable'
+SCALARS = [
+    'material_variable_db04c364',  # Red Sharpness
+    'material_variable_2768b54a',  # Green Sharpness
+    'material_variable_0e94d982',  # Blue Sharpness
+    'material_variable_f473fe5f',  # Roughness
 ]
+
+# The large tile is a normal map over the whole terrain. Its variable is its tiling along x and y, and its strength.
+LARGE_TILE_SLOT = 'texture_map_2f29fb19'
+LARGE_TILE = 'material_variable_d49aa6f0'
+LARGE_TILE_TEXTURE = 'units/textures/t/terrain_erosion_01_nm'
 
 SURFACE = {'alpha': 'dirt', 'base': 'stone', 'blue': 'stone', 'green': 'grass', 'red': 'dirt'}
 
@@ -71,21 +78,18 @@ def read_terrain(data):
 
 
 def read_material(data):
-    """(parent hash, [(slot hash32, texture hash)], {variable: (type, value)} of VARIABLES). The header's fourth number is
-    where the length of the material's values is, and the values follow it; each variable's 32 bit hash is followed by
-    where its value is among them."""
-    parent, textures, _, _ = port_unit.read_material(data)
-    values_at = struct.unpack_from('<I', data, 0x0c)[0] + 4
-    start = 0x30 + 12 * len(textures)
+    """(parent hash, [(slot hash32, texture hash)], {Vermintide 2's variable: (type, value)}). UV Tile has two values in
+    Vermintide 1, and four in Vermintide 2."""
+    parent, textures, _, old_variables = port_unit.read_material(data)
+    values = {name_h: floats for name_h, _, floats in old_variables}
     variables = {}
 
-    for name_h, count, variable, variable_type in VARIABLES:
-        at = data.find(struct.pack('<I', name_h), start, values_at)
+    if name_hash32(UV_TILE) in values:
+        variables[UV_TILE] = ('vector4', (values[name_hash32(UV_TILE)] * 4)[:4])
 
-        if at >= 0:
-            offset = struct.unpack_from('<I', data, at + 4)[0]
-            values = list(struct.unpack_from('<%df' % count, data, values_at + offset))
-            variables[variable] = (variable_type, values[0] if variable_type == 'scalar' else (values * 4)[:4])
+    for name in SCALARS:
+        if name_hash32(name) in values:
+            variables[name] = ('scalar', values[name_hash32(name)][0])
 
     return parent, textures, variables
 
@@ -245,6 +249,12 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
         port_unit.write(os.path.join(mod_dir, texture_resource + '.texture'), sjson.dumps(settings))
         material['textures'][slot] = texture_resource
         report.append('Texture %016x is %s' % (texture_h, texture_resource))
+
+    # The shader blends the large tile in even when the material has no texture for it, and the terrain is black then
+    if LARGE_TILE_SLOT not in material['textures']:
+        material['textures'][LARGE_TILE_SLOT] = LARGE_TILE_TEXTURE
+        material['variables'][LARGE_TILE] = {'type': 'vector3', 'value': [1, 1, 0]}
+        report.append('The large tile is turned off: the material has no texture for it')
 
     port_unit.write(os.path.join(out, name + '_mat.material'), sjson.dumps(material))
     return report
