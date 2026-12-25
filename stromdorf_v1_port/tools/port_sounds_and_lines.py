@@ -12,7 +12,7 @@ for Lohner's briefings. Wwise without a license takes at most 200 files a projec
 the same project. Most of the boss's lines are in Vermintide 2's own enemy_stormvermin_champion bank. The ones it doesn't
 have are with the music and effects.
 
-It uses the Vermintide 1 Mini-Missions' tools: vt1_audio.py, wwise_bank.py and port_level_lines.py.
+It uses the Vermintide 1 Mini-Missions' tools: vt1_audio.py, wwise_adpcm.py, wwise_bank.py and port_level_lines.py.
 """
 import argparse, os, re, struct, sys, tempfile
 

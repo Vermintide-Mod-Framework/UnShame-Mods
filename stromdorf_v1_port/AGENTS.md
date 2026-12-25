@@ -38,7 +38,7 @@ Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 38630
 - The heroes' lines, the conversations, the music and a few effects are Vermintide 1's, in the mod's banks. The boss has
   Vermintide 2's lines where it has them.
 - The inn's music is a loop. Vermintide 1's second, muffled version for a distance is left out.
-- Vermintide 1's boss and effect files are ADPCM. `tools/wwise_adpcm.py` decodes them for Wwise.
+- Vermintide 1's boss and effect files are ADPCM. The mini-missions' `tools/wwise_adpcm.py` decodes them for Wwise.
 - Four of Kerillian's `horrible_swamp` lines have no audio in Vermintide 1's bundles and are left out.
 
 ## Dialogue

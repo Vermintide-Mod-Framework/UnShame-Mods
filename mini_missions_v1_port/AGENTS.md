@@ -1238,6 +1238,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   level.
 - `tools/vt1_audio.py` reads an event's audio from Vermintide 1's banks and bundles, and `tools/wwise_bank.py` makes a
   bank from it. The briefings script uses both and makes the same bank, byte for byte.
+- `tools/wwise_adpcm.py` decodes the ADPCM files some of Vermintide 1's banks have. The Stromdorf mod's script uses it.
 - `tools/port_level_lines.py` makes the banks, from the `tools/level_sounds` project. The attenuation it writes is the
   same as Vermintide 2's, byte for byte, in the bank.
 - The script writes the dialogue files, `<level>/dialogue_<hero>.lua`, from Vermintide 1's source with each line's
