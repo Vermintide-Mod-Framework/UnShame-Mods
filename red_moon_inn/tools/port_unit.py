@@ -949,8 +949,12 @@ def unit(name, folder, materials, count, shadows=(), lower_lods=None, helpers=()
     2's 4 m beams do."""
     names = [geometry_name(name, k, count) for k in range(count)]
     shown = RENDERABLE if shadows else dict(RENDERABLE, shadow_caster=True)
+    # The compiler refuses a LOD group of a mesh that isn't drawn
+    hidden = {names[k] for k in helpers}
+    lod = [group for group in lod_groups(names, lower_lods)
+           if not all(n in hidden for step in group['steps'] for n in step['renderables'])]
     return {
-        'lod': lod_groups(names, lower_lods),
+        'lod': lod,
         'materials': materials,
         'mesh': '%s/%s' % (folder, name),
         'renderables': {n: dict(SHADOW_RENDERABLE if k in shadows else HELPER_RENDERABLE if k in helpers else shown)
