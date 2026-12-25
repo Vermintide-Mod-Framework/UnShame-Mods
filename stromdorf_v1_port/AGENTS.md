@@ -67,4 +67,4 @@ Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 38630
 
 - The map pictures are cut from the newest version of Vermintide 1's atlas, which is BC7. Blender turned it into a PNG
   for `port_level_images.py --atlas`. The uvs are the source code's.
-- The loading screens are Vermintide 1's own.
+- The loading screens are Vermintide 1's own, saved as PNGs.
