@@ -29,7 +29,7 @@ Usage:
 A unit painted as scatter (grass, pebbles) is ported with --no-collision, as Vermintide 2's brushes have no collision:
 the nav mesh generator makes a hole wherever a unit has collision.
 """
-import argparse, math, os, re, struct, zlib
+import argparse, itertools, math, os, re, struct, zlib
 
 import sjson
 import vt1_bundles
@@ -63,6 +63,15 @@ MATERIAL_SUBSTITUTES = {
     0x67a311a4e9ff8b48: 'units/materials/g/generic_wood_beams_01_rotten',
     # Vermintide 1's tunnel mud wall blending into mud on top: Vermintide 2's blend of the same
     0xb2b75e0c79b0f230: 'units/materials/b/blend_top_tunnels_mud_wall_02_to_tunnels_mud_floor_01_world_scale',
+    # The broken planks in The Courier's tannery, on a shader of Vermintide 1's own: Vermintide 2's floor planks
+    0x449924f9820dff31: 'units/materials/g/generic_floor_wood_planks_01',
+    # Stromdorf's water planes, each on a water shader of Vermintide 1's own: the sea around Reaching Out's ferry has
+    # Vermintide 2's water of Engines of War's ferry, and The Courier's two have its default water
+    0xb75bf9979fa36b65: 'units/materials/f/forest_ambush_starting_water_01',
+    0x6186f7fc65f978ca: 'units/materials/w/water_default_honduras_01',
+    0x7a750f8782b3f7da: 'units/materials/w/water_default_honduras_01',
+    # The Courier's flooded ground, on the same water shader
+    0x141d3efa26a023b8: 'units/materials/w/water_default_honduras_01',
 }
 
 # Parent materials of Vermintide 1 that Vermintide 2 doesn't have, and the Vermintide 2 parent used instead, which has the
@@ -86,7 +95,14 @@ PARENT_SUBSTITUTES = {
         0x39615006: 'texture_map_205db735', 0x85bf936d: 'texture_map_4c1294de', 0x7b27e5fd: 'texture_map_5a5dfe48',
         0x9bc74217: 'texture_map_96fa1363', 0xb882d942: 'texture_map_c7359812', 0x86d8b7ae: 'texture_map_f9695dc3',
         0xecee976f: 'texture_map_2b03a640'}),
+    # A plant scattered in Reaching Out, with only a colour map and the texture its unit's other material has in the
+    # backdrop flowers' slot 04ff3199
+    0x25c82a446c381d09: ('shaders/env_veg_foliage_flowers_bd', {0x985af338: 'texture_map_b1e5220a',
+                                                                0xf79ed644: 'texture_map_ef750d37'}),
 }
+
+# The material of the boxes that Vermintide 1 only collides with
+HELPER_MATERIAL = 'units/materials/d/default_blue'
 
 # The types of a compiled material's variables, with their number of floats
 VARIABLE_TYPES = {0: ('scalar', 1), 1: ('vector2', 2), 2: ('vector3', 3), 3: ('vector4', 4)}
@@ -117,6 +133,9 @@ SHADOW_MATERIALS = {'units/materials/d/default_shadow', 'shaders/shadow'}
 
 # A shadow mesh's settings, as Vermintide 2's units have them
 SHADOW_RENDERABLE = dict(RENDERABLE, shadow_caster=True, surface_queries=False, viewport_visible=False)
+
+# A helper box's settings: it isn't drawn and casts no shadow
+HELPER_RENDERABLE = dict(RENDERABLE, viewport_visible=False)
 
 
 def read_vertices(data, pos):
@@ -327,7 +346,14 @@ def read_unit(data, unit_hash):
     wanted = {s for mesh in meshes for s in mesh['slots']}
     materials = None
 
+    # A unit with its own name 28 bytes before its end has no table. All its slots have the material of its own name.
+    if struct.unpack_from('<Q', data, len(data) - 28)[0] == unit_hash:
+        materials = [(s, unit_hash) for s in sorted(wanted)]
+
     for p in range(len(data) - 16, nodes_at, -1):
+        if materials is not None:
+            break
+
         n = struct.unpack_from('<I', data, p)[0]
 
         if len(wanted) <= n <= 64 and p + 4 + 12 * n <= len(data):
@@ -830,16 +856,76 @@ def bsi(unit_data, name, slot_names):
     }
 
 
-def lod_groups(names):
+def lod_groups(names, lower_lods=None):
     """A LOD group for each mesh, with that mesh's own bounds: a group is shown or culled by its bounding volume, so one
     group for all the meshes of a unit whose meshes are far apart (Waterfront's harbour water) hid them all when its
-    first mesh was out of view."""
-    return [{
-        'bounding_volume': n,
-        'name': 'lod' if len(names) == 1 else 'lod_%d' % k,
-        'orientation': n,
-        'steps': [{'renderables': [n], 'visible_height_range': [1, 0.01]}],
-    } for k, n in enumerate(names)]
+    first mesh was out of view. A mesh's lower LODs are steps of its group, which share the heights evenly, as most of
+    Vermintide 2's units do. lower_lods is {mesh: its lower LODs}, as mesh_lods gives it."""
+    lower_lods = lower_lods or {}
+    lower = {k for lods in lower_lods.values() for k in lods}
+    out = []
+
+    for k, n in enumerate(names):
+        if k in lower:
+            continue
+
+        steps = [k] + lower_lods.get(k, [])
+        heights = [round(1 - s / len(steps), 2) for s in range(len(steps))] + [0.01]
+        out.append({
+            'bounding_volume': n,
+            'name': 'lod' if len(names) == 1 else 'lod_%d' % k,
+            'orientation': n,
+            'steps': [{'renderables': [names[step]], 'visible_height_range': [heights[s], heights[s + 1]]}
+                      for s, step in enumerate(steps)],
+        })
+
+    return out
+
+
+def without_copies(meshes):
+    """The meshes without those that are a second copy of another: on the same node, with the same bounds."""
+    seen, out = set(), []
+
+    for mesh in meshes:
+        key = (mesh['node_name'], mesh['bounds'])
+
+        if mesh['node_name'] is None or key not in seen:
+            out.append(mesh)
+
+        seen.add(key)
+
+    return out
+
+
+def mesh_lods(meshes, shadows=()):
+    """{mesh: its lower LODs, the most detailed first}. A lower LOD follows its mesh, fills the same space in the unit,
+    and has fewer triangles."""
+    def space(mesh):
+        low_high = struct.unpack_from('<6f', mesh['bounds'], 0)
+        m = node_matrix(mesh['node'])
+        corners = [[sum(c[i] * m[4 * i + axis] for i in range(3)) + m[12 + axis] for axis in range(3)]
+                   for c in itertools.product(*zip(low_high[:3], low_high[3:]))]
+        return [f(c[axis] for c in corners) for f in (min, max) for axis in range(3)]
+
+    out, first = {}, None
+
+    for k, mesh in enumerate(meshes):
+        if k in shadows:
+            continue
+
+        if first is not None:
+            ours, theirs = space(mesh), space(meshes[first])
+            tolerance = max(0.05, 0.03 * max(theirs[axis + 3] - theirs[axis] for axis in range(3)))
+            previous = (out.get(first) or [first])[-1]
+
+            if len(mesh['indices']) < len(meshes[previous]['indices']) and \
+                    all(abs(a - b) < tolerance for a, b in zip(ours, theirs)):
+                out.setdefault(first, []).append(k)
+                continue
+
+        first = k
+
+    return out
 
 
 def shadow_meshes(unit_data, slot_names, unit_materials):
@@ -849,27 +935,35 @@ def shadow_meshes(unit_data, slot_names, unit_materials):
                    for material, _, _ in mesh['batches'])}
 
 
-def unit(name, folder, materials, count, shadows=()):
+def helper_meshes(unit_data, slot_names, unit_materials):
+    """The indices of the unit's helper boxes: meshes that Vermintide 1 collides with and doesn't draw."""
+    return {k for k, mesh in enumerate(unit_data['meshes'])
+            if all(unit_materials.get(slot_names[mesh['slots'][material]]) == HELPER_MATERIAL
+                   for material, _, _ in mesh['batches'])}
+
+
+def unit(name, folder, materials, count, shadows=(), lower_lods=None, helpers=()):
     """A unit with shadow meshes casts its shadow from them. One without casts it from the meshes it shows, as Vermintide
     2's 4 m beams do."""
     names = [geometry_name(name, k, count) for k in range(count)]
     shown = RENDERABLE if shadows else dict(RENDERABLE, shadow_caster=True)
     return {
-        'lod': lod_groups(names),
+        'lod': lod_groups(names, lower_lods),
         'materials': materials,
         'mesh': '%s/%s' % (folder, name),
-        'renderables': {n: dict(SHADOW_RENDERABLE if k in shadows else shown) for k, n in enumerate(names)},
+        'renderables': {n: dict(SHADOW_RENDERABLE if k in shadows else HELPER_RENDERABLE if k in helpers else shown)
+                        for k, n in enumerate(names)},
     }
 
 
-def physics(name, unit_data, solid, mesh_solid=False, shadows=()):
+def physics(name, unit_data, solid, mesh_solid=False, no_actors=()):
     """An actor of each mesh that queries and shots hit, as Vermintide 2's carpets have, and for a solid unit, an actor of
     the convex hull of its largest mesh that blocks, as Vermintide 2's walls have. A mesh-solid unit (a bridge, a large
     building players walk on or in) is blocked by each mesh's own triangles instead, as some of Vermintide 2's are.
-    Shadow meshes get no actors, as in Vermintide 2's units."""
+    The meshes of no_actors get none: shadow meshes, as in Vermintide 2's units, and lower LODs."""
     meshes = unit_data['meshes']
     names = [geometry_name(name, k, len(meshes)) for k in range(len(meshes))]
-    drawn = [k for k in range(len(meshes)) if k not in shadows]
+    drawn = [k for k in range(len(meshes)) if k not in no_actors]
     actors = []
 
     if mesh_solid:
@@ -981,6 +1075,7 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
          collision=True, vt1_materials=False):
     unit_type, material_type = name_hash('unit'), name_hash('material')
     unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
+    unit_data['meshes'] = without_copies(unit_data['meshes'])
     out = os.path.join(mod_dir, folder)
     content = ContentMaterials(content_dir)
     content.textures = {h: n for h, n in read_resource_names(content_dir, 'texture').items()}
@@ -1034,10 +1129,13 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
 
     shadows = shadow_meshes(unit_data, slot_names, unit_materials)
+    helpers = helper_meshes(unit_data, slot_names, unit_materials)
+    lower_lods = mesh_lods(unit_data['meshes'], shadows | helpers)
     write(os.path.join(out, name + '.unit'),
-          sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']), shadows)))
+          sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']), shadows, lower_lods, helpers)))
     if collision:
-        write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid, shadows)))
+        no_actors = shadows | {k for lods in lower_lods.values() for k in lods}
+        write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid, no_actors)))
     report.append('%d meshes, %d vertices, %d triangles' % (
         len(unit_data['meshes']), sum(len(m['vertices']) for m in unit_data['meshes']),
         sum(len(m['indices']) // 3 for m in unit_data['meshes'])))
