@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}" SchemaVersion="89">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice">
+							<ObjectRef Name="System" ID="{1B98E300-725C-48C6-822A-B657469B720F}" WorkUnitID="{624629F4-C70D-4080-855E-D2D24E329CE1}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" ShortID="399623391"/>
+						<Bus Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" ShortID="3991942870"/>
+						<Bus Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" ShortID="393239870"/>
+						<Bus Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" ShortID="2966352764"/>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

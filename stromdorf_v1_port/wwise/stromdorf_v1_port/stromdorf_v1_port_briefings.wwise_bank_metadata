@@ -1,0 +1,7 @@
+
+events = [
+	"nik_loading_screen_stromdorf_hills_01"
+	"nik_loading_screen_stromdorf_hills_02"
+	"nik_loading_screen_stromdorf_town_01"
+	"nik_loading_screen_stromdorf_town_02"
+]

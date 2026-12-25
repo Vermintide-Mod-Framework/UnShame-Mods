@@ -1,15 +1,23 @@
--- Reaching Out's missions. The level's flow starts one by its name with Start Mission. text is a text id in the mod's
--- localization file.
+-- Reaching Out's missions, from Vermintide 1. The mod's localization has their texts.
 return {
-	-- Example: an objective shown until the flow ends it with End Mission
-	-- my_level_find_gate = {
-	-- 	mission_template_name = "goal",
-	-- 	text = "my_level_find_gate",
-	-- },
-	-- Example: an objective with a count, like "0/4 Barrels". Each Update Mission adds one.
-	-- my_level_barrels = {
-	-- 	mission_template_name = "collect",
-	-- 	collect_amount = 4,
-	-- 	text = "my_level_barrels",
-	-- },
+	stromdorf_town_goto_town = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_town_goto_town",
+	},
+	stromdorf_town_find_tannery = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_town_find_tannery",
+	},
+	stromdorf_town_investigate_tannery = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_town_investigate_tannery",
+	},
+	stromdorf_town_kill_boss = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_town_kill_boss",
+	},
+	stromdorf_town_goto_coach = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_town_goto_coach",
+	},
 }

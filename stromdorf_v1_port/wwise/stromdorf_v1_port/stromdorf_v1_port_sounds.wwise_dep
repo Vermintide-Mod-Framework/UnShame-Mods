@@ -1,0 +1,9 @@
+
+win32 = {
+	banks = [
+		"wwise/stromdorf_v1_port/stromdorf_v1_port_sounds"
+	]
+	metadata = "wwise/stromdorf_v1_port/stromdorf_v1_port_sounds"
+	streams = [
+	]
+}

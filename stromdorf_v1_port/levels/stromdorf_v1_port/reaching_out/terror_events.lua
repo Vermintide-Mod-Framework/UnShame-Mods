@@ -1,39 +1,96 @@
--- Reaching Out's terror events. The level's flow starts one by its name with Force Terror Event.
+-- Reaching Out's terror events, from Vermintide 1. Vermintide 2 has the hordes they use.
+local count_event_breed = TerrorEventUtils.count_event_breed
+
 return {
 	terror_events = {
-		-- Example: a horde from the spawners with the id my_level_courtyard. The flow event comes when fewer than 5 of
-		-- the event's enemies are alive.
-		-- my_level_courtyard_horde = {
-		-- 	{
-		-- 		"event_horde",
-		-- 		composition_type = "event_small",
-		-- 		limit_spawners = 4,
-		-- 		spawner_id = "my_level_courtyard",
-		-- 	},
-		-- 	{
-		-- 		"delay",
-		-- 		duration = 10,
-		-- 	},
-		-- 	{
-		-- 		"continue_when",
-		-- 		duration = 60,
-		-- 		condition = function (t)
-		-- 			return TerrorEventUtils.spawned_during_event() < 5
-		-- 		end,
-		-- 	},
-		-- 	{
-		-- 		"flow_event",
-		-- 		flow_event_name = "my_level_courtyard_horde_done",
-		-- 	},
-		-- },
+		stromdorf_pacing_off = {
+			{
+				"control_pacing",
+				enable = false,
+			},
+			{
+				"control_specials",
+				enable = false,
+			},
+			-- Loads the boss before his fight
+			{
+				"force_load_breed_package",
+				breed_name = "skaven_storm_vermin_champion",
+			},
+		},
+		stromdorf_pacing_on = {
+			{
+				"control_pacing",
+				enable = true,
+			},
+			{
+				"control_specials",
+				enable = true,
+			},
+		},
+		-- The emissary in the tannery. The flow event tells the level he's dead.
+		stromdorf_town_boss = {
+			{
+				"set_master_event_running",
+				name = "stromdorf_boss",
+			},
+			{
+				"event_horde",
+				spawner_id = "stromdorf_boss",
+				composition_type = "event_strom_boss",
+			},
+			{
+				"delay",
+				duration = 5,
+			},
+			{
+				"continue_when",
+				condition = function (t)
+					return count_event_breed("skaven_storm_vermin_champion") == 0
+				end,
+			},
+			{
+				"flow_event",
+				flow_event_name = "stromdorf_boss_killed",
+			},
+		},
+		-- The skaven that come after the heroes on their way to the coach
+		stromdorf_town_flee = {
+			{
+				"set_master_event_running",
+				name = "stromdorf_town_flee",
+			},
+			{
+				"event_horde",
+				spawner_id = "tannery_door_spawner",
+				composition_type = "event_smaller",
+			},
+			{
+				"delay",
+				duration = 1,
+			},
+			{
+				"event_horde",
+				spawner_id = "tannery_well_spawner",
+				composition_type = "event_smaller",
+			},
+			{
+				"event_horde",
+				spawner_id = "tannery_well_spawner_2",
+				composition_type = "event_small",
+			},
+		},
+		stromdorf_town_flee_2 = {
+			{
+				"set_master_event_running",
+				name = "stromdorf_town_flee_2",
+			},
+			{
+				"event_horde",
+				spawner_id = "tannery_flee_spawner_2",
+				composition_type = "event_small",
+			},
+		},
 	},
-	weighted_random_terror_events = {
-		-- Example: starts one of the terror events in the list. The numbers are their weights.
-		-- my_level_random_horde = {
-		-- 	"my_level_courtyard_horde",
-		-- 	1,
-		-- 	"my_level_gate_horde",
-		-- 	2,
-		-- },
-	},
+	weighted_random_terror_events = {},
 }

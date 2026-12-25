@@ -1,0 +1,2248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" SchemaVersion="89">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="pbw_stromdorf_personal_two_01" ID="{86DA1309-B1B5-5DF4-BD80-A3E46F90B05E}" ShortID="2751051667">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pbw_stromdorf_personal_two_01" ID="{2A2F1CBC-CF74-5C02-AFE5-A15A71F012A0}" ShortID="2359657879">
+							<Language>SFX</Language>
+							<AudioFile>pbw_stromdorf_personal_two_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pbw_stromdorf_personal_two_01" ID="{2A2F1CBC-CF74-5C02-AFE5-A15A71F012A0}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pbw_stromdorf_personal_two_02" ID="{5D678A06-578A-5128-8201-9A35C9243B07}" ShortID="2751051664">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pbw_stromdorf_personal_two_02" ID="{C092B791-3103-5A34-BCCB-BEBC8F17E07F}" ShortID="2359657876">
+							<Language>SFX</Language>
+							<AudioFile>pbw_stromdorf_personal_two_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pbw_stromdorf_personal_two_02" ID="{C092B791-3103-5A34-BCCB-BEBC8F17E07F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pbw_stromdorf_weather_stromdorf_story_two_01" ID="{E8C8E051-D559-5AA4-A2CA-73E913AA66BB}" ShortID="451668552">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pbw_stromdorf_weather_stromdorf_story_two_01" ID="{2F69C44A-A312-5BDF-9256-2E2E63E562B1}" ShortID="1511327348">
+							<Language>SFX</Language>
+							<AudioFile>pbw_stromdorf_weather_stromdorf_story_two_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pbw_stromdorf_weather_stromdorf_story_two_01" ID="{2F69C44A-A312-5BDF-9256-2E2E63E562B1}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pbw_stromdorf_weather_stromdorf_story_two_02" ID="{0D2B273D-8A9E-5E00-93E7-B40AA13749B6}" ShortID="451668555">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pbw_stromdorf_weather_stromdorf_story_two_02" ID="{98B2BB3C-FFDC-5BFE-9E2C-15F1848E0505}" ShortID="1511327351">
+							<Language>SFX</Language>
+							<AudioFile>pbw_stromdorf_weather_stromdorf_story_two_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pbw_stromdorf_weather_stromdorf_story_two_02" ID="{98B2BB3C-FFDC-5BFE-9E2C-15F1848E0505}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pdr_stormdorf_history_stromdorf_story_three_02" ID="{D6E5F40B-0442-534C-A3B5-14F9C26AA622}" ShortID="3827742266">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pdr_stormdorf_history_stromdorf_story_three_02" ID="{958CD2B5-257F-59AD-927F-F644E3C75E82}" ShortID="85268662">
+							<Language>SFX</Language>
+							<AudioFile>pdr_stormdorf_history_stromdorf_story_three_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pdr_stormdorf_history_stromdorf_story_three_02" ID="{958CD2B5-257F-59AD-927F-F644E3C75E82}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pdr_stormdorf_history_stromdorf_story_three_03" ID="{318E7ECC-20C7-5A9E-9AA4-922EDA58D307}" ShortID="3827742267">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pdr_stormdorf_history_stromdorf_story_three_03" ID="{364FD5CD-8531-5DF5-8939-E8FDD48440B7}" ShortID="85268663">
+							<Language>SFX</Language>
+							<AudioFile>pdr_stormdorf_history_stromdorf_story_three_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pdr_stormdorf_history_stromdorf_story_three_03" ID="{364FD5CD-8531-5DF5-8939-E8FDD48440B7}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pdr_stromdorf_history_stromdorf_story_three_01" ID="{6F094C02-D0CF-56B1-AA45-614027933D36}" ShortID="351364355">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pdr_stromdorf_history_stromdorf_story_three_01" ID="{FBACE099-CEAD-5737-AD9F-2CFD50BD58D3}" ShortID="3169800255">
+							<Language>SFX</Language>
+							<AudioFile>pdr_stromdorf_history_stromdorf_story_three_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pdr_stromdorf_history_stromdorf_story_three_01" ID="{FBACE099-CEAD-5737-AD9F-2CFD50BD58D3}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pdr_stromdorf_weather_stromdorf_story_four_01" ID="{8955C6E3-7097-581A-9A46-E9DA60996ACF}" ShortID="3954000541">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pdr_stromdorf_weather_stromdorf_story_four_01" ID="{C3674894-F295-57C3-AC6F-6C0B7EC60EE5}" ShortID="3470023169">
+							<Language>SFX</Language>
+							<AudioFile>pdr_stromdorf_weather_stromdorf_story_four_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pdr_stromdorf_weather_stromdorf_story_four_01" ID="{C3674894-F295-57C3-AC6F-6C0B7EC60EE5}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pdr_stromdorf_weather_stromdorf_story_four_02" ID="{26913403-7E54-50CA-9121-B6849D3EA009}" ShortID="3954000542">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pdr_stromdorf_weather_stromdorf_story_four_02" ID="{63015602-F28C-5FD6-9D67-2AC42690A3D2}" ShortID="3470023170">
+							<Language>SFX</Language>
+							<AudioFile>pdr_stromdorf_weather_stromdorf_story_four_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pdr_stromdorf_weather_stromdorf_story_four_02" ID="{63015602-F28C-5FD6-9D67-2AC42690A3D2}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_history_stromdorf_story_five_01" ID="{C892F484-52DE-5906-967E-EA3933E741B4}" ShortID="4183997931">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_history_stromdorf_story_five_01" ID="{AF83186F-4845-5A23-B6B5-BE16C25A8A26}" ShortID="1348228207">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_history_stromdorf_story_five_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_history_stromdorf_story_five_01" ID="{AF83186F-4845-5A23-B6B5-BE16C25A8A26}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_history_stromdorf_story_five_02" ID="{97C4C01F-7EF7-5623-8078-2A9B067769B1}" ShortID="4183997928">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_history_stromdorf_story_five_02" ID="{F1D9BBE4-6BA5-5B55-BCB2-1DBBAF5DDFC1}" ShortID="1348228204">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_history_stromdorf_story_five_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_history_stromdorf_story_five_02" ID="{F1D9BBE4-6BA5-5B55-BCB2-1DBBAF5DDFC1}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_personal_one_01" ID="{BBA0932B-47B7-598A-971E-F5D0DCDFBEDE}" ShortID="2286845724">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_personal_one_01" ID="{3CE08F9E-13D2-5FAD-8CA0-FA47D003F902}" ShortID="1467114496">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_personal_one_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_personal_one_01" ID="{3CE08F9E-13D2-5FAD-8CA0-FA47D003F902}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_personal_one_02" ID="{3A1A9D80-C637-5822-B567-8B5108F58EBE}" ShortID="2286845727">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_personal_one_02" ID="{8E3821A4-34D2-5BE4-8670-D2697BE0CD91}" ShortID="1467114499">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_personal_one_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_personal_one_02" ID="{8E3821A4-34D2-5BE4-8670-D2697BE0CD91}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_personal_three_01" ID="{49EF0C41-386B-50D7-8F2D-5A2D26960A4A}" ShortID="2879637076">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_personal_three_01" ID="{62BC2806-1FE0-5BC9-AFD4-0D64066AAC44}" ShortID="312590424">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_personal_three_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_personal_three_01" ID="{62BC2806-1FE0-5BC9-AFD4-0D64066AAC44}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_personal_three_02" ID="{FCB78686-96DA-571B-B473-31FE7B06982D}" ShortID="2879637079">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_personal_three_02" ID="{1C724B23-FB73-5ADF-9DC6-11266CAA2B85}" ShortID="312590427">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_personal_three_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_personal_three_02" ID="{1C724B23-FB73-5ADF-9DC6-11266CAA2B85}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_personal_three_03" ID="{F4BE92D7-7FD3-55FA-8178-4153C253110A}" ShortID="2879637078">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_personal_three_03" ID="{56CED41B-B6DB-5BBC-89C9-B8B612FA8E05}" ShortID="312590426">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_personal_three_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_personal_three_03" ID="{56CED41B-B6DB-5BBC-89C9-B8B612FA8E05}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_weather_stromdorf_story_four_01" ID="{F9224562-B61D-57BC-8E46-CD6EB7EB223A}" ShortID="434402239">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_weather_stromdorf_story_four_01" ID="{59184519-3156-57F2-94AB-F502DD5CB047}" ShortID="487226403">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_weather_stromdorf_story_four_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_weather_stromdorf_story_four_01" ID="{59184519-3156-57F2-94AB-F502DD5CB047}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pes_stromdorf_weather_stromdorf_story_four_02" ID="{5629DAAC-269A-50CF-B36D-6E22E4AE1C53}" ShortID="434402236">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pes_stromdorf_weather_stromdorf_story_four_02" ID="{D5DDB0E4-84F9-5268-B410-BFB7D1186A21}" ShortID="487226400">
+							<Language>SFX</Language>
+							<AudioFile>pes_stromdorf_weather_stromdorf_story_four_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pes_stromdorf_weather_stromdorf_story_four_02" ID="{D5DDB0E4-84F9-5268-B410-BFB7D1186A21}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_history_stromdorf_story_five_01" ID="{A384B7D7-C9CF-5267-8208-5C2B6A0AC809}" ShortID="3888076419">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_history_stromdorf_story_five_01" ID="{6547390F-D821-56C0-9D9C-7C5DEF9B2A3B}" ShortID="1841784207">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_history_stromdorf_story_five_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_history_stromdorf_story_five_01" ID="{6547390F-D821-56C0-9D9C-7C5DEF9B2A3B}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_history_stromdorf_story_five_02" ID="{4DDFC776-4B37-55EE-BC4A-DEFC7842D981}" ShortID="3888076416">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_history_stromdorf_story_five_02" ID="{8D1FD43E-422E-5591-8740-06BBF80C034D}" ShortID="1841784204">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_history_stromdorf_story_five_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_history_stromdorf_story_five_02" ID="{8D1FD43E-422E-5591-8740-06BBF80C034D}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_history_stromdorf_story_five_03" ID="{61979314-F6E0-5EB6-926F-8B873CE42F90}" ShortID="3888076417">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_history_stromdorf_story_five_03" ID="{AA101E7F-BCCC-5978-9C91-5758AC56228C}" ShortID="1841784205">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_history_stromdorf_story_five_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_history_stromdorf_story_five_03" ID="{AA101E7F-BCCC-5978-9C91-5758AC56228C}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_history_stromdorf_story_five_04" ID="{404EF5BF-A9AD-562A-8AFF-46B7A2F1A5DE}" ShortID="3888076422">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_history_stromdorf_story_five_04" ID="{C7B52688-52D9-522D-B824-55822FE47D30}" ShortID="1841784202">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_history_stromdorf_story_five_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_history_stromdorf_story_five_04" ID="{C7B52688-52D9-522D-B824-55822FE47D30}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_history_stromdorf_story_five_05" ID="{E93B8433-0792-503B-B4B1-60AF87236D56}" ShortID="3888076423">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_history_stromdorf_story_five_05" ID="{9F185732-0317-58BE-B177-DC82EE089353}" ShortID="1841784203">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_history_stromdorf_story_five_05.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_history_stromdorf_story_five_05" ID="{9F185732-0317-58BE-B177-DC82EE089353}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_personal_three_01" ID="{3F8C86DE-5493-547B-9DD7-A3E2463E8E74}" ShortID="202013068">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_personal_three_01" ID="{35A43471-E99B-5F23-85FD-D22F7BF0E8B8}" ShortID="3284485112">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_personal_three_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_personal_three_01" ID="{35A43471-E99B-5F23-85FD-D22F7BF0E8B8}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_personal_three_02" ID="{C1EA3BAB-806A-5158-9D81-79B50CEDE00C}" ShortID="202013071">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_personal_three_02" ID="{42148CF5-D25E-5D5C-89D3-5A28CDD911ED}" ShortID="3284485115">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_personal_three_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_personal_three_02" ID="{42148CF5-D25E-5D5C-89D3-5A28CDD911ED}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_personal_three_03" ID="{EAFE3149-D911-51A1-9C3B-FFF712F28D7B}" ShortID="202013070">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_personal_three_03" ID="{69898709-B35D-594E-A33C-F4FA924D658E}" ShortID="3284485114">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_personal_three_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_personal_three_03" ID="{69898709-B35D-594E-A33C-F4FA924D658E}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_personal_two_01" ID="{86221661-F169-5DB8-9DFF-D3A17A18A518}" ShortID="1471425374">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_personal_two_01" ID="{82B83564-6F8A-5614-BFEC-59EA8CD0DCC3}" ShortID="4108577210">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_personal_two_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_personal_two_01" ID="{82B83564-6F8A-5614-BFEC-59EA8CD0DCC3}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_personal_two_02" ID="{83753E75-396A-585A-9513-E16964F5EEDD}" ShortID="1471425373">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_personal_two_02" ID="{8E1F4694-B415-5A4A-BD3D-2747484E5EEF}" ShortID="4108577209">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_personal_two_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_personal_two_02" ID="{8E1F4694-B415-5A4A-BD3D-2747484E5EEF}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_weather_stromdorf_story_four_01" ID="{24820774-251E-50E3-9A96-6E2733277D03}" ShortID="327204967">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_weather_stromdorf_story_four_01" ID="{E9DD0BC4-0A3B-5A98-958C-A48310B20AAD}" ShortID="1650803651">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_weather_stromdorf_story_four_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_weather_stromdorf_story_four_01" ID="{E9DD0BC4-0A3B-5A98-958C-A48310B20AAD}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_weather_stromdorf_story_two_01" ID="{47ECB5F1-E969-5644-9D0E-556E98BAC3DF}" ShortID="2390267291">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_weather_stromdorf_story_two_01" ID="{B509A8F0-32D1-5014-8ABC-0CFAD6EF5D60}" ShortID="972500527">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_weather_stromdorf_story_two_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_weather_stromdorf_story_two_01" ID="{B509A8F0-32D1-5014-8ABC-0CFAD6EF5D60}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwe_stromdorf_weather_stromdorf_story_two_02" ID="{D8C05BF0-2A03-5614-A308-E7E2796DC3C4}" ShortID="2390267288">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwe_stromdorf_weather_stromdorf_story_two_02" ID="{41DA3F55-61B5-509C-9F97-9F6E5AD1F075}" ShortID="972500524">
+							<Language>SFX</Language>
+							<AudioFile>pwe_stromdorf_weather_stromdorf_story_two_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwe_stromdorf_weather_stromdorf_story_two_02" ID="{41DA3F55-61B5-509C-9F97-9F6E5AD1F075}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_history_stromdorf_story_five_01" ID="{3DE888A7-935C-5D51-B50D-4F617A30D50A}" ShortID="142922858">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_history_stromdorf_story_five_01" ID="{24FADAE5-B950-500A-8546-C2FBFFB457BA}" ShortID="1430987790">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_history_stromdorf_story_five_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_history_stromdorf_story_five_01" ID="{24FADAE5-B950-500A-8546-C2FBFFB457BA}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_history_stromdorf_story_five_02" ID="{410C0703-7654-5EE5-88D8-6A076E2F498C}" ShortID="142922857">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_history_stromdorf_story_five_02" ID="{21F0904B-FF58-5795-BEE0-37048BE4EF94}" ShortID="1430987789">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_history_stromdorf_story_five_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_history_stromdorf_story_five_02" ID="{21F0904B-FF58-5795-BEE0-37048BE4EF94}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_history_stromdorf_story_three_01" ID="{AA892F06-9D88-55C7-87DF-0A13AF0DAB87}" ShortID="3593610538">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_history_stromdorf_story_three_01" ID="{4EFE63DC-F67F-5A61-A6FA-0A081C3CCC4C}" ShortID="875550566">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_history_stromdorf_story_three_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_history_stromdorf_story_three_01" ID="{4EFE63DC-F67F-5A61-A6FA-0A081C3CCC4C}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_history_stromdorf_story_three_02" ID="{B250852C-0638-5E70-8714-B2A5F82C3287}" ShortID="3593610537">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_history_stromdorf_story_three_02" ID="{A179A8A9-0ED8-540F-970D-C225C478062F}" ShortID="875550565">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_history_stromdorf_story_three_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_history_stromdorf_story_three_02" ID="{A179A8A9-0ED8-540F-970D-C225C478062F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_history_stromdorf_story_three_03" ID="{F6437E4E-B4CB-5585-8A20-2D46783B26D0}" ShortID="3593610536">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_history_stromdorf_story_three_03" ID="{A08C0D2B-732A-55B2-A7F8-09FBBFDA1D07}" ShortID="875550564">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_history_stromdorf_story_three_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_history_stromdorf_story_three_03" ID="{A08C0D2B-732A-55B2-A7F8-09FBBFDA1D07}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_personal_one_01" ID="{7B9704DC-8E15-5CD1-BAE0-77C506C52697}" ShortID="297097089">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_personal_one_01" ID="{D8E6C4C5-23AB-5B61-B0C2-ECB6B2E5E1A4}" ShortID="3822186757">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_personal_one_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_personal_one_01" ID="{D8E6C4C5-23AB-5B61-B0C2-ECB6B2E5E1A4}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_personal_one_02" ID="{06F0C4D7-08F0-5D00-BACC-2ACA8F2B857A}" ShortID="297097090">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_personal_one_02" ID="{BBAB7AA2-3CB9-5C43-B767-FA4014228E07}" ShortID="3822186758">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_personal_one_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_personal_one_02" ID="{BBAB7AA2-3CB9-5C43-B767-FA4014228E07}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_personal_one_03" ID="{C2C01571-1DF2-53B0-B94F-11F11B4CCA0D}" ShortID="297097091">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_personal_one_03" ID="{485387BB-6B32-51D6-88E7-D683DA3CB40F}" ShortID="3822186759">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_personal_one_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_personal_one_03" ID="{485387BB-6B32-51D6-88E7-D683DA3CB40F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pwh_stromdorf_personal_two_01_optional" ID="{2667B522-9266-5D72-8669-3887916F8C1D}" ShortID="3648693002">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="vo_player" ID="{921DD031-5962-56DB-B3C6-CFDAECCE6589}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pwh_stromdorf_personal_two_01_optional" ID="{0CB4FE36-4472-53E5-A29C-5A3F9793A8B0}" ShortID="2096138214">
+							<Language>SFX</Language>
+							<AudioFile>pwh_stromdorf_personal_two_01_optional.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pwh_stromdorf_personal_two_01_optional" ID="{0CB4FE36-4472-53E5-A29C-5A3F9793A8B0}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_banter_09" ID="{E6000CAF-E5BE-5DA9-9BB7-9ED8BA884F2D}" ShortID="281888573">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_banter_09" ID="{417CF6C5-9062-5CE4-AE10-A2697128742C}" ShortID="3736530153">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_banter_09.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_banter_09" ID="{417CF6C5-9062-5CE4-AE10-A2697128742C}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_banter_10" ID="{D304DF75-E112-5410-9A5E-1B7373F8D8BE}" ShortID="298666151">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_banter_10" ID="{0DF1FACB-4561-5A9F-98FB-ED8D2B7360CB}" ShortID="3753307731">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_banter_10.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_banter_10" ID="{0DF1FACB-4561-5A9F-98FB-ED8D2B7360CB}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_bright_wizard_knocked_down_01" ID="{57D31E5D-E3A3-50BD-92B7-2392529E0F24}" ShortID="2232323008">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_bright_wizard_knocked_down_01" ID="{AF9D7415-E2D6-5D45-9FD6-949220AC52AD}" ShortID="1645905068">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_bright_wizard_knocked_down_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_bright_wizard_knocked_down_01" ID="{AF9D7415-E2D6-5D45-9FD6-949220AC52AD}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_bright_wizard_knocked_down_02" ID="{45F38D49-154E-5E50-8C7E-9B1D163F98D6}" ShortID="2232323011">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_bright_wizard_knocked_down_02" ID="{03A069E6-FF43-51AD-BE63-2BC4F022DD5E}" ShortID="1645905071">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_bright_wizard_knocked_down_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_bright_wizard_knocked_down_02" ID="{03A069E6-FF43-51AD-BE63-2BC4F022DD5E}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_bright_wizard_knocked_down_03" ID="{09C38135-0486-5266-A7D6-B353AD46A611}" ShortID="2232323010">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_bright_wizard_knocked_down_03" ID="{818139F5-FB88-5470-8DC6-78C658CB09C5}" ShortID="1645905070">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_bright_wizard_knocked_down_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_bright_wizard_knocked_down_03" ID="{818139F5-FB88-5470-8DC6-78C658CB09C5}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_bright_wizard_knocked_down_04" ID="{54EB76D1-190F-5B6B-8838-73AD839023D0}" ShortID="2232323013">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_bright_wizard_knocked_down_04" ID="{395C9FAD-F3DC-57D7-AA94-233D7AA79D38}" ShortID="1645905065">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_bright_wizard_knocked_down_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_bright_wizard_knocked_down_04" ID="{395C9FAD-F3DC-57D7-AA94-233D7AA79D38}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_dwarf_ranger_knocked_down_01" ID="{2074C5DA-59E8-56CE-A6F6-BB9F0B41FB05}" ShortID="2122143768">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_dwarf_ranger_knocked_down_01" ID="{485D26D1-A18F-5643-9922-497E76C3F76E}" ShortID="3194702268">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_dwarf_ranger_knocked_down_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_dwarf_ranger_knocked_down_01" ID="{485D26D1-A18F-5643-9922-497E76C3F76E}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_dwarf_ranger_knocked_down_02" ID="{8FCC0B90-F9B6-5064-8938-80DBF8F01F59}" ShortID="2122143771">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_dwarf_ranger_knocked_down_02" ID="{78D66774-AE4A-533B-98E7-B1E36BDF8392}" ShortID="3194702271">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_dwarf_ranger_knocked_down_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_dwarf_ranger_knocked_down_02" ID="{78D66774-AE4A-533B-98E7-B1E36BDF8392}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_dwarf_ranger_knocked_down_03" ID="{22B69AEE-AC63-5DB2-BD8C-C743F919F276}" ShortID="2122143770">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_dwarf_ranger_knocked_down_03" ID="{34A34BB9-F74E-56EC-9CBA-DB6E40242B41}" ShortID="3194702270">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_dwarf_ranger_knocked_down_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_dwarf_ranger_knocked_down_03" ID="{34A34BB9-F74E-56EC-9CBA-DB6E40242B41}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_dwarf_ranger_knocked_down_04" ID="{05C9B6EC-A6A1-552A-BF2B-F589540103C2}" ShortID="2122143773">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_dwarf_ranger_knocked_down_04" ID="{360E5B1B-C883-5A88-A5A7-5749CF060F7F}" ShortID="3194702265">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_dwarf_ranger_knocked_down_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_dwarf_ranger_knocked_down_04" ID="{360E5B1B-C883-5A88-A5A7-5749CF060F7F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_empire_soldier_knocked_down_01" ID="{60B3C031-C717-5EBA-9E5E-D2C43D84498B}" ShortID="3173963259">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_empire_soldier_knocked_down_01" ID="{B20A77A0-4758-5C07-B773-4D870DB46C50}" ShortID="1049915431">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_empire_soldier_knocked_down_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_empire_soldier_knocked_down_01" ID="{B20A77A0-4758-5C07-B773-4D870DB46C50}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_empire_soldier_knocked_down_02" ID="{0978CA71-5FFF-5544-B7E4-216F77A125EC}" ShortID="3173963256">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_empire_soldier_knocked_down_02" ID="{35D33771-4AA9-551C-BFD6-2AC0811C1A18}" ShortID="1049915428">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_empire_soldier_knocked_down_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_empire_soldier_knocked_down_02" ID="{35D33771-4AA9-551C-BFD6-2AC0811C1A18}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_empire_soldier_knocked_down_03" ID="{CA3DB989-7523-504D-A17A-35D657B79149}" ShortID="3173963257">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_empire_soldier_knocked_down_03" ID="{78BB6BD0-FABD-5F61-8FF1-E0A3DD34A6DA}" ShortID="1049915429">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_empire_soldier_knocked_down_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_empire_soldier_knocked_down_03" ID="{78BB6BD0-FABD-5F61-8FF1-E0A3DD34A6DA}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_empire_soldier_knocked_down_04" ID="{C645B144-8C87-52EF-B54F-D29D5A8EA3F4}" ShortID="3173963262">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_empire_soldier_knocked_down_04" ID="{D5FE202C-BF7D-56C8-8A79-584C18F1E03C}" ShortID="1049915426">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_empire_soldier_knocked_down_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_empire_soldier_knocked_down_04" ID="{D5FE202C-BF7D-56C8-8A79-584C18F1E03C}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_introduction_02" ID="{EF35B568-6822-5F42-951E-2E1FB0DCAE79}" ShortID="2296422218">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_introduction_02" ID="{D366B7A3-4D3C-55DD-A5FF-A17D7453BE89}" ShortID="1603905790">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_introduction_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_introduction_02" ID="{D366B7A3-4D3C-55DD-A5FF-A17D7453BE89}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_introduction_04" ID="{C6D09AFA-C198-5840-B00D-898C7A81FF00}" ShortID="2296422220">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_introduction_04" ID="{9A51C517-2EAF-5B23-B548-35FA3C27A36B}" ShortID="1603905784">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_introduction_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_introduction_04" ID="{9A51C517-2EAF-5B23-B548-35FA3C27A36B}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_witch_hunter_knocked_down_01" ID="{F5921C05-3433-5A62-8CAC-E789EAFF92C3}" ShortID="1436274942">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_witch_hunter_knocked_down_01" ID="{3EF38979-B189-55F8-8BA2-4E80DD11D9FE}" ShortID="1447920946">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_witch_hunter_knocked_down_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_witch_hunter_knocked_down_01" ID="{3EF38979-B189-55F8-8BA2-4E80DD11D9FE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_witch_hunter_knocked_down_02" ID="{C6EEEE16-2C9B-5CEC-848D-5CC84680AFEF}" ShortID="1436274941">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_witch_hunter_knocked_down_02" ID="{A2877253-4E3C-5C46-9E18-1C2DC2A76143}" ShortID="1447920945">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_witch_hunter_knocked_down_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_witch_hunter_knocked_down_02" ID="{A2877253-4E3C-5C46-9E18-1C2DC2A76143}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_witch_hunter_knocked_down_03" ID="{D546BD75-398F-57BF-84F8-D1C17E9BED20}" ShortID="1436274940">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_witch_hunter_knocked_down_03" ID="{359FB5EC-1B80-5F73-8EA9-2147E858D5ED}" ShortID="1447920944">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_witch_hunter_knocked_down_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_witch_hunter_knocked_down_03" ID="{359FB5EC-1B80-5F73-8EA9-2147E858D5ED}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_witch_hunter_knocked_down_04" ID="{205FE04B-F6CA-53B5-8C85-F8E5D070B4B0}" ShortID="1436274939">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_witch_hunter_knocked_down_04" ID="{16A2191F-C9EE-526E-99F9-D0D30E45FE0C}" ShortID="1447920951">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_witch_hunter_knocked_down_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_witch_hunter_knocked_down_04" ID="{16A2191F-C9EE-526E-99F9-D0D30E45FE0C}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_wood_elf_knocked_down_01" ID="{7798C2A8-F77C-5FC7-9C3A-CE3FEA5089A6}" ShortID="3689661401">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_wood_elf_knocked_down_01" ID="{69B85FDC-0916-50CB-9D58-ACE3E5315F3D}" ShortID="3515376725">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_wood_elf_knocked_down_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_wood_elf_knocked_down_01" ID="{69B85FDC-0916-50CB-9D58-ACE3E5315F3D}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_wood_elf_knocked_down_02" ID="{9AFAA337-2B15-5395-8E67-135A827F0DF7}" ShortID="3689661402">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_wood_elf_knocked_down_02" ID="{B8F623F8-5914-522A-9A8A-935877C83D78}" ShortID="3515376726">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_wood_elf_knocked_down_02.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_wood_elf_knocked_down_02" ID="{B8F623F8-5914-522A-9A8A-935877C83D78}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_wood_elf_knocked_down_03" ID="{B4433AAB-3BF1-5AB5-AB34-B127DBD549F6}" ShortID="3689661403">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_wood_elf_knocked_down_03" ID="{8FB3C182-CDF2-5406-8740-04017D6CE0FF}" ShortID="3515376727">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_wood_elf_knocked_down_03.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_wood_elf_knocked_down_03" ID="{8FB3C182-CDF2-5406-8740-04017D6CE0FF}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_gameplay_wood_elf_knocked_down_04" ID="{E21002C2-79D2-5693-BA25-2723C77B771B}" ShortID="3689661404">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_gameplay_wood_elf_knocked_down_04" ID="{AF694BA2-FC44-594A-87F1-55DCF476F384}" ShortID="3515376720">
+							<Language>SFX</Language>
+							<AudioFile>ect_gameplay_wood_elf_knocked_down_04.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_gameplay_wood_elf_knocked_down_04" ID="{AF694BA2-FC44-594A-87F1-55DCF476F384}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="ect_intro_evil_laugh_01" ID="{939B0049-C3BB-5B42-ACC5-53F95B1E690B}" ShortID="2655399143">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-7</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="vo_player" ID="{8F73F9DF-2A71-56CB-BE6B-4F8F851E1893}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="enemy_vo" ID="{8D420699-1112-5FA0-867B-FE252873BBF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="ect_intro_evil_laugh_01" ID="{16AEB026-5FA7-5FB8-977C-49799B87DB62}" ShortID="3669037091">
+							<Language>SFX</Language>
+							<AudioFile>ect_intro_evil_laugh_01.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="ect_intro_evil_laugh_01" ID="{16AEB026-5FA7-5FB8-977C-49799B87DB62}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_hills_chamber" ID="{6A02B38A-7606-52C3-A664-43AF6190360F}" ShortID="2955110722">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_hills_chamber" ID="{6D1022DD-1C19-5329-BEE9-2E6D7D7E6A9A}" ShortID="3073514406">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_hills_chamber.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_hills_chamber" ID="{6D1022DD-1C19-5329-BEE9-2E6D7D7E6A9A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_hills_findings" ID="{2643DE85-1F9B-548D-8D37-B9A199D0E35A}" ShortID="55224922">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_hills_findings" ID="{12D5BEB7-8D17-5D91-981C-B53077F6372A}" ShortID="2370664894">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_hills_findings.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_hills_findings" ID="{12D5BEB7-8D17-5D91-981C-B53077F6372A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_hills_intro" ID="{58E81870-886E-57A4-B08B-57BABA1A274E}" ShortID="3775293818">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_hills_intro" ID="{EFC8C40E-3620-5A2A-A9FD-0105B87726EA}" ShortID="3327348358">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_hills_intro.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_hills_intro" ID="{EFC8C40E-3620-5A2A-A9FD-0105B87726EA}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_hills_stromdorf_is_close" ID="{EA1F8289-215D-5E91-8B9F-A78BE1B94990}" ShortID="3522320460">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_hills_stromdorf_is_close" ID="{A57520C7-E783-514F-BF39-9DEDDD0E1179}" ShortID="2565573680">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_hills_stromdorf_is_close.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_hills_stromdorf_is_close" ID="{A57520C7-E783-514F-BF39-9DEDDD0E1179}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_town_dangerous_streets" ID="{E372825F-8F78-581D-B7CB-B790F4C4C9A9}" ShortID="3924293863">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_town_dangerous_streets" ID="{3785064A-0CF0-503E-96BB-D6F7EA49195D}" ShortID="2698883739">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_town_dangerous_streets.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_town_dangerous_streets" ID="{3785064A-0CF0-503E-96BB-D6F7EA49195D}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_town_darkness" ID="{74069EBC-E058-5D85-9018-7CA27A31DF07}" ShortID="2139843827">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_town_darkness" ID="{40B9AD39-22B4-5DF8-9637-110A5BE01C56}" ShortID="1615681279">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_town_darkness.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_town_darkness" ID="{40B9AD39-22B4-5DF8-9637-110A5BE01C56}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{0C148403-3F31-5320-A474-5FEC82FE543C}" ShortID="3889242665">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="music" ID="{385F0928-8EBE-52CD-BBA0-A22CFFFDD516}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{93864B28-3253-57DD-918B-D078FDDC736A}" ShortID="3676152237">
+							<Language>SFX</Language>
+							<AudioFile>Play_music_stromdorf_town_welcome_to_stromdorf.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{93864B28-3253-57DD-918B-D078FDDC736A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_ambience_stromdorf_town_inn_music" ID="{71CAF8D0-1771-51A3-9432-851C45E0C84E}" ShortID="4125421400">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="inn_music" ID="{4CD2A7D7-E2DF-5BED-9003-93BE51D6A44B}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_ambience_stromdorf_town_inn_music" ID="{D8383F18-9743-5D85-BC8E-6E8000F3ED1F}" ShortID="1073878196">
+							<Language>SFX</Language>
+							<AudioFile>Play_ambience_stromdorf_town_inn_music.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_ambience_stromdorf_town_inn_music" ID="{D8383F18-9743-5D85-BC8E-6E8000F3ED1F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="hud_read_diary_3D" ID="{CCD4D063-DCA8-59A4-9702-00F3876D137B}" ShortID="1499435791">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="effects" ID="{22395670-92A0-543D-89F2-B677CB1F7622}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="hud_read_diary_3D" ID="{97EE3689-2CA5-50A4-AF78-9CEE0325739A}" ShortID="2841908635">
+							<Language>SFX</Language>
+							<AudioFile>hud_read_diary_3D.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="hud_read_diary_3D" ID="{97EE3689-2CA5-50A4-AF78-9CEE0325739A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_environment_dlc_dungeon_enter_darkness_zone" ID="{89D5C1BB-AAB4-5319-A0C1-29C017F35237}" ShortID="387860348">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-2</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_environment_dlc_dungeon_enter_darkness_zone" ID="{C3097F83-D8CB-5982-9594-6AA9AAB009D9}" ShortID="980998096">
+							<Language>SFX</Language>
+							<AudioFile>Play_environment_dlc_dungeon_enter_darkness_zone.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_environment_dlc_dungeon_enter_darkness_zone" ID="{C3097F83-D8CB-5982-9594-6AA9AAB009D9}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_enemy_flee" ID="{1E929E23-AFF6-50D7-9C4D-B5C1DFF452F6}" ShortID="2032762457">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-4</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="effects" ID="{22395670-92A0-543D-89F2-B677CB1F7622}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_enemy_flee" ID="{4086B99A-287C-52B8-9E0F-47F778CBE138}" ShortID="89138357">
+							<Language>SFX</Language>
+							<AudioFile>Play_enemy_flee.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_enemy_flee" ID="{4086B99A-287C-52B8-9E0F-47F778CBE138}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_enemy_stormvermin_champion_trash_before_jump" ID="{CEAA7C18-8FD6-50C3-8C3A-2F61C765995D}" ShortID="2536167531">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-4</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="effects" ID="{22395670-92A0-543D-89F2-B677CB1F7622}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_enemy_stormvermin_champion_trash_before_jump" ID="{41AA1DC8-639C-5DD2-983E-9125D0EAD3AA}" ShortID="2024932799">
+							<Language>SFX</Language>
+							<AudioFile>Play_enemy_stormvermin_champion_trash_before_jump.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_enemy_stormvermin_champion_trash_before_jump" ID="{41AA1DC8-639C-5DD2-983E-9125D0EAD3AA}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Play_enemy_stormvermin_champion_trash_floor" ID="{D0FD43FD-3592-5F1F-94BC-7817632BDE78}" ShortID="714681941">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="effects" ID="{22395670-92A0-543D-89F2-B677CB1F7622}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Play_enemy_stormvermin_champion_trash_floor" ID="{49A2E8E5-6CDD-5A5D-BAB5-75D56E88F0DE}" ShortID="3979988497">
+							<Language>SFX</Language>
+							<AudioFile>Play_enemy_stormvermin_champion_trash_floor.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Play_enemy_stormvermin_champion_trash_floor" ID="{49A2E8E5-6CDD-5A5D-BAB5-75D56E88F0DE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

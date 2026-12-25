@@ -2,9 +2,9 @@ common = {
 	input = {
 		filename = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_hmap"
 		format = "R16UNORM"
-		height = 1024
+		height = 2048
 		type = "IMAGE2D"
-		width = 1024
+		width = 2048
 	}
 	output = {
 		apply_processing = false

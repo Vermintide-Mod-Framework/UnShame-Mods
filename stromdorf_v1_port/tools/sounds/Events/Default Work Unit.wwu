@@ -1,0 +1,1101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" SchemaVersion="89">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="pbw_stromdorf_personal_two_01" ID="{F59AD84F-F6AF-5F4E-AFCA-11E5F182F33C}">
+					<ChildrenList>
+						<Action Name="" ID="{1CDD8714-697B-5CF0-A31A-78749875ECE2}" ShortID="995251158">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pbw_stromdorf_personal_two_01" ID="{86DA1309-B1B5-5DF4-BD80-A3E46F90B05E}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pbw_stromdorf_personal_two_02" ID="{D4D1C521-0CA4-5CCF-9B33-116914473B85}">
+					<ChildrenList>
+						<Action Name="" ID="{003D9B14-2385-50D7-B930-6CB48BCFEE3C}" ShortID="995251157">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pbw_stromdorf_personal_two_02" ID="{5D678A06-578A-5128-8201-9A35C9243B07}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pbw_stromdorf_weather_stromdorf_story_two_01" ID="{E7BED8DD-56A8-5BA2-AE8E-CCAECA2730D5}">
+					<ChildrenList>
+						<Action Name="" ID="{F2045D67-0B64-582F-9CF1-45C79A7A9CF2}" ShortID="2146406387">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pbw_stromdorf_weather_stromdorf_story_two_01" ID="{E8C8E051-D559-5AA4-A2CA-73E913AA66BB}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pbw_stromdorf_weather_stromdorf_story_two_02" ID="{8916A49C-0400-5CF0-ACD5-7DA0FE36ED90}">
+					<ChildrenList>
+						<Action Name="" ID="{BE37D927-649D-5AAC-8CD8-EA94CD053AF4}" ShortID="2146406384">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pbw_stromdorf_weather_stromdorf_story_two_02" ID="{0D2B273D-8A9E-5E00-93E7-B40AA13749B6}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pdr_stormdorf_history_stromdorf_story_three_02" ID="{3E502D17-646A-5B40-B10B-B9F01326021A}">
+					<ChildrenList>
+						<Action Name="" ID="{6932EEB8-33F0-5EB5-9392-305DE0B51182}" ShortID="2698762617">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pdr_stormdorf_history_stromdorf_story_three_02" ID="{D6E5F40B-0442-534C-A3B5-14F9C26AA622}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pdr_stormdorf_history_stromdorf_story_three_03" ID="{9A8B1973-39A5-5C0D-A29B-A3E8C55B2380}">
+					<ChildrenList>
+						<Action Name="" ID="{3C23FA1A-3FA8-5D91-A710-A3904C0FC00E}" ShortID="2698762616">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pdr_stormdorf_history_stromdorf_story_three_03" ID="{318E7ECC-20C7-5A9E-9AA4-922EDA58D307}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pdr_stromdorf_history_stromdorf_story_three_01" ID="{DC265BFC-6416-57D9-89C7-DF62FDA0271E}">
+					<ChildrenList>
+						<Action Name="" ID="{3C9A0A9D-0791-5345-B1BC-208F677606FF}" ShortID="1433608504">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pdr_stromdorf_history_stromdorf_story_three_01" ID="{6F094C02-D0CF-56B1-AA45-614027933D36}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pdr_stromdorf_weather_stromdorf_story_four_01" ID="{7E2F25B9-9674-56CC-8F12-55374DACE24C}">
+					<ChildrenList>
+						<Action Name="" ID="{8C371686-B7DA-5769-8C98-A5BB3745405C}" ShortID="2685575008">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pdr_stromdorf_weather_stromdorf_story_four_01" ID="{8955C6E3-7097-581A-9A46-E9DA60996ACF}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pdr_stromdorf_weather_stromdorf_story_four_02" ID="{90BB2AA3-909A-564A-87BC-61391A7055C1}">
+					<ChildrenList>
+						<Action Name="" ID="{569C3D18-0231-53D4-B874-A484A3A0C636}" ShortID="2685575011">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pdr_stromdorf_weather_stromdorf_story_four_02" ID="{26913403-7E54-50CA-9121-B6849D3EA009}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_history_stromdorf_story_five_01" ID="{D46C4F64-228A-594E-BC0C-A0CDEC0808E5}">
+					<ChildrenList>
+						<Action Name="" ID="{32F53305-1A10-5B7F-A566-6F4B8231E349}" ShortID="3875095174">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_history_stromdorf_story_five_01" ID="{C892F484-52DE-5906-967E-EA3933E741B4}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_history_stromdorf_story_five_02" ID="{E67BF7D4-1739-575E-808A-F7FD111E55D5}">
+					<ChildrenList>
+						<Action Name="" ID="{2147F4B0-D272-5E7B-983F-AABEF9D4BD53}" ShortID="3875095173">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_history_stromdorf_story_five_02" ID="{97C4C01F-7EF7-5623-8078-2A9B067769B1}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_personal_one_01" ID="{EFCC3B49-FB3A-5E24-AA81-37DEB2E3351B}">
+					<ChildrenList>
+						<Action Name="" ID="{DB4C257C-83A2-586E-99DE-0461D3C7BD29}" ShortID="3572440877">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_personal_one_01" ID="{BBA0932B-47B7-598A-971E-F5D0DCDFBEDE}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_personal_one_02" ID="{5C7ED4AA-51B6-55E9-A451-67B93698D132}">
+					<ChildrenList>
+						<Action Name="" ID="{94633D06-4344-5861-800F-5BC954AB9B95}" ShortID="3572440878">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_personal_one_02" ID="{3A1A9D80-C637-5822-B567-8B5108F58EBE}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_personal_three_01" ID="{6525192A-A81D-5C53-8705-34990F38555B}">
+					<ChildrenList>
+						<Action Name="" ID="{D65DAD66-57EE-537E-8DF0-E2D5A3CB391F}" ShortID="2746973497">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_personal_three_01" ID="{49EF0C41-386B-50D7-8F2D-5A2D26960A4A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_personal_three_02" ID="{72E0CE9A-A0AE-547B-96D4-08FC697B37EF}">
+					<ChildrenList>
+						<Action Name="" ID="{35BF7194-E25E-5CC2-ACE4-320F6A3518E9}" ShortID="2746973498">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_personal_three_02" ID="{FCB78686-96DA-571B-B473-31FE7B06982D}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_personal_three_03" ID="{88A47A7C-D502-5A50-B574-E990BD641FC0}">
+					<ChildrenList>
+						<Action Name="" ID="{379FA3CF-D607-572A-A1FC-E74EF0952FC1}" ShortID="2746973499">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_personal_three_03" ID="{F4BE92D7-7FD3-55FA-8178-4153C253110A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_weather_stromdorf_story_four_01" ID="{4DFF0E58-62CA-5F4F-B9B0-678B8F8C2120}">
+					<ChildrenList>
+						<Action Name="" ID="{75A9A22E-FCC7-538F-9A0F-90C1E06A6BC5}" ShortID="2957898174">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_weather_stromdorf_story_four_01" ID="{F9224562-B61D-57BC-8E46-CD6EB7EB223A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pes_stromdorf_weather_stromdorf_story_four_02" ID="{99418EC0-8BA7-568C-A78E-78C0A953BA42}">
+					<ChildrenList>
+						<Action Name="" ID="{9A432F23-BB85-5576-8578-662DACF59477}" ShortID="2957898173">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pes_stromdorf_weather_stromdorf_story_four_02" ID="{5629DAAC-269A-50CF-B36D-6E22E4AE1C53}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_history_stromdorf_story_five_01" ID="{A6C2BA82-48DD-560E-A961-B13FAC250735}">
+					<ChildrenList>
+						<Action Name="" ID="{6970EBA0-F945-5556-9DAF-DFD47FFAA9FA}" ShortID="2548691474">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_01" ID="{A384B7D7-C9CF-5267-8208-5C2B6A0AC809}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_history_stromdorf_story_five_02" ID="{3904BED6-5087-5024-BA18-DDFCE3284D91}">
+					<ChildrenList>
+						<Action Name="" ID="{F2E50B6D-6B68-54BE-844D-CFDD27E37D44}" ShortID="2548691473">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_02" ID="{4DDFC776-4B37-55EE-BC4A-DEFC7842D981}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_history_stromdorf_story_five_03" ID="{750D1E55-CBDB-53A5-A949-4AE71C0BC93F}">
+					<ChildrenList>
+						<Action Name="" ID="{A16A4F64-3696-5875-AA11-AADCE7C0FC6A}" ShortID="2548691472">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_03" ID="{61979314-F6E0-5EB6-926F-8B873CE42F90}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_history_stromdorf_story_five_04" ID="{DF126767-1D27-5DC3-A13C-C130D5AF86C0}">
+					<ChildrenList>
+						<Action Name="" ID="{A2D11C4E-C112-5CEC-9D01-1BB34518DB9E}" ShortID="2548691479">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_04" ID="{404EF5BF-A9AD-562A-8AFF-46B7A2F1A5DE}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_history_stromdorf_story_five_05" ID="{C033B938-9AD2-5C27-835D-5824B21BAB0D}">
+					<ChildrenList>
+						<Action Name="" ID="{E5789974-672D-5D01-952D-F0656D5A6261}" ShortID="2548691478">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_05" ID="{E93B8433-0792-503B-B4B1-60AF87236D56}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_personal_three_01" ID="{5BE14DA1-2C29-5345-83E9-E669D2002684}">
+					<ChildrenList>
+						<Action Name="" ID="{27EBAFF9-1DD1-5454-B60F-0A1AC1FC5B9E}" ShortID="3462327093">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_personal_three_01" ID="{3F8C86DE-5493-547B-9DD7-A3E2463E8E74}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_personal_three_02" ID="{EF50F8F0-CFCD-53BD-9120-61901EAFD5DB}">
+					<ChildrenList>
+						<Action Name="" ID="{9294D17B-0AC9-53DB-A1B0-66A469D9D5AD}" ShortID="3462327094">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_personal_three_02" ID="{C1EA3BAB-806A-5158-9D81-79B50CEDE00C}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_personal_three_03" ID="{BB76EB2F-E44B-5B85-B97A-C3896568E72A}">
+					<ChildrenList>
+						<Action Name="" ID="{71942BD1-B8F4-5512-A3EE-8B1AE2402312}" ShortID="3462327095">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_personal_three_03" ID="{EAFE3149-D911-51A1-9C3B-FFF712F28D7B}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_personal_two_01" ID="{9FE8A8F9-F1E8-54A2-896A-44191DE9CAC9}">
+					<ChildrenList>
+						<Action Name="" ID="{B601415C-2CB7-5D6D-8C73-387A72AB941A}" ShortID="2663545407">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_personal_two_01" ID="{86221661-F169-5DB8-9DFF-D3A17A18A518}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_personal_two_02" ID="{AD67F193-9156-5B79-9020-A62ECC42CD0C}">
+					<ChildrenList>
+						<Action Name="" ID="{423756DD-41BF-55A6-815D-751C8FD6CD33}" ShortID="2663545404">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_personal_two_02" ID="{83753E75-396A-585A-9513-E16964F5EEDD}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_weather_stromdorf_story_four_01" ID="{D2C351B5-A94B-5570-80AA-7634C610DCC8}">
+					<ChildrenList>
+						<Action Name="" ID="{DB2BCCED-CC3B-5F44-B21C-381A44D20B0E}" ShortID="1623254330">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_weather_stromdorf_story_four_01" ID="{24820774-251E-50E3-9A96-6E2733277D03}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_weather_stromdorf_story_two_01" ID="{8ABAEC95-809A-510D-87B3-7C326979D476}">
+					<ChildrenList>
+						<Action Name="" ID="{6BA86401-A525-5945-9620-F6B411C35960}" ShortID="2835602012">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_weather_stromdorf_story_two_01" ID="{47ECB5F1-E969-5644-9D0E-556E98BAC3DF}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwe_stromdorf_weather_stromdorf_story_two_02" ID="{CDFB947C-431C-57EE-8151-E528E3648081}">
+					<ChildrenList>
+						<Action Name="" ID="{94CB3683-02E9-5DDD-8A8E-9CAD00F4D7D0}" ShortID="2835602015">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwe_stromdorf_weather_stromdorf_story_two_02" ID="{D8C05BF0-2A03-5614-A308-E7E2796DC3C4}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_history_stromdorf_story_five_01" ID="{17FF3F20-2885-534C-BBA4-3739C18C0365}">
+					<ChildrenList>
+						<Action Name="" ID="{7DA815D3-6718-51AA-B4A2-049F5CEB34AC}" ShortID="3931430907">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_five_01" ID="{3DE888A7-935C-5D51-B50D-4F617A30D50A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_history_stromdorf_story_five_02" ID="{74C61097-F9C0-50AA-9DEC-33C2C58B948B}">
+					<ChildrenList>
+						<Action Name="" ID="{54011EBC-F6FC-5B37-B5E8-B0534E40268A}" ShortID="3931430904">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_five_02" ID="{410C0703-7654-5EE5-88D8-6A076E2F498C}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_history_stromdorf_story_three_01" ID="{4BB3196C-DC80-549D-BEBD-A565CA817AAB}">
+					<ChildrenList>
+						<Action Name="" ID="{1D9E9525-495D-59D5-9AFC-14D3BA142E4E}" ShortID="3695775901">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_three_01" ID="{AA892F06-9D88-55C7-87DF-0A13AF0DAB87}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_history_stromdorf_story_three_02" ID="{01F3F32F-8255-50BB-98DB-DA3B6D59861A}">
+					<ChildrenList>
+						<Action Name="" ID="{B4306EC4-5426-5C1A-9AB4-07FB29EE2B41}" ShortID="3695775902">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_three_02" ID="{B250852C-0638-5E70-8714-B2A5F82C3287}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_history_stromdorf_story_three_03" ID="{8336E193-AA39-5730-9FE5-14722A6900F6}">
+					<ChildrenList>
+						<Action Name="" ID="{F4BCEC9F-9245-522B-BF2D-408CA72BD182}" ShortID="3695775903">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_three_03" ID="{F6437E4E-B4CB-5585-8A20-2D46783B26D0}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_personal_one_01" ID="{AE63C790-3857-52CA-BD4B-451E828C97B7}">
+					<ChildrenList>
+						<Action Name="" ID="{C45ACA5B-58D7-55B0-A8B7-AF59D766CC91}" ShortID="4104738156">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_personal_one_01" ID="{7B9704DC-8E15-5CD1-BAE0-77C506C52697}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_personal_one_02" ID="{73C89F8D-4F38-5D55-9452-6ADE9A0553F4}">
+					<ChildrenList>
+						<Action Name="" ID="{CF65C49B-11AB-53CD-BD88-35EAB00211F7}" ShortID="4104738159">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_personal_one_02" ID="{06F0C4D7-08F0-5D00-BACC-2ACA8F2B857A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_personal_one_03" ID="{8FDCBD10-0215-5BF6-972C-959702B32B76}">
+					<ChildrenList>
+						<Action Name="" ID="{BCC2ABA6-F4E3-5616-A09D-12FE31E4D2A0}" ShortID="4104738158">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_personal_one_03" ID="{C2C01571-1DF2-53B0-B94F-11F11B4CCA0D}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pwh_stromdorf_personal_two_01_optional" ID="{B8368994-E961-523A-9B1B-2812C864CA73}">
+					<ChildrenList>
+						<Action Name="" ID="{F55DE2C9-6DBD-5B09-9A02-DE3CC48793C6}" ShortID="2952212965">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pwh_stromdorf_personal_two_01_optional" ID="{2667B522-9266-5D72-8669-3887916F8C1D}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_banter_09" ID="{1522A7E7-5BAE-56C7-9284-C53B502928AB}">
+					<ChildrenList>
+						<Action Name="" ID="{E6FB228E-D9C7-57D7-A330-F3C4A325A26F}" ShortID="3748312650">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_banter_09" ID="{E6000CAF-E5BE-5DA9-9BB7-9ED8BA884F2D}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_banter_10" ID="{9CBF0134-DA29-5DD5-95E3-69FB3A037119}">
+					<ChildrenList>
+						<Action Name="" ID="{A7F93FD8-6075-53AE-8F8E-CB422F852056}" ShortID="3731535056">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_banter_10" ID="{D304DF75-E112-5410-9A5E-1B7373F8D8BE}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_bright_wizard_knocked_down_01" ID="{2BAC0807-CD98-5FDB-B806-4D241C168411}">
+					<ChildrenList>
+						<Action Name="" ID="{19136A93-93E9-537C-A130-380E4BC36428}" ShortID="2197895431">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_01" ID="{57D31E5D-E3A3-50BD-92B7-2392529E0F24}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_bright_wizard_knocked_down_02" ID="{A70CC692-375A-5AC1-AA50-E32D4C0A8B7C}">
+					<ChildrenList>
+						<Action Name="" ID="{BB975C71-F6B0-5A29-87BF-D53191D47154}" ShortID="2197895428">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_02" ID="{45F38D49-154E-5E50-8C7E-9B1D163F98D6}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_bright_wizard_knocked_down_03" ID="{B88BD552-E95F-5934-ABD9-2AF6E23AD7DE}">
+					<ChildrenList>
+						<Action Name="" ID="{62C4683B-F58E-5687-B25F-55F40D8AF87F}" ShortID="2197895429">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_03" ID="{09C38135-0486-5266-A7D6-B353AD46A611}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_bright_wizard_knocked_down_04" ID="{5640BC54-9D15-5700-A504-60E411570BDC}">
+					<ChildrenList>
+						<Action Name="" ID="{F12F705D-F65C-5DFF-B8FB-F83B6ED44E10}" ShortID="2197895426">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_04" ID="{54EB76D1-190F-5B6B-8838-73AD839023D0}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_dwarf_ranger_knocked_down_01" ID="{FC1CB08A-EABA-52BB-AE3E-CD3915CDB8A1}">
+					<ChildrenList>
+						<Action Name="" ID="{40EFA6E9-C585-533D-A13D-8B8AF29C63BA}" ShortID="969060833">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_01" ID="{2074C5DA-59E8-56CE-A6F6-BB9F0B41FB05}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_dwarf_ranger_knocked_down_02" ID="{80921E86-54E1-51C5-B2DA-8184BCEE410F}">
+					<ChildrenList>
+						<Action Name="" ID="{79F980DA-2D89-5D55-974E-6D1745D3A23D}" ShortID="969060834">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_02" ID="{8FCC0B90-F9B6-5064-8938-80DBF8F01F59}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_dwarf_ranger_knocked_down_03" ID="{7055117C-2E6B-548E-91BE-499FC44D246E}">
+					<ChildrenList>
+						<Action Name="" ID="{E4FBD075-A353-5581-B0B6-98C066D67B4C}" ShortID="969060835">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_03" ID="{22B69AEE-AC63-5DB2-BD8C-C743F919F276}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_dwarf_ranger_knocked_down_04" ID="{AC37C709-720C-5F58-9CF4-7871D2EC7AC5}">
+					<ChildrenList>
+						<Action Name="" ID="{015D8CC0-7937-5DE9-888C-CF442D451917}" ShortID="969060836">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_04" ID="{05C9B6EC-A6A1-552A-BF2B-F589540103C2}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_empire_soldier_knocked_down_01" ID="{73149E67-7C34-5827-B61A-37EF57ED52AC}">
+					<ChildrenList>
+						<Action Name="" ID="{ED573DE4-78E8-5148-A402-0F39B97E8558}" ShortID="1612059042">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_01" ID="{60B3C031-C717-5EBA-9E5E-D2C43D84498B}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_empire_soldier_knocked_down_02" ID="{393D4B28-5C55-572D-AA8C-89A5BE7BFB36}">
+					<ChildrenList>
+						<Action Name="" ID="{44C47A99-224B-5D31-8B5B-F07E20436D0D}" ShortID="1612059041">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_02" ID="{0978CA71-5FFF-5544-B7E4-216F77A125EC}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_empire_soldier_knocked_down_03" ID="{3473E755-8253-5198-86F6-1FDE9828F2D6}">
+					<ChildrenList>
+						<Action Name="" ID="{D63561BA-F7EB-54E5-8EC5-A0D8721F157D}" ShortID="1612059040">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_03" ID="{CA3DB989-7523-504D-A17A-35D657B79149}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_empire_soldier_knocked_down_04" ID="{03A430E3-FF04-599A-8289-5F3F905D8E49}">
+					<ChildrenList>
+						<Action Name="" ID="{78412BE6-A919-5084-9714-1FC1BE9E82B0}" ShortID="1612059047">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_04" ID="{C645B144-8C87-52EF-B54F-D29D5A8EA3F4}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_introduction_02" ID="{801CEC86-CBF5-5DC1-A4BE-1F25F8CD0121}">
+					<ChildrenList>
+						<Action Name="" ID="{17137C58-F7A9-5E3B-BE22-1D05A7152FF1}" ShortID="1141424233">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_introduction_02" ID="{EF35B568-6822-5F42-951E-2E1FB0DCAE79}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_introduction_04" ID="{D4219025-BC77-5E19-BC3A-0DFADFF55B9E}">
+					<ChildrenList>
+						<Action Name="" ID="{BE6B32B7-2A23-55E5-BDF0-26742350A40B}" ShortID="1141424239">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_introduction_04" ID="{C6D09AFA-C198-5840-B00D-898C7A81FF00}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_witch_hunter_knocked_down_01" ID="{561B2962-216D-570A-B366-E70A4CE1752B}">
+					<ChildrenList>
+						<Action Name="" ID="{14EFA682-118A-5A4F-B535-07F52796B6CF}" ShortID="1843630891">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_01" ID="{F5921C05-3433-5A62-8CAC-E789EAFF92C3}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_witch_hunter_knocked_down_02" ID="{6987FBFA-AD00-5202-A24E-76C0C92168B6}">
+					<ChildrenList>
+						<Action Name="" ID="{3369BBC8-E323-5929-8670-F64F297CB188}" ShortID="1843630888">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_02" ID="{C6EEEE16-2C9B-5CEC-848D-5CC84680AFEF}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_witch_hunter_knocked_down_03" ID="{4CEF40DE-3AC2-5FC6-8639-35E6D3F2C500}">
+					<ChildrenList>
+						<Action Name="" ID="{958CA3CC-EC66-520B-A460-138DBA3B305D}" ShortID="1843630889">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_03" ID="{D546BD75-398F-57BF-84F8-D1C17E9BED20}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_witch_hunter_knocked_down_04" ID="{DF212D10-AD5D-5D9B-95CA-F8B2581D5CC9}">
+					<ChildrenList>
+						<Action Name="" ID="{8F83DD62-E5D5-5786-BEA8-FB1BDD9E2FC9}" ShortID="1843630894">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_04" ID="{205FE04B-F6CA-53B5-8C85-F8E5D070B4B0}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_wood_elf_knocked_down_01" ID="{000A9AA1-94D4-5092-9025-4F51EFEBCF60}">
+					<ChildrenList>
+						<Action Name="" ID="{AD2F64E7-E3E6-5C7A-BE4E-9048331BC2D5}" ShortID="3699551180">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_01" ID="{7798C2A8-F77C-5FC7-9C3A-CE3FEA5089A6}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_wood_elf_knocked_down_02" ID="{A49C1078-15F1-58BC-84DE-BB8EDD15F65E}">
+					<ChildrenList>
+						<Action Name="" ID="{8D173CB2-BBD2-5906-98E3-73AB04934D8F}" ShortID="3699551183">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_02" ID="{9AFAA337-2B15-5395-8E67-135A827F0DF7}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_wood_elf_knocked_down_03" ID="{5E54A036-7730-5329-95DF-D1CBEBD8E839}">
+					<ChildrenList>
+						<Action Name="" ID="{52D184A1-3F89-5643-8BA9-539D831EEF6F}" ShortID="3699551182">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_03" ID="{B4433AAB-3BF1-5AB5-AB34-B127DBD549F6}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_gameplay_wood_elf_knocked_down_04" ID="{507FE6E4-79B7-5685-AA8C-E5F1E58D0E21}">
+					<ChildrenList>
+						<Action Name="" ID="{A85232E7-63C6-53D2-8C81-1D1E3ACAA4AD}" ShortID="3699551177">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_04" ID="{E21002C2-79D2-5693-BA25-2723C77B771B}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="ect_intro_evil_laugh_01" ID="{10B7C0CA-24E1-54F5-9D6A-D03E17D0DBB9}">
+					<ChildrenList>
+						<Action Name="" ID="{78A03A7D-3891-5F52-AA3A-296703652C90}" ShortID="3393445922">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ect_intro_evil_laugh_01" ID="{939B0049-C3BB-5B42-ACC5-53F95B1E690B}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_hills_chamber" ID="{ED1AAA18-BF4F-5715-B692-18592E0744D8}">
+					<ChildrenList>
+						<Action Name="" ID="{52D9679B-B9F5-5F64-A518-A944D764073E}" ShortID="2530670121">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_hills_chamber" ID="{6A02B38A-7606-52C3-A664-43AF6190360F}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_hills_findings" ID="{9EB37CD1-DBAD-56EB-A9C9-D42F16FB7F9C}">
+					<ChildrenList>
+						<Action Name="" ID="{1C06F174-FD5A-5FF3-B152-A0118514D176}" ShortID="3713985687">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_hills_findings" ID="{2643DE85-1F9B-548D-8D37-B9A199D0E35A}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_hills_intro" ID="{BF7E703C-CD1E-5D89-8434-5658A0479E66}">
+					<ChildrenList>
+						<Action Name="" ID="{0D8DB478-3C86-5C23-B1CF-A7B3C2F20756}" ShortID="3054631993">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_hills_intro" ID="{58E81870-886E-57A4-B08B-57BABA1A274E}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_hills_stromdorf_is_close" ID="{0C326B51-7537-5F40-9C73-0A9C197594D4}">
+					<ChildrenList>
+						<Action Name="" ID="{F765D0B0-856F-52D4-A2B3-67AAAC430ECE}" ShortID="2967075365">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_hills_stromdorf_is_close" ID="{EA1F8289-215D-5E91-8B9F-A78BE1B94990}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_town_dangerous_streets" ID="{B78CE603-B0AD-5BEA-99B0-6742F3B7198D}">
+					<ChildrenList>
+						<Action Name="" ID="{59A05FD4-F1B5-5074-8534-BF7306E36C82}" ShortID="1582137334">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_town_dangerous_streets" ID="{E372825F-8F78-581D-B7CB-B790F4C4C9A9}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_town_darkness" ID="{0798A56B-745E-5573-85EE-45A88CA8F0D7}">
+					<ChildrenList>
+						<Action Name="" ID="{68A675FF-D9EF-5BFE-A1FC-127F0DE46DFF}" ShortID="517565040">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_town_darkness" ID="{74069EBC-E058-5D85-9018-7CA27A31DF07}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{D646289C-5F52-53E1-A2A1-0EDFF2364DCE}">
+					<ChildrenList>
+						<Action Name="" ID="{63364E0C-0242-503C-9EC2-FD62BAF03304}" ShortID="1462635154">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{0C148403-3F31-5320-A474-5FEC82FE543C}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_ambience_stromdorf_town_inn_music" ID="{5C848C04-C519-5077-888E-BFB3CF7B7819}">
+					<ChildrenList>
+						<Action Name="" ID="{D6005178-330A-55FD-8BBE-5728A42EC774}" ShortID="2773713403">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_ambience_stromdorf_town_inn_music" ID="{71CAF8D0-1771-51A3-9432-851C45E0C84E}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="hud_read_diary_3D" ID="{6A1240B5-73AB-5DCB-A501-2534A1FCABB4}">
+					<ChildrenList>
+						<Action Name="" ID="{5E7FB5BF-9738-5C68-BC95-9D3BF186E283}" ShortID="2489492026">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="hud_read_diary_3D" ID="{CCD4D063-DCA8-59A4-9702-00F3876D137B}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_environment_dlc_dungeon_enter_darkness_zone" ID="{F34F42B8-AE8C-555E-A992-4445C5B19CF4}">
+					<ChildrenList>
+						<Action Name="" ID="{764263ED-0EDB-531C-959C-D80F5B23691B}" ShortID="3736706067">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_environment_dlc_dungeon_enter_darkness_zone" ID="{89D5C1BB-AAB4-5319-A0C1-29C017F35237}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_enemy_flee" ID="{A3B3EA14-1D91-535C-8290-8378D07C52AA}">
+					<ChildrenList>
+						<Action Name="" ID="{148DC4DB-5B96-5637-98DB-9FC6915BADE2}" ShortID="1478772820">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_enemy_flee" ID="{1E929E23-AFF6-50D7-9C4D-B5C1DFF452F6}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_enemy_stormvermin_champion_trash_before_jump" ID="{BD9AAD32-DBAF-5B61-9914-F6DF837E315A}">
+					<ChildrenList>
+						<Action Name="" ID="{F45DD5E9-6A7A-5CFE-96A1-AC8D89243B66}" ShortID="1157535470">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_enemy_stormvermin_champion_trash_before_jump" ID="{CEAA7C18-8FD6-50C3-8C3A-2F61C765995D}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_enemy_stormvermin_champion_trash_floor" ID="{457827BB-B7EA-56B0-AC9B-DB6B2AE47CD8}">
+					<ChildrenList>
+						<Action Name="" ID="{123EA336-C5C5-58A0-B0F0-7788503C094C}" ShortID="4165777616">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_enemy_stormvermin_champion_trash_floor" ID="{D0FD43FD-3592-5F1F-94BC-7817632BDE78}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

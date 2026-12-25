@@ -3,14 +3,43 @@
 		"reaching_out": {},
 		"the_courier": {}
 	},
-	"soundbanks": {},
+	"soundbanks": {
+		"stromdorf_v1_port_bright_wizard": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_bright_wizard.bnk"
+		},
+		"stromdorf_v1_port_dwarf_ranger": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_dwarf_ranger.bnk"
+		},
+		"stromdorf_v1_port_empire_soldier": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_empire_soldier.bnk"
+		},
+		"stromdorf_v1_port_witch_hunter": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_witch_hunter.bnk"
+		},
+		"stromdorf_v1_port_wood_elf": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_wood_elf.bnk"
+		},
+		"stromdorf_v1_port_sounds": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_sounds.bnk"
+		},
+		"stromdorf_v1_port_briefings": {
+			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_briefings.bnk"
+		}
+	},
 	"links": [],
 	"ignored_dirs": [],
 	"dependencies": {
 		"bundle": true,
 		"externalize": true,
 		"include": [],
-		"include_with_levels": [],
+		"include_with_levels": [
+			"wwise/stromdorf_v1_port/stromdorf_v1_port_bright_wizard",
+			"wwise/stromdorf_v1_port/stromdorf_v1_port_dwarf_ranger",
+			"wwise/stromdorf_v1_port/stromdorf_v1_port_empire_soldier",
+			"wwise/stromdorf_v1_port/stromdorf_v1_port_witch_hunter",
+			"wwise/stromdorf_v1_port/stromdorf_v1_port_wood_elf",
+			"wwise/stromdorf_v1_port/stromdorf_v1_port_sounds"
+		],
 		"exclude": [],
 		"packages": []
 	}

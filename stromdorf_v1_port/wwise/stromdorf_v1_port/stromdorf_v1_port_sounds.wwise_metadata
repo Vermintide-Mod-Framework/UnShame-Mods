@@ -1,0 +1,654 @@
+
+aux_buses = [
+]
+banks = {
+	Init = {
+		events = [
+		]
+	}
+	stromdorf_v1_port_sounds = {
+		events = [
+			"ect_gameplay_banter_09"
+			"ect_gameplay_banter_10"
+			"ect_gameplay_bright_wizard_knocked_down_01"
+			"ect_gameplay_bright_wizard_knocked_down_02"
+			"ect_gameplay_bright_wizard_knocked_down_03"
+			"ect_gameplay_bright_wizard_knocked_down_04"
+			"ect_gameplay_dwarf_ranger_knocked_down_01"
+			"ect_gameplay_dwarf_ranger_knocked_down_02"
+			"ect_gameplay_dwarf_ranger_knocked_down_03"
+			"ect_gameplay_dwarf_ranger_knocked_down_04"
+			"ect_gameplay_empire_soldier_knocked_down_01"
+			"ect_gameplay_empire_soldier_knocked_down_02"
+			"ect_gameplay_empire_soldier_knocked_down_03"
+			"ect_gameplay_empire_soldier_knocked_down_04"
+			"ect_gameplay_introduction_02"
+			"ect_gameplay_introduction_04"
+			"ect_gameplay_witch_hunter_knocked_down_01"
+			"ect_gameplay_witch_hunter_knocked_down_02"
+			"ect_gameplay_witch_hunter_knocked_down_03"
+			"ect_gameplay_witch_hunter_knocked_down_04"
+			"ect_gameplay_wood_elf_knocked_down_01"
+			"ect_gameplay_wood_elf_knocked_down_02"
+			"ect_gameplay_wood_elf_knocked_down_03"
+			"ect_gameplay_wood_elf_knocked_down_04"
+			"ect_intro_evil_laugh_01"
+			"hud_read_diary_3D"
+			"pbw_stromdorf_personal_two_01"
+			"pbw_stromdorf_personal_two_02"
+			"pbw_stromdorf_weather_stromdorf_story_two_01"
+			"pbw_stromdorf_weather_stromdorf_story_two_02"
+			"pdr_stormdorf_history_stromdorf_story_three_02"
+			"pdr_stormdorf_history_stromdorf_story_three_03"
+			"pdr_stromdorf_history_stromdorf_story_three_01"
+			"pdr_stromdorf_weather_stromdorf_story_four_01"
+			"pdr_stromdorf_weather_stromdorf_story_four_02"
+			"pes_stromdorf_history_stromdorf_story_five_01"
+			"pes_stromdorf_history_stromdorf_story_five_02"
+			"pes_stromdorf_personal_one_01"
+			"pes_stromdorf_personal_one_02"
+			"pes_stromdorf_personal_three_01"
+			"pes_stromdorf_personal_three_02"
+			"pes_stromdorf_personal_three_03"
+			"pes_stromdorf_weather_stromdorf_story_four_01"
+			"pes_stromdorf_weather_stromdorf_story_four_02"
+			"Play_ambience_stromdorf_town_inn_music"
+			"Play_enemy_flee"
+			"Play_enemy_stormvermin_champion_trash_before_jump"
+			"Play_enemy_stormvermin_champion_trash_floor"
+			"Play_environment_dlc_dungeon_enter_darkness_zone"
+			"Play_music_stromdorf_hills_chamber"
+			"Play_music_stromdorf_hills_findings"
+			"Play_music_stromdorf_hills_intro"
+			"Play_music_stromdorf_hills_stromdorf_is_close"
+			"Play_music_stromdorf_town_dangerous_streets"
+			"Play_music_stromdorf_town_darkness"
+			"Play_music_stromdorf_town_welcome_to_stromdorf"
+			"pwe_stromdorf_history_stromdorf_story_five_01"
+			"pwe_stromdorf_history_stromdorf_story_five_02"
+			"pwe_stromdorf_history_stromdorf_story_five_03"
+			"pwe_stromdorf_history_stromdorf_story_five_04"
+			"pwe_stromdorf_history_stromdorf_story_five_05"
+			"pwe_stromdorf_personal_three_01"
+			"pwe_stromdorf_personal_three_02"
+			"pwe_stromdorf_personal_three_03"
+			"pwe_stromdorf_personal_two_01"
+			"pwe_stromdorf_personal_two_02"
+			"pwe_stromdorf_weather_stromdorf_story_four_01"
+			"pwe_stromdorf_weather_stromdorf_story_two_01"
+			"pwe_stromdorf_weather_stromdorf_story_two_02"
+			"pwh_stromdorf_history_stromdorf_story_five_01"
+			"pwh_stromdorf_history_stromdorf_story_five_02"
+			"pwh_stromdorf_history_stromdorf_story_three_01"
+			"pwh_stromdorf_history_stromdorf_story_three_02"
+			"pwh_stromdorf_history_stromdorf_story_three_03"
+			"pwh_stromdorf_personal_one_01"
+			"pwh_stromdorf_personal_one_02"
+			"pwh_stromdorf_personal_one_03"
+			"pwh_stromdorf_personal_two_01_optional"
+		]
+	}
+}
+buses = [
+	"enemy_vo"
+	"Master Audio Bus"
+	"music"
+	"sfx"
+	"vo_player"
+]
+events = {
+	ect_gameplay_banter_09 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_banter_10 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_bright_wizard_knocked_down_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_bright_wizard_knocked_down_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_bright_wizard_knocked_down_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_bright_wizard_knocked_down_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_dwarf_ranger_knocked_down_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_dwarf_ranger_knocked_down_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_dwarf_ranger_knocked_down_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_dwarf_ranger_knocked_down_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_empire_soldier_knocked_down_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_empire_soldier_knocked_down_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_empire_soldier_knocked_down_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_empire_soldier_knocked_down_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_introduction_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_introduction_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_witch_hunter_knocked_down_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_witch_hunter_knocked_down_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_witch_hunter_knocked_down_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_witch_hunter_knocked_down_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_wood_elf_knocked_down_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_wood_elf_knocked_down_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_wood_elf_knocked_down_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_gameplay_wood_elf_knocked_down_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	ect_intro_evil_laugh_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	hud_read_diary_3D = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pbw_stromdorf_personal_two_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pbw_stromdorf_personal_two_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pbw_stromdorf_weather_stromdorf_story_two_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pbw_stromdorf_weather_stromdorf_story_two_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pdr_stormdorf_history_stromdorf_story_three_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pdr_stormdorf_history_stromdorf_story_three_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pdr_stromdorf_history_stromdorf_story_three_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pdr_stromdorf_weather_stromdorf_story_four_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pdr_stromdorf_weather_stromdorf_story_four_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_history_stromdorf_story_five_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_history_stromdorf_story_five_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_personal_one_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_personal_one_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_personal_three_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_personal_three_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_personal_three_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_weather_stromdorf_story_four_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pes_stromdorf_weather_stromdorf_story_four_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_ambience_stromdorf_town_inn_music = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_enemy_flee = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_enemy_stormvermin_champion_trash_before_jump = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_enemy_stormvermin_champion_trash_floor = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_environment_dlc_dungeon_enter_darkness_zone = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_hills_chamber = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_hills_findings = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_hills_intro = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_hills_stromdorf_is_close = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_town_dangerous_streets = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_town_darkness = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	Play_music_stromdorf_town_welcome_to_stromdorf = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_history_stromdorf_story_five_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_history_stromdorf_story_five_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_history_stromdorf_story_five_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_history_stromdorf_story_five_04 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_history_stromdorf_story_five_05 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_personal_three_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_personal_three_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_personal_three_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_personal_two_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_personal_two_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_weather_stromdorf_story_four_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_weather_stromdorf_story_two_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwe_stromdorf_weather_stromdorf_story_two_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_history_stromdorf_story_five_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_history_stromdorf_story_five_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_history_stromdorf_story_three_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_history_stromdorf_story_three_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_history_stromdorf_story_three_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_personal_one_01 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_personal_one_02 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_personal_one_03 = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+	pwh_stromdorf_personal_two_01_optional = {
+		attenuation_max = 0
+		duration_max = 0
+		duration_min = 0
+		duration_type = "Unknown"
+		positioning = "2D"
+	}
+}
+parameters = [
+]
+state_groups = {
+}
+switch_groups = {
+}
+triggers = [
+]

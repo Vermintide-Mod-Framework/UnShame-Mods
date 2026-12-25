@@ -1,15 +1,20 @@
--- The Courier's missions. The level's flow starts one by its name with Start Mission. text is a text id in the mod's
--- localization file.
+-- The Courier's missions, from Vermintide 1. The mod's localization has their texts. The flow also starts
+-- tutorial_go_to_end, which Vermintide 2 has.
 return {
-	-- Example: an objective shown until the flow ends it with End Mission
-	-- my_level_find_gate = {
-	-- 	mission_template_name = "goal",
-	-- 	text = "my_level_find_gate",
-	-- },
-	-- Example: an objective with a count, like "0/4 Barrels". Each Update Mission adds one.
-	-- my_level_barrels = {
-	-- 	mission_template_name = "collect",
-	-- 	collect_amount = 4,
-	-- 	text = "my_level_barrels",
-	-- },
+	stromdorf_hills_courier = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_hills_find_courier",
+	},
+	stromdorf_hills_tower = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_hills_search_tower",
+	},
+	stromdorf_hills_goto_stromdorf = {
+		mission_template_name = "goal",
+		text = "mission_stromdorf_hills_goto_stromdorf",
+	},
+	wizard_open_door = {
+		mission_template_name = "goal",
+		text = "mission_objective_wizard_open_door",
+	},
 }

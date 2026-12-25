@@ -6,26 +6,26 @@ terrains = {
 		base_material = "default"
 		height = [
 			0
-			256.00390625
+			128.001953125
 		]
 		layers = [
 			{
 				file = "levels/stromdorf_v1_port/reaching_out/terrain/reaching_out_terrain_hmap"
-				resolution = 2048
+				resolution = 1024
 				type = "hmap"
 			}
 			{
 				file = "levels/stromdorf_v1_port/reaching_out/terrain/reaching_out_terrain_mat0"
 				materials = [
 				]
-				resolution = 2048
+				resolution = 1024
 				type = "material"
 			}
 		]
 		node = "rp"
 		size = [
-			1024.5002442598925
-			1024.5002442598925
+			512.5004887585533
+			512.5004887585533
 		]
 		surface_properties = {
 			surface_material = {

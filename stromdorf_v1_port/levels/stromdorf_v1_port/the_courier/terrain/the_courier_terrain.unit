@@ -6,26 +6,26 @@ terrains = {
 		base_material = "default"
 		height = [
 			0
-			128.001953125
+			256.00390625
 		]
 		layers = [
 			{
 				file = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_hmap"
-				resolution = 1024
+				resolution = 2048
 				type = "hmap"
 			}
 			{
 				file = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_mat0"
 				materials = [
 				]
-				resolution = 1024
+				resolution = 2048
 				type = "material"
 			}
 		]
 		node = "rp"
 		size = [
-			512.5004887585533
-			512.5004887585533
+			1024.5002442598925
+			1024.5002442598925
 		]
 		surface_properties = {
 			surface_material = {

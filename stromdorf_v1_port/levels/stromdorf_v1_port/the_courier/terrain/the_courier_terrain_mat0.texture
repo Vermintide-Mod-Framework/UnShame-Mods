@@ -2,9 +2,9 @@ common = {
 	input = {
 		filename = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_mat0"
 		format = "R8G8B8A8"
-		height = 1024
+		height = 2048
 		type = "IMAGE2D"
-		width = 1024
+		width = 2048
 	}
 	output = {
 		apply_processing = true

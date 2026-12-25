@@ -1,111 +1,81 @@
--- Reaching Out's LevelSettings
+-- Reaching Out's settings, from Vermintide 1's level_settings_dlc_stromdorf.lua
 return {
 	-- Text ids in the mod's localization file
 	display_name = "level_reaching_out",
 	description_text = "level_reaching_out_description",
 	level_name = "levels/stromdorf_v1_port/reaching_out/world",
-	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder. Overwrite
-	-- them with your own of the same size.
+	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
 	level_image = "level_image_stromdorf_v1_port_reaching_out",
 	small_level_image = "level_image_stromdorf_v1_port_reaching_out_small",
-
-	-- Overrides the default conflict directors with one of the game's, such as "disabled" for a level without any
-	-- bosses or specials, or with one from the level's conflict_settings.lua
-	conflict_settings = "default",
-	-- "snow" puts snow on the heroes and the enemies
-	climate_type = "default",
-	-- Surface material for effects on surfaces without one
-	default_surface_material = "stone",
-	-- Mini patrols are a handful of enemies spawning and attacking, like a tiny horde
-	use_mini_patrols = false,
-	-- More packages to load with the level. The mod's levels package already has the level's resources.
-	-- With dependencies.externalize, list them in dependencies.packages in config.json instead. vmb generate then leaves
-	-- out what they have.
-	packages = {},
-
-	-- Bosses spawn at the level's boss spawners, and patrols walk its boss patrol waypoints. A level with boss spawners
-	-- needs patrol waypoints in every section, or event_patrol = 0 in a max_events_of_this_kind table in boss_events.
-	-- nil spawns bosses along the main path every recurring_distance below, and crashes when it picks a patrol.
-	-- "bypassed" spawns none.
+	-- Bosses spawn at the level's boss gizmos, and at most one a game, as in Vermintide 1. The level has no patrol
+	-- routes, and the game crashes when it picks a patrol without one.
 	boss_spawning_method = "hand_placed",
 	boss_events = {
-		recurring_distance = 300,
-		safe_dist = 150,
+		max_events_of_this_kind = {
+			event_boss = 1,
+			event_patrol = 0,
+		},
 	},
-	-- disabled = true turns off rare events
-	rare_events = {
-		recurring_distance = 1500,
-		safe_dist = 50,
+	default_surface_material = "stone_wet",
+	-- Lohner's briefing on the loading screen, from the mod's sound bank. The game plays one of these at random.
+	loading_screen_wwise_events = {
+		"nik_loading_screen_stromdorf_town_01",
+		"nik_loading_screen_stromdorf_town_02",
 	},
-
-	-- Sound settings
-	player_aux_bus_name = "environment_reverb_outside",
-	source_aux_bus_name = "environment_reverb_outside_source",
-	environment_state = "exterior",
-	ambient_sound_event = "silent_default_world_sound",
-
-	-- Environment settings for when players are knocked down
-	knocked_down_setting = "knocked_down",
-	-- Level particle effects, if any
-	level_particle_effects = {},
-	-- Camera screen space effects, if any, like rain
-	level_screen_effects = {},
-	-- Level locations, if any
-	locations = {},
-
-	-- Weather variations of the level's environment, if any
-	-- environment_variations = {},
-	-- Lines spoken on the loading screen, if any
-	-- loading_screen_wwise_events = {},
-
-	-- Pickup settings for each difficulty (normal, hard, harder, hardest, cataclysm) if wanted, or use default as a
-	-- fallback
+	-- The places the flow's location volumes name, which the game shows when a player enters one
+	locations = {
+		"location_stromdorf_coffin_road",
+		"location_stromdorf_west_gate",
+		"location_stromdorf_west_road",
+		"location_stromdorf_market",
+		"location_stromdorf_east_road",
+		"location_stromdorf_alleys",
+		"location_stromdorf_north_road",
+		"location_stromdorf_tannery",
+		"location_stromdorf_north_gate",
+	},
+	-- The loot counters on the map: Vermintide 1's tomes and grimoire in the level
+	loot_objectives = {
+		grimoire = 1,
+		tome = 3,
+	},
+	-- Vermintide 1's pickups for each difficulty, by Vermintide 2's difficulty names. Other difficulties take default.
+	-- Vermintide 2 has no lorebook pages, so painting scraps spawn at their spawners instead.
 	pickup_settings = {
 		default = {
-			-- Primary pickup spawners
-			primary = {
-				ammo = 4,
-				grenades = 4,
-				painting_scrap = 3,
-				potions = 4,
-				healing = {
-					first_aid_kit = 4,
-					healing_draught = 3,
-				},
-				level_events = {
-					explosive_barrel = 4,
-					lamp_oil = 4,
-				},
-			},
-			-- Bonus spawners (off the main path)
-			secondary = {
-				ammo = 3,
-				grenades = 4,
-				healing = 3,
-				potions = 6,
-			},
+			ammo = 8,
+			grenades = 9,
+			healing = 12,
+			painting_scrap = 3,
+			potions = 10,
 		},
 		normal = {
-			primary = {
-				ammo = 8,
-				grenades = 8,
-				painting_scrap = 3,
-				potions = 8,
-				healing = {
-					first_aid_kit = 8,
-					healing_draught = 6,
-				},
-				level_events = {
-					explosive_barrel = 4,
-					lamp_oil = 4,
-				},
-			},
-			secondary = {
-				ammo = 6,
-				grenades = 8,
-				healing = 6,
-				potions = 12,
-			},
+			ammo = 8,
+			grenades = 9,
+			healing = 17,
+			painting_scrap = 3,
+			potions = 10,
+		},
+		hard = {
+			ammo = 8,
+			grenades = 9,
+			healing = 12,
+			painting_scrap = 3,
+			potions = 10,
+		},
+		harder = {
+			ammo = 8,
+			grenades = 9,
+			healing = 12,
+			painting_scrap = 3,
+			potions = 10,
+		},
+		hardest = {
+			ammo = 8,
+			grenades = 9,
+			healing = 12,
+			painting_scrap = 3,
+			potions = 10,
 		},
 	},
 }

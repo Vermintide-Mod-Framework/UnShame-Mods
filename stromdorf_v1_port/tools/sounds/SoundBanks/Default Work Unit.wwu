@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{93ED9615-8C44-497F-A4F1-D27FAE825693}" SchemaVersion="89">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{93ED9615-8C44-497F-A4F1-D27FAE825693}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="stromdorf_v1_port_sounds" ID="{74FF94FD-170E-5AB6-B1A3-C3A22091C6CA}">
+					<ObjectInclusionList>
+						<ObjectRef Name="pbw_stromdorf_personal_two_01" ID="{F59AD84F-F6AF-5F4E-AFCA-11E5F182F33C}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pbw_stromdorf_personal_two_02" ID="{D4D1C521-0CA4-5CCF-9B33-116914473B85}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pbw_stromdorf_weather_stromdorf_story_two_01" ID="{E7BED8DD-56A8-5BA2-AE8E-CCAECA2730D5}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pbw_stromdorf_weather_stromdorf_story_two_02" ID="{8916A49C-0400-5CF0-ACD5-7DA0FE36ED90}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pdr_stormdorf_history_stromdorf_story_three_02" ID="{3E502D17-646A-5B40-B10B-B9F01326021A}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pdr_stormdorf_history_stromdorf_story_three_03" ID="{9A8B1973-39A5-5C0D-A29B-A3E8C55B2380}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pdr_stromdorf_history_stromdorf_story_three_01" ID="{DC265BFC-6416-57D9-89C7-DF62FDA0271E}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pdr_stromdorf_weather_stromdorf_story_four_01" ID="{7E2F25B9-9674-56CC-8F12-55374DACE24C}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pdr_stromdorf_weather_stromdorf_story_four_02" ID="{90BB2AA3-909A-564A-87BC-61391A7055C1}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_history_stromdorf_story_five_01" ID="{D46C4F64-228A-594E-BC0C-A0CDEC0808E5}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_history_stromdorf_story_five_02" ID="{E67BF7D4-1739-575E-808A-F7FD111E55D5}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_personal_one_01" ID="{EFCC3B49-FB3A-5E24-AA81-37DEB2E3351B}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_personal_one_02" ID="{5C7ED4AA-51B6-55E9-A451-67B93698D132}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_personal_three_01" ID="{6525192A-A81D-5C53-8705-34990F38555B}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_personal_three_02" ID="{72E0CE9A-A0AE-547B-96D4-08FC697B37EF}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_personal_three_03" ID="{88A47A7C-D502-5A50-B574-E990BD641FC0}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_weather_stromdorf_story_four_01" ID="{4DFF0E58-62CA-5F4F-B9B0-678B8F8C2120}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pes_stromdorf_weather_stromdorf_story_four_02" ID="{99418EC0-8BA7-568C-A78E-78C0A953BA42}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_01" ID="{A6C2BA82-48DD-560E-A961-B13FAC250735}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_02" ID="{3904BED6-5087-5024-BA18-DDFCE3284D91}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_03" ID="{750D1E55-CBDB-53A5-A949-4AE71C0BC93F}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_04" ID="{DF126767-1D27-5DC3-A13C-C130D5AF86C0}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_history_stromdorf_story_five_05" ID="{C033B938-9AD2-5C27-835D-5824B21BAB0D}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_personal_three_01" ID="{5BE14DA1-2C29-5345-83E9-E669D2002684}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_personal_three_02" ID="{EF50F8F0-CFCD-53BD-9120-61901EAFD5DB}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_personal_three_03" ID="{BB76EB2F-E44B-5B85-B97A-C3896568E72A}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_personal_two_01" ID="{9FE8A8F9-F1E8-54A2-896A-44191DE9CAC9}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_personal_two_02" ID="{AD67F193-9156-5B79-9020-A62ECC42CD0C}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_weather_stromdorf_story_four_01" ID="{D2C351B5-A94B-5570-80AA-7634C610DCC8}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_weather_stromdorf_story_two_01" ID="{8ABAEC95-809A-510D-87B3-7C326979D476}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwe_stromdorf_weather_stromdorf_story_two_02" ID="{CDFB947C-431C-57EE-8151-E528E3648081}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_five_01" ID="{17FF3F20-2885-534C-BBA4-3739C18C0365}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_five_02" ID="{74C61097-F9C0-50AA-9DEC-33C2C58B948B}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_three_01" ID="{4BB3196C-DC80-549D-BEBD-A565CA817AAB}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_three_02" ID="{01F3F32F-8255-50BB-98DB-DA3B6D59861A}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_history_stromdorf_story_three_03" ID="{8336E193-AA39-5730-9FE5-14722A6900F6}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_personal_one_01" ID="{AE63C790-3857-52CA-BD4B-451E828C97B7}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_personal_one_02" ID="{73C89F8D-4F38-5D55-9452-6ADE9A0553F4}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_personal_one_03" ID="{8FDCBD10-0215-5BF6-972C-959702B32B76}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="pwh_stromdorf_personal_two_01_optional" ID="{B8368994-E961-523A-9B1B-2812C864CA73}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_banter_09" ID="{1522A7E7-5BAE-56C7-9284-C53B502928AB}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_banter_10" ID="{9CBF0134-DA29-5DD5-95E3-69FB3A037119}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_01" ID="{2BAC0807-CD98-5FDB-B806-4D241C168411}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_02" ID="{A70CC692-375A-5AC1-AA50-E32D4C0A8B7C}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_03" ID="{B88BD552-E95F-5934-ABD9-2AF6E23AD7DE}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_bright_wizard_knocked_down_04" ID="{5640BC54-9D15-5700-A504-60E411570BDC}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_01" ID="{FC1CB08A-EABA-52BB-AE3E-CD3915CDB8A1}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_02" ID="{80921E86-54E1-51C5-B2DA-8184BCEE410F}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_03" ID="{7055117C-2E6B-548E-91BE-499FC44D246E}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_dwarf_ranger_knocked_down_04" ID="{AC37C709-720C-5F58-9CF4-7871D2EC7AC5}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_01" ID="{73149E67-7C34-5827-B61A-37EF57ED52AC}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_02" ID="{393D4B28-5C55-572D-AA8C-89A5BE7BFB36}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_03" ID="{3473E755-8253-5198-86F6-1FDE9828F2D6}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_empire_soldier_knocked_down_04" ID="{03A430E3-FF04-599A-8289-5F3F905D8E49}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_introduction_02" ID="{801CEC86-CBF5-5DC1-A4BE-1F25F8CD0121}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_introduction_04" ID="{D4219025-BC77-5E19-BC3A-0DFADFF55B9E}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_01" ID="{561B2962-216D-570A-B366-E70A4CE1752B}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_02" ID="{6987FBFA-AD00-5202-A24E-76C0C92168B6}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_03" ID="{4CEF40DE-3AC2-5FC6-8639-35E6D3F2C500}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_witch_hunter_knocked_down_04" ID="{DF212D10-AD5D-5D9B-95CA-F8B2581D5CC9}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_01" ID="{000A9AA1-94D4-5092-9025-4F51EFEBCF60}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_02" ID="{A49C1078-15F1-58BC-84DE-BB8EDD15F65E}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_03" ID="{5E54A036-7730-5329-95DF-D1CBEBD8E839}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_gameplay_wood_elf_knocked_down_04" ID="{507FE6E4-79B7-5685-AA8C-E5F1E58D0E21}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="ect_intro_evil_laugh_01" ID="{10B7C0CA-24E1-54F5-9D6A-D03E17D0DBB9}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_hills_chamber" ID="{ED1AAA18-BF4F-5715-B692-18592E0744D8}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_hills_findings" ID="{9EB37CD1-DBAD-56EB-A9C9-D42F16FB7F9C}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_hills_intro" ID="{BF7E703C-CD1E-5D89-8434-5658A0479E66}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_hills_stromdorf_is_close" ID="{0C326B51-7537-5F40-9C73-0A9C197594D4}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_town_dangerous_streets" ID="{B78CE603-B0AD-5BEA-99B0-6742F3B7198D}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_town_darkness" ID="{0798A56B-745E-5573-85EE-45A88CA8F0D7}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{D646289C-5F52-53E1-A2A1-0EDFF2364DCE}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_ambience_stromdorf_town_inn_music" ID="{5C848C04-C519-5077-888E-BFB3CF7B7819}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="hud_read_diary_3D" ID="{6A1240B5-73AB-5DCB-A501-2534A1FCABB4}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_environment_dlc_dungeon_enter_darkness_zone" ID="{F34F42B8-AE8C-555E-A992-4445C5B19CF4}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_enemy_flee" ID="{A3B3EA14-1D91-535C-8290-8378D07C52AA}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_enemy_stormvermin_champion_trash_before_jump" ID="{BD9AAD32-DBAF-5B61-9914-F6DF837E315A}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+						<ObjectRef Name="Play_enemy_stormvermin_champion_trash_floor" ID="{457827BB-B7EA-56B0-AC9B-DB6B2AE47CD8}" WorkUnitID="{CE78E516-F1DA-48FD-8469-6143BE7091AE}" Filter="7" Origin="Manual"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

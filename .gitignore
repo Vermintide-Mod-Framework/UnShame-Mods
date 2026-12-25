@@ -36,3 +36,9 @@ mini_missions_v1_port/tools/level_sounds/IncrementalSoundBankData.xml
 /.emmyrc.json
 # JetBrains project settings
 /.idea/
+# What Wwise makes from Stromdorf's sounds project (its script makes it again)
+stromdorf_v1_port/tools/sounds/Originals/
+stromdorf_v1_port/tools/sounds/.cache/
+stromdorf_v1_port/tools/sounds/GeneratedSoundBanks/
+stromdorf_v1_port/tools/sounds/*.validationcache
+stromdorf_v1_port/tools/sounds/IncrementalSoundBankData.xml

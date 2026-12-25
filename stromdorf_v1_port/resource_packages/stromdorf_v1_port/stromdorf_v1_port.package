@@ -12,6 +12,10 @@ lua = [
 	"levels/stromdorf_v1_port/the_courier/*"
 ]
 
+wwise_dep = [
+	"wwise/stromdorf_v1_port/stromdorf_v1_port_briefings"
+]
+
 material = [
 	"levels/stromdorf_v1_port/reaching_out/level_image"
 	"levels/stromdorf_v1_port/reaching_out/small_level_image"
