@@ -1783,6 +1783,7 @@ texture = [
 	"units/textures/s/signs_logos_generic_01_nm"
 	"units/textures/s/skaven_banners_01_df"
 	"units/textures/s/spider_web_df"
+	"units/textures/t/terrain_erosion_01_nm"
 	"units/textures/t/town_brick_small_01_df"
 	"units/textures/t/town_brick_small_01_hm"
 	"units/textures/t/town_brick_small_01_nm"

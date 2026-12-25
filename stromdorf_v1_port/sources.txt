@@ -6194,6 +6194,8 @@ units/textures/s/skaven_banners_01_df.png
 units/textures/s/skaven_banners_01_df.texture
 units/textures/s/spider_web_df.png
 units/textures/s/spider_web_df.texture
+units/textures/t/terrain_erosion_01_nm.png
+units/textures/t/terrain_erosion_01_nm.texture
 units/textures/t/town_brick_small_01_df.png
 units/textures/t/town_brick_small_01_df.texture
 units/textures/t/town_brick_small_01_hm.png

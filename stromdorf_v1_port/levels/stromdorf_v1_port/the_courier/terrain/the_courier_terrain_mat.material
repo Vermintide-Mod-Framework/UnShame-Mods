@@ -3,6 +3,7 @@ textures = {
 	texture_map_1487b6ce = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_nm_c647653a"
 	texture_map_26349c28 = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_hm_9e1dd83b"
 	texture_map_26f3387c = "units/textures/g/ground_grass_01_df"
+	texture_map_2f29fb19 = "units/textures/t/terrain_erosion_01_nm"
 	texture_map_5a342567 = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_hm_04c610de"
 	texture_map_66dd7c52 = "units/textures/f/forest_ground_path_01_nm"
 	texture_map_6aa7032a = "units/material_preview/textures/mud_dark_nm"
@@ -17,10 +18,22 @@ variables = {
 	material_variable = {
 		type = "vector4"
 		value = [
-			0
-			1.6815581571897805e-44
-			0
-			1.6815581571897805e-44
+			256
+			256
+			256
+			256
 		]
+	}
+	material_variable_d49aa6f0 = {
+		type = "vector3"
+		value = [
+			1
+			1
+			0
+		]
+	}
+	material_variable_f473fe5f = {
+		type = "scalar"
+		value = 0.8999999761581421
 	}
 }
