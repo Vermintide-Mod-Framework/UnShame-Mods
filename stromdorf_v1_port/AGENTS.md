@@ -36,7 +36,8 @@ Both are in `resource_packages/levels/dlc_stromdorf`.
   `tools/sound_replacements.json` has the stand-ins, most of the rain from the Screaming Bell bank (`level_bell`).
 - The heroes' lines, the conversations, the music and a few effects are Vermintide 1's, in the mod's banks. The boss has
   Vermintide 2's lines where it has them.
-- The inn's music is a loop. Vermintide 1's second, muffled version for a distance is left out.
+- The inn's music has two versions that play together, as in Vermintide 1. One is heard alone up to 10 m and fades out by
+  30 m. The other fades in from 10 to 20 m. Vermintide 1 plays the second one once. Here both loop.
 - Vermintide 1's boss and effect files are ADPCM. `tools/port_sounds_and_lines.py` decodes them for Wwise.
 - Four of Kerillian's `horrible_swamp` lines have no audio in Vermintide 1's bundles and are left out.
 

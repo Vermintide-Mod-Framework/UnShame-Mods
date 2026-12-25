@@ -2065,7 +2065,7 @@
 						<ActiveSource Name="Play_music_stromdorf_town_welcome_to_stromdorf" ID="{93864B28-3253-57DD-918B-D078FDDC736A}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
-				<Sound Name="Play_ambience_stromdorf_town_inn_music" ID="{71CAF8D0-1771-51A3-9432-851C45E0C84E}" ShortID="4125421400">
+				<Sound Name="inn_music_near" ID="{C31A21BE-BE89-5EC4-BE37-BA4D5D2ED176}" ShortID="155285723">
 					<PropertyList>
 						<Property Name="3DSpatialization" Type="int16" Value="1"/>
 						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
@@ -2074,7 +2074,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Attenuation">
-							<ObjectRef Name="inn_music" ID="{4CD2A7D7-E2DF-5BED-9003-93BE51D6A44B}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+							<ObjectRef Name="inn_music_near" ID="{CA51D695-362A-5ECC-BB28-58837E0574C2}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
 						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -2084,13 +2084,41 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<AudioFileSource Name="Play_ambience_stromdorf_town_inn_music" ID="{D8383F18-9743-5D85-BC8E-6E8000F3ED1F}" ShortID="1073878196">
+						<AudioFileSource Name="inn_music_near" ID="{1F494B06-56F3-57E5-8B3B-97DFDD8A9BA5}" ShortID="1632970487">
 							<Language>SFX</Language>
-							<AudioFile>Play_ambience_stromdorf_town_inn_music.wav</AudioFile>
+							<AudioFile>inn_music_near.wav</AudioFile>
 						</AudioFileSource>
 					</ChildrenList>
 					<ActiveSourceList>
-						<ActiveSource Name="Play_ambience_stromdorf_town_inn_music" ID="{D8383F18-9743-5D85-BC8E-6E8000F3ED1F}" Platform="Linked"/>
+						<ActiveSource Name="inn_music_near" ID="{1F494B06-56F3-57E5-8B3B-97DFDD8A9BA5}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="inn_music_far" ID="{CD66FD86-2DF4-5EA6-BC43-A909C5296047}" ShortID="2931867484">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>
+						<Property Name="OverridePositioning" Type="bool" Value="True"/>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="inn_music_far" ID="{7BA285C2-ABBA-5DE7-AADD-BB7077CD60FE}" WorkUnitID="{421FE8BF-DD47-48C6-B22D-AF2CE05A14A7}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="sfx" ID="{953131F5-5436-583C-A3A7-E178FEB2FCF2}" WorkUnitID="{B6A8FDE1-7F30-4C15-93BC-D578C106ACA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="inn_music_far" ID="{1A60A509-4F58-5923-8979-658E9485C09E}" ShortID="2730639064">
+							<Language>SFX</Language>
+							<AudioFile>inn_music_far.wav</AudioFile>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="inn_music_far" ID="{1A60A509-4F58-5923-8979-658E9485C09E}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="hud_read_diary_3D" ID="{CCD4D063-DCA8-59A4-9702-00F3876D137B}" ShortID="1499435791">

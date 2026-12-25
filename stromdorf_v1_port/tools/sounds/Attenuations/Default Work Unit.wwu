@@ -141,7 +141,7 @@
 						</FocusUsage>
 					</CurveUsageInfoList>
 				</Attenuation>
-				<Attenuation Name="inn_music" ID="{4CD2A7D7-E2DF-5BED-9003-93BE51D6A44B}" ShortID="1738999475">
+				<Attenuation Name="inn_music_near" ID="{CA51D695-362A-5ECC-BB28-58837E0574C2}" ShortID="506151748">
 					<PropertyList>
 						<Property Name="RadiusMax" Type="Real64">
 							<ValueList>
@@ -152,7 +152,7 @@
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
-								<Curve Name="" ID="{48606270-F00C-50E9-964C-7B527DA533E3}">
+								<Curve Name="" ID="{BD20150D-EA0C-58FE-8F10-BEE9FA13B742}">
 									<PropertyList>
 										<Property Name="Flags" Type="int32" Value="3"/>
 									</PropertyList>
@@ -161,7 +161,151 @@
 											<XPos>0</XPos>
 											<YPos>0</YPos>
 											<Flags>5</Flags>
-											<SegmentShape>Exp2</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>1</XPos>
+											<YPos>-0.294465</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>2</XPos>
+											<YPos>-0.599264</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>3</XPos>
+											<YPos>-0.91515</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>4</XPos>
+											<YPos>-1.24296</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>5</XPos>
+											<YPos>-1.58362</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>6</XPos>
+											<YPos>-1.9382</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>7</XPos>
+											<YPos>-2.30787</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>8</XPos>
+											<YPos>-2.69397</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>9</XPos>
+											<YPos>-3.09804</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>10</XPos>
+											<YPos>-3.52183</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>11</XPos>
+											<YPos>-4.38243</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>12</XPos>
+											<YPos>-5.32167</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>13</XPos>
+											<YPos>-6.31461</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>14</XPos>
+											<YPos>-7.36777</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>15</XPos>
+											<YPos>-8.48892</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>16</XPos>
+											<YPos>-9.68745</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>17</XPos>
+											<YPos>-10.9748</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>18</XPos>
+											<YPos>-12.3653</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>19</XPos>
+											<YPos>-13.8769</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>20</XPos>
+											<YPos>-15.5326</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>21</XPos>
+											<YPos>-17.3629</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>22</XPos>
+											<YPos>-19.409</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>23</XPos>
+											<YPos>-21.7286</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>24</XPos>
+											<YPos>-24.4065</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>25</XPos>
+											<YPos>-27.5738</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>26</XPos>
+											<YPos>-31.4502</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>27</XPos>
+											<YPos>-36.4477</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>28</XPos>
+											<YPos>-43.4914</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>29</XPos>
+											<YPos>-55.5326</YPos>
+											<Flags>0</Flags>
 										</Point>
 										<Point>
 											<XPos>30</XPos>
@@ -183,7 +327,7 @@
 						</LowPassFilterUsage>
 						<HighPassFilterUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
-								<Curve Name="" ID="{8077A7A7-3250-58A3-861E-E22E0B0B14CE}">
+								<Curve Name="" ID="{562038DC-A515-55D0-B7B4-D68B1CC3097D}">
 									<PropertyList>
 										<Property Name="Flags" Type="int32" Value="1"/>
 									</PropertyList>
@@ -203,7 +347,256 @@
 							</CurveUsageInfo>
 						</HighPassFilterUsage>
 						<SpreadUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+								<Curve Name="" ID="{9BCC21C3-C9C2-585A-AD56-F9373F322314}">
+									<PropertyList>
+										<Property Name="Flags" Type="int32" Value="1"/>
+									</PropertyList>
+									<PointList>
+										<Point>
+											<XPos>0</XPos>
+											<YPos>52</YPos>
+											<Flags>5</Flags>
+										</Point>
+										<Point>
+											<XPos>30</XPos>
+											<YPos>52</YPos>
+											<Flags>37</Flags>
+										</Point>
+									</PointList>
+								</Curve>
+							</CurveUsageInfo>
+						</SpreadUsage>
+						<FocusUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+						</FocusUsage>
+					</CurveUsageInfoList>
+				</Attenuation>
+				<Attenuation Name="inn_music_far" ID="{7BA285C2-ABBA-5DE7-AADD-BB7077CD60FE}" ShortID="4175471077">
+					<PropertyList>
+						<Property Name="RadiusMax" Type="Real64">
+							<ValueList>
+								<Value>30</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<CurveUsageInfoList>
+						<VolumeDryUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+								<Curve Name="" ID="{F86150B9-24FD-59FE-BE6D-64E81252E6E8}">
+									<PropertyList>
+										<Property Name="Flags" Type="int32" Value="3"/>
+									</PropertyList>
+									<PointList>
+										<Point>
+											<XPos>0</XPos>
+											<YPos>-200</YPos>
+											<Flags>5</Flags>
+										</Point>
+										<Point>
+											<XPos>1</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>2</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>3</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>4</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>5</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>6</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>7</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>8</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>9</XPos>
+											<YPos>-200</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>10</XPos>
+											<YPos>-41.6336</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>11</XPos>
+											<YPos>-23.2964</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>12</XPos>
+											<YPos>-18.26</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>13</XPos>
+											<YPos>-15.4132</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>14</XPos>
+											<YPos>-13.5317</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>15</XPos>
+											<YPos>-12.2089</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>16</XPos>
+											<YPos>-11.2613</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>17</XPos>
+											<YPos>-10.5924</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>18</XPos>
+											<YPos>-10.1476</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>19</XPos>
+											<YPos>-9.89579</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>20</XPos>
+											<YPos>-9.82087</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>21</XPos>
+											<YPos>-10.4576</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>22</XPos>
+											<YPos>-11.4806</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>23</XPos>
+											<YPos>-12.6405</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>24</XPos>
+											<YPos>-13.9794</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>25</XPos>
+											<YPos>-15.563</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>26</XPos>
+											<YPos>-17.5012</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>27</XPos>
+											<YPos>-20</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>28</XPos>
+											<YPos>-23.5218</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>29</XPos>
+											<YPos>-29.5424</YPos>
+											<Flags>0</Flags>
+										</Point>
+										<Point>
+											<XPos>30</XPos>
+											<YPos>-200</YPos>
+											<Flags>37</Flags>
+										</Point>
+									</PointList>
+								</Curve>
+							</CurveUsageInfo>
+						</VolumeDryUsage>
+						<VolumeWetGameUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="UseVolumeDry"/>
+						</VolumeWetGameUsage>
+						<VolumeWetUserUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="UseVolumeDry"/>
+						</VolumeWetUserUsage>
+						<LowPassFilterUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+						</LowPassFilterUsage>
+						<HighPassFilterUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+								<Curve Name="" ID="{89127999-2D9F-5E0B-9682-B456D4E57FD8}">
+									<PropertyList>
+										<Property Name="Flags" Type="int32" Value="1"/>
+									</PropertyList>
+									<PointList>
+										<Point>
+											<XPos>0</XPos>
+											<YPos>0</YPos>
+											<Flags>5</Flags>
+										</Point>
+										<Point>
+											<XPos>30</XPos>
+											<YPos>0</YPos>
+											<Flags>37</Flags>
+										</Point>
+									</PointList>
+								</Curve>
+							</CurveUsageInfo>
+						</HighPassFilterUsage>
+						<SpreadUsage>
+							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+								<Curve Name="" ID="{6747C153-2C45-5B72-8F0F-6B56319CF214}">
+									<PropertyList>
+										<Property Name="Flags" Type="int32" Value="1"/>
+									</PropertyList>
+									<PointList>
+										<Point>
+											<XPos>0</XPos>
+											<YPos>52</YPos>
+											<Flags>5</Flags>
+										</Point>
+										<Point>
+											<XPos>30</XPos>
+											<YPos>52</YPos>
+											<Flags>37</Flags>
+										</Point>
+									</PointList>
+								</Curve>
+							</CurveUsageInfo>
 						</SpreadUsage>
 						<FocusUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="None"/>

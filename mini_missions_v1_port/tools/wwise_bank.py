@@ -30,9 +30,10 @@ class Sound:
     """A sound and the event that plays it. bus is one of the game's busses by name. attenuation is the name of one of
     the bank's attenuations, which places the sound at the unit that plays it, or None to play it unplaced. volume is
     the sound's volume in dB. wem is the sound's Wwise Vorbis file. A sound with a wav instead is encoded by Wwise.
-    loop plays the whole file over and over."""
+    loop plays the whole file over and over. event is the event's name when it isn't the sound's. Sounds with the same
+    event play together."""
 
-    def __init__(self, name, wem, bus, attenuation=None, volume=0, wav=None, loop=False):
+    def __init__(self, name, wem, bus, attenuation=None, volume=0, wav=None, loop=False, event=None):
         self.name = name
         self.wem = wem
         self.bus = bus
@@ -40,17 +41,21 @@ class Sound:
         self.volume = volume
         self.wav = wav
         self.loop = loop
+        self.event = event or name
 
 
 class Attenuation:
     """An attenuation: the volume falls from 0 dB at 0 m to silence at max_distance along Wwise's curve shape, and the
-    high-pass filter grows from 0 at 0 m to max_high_pass at max_distance."""
+    high-pass filter grows from 0 at 0 m to max_high_pass at max_distance. With volume, the volume goes through its points
+    instead, each a distance in m and a volume in dB. spread is the sound's spread in percent at every distance."""
 
-    def __init__(self, name, max_distance, shape, max_high_pass):
+    def __init__(self, name, max_distance, shape, max_high_pass, volume=None, spread=0):
         self.name = name
         self.max_distance = max_distance
         self.shape = shape
         self.max_high_pass = max_high_pass
+        self.volume = volume
+        self.spread = spread
 
 
 def guid(name):
@@ -145,7 +150,18 @@ def attenuation_xml(a):
                 '\t\t\t\t\t\t\t</CurveUsageInfo>\n'
                 '\t\t\t\t\t\t</%s>\n') % (kind, inner, kind)
 
-    volume = curve('attenuation/%s/volume' % a.name, 3, [(0, 0, a.shape), (a.max_distance, -200, 'Linear')])
+    points = [(0, 0, a.shape), (a.max_distance, -200, 'Linear')]
+
+    if a.volume:
+        points = [(distance, volume, 'Linear') for distance, volume in a.volume]
+
+    volume = curve('attenuation/%s/volume' % a.name, 3, points)
+    spread = 'None'
+
+    if a.spread:
+        spread = curve('attenuation/%s/spread' % a.name, 1,
+                       [(0, a.spread, 'Linear'), (a.max_distance, a.spread, 'Linear')])
+
     high_pass = curve('attenuation/%s/high_pass' % a.name, 1,
                       [(0, 0, 'Linear'), (a.max_distance, a.max_high_pass, 'Linear')])
     return ('\t\t\t\t<Attenuation Name="%s" ID="%s" ShortID="%d">\n'
@@ -162,11 +178,12 @@ def attenuation_xml(a):
         a.name, guid('attenuation/' + a.name), fnv1('attenuation/' + a.name), a.max_distance,
         usage('VolumeDryUsage', volume), usage('VolumeWetGameUsage', 'UseVolumeDry'),
         usage('VolumeWetUserUsage', 'UseVolumeDry'), usage('LowPassFilterUsage', 'None'),
-        usage('HighPassFilterUsage', high_pass), usage('SpreadUsage', 'None'), usage('FocusUsage', 'None'))
+        usage('HighPassFilterUsage', high_pass), usage('SpreadUsage', spread), usage('FocusUsage', 'None'))
 
 
 def write_work_units(project_dir, bank, sounds, attenuations):
-    sound_xml = event_xml = inclusions = ''
+    sound_xml = inclusions = ''
+    actions = {}
 
     for s in sounds:
         sound = guid('sound/' + s.name)
@@ -222,9 +239,8 @@ def write_work_units(project_dir, bank, sounds, attenuations):
             source_id=fnv1('source/' + s.name), properties=properties, references=references,
             conversion=CONVERSION[0], conversion_id=CONVERSION[1], conversion_unit=CONVERSION[2], bus=s.bus,
             bus_id=guid('bus/' + s.bus), bus_unit=MASTER_MIXER_UNIT)
-        event_xml += ('\t\t\t\t<Event Name="{name}" ID="{event}">\n'
-                      '\t\t\t\t\t<ChildrenList>\n'
-                      '\t\t\t\t\t\t<Action Name="" ID="{action}" ShortID="{action_id}">\n'
+        actions.setdefault(s.event, []).append(
+                     ('\t\t\t\t\t\t<Action Name="" ID="{action}" ShortID="{action_id}">\n'
                       '\t\t\t\t\t\t\t<PropertyList>\n'
                       '\t\t\t\t\t\t\t\t<Property Name="ActionType" Type="int16" Value="1"/>\n'
                       '\t\t\t\t\t\t\t</PropertyList>\n'
@@ -233,13 +249,19 @@ def write_work_units(project_dir, bank, sounds, attenuations):
                       '\t\t\t\t\t\t\t\t\t<ObjectRef Name="{name}" ID="{sound}" WorkUnitID="{sound_unit}"/>\n'
                       '\t\t\t\t\t\t\t\t</Reference>\n'
                       '\t\t\t\t\t\t\t</ReferenceList>\n'
-                      '\t\t\t\t\t\t</Action>\n'
+                      '\t\t\t\t\t\t</Action>\n').format(
+            name=s.name, action=guid('action/' + s.name), action_id=fnv1('action/' + s.name), sound=sound,
+            sound_unit=ACTOR_MIXER_UNIT))
+
+    event_xml = ''
+
+    for event, children in actions.items():
+        event_xml += ('\t\t\t\t<Event Name="%s" ID="%s">\n'
+                      '\t\t\t\t\t<ChildrenList>\n%s'
                       '\t\t\t\t\t</ChildrenList>\n'
-                      '\t\t\t\t</Event>\n').format(
-            name=s.name, event=guid('event/' + s.name), action=guid('action/' + s.name),
-            action_id=fnv1('action/' + s.name), sound=sound, sound_unit=ACTOR_MIXER_UNIT)
+                      '\t\t\t\t</Event>\n') % (event, guid('event/' + event), ''.join(children))
         inclusions += ('\t\t\t\t\t\t<ObjectRef Name="%s" ID="%s" WorkUnitID="%s" Filter="7" Origin="Manual"/>\n'
-                       % (s.name, guid('event/' + s.name), EVENTS_UNIT))
+                       % (event, guid('event/' + event), EVENTS_UNIT))
 
     bank_xml = ('\t\t\t\t<SoundBank Name="%s" ID="%s">\n'
                 '\t\t\t\t\t<ObjectInclusionList>\n%s'

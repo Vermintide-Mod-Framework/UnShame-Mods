@@ -1013,13 +1013,23 @@
 				</Event>
 				<Event Name="Play_ambience_stromdorf_town_inn_music" ID="{5C848C04-C519-5077-888E-BFB3CF7B7819}">
 					<ChildrenList>
-						<Action Name="" ID="{D6005178-330A-55FD-8BBE-5728A42EC774}" ShortID="2773713403">
+						<Action Name="" ID="{FE3B3013-0753-5BAE-B94F-4DA80665B75B}" ShortID="4105825728">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="1"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Play_ambience_stromdorf_town_inn_music" ID="{71CAF8D0-1771-51A3-9432-851C45E0C84E}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+									<ObjectRef Name="inn_music_near" ID="{C31A21BE-BE89-5EC4-BE37-BA4D5D2ED176}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{0DA0B143-57FC-5C0E-AE93-8BD1F3EF4EB5}" ShortID="236607841">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="inn_music_far" ID="{CD66FD86-2DF4-5EA6-BC43-A909C5296047}" WorkUnitID="{EE41AF4E-0A39-46DB-ADAE-080C7CF2116A}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

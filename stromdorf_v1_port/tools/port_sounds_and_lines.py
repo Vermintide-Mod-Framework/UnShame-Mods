@@ -14,7 +14,7 @@ have are with the music and effects.
 
 It uses the Vermintide 1 Mini-Missions' tools: vt1_audio.py, wwise_adpcm.py, wwise_bank.py and port_level_lines.py.
 """
-import argparse, os, re, struct, sys, tempfile
+import argparse, math, os, re, struct, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.dirname(HERE)
@@ -45,10 +45,35 @@ MUSIC = ['Play_music_stromdorf_' + name for name in (
 # The music's bus and track lower it in Vermintide 1
 MUSIC_VOLUME = -5
 
-# The music in the Thunderwater Inn, heard up to 30 m away. Vermintide 1 also has a muffled version for farther away.
+# The music in the Thunderwater Inn, heard up to 30 m away. It has two versions that play together. The first is heard
+# alone up to 10 m and fades out by 30 m. The second fades in from 10 m to 20 m.
 INN_MUSIC = 'Play_ambience_stromdorf_town_inn_music'
-INN_MUSIC_FILE = 872044042
-INN_MUSIC_ATTENUATION = wwise_bank.Attenuation('inn_music', 30, 'Exp2', 0)
+INN_MUSIC_RADIUS = 30
+INN_MUSIC_SPREAD = 52
+# Each version's name, file, and its share of the volume by distance in m
+INN_MUSIC_VERSIONS = [
+    ('inn_music_near', 872044042, [(0, 1), (10.07, 1), (30, 0)]),
+    ('inn_music_far', 762299583, [(0, 0), (9.87, 0), (20.33, 1), (30, 1)]),
+]
+
+
+def inn_music_attenuation(name, shares):
+    """Vermintide 1 multiplies a version's share by a volume that falls evenly to nothing at the radius. The curve has the
+    product at each metre."""
+    points = []
+
+    for distance in range(INN_MUSIC_RADIUS + 1):
+        for (x1, y1), (x2, y2) in zip(shares, shares[1:]):
+            if x1 <= distance <= x2:
+                share = y1 + (y2 - y1) * (distance - x1) / (x2 - x1)
+
+        volume = share * (1 - distance / INN_MUSIC_RADIUS)
+        points.append((distance, max(20 * math.log10(volume), -200) if volume > 0 else -200))
+
+    return wwise_bank.Attenuation(name, INN_MUSIC_RADIUS, 'Linear', 0, points, INN_MUSIC_SPREAD)
+
+
+INN_MUSIC_ATTENUATIONS = [inn_music_attenuation(name, shares) for name, _, shares in INN_MUSIC_VERSIONS]
 
 # The effects: the bank, the volume in Vermintide 1, and whether it is placed at what plays it. The horn of the boss's
 # flight is the first of the three sounds Vermintide 1 plays.
@@ -263,8 +288,8 @@ def main():
                for line, wem in sorted(boss_audio.items())]
     music = event_files(bundle_dir, MUSIC_BANK, MUSIC)
     sounds += [wwise_bank.Sound(event, music[event], 'music', volume=MUSIC_VOLUME) for event in MUSIC]
-    sounds.append(wwise_bank.Sound(INN_MUSIC, stream_file(bundle_dir, INN_MUSIC_FILE), 'sfx',
-                                   INN_MUSIC_ATTENUATION.name, loop=True))
+    sounds += [wwise_bank.Sound(name, stream_file(bundle_dir, media_id), 'sfx', name, loop=True, event=INN_MUSIC)
+               for name, media_id, _ in INN_MUSIC_VERSIONS]
 
     for event, (bank_hash, volume, placed) in EFFECTS.items():
         wem = event_files(bundle_dir, bank_hash, [event])[event]
@@ -279,7 +304,7 @@ def main():
             continue
 
         used = {s.attenuation for s in bank_sounds}
-        attenuations = [a for a in (port_level_lines.LINE_ATTENUATION, EFFECT_ATTENUATION, INN_MUSIC_ATTENUATION)
+        attenuations = [a for a in (port_level_lines.LINE_ATTENUATION, EFFECT_ATTENUATION, *INN_MUSIC_ATTENUATIONS)
                         if a.name in used]
         path = wwise_bank.build(PROJECT, BANK % name, bank_sounds, args.wwise, attenuations)
         print('wrote', path, len(bank_sounds), 'sounds', os.path.getsize(path), 'bytes')

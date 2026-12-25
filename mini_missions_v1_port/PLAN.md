@@ -68,8 +68,8 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 ## Man the Ramparts
 
-- [ ] Left out: the breaking tower (`4248634958b5f07c`). It is skinned, which `port_unit.py` can't read. Its only
-  Vermintide 2 match is an elven ruin tower. Nothing reads its `destroyed`.
+- [ ] Left out: the breaking tower (`4248634958b5f07c`). `port_unit.py` can read it. Story 4 sends it `break_tower`,
+  which shows its broken pieces and plays its fall, an animation in the unit. Nothing reads its `destroyed`.
 - [ ] Left out: four kinds of huge planes (`7a770f7e` x14, `9ba58fa3` x5, `ed31b313` x2, `ef4e6b65` x4), whose
   materials aren't in any of Vermintide 1's bundles. The stories animate them, and the stories' 28 curves on them are
   left out too. The scatter of one unknown kind (687 instances) and the ivy brushes on it are left out.
