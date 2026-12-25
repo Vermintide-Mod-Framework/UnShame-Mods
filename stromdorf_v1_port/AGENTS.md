@@ -7,7 +7,7 @@ Vermintide 1's two Stromdorf levels, converted from its compiled files.
 | The Courier | `dlc_stromdorf_hills` | `environment/stromdorf_hills_01` | `the_courier` |
 | Reaching Out | `dlc_stromdorf_town` | `environment/stromdorf_town_01` | `reaching_out` |
 
-Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 3863052232.
+Both are in `resource_packages/levels/dlc_stromdorf`.
 
 ## Tools
 
@@ -67,7 +67,7 @@ Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 38630
 ## Left out of the levels
 
 - The object set `render_static_shadows` (The Courier).
-- Two stories the flow never plays: 0 in The Courier and 8 in Reaching Out.
+- One story in each level that the flow never plays.
 - 11 particle effects in The Courier and 83 in Reaching Out. `missing.txt` has their places and the smaller things.
 
 ## Pictures
