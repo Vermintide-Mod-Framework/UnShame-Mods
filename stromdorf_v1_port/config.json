@@ -1,0 +1,17 @@
+{
+	"levels": {
+		"reaching_out": {},
+		"the_courier": {}
+	},
+	"soundbanks": {},
+	"links": [],
+	"ignored_dirs": [],
+	"dependencies": {
+		"bundle": true,
+		"externalize": true,
+		"include": [],
+		"include_with_levels": [],
+		"exclude": [],
+		"packages": []
+	}
+}

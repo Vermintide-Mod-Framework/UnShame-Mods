@@ -1,0 +1,22 @@
+level_image_stromdorf_v1_port_the_courier_small = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/stromdorf_v1_port/the_courier/small_level_image"
+	}
+	variables = {
+	}
+}
+level_image_stromdorf_v1_port_the_courier_small_masked = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui_gradient:DIFFUSE_MAP:MASKED"
+	textures = {
+		diffuse_map = "levels/stromdorf_v1_port/the_courier/small_level_image"
+	}
+	variables = {
+	}
+}

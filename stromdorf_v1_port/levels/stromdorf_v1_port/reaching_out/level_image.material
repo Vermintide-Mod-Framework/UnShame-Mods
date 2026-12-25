@@ -1,0 +1,22 @@
+level_image_stromdorf_v1_port_reaching_out = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "levels/stromdorf_v1_port/reaching_out/level_image"
+	}
+	variables = {
+	}
+}
+level_image_stromdorf_v1_port_reaching_out_masked = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui_gradient:DIFFUSE_MAP:MASKED"
+	textures = {
+		diffuse_map = "levels/stromdorf_v1_port/reaching_out/level_image"
+	}
+	variables = {
+	}
+}
