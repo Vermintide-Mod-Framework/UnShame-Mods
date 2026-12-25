@@ -1,0 +1,16 @@
+common = {
+	input = {
+		filename = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_02_hmap"
+		format = "R16UNORM"
+		height = 512
+		type = "IMAGE2D"
+		width = 512
+	}
+	output = {
+		apply_processing = false
+		format = "R16UNORM"
+		mipmap_filter = "box"
+		mipmap_filter_wrap_mode = "clamp"
+		srgb = false
+	}
+}

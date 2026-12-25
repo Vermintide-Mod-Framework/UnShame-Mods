@@ -1,0 +1,71 @@
+lod = [
+	{
+		bounding_volume = "g_unit_a3c204c4_0"
+		name = "lod_0"
+		orientation = "g_unit_a3c204c4_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_a3c204c4_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_a3c204c4_1"
+		name = "lod_1"
+		orientation = "g_unit_a3c204c4_1"
+		steps = [
+			{
+				renderables = [
+					"g_unit_a3c204c4_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_2a7c8668 = "units/materials/g/generic_wood_beams_02"
+	m_68348722 = "units/materials/g/generic_floor_wood_planks_01"
+	m_88cc6905 = "units/materials/c/cem_brick_wall_02"
+	m_cee1d68c = "units/materials/d/default_shadow"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_a3c204c4"
+renderables = {
+	g_unit_a3c204c4_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_a3c204c4_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = false
+	}
+}

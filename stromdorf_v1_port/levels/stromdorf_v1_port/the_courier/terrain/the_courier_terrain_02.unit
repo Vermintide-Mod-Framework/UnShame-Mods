@@ -1,0 +1,40 @@
+materials = {
+	default = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_02_mat"
+}
+terrains = {
+	terrain = {
+		base_material = "default"
+		height = [
+			0
+			256.00390625
+		]
+		layers = [
+			{
+				file = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_02_hmap"
+				resolution = 512
+				type = "hmap"
+			}
+			{
+				file = "levels/stromdorf_v1_port/the_courier/terrain/the_courier_terrain_02_mat0"
+				materials = [
+				]
+				resolution = 512
+				type = "material"
+			}
+		]
+		node = "rp"
+		size = [
+			256.5009784735812
+			256.5009784735812
+		]
+		surface_properties = {
+			surface_material = {
+				alpha = "dirt"
+				base = "stone"
+				blue = "stone"
+				green = "grass"
+				red = "dirt"
+			}
+		}
+	}
+}

@@ -1,0 +1,6 @@
+material_contexts = {
+	surface_material = "glass"
+}
+parent_material = "shaders/hub_element"
+textures = {
+}

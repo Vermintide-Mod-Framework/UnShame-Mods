@@ -1,0 +1,39 @@
+lod = [
+	{
+		bounding_volume = "g_unit_b55aa3f4"
+		name = "lod"
+		orientation = "g_unit_b55aa3f4"
+		steps = [
+			{
+				renderables = [
+					"g_unit_b55aa3f4"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_68ccd3cf = "units/materials/g/generic_wood_beams_01"
+	m_acddeb05 = "units/materials/g/generic_floor_wood_planks_01"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_b55aa3f4"
+renderables = {
+	g_unit_b55aa3f4 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

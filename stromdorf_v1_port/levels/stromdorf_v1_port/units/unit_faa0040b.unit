@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_faa0040b"
+		name = "lod"
+		orientation = "g_unit_faa0040b"
+		steps = [
+			{
+				renderables = [
+					"g_unit_faa0040b"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_faa0040b = "units/materials/d/dirt_sediment_01_grass"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_faa0040b"
+renderables = {
+	g_unit_faa0040b = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

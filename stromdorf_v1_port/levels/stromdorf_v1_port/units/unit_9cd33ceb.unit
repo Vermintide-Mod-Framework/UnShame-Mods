@@ -1,0 +1,102 @@
+lod = [
+	{
+		bounding_volume = "g_unit_9cd33ceb_0"
+		name = "lod_0"
+		orientation = "g_unit_9cd33ceb_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_9cd33ceb_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_9cd33ceb_1"
+		name = "lod_1"
+		orientation = "g_unit_9cd33ceb_1"
+		steps = [
+			{
+				renderables = [
+					"g_unit_9cd33ceb_1"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_unit_9cd33ceb_2"
+		name = "lod_2"
+		orientation = "g_unit_9cd33ceb_2"
+		steps = [
+			{
+				renderables = [
+					"g_unit_9cd33ceb_2"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_0c251d24 = "units/materials/b/blend_brick_small_01_to_plaster_wall_01"
+	m_2a7c8668 = "units/materials/g/generic_wood_beams_01"
+	m_3d812fff = "units/materials/g/generic_window_tudor_01_transparent"
+	m_60661964 = "units/materials/g/generic_window_tudor_01_1bit"
+	m_68348722 = "units/materials/g/generic_floor_wood_planks_01"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_9cd33ceb"
+renderables = {
+	g_unit_9cd33ceb_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_9cd33ceb_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_9cd33ceb_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

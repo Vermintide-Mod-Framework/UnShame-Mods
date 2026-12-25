@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_b75bf997"
+		name = "lod"
+		orientation = "g_unit_b75bf997"
+		steps = [
+			{
+				renderables = [
+					"g_unit_b75bf997"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_b75bf997 = "units/materials/f/forest_ambush_starting_water_01"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_b75bf997"
+renderables = {
+	g_unit_b75bf997 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

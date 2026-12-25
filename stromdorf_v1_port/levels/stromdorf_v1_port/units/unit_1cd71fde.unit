@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_1cd71fde"
+		name = "lod"
+		orientation = "g_unit_1cd71fde"
+		steps = [
+			{
+				renderables = [
+					"g_unit_1cd71fde"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_1cd71fde = "units/materials/g/generic_wood_beams_01_walkable"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_1cd71fde"
+renderables = {
+	g_unit_1cd71fde = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

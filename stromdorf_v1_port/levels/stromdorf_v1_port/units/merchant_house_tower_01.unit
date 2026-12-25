@@ -1,0 +1,92 @@
+lod = [
+	{
+		bounding_volume = "g_merchant_house_tower_01_0"
+		name = "lod_0"
+		orientation = "g_merchant_house_tower_01_0"
+		steps = [
+			{
+				renderables = [
+					"g_merchant_house_tower_01_0"
+				]
+				visible_height_range = [
+					1
+					0.67
+				]
+			}
+			{
+				renderables = [
+					"g_merchant_house_tower_01_1"
+				]
+				visible_height_range = [
+					0.67
+					0.33
+				]
+			}
+			{
+				renderables = [
+					"g_merchant_house_tower_01_2"
+				]
+				visible_height_range = [
+					0.33
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_1abb13be = "units/materials/g/generic_metalbars_rust_01"
+	m_2621665d = "units/materials/g/generic_wood_beams_02"
+	m_2aeade05 = "units/materials/g/generic_window_tudor_01"
+	m_3f1ebd85 = "units/materials/b/blend_brick_rough_01_to_plaster_wall_01"
+	m_65cac827 = "units/materials/t/town_roof_shingle_05_v3"
+	m_ac3d5b9f = "levels/stromdorf_v1_port/units/m_ac3d5b9f"
+	m_c70235a3 = "units/materials/b/brush_bricks_rough_01"
+	m_c8df8437 = "units/materials/g/generic_window_tudor_01_v2"
+	m_ec68aa1c = "units/materials/g/generic_floor_wood_planks_01"
+}
+mesh = "levels/stromdorf_v1_port/units/merchant_house_tower_01"
+renderables = {
+	g_merchant_house_tower_01_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_merchant_house_tower_01_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_merchant_house_tower_01_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

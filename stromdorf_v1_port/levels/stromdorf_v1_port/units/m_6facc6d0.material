@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "forest_grass"
+}
+parent_material = "shaders/env_veg_foliage_flowers_bd"
+textures = {
+	texture_map_b1e5220a = "units/textures/v/veg_undergrowth_01_df"
+	texture_map_ef750d37 = "levels/stromdorf_v1_port/units/textures/unit_c578425d_ma_8a8b20b9"
+}

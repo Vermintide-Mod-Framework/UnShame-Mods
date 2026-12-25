@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_6186f7fc"
+		name = "lod"
+		orientation = "g_unit_6186f7fc"
+		steps = [
+			{
+				renderables = [
+					"g_unit_6186f7fc"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_6186f7fc = "units/materials/w/water_default_honduras_01"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_6186f7fc"
+renderables = {
+	g_unit_6186f7fc = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

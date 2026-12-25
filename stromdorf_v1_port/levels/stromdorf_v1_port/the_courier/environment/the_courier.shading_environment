@@ -1,0 +1,1870 @@
+settings = {
+	a66964b5 = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0.502
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.1746295
+				0.2061959
+				0.2356116
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.949774
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.03506441
+				0.04335805
+				0.04681376
+			]
+			skydome_u_offset = 0
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.1252655
+				0.1180183
+				0.1065985
+			]
+			sun_direction = [
+				0.2044267
+				-0.3270828
+				-0.9226193
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0
+				0
+				0
+			]
+		}
+	}
+	death_zone = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+			color_grading_map = 0
+			global_diffuse_map = 0
+			global_lens_dirt_map = 0
+			global_specular_map = 0
+			light_shafts_enabled = 0
+			skydome_cloud_map = 0
+			skydome_cloud_speed_scale = 0
+			skydome_map = 0
+			skydome_u_offset = 0
+			ssm_center = 0
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 0
+			ssm_near_far = 0
+			ssm_radius = 0
+			ssm_rotation = 0
+			sun_shadow_slice_depth_ranges = 0
+		}
+		variables = {
+			ambient_tint = [
+				0
+				0
+				0
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 9
+			bloom_threshold_offset_falloff = [
+				1.78
+				1.786
+				1
+			]
+			bloom_tint = [
+				0
+				0
+				0
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0.224
+			dof_focal_near_scale = 1
+			dof_focal_region = 12.2
+			dof_focal_region_end = 121.95
+			dof_focal_region_start = 5
+			emissive_particle_intensity = 0.001
+			exposure = 0.001
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				4.833
+				0.01
+				30
+			]
+			eye_intensity = 1
+			fog_color = [
+				0
+				0
+				0
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_8863cee9"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 2
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_153eee00"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				0.625078
+				0.771
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 0
+			secondary_sun_color = [
+				0
+				0
+				0
+			]
+			secondary_sun_direction = [
+				0.0436797
+				0.5896754
+				-0.8064582
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/skydome_cloud_texture_01"
+			skydome_cloud_speed_scale = [
+				0.571
+				0.507
+			]
+			skydome_fog_height_falloff = [
+				0.024
+				-0.24
+			]
+			skydome_intensity = 0.001
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0
+				0
+				0
+			]
+			skydome_u_offset = 0.263
+			ssm_center = [
+				0
+				0
+				0
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 0
+			ssm_near_far = [
+				0
+				0
+			]
+			ssm_radius = 200
+			ssm_rotation = 0
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001
+				5
+			]
+			sun_color = [
+				0
+				0
+				0
+			]
+			sun_direction = [
+				0.904185
+				0.3579066
+				-0.2331359
+			]
+			sun_enabled = 0
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 0
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.5
+			]
+			volumetric_extinction = 0.02942619
+			wind_amount = [
+				0
+				0
+				0
+			]
+		}
+	}
+	default = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0.376
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.151744
+				0.206729
+				0.257964
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.949774
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.03506441
+				0.04335805
+				0.04681376
+			]
+			skydome_u_offset = 0.273
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.01874473
+				0.02246819
+				0.02401962
+			]
+			sun_direction = [
+				-0.5038391
+				-0.6133694
+				-0.608214
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0.3659
+				0.8146
+				0.9024
+			]
+		}
+	}
+	default_02 = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0.502
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.151744
+				0.206729
+				0.257964
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.949774
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.03506441
+				0.04335805
+				0.04681376
+			]
+			skydome_u_offset = 0
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.04154122
+				0.05017445
+				0.05377165
+			]
+			sun_direction = [
+				0.3977083
+				-0.5965624
+				-0.6970952
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0
+				0
+				0
+			]
+		}
+	}
+	lightning_01 = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+			skydome_u_offset = 0
+			sun_shadow_slice_depth_ranges = 0
+			wind_amount = 0
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.151744
+				0.206729
+				0.257964
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.758914
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.3365081
+				0.4161009
+				0.4492647
+			]
+			skydome_u_offset = 0
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.2822968
+				0.3463105
+				0.3729829
+			]
+			sun_direction = [
+				0.3045716
+				-0.7614289
+				-0.572243
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0
+				0
+				0
+			]
+		}
+	}
+	lightning_02 = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+			skydome_u_offset = 0
+			sun_shadow_slice_depth_ranges = 0
+			wind_amount = 0
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.151744
+				0.206729
+				0.257964
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.949774
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.5880791
+				0.7271752
+				0.7851318
+			]
+			skydome_u_offset = 0
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.1767217
+				0.2142724
+				0.2299185
+			]
+			sun_direction = [
+				-0.5038391
+				-0.6133694
+				-0.608214
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0.3659
+				0.8146
+				0.9024
+			]
+		}
+	}
+	lightning_03 = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+			skydome_u_offset = 0
+			sun_shadow_slice_depth_ranges = 0
+			wind_amount = 0
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.151744
+				0.206729
+				0.257964
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.949774
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.7920219
+				0.9793558
+				1.057412
+			]
+			skydome_u_offset = 0
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.2343649
+				0.2875095
+				0.3096531
+			]
+			sun_direction = [
+				0.5739582
+				-0.4635817
+				-0.675029
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0
+				0
+				0
+			]
+		}
+	}
+	lightning_clouds_01 = {
+		editor_variables = {
+			shadow_slice_depth_ranges = [
+				0
+				80
+				0.4
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				15
+				0.202
+			]
+		}
+		variable_weights = {
+		}
+		variables = {
+			ambient_tint = [
+				1.68935
+				1.41312
+				1.84792
+			]
+			ambient_tint_top = [
+				0.945706
+				0.945706
+				0.945706
+			]
+			ao_enabled = 1
+			ao_quality = 1
+			bloom_enabled = 1
+			bloom_lens_dirt_amount = 5
+			bloom_threshold_offset_falloff = [
+				0.6
+				1.32
+				1
+			]
+			bloom_tint = [
+				1
+				1
+				1
+			]
+			color_grading_enabled = 0
+			color_grading_map = "environment/textures/color_grading_coaching_inn"
+			dof_enabled = 1
+			dof_focal_distance = 0
+			dof_focal_far_scale = 0.376
+			dof_focal_near_scale = 0.205
+			dof_focal_region = 0
+			dof_focal_region_end = 48.7902
+			dof_focal_region_start = 0.01
+			emissive_intensity = 0.15
+			emissive_particle_intensity = 0.3
+			exposure = 0.045
+			eye_adaptation_enabled = 1
+			eye_adaptation_speed_min_max = [
+				2
+				0.0025
+				0.003
+			]
+			eye_adaptation_use_new = 1
+			eye_intensity = 0.5
+			fog0_settings = [
+				0.219
+				44.444
+				523.899
+			]
+			fog1_settings = [
+				0.9175
+				44.444
+				3414.67
+			]
+			fog_color = [
+				0.151744
+				0.206729
+				0.257964
+			]
+			fog_enabled = 1
+			global_diffuse_map = "levels/stromdorf_v1_port/environment/textures/global_diffuse_map_45091e87"
+			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_roughness_multiplier = 0.527
+			global_specular_map = "levels/stromdorf_v1_port/environment/textures/global_specular_map_562945e7"
+			heatmap_world_extents = [
+				1000
+				1000
+			]
+			heatmap_world_position = [
+				-500
+				-500
+			]
+			lens_quality_enabled = 0
+			lens_quality_properties = [
+				0
+				0
+				0
+			]
+			light_shafts_enabled = 1
+			light_shafts_settings = [
+				4.839605
+				0.537
+			]
+			light_shafts_weigth = 0.01
+			local_shadow_map_bias = [
+				0.0001
+				0.015
+				50
+			]
+			motion_blur_amount = 0.2
+			motion_blur_enabled = 1
+			offscreen_target_projection = 0
+			outline_color_alpha = [
+				1
+				1
+				0.3
+			]
+			outline_color_blue = [
+				1
+				1
+				0.3
+			]
+			outline_color_green = [
+				1
+				1
+				0.3
+			]
+			outline_color_red = [
+				1
+				1
+				0.3
+			]
+			outline_enabled = 1
+			secondary_sun_color = [
+				0.9372548
+				0.3418224
+				0.3418224
+			]
+			secondary_sun_direction = [
+				0.6849493
+				0.1325708
+				-0.7164282
+			]
+			secondary_sun_enabled = 0
+			skydome_cloud_map = "environment/textures/cloud_noclouds"
+			skydome_cloud_speed_scale = [
+				0.5
+				0
+			]
+			skydome_fog_height_falloff = [
+				0.178
+				-3.56
+			]
+			skydome_intensity = 1.588146
+			skydome_map = "levels/stromdorf_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_tint_color = [
+				0.3242148
+				0.4009
+				0.4328522
+			]
+			skydome_u_offset = 0.273
+			ssm_center = [
+				35.556
+				17.778
+				-17.778
+			]
+			ssm_constant_update_enabled = 0
+			ssm_enabled = 1
+			ssm_near_far = [
+				0
+				26.667
+			]
+			ssm_radius = 165.28
+			ssm_rotation = 94.4
+			ssm_shadow_map_bias = [
+				0.0005
+				0.0001
+				20
+			]
+			ssr_enabled = 1
+			ssr_ray_bending_enabled = 0
+			ssr_screen_edge_threshold = 0.05
+			ssr_surface_thickness_threshold = [
+				0.001018
+				12.71963
+			]
+			sun_color = [
+				0.01132576
+				0.01285742
+				0.01349565
+			]
+			sun_direction = [
+				-0.5038391
+				-0.6133694
+				-0.608214
+			]
+			sun_enabled = 1
+			sun_shadow_map_bias = [
+				0.0001
+				0.001
+				50
+			]
+			sun_shadow_slice_depth_ranges = [
+				0
+				0.956971
+				0.956971
+				2.41255
+				2.41255
+				5.61306
+				5.61306
+				14.9202
+			]
+			sun_shadows_enabled = 1
+			vignette_color = [
+				0
+				0
+				0
+			]
+			vignette_enabled = 1
+			vignette_scale_falloff_opacity = [
+				5
+				5
+				0.25
+			]
+			volumetric_ambient_multiplier = 2
+			volumetric_distance = 256
+			volumetric_extinction = 0
+			volumetric_global_light_multiplier = 2
+			volumetric_local_light_multiplier = 2
+			volumetric_phase = 0.4
+			wind_amount = [
+				0.3659
+				0.8146
+				0.9024
+			]
+		}
+	}
+}
+template = "core/stingray_renderer/environments/outdoor.shading_environment_template"

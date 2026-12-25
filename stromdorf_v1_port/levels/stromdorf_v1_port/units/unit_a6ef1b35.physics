@@ -1,0 +1,32 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "g_unit_a6ef1b35"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_a6ef1b35"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "g_unit_a6ef1b35"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_a6ef1b35"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

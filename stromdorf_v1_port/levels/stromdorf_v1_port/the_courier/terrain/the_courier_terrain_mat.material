@@ -1,0 +1,26 @@
+parent_material = "shaders/honduras_terrain_3_blend"
+textures = {
+	texture_map_1487b6ce = "units/material_preview/textures/mud_dark_nm"
+	texture_map_26349c28 = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_hm_3a8698ae"
+	texture_map_26f3387c = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_df_7ef860bd"
+	texture_map_5a342567 = "units/material_preview/textures/mud_dark_ma"
+	texture_map_66dd7c52 = "units/textures/t/tunnels_mud_floor_02_nm"
+	texture_map_6aa7032a = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_nm_c043e120"
+	texture_map_6d5b9f11 = "units/material_preview/textures/mud_dark_df"
+	texture_map_75b1e4da = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_hm_6d8f990b"
+	texture_map_a4031633 = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_nm_cd9fceaf"
+	texture_map_bf94af1f = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_df_2eb33fbe"
+	texture_map_defc9fe5 = "units/textures/t/tunnels_mud_floor_02_df"
+	texture_map_f674d9b0 = "levels/stromdorf_v1_port/the_courier/terrain/textures/the_courier_terrain_hm_f3d16adb"
+}
+variables = {
+	material_variable = {
+		type = "vector4"
+		value = [
+			0
+			0
+			0
+			0
+		]
+	}
+}

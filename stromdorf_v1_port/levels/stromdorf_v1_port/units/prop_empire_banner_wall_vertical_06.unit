@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_prop_empire_banner_wall_vertical_06"
+		name = "lod"
+		orientation = "g_prop_empire_banner_wall_vertical_06"
+		steps = [
+			{
+				renderables = [
+					"g_prop_empire_banner_wall_vertical_06"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	prop_empire_banner_wall_vertical_06 = "units/materials/e/empire_banners_still_01"
+}
+mesh = "levels/stromdorf_v1_port/units/prop_empire_banner_wall_vertical_06"
+renderables = {
+	g_prop_empire_banner_wall_vertical_06 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

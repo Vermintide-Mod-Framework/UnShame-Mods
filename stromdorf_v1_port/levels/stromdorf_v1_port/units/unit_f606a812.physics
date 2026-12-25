@@ -1,0 +1,32 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_mesh_0"
+		node = "g_unit_f606a812_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_f606a812_0"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_unit_f606a812_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_unit_f606a812_0"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

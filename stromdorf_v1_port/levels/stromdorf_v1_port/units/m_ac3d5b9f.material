@@ -1,0 +1,14 @@
+material_contexts = {
+	surface_material = "stone"
+}
+parent_material = "shaders/env_plaster"
+textures = {
+	texture_map_0e1ee60e = "units/textures/g/generic_brick_rough_02_hm"
+	texture_map_3ad24ce8 = "units/textures/g/generic_brick_rough_02_df"
+	texture_map_5d148407 = "levels/stromdorf_v1_port/units/textures/merchant_house_tower_01_ma_7f8dbb99"
+	texture_map_6baa6ec0 = "levels/stromdorf_v1_port/units/textures/merchant_house_tower_01_ma_d1807a5d"
+	texture_map_c6a1d4d0 = "units/textures/g/generic_brick_rough_02_nm"
+	texture_map_d3b280ee = "units/textures/detail_textures/detail_plaster_01_nm"
+	texture_map_d3d74e30 = "units/textures/p/plaster_01_df"
+	texture_map_dd13a053 = "units/textures/p/plaster_01_nm"
+}

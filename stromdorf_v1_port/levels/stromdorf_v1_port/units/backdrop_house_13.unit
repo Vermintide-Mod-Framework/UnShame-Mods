@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_backdrop_house_13"
+		name = "lod"
+		orientation = "g_backdrop_house_13"
+		steps = [
+			{
+				renderables = [
+					"g_backdrop_house_13"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	backdrop_house_13 = "units/materials/b/backdrop_house_01"
+}
+mesh = "levels/stromdorf_v1_port/units/backdrop_house_13"
+renderables = {
+	g_backdrop_house_13 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

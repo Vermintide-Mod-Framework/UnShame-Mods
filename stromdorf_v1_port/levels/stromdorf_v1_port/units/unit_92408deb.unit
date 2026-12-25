@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_unit_92408deb"
+		name = "lod"
+		orientation = "g_unit_92408deb"
+		steps = [
+			{
+				renderables = [
+					"g_unit_92408deb"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	unit_92408deb = "units/materials/c/city_wall_cornerstone_01"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_92408deb"
+renderables = {
+	g_unit_92408deb = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

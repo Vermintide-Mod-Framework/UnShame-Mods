@@ -1,0 +1,39 @@
+lod = [
+	{
+		bounding_volume = "g_unit_c578425d"
+		name = "lod"
+		orientation = "g_unit_c578425d"
+		steps = [
+			{
+				renderables = [
+					"g_unit_c578425d"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_2217a199 = "units/materials/v/veg_undergrowth_01"
+	m_6facc6d0 = "levels/stromdorf_v1_port/units/m_6facc6d0"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_c578425d"
+renderables = {
+	g_unit_c578425d = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

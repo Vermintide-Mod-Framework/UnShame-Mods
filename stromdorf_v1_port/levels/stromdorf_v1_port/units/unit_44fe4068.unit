@@ -1,0 +1,42 @@
+lod = [
+	{
+		bounding_volume = "g_unit_44fe4068"
+		name = "lod"
+		orientation = "g_unit_44fe4068"
+		steps = [
+			{
+				renderables = [
+					"g_unit_44fe4068"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_1abb13be = "units/materials/g/generic_metalbars_rust_01"
+	m_2621665d = "units/materials/g/generic_wood_beams_02"
+	m_2fd62162 = "units/materials/g/grain_01"
+	m_678e9737 = "units/materials/g/generic_ornaments_wall_01"
+	m_fa2cd10f = "units/materials/g/generic_brick_rough_02"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_44fe4068"
+renderables = {
+	g_unit_44fe4068 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

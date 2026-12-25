@@ -1,0 +1,93 @@
+lod = [
+	{
+		bounding_volume = "g_sign_wood_dynamic_08_0"
+		name = "lod_0"
+		orientation = "g_sign_wood_dynamic_08_0"
+		steps = [
+			{
+				renderables = [
+					"g_sign_wood_dynamic_08_0"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_sign_wood_dynamic_08_1"
+		name = "lod_1"
+		orientation = "g_sign_wood_dynamic_08_1"
+		steps = [
+			{
+				renderables = [
+					"g_sign_wood_dynamic_08_1"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_sign_wood_dynamic_08_2"
+				]
+				visible_height_range = [
+					0.5
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_3357bfd0 = "units/materials/m/metal_trim_steel"
+	m_68ccd3cf = "units/materials/g/generic_wood_beams_01"
+	m_caa81441 = "units/materials/s/signs_logos_generic_01"
+}
+mesh = "levels/stromdorf_v1_port/units/sign_wood_dynamic_08"
+renderables = {
+	g_sign_wood_dynamic_08_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sign_wood_dynamic_08_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_sign_wood_dynamic_08_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

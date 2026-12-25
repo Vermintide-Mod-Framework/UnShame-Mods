@@ -1,0 +1,109 @@
+lod = [
+	{
+		bounding_volume = "g_unit_4c080a0d_0"
+		name = "lod_0"
+		orientation = "g_unit_4c080a0d_0"
+		steps = [
+			{
+				renderables = [
+					"g_unit_4c080a0d_0"
+				]
+				visible_height_range = [
+					1
+					0.75
+				]
+			}
+			{
+				renderables = [
+					"g_unit_4c080a0d_1"
+				]
+				visible_height_range = [
+					0.75
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_unit_4c080a0d_2"
+				]
+				visible_height_range = [
+					0.5
+					0.25
+				]
+			}
+			{
+				renderables = [
+					"g_unit_4c080a0d_3"
+				]
+				visible_height_range = [
+					0.25
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_07f0cd17 = "units/materials/t/town_roof_shingle_05"
+	m_21b87be2 = "units/materials/m/metal_steel_01"
+	m_68ccd3cf = "units/materials/g/generic_wood_beams_01"
+}
+mesh = "levels/stromdorf_v1_port/units/unit_4c080a0d"
+renderables = {
+	g_unit_4c080a0d_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_4c080a0d_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_4c080a0d_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_unit_4c080a0d_3 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}
