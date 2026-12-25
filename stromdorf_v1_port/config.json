@@ -26,7 +26,7 @@
 			"file": "tools/sounds/GeneratedSoundBanks/Windows/stromdorf_v1_port_briefings.bnk"
 		}
 	},
-	"links": [],
+	"links": {},
 	"ignored_dirs": [],
 	"dependencies": {
 		"bundle": true,
