@@ -7,7 +7,7 @@ if not mod.levels then
 end
 
 -- Game packages to load with the levels, from config.json
-local packages = {}
+local packages = { "resource_packages/levels/dlcs/holly/forest_ambush" }
 
 -- Adds the levels package and the game packages to a level. Custom Missions Support loads the game packages first.
 local function with_packages(definition)

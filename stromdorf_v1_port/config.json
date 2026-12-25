@@ -41,6 +41,8 @@
 			"wwise/stromdorf_v1_port/stromdorf_v1_port_sounds"
 		],
 		"exclude": [],
-		"packages": []
+		"packages": [
+			"resource_packages/levels/dlcs/holly/forest_ambush"
+		]
 	}
 }
