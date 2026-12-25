@@ -15,10 +15,10 @@ coordinates 2, colours 4 bytes (RGBA) or 3 floats. This was found by comparing u
 their .bsi files.
 
 The meshes are followed by the scene graph: the number of nodes and each node's local transform (a 3 by 3 rotation, a
-position and a scale), their world matrices, a number for each, and the 32 bit hashes of their names. Then the renderables,
-each with the hash of its node's name 20 bytes before its mesh's bounds. The unit ends with its materials: their number,
-and the hash of each slot's name with the material's name. In Vermintide 2's units other data can come before the scene
-graph, so it can start at any byte.
+position and a scale), their world matrices, a number for each, and the 32 bit hashes of their names. Then the
+renderables, each with the hash of its node's name 20 bytes before its mesh's bounds, and the mesh's number, from 1, 12
+bytes before. The unit ends with its materials: their number, and the hash of each slot's name with the material's name.
+In Vermintide 2's units other data can come before the scene graph, so it can start at any byte.
 
 The textures are the DDS files that Vermintide 1 compiled, kept as they are. Their settings are those of a texture that
 Vermintide 2 gives the same slot of the same parent material.
@@ -338,9 +338,24 @@ def read_unit(data, unit_hash):
     names_at = nodes_at + 4 + 60 * node_count + 64 * node_count + 4 * node_count
     node_names = list(struct.unpack_from('<%dI' % node_count, data, names_at))
 
-    for mesh in meshes:
-        at = data.find(mesh['bounds'], names_at)
-        node = struct.unpack_from('<I', data, at - 20)[0] if at >= 0 else None
+    def find_node(number, bounds):
+        """The name of a mesh's node. Meshes with the same shape have the same bounds, so the renderable with the mesh's
+        number is looked for first."""
+        first, at = None, data.find(bounds, names_at)
+
+        while at >= 0:
+            node, _, mesh_number = struct.unpack_from('<3I', data, at - 20)
+
+            if node in node_names and mesh_number == number:
+                return node
+
+            first = node if first is None else first
+            at = data.find(bounds, at + 1)
+
+        return first
+
+    for k, mesh in enumerate(meshes):
+        node = find_node(k + 1, mesh['bounds'])
         mesh['node'] = locals_[node_names.index(node)] if node in node_names else None
         mesh['node_name'] = node if node in node_names else None
 
