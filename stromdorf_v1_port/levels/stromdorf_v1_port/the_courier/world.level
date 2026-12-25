@@ -967857,6 +967857,48 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "2be3bc37-3e06-5682-b6b1-d703bbb57c77"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "unit_42486349_vt1_6586"
+			OverridePoses = {
+			}
+			Path = "levels/stromdorf_v1_port/units/unit_42486349"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -452.0409240722656
+				Y = 60.81138610839844
+				Z = 2.3145720958709717
+			}
+			Rot = {
+				W = -0.8900499939918518
+				X = 0
+				Y = 0
+				Z = -0.45586302876472473
+			}
+			Scl = {
+				X = 0.7422179579734802
+				Y = 0.7422179579734802
+				Z = 0.648469090461731
+			}
+			ScriptData = {
+				disable_physics = true
+				disable_shadows = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/stromdorf_v1_port/units/unit_42486349"
+		}
+		{
+			Cameras = {
+			}
 			Id = "9776aa99-6f87-5ce8-847d-f4e80bd705a8"
 			Layer = "Default"
 			Lights = {
@@ -968063,6 +968105,48 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/merchant/merchant_house_tower_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "49a43ad9-65e6-5e74-bdaf-2d3becce13f0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "unit_42486349_vt1_6592"
+			OverridePoses = {
+			}
+			Path = "levels/stromdorf_v1_port/units/unit_42486349"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -492.3721618652344
+				Y = 193.73707580566406
+				Z = 21.35208511352539
+			}
+			Rot = {
+				W = 0
+				X = 0.8900499939918518
+				Y = 0.45586302876472473
+				Z = 0
+			}
+			Scl = {
+				X = 0.9294439554214478
+				Y = 0.9294439554214478
+				Z = 0.8120459914207458
+			}
+			ScriptData = {
+				disable_physics = true
+				disable_shadows = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/stromdorf_v1_port/units/unit_42486349"
 		}
 		{
 			Cameras = {
@@ -968651,6 +968735,48 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/architecture/backdrops/backdrop_window"
+		}
+		{
+			Cameras = {
+			}
+			Id = "88832f95-e17b-5ddf-aa29-1ad3b1ce8372"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "unit_42486349_vt1_6607"
+			OverridePoses = {
+			}
+			Path = "levels/stromdorf_v1_port/units/unit_42486349"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -452.3802185058594
+				Y = 91.60782623291016
+				Z = 4.58322286605835
+			}
+			Rot = {
+				W = -0.8326239585876465
+				X = 0
+				Y = 0
+				Z = 0.5538390278816223
+			}
+			Scl = {
+				X = 0.40494000911712646
+				Y = 0.40494000911712646
+				Z = 0.40494000911712646
+			}
+			ScriptData = {
+				disable_physics = true
+				disable_shadows = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/stromdorf_v1_port/units/unit_42486349"
 		}
 		{
 			Cameras = {
@@ -975667,132 +975793,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/lights/light"
-		}
-		{
-			Cameras = {
-			}
-			Id = "2be3bc37-3e06-5682-b6b1-d703bbb57c77"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "unit_42486349_vt1_6586"
-			OverridePoses = {
-			}
-			Path = "levels/stromdorf_v1_port/units/unit_42486349"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -452.0409240722656
-				Y = 60.81138610839844
-				Z = 2.3145720958709717
-			}
-			Rot = {
-				W = -0.8900499939918518
-				X = 0
-				Y = 0
-				Z = -0.45586302876472473
-			}
-			Scl = {
-				X = 0.7422179579734802
-				Y = 0.7422179579734802
-				Z = 0.648469090461731
-			}
-			ScriptData = {
-				disable_physics = true
-				disable_shadows = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/stromdorf_v1_port/units/unit_42486349"
-		}
-		{
-			Cameras = {
-			}
-			Id = "49a43ad9-65e6-5e74-bdaf-2d3becce13f0"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "unit_42486349_vt1_6592"
-			OverridePoses = {
-			}
-			Path = "levels/stromdorf_v1_port/units/unit_42486349"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -492.3721618652344
-				Y = 193.73707580566406
-				Z = 21.35208511352539
-			}
-			Rot = {
-				W = 0
-				X = 0.8900499939918518
-				Y = 0.45586302876472473
-				Z = 0
-			}
-			Scl = {
-				X = 0.9294439554214478
-				Y = 0.9294439554214478
-				Z = 0.8120459914207458
-			}
-			ScriptData = {
-				disable_physics = true
-				disable_shadows = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/stromdorf_v1_port/units/unit_42486349"
-		}
-		{
-			Cameras = {
-			}
-			Id = "88832f95-e17b-5ddf-aa29-1ad3b1ce8372"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "unit_42486349_vt1_6607"
-			OverridePoses = {
-			}
-			Path = "levels/stromdorf_v1_port/units/unit_42486349"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -452.3802185058594
-				Y = 91.60782623291016
-				Z = 4.58322286605835
-			}
-			Rot = {
-				W = -0.8326239585876465
-				X = 0
-				Y = 0
-				Z = 0.5538390278816223
-			}
-			Scl = {
-				X = 0.40494000911712646
-				Y = 0.40494000911712646
-				Z = 0.40494000911712646
-			}
-			ScriptData = {
-				disable_physics = true
-				disable_shadows = true
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/stromdorf_v1_port/units/unit_42486349"
 		}
 	]
 	Volumes = [
@@ -1903628,6 +1903628,38 @@ units = [
 			disable_physics = true
 			disable_shadows = true
 		}
+		id = "2be3bc37-3e06-5682-b6b1-d703bbb57c77"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "unit_42486349_vt1_6586"
+		pos = [
+			-452.0409240722656
+			60.81138610839844
+			2.3145720958709717
+		]
+		rot = [
+			0
+			0
+			-0.45586302876472473
+			-0.8900499939918518
+		]
+		scl = [
+			0.7422179579734802
+			0.7422179579734802
+			0.648469090461731
+		]
+		type = "levels/stromdorf_v1_port/units/unit_42486349"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_physics = true
+			disable_shadows = true
+		}
 		id = "9776aa99-6f87-5ce8-847d-f4e80bd705a8"
 		lights = {
 		}
@@ -1903780,6 +1903812,38 @@ units = [
 			1
 		]
 		type = "units/architecture/merchant/merchant_house_tower_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_physics = true
+			disable_shadows = true
+		}
+		id = "49a43ad9-65e6-5e74-bdaf-2d3becce13f0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "unit_42486349_vt1_6592"
+		pos = [
+			-492.3721618652344
+			193.73707580566406
+			21.35208511352539
+		]
+		rot = [
+			0.8900499939918518
+			0.45586302876472473
+			0
+			0
+		]
+		scl = [
+			0.9294439554214478
+			0.9294439554214478
+			0.8120459914207458
+		]
+		type = "levels/stromdorf_v1_port/units/unit_42486349"
 	}
 	{
 		cameras = {
@@ -1904228,6 +1904292,38 @@ units = [
 			2.378355026245117
 		]
 		type = "units/architecture/backdrops/backdrop_window"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_physics = true
+			disable_shadows = true
+		}
+		id = "88832f95-e17b-5ddf-aa29-1ad3b1ce8372"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "unit_42486349_vt1_6607"
+		pos = [
+			-452.3802185058594
+			91.60782623291016
+			4.58322286605835
+		]
+		rot = [
+			0
+			0
+			0.5538390278816223
+			-0.8326239585876465
+		]
+		scl = [
+			0.40494000911712646
+			0.40494000911712646
+			0.40494000911712646
+		]
+		type = "levels/stromdorf_v1_port/units/unit_42486349"
 	}
 	{
 		cameras = {
@@ -1909612,102 +1909708,6 @@ units = [
 			1
 		]
 		type = "units/lights/light"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-			disable_shadows = true
-		}
-		id = "2be3bc37-3e06-5682-b6b1-d703bbb57c77"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "unit_42486349_vt1_6586"
-		pos = [
-			-452.0409240722656
-			60.81138610839844
-			2.3145720958709717
-		]
-		rot = [
-			0
-			0
-			-0.45586302876472473
-			-0.8900499939918518
-		]
-		scl = [
-			0.7422179579734802
-			0.7422179579734802
-			0.648469090461731
-		]
-		type = "levels/stromdorf_v1_port/units/unit_42486349"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-			disable_shadows = true
-		}
-		id = "49a43ad9-65e6-5e74-bdaf-2d3becce13f0"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "unit_42486349_vt1_6592"
-		pos = [
-			-492.3721618652344
-			193.73707580566406
-			21.35208511352539
-		]
-		rot = [
-			0.8900499939918518
-			0.45586302876472473
-			0
-			0
-		]
-		scl = [
-			0.9294439554214478
-			0.9294439554214478
-			0.8120459914207458
-		]
-		type = "levels/stromdorf_v1_port/units/unit_42486349"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			disable_physics = true
-			disable_shadows = true
-		}
-		id = "88832f95-e17b-5ddf-aa29-1ad3b1ce8372"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "unit_42486349_vt1_6607"
-		pos = [
-			-452.3802185058594
-			91.60782623291016
-			4.58322286605835
-		]
-		rot = [
-			0
-			0
-			0.5538390278816223
-			-0.8326239585876465
-		]
-		scl = [
-			0.40494000911712646
-			0.40494000911712646
-			0.40494000911712646
-		]
-		type = "levels/stromdorf_v1_port/units/unit_42486349"
 	}
 ]
 volumes = [
