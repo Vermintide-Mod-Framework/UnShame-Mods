@@ -5906,6 +5906,8 @@ units/textures/s/snow_02_nm.png
 units/textures/s/snow_02_nm.texture
 units/textures/s/spider_web_df.png
 units/textures/s/spider_web_df.texture
+units/textures/t/terrain_erosion_01_nm.png
+units/textures/t/terrain_erosion_01_nm.texture
 units/textures/t/tiling_gore_01_nm.png
 units/textures/t/tiling_gore_01_nm.texture
 units/textures/t/town_brick_small_01_df.png

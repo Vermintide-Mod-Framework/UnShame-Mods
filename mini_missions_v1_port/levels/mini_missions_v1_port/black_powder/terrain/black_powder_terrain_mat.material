@@ -18,10 +18,14 @@ variables = {
 	material_variable = {
 		type = "vector4"
 		value = [
-			0.699999988079071
-			9
-			0.699999988079071
-			9
+			32
+			32
+			32
+			32
 		]
+	}
+	material_variable_f473fe5f = {
+		type = "scalar"
+		value = 0.699999988079071
 	}
 }
