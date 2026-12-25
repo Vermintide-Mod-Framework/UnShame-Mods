@@ -1,7 +1,6 @@
 # Stromdorf (Vermintide 1)
 
-Vermintide 1's two Stromdorf levels. They were converted as the mini-missions were: "Converting a level" in
-`mini_missions_v1_port/AGENTS.md` has the steps and the tools.
+Vermintide 1's two Stromdorf levels, converted from its compiled files.
 
 | Level | Vermintide 1's name | Its environment | Folder |
 | --- | --- | --- | --- |
@@ -26,10 +25,10 @@ Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 38630
 
 ## Light and fog
 
-- Each setting has its own exposure, ambient light and fog, by the rules Waterfront's were worked out with. The fog ends
-  at 415 m in the hills, 14 and 7 m in the mire and 26 m in the town.
+- Each setting has its own exposure, ambient light and fog, worked out from Vermintide 1's values. The fog ends at 415 m
+  in the hills, 14 and 7 m in the mire and 26 m in the town.
 - The `darkness` setting has no ambient light, as in Vermintide 1. Players need the torch there.
-- The values weren't tuned by eye. Waterfront's exposure was turned down to 0.64 of the rule's after a look in the game.
+- The values weren't tuned by eye.
 
 ## Sounds
 
@@ -38,7 +37,7 @@ Both are in `resource_packages/levels/dlc_stromdorf`. The Workshop item is 38630
 - The heroes' lines, the conversations, the music and a few effects are Vermintide 1's, in the mod's banks. The boss has
   Vermintide 2's lines where it has them.
 - The inn's music is a loop. Vermintide 1's second, muffled version for a distance is left out.
-- Vermintide 1's boss and effect files are ADPCM. The mini-missions' `tools/wwise_adpcm.py` decodes them for Wwise.
+- Vermintide 1's boss and effect files are ADPCM. `tools/port_sounds_and_lines.py` decodes them for Wwise.
 - Four of Kerillian's `horrible_swamp` lines have no audio in Vermintide 1's bundles and are left out.
 
 ## Dialogue
