@@ -248,6 +248,10 @@ fx/prop_magnus_gate_explosion/lightsparks.material
 fx/prop_magnus_gate_explosion/smoke.material
 fx/prop_magnus_gate_explosion/smoke_pillar.material
 fx/prop_magnus_gate_explosion/smoke_ring.material
+fx/prop_magnus_gate_explosion_debris.particle_editor
+fx/prop_magnus_gate_explosion_debris.particles
+fx/prop_magnus_gate_explosion_debris/cloud_5.material
+fx/prop_magnus_gate_explosion_debris/dirt.material
 fx/prop_skaven_tech_warp_drops.particle_editor
 fx/prop_skaven_tech_warp_drops.particles
 fx/prop_skaven_tech_warp_drops/cloud_4.material
@@ -313,6 +317,8 @@ fx/textures/cookie_window_10.png
 fx/textures/cookie_window_10.texture
 fx/textures/crow.png
 fx/textures/crow.texture
+fx/textures/dirt_cloud_02.png
+fx/textures/dirt_cloud_02.texture
 fx/textures/disc.png
 fx/textures/disc.texture
 fx/textures/disc_2.png

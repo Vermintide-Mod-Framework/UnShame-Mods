@@ -68,15 +68,15 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 ## Man the Ramparts
 
-- [ ] Left out: the breaking tower (`4248634958b5f07c`). `port_unit.py` can read it. Story 4 sends it `break_tower`,
-  which shows its broken pieces and plays its fall, an animation in the unit. Nothing reads its `destroyed`.
+- [ ] Three stories don't change the intensity of their light (`light_7`, `light_8` and `light_21`), as they do in
+  Vermintide 1. The level was converted before `port_flow.py` could convert these curves.
 - [ ] Left out: four kinds of huge planes (`7a770f7e` x14, `9ba58fa3` x5, `ed31b313` x2, `ef4e6b65` x4), whose
   materials aren't in any of Vermintide 1's bundles. The stories animate them, and the stories' 28 curves on them are
   left out too. The scatter of one unknown kind (687 instances) and the ivy brushes on it are left out.
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/man_the_ramparts/world`, generate the nav mesh
   and ledges, and save. That save also writes the stories' timed events into the flow the game runs. Look at the bell
-  (cauldron) and its chains, the merged city pieces, and what the missing planes leave empty.
-- [ ] For the user in the game: a test run, above all the chains and the bell's fall.
+  (cauldron) and its chains, the tower, the merged city pieces, and what the missing planes leave empty.
+- [ ] For the user in the game: a test run, above all the chains, the bell's fall and the tower's.
 
 ## Download size
 

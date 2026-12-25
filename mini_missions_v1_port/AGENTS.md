@@ -132,6 +132,8 @@ Steps for one level:
   off.
 - `port_unit.py` finds a material or texture in other bundles when the level's doesn't have it. `port_terrain.py` does
   the same for textures.
+- `port_unit.py --animation` ports a unit's simple animation, which its flow plays. `--visibility-group` ports a group
+  of meshes its flow shows or hides. The flow itself is written by hand.
 - `port_unit.py` can't read skinned units.
 - Vermintide 2's raw terrain images have their rows the other way along y than Vermintide 1's compiled samples.
   `port_terrain.py` turns the terrain north to south for that.
@@ -928,7 +930,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 ## Man the Ramparts
 
-- The level is Vermintide 1's `levels/city_wall_01/world`. It has 8588 of 8618 units, all 41 particle effects, 77
+- The level is Vermintide 1's `levels/city_wall_01/world`. It has 8589 of 8618 units, all 41 particle effects, 77
   volumes and 3 object sets.
 - Its folder `levels/mini_missions_v1_port/man_the_ramparts` has `level.lua` and `conflict_settings.lua`. It is listed
   in `config.json`, its pictures are in its folder, and its texts are in the mod's localization.
@@ -948,7 +950,18 @@ them Onslaught's, and the changes from those are below. The level has no random 
   2's `units/props/screaming_bell/prop_cauldron_of_a_thousand_poxes`, which has the same flow events: each chain's
   break, state and hot join, and force destroy. It looks like a cauldron, not a bell. Vermintide 1's unit is skinned,
   which `port_unit.py` can't read.
-- The flow has 503 nodes, 17 triggers and 9 stories. Left out: the Wwise state group `wall_no_music`, three debug prints
+- The tower that breaks is `units/unit_42486349`. Story 4's `impact` sends it `break_tower`, 3.5 seconds after players
+  touch a trigger.
+  - It is ported with `port_unit.py --no-collision --animation --visibility-group shards`. Vermintide 1's has no
+    collision either.
+  - Its flow is written by hand from Vermintide 1's. It shows the broken pieces, `shards`, plays the fall and creates
+    `fx/prop_magnus_gate_explosion_debris`. A networked boolean, `open_gate`, does this for clients. Who joins later
+    sees the fall's end.
+  - Its `umbra_dynamic` data and which meshes cast shadows are set by hand too. Porting it again with `port_unit.py`
+    would lose them.
+- The tower was added to `world.level` in place, with what the converter gives for it. Converting the level again would
+  lose the stand-in sounds, the painting scraps' spawners and other changes made after the conversion.
+- The flow has 504 nodes, 17 triggers and 9 stories. Left out: the Wwise state group `wall_no_music`, three debug prints
   (Vermintide 2 has no such script node), and the empty object sets `navmeshgen`, `light` and `light_end`.
 - The environment settings the flow blends to are named `lightning_01` to `_03`, `lightning_distant_01`,
   `lighting_distant_start_area_01` and `warp_lightning`.

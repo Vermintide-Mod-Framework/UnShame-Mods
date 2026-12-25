@@ -23,13 +23,16 @@ In Vermintide 2's units other data can come before the scene graph, so it can st
 The textures are the DDS files that Vermintide 1 compiled, kept as they are. Their settings are those of a texture that
 Vermintide 2 gives the same slot of the same parent material.
 
+A unit with a simple animation, which its flow plays, has it between its skins and its scene graph. See
+read_simple_animation. --animation ports it.
+
 Usage:
   port_unit.py <Vermintide 1 dir> <Content dir> <unit hash> <mod dir> <resource folder> <name> [--package ...] [--solid]
 
 A unit painted as scatter (grass, pebbles) is ported with --no-collision, as Vermintide 2's brushes have no collision:
 the nav mesh generator makes a hole wherever a unit has collision.
 """
-import argparse, itertools, math, os, re, struct, zlib
+import argparse, bisect, itertools, math, os, re, struct, zlib
 
 import sjson
 import vt1_bundles
@@ -48,6 +51,9 @@ VT2_UNIT_VERSION = 0xbd
 SKIN_COMPONENTS = {6: 'BLENDINDICES', 7: 'BLENDWEIGHTS'}
 # Each type of a Vermintide 2 vertex channel: its format for struct and its bytes
 VT2_CHANNEL_TYPES = {2: ('3f', 12), 15: ('2e', 4), 17: ('4e', 8), 18: ('4B', 4), 19: ('4B', 4)}
+
+# The frames a second of a .bsi's animation, which the flow counts too
+ANIMATION_RATE = 30
 
 IDENTITY = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
 
@@ -312,6 +318,8 @@ def read_unit(data, unit_hash):
     if version == VT2_UNIT_VERSION:
         pos = read_skins(data, pos, meshes)
 
+    meshes_end = pos
+
     # The scene graph: the number of nodes, and the root's local transform, which has no rotation. It is looked for at
     # every byte, and a unit made of hundreds of meshes has as many nodes.
     identity = struct.pack('<9f', 1, 0, 0, 0, 1, 0, 0, 0, 1)
@@ -389,7 +397,150 @@ def read_unit(data, unit_hash):
 
     nodes = [{'name': node_names[k], 'parent': parents[k], 'local': locals_[k], 'world': worlds[k]}
              for k in range(node_count)]
-    return {'meshes': meshes, 'materials': materials, 'nodes': nodes}
+    return {'meshes': meshes, 'materials': materials, 'nodes': nodes, 'meshes_end': meshes_end}
+
+
+def unpack_vector(values):
+    """A packed position or scale: each part is 16 bits, from -10 to 10"""
+    return [(v - 32767) / 32767 * 10 for v in values]
+
+
+def unpack_rotation(value):
+    """A packed rotation, as a quaternion x, y, z, w. The lowest 2 bits are the number of its largest part, which is left
+    out. The other three follow in a cycle after it, 10 bits each, from -0.75 to 0.75."""
+    largest = value & 3
+    parts = [(((value >> shift) & 1023) - 512) / 512 * 0.75 for shift in (2, 12, 22)]
+    q = [0] * 4
+    q[largest] = math.sqrt(max(0, 1 - sum(x * x for x in parts)))
+
+    for k, x in enumerate(parts):
+        q[(largest + 1 + k) % 4] = x
+
+    return q
+
+
+def read_simple_animation(data, unit_data):
+    """The simple animation of a Vermintide 1 unit without skins: (its length in seconds, {node index: its keys of the
+    position, the rotation and the scale, each a list of (time, values)}), or None.
+
+    It is its size in bytes, a 0, the number of bones, its length, its size again, a 0, and 16 bits that are 7 when the
+    bones' first poses are floats and 1 when they are packed. Then each bone's first pose: position, rotation and scale.
+    Then the keys, in the order the game needs them. A packed key's first 16 bits are its kind in the top 2 (1 scale, 2
+    position, 3 rotation), its bone in the next 10, and the top 4 bits of its time in ms. The next 16 are the rest of the
+    time. A key of floats is its kind (4 position, 5 rotation, 6 scale), its bone, and its time in seconds. A 3 ends the
+    keys. After the animation are its groups: their number, and each one's name, number of bones, and the node of each
+    bone, or -1. The first group has every bone.
+
+    This was found by comparing Vermintide 1's units with the animations in their .bsi files in the Content."""
+    skins, size = struct.unpack_from('<2I', data, unit_data['meshes_end'])
+
+    if skins != 0 or size == 0:
+        return None
+
+    start = unit_data['meshes_end'] + 8
+    _, bone_count, length, _, _, form = struct.unpack_from('<2If2IH', data, start)
+    pos = start + 22
+    first, keys = [], [([], [], []) for _ in range(bone_count)]
+
+    for _ in range(bone_count):
+        if form == 7:
+            values = struct.unpack_from('<10f', data, pos)
+            first.append((list(values[:3]), list(values[3:7]), list(values[7:])))
+            pos += 40
+        else:
+            values = struct.unpack_from('<3HI3H', data, pos)
+            first.append((unpack_vector(values[:3]), unpack_rotation(values[3]), unpack_vector(values[4:])))
+            pos += 16
+
+    while True:
+        head = struct.unpack_from('<H', data, pos)[0]
+        kind = head >> 14
+
+        if kind == 0 and head == 3:
+            pos += 2
+            break
+
+        if kind == 0:
+            channel = {4: 0, 5: 1, 6: 2}[head]
+            bone, time = struct.unpack_from('<Hf', data, pos + 2)
+            count = 4 if channel == 1 else 3
+            values = list(struct.unpack_from('<%df' % count, data, pos + 8))
+            pos += 8 + 4 * count
+        else:
+            channel = {1: 2, 2: 0, 3: 1}[kind]
+            bone = (head >> 4) & 1023
+            time = ((head & 15) << 16 | struct.unpack_from('<H', data, pos + 2)[0]) / 1000
+
+            if channel == 1:
+                values = unpack_rotation(struct.unpack_from('<I', data, pos + 4)[0])
+                pos += 8
+            else:
+                values = unpack_vector(struct.unpack_from('<3H', data, pos + 4))
+                pos += 10
+
+        keys[bone][channel].append((time, values))
+
+    if pos != start + size:
+        raise ValueError('the animation ends at %d, not at %d' % (pos - start, size))
+
+    group_bones = struct.unpack_from('<I', data, pos + 8)[0]
+    bone_nodes = struct.unpack_from('<%di' % group_bones, data, pos + 12)
+    # A bone with no key at the start has its first pose there
+    return length, {node: [[(0, first[bone][c])] + keys[bone][c] if not keys[bone][c] or keys[bone][c][0][0] > 0
+                           else keys[bone][c] for c in range(3)]
+                    for bone, node in enumerate(bone_nodes) if node >= 0}
+
+
+def key_value(keys, time, rotation=False):
+    """The value of an animation's keys at a time, in a straight line between two keys"""
+    k = bisect.bisect_right([t for t, _ in keys], time)
+
+    if k == 0 or k == len(keys):
+        return keys[min(k, len(keys) - 1)][1]
+
+    (t1, a), (t2, b) = keys[k - 1], keys[k]
+    share = (time - t1) / (t2 - t1)
+
+    # A quaternion and its negative are the same rotation. The nearer one is the way it turns.
+    if rotation and sum(x * y for x, y in zip(a, b)) < 0:
+        b = [-x for x in b]
+
+    value = [x + (y - x) * share for x, y in zip(a, b)]
+    size = math.sqrt(sum(x * x for x in value)) if rotation else 1
+    return [x / size for x in value]
+
+
+def pose_matrix(position, rotation, scale):
+    """A .bsi node's matrix from a pose"""
+    x, y, z, w = rotation
+    rows = [[1 - 2 * (y * y + z * z), 2 * (x * y + z * w), 2 * (x * z - y * w)],
+            [2 * (x * y - z * w), 1 - 2 * (x * x + z * z), 2 * (y * z + x * w)],
+            [2 * (x * z + y * w), 2 * (y * z - x * w), 1 - 2 * (x * x + y * y)]]
+    return [v for row, s in zip(rows, scale) for v in [*(c * s for c in row), 0]] + [*position, 1]
+
+
+def read_visibility_group(data, unit_data, name):
+    """The meshes of a visibility group, by the group's name. The group is the hash of its name, the number of its
+    renderables and their numbers, the last first. The renderables are in the order of their meshes' bounds after the
+    scene graph."""
+    names = {node['name'] for node in unit_data['nodes']}
+    numbers = {}
+
+    for bounds in {mesh['bounds'] for mesh in unit_data['meshes']}:
+        at = data.find(bounds, unit_data['meshes_end'])
+
+        while at >= 0:
+            node, _, mesh_number = struct.unpack_from('<3I', data, at - 20)
+
+            if node in names and 1 <= mesh_number <= len(unit_data['meshes']):
+                numbers[at] = mesh_number - 1
+
+            at = data.find(bounds, at + 1)
+
+    renderables = [numbers[at] for at in sorted(numbers)]
+    at = data.index(struct.pack('<I', name_hash32(name)), max(numbers))
+    count = struct.unpack_from('<I', data, at + 4)[0]
+    return [renderables[n] for n in struct.unpack_from('<%dI' % count, data, at + 8)]
 
 
 # The shapes of Vermintide 2's compiled actors, by their number. A convex shape is made the hull of its node's mesh.
@@ -873,6 +1024,43 @@ def bsi(unit_data, name, slot_names):
     }
 
 
+def add_animation(source, unit_data, animation, name):
+    """Adds a unit's simple animation to its .bsi, a matrix for each frame of each node that moves, and the nodes that
+    have no mesh, as node_<hash of the name>."""
+    root = 'rp_' + name
+    children = source['nodes'][root]['children']
+    names = {}
+
+    for k, node in enumerate(unit_data['nodes']):
+        meshes = [geometry_name(name, m, len(unit_data['meshes'])) for m, mesh in enumerate(unit_data['meshes'])
+                  if mesh['node_name'] == node['name']]
+
+        if node['parent'] is None:
+            continue
+
+        if node['parent'] != 0:
+            raise ValueError('a node of the animated unit is not under its root')
+
+        if not meshes:
+            meshes = ['node_%08x' % node['name']]
+            children[meshes[0]] = {'local': node_matrix(node['local']), 'parent': root}
+
+        names[k] = meshes
+
+    length, nodes = animation
+    times = [k / ANIMATION_RATE for k in range(round(length * ANIMATION_RATE) + 1)]
+    source['animations'] = []
+
+    for k, (positions, rotations, scales) in sorted(nodes.items()):
+        frames = [[round(v, 6) for v in pose_matrix(key_value(positions, t), key_value(rotations, t, True),
+                                                    key_value(scales, t))] for t in times]
+
+        for node in names[k]:
+            source['animations'].append({'node': node, 'parameter': 'matrix',
+                                         'stream': stream('local_tm', 'CT_MATRIX4x4', frames),
+                                         'times': [round(t, 6) for t in times]})
+
+
 def lod_groups(names, lower_lods=None):
     """A LOD group for each mesh, with that mesh's own bounds: a group is shown or culled by its bounding volume, so one
     group for all the meshes of a unit whose meshes are far apart (Waterfront's harbour water) hid them all when its
@@ -1093,9 +1281,13 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
 
 
 def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False, mesh_solid=False,
-         collision=True, vt1_materials=False):
+         collision=True, vt1_materials=False, animated=False, visibility_groups=()):
     unit_type, material_type = name_hash('unit'), name_hash('material')
-    unit_data = read_unit(resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)], unit_hash)
+    compiled = resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)]
+    unit_data = read_unit(compiled, unit_hash)
+    animation = read_simple_animation(compiled, unit_data) if animated else None
+    groups = {group: [unit_data['meshes'][k] for k in read_visibility_group(compiled, unit_data, group)]
+              for group in visibility_groups}
     unit_data['meshes'] = without_copies(unit_data['meshes'])
     out = os.path.join(mod_dir, folder)
     content = ContentMaterials(content_dir)
@@ -1143,7 +1335,13 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         write(os.path.join(out, material_name + '.material'), sjson.dumps(material))
         unit_materials[slot_names[slot]] = '%s/%s' % (folder, material_name)
 
-    text = sjson.dumps(bsi(unit_data, name, slot_names)).encode()
+    source = bsi(unit_data, name, slot_names)
+
+    if animation:
+        add_animation(source, unit_data, animation, name)
+        report.append('Animation: %d nodes, %.2f s' % (len(animation[1]), animation[0]))
+
+    text = sjson.dumps(source).encode()
     os.makedirs(out, exist_ok=True)
 
     with open(os.path.join(out, name + '.bsi'), 'wb') as f:
@@ -1152,8 +1350,15 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
     shadows = shadow_meshes(unit_data, slot_names, unit_materials)
     helpers = helper_meshes(unit_data, slot_names, unit_materials)
     lower_lods = mesh_lods(unit_data['meshes'], shadows | helpers)
-    write(os.path.join(out, name + '.unit'),
-          sjson.dumps(unit(name, folder, unit_materials, len(unit_data['meshes']), shadows, lower_lods, helpers)))
+    unit_source = unit(name, folder, unit_materials, len(unit_data['meshes']), shadows, lower_lods, helpers)
+
+    if groups:
+        unit_source['visibility_groups'] = {
+            group: [geometry_name(name, k, len(unit_data['meshes'])) for k, mesh in enumerate(unit_data['meshes'])
+                    if any(mesh is m for m in meshes)] for group, meshes in groups.items()}
+
+    write(os.path.join(out, name + '.unit'), sjson.dumps(unit_source))
+
     if collision:
         no_actors = shadows | {k for lods in lower_lods.values() for k in lods}
         write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid, no_actors)))
@@ -1225,6 +1430,9 @@ def main():
     parser.add_argument('--vt1-materials', action='store_true',
                         help='port Vermintide 1\'s materials and textures even where Vermintide 2 has ones of the same '
                              'names, for a unit whose look Vermintide 2 changed')
+    parser.add_argument('--animation', action='store_true', help='port the unit\'s simple animation too')
+    parser.add_argument('--visibility-group', action='append', default=[],
+                        help='port the visibility group of this name, for the unit\'s flow')
     args = parser.parse_args()
 
     if args.materials_only:
@@ -1240,7 +1448,8 @@ def main():
         return
 
     for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
-                     args.package, args.solid, args.mesh_solid, not args.no_collision, args.vt1_materials):
+                     args.package, args.solid, args.mesh_solid, not args.no_collision, args.vt1_materials, args.animation,
+                     args.visibility_group):
         print(line)
 
 
