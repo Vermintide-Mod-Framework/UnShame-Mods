@@ -216,6 +216,13 @@ def atlas_picture(vt1_dir, uv):
     return dds_rgba(atlas, (round(u0 * width), round(v0 * height), round(u1 * width), round(v1 * height)))
 
 
+def cut(picture, uv):
+    """The part of a picture at uv"""
+    height, width = len(picture), len(picture[0])
+    u0, v0, u1, v1 = uv
+    return [row[round(u0 * width):round(u1 * width)] for row in picture[round(v0 * height):round(v1 * height)]]
+
+
 def write_picture(mod_dir, image, material_name, picture):
     """Writes a picture as gui/1080p/single_textures/level_images/<image>.png with its .texture, and
     materials/ui/level_images/<material_name>.material, which draws it by the name image. Returns the material."""
@@ -228,11 +235,11 @@ def write_picture(mod_dir, image, material_name, picture):
     return material_resource
 
 
-def level_picture(vt1_dir, mod_dir, name, uv, mask_path):
-    """Writes the map picture: gui/1080p/single_textures/level_images/level_image_<name>.png and its .texture, and
+def level_picture(mod_dir, name, source, mask_path):
+    """Writes the map picture from source (rows of pixels): gui/1080p/single_textures/level_images/level_image_<name>.png and its .texture, and
     materials/ui/level_images/<name>.material. Returns the level_image and level_image_material to declare."""
     mask = read_png(mask_path)
-    picture = cover(atlas_picture(vt1_dir, uv), PICTURE_SIZE, PICTURE_SIZE)
+    picture = cover(source, PICTURE_SIZE, PICTURE_SIZE)
     picture = [[(r, g, b, mask[y][x][3]) for x, (r, g, b, _) in enumerate(row)] for y, row in enumerate(picture)]
 
     image = 'level_image_%s' % name
@@ -299,6 +306,8 @@ def main():
     parser.add_argument('--atlas-uv', nargs=4, type=float,
                         help='the picture\'s uv00 and uv11 in gui_level_images_console_atlas, as the game\'s compiled script has them (the '
                              'released source code\'s are for another layout)')
+    parser.add_argument('--atlas', help='a PNG of the atlas to cut the pictures from. The atlas\'s newest version is BC7, '
+                                        'which this doesn\'t read. Blender does.')
     parser.add_argument('--mask', help='a 180 by 180 RGBA PNG whose alpha is the map\'s octagon')
     parser.add_argument('--loading-package',
                         help='the level\'s loading screen package, as resource_packages/loading_screens/loading_bg_courtyard')
@@ -310,7 +319,13 @@ def main():
     if not args.atlas_uv and not (args.source and args.small_only):
         parser.error('--atlas-uv is needed, unless --source and --small-only are given')
 
-    source = image_picture(args.source) if args.source else atlas_picture(args.vt1_dir, args.atlas_uv)
+    if args.source:
+        source = image_picture(args.source)
+    elif args.atlas:
+        source = cut(image_picture(args.atlas), args.atlas_uv)
+    else:
+        source = atlas_picture(args.vt1_dir, args.atlas_uv)
+
     small_image, small_material = small_level_picture(args.mod_dir, args.name, source)
     print('small_level_image = "%s"\nsmall_level_image_material = "%s"' % (small_image, small_material))
 
@@ -320,7 +335,7 @@ def main():
     if not args.mask or not args.loading_package:
         parser.error('--mask and --loading-package are needed without --small-only')
 
-    image, material = level_picture(args.vt1_dir, args.mod_dir, args.name, args.atlas_uv, args.mask)
+    image, material = level_picture(args.mod_dir, args.name, source, args.mask)
     loading = loading_screen(args.vt1_dir, args.mod_dir, args.name, args.loading_package)
     print('level_image = "%s"\nlevel_image_material = "%s"\nloading screen: materials/ui/loading_screens/%s'
           % (image, material, loading))

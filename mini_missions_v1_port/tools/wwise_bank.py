@@ -10,7 +10,7 @@ are all at wwise/<id> or wwise/<language>/<id>, not in a mod's folder. Streamed 
 The project is a copy of the inn's music project (red_moon_inn/tools/red_moon_inn_music). Each run writes its sounds,
 events, bank, busses and attenuations. Each sound has an event of the same name that plays it.
 """
-import os, struct, subprocess, uuid, wave
+import os, shutil, struct, subprocess, uuid, wave
 import xml.etree.ElementTree as ET
 
 # The work units of the copied project that are written, and the conversion its sounds use
@@ -29,14 +29,17 @@ NAMESPACE = uuid.UUID('FD215655-CD35-4213-AEBF-85C475C1A2AC')
 class Sound:
     """A sound and the event that plays it. bus is one of the game's busses by name. attenuation is the name of one of
     the bank's attenuations, which places the sound at the unit that plays it, or None to play it unplaced. volume is
-    the sound's volume in dB."""
+    the sound's volume in dB. wem is the sound's Wwise Vorbis file. A sound with a wav instead is encoded by Wwise.
+    loop plays the whole file over and over."""
 
-    def __init__(self, name, wem, bus, attenuation=None, volume=0):
+    def __init__(self, name, wem, bus, attenuation=None, volume=0, wav=None, loop=False):
         self.name = name
         self.wem = wem
         self.bus = bus
         self.attenuation = attenuation
         self.volume = volume
+        self.wav = wav
+        self.loop = loop
 
 
 class Attenuation:
@@ -175,6 +178,9 @@ def write_work_units(project_dir, bank, sounds, attenuations):
                           '\t\t\t\t\t\t<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>\n'
                           '\t\t\t\t\t\t<Property Name="OverridePositioning" Type="bool" Value="True"/>\n')
 
+        if s.loop:
+            properties += '\t\t\t\t\t\t<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>\n'
+
         if s.volume:
             properties += ('\t\t\t\t\t\t<Property Name="Volume" Type="Real64">\n'
                            '\t\t\t\t\t\t\t<ValueList>\n'
@@ -278,7 +284,7 @@ def media_ids(generated):
 
 
 def replace_media(bank_path, media):
-    """Puts other files in place of the bank's media: media is each media id's new file"""
+    """Puts other files in place of the bank's media: media is each media id's new file, or None to keep the bank's"""
     with open(bank_path, 'rb') as f:
         data = f.read()
 
@@ -293,8 +299,15 @@ def replace_media(bank_path, media):
     chunk = {c[0]: c for c in chunks}
     ids = [struct.unpack_from('<I', chunk[b'DIDX'][1], 12 * k)[0] for k in range(len(chunk[b'DIDX'][1]) // 12)]
     assert sorted(ids) == sorted(media), 'the bank has other media than the ones to put in'
+    media = dict(media)
     index = b''
     blob = b''
+
+    for k in range(len(ids)):
+        media_id, offset, size = struct.unpack_from('<III', chunk[b'DIDX'][1], 12 * k)
+
+        if media[media_id] is None:
+            media[media_id] = chunk[b'DATA'][1][offset:offset + size]
 
     for media_id in ids:
         blob += b'\0' * (-len(blob) % 16)
@@ -333,7 +346,12 @@ def build(project_file, bank, sounds, wwise_dir, attenuations=()):
     os.makedirs(originals, exist_ok=True)
 
     for s in sounds:
-        write_stand_in(os.path.join(originals, s.name + '.wav'), s.wem)
+        original = os.path.join(originals, s.name + '.wav')
+
+        if s.wav:
+            shutil.copyfile(s.wav, original)
+        else:
+            write_stand_in(original, s.wem)
 
     write_work_units(project_dir, bank, sounds, attenuations)
     cli = os.path.join(wwise_dir, 'Authoring', 'x64', 'Release', 'bin', 'WwiseCLI.exe')
