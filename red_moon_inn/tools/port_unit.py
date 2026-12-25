@@ -72,6 +72,8 @@ MATERIAL_SUBSTITUTES = {
     0x7a750f8782b3f7da: 'units/materials/w/water_default_honduras_01',
     # The Courier's flooded ground, on the same water shader
     0x141d3efa26a023b8: 'units/materials/w/water_default_honduras_01',
+    # Vermintide 1's timed door, a panel of planks on a shader of its own
+    0x4a5bcfc52d784971: 'units/materials/g/generic_floor_wood_planks_01',
 }
 
 # Parent materials of Vermintide 1 that Vermintide 2 doesn't have, and the Vermintide 2 parent used instead, which has the

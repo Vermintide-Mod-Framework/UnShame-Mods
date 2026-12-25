@@ -22,8 +22,8 @@ ID_NAMESPACE = convert_level.ID_NAMESPACE
 
 # Vermintide 1's node types, as numbered in its compiled flow (flow_node_types.json and compiled_flow.py)
 EVENT, DEBUG_PRINT, DELAY, LEVEL_UNIT, SCRIPT, ONCE, RELAY, RANDOMIZE, SET_UNIT_VISIBILITY, COUNTER, COMPARE, \
-    PARTICLE_EFFECT, TRIGGER, SUBROUTINE, LINK_UNIT, RANDOM_NUMERIC, SEQUENCE, STORY, MOVE_UNIT = \
-    0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 39, 41, 42, 44, 46, 117
+    PARTICLE_EFFECT, TRIGGER, COMPARE_OBJECTS, SUBROUTINE, LINK_UNIT, RANDOM_NUMERIC, SEQUENCE, STORY, MOVE_UNIT = \
+    0, 1, 6, 10, 17, 19, 20, 25, 27, 30, 31, 32, 35, 36, 39, 41, 42, 44, 46, 117
 # A node of Vermintide 1 that Vermintide 2's numbers don't have (Black Powder's one, whose debug prints say "random 1
 # runs" to "random 4"): laid out as a randomize node, a word and then eight lists, and made one
 RANDOMIZE_VT1 = 277
@@ -44,6 +44,16 @@ SUBROUTINES = {
 }
 # Their inputs' names in Vermintide 1, and in Vermintide 2's script nodes
 SUBROUTINE_INPUTS = {'group_name': 'name', 'pool': 'pool_size'}
+# Events of units that have other names in Vermintide 2: the wall torch's
+UNIT_EVENT_SUBSTITUTES = {'flame_on': 'turn_on', 'flame_off': 'turn_off', 'f_on': 't_on', 'f_off': 't_off'}
+
+# How a story's curve behaves before and after its keys, by Vermintide 1's number, as the level and the editor name it.
+# Each of The Courier's curves with a 2 spans its story and ends at the value it starts with, so it loops.
+STORY_BEHAVIORS = {0: ('constant', 'Constant'), 2: ('loop', 'Loop')}
+# The parts of the paths of the properties that stories change, by their hash
+STORY_PROPERTIES = {name_hash32(name): name for name in (
+    'lights', 'omni', 'intensity', 'enabled', 'meshes', 'g_lightning_bolt_01', 'g_lightning_bolt_02',
+    'g_lightning_bolt_03', 'materials', 'm_lightning_bolt', 'alpha')}
 
 # The in events of each kind of node, by their number in Vermintide 1's connections, and its out events, by the
 # order of its lists of connections
@@ -57,6 +67,7 @@ IN_EVENTS = {
     MOVE_UNIT: ['In'],
     COUNTER: ['Increase', 'Decrease', 'Reset'],
     COMPARE: ['Compare'],
+    COMPARE_OBJECTS: ['Compare'],
     TRIGGER: ['Enable', 'Disable'],
     SET_UNIT_VISIBILITY: ['In'],
     PARTICLE_EFFECT: ['Create', 'StopSpawning', 'Kill'],
@@ -77,6 +88,7 @@ OUT_EVENTS = {
     MOVE_UNIT: ['Out'],
     COUNTER: ['Changed'],
     COMPARE: ['Less', 'LessOrEqual', 'Equal', 'GreaterOrEqual', 'Greater'],
+    COMPARE_OBJECTS: ['Equal', 'Unequal'],
     TRIGGER: ['Touched', 'Untouched'],
     SET_UNIT_VISIBILITY: ['Out'],
     STORY: ['Played', 'Stopped'],
@@ -179,6 +191,7 @@ class FlowPort:
         by64, self.names = convert_level.read_strings(strings_path)
         convert_level.read_words(os.path.join(content_dir, 'scripts'), self.names)
         compiled_flow.read_flow_strings(os.path.join(content_dir, 'units'), self.names)
+        compiled_flow.read_flow_strings(os.path.join(self.mod_dir, 'levels'), self.names)
 
         for name in STORY_EVENT_NAMES:
             self.names.setdefault(name_hash32(name), name)
@@ -217,10 +230,12 @@ class FlowPort:
         if found:
             return found
 
-        for other in self.level['units']:
-            if all(abs(a - b) < 0.01 for a, b in zip(other['pos'], u['pos'])) and other['name'].startswith(
-                    other['type'].split('/')[-1]):
-                return other
+        for other in self.units:
+            if other['type'] == u['type'] and all(abs(a - b) < 0.01 for a, b in zip(other['pos'], u['pos'])):
+                found = self.level_units.get(str(uuid.uuid5(ID_NAMESPACE, '%016x' % other['id'])))
+
+                if found:
+                    return found
 
         return None
 
@@ -394,6 +409,8 @@ class FlowPort:
                 node[item] = {} if self.connect_variable(k, item, 'float', pos) else {'Value': self.value('float', pos)}
 
             self.out_events[k] = (OUT_EVENTS[COMPARE], self.lists(k, 4, 5))
+        elif node_type == COMPARE_OBJECTS:
+            return self.make_compare_objects(k, node)
         elif node_type == TRIGGER:
             node.update({'Class': 'Stingray.Flow.Trigger', 'Disable': {}, 'Enable': {},
                          'Shape': {'Id': self.trigger_id(k)}, 'Touched': {}, 'TouchingActor': {}, 'TouchingUnit': {},
@@ -538,6 +555,33 @@ class FlowPort:
                      'Type': unit['type'], 'Unit': {}, 'Width': 220})
         return [node, trigger]
 
+    def make_compare_objects(self, k, node):
+        """A compare of a string the level sets with the dialogue that ended, which the game gives the flow before the
+        event dialogue_ended. Words: the type and place of a and of b, and then two lists."""
+        w = self.flow.words(k)
+        strings = [self.value('string', pos) if t == 7 and pos not in self.outputs else None for t, pos in (w[2:4], w[4:6])]
+
+        if None in strings or sum(1 for s in strings if s) != 1:
+            self.report.append('Node %d: a compare of %s is not converted.' % (k, strings))
+            return None
+
+        string_id, dialogue_id = (str(uuid.uuid5(ID_NAMESPACE, 'compared %s %d %s' % (self.level_resource, k, name)))
+                                  for name in ('string', 'dialogue'))
+        node.update({'A': {}, 'B': {}, 'Class': 'Stingray.Flow.CompareObjects', 'Compare': {}, 'Equal': {}, 'Unequal': {}})
+
+        for item, from_id, from_item in (('A', string_id, 'Value'), ('B', dialogue_id, 'String')):
+            self.connections.append({
+                'Class': 'Stingray.Flow.VariableConnection', 'FromItem': from_item, 'FromNode': from_id,
+                'Id': str(uuid.uuid5(ID_NAMESPACE, 'variable %s %d %s' % (self.level_resource, k, item))),
+                'ToItem': item, 'ToNode': self.ids[k], 'Type': 'String'})
+
+        self.out_events[k] = (OUT_EVENTS[COMPARE_OBJECTS], self.lists(k, 6, 2))
+        return [node,
+                {'Class': 'Stingray.Flow.StringData', 'Id': string_id,
+                 'Set': {'Value': strings[0] or strings[1]}, 'Value': {}, 'Width': 220},
+                {'Class': 'Stingray.Flow.ExternalInputString', 'Id': dialogue_id, 'Name': {'Value': 'dialogue_identifier'},
+                 'String': {}, 'Width': 200}]
+
     def make_level_unit(self, k, node):
         w = self.flow.words(k)
         unit_index = self.flow.unit_nodes.get(k)
@@ -561,8 +605,11 @@ class FlowPort:
         vt1_outs = [self.name(self.flow._u32(w[6] + 4 * n)) for n in range(w[5])]
 
         # Vermintide 1's events by their number, as Vermintide 2's unit has them (None: it doesn't)
-        self.in_events[k] = [e if e in ins else None for e in vt1_ins]
-        self.out_events[k] = ([e if e in outs else None for e in vt1_outs], self.lists(k, 11, len(vt1_outs)))
+        def unit_event(event, events):
+            return next((e for e in (event, UNIT_EVENT_SUBSTITUTES.get(event)) if e in events), None)
+
+        self.in_events[k] = [unit_event(e, ins) for e in vt1_ins]
+        self.out_events[k] = ([unit_event(e, outs) for e in vt1_outs], self.lists(k, 11, len(vt1_outs)))
 
         # The unit's inputs that the level sets. Vermintide 1 keeps an input's name as a hash of the name in lower case
         # without spaces ("waitformanualcreate" for "wait for manual create"), which the strings may not have.
@@ -738,9 +785,11 @@ class FlowPort:
         Vermintide 1 does but for a longer story header. The section is the number of stories and each one's name (32
         bit hash) and place, from after that table. A story is a header (6 numbers in Vermintide 1: a 4, the number of
         curves, the number of events, where the events are from the story's start, the start and the end) and its
-        curves, then their keys. A curve is 11 numbers (the second its level unit, the fourth what it animates: position
-        x, y, z, scale x, y, z, rotation x, y, z) and 6 (2, the number of keys, its kind: 3 for cubic, how it behaves
-        before and after its keys: 0 for constant, and where its keys start, in floats). A key is its time, value and
+        curves, then their keys. A curve is 11 numbers (the first its type, the second its level unit) and 6 (2, the
+        number of keys, its kind: 3 for cubic, how it behaves before and after its keys: STORY_BEHAVIORS, and where its
+        keys start, in floats). A curve of type 0 moves its unit: its fourth number is position x, y, z, scale x, y, z,
+        rotation x, y, z. One of type 1 changes a property of its unit: its third number is the hash of the unit's name
+        and those after it are the hashes of the property's path, as STORY_PROPERTIES has them. A key is its time, value and
         two tangents; a stepped key's first tangent is the largest float. An event is its name (32 bit hash), a 0, the
         number of times it fires and those times."""
         played = {self.flow.words(k)[2] for k, (start, _) in enumerate(self.flow.nodes) if self.flow._u32(start) == STORY}
@@ -765,7 +814,7 @@ class FlowPort:
             for _ in range(curve_count):
                 about = struct.unpack_from('<11I', data, pos)
                 _, key_count, kind, left, right, key_at = struct.unpack_from('<6I', data, pos + 44)
-                curves.append((about[1], about[3], key_count, kind, left, right, key_at))
+                curves.append((about, key_count, kind, left, right, key_at))
                 pos += 68
 
             keys_at = pos
@@ -780,16 +829,17 @@ class FlowPort:
                       'Tracks': []}
             tracks = {}
 
-            for c, (unit_index, channel, key_count, kind, left, right, key_at) in enumerate(curves):
+            for c, (about, key_count, kind, left, right, key_at) in enumerate(curves):
+                curve_type, unit_index, _, channel = about[:4]
                 unit = self.level_unit(unit_index)
+                path = [STORY_PROPERTIES.get(h) for h in about[3:] if h] if curve_type == 1 else None
+                known = None not in path if path else curve_type == 0 and channel <= 8
 
-                if unit is None or kind != 3 or left or right or channel > 8:
-                    self.report.append('Story %d (%s), curve %d: not converted (unit %d, channel %d, kind %d, %d, %d).' % (
-                        n, name, c, unit_index, channel, kind, left, right))
+                if unit is None or not known or kind != 3 or left not in STORY_BEHAVIORS or right not in STORY_BEHAVIORS:
+                    self.report.append('Story %d (%s), curve %d: not converted (unit %d, type %d, channel %s, kind %d, %d, '
+                                       '%d).' % (n, name, c, unit_index, curve_type,
+                                                 ' '.join('%x' % h for h in about[3:] if h) or '0', kind, left, right))
                     continue
-
-                parameter = ('position', 'scale', 'rotation')[channel // 3]
-                component = 'xyz'[channel % 3]
 
                 if unit['id'] not in tracks:
                     tracks[unit['id']] = str(uuid.uuid5(ID_NAMESPACE, 'track %s %d %s' % (self.level_resource, n, unit['id'])))
@@ -813,12 +863,25 @@ class FlowPort:
                                            'Value0': round(value, 6), 'Value1': round(tangent_in, 6),
                                            'Value2': round(tangent_out, 6), 'Value3': 0})
 
-                source['curves'].append({'component': component, 'curve_type': 'cubic', 'left_behavior': 'constant',
-                                         'node': '', 'parameter': parameter, 'right_behavior': 'constant', 'step': steps,
-                                         'times': times, 'type': 'unit_node', 'unit_id': unit['id'], 'values': values})
-                editor['Curves'].append({'Component': component, 'Id': curve_id, 'LeftBehavior': 'Constant', 'Node': '',
-                                         'Parameter': parameter, 'RightBehavior': 'Constant', 'TrackId': tracks[unit['id']],
+                (left, editor_left), (right, editor_right) = STORY_BEHAVIORS[left], STORY_BEHAVIORS[right]
+                source_curve = {'curve_type': 'cubic', 'left_behavior': left, 'right_behavior': right, 'step': steps,
+                                'times': times, 'unit_id': unit['id'], 'values': values}
+                editor_curve = {'Id': curve_id, 'LeftBehavior': editor_left, 'RightBehavior': editor_right,
+                                'TrackId': tracks[unit['id']]}
+
+                if path:
+                    path = [unit['name']] + path
+                    source_curve.update({'property_path': path, 'type': 'unit_property'})
+                    editor_curve.update({'PropertyPath': path, 'Type': 'UnitPropertyCurveModel'})
+                else:
+                    parameter = ('position', 'scale', 'rotation')[channel // 3]
+                    component = 'xyz'[channel % 3]
+                    source_curve.update({'component': component, 'node': '', 'parameter': parameter, 'type': 'unit_node'})
+                    editor_curve.update({'Component': component, 'Node': '', 'Parameter': parameter,
                                          'Type': 'UnitNodeCurveModel'})
+
+                source['curves'].append(source_curve)
+                editor['Curves'].append(editor_curve)
 
             # Each event is a track of its own, with a key at each time it fires. The story node has an out event of
             # the same name.
