@@ -840,7 +840,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The environment is `environment/farm_01`. It is the only one of the five levels in daylight, so it can't have the
   night cemetery's camera (`environment/holly_cemetery_01`). Its eye adaptation stops at a brightness of 0.003, and the
   whole screen was white.
-  - The bloom and emissive values are Against the Grain's (`environment/honduras_farm_lands_02`), whose
+  - The bloom's threshold and the emissive values are Against the Grain's (`environment/honduras_farm_lands_02`), whose
     sun is nearly the same. The eye adaptation's range is Against the Grain's (0.003 to 0.02) times 1.4, as the farm's
     sun is that much brighter.
   - The exposure, light and fog are matched to screenshots of the level in Vermintide 1. Their colours were measured
@@ -858,8 +858,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
     Vermintide 1's ambient tint, and surfaces facing down a quarter of it. The fog gets the average of the two, so its
     colour is worked out from that.
   - The sun is 1.56 times Vermintide 1's. With less, sunlit ground was less than half as bright as in Vermintide 1.
-  - The sky is 1.8 times as bright as Vermintide 1's and nearly neutral, since the fog covers more of it here. Toward the
-    sun, Vermintide 1's sky is almost white.
+  - The sky is about as bright as Vermintide 1's and nearly neutral. At 1.8 times that, the side toward the sun was blown
+    out (2026-12-29). The bloom adds up five blurred layers of all that is brighter than its threshold, so a sky above it
+    spreads over the trees. `bloom_tint` is a warm third, and the lens dirt is lower than Against the Grain's.
   - The light shafts are multiplied by the fog's albedo and the sun, so their strength is lowered to match.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
