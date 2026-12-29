@@ -1017,10 +1017,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Its one box light is left out, since `compiled_level.py` doesn't know where Vermintide 1 keeps the box. Its unit keeps
   its own light.
 - The environment is `environment/bridge`, set up as Waterfront's.
-  - The fog is as thick as Vermintide 1's at 20 to 400 m, for heights of 40 to 75 m (2026-12-30). The first height fog
-    does it all and ends at 196 m. Before, it was Waterfront's first fog, and the ends of the backdrop city showed.
+  - The fog is a third thicker than Vermintide 1's, so the backdrop city along the river fades out closer, as the user
+    asked (2026-12-30). The first height fog does it all and ends at 150 m. With Waterfront's first fog, the ends of
+    the city showed. A density of 0.01419 and a top of 196 m match Vermintide 1's.
   - The sky is done as Wheat and Chaff's (2026-12-29). It has Vermintide 1's fade into the fog, which is 0.298 and
-    -1.46 there. The height fog covers the sky too, so it is 0.32 and -5.2 here, for about the same sum. Its
+    -1.46 there. The height fog covers the sky too, so it is 0.3 and -4.2 here, for about the same sum. Its
     second cloud layer is baked into the level's own `skydome_map_with_clouds`. The clouds of that layer don't drift.
   - The fog's albedo, phase and volumetric multipliers are fitted to Vermintide 1's fog colour at every angle to the
     moon. The remake's gave the moon's green too much of the fog, so the lower sky was green instead of grey.
