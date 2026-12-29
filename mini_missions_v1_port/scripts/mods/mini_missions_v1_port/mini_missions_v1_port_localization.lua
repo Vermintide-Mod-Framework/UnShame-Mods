@@ -37,6 +37,13 @@ local texts = {
 	tutorial_coach_sacks = {
 		en = "Coach",
 	},
+	tutorial_pickup_sack = {
+		en = "Pick up Sack.",
+	},
+	-- The grain sacks' name. Vermintide 2 has the item, but not its name.
+	grain_sack = {
+		en = "Grain Sack",
+	},
 	generic_escape_ferry = {
 		en = "Reach the Ship",
 	},

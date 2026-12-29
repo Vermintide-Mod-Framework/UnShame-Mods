@@ -131,6 +131,8 @@ Steps for one level:
 - `port_unit.py --mesh-solid` makes a unit collide by its meshes' own triangles, where a convex hull would close it
   off.
 - `port_unit.py --vt1-collision` gives a unit the hulls, capsules, boxes and blocking meshes it has in Vermintide 1, as for a tree.
+  It leaves out the shapes of the template `character_trigger`, which only notice who walks through leaves. Wheat and
+  Chaff's `town_veg_tree_medium_02` had one that blocked, 6.7 m wide, until 2026-12-29.
 - `port_unit.py` finds a material or texture in other bundles when the level's doesn't have it. `port_terrain.py` does
   the same for textures.
 - `port_unit.py --animation` ports a unit's simple animation, which its flow plays. `--visibility-group` ports a group
@@ -1211,6 +1213,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `mission_goal_bridge_escape`, `tutorial_coach_sacks`, `generic_escape_ferry`, `mission_city_walls_destroy_chain`,
   `mission_city_walls_destroy_support` and `tutorial_escape_tower`. Vermintide 2 has `tutorial_socket_barrel` and
   `tutorial_escape_wagon`.
+- Vermintide 2's own grain sack names two texts it doesn't have: `tutorial_pickup_sack` over a sack, and `grain_sack`,
+  its name. The mod's localization has Vermintide 1's English texts for them (2026-12-29).
 - Vermintide 2 has the `escape_wagon` mission, with the text id `generic_escape_wagon`, but no text for it. The mod's
   localization has Vermintide 1's English text, "Reach the Wagon" (from its `localization/game`). Well Watch and Wheat
   and Chaff start that mission. No other game mission the levels start is missing its text.

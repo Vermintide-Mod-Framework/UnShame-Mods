@@ -39,20 +39,6 @@ materials = {
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
 renderables = {
-	c_town_veg_tree_medium_02_0 = {
-		always_keep = false
-		culling = "bounding_volume"
-		double_sided = false
-		generate_uv_unwrap = false
-		not_occluder = false
-		not_target = false
-		occluder = false
-		particle_mesh_spawning = false
-		shadow_caster = false
-		surface_queries = true
-		umbra_updated = true
-		viewport_visible = false
-	}
 	c_town_veg_tree_medium_02_1 = {
 		always_keep = false
 		culling = "bounding_volume"

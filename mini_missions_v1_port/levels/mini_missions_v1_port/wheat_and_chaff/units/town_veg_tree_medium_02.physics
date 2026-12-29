@@ -3,14 +3,8 @@ actors = [
 		enabled = true
 		mass = 0
 		name = "c_simple"
-		node = "c_town_veg_tree_medium_02_0"
+		node = "c_town_veg_tree_medium_02_1"
 		shapes = [
-			{
-				material = "default"
-				shape = "c_town_veg_tree_medium_02_0"
-				template = "simple"
-				type = "convex_computed"
-			}
 			{
 				material = "default"
 				shape = "c_town_veg_tree_medium_02_1"
