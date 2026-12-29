@@ -143,7 +143,8 @@ Steps for one level:
   - Before that, the blend map was made from the cells' ground types, read in the wrong order. The red layer was left
     out, so the base showed there. Red and blue were also swapped: Vermintide 2's raw blend maps are blue, green, red
     and alpha, though their `.texture` says `R8G8B8A8`.
-  - Well Watch's, Waterfront's and Black Powder's terrains, and Stromdorf's, still have such blend maps.
+  - Well Watch's, Waterfront's and Black Powder's terrains still have such blend maps. So do Stromdorf's, which stay as
+    they are: the user doesn't want Stromdorf changed (2026-12-29).
   - Vermintide 1's base has a blend mask, slot `9933e9d8`, and Vermintide 2 has no slot for it. The blue layer's is
     `e9c9c6d3`. Well Watch, Waterfront and Black Powder only have `9933e9d8`, and their base and blue layer have the
     same texture.
