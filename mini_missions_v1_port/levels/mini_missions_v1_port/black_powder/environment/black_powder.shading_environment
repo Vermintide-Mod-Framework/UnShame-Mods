@@ -67,13 +67,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.024
-				87.5
+				0.01419
+				196
 				262
 			]
 			fog1_settings = [
-				0.1
-				87.5
+				0
+				196
 				3414.67
 			]
 			fog_color = [
@@ -152,8 +152,8 @@ settings = {
 				0.195
 			]
 			skydome_fog_height_falloff = [
-				0.298
-				-1.46
+				0.32
+				-5.2
 			]
 			skydome_intensity = 2.117
 			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
@@ -767,13 +767,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.024
-				87.5
+				0.01419
+				196
 				262
 			]
 			fog1_settings = [
-				0.1
-				87.5
+				0
+				196
 				3414.67
 			]
 			fog_color = [
@@ -852,8 +852,8 @@ settings = {
 				0.195
 			]
 			skydome_fog_height_falloff = [
-				0.298
-				-1.46
+				0.32
+				-5.2
 			]
 			skydome_intensity = 2.117
 			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
@@ -1007,13 +1007,13 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
 			fog0_settings = [
-				0.024
-				87.5
+				0.01419
+				196
 				262
 			]
 			fog1_settings = [
-				0.1
-				87.5
+				0
+				196
 				3414.67
 			]
 			fog_color = [
@@ -1092,8 +1092,8 @@ settings = {
 				0.195
 			]
 			skydome_fog_height_falloff = [
-				0.298
-				-1.46
+				0.32
+				-5.2
 			]
 			skydome_intensity = 1.903
 			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
