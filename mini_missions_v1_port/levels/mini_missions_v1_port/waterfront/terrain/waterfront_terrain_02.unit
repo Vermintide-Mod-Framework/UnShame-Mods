@@ -30,8 +30,8 @@ terrains = {
 		surface_properties = {
 			surface_material = {
 				alpha = "dirt"
-				base = "stone"
-				blue = "stone"
+				base = "stone_wet"
+				blue = "water"
 				green = "grass"
 				red = "dirt"
 			}

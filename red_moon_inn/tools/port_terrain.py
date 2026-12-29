@@ -63,7 +63,8 @@ LARGE_TILE = 'material_variable_d49aa6f0'
 LARGE_TILE_TEXTURE = 'units/textures/t/terrain_erosion_01_nm'
 
 # The names of the surfaces that Vermintide 1's terrains give their layers
-SURFACES = {name_hash32(name): name for name in ('dirt', 'grass', 'stone', 'mud', 'forest_grass', 'water', 'wood', 'snow')}
+SURFACES = {name_hash32(name): name for name in (
+    'dirt', 'forest_grass', 'grass', 'mud', 'snow', 'stone', 'stone_dirt', 'stone_wet', 'water')}
 
 
 def read_terrain(data):

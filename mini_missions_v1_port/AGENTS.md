@@ -143,8 +143,12 @@ Steps for one level:
   - Before that, the blend map was made from the cells' ground types, read in the wrong order. The red layer was left
     out, so the base showed there. Red and blue were also swapped: Vermintide 2's raw blend maps are blue, green, red
     and alpha, though their `.texture` says `R8G8B8A8`.
-  - Well Watch's, Waterfront's and Black Powder's terrains still have such blend maps. So do Stromdorf's, which stay as
+  - All the mini missions' terrains have Vermintide 1's maps since then. Stromdorf's still have the old kind and stay as
     they are: the user doesn't want Stromdorf changed (2026-12-29).
+  - The layers' ground types are Vermintide 1's too. The cobblestones of the blue layer are `water`, and Waterfront's
+    base is `stone_wet`.
+  - The editor changes a blend map a little when it saves the level, in the 4 by 4 blocks where layers mix. It isn't
+    hand painting.
   - Vermintide 1's base has a blend mask, slot `9933e9d8`, and Vermintide 2 has no slot for it. The blue layer's is
     `e9c9c6d3`. Well Watch, Waterfront and Black Powder only have `9933e9d8`, and their base and blue layer have the
     same texture.
@@ -258,7 +262,6 @@ hand, and a Steam update of the Content undoes them.
 - The terrain is Vermintide 1's terrain unit `2a8e5fd329b60bd9`, at -8.00 0.75 -11.00. It is 128 by 128 samples over
   75 m. `port_terrain.py` made it `levels/mini_missions_v1_port/well_watch/terrain/well_watch_terrain`, with Vermintide
   2's three-layer terrain material (`shaders/honduras_terrain_3_blend`).
-- The terrain's blend map is the old, wrong kind (see the terrain notes above).
 - The compiled terrain has no holes to carry over. No cell has PhysX's hole material, its samples' material bytes are 0
   to 3, and the flags after the samples are the same as in dwarf_fest's.
 - The scatter is all 20 pools, 2374 instances, in groups of the units they were painted on. 2149 are on the terrain.
