@@ -19,9 +19,13 @@ and alpha. Vermintide 2's raw blend maps are in the same order, though their .te
 decoding a compiled one. The alpha is left at 0, as in Vermintide 2's own terrains. The cells' physics materials are the red,
 green and blue layers and the base, in that order.
 
-The material is Vermintide 2's three-layer terrain (shaders/honduras_terrain_3_blend), which has 9 of Vermintide 1's 13
-texture slots under the same names. The others are given slots by what they show: the layers' blend masks have the same
-pattern as the layers' textures. Vermintide 1's base has a blend mask too, which Vermintide 2 has no slot for.
+The material is Vermintide 2's shaders/honduras_terrain_3_blend_simple. It blends the layers with the same formula as
+Vermintide 1's terrain shaders: a layer shows first where the base is low, as between cobblestones. It reads the heights
+from the same texture, with the red, green and blue layers' in those channels and the base's in the alpha. Vermintide 1's
+textures of the layers' metalness and ambient occlusion are left out, as the shader has no slots for them.
+
+In one of Vermintide 1's two terrain shaders the blue layer is water: the ground under it, smooth, darker and partly
+metallic. Vermintide 2's shader can't make one layer metallic, so the blue layer gets a darkened copy of the base's texture.
 
 Usage:
   port_terrain.py <Vermintide 1 dir> <Content dir> <package> <terrain unit hash> <mod dir> <resource folder> <name>
@@ -34,21 +38,19 @@ import sjson
 import vt1_bundles
 from vt1_bundles import name_hash, name_hash32
 
-PARENT = 'shaders/honduras_terrain_3_blend'
+PARENT = 'shaders/honduras_terrain_3_blend_simple'
 
-# Vermintide 1's slots that have other names in Vermintide 2's terrain shader: (Vermintide 1's slot hash, Vermintide 2's slot)
-OTHER_SLOTS = {
-    0x3d10ad73: 'texture_map_f674d9b0',  # Red Parallax/Blend Mask: cracked earth, under the red layer's forest path
-    0xf37b0505: 'texture_map_75b1e4da',  # Green Parallax/Blend Mask
-    0x9933e9d8: 'texture_map_5a342567',  # Blue Parallax/Blend Mask, in the terrains whose base and blue are both cobblestones
-    0xe9c9c6d3: 'texture_map_5a342567',  # Blue Parallax/Blend Mask
-    0x9450374b: 'texture_map_2f29fb19',  # Large Tile: detail_stone_02_nm
-}
+# Vermintide 1's terrain shader whose blue layer is water. It is 0.7 metallic, which leaves 0.3 of the ground's color.
+WATER_PARENT = 0xcd3f515bdd8a1664
+WATER_BRIGHTNESS = 0.3
 
-# In a material with the first of these slots, the second is the base's blend mask, not the blue layer's
-BLUE_MASK_SLOT, BASE_MASK_SLOT = 0xe9c9c6d3, 0x9933e9d8
+# What the files of a kind of texture end with, where the game's own texture of the slot ends with something else
+KINDS = {'height': 'hm'}
 
-# Vermintide 2's terrain shader has some of Vermintide 1's material variables, under the same names
+BASE_COLOR_SLOT = 'texture_map_6d5b9f11'
+BLUE_COLOR_SLOT = 'texture_map_26f3387c'
+
+# Vermintide 2's terrain shader has Vermintide 1's material variables, under the same names
 UV_TILE = 'material_variable'
 SCALARS = [
     'material_variable_db04c364',  # Red Sharpness
@@ -56,11 +58,6 @@ SCALARS = [
     'material_variable_0e94d982',  # Blue Sharpness
     'material_variable_f473fe5f',  # Roughness
 ]
-
-# The large tile is a normal map over the whole terrain. Its variable is its tiling along x and y, and its strength.
-LARGE_TILE_SLOT = 'texture_map_2f29fb19'
-LARGE_TILE = 'material_variable_d49aa6f0'
-LARGE_TILE_TEXTURE = 'units/textures/t/terrain_erosion_01_nm'
 
 # The names of the surfaces that Vermintide 1's terrains give their layers
 SURFACES = {name_hash32(name): name for name in (
@@ -84,14 +81,13 @@ def read_terrain(data):
 
 
 def read_material(data):
-    """(parent hash, [(slot hash32, texture hash)], {Vermintide 2's variable: (type, value)}). UV Tile has two values in
-    Vermintide 1, and four in Vermintide 2."""
+    """(parent hash, [(slot hash32, texture hash)], {Vermintide 2's variable: (type, value)})."""
     parent, textures, _, old_variables = port_unit.read_material(data)
     values = {name_h: floats for name_h, _, floats in old_variables}
     variables = {}
 
     if name_hash32(UV_TILE) in values:
-        variables[UV_TILE] = ('vector4', (values[name_hash32(UV_TILE)] * 4)[:4])
+        variables[UV_TILE] = ('vector2', values[name_hash32(UV_TILE)])
 
     for name in SCALARS:
         if name_hash32(name) in values:
@@ -139,6 +135,32 @@ def read_surfaces(tail):
     k = tail.index(struct.pack('<I', name_hash32('surface_material'))) + 4
     red, green, blue, base = (SURFACES[h] for h in struct.unpack_from('<4I', tail, k))
     return {'alpha': 'dirt', 'base': base, 'blue': blue, 'green': green, 'red': red}
+
+
+def darkened(dds, brightness):
+    """A DXT1 DDS file of an sRGB texture, with this part of its brightness."""
+    if dds[84:88] != b'DXT1':
+        raise ValueError('only DXT1 textures can be darkened')
+
+    scale = brightness ** (1 / 2.2)
+    out = bytearray(dds)
+
+    def darker(color):
+        return round((color >> 11) * scale) << 11 | round((color >> 5 & 63) * scale) << 5 | round((color & 31) * scale)
+
+    for k in range(128, len(out) - 7, 8):
+        first, second, indices = struct.unpack_from('<HHI', out, k)
+        new_first, new_second = darker(first), darker(second)
+
+        # The order of a block's two colors says how its other two are made, so it has to stay
+        if first > second and new_first < new_second:
+            new_first, new_second, indices = new_second, new_first, indices ^ 0x55555555
+        elif first > second and new_first == new_second:
+            indices = 0
+
+        struct.pack_into('<HHI', out, k, new_first, new_second, indices)
+
+    return bytes(out)
 
 
 def texture_file(resource, image_format, size, processed):
@@ -223,7 +245,7 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
     materials = bundle_resources(vt1_dir, package, 'material')
     material_data = next(materials[h] for h in (struct.unpack_from('<Q', tail, k)[0] for k in range(len(tail) - 7))
                          if h in materials)
-    _, textures, variables = read_material(material_data)
+    parent, textures, variables = read_material(material_data)
     content = port_unit.ContentMaterials(content_dir)
     texture_names = {h: n for h, (n, exts) in convert_level.read_resource_names(content_dir).items() if 'texture' in exts}
     slots = content.slots(PARENT)
@@ -231,22 +253,7 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
                 'variables': {v: {'type': t, 'value': value} for v, (t, value) in variables.items()}}
     dds = bundle_resources(vt1_dir, package, 'texture')
 
-    has_blue_mask = any(slot_h == BLUE_MASK_SLOT for slot_h, _ in textures)
-
-    for slot_h, texture_h in textures:
-        slot = slots.get(slot_h) or OTHER_SLOTS.get(slot_h)
-
-        if slot_h == BASE_MASK_SLOT and has_blue_mask:
-            slot = None
-
-        if slot is None:
-            report.append('Texture %016x is left out: %s has no slot for it' % (texture_h, PARENT))
-            continue
-
-        if texture_h in texture_names:
-            material['textures'][slot] = texture_names[texture_h]
-            continue
-
+    def write_texture(slot, texture_h, prefix='', brightness=None):
         # A texture the level shares with others can be in another bundle
         if texture_h not in dds:
             key = (name_hash('texture'), texture_h)
@@ -254,8 +261,12 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
 
         texture = dds[texture_h]
         texture = texture[:port_unit.dds_size(texture)]
+
+        if brightness is not None:
+            texture = darkened(texture, brightness)
+
         settings, kind = content.texture_settings(PARENT, slot)
-        texture_resource = '%s/textures/%s_%s_%08x' % (folder, name, kind, texture_h >> 32)
+        texture_resource = '%s/textures/%s_%s%s_%08x' % (folder, name, prefix, KINDS.get(kind, kind), texture_h >> 32)
         settings['common']['input']['filename'] = texture_resource
         port_unit.keep_dds_format(settings, texture)
         settings['common']['output']['streamable'] = False
@@ -268,11 +279,17 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
         material['textures'][slot] = texture_resource
         report.append('Texture %016x is %s' % (texture_h, texture_resource))
 
-    # The shader blends the large tile in even when the material has no texture for it, and the terrain is black then
-    if LARGE_TILE_SLOT not in material['textures']:
-        material['textures'][LARGE_TILE_SLOT] = LARGE_TILE_TEXTURE
-        material['variables'][LARGE_TILE] = {'type': 'vector3', 'value': [1, 1, 0]}
-        report.append('The large tile is turned off: the material has no texture for it')
+    for slot_h, texture_h in textures:
+        slot = slots.get(slot_h)
+
+        if slot is None:
+            report.append('Texture %016x is left out: %s has no slot for it' % (texture_h, PARENT))
+        elif slot == BLUE_COLOR_SLOT and parent == WATER_PARENT:
+            write_texture(slot, dict(textures)[name_hash32(BASE_COLOR_SLOT)], 'water_', WATER_BRIGHTNESS)
+        elif texture_h in texture_names:
+            material['textures'][slot] = texture_names[texture_h]
+        else:
+            write_texture(slot, texture_h)
 
     port_unit.write(os.path.join(out, name + '_mat.material'), sjson.dumps(material))
     return report
