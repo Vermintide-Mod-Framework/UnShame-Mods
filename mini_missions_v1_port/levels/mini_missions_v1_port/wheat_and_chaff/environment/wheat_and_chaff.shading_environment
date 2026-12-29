@@ -89,13 +89,13 @@ settings = {
 			fog_debug = 0
 			fog_enabled = 1
 			fog0_settings = [
-				0.0231
-				140
+				0.002842
+				380
 				262
 			]
 			fog1_settings = [
-				0.06417
-				140
+				0
+				380
 				3415
 			]
 			fullscreen_blur_amount = 0
@@ -197,8 +197,8 @@ settings = {
 			skydome_flow_speed = 0
 			skydome_flow_tiling = 0
 			skydome_fog_height_falloff = [
-				0.654
-				-6.34
+				0.68
+				-19.9
 			]
 			skydome_intensity = 0.905
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
@@ -316,10 +316,10 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 4.057
-			volumetric_distance = 512
+			volumetric_distance = 24
 			volumetric_esm_constant = 5
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.06836
+			volumetric_global_light_multiplier = 0.05469
 			volumetric_lighting_enabled = 1
 			volumetric_local_light_multiplier = 1
 			volumetric_phase = 0.55
@@ -413,13 +413,13 @@ settings = {
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.0396
-				140
+				0.00362
+				360
 				262
 			]
 			fog1_settings = [
-				0.11
-				140
+				0
+				360
 				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
@@ -464,8 +464,8 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.254
-				-1.71
+				0.28
+				-6.8
 			]
 			skydome_intensity = 1.8
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
@@ -539,9 +539,9 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 2.638
-			volumetric_distance = 512
+			volumetric_distance = 24
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.1017
+			volumetric_global_light_multiplier = 0.08136
 			volumetric_local_light_multiplier = 1
 			volumetric_phase = 0.35
 			wind_amount = [
@@ -630,13 +630,13 @@ settings = {
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.0198
-				140
+				0.001397
+				460
 				262
 			]
 			fog1_settings = [
-				0.055
-				140
+				0
+				460
 				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
@@ -681,8 +681,8 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.254
-				-1.71
+				0.26
+				-4
 			]
 			skydome_intensity = 1.8
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
@@ -756,9 +756,9 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 9.243
-			volumetric_distance = 512
+			volumetric_distance = 24
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.08623
+			volumetric_global_light_multiplier = 0.06898
 			volumetric_local_light_multiplier = 1
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -1033,13 +1033,13 @@ settings = {
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.0396
-				140
+				0.00362
+				360
 				262
 			]
 			fog1_settings = [
-				0.11
-				140
+				0
+				360
 				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
@@ -1084,8 +1084,8 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.254
-				-1.71
+				0.28
+				-6.8
 			]
 			skydome_intensity = 1.8
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
@@ -1159,9 +1159,9 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 3.178
-			volumetric_distance = 512
+			volumetric_distance = 24
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.119
+			volumetric_global_light_multiplier = 0.0952
 			volumetric_local_light_multiplier = 1
 			volumetric_phase = 0.35
 			wind_amount = [
@@ -1252,13 +1252,13 @@ settings = {
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.05544
-				140
+				0.01708
+				220
 				262
 			]
 			fog1_settings = [
-				0.154
-				140
+				0
+				220
 				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
@@ -1303,8 +1303,8 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.234
-				-1.71
+				0.24
+				-8.3
 			]
 			skydome_intensity = 0.7242
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
@@ -1378,9 +1378,9 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 0.6834
-			volumetric_distance = 512
+			volumetric_distance = 24
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.05356
+			volumetric_global_light_multiplier = 0.04285
 			volumetric_local_light_multiplier = 1
 			volumetric_phase = 0.45
 			wind_amount = [

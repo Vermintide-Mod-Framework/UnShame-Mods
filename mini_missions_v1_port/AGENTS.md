@@ -878,15 +878,22 @@ them Onslaught's, and the changes from those are below. The level has no random 
     Vermintide 2's fog is lit. The ambient light gives it the blue grey and the sun, through `volumetric_phase`, the
     glow. Its albedo, phase and the two volumetric multipliers are fitted to Vermintide 1's formula at every angle to the
     sun, in each setting (2026-12-29). With an even mix of the two lights the whole level was brown. With too little of
-    the sun the side toward it was dim and blue, so the fit counts that side more, and takes the trees to shade a fifth of
-    the sun in the fog.
+    the sun the side toward it was dim and blue, so the fit counts that side more.
   - The ambient map is warm, and Vermintide 1's shade is neutral, so the ambient tint is a little blue.
-  - The two height fogs are together about 0.011 per metre at 80 m, where players are, and end at 140 m.
+  - Vermintide 2 shades its fog with the sun's shadows up to `volumetric_distance`. That was 512 m, so the forest darkened
+    the fog and the far redwoods stood out against the sky. It is 24 m now (2026-12-30). Farther off the game works the
+    fog out without shadows, as Vermintide 1 does everywhere. The sun's part of the fog is a fifth lower than before,
+    which had made up for the shade.
+  - The first height fog is fitted to Vermintide 1's fog by distance, for heights of 70 to 190 m. It was about twice as
+    thick near players and ended at 140 m, below the redwoods' crowns. The second has no density.
+  - The fit is for the high fog quality, which counts the fog past `volumetric_distance` a third too thick. On lower
+    quality the far fog is thinner.
   - `ambient_tint_top_enabled` is on, which the user found better in the editor (2026-12-29). Surfaces facing up get
     Vermintide 1's ambient tint, and surfaces facing down a quarter of it. The fog gets the average of the two, so its
     colour is worked out from that.
   - The sun is 1.56 times Vermintide 1's. With less, sunlit ground was less than half as bright as in Vermintide 1.
-  - The sky has Vermintide 1's tints and its fade into the fog, `skydome_fog_height_falloff` 0.254 and -1.71. That fade
+  - The sky has Vermintide 1's tints and its fade into the fog, which is `skydome_fog_height_falloff` 0.254 and -1.71
+    there. Vermintide 2 puts the height fog over the sky too, so it is 0.28 and -6.8 here, for the same sum. That fade
     gives the blue between the clouds. The conversion had taken Vermintide 2's from `holly_forest_ambush_01`, and the sky
     was grey (2026-12-29).
   - Vermintide 1's sky shader draws a second layer of clouds, `skydome_cloud_map`, and the sun's glow on them.
