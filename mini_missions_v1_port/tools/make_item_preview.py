@@ -5,8 +5,8 @@ squares go in a grid with a black border between them and none at the edges. The
 are faded.
 Vermintide's mark (tools/item_preview_icon.png) is drawn over the middle.
 
-Wheat and Chaff's and Black Powder's loading screens are the levels' own (loading_screen.dds). Well Watch's and
-Waterfront's are the user's screenshots now, so Vermintide 1's are kept in tools (vt1_loading_screen_<level>.dds).
+Black Powder's loading screen is the level's own (loading_screen.dds). The others' are the user's screenshots now, so
+Vermintide 1's are kept in tools (vt1_loading_screen_<level>.dds).
 
 Usage: make_item_preview.py
 """
@@ -21,7 +21,7 @@ LEVELS = os.path.join(MOD, 'levels', 'mini_missions_v1_port')
 MISSIONS = [
     ('well_watch', True, os.path.join(HERE, 'vt1_loading_screen_well_watch.dds'), 630),
     ('waterfront', True, os.path.join(HERE, 'vt1_loading_screen_waterfront.dds'), 560),
-    ('wheat_and_chaff', False, os.path.join(LEVELS, 'wheat_and_chaff', 'loading_screen.dds'), 720),
+    ('wheat_and_chaff', False, os.path.join(HERE, 'vt1_loading_screen_wheat_and_chaff.dds'), 720),
     ('black_powder', False, os.path.join(LEVELS, 'black_powder', 'loading_screen.dds'), 610),
 ]
 COLUMNS = 2
