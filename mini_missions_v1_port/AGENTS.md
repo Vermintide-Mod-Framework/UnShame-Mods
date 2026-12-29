@@ -130,7 +130,7 @@ Steps for one level:
   Vermintide 2's parent.
 - `port_unit.py --mesh-solid` makes a unit collide by its meshes' own triangles, where a convex hull would close it
   off.
-- `port_unit.py --vt1-collision` gives a unit the convex hulls and capsules it has in Vermintide 1, as for a tree.
+- `port_unit.py --vt1-collision` gives a unit the hulls, capsules, boxes and blocking meshes it has in Vermintide 1, as for a tree.
 - `port_unit.py` finds a material or texture in other bundles when the level's doesn't have it. `port_terrain.py` does
   the same for textures.
 - `port_unit.py --animation` ports a unit's simple animation, which its flow plays. `--visibility-group` ports a group
@@ -879,6 +879,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
     x15 and `unit_764579f7`.
   - Flat pieces: `unit_11234263` x17, `unit_78c4ebf2` and `unit_58cb00dc` x3.
   - A tunnel piece: `unit_91477c1c`.
+  - Those four had only the mesh that shots hit, which doesn't block players. They have Vermintide 1's own collision
+    since 2026-12-29 (`port_unit.py --vt1-collision`), as do the trunks of `forest_veg_pine_small_01` and `_02`. The tool
+    now reads boxes, and meshes of Vermintide 1's `default` template, which block players too.
   - Backdrop trees and forest clumps: `unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4
     and `unit_d053c891`. `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
   - The elm `unit_2e02b8e0` has Vermintide 1's whole mesh. Vermintide 1 has no lower LODs of it.

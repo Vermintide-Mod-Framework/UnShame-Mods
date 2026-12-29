@@ -17,11 +17,26 @@ lod = [
 	}
 ]
 materials = {
+	collision = "units/materials/d/default_blue"
 	m_a0189887 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_e68ec0ec"
 	m_ebba5371 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_c7958997"
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
 renderables = {
+	c_forest_veg_pine_small_02_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
 	g_forest_veg_pine_small_02 = {
 		always_keep = false
 		culling = "bounding_volume"

@@ -2,12 +2,27 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_detailed"
-		node = "g_unit_58cb00dc"
+		name = "c_simple"
+		node = "c_unit_58cb00dc_0"
 		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_58cb00dc"
+				shape = "c_unit_58cb00dc_0"
+				template = "simple"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed"
+		node = "c_unit_58cb00dc_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_unit_58cb00dc_0"
 				template = "detailed"
 				type = "mesh"
 			}

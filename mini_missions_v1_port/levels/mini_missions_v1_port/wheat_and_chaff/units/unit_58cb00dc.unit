@@ -17,10 +17,25 @@ lod = [
 	}
 ]
 materials = {
+	collision = "units/materials/d/default_blue"
 	unit_58cb00dc = "units/materials/m/merchant_silo"
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_58cb00dc"
 renderables = {
+	c_unit_58cb00dc_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
 	g_unit_58cb00dc = {
 		always_keep = false
 		culling = "bounding_volume"

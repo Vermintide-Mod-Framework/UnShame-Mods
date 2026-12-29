@@ -685,6 +685,27 @@ def cooked_hull(cooked):
     return points, [(list(p[0:3]), list(corners[p[4]:p[4] + p[5]])) for p in polygons]
 
 
+def cooked_mesh(cooked):
+    """The points and triangles of a mesh shape's cooked PhysX mesh, as cooked_hull gives them, or None for another kind"""
+    if cooked[:8] != b'NXS\x01MESH':
+        return None
+
+    flags, _, point_count, triangle_count = struct.unpack_from('<If2I', cooked, 12)
+    points = [list(struct.unpack_from('<3f', cooked, 28 + 12 * k)) for k in range(point_count)]
+    kind = 'B' if flags & 4 else 'H' if flags & 8 else 'I'
+    corners = struct.unpack_from('<%d%s' % (3 * triangle_count, kind), cooked, 28 + 12 * point_count)
+    triangles = []
+
+    for k in range(triangle_count):
+        a, b, c = (points[i] for i in corners[3 * k:3 * k + 3])
+        u, v = [b[i] - a[i] for i in range(3)], [c[i] - a[i] for i in range(3)]
+        normal = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]
+        length = math.sqrt(sum(n * n for n in normal)) or 1
+        triangles.append(([n / length for n in normal], list(corners[3 * k:3 * k + 3])))
+
+    return points, triangles
+
+
 def hull_geometry(points, polygons, material):
     """A mesh of a convex hull's polygons, each a fan of triangles with the polygon's normal, as the game's units have
     their physics meshes: positions and normals."""
@@ -1299,21 +1320,36 @@ def physics(name, unit_data, solid, mesh_solid=False, no_actors=()):
 
 
 def vt1_collision(source, unit_source, unit_data, actors, name):
-    """Gives a unit the collision it has in Vermintide 1: its convex hulls and capsules, which block, and the meshes that
-    queries and shots hit. Adds the hulls to the .bsi and the .unit as meshes that aren't drawn, and returns the .physics."""
+    """Gives a unit the collision it has in Vermintide 1: its convex hulls, capsules and boxes, which block, and the
+    meshes that queries and shots hit. A mesh of the template default blocks too. Adds the hulls to the .bsi and the .unit
+    as meshes that aren't drawn, and returns the .physics."""
     root = 'rp_' + name
     nodes = unit_data['nodes']
     indices = {node['name']: k for k, node in enumerate(nodes)}
-    simple, detailed = [], set()
+    drawn = {mesh['node_name'] for mesh in unit_data['meshes']}
+    simple, detailed, solid = [], set(), set()
 
     for shape in (shape for actor in actors for shape in actor['shapes']):
         if shape['type'] == 'mesh':
             detailed.add(shape['node'])
-            continue
 
-        hull = capsule_hull(*shape['size']) if shape['type'] == 'capsule' else cooked_hull(shape['cooked'])
+            if shape['template'] != name_hash32('default'):
+                continue
 
-        if hull is None or shape['type'] == 'box':
+            if shape['node'] in drawn:
+                solid.add(shape['node'])
+                continue
+
+            hull = cooked_mesh(shape['cooked'])
+        elif shape['type'] == 'box':
+            hull = box_hull(shape['size'])
+            detailed |= drawn
+        elif shape['type'] == 'capsule':
+            hull = capsule_hull(*shape['size'])
+        else:
+            hull = cooked_hull(shape['cooked'])
+
+        if hull is None:
             raise ValueError('a %s of the collision is not read' % shape['type'])
 
         # A shape is posed in its actor's node. A capsule's or hull's points become the unit's.
@@ -1328,7 +1364,8 @@ def vt1_collision(source, unit_source, unit_data, actors, name):
         source['nodes'][root]['children'][shape_name] = {'geometries': [shape_name], 'local': IDENTITY, 'parent': root}
         unit_source['materials'][COLLISION_SLOT] = HELPER_MATERIAL
         unit_source['renderables'][shape_name] = dict(HELPER_RENDERABLE)
-        simple.append({'material': 'default', 'shape': shape_name, 'template': 'simple', 'type': 'convex_computed'})
+        simple.append({'material': 'default', 'shape': shape_name, 'template': 'simple',
+                       'type': 'mesh' if shape['type'] == 'mesh' else 'convex_computed'})
 
     out = []
 
@@ -1336,9 +1373,21 @@ def vt1_collision(source, unit_source, unit_data, actors, name):
         out.append({'enabled': True, 'mass': 0, 'name': 'c_simple', 'node': simple[0]['shape'], 'template': 'static',
                     'shapes': simple})
 
+        # Shots hit a blocking mesh that isn't drawn too
+        meshes = [dict(shape, template='detailed') for shape in simple if shape['type'] == 'mesh']
+
+        if meshes:
+            out.append({'enabled': True, 'mass': 0, 'name': 'c_detailed', 'node': meshes[0]['shape'],
+                        'template': 'static', 'shapes': meshes})
+
     for k, mesh in enumerate(unit_data['meshes']):
+        n = geometry_name(name, k, len(unit_data['meshes']))
+
+        if mesh['node_name'] in solid:
+            out.append({'enabled': True, 'mass': 0, 'name': 'c_mesh_%d' % k, 'node': n, 'template': 'static',
+                        'shapes': [{'material': 'default', 'shape': n, 'template': 'simple', 'type': 'mesh'}]})
+
         if mesh['node_name'] in detailed:
-            n = geometry_name(name, k, len(unit_data['meshes']))
             out.append({'enabled': True, 'mass': 0, 'name': 'c_detailed_%d' % k, 'node': n, 'template': 'static',
                         'shapes': [{'material': 'default', 'shape': n, 'template': 'detailed', 'type': 'mesh'}]})
 
@@ -1369,6 +1418,13 @@ def capsule_hull(radius, height):
     sides = [([0, math.cos(a + math.pi / 8), math.sin(a + math.pi / 8)], [k, (k + 1) % 8, (k + 1) % 8 + 8, k + 8])
              for k, a in enumerate(turns)]
     return points, sides + [([-1, 0, 0], list(range(7, -1, -1))), ([1, 0, 0], list(range(8, 16)))]
+
+
+def box_hull(size):
+    """The points and polygons of a box around its middle, from half its lengths"""
+    points = [[x * size[0], y * size[1], z * size[2]] for x in (-1, 1) for y in (-1, 1) for z in (-1, 1)]
+    return points, [([-1, 0, 0], [0, 1, 3, 2]), ([1, 0, 0], [4, 6, 7, 5]), ([0, -1, 0], [0, 4, 5, 1]),
+                    ([0, 1, 0], [2, 3, 7, 6]), ([0, 0, -1], [0, 2, 6, 4]), ([0, 0, 1], [1, 5, 7, 3])]
 
 
 def write(path, text):
@@ -1639,7 +1695,7 @@ def main():
     parser.add_argument('--mesh-solid', action='store_true',
                         help='players collide with each of the unit\'s meshes as it is, as with a bridge they walk on')
     parser.add_argument('--vt1-collision', action='store_true',
-                        help='players collide with the unit\'s convex hulls and capsules from Vermintide 1, as with a '
+                        help='players collide with what blocks them in Vermintide 1, as with a '
                              'tree whose trunk blocks and whose leaves don\'t')
     parser.add_argument('--no-collision', action='store_true',
                         help='no .physics: nothing hits the unit, as with scatter (grass, pebbles)')
