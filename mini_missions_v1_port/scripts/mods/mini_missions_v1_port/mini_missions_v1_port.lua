@@ -73,9 +73,14 @@ end)
 -- difficulty_achievements.lua lists the difficulties that each achievement has a version for.
 local DIFFICULTIES = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_achievements").difficulties
 
--- Counts a level's achievement for the difficulty the game is on and the ones below it
-local function increment_difficulty_achievements(level, id)
+-- Counts a level's achievement for the difficulty the game is on and the ones below it. highest_difficulty is the
+-- hardest one the achievement has a version for. Without it, the achievement has one for every difficulty in the list.
+local function increment_difficulty_achievements(level, id, highest_difficulty)
 	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
+
+	if highest_difficulty then
+		difficulty_rank = math.min(difficulty_rank, DifficultySettings[highest_difficulty].rank)
+	end
 
 	for _, entry in ipairs(DIFFICULTIES) do
 		if difficulty_rank >= DifficultySettings[entry.difficulty].rank then
@@ -157,17 +162,103 @@ mod:hook_safe(AIGroupTemplates.spline_patrol, "update", function (world, nav_wor
 	end
 end)
 
+-- Wheat and Chaff's Special Delivery is Vermintide 1's, for winning without dropping a sack.
+
+-- How many times a sack has left a player's hands in this level. Throwing a sack into the coach counts too, so without a
+-- drop it's one for each of the six sacks.
+local sacks_let_go = 0
+local SACKS_TO_DELIVER = 6
+
+-- A player who throws or drops a sack asks the host to spawn it, so only the host counts
+mod:hook_safe("ProjectileSystem", "rpc_spawn_pickup_projectile_limited", function (self, channel_id, unit_name_id,
+		unit_template_name_id, position, rotation, velocity, angular_velocity, pickup_name_id)
+	if NetworkLookup.pickup_names[pickup_name_id] == "grain_sack" then
+		sacks_let_go = sacks_let_go + 1
+	end
+end)
+
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "enter" then
 		a_patrol_went_for_a_player = false
+		sacks_let_go = 0
 	end
 end
 
--- When the players win, the host counts None the Wiser if no patrol went for a player
+-- When the players win, the host counts None the Wiser if no patrol went for a player, and Special Delivery if no sack
+-- was dropped
 mod:hook_safe("GameModeManager", "complete_level", function (self)
-	if self:level_key() == levels.waterfront.key and not a_patrol_went_for_a_player then
+	local level_key = self:level_key()
+
+	if level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
+	elseif level_key == levels.wheat_and_chaff.key and sacks_let_go <= SACKS_TO_DELIVER then
+		increment_difficulty_achievements(levels.wheat_and_chaff, "special_delivery", "hardest")
 	end
+end)
+
+-- In Wheat and Chaff, a player who uses their career skill drops the sack they carry. The game already does this for the
+-- skills that bring out a weapon of their own.
+
+local function carries_a_sack(inventory_extension)
+	return Managers.state.game_mode:level_key() == levels.wheat_and_chaff.key and
+		inventory_extension:has_inventory_item("slot_level_event", "grain_sack")
+end
+
+-- The skills without a weapon. Each plays its voice line once it's really used, not when it's aimed or cancelled.
+local SKILLS_WITHOUT_A_WEAPON = {
+	"CareerAbilityBWAdept",
+	"CareerAbilityBWUnchained",
+	"CareerAbilityDRIronbreaker",
+	"CareerAbilityDRSlayer",
+	"CareerAbilityESHuntsman",
+	"CareerAbilityESKnight",
+	"CareerAbilityESMercenary",
+	"CareerAbilityWEMaidenGuard",
+	"CareerAbilityWEShade",
+	"CareerAbilityWEShadeDash",
+	"CareerAbilityWHCaptain",
+	"CareerAbilityWHZealot",
+}
+
+for _, class_name in ipairs(SKILLS_WITHOUT_A_WEAPON) do
+	mod:hook_safe(class_name, "_play_vo", function (self)
+		-- The Huntsman's skill names the field without the underscore
+		local inventory_extension = ScriptUnit.extension(self._owner_unit or self.owner_unit, "inventory_system")
+
+		if carries_a_sack(inventory_extension) then
+			inventory_extension:check_and_drop_pickups("career_ability")
+		end
+	end)
+end
+
+-- The Outcast Engineer, the Necromancer and the Sister of the Thorn can't use their skill while the item they hold keeps
+-- them from switching weapons, as a sack does. Their skills drop the sack when they start, so here a sack doesn't stop
+-- them.
+local SKILLS_BLOCKED_BY_A_SACK = {
+	"action_career_dr_4",
+	"action_career_bw_necromancer",
+	"action_career_we_thornsister",
+}
+
+local checking_a_blocked_skill = false
+
+local function check_blocked_skill(condition_func, ...)
+	checking_a_blocked_skill = true
+
+	local can_use = condition_func(...)
+
+	checking_a_blocked_skill = false
+
+	return can_use
+end
+
+for _, action_name in ipairs(SKILLS_BLOCKED_BY_A_SACK) do
+	mod:hook(ActionTemplates[action_name].default, "condition_func", check_blocked_skill)
+	mod:hook(ActionTemplates[action_name].default, "chain_condition_func", check_blocked_skill)
+end
+
+mod:hook("SimpleInventoryExtension", "can_wield", function (func, self)
+	return checking_a_blocked_skill and carries_a_sack(self) or func(self)
 end)
 
 -- When Waterfront's shipyard or warehouse caves in, the level's flow registers kill volumes over it. The game's kill

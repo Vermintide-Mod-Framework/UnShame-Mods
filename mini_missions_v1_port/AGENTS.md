@@ -981,6 +981,17 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - As in Vermintide 1, the flow starts `farm_event_brutal` and `farm_event_shit`, which don't exist, from nodes nothing
     reaches.
 - The missions are "Grain Sacks Collected" (6), the hidden `farm_dont_drop_sacks`, and Vermintide 2's `escape_wagon`.
+- Using any career skill drops the sack the player carries, as the user asked (2026-12-30). It isn't Vermintide 1's. It
+  only applies in this level, and the drop counts against Special Delivery.
+  - The game drops what's in `slot_level_event` for the reason `career_ability`, but only from the skills that bring out
+    a weapon. The Ranger Veteran, Waystalker, Bounty Hunter, Pyromancer, Grail Knight and Warrior Priest drop it already.
+  - The other 11 careers' skills are classes (`career_ability_*.lua`). They drop it in `_play_vo`, which each calls once
+    the skill is used. Dropping it earlier wields the previous weapon, which cancels the aiming and clears the landing
+    spot the Slayer's and Battle Wizard's leaps read. The start of the cooldown doesn't fit either, as some talents start
+    it later or without a skill.
+  - The Outcast Engineer's, Necromancer's and Sister of the Thorn's skills ask `can_wield`, which a sack's
+    `block_wielding` makes false. So they couldn't use them with a sack at all. The mod lets them through in this level,
+    and the skills' own start drops the sack.
 - There are three locations with their names.
 - Pickups: healing 12, 9, 7 and 7, 5 ammo, 4 potions and 6 grenades. The surface is `stone`.
 - The Content is set up for test runs as for Waterfront.
@@ -1253,10 +1264,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 - The achievements go through Custom Missions' `achievements`. Each level's are in its `achievements.lua`, so Toolcenter
   has them too.
-- Each achievement has one for each difficulty, as the game's own do (`bell_destroy_bell_flee_timed` and `_cata`,
-  `achievements_outline.lua`). `scripts/mods/mini_missions_v1_port/difficulty_achievements.lua` lists the difficulties:
-  Champion `harder`, Legend `hardest` and Cataclysm `cataclysm`. It makes a level's achievements from them. Each gets
-  the difficulty after its id and its name's text id, and `display_completion_ui`.
+- Each achievement but Special Delivery has one for each difficulty, as the game's own do
+  (`bell_destroy_bell_flee_timed` and `_cata`, `achievements_outline.lua`).
+  `scripts/mods/mini_missions_v1_port/difficulty_achievements.lua` lists the difficulties: Champion `harder`, Legend
+  `hardest` and Cataclysm `cataclysm`. Each gets the difficulty after its id and its name's text id, and
+  `display_completion_ui`.
 - A win counts the achievement of its difficulty and every one below it. Cataclysm's higher steps (`cataclysm_2`, `_3`)
   count it too.
 - Vermintide 1's Cataclysm is Legend here, so the Cataclysm ones are for Vermintide 2's own Cataclysm (`cataclysm`, rank
@@ -1323,6 +1335,19 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The mod logs the first patrol that goes for someone in a level, with its group type, size and place, and each target
   with whether it hit the patrol ("A patrol (...) went for: ...", in the console log).
 - With `/spawns` turned off and on, patrols held while spawns were off spawn when they come back.
+
+### Special Delivery
+
+- These are Vermintide 1's "Special Delivery (Nightmare)" and "(Cataclysm)", named for Champion and Legend here. There
+  is no Cataclysm one, as the user asked for these two (2026-12-30). A win on Cataclysm counts both.
+- The description is "Deliver all sacks to the wagon without dropping them once on Wheat and Chaff" from Vermintide 1's
+  Steam page, without its "and then complete the Mission".
+- Vermintide 1 counted one when the game was won on its difficulty or higher and the hidden `farm_dont_drop_sacks`
+  mission's counter was at most 6 (`achievement_templates.lua`). The counter went up each time the host spawned a sack
+  that left a player's hands (`rpc_spawn_pickup_projectile_limited`). The six throws into the coach count, so 6 means no
+  drop.
+- Vermintide 2 spawns the sacks with the same RPC, but its missions have no such counter. The host counts in Lua and
+  checks the count on the win. The count is cleared when a level starts.
 
 ## Briefings
 

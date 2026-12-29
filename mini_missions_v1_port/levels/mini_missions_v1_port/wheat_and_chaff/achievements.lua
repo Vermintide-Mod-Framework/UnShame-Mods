@@ -1,0 +1,17 @@
+-- Wheat and Chaff's challenges in Okri's Challenges. Champion and Legend each have their own challenge. Each counts on its
+-- difficulty and harder ones, and only on a win. name and desc are text ids in the mod's localization file.
+return {
+	-- Vermintide 1's Special Delivery is for winning without dropping a sack. mini_missions_v1_port.lua counts it.
+	{
+		id = "special_delivery_champion",
+		name = "achievement_vt1_special_delivery_champion",
+		desc = "achievement_vt1_special_delivery_description",
+		display_completion_ui = true,
+	},
+	{
+		id = "special_delivery_legend",
+		name = "achievement_vt1_special_delivery_legend",
+		desc = "achievement_vt1_special_delivery_description",
+		display_completion_ui = true,
+	},
+}

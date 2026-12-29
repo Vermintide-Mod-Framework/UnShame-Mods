@@ -20,4 +20,6 @@ return {
 	-- group = "my_group",
 	-- Sorts the levels in a row: Vermintide 1's map order
 	group_order = 9,
+
+	achievements = mod:dofile("levels/mini_missions_v1_port/wheat_and_chaff/achievements"),
 }
