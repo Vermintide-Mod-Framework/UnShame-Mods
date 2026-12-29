@@ -838,15 +838,17 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The environment is `environment/farm_01`. It is the only one of the five levels in daylight, so it can't have the
   night cemetery's camera (`environment/holly_cemetery_01`). Its eye adaptation stops at a brightness of 0.003, and the
   whole screen was white.
-  - The camera, bloom, emissive and volumetric light values are Against the Grain's
-    (`environment/honduras_farm_lands_02`), whose sun is nearly the same. The eye adaptation's range is Against the
-    Grain's (0.003 to 0.02) times 1.4, as the farm's sun is that much brighter.
-  - The ambient tint is 2.22 times Vermintide 1's, as in Waterfront. That is close to Against the Grain's ambient light.
-  - The fog's albedo is Vermintide 1's fog colour divided by the light the fog gets from the sun and the ambient. The
-    light shafts are multiplied by the albedo, so their strength is lowered to match.
-  - Both height fogs are at about a ninth of Well Watch's densities (0.024 and 0.1), with Well Watch's lower falloff.
-    The fog's top is 119.5 m, as the farm is at 73 to 87 m.
-  - The values are worked out, not tuned by eye.
+  - The bloom, emissive and volumetric light values are Against the Grain's (`environment/honduras_farm_lands_02`), whose
+    sun is nearly the same. The eye adaptation's range is Against the Grain's (0.003 to 0.02) times 1.4, as the farm's
+    sun is that much brighter.
+  - The exposure, ambient light and fog are matched to a screenshot of the level in Vermintide 1. Its brightness was
+    measured before the tone mapping, against the same view in the editor.
+  - The exposure is 0.034, and the ambient tint is Vermintide 1's own. The 2.22 times of Waterfront made the shade
+    almost three times too bright.
+  - The two height fogs are together about 0.01 per metre at 80 m, where players are, and end at 140 m. The fog's albedo
+    makes its colour Vermintide 1's, warmer towards the sun (`volumetric_phase` 0.3).
+  - The fog also covers part of the sky, so the sky is 1.5 times as bright as in Vermintide 1.
+  - The light shafts are multiplied by the fog's albedo, so their strength is lowered to match.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
   material and is left out.

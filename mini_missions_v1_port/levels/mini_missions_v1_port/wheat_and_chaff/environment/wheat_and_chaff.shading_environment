@@ -23,9 +23,9 @@ settings = {
 			]
 			ambient_specular_intensity = 1
 			ambient_tint = [
-				2.22
-				2.22
-				2.22
+				1
+				1
+				1
 			]
 			ambient_tint_top = [
 				0.945706
@@ -62,7 +62,7 @@ settings = {
 			dynamic_clear_enabled = 0
 			emissive_intensity = 0.489
 			emissive_particle_intensity = 0.503
-			exposure = 0.045
+			exposure = 0.034
 			exposure_auto_enabled = 0
 			exposure_dampening_down = 0.8
 			exposure_dampening_up = 1
@@ -82,21 +82,21 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.1086
-				0.1938
-				0.3055
+				0.2499
+				0.3096
+				0.3843
 			]
 			fog_debug = 0
 			fog_enabled = 1
 			fog0_settings = [
-				0.024
-				119.5
+				0.021
+				140
 				262
 			]
 			fog1_settings = [
-				0.1
-				119.5
-				3414.67
+				0.05833
+				140
+				3415
 			]
 			fullscreen_blur_amount = 0
 			fullscreen_blur_enabled = 0
@@ -141,7 +141,7 @@ settings = {
 			lens_quality_swirl_enabled = 0
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				3.323
+				2.141
 				0.089
 			]
 			light_shafts_weigth = 0.01
@@ -200,7 +200,7 @@ settings = {
 				0.178
 				-3.56
 			]
-			skydome_intensity = 1.005523
+			skydome_intensity = 1.508
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
 			skydome_tint_color = [
 				0.6765374
@@ -322,7 +322,7 @@ settings = {
 			volumetric_global_light_multiplier = 0.8
 			volumetric_lighting_enabled = 1
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = -0.05
+			volumetric_phase = 0.3
 			volumetric_reprojection_boost = 0
 			volumetric_shadow_type = 0
 			wind_amount = [
@@ -363,9 +363,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.247
-				1.247
-				1.247
+				0.5617
+				0.5617
+				0.5617
 			]
 			ambient_tint_top = [
 				0.945706
@@ -396,7 +396,7 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.489
 			emissive_particle_intensity = 0.503
-			exposure = 0.08163
+			exposure = 0.06168
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -406,20 +406,20 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.1909
-				0.3535
-				0.5793
+				0.4522
+				0.624
+				0.901
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.024
-				119.5
+				0.036
+				140
 				262
 			]
 			fog1_settings = [
 				0.1
-				119.5
-				3414.67
+				140
+				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
@@ -433,7 +433,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.09597
+				0.05454
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -466,7 +466,7 @@ settings = {
 				0.178
 				-3.56
 			]
-			skydome_intensity = 2
+			skydome_intensity = 3
 			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				2.782748
@@ -542,7 +542,7 @@ settings = {
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.8
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = -0.05
+			volumetric_phase = 0.3
 			wind_amount = [
 				0
 				0
@@ -579,9 +579,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				0.9016
-				0.9016
-				0.9016
+				0.4061
+				0.4061
+				0.4061
 			]
 			ambient_tint_top = [
 				0.945706
@@ -612,7 +612,7 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.489
 			emissive_particle_intensity = 0.503
-			exposure = 0.045
+			exposure = 0.034
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -622,20 +622,20 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.1387
-				0.2448
-				0.3356
+				0.3088
+				0.3763
+				0.4052
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.024
-				119.5
+				0.018
+				140
 				262
 			]
 			fog1_settings = [
-				0.1
-				119.5
-				3414.67
+				0.05
+				140
+				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
@@ -649,7 +649,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.3765
+				0.2483
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -682,7 +682,7 @@ settings = {
 				0.178
 				-3.56
 			]
-			skydome_intensity = 2
+			skydome_intensity = 3
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
 			skydome_tint_color = [
 				1.527783
@@ -758,7 +758,7 @@ settings = {
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.8
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = -0.05
+			volumetric_phase = 0.3
 			wind_amount = [
 				0
 				0
@@ -981,9 +981,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.803
-				1.803
-				1.803
+				0.8123
+				0.8123
+				0.8123
 			]
 			ambient_tint_top = [
 				0.945706
@@ -1014,7 +1014,7 @@ settings = {
 			dof_focal_region_start = 0.01
 			emissive_intensity = 0.489
 			emissive_particle_intensity = 0.503
-			exposure = 0.045
+			exposure = 0.034
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -1024,20 +1024,20 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.1964
-				0.3465
-				0.5628
+				0.4811
+				0.6005
+				0.8002
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.024
-				119.5
+				0.036
+				140
 				262
 			]
 			fog1_settings = [
 				0.1
-				119.5
-				3414.67
+				140
+				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
@@ -1051,7 +1051,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.146
+				0.08577
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1084,7 +1084,7 @@ settings = {
 				0.178
 				-3.56
 			]
-			skydome_intensity = 2
+			skydome_intensity = 3
 			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				2.782748
@@ -1160,7 +1160,7 @@ settings = {
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.8
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = -0.05
+			volumetric_phase = 0.3
 			wind_amount = [
 				0
 				0
@@ -1199,9 +1199,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.294
-				1.294
-				1.294
+				0.583
+				0.583
+				0.583
 			]
 			ambient_tint_top = [
 				0.945706
@@ -1232,7 +1232,7 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.489
 			emissive_particle_intensity = 0.503
-			exposure = 0.08163
+			exposure = 0.06168
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -1242,20 +1242,20 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.03497
-				0.07078
-				0.1248
+				0.08007
+				0.1171
+				0.1742
 			]
 			fog_enabled = 1
 			fog0_settings = [
-				0.024
-				119.5
+				0.0504
+				140
 				262
 			]
 			fog1_settings = [
-				0.1
-				119.5
-				3414.67
+				0.14
+				140
+				3415
 			]
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
@@ -1269,7 +1269,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.1513
+				0.09395
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1302,7 +1302,7 @@ settings = {
 				0.178
 				-3.56
 			]
-			skydome_intensity = 0.8046181
+			skydome_intensity = 1.207
 			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				2.782748
@@ -1378,7 +1378,7 @@ settings = {
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.8
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = -0.05
+			volumetric_phase = 0.3
 			wind_amount = [
 				0
 				0
