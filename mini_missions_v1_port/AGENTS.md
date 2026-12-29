@@ -921,7 +921,16 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Mushrooms, dead twigs and tree fungus look the same in both games and are Vermintide 2's. So are the two spawners in
     a fallen tree and a stump.
 - The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.
-- A water plane 246 m wide (`625fde822ac67b98`) is left out. It is under the terrain, about 70 m below the play area.
+- The water (`625fde822ac67b98`, one mesh about 250 by 110 m) is ported as `wheat_and_chaff/units/farm_water`
+  (2026-12-29).
+  - The unit is placed at height 0, but its mesh's node is 72 m up, so the water is at 73.7 and drops to 70.7 in
+    places. It was left out at first, since only the unit's own position was checked.
+  - It shows in the play area around x -80 to -20, y 20 to 40, and on the east side from about x 20. The three lake
+    sounds are at both.
+  - It has Vermintide 1's material values on Vermintide 2's `shaders/water/basic_water_no_op`. The material
+    (`830545ec9b5c31c7`) isn't in the level's own bundle, only in `3dfbe2a6fdf43383`.
+  - Its collision is Vermintide 1's: the mesh, with the `water` template and material. Like Vermintide 2's own water
+    planes, it casts no shadow and has `gwnavgenexcluded`, so the navigation mesh ignores it.
 - The escape coach (`prop_armoured_coach_01`) is the mod's copy, placed by `convert_level.py --replace` (see "The escape
   coach").
 - `forest_rock_wall_corner_02` is placed as Vermintide 2's moss version, which has the same shape. The tunnel curve, red

@@ -1,0 +1,41 @@
+data = {
+	gwnavgenexcluded = true
+}
+lod = [
+	{
+		bounding_volume = "g_farm_water"
+		name = "lod"
+		orientation = "g_farm_water"
+		steps = [
+			{
+				renderables = [
+					"g_farm_water"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	farm_water = "levels/mini_missions_v1_port/wheat_and_chaff/units/farm_water"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/farm_water"
+renderables = {
+	g_farm_water = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "water"
+		node = "g_farm_water"
+		shapes = [
+			{
+				material = "water"
+				shape = "g_farm_water"
+				template = "water"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

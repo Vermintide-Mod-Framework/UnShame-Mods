@@ -214827,6 +214827,46 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "b20ab122-6cf0-5e4b-bda2-d94dcdc03db9"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "farm_water_vt1_3347"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/farm_water"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -3.1608428955078125
+				Y = -7.20381498336792
+				Z = 0
+			}
+			Rot = {
+				W = -0.9984340071678162
+				X = 0
+				Y = 0
+				Z = 0.05594399943947792
+			}
+			Scl = {
+				X = 1
+				Y = 1.0516289472579956
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/farm_water"
+		}
+		{
+			Cameras = {
+			}
 			Id = "3bcff0c3-d812-5459-acd0-bf9f18e7fdf4"
 			Layer = "Default"
 			Lights = {
@@ -597202,6 +597242,36 @@ triggers = [
 	}
 ]
 units = [
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b20ab122-6cf0-5e4b-bda2-d94dcdc03db9"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "farm_water_vt1_3347"
+		pos = [
+			-3.1608428955078125
+			-7.20381498336792
+			0
+		]
+		rot = [
+			0
+			0
+			0.05594399943947792
+			-0.9984340071678162
+		]
+		scl = [
+			1
+			1.0516289472579956
+			1
+		]
+		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/farm_water"
+	}
 	{
 		cameras = {
 		}
