@@ -14,19 +14,19 @@ Vermintide 1 spans the size with the samples, a cell being size / (samples - 1);
 as samples. The Vermintide 2 terrain is made a cell larger, and its node moved half a cell, so that its samples are where
 Vermintide 1's are.
 
-The compiled terrain has no blend map of its layers. The blend map is made from the cells' physics material indices, 0 to 3,
-taken as the base and the red, green and blue layers, blurred over a cell: the indices are 4, as the layers are, and their
-painted shapes show paths and patches.
+The blend map is Vermintide 1's own, a texture that the end of the compiled terrain unit names. Its bytes are blue, green, red
+and alpha. Vermintide 2's raw blend maps are in the same order, though their .texture calls them R8G8B8A8: this was found by
+decoding a compiled one. The alpha is left at 0, as in Vermintide 2's own terrains. The cells' physics materials are the red,
+green and blue layers and the base, in that order.
 
 The material is Vermintide 2's three-layer terrain (shaders/honduras_terrain_3_blend), which has 9 of Vermintide 1's 13
-texture slots under the same names. The other 4 are given slots by what they show, which is not checked against Vermintide
-1's shader: the three blend masks (the cobblestone pattern to the blue layer, whose texture is cobblestone), and the detail
-normal map, to Vermintide 2's large tile.
+texture slots under the same names. The others are given slots by what they show: the layers' blend masks have the same
+pattern as the layers' textures. Vermintide 1's base has a blend mask too, which Vermintide 2 has no slot for.
 
 Usage:
   port_terrain.py <Vermintide 1 dir> <Content dir> <package> <terrain unit hash> <mod dir> <resource folder> <name>
 """
-import argparse, os, struct, zlib
+import argparse, functools, os, struct, zlib
 
 import convert_level
 import port_unit
@@ -40,9 +40,13 @@ PARENT = 'shaders/honduras_terrain_3_blend'
 OTHER_SLOTS = {
     0x3d10ad73: 'texture_map_f674d9b0',  # Red Parallax/Blend Mask: cracked earth, under the red layer's forest path
     0xf37b0505: 'texture_map_75b1e4da',  # Green Parallax/Blend Mask
-    0x9933e9d8: 'texture_map_5a342567',  # Blue Parallax/Blend Mask: cobblestones
+    0x9933e9d8: 'texture_map_5a342567',  # Blue Parallax/Blend Mask, in the terrains whose base and blue are both cobblestones
+    0xe9c9c6d3: 'texture_map_5a342567',  # Blue Parallax/Blend Mask
     0x9450374b: 'texture_map_2f29fb19',  # Large Tile: detail_stone_02_nm
 }
+
+# In a material with the first of these slots, the second is the base's blend mask, not the blue layer's
+BLUE_MASK_SLOT, BASE_MASK_SLOT = 0xe9c9c6d3, 0x9933e9d8
 
 # Vermintide 2's terrain shader has some of Vermintide 1's material variables, under the same names
 UV_TILE = 'material_variable'
@@ -58,7 +62,8 @@ LARGE_TILE_SLOT = 'texture_map_2f29fb19'
 LARGE_TILE = 'material_variable_d49aa6f0'
 LARGE_TILE_TEXTURE = 'units/textures/t/terrain_erosion_01_nm'
 
-SURFACE = {'alpha': 'dirt', 'base': 'stone', 'blue': 'stone', 'green': 'grass', 'red': 'dirt'}
+# The names of the surfaces that Vermintide 1's terrains give their layers
+SURFACES = {name_hash32(name): name for name in ('dirt', 'grass', 'stone', 'mud', 'forest_grass', 'water', 'wood', 'snow')}
 
 
 def read_terrain(data):
@@ -94,39 +99,45 @@ def read_material(data):
     return parent, textures, variables
 
 
-def bundle_resources(vt1_dir, package, type_name):
-    """{name hash: data} of the newest resources of a type in a package's bundle and its patches."""
-    type_h, found = name_hash(type_name), {}
+@functools.lru_cache(maxsize=1)
+def read_bundle(vt1_dir, package):
+    """{type hash: {name hash: data}} of the newest units, materials and textures in a package's bundle and its patches."""
+    found = {name_hash(type_name): {} for type_name in ('unit', 'material', 'texture')}
 
     for path in vt1_bundles.bundle_files(os.path.join(vt1_dir, 'bundle'), '%016x' % name_hash(package)):
         for t, n, variants in vt1_bundles.resources(path):
-            if t == type_h and variants and variants[0]:
-                found[n] = variants[0]
+            if t in found and variants and variants[0]:
+                found[t][n] = variants[0]
 
     return found
 
 
-def blend_map(indices, rows, columns):
-    """RGBA, 8 bits a channel: the weight of the red, green and blue layers, from the layer of each cell, blurred."""
-    out = bytearray(rows * columns * 4)
+def bundle_resources(vt1_dir, package, type_name):
+    """{name hash: data} of the newest resources of a type in a package's bundle and its patches."""
+    return read_bundle(vt1_dir, package)[name_hash(type_name)]
 
-    for r in range(rows):
-        for c in range(columns):
-            weights = [0, 0, 0, 0]
-            n = 0
 
-            for dr in (-1, 0, 1):
-                for dc in (-1, 0, 1):
-                    rr, cc = min(max(r + dr, 0), rows - 1), min(max(c + dc, 0), columns - 1)
-                    layer = indices[rr * columns + cc]
-                    n += 1
+def read_blend_map(vt1_dir, package, tail, rows, columns):
+    """The bytes of the blend map, blue, green, red and alpha, from the texture that the terrain unit names after its
+    samples. The alpha is 0."""
+    textures = bundle_resources(vt1_dir, package, 'texture')
 
-                    if 1 <= layer <= 3:
-                        weights[layer - 1] += 1
+    for k in range(len(tail) - 7):
+        texture = textures.get(struct.unpack_from('<Q', tail, k)[0])
 
-            out[4 * (r * columns + c):4 * (r * columns + c) + 4] = bytes(round(255 * w / n) for w in weights)
+        if texture and struct.unpack_from('<II', texture, 12) == (rows, columns) and struct.unpack_from('<I', texture, 88)[0] == 32:
+            pixels = bytearray(texture[128:128 + 4 * rows * columns])
+            pixels[3::4] = bytes(rows * columns)
+            return bytes(pixels)
 
-    return bytes(out)
+    raise ValueError('the terrain has no blend map')
+
+
+def read_surfaces(tail):
+    """{layer: surface name}, from the list of the red, green and blue layers' and the base's after the samples."""
+    k = tail.index(struct.pack('<I', name_hash32('surface_material'))) + 4
+    red, green, blue, base = (SURFACES[h] for h in struct.unpack_from('<4I', tail, k))
+    return {'alpha': 'dirt', 'base': base, 'blue': blue, 'green': green, 'red': red}
 
 
 def texture_file(resource, image_format, size, processed):
@@ -154,11 +165,12 @@ def write_bsi(path, node_offset):
 
 def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
     data = bundle_resources(vt1_dir, package, 'unit')[unit_hash]
-    half_x, half_y, half_height, rows, columns, heights, indices = read_terrain(data)
+    half_x, half_y, half_height, rows, columns, heights, _ = read_terrain(data)
 
     if rows != columns or half_x != half_y:
         raise ValueError('the terrain is not square')
 
+    tail = data[0x108 + rows * columns * 4:]
     out = os.path.join(mod_dir, folder)
     os.makedirs(out, exist_ok=True)
     report = ['%d by %d samples, %g m wide, heights 0 to %g m above the unit' % (rows, columns, 2 * half_x, 2 * half_height)]
@@ -170,14 +182,15 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
 
     # Vermintide 2's raw images have their rows the other way along y than the compiled samples: with them so, 311 of
     # dwarf_fest's units stand on its terrain within 15 cm, and at most 70 with them turned or flipped otherwise
-    def flipped(values, width):
-        return [v for r in range(rows - 1, -1, -1) for v in values[r * columns * width:(r + 1) * columns * width]]
+    def flipped(values):
+        return [v for r in range(rows - 1, -1, -1) for v in values[r * columns:(r + 1) * columns]]
 
     with open(os.path.join(out, name + '_hmap.raw'), 'wb') as f:
-        f.write(struct.pack('<%dH' % len(heights), *flipped(heights, 1)))
+        f.write(struct.pack('<%dH' % len(heights), *flipped(heights)))
 
     with open(os.path.join(out, name + '_mat0.raw'), 'wb') as f:
-        f.write(bytes(flipped(blend_map(indices, rows, columns), 4)))
+        # The texture's rows are already the way a raw image's are
+        f.write(read_blend_map(vt1_dir, package, tail, rows, columns))
 
     resource = '%s/%s' % (folder, name)
     port_unit.write(os.path.join(out, name + '_hmap.texture'), sjson.dumps(texture_file(resource + '_hmap', 'R16UNORM', rows, False)))
@@ -196,7 +209,7 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
                 ],
                 'node': 'rp',
                 'size': [size, size],
-                'surface_properties': {'surface_material': dict(SURFACE)},
+                'surface_properties': {'surface_material': read_surfaces(tail)},
             }
         },
     }
@@ -206,7 +219,6 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
     port_unit.write(os.path.join(out, name + '.physics'), sjson.dumps(physics))
 
     # The material: the terrain unit's only material, found by its hash after the samples
-    tail = data[0x108 + rows * columns * 4:]
     materials = bundle_resources(vt1_dir, package, 'material')
     material_data = next(materials[h] for h in (struct.unpack_from('<Q', tail, k)[0] for k in range(len(tail) - 7))
                          if h in materials)
@@ -218,8 +230,13 @@ def port(vt1_dir, content_dir, package, unit_hash, mod_dir, folder, name):
                 'variables': {v: {'type': t, 'value': value} for v, (t, value) in variables.items()}}
     dds = bundle_resources(vt1_dir, package, 'texture')
 
+    has_blue_mask = any(slot_h == BLUE_MASK_SLOT for slot_h, _ in textures)
+
     for slot_h, texture_h in textures:
         slot = slots.get(slot_h) or OTHER_SLOTS.get(slot_h)
+
+        if slot_h == BASE_MASK_SLOT and has_blue_mask:
+            slot = None
 
         if slot is None:
             report.append('Texture %016x is left out: %s has no slot for it' % (texture_h, PARENT))
