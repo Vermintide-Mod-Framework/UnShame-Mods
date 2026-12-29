@@ -882,6 +882,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
     the sun in the fog.
   - The ambient map is warm, and Vermintide 1's shade is neutral, so the ambient tint is a little blue.
   - The two height fogs are together about 0.011 per metre at 80 m, where players are, and end at 140 m.
+  - Vermintide 2 shades its fog with the sun's shadows up to `volumetric_distance`, and not farther off. It was 512 m, so
+    the fog in front of the far redwoods was dark and they stood out against the sky. It is 64 m now (2026-12-30).
+  - Fog as thick as Vermintide 1's at every distance, unshaded past 24 m, was tried too. The user didn't like it: the
+    forest lost its blue haze and its sunbeams.
   - `ambient_tint_top_enabled` is on, which the user found better in the editor (2026-12-29). Surfaces facing up get
     Vermintide 1's ambient tint, and surfaces facing down a quarter of it. The fog gets the average of the two, so its
     colour is worked out from that.

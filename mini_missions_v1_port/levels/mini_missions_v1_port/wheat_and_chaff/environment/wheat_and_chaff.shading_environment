@@ -316,7 +316,7 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 4.057
-			volumetric_distance = 512
+			volumetric_distance = 64
 			volumetric_esm_constant = 5
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.06836
@@ -539,7 +539,7 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 2.638
-			volumetric_distance = 512
+			volumetric_distance = 64
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.1017
 			volumetric_local_light_multiplier = 1
@@ -756,7 +756,7 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 9.243
-			volumetric_distance = 512
+			volumetric_distance = 64
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.08623
 			volumetric_local_light_multiplier = 1
@@ -1159,7 +1159,7 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 3.178
-			volumetric_distance = 512
+			volumetric_distance = 64
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.119
 			volumetric_local_light_multiplier = 1
@@ -1378,7 +1378,7 @@ settings = {
 				0.5
 			]
 			volumetric_ambient_multiplier = 0.6834
-			volumetric_distance = 512
+			volumetric_distance = 64
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.05356
 			volumetric_local_light_multiplier = 1
