@@ -214265,19 +214265,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -53.291512
-				Y = 3.130249
-				Z = 83.941452
+				X = -83.487587
+				Y = 108.252831
+				Z = 93.374275
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.783676
-				X = -0.030298
-				Y = -0.023973
-				Z = -0.619967
+				W = -0.590053
+				X = 0.232506
+				Y = -0.283448
+				Z = 0.71933
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.444444
+			TranslationSpeed = 0.9999
 		}
 	}
 	Triggers = [
@@ -235344,46 +235344,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "133fd9f1-a6fe-58ab-b995-c8660c754d7a"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "town_veg_tree_medium_02_2"
-			OverridePoses = {
-			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 9.86072731018066
-				Y = 30.3777122497559
-				Z = 72.7490005493164
-			}
-			Rot = {
-				W = -0.866025030612946
-				X = 0
-				Y = 0
-				Z = 0.5
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
-		}
-		{
-			Cameras = {
-			}
 			Id = "3b4d2a13-b518-52a7-8c42-eed17b89b156"
 			Layer = "Default"
 			Lights = {
@@ -244139,7 +244099,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e16658dc-1286-47ae-a90f208b16e8c1c6"
+				smart_object_id = "e41a37d4-91c6-5c79-9e9b-0ce7e6a8ac02"
 			}
 			StoryOverridePoses = {
 			}
@@ -274781,7 +274741,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2ef7785c-939f-468d-917dbdb7d100d557"
+				smart_object_id = "a05240be-e951-5162-8cc4-0ffe85d8da3f"
 			}
 			StoryOverridePoses = {
 			}
@@ -278769,15 +278729,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -73.4110946655273
-				Y = 109.719787597656
-				Z = 89.4530029296875
+				X = -73.701248
+				Y = 109.581551
+				Z = 89.453003
 			}
 			Rot = {
-				W = -0.845606982707977
+				W = -0.845607
 				X = 0
 				Y = 0
-				Z = 0.533805012702942
+				Z = 0.533805
 			}
 			Scl = {
 				X = 1
@@ -278785,7 +278745,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4df11a94-0ec8-421c-a9b37168c917bff5"
+				smart_object_id = "be649292-d5ec-5132-a01f-e01016a58f05"
 			}
 			StoryOverridePoses = {
 			}
@@ -281606,7 +281566,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f392e6a6-3747-418e-ba0a2758781a5381"
+				smart_object_id = "73429ac7-6c64-53b8-bda5-182902cdfaf5"
 			}
 			StoryOverridePoses = {
 			}
@@ -281647,7 +281607,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "beedcdf1-1091-4869-a15420db83453788"
+				smart_object_id = "bcd91bc9-c545-5fb1-b232-6dd7fb9eaa25"
 			}
 			StoryOverridePoses = {
 			}
@@ -281688,7 +281648,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c423101b-8432-4350-a7ff1bec2633cf47"
+				smart_object_id = "33957d37-fcb4-5002-a1bc-7062e9c03fa1"
 			}
 			StoryOverridePoses = {
 			}
@@ -367898,6 +367858,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "2a036481-5d8c-41c4-9bbb-43d099df2c3c"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -367937,6 +367899,8 @@ editor_metadata = {
 			ScriptData = {
 				disable_ledge_collision = true
 				gwnavgenexcluded = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/vegetation/veg_dead_twigs/veg_dead_twigs_large_01"
 		}
@@ -367978,6 +367942,8 @@ editor_metadata = {
 				disable_ledge_collision = true
 				gwnavgenexcluded = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/vegetation/veg_dead_twigs/veg_dead_twigs_large_01"
 		}
 		{
@@ -368016,6 +367982,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				disable_ledge_collision = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/vegetation/veg_dead_twigs/veg_dead_twigs_large_01"
 		}
@@ -368056,6 +368024,8 @@ editor_metadata = {
 			ScriptData = {
 				disable_ledge_collision = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/vegetation/veg_dead_twigs/veg_dead_twigs_large_01"
 		}
 		{
@@ -368095,6 +368065,8 @@ editor_metadata = {
 			ScriptData = {
 				disable_ledge_collision = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/vegetation/veg_dead_twigs/veg_dead_twigs_large_01"
 		}
 		{
@@ -368133,6 +368105,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				disable_ledge_collision = true
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/vegetation/veg_dead_twigs/veg_dead_twigs_large_01"
 		}
@@ -368174,6 +368148,8 @@ editor_metadata = {
 				disable_ledge_collision = true
 				gwnavgenexcluded = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
 		}
 		{
@@ -368212,6 +368188,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "7b661f1b-d2ff-4e9c-8381-a7d1a88fb0da"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -368252,6 +368230,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "d8b4e30c-6991-4ade-8790-e2f003664196"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -368290,6 +368270,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "21a5d303-fdf9-43f5-a3fc-7bcb5554d8b3"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -368330,6 +368312,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "3c0c2ded-642a-408b-b569-3b98d09f17bf"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -368369,7 +368353,50 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "7589790b-140e-428c-8adc-86cd0aab3986"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "133fd9f1-a6fe-58ab-b995-c8660c754d7a"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "town_veg_tree_medium_02_2"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 9.86072731018066
+				Y = 30.3777122497559
+				Z = 72.7490005493164
+			}
+			Rot = {
+				W = -0.866025030612946
+				X = 0
+				Y = 0
+				Z = 0.5
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
 		}
 	]
 	Volumes = [
@@ -611795,36 +611822,6 @@ units = [
 		}
 		data = {
 		}
-		id = "133fd9f1-a6fe-58ab-b995-c8660c754d7a"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "town_veg_tree_medium_02_2"
-		pos = [
-			9.86072731018066
-			30.3777122497559
-			72.7490005493164
-		]
-		rot = [
-			0
-			0
-			0.5
-			-0.866025030612946
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "3b4d2a13-b518-52a7-8c42-eed17b89b156"
 		lights = {
 		}
@@ -618377,7 +618374,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e16658dc-1286-47ae-a90f208b16e8c1c6"
+			smart_object_id = "e41a37d4-91c6-5c79-9e9b-0ce7e6a8ac02"
 		}
 		id = "e41a37d4-91c6-5c79-9e9b-0ce7e6a8ac02"
 		lights = {
@@ -641453,7 +641450,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2ef7785c-939f-468d-917dbdb7d100d557"
+			smart_object_id = "a05240be-e951-5162-8cc4-0ffe85d8da3f"
 		}
 		id = "a05240be-e951-5162-8cc4-0ffe85d8da3f"
 		lights = {
@@ -644477,7 +644474,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4df11a94-0ec8-421c-a9b37168c917bff5"
+			smart_object_id = "be649292-d5ec-5132-a01f-e01016a58f05"
 		}
 		id = "be649292-d5ec-5132-a01f-e01016a58f05"
 		lights = {
@@ -644487,15 +644484,15 @@ units = [
 		}
 		name = "climb_unit_edge_290"
 		pos = [
-			-73.4110946655273
-			109.719787597656
-			89.4530029296875
+			-73.701248
+			109.581551
+			89.453003
 		]
 		rot = [
 			0
 			0
-			0.533805012702942
-			-0.845606982707977
+			0.533805
+			-0.845607
 		]
 		scl = [
 			1
@@ -646608,7 +646605,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f392e6a6-3747-418e-ba0a2758781a5381"
+			smart_object_id = "73429ac7-6c64-53b8-bda5-182902cdfaf5"
 		}
 		id = "73429ac7-6c64-53b8-bda5-182902cdfaf5"
 		lights = {
@@ -646639,7 +646636,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "beedcdf1-1091-4869-a15420db83453788"
+			smart_object_id = "bcd91bc9-c545-5fb1-b232-6dd7fb9eaa25"
 		}
 		id = "bcd91bc9-c545-5fb1-b232-6dd7fb9eaa25"
 		lights = {
@@ -646670,7 +646667,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c423101b-8432-4350-a7ff1bec2633cf47"
+			smart_object_id = "33957d37-fcb4-5002-a1bc-7062e9c03fa1"
 		}
 		id = "33957d37-fcb4-5002-a1bc-7062e9c03fa1"
 		lights = {
@@ -712080,6 +712077,37 @@ units = [
 			1
 		]
 		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+		}
+		id = "133fd9f1-a6fe-58ab-b995-c8660c754d7a"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "town_veg_tree_medium_02_2"
+		pos = [
+			9.86072731018066
+			30.3777122497559
+			72.7490005493164
+		]
+		rot = [
+			0
+			0
+			0.5
+			-0.866025030612946
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
 	}
 	{
 		cameras = {
