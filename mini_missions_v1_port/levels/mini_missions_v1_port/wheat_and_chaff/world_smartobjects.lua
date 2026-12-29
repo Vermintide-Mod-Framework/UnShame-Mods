@@ -2534,7 +2534,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 162,
+			smart_object_index = 164,
 			pos1 = {
 				[1] = 0.042074799537658691,
 				[2] = 66.784774780273438,
@@ -2557,7 +2557,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 163,
+			smart_object_index = 165,
 			pos1 = {
 				[1] = 0.87036454677581787,
 				[2] = 67.137702941894531,
@@ -2872,7 +2872,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 164,
+			smart_object_index = 169,
 			pos1 = {
 				[1] = -71.447441101074219,
 				[2] = 50.006679534912109,
@@ -2895,7 +2895,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 165,
+			smart_object_index = 170,
 			pos1 = {
 				[1] = -72.032974243164063,
 				[2] = 49.227508544921875,
@@ -2918,7 +2918,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 166,
+			smart_object_index = 171,
 			pos1 = {
 				[1] = -72.618507385253906,
 				[2] = 48.448341369628906,
@@ -3038,7 +3038,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 167,
+			smart_object_index = 172,
 			pos1 = {
 				[1] = -70.175834655761719,
 				[2] = 20.292556762695313,
@@ -3062,7 +3062,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 168,
+			smart_object_index = 173,
 			pos1 = {
 				[1] = -67.104248046875,
 				[2] = 14.114351272583008,
@@ -3086,7 +3086,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 169,
+			smart_object_index = 174,
 			pos1 = {
 				[1] = -66.385284423828125,
 				[2] = 14.274845123291016,
@@ -3110,7 +3110,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 170,
+			smart_object_index = 175,
 			pos1 = {
 				[1] = -65.666297912597656,
 				[2] = 14.435335159301758,
@@ -3134,7 +3134,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 171,
+			smart_object_index = 176,
 			pos1 = {
 				[1] = -65.933807373046875,
 				[2] = 14.11836051940918,
@@ -3158,7 +3158,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 172,
+			smart_object_index = 177,
 			pos1 = {
 				[1] = -65.887962341308594,
 				[2] = 15.021202087402344,
@@ -3182,7 +3182,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 173,
+			smart_object_index = 178,
 			pos1 = {
 				[1] = -65.842117309570313,
 				[2] = 15.924042701721191,
@@ -3206,7 +3206,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 174,
+			smart_object_index = 179,
 			pos1 = {
 				[1] = -65.796257019042969,
 				[2] = 16.826885223388672,
@@ -3230,7 +3230,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 175,
+			smart_object_index = 180,
 			pos1 = {
 				[1] = -65.750419616699219,
 				[2] = 17.729726791381836,
@@ -3254,7 +3254,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 176,
+			smart_object_index = 181,
 			pos1 = {
 				[1] = -65.704574584960938,
 				[2] = 18.632570266723633,
@@ -3278,7 +3278,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 177,
+			smart_object_index = 182,
 			pos1 = {
 				[1] = -65.658721923828125,
 				[2] = 19.535409927368164,
@@ -3302,7 +3302,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 178,
+			smart_object_index = 183,
 			pos1 = {
 				[1] = -65.612876892089844,
 				[2] = 20.438253402709961,
@@ -3325,7 +3325,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 179,
+			smart_object_index = 184,
 			pos1 = {
 				[1] = -74.051528930664063,
 				[2] = 17.813331604003906,
@@ -3483,7 +3483,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 180,
+			smart_object_index = 185,
 			pos1 = {
 				[1] = -83.62371826171875,
 				[2] = 24.989248275756836,
@@ -3506,7 +3506,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 181,
+			smart_object_index = 186,
 			pos1 = {
 				[1] = -82.594161987304688,
 				[2] = 24.761390686035156,
@@ -3529,7 +3529,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 182,
+			smart_object_index = 187,
 			pos1 = {
 				[1] = -81.59967041015625,
 				[2] = 24.866254806518555,
@@ -4223,7 +4223,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 185,
+			smart_object_index = 188,
 			pos1 = {
 				[1] = -15.292914390563965,
 				[2] = 80.448272705078125,
@@ -4247,7 +4247,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 186,
+			smart_object_index = 189,
 			pos1 = {
 				[1] = -14.396000862121582,
 				[2] = 80.76324462890625,
@@ -5837,7 +5837,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 192,
+			smart_object_index = 198,
 			pos1 = {
 				[1] = -110.05625152587891,
 				[2] = 96.388320922851563,
@@ -5860,7 +5860,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 193,
+			smart_object_index = 199,
 			pos1 = {
 				[1] = -109.58640289306641,
 				[2] = 95.792854309082031,
@@ -5883,7 +5883,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 194,
+			smart_object_index = 200,
 			pos1 = {
 				[1] = -109.11656951904297,
 				[2] = 95.197380065917969,
@@ -5907,7 +5907,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 195,
+			smart_object_index = 201,
 			pos1 = {
 				[1] = -108.646728515625,
 				[2] = 94.601913452148438,
@@ -6029,7 +6029,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 187,
+			smart_object_index = 166,
 			pos1 = {
 				[1] = -71.188377380371094,
 				[2] = 9.7346067428588867,
@@ -6053,7 +6053,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 188,
+			smart_object_index = 167,
 			pos1 = {
 				[1] = -71.180709838867188,
 				[2] = 9.2346649169921875,
@@ -6077,7 +6077,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 189,
+			smart_object_index = 168,
 			pos1 = {
 				[1] = -71.173042297363281,
 				[2] = 8.7347240447998047,
@@ -7495,7 +7495,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 183,
+			smart_object_index = 162,
 			pos1 = {
 				[1] = 11.739469528198242,
 				[2] = 116.67334747314453,
@@ -7518,7 +7518,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 184,
+			smart_object_index = 163,
 			pos1 = {
 				[1] = 12.526546478271484,
 				[2] = 116.61119079589844,
@@ -8439,7 +8439,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 207,
+			smart_object_index = 208,
 			pos1 = {
 				[1] = -22.99261474609375,
 				[2] = -21.167999267578125,
@@ -8462,7 +8462,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 208,
+			smart_object_index = 209,
 			pos1 = {
 				[1] = -23.970184326171875,
 				[2] = -21.065399169921875,
@@ -8485,7 +8485,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 209,
+			smart_object_index = 210,
 			pos1 = {
 				[1] = -24.947784423828125,
 				[2] = -20.96270751953125,
@@ -8888,7 +8888,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 210,
+			smart_object_index = 211,
 			pos1 = {
 				[1] = -47.701694488525391,
 				[2] = 0.36358380317687988,
@@ -8911,7 +8911,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 211,
+			smart_object_index = 212,
 			pos1 = {
 				[1] = -48.083908081054688,
 				[2] = 1.0940538644790649,
@@ -8934,7 +8934,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 212,
+			smart_object_index = 213,
 			pos1 = {
 				[1] = -48.466110229492188,
 				[2] = 1.8245234489440918,
@@ -8957,7 +8957,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 213,
+			smart_object_index = 214,
 			pos1 = {
 				[1] = -48.848320007324219,
 				[2] = 2.5549936294555664,
@@ -8983,7 +8983,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 214,
+			smart_object_index = 215,
 			pos1 = {
 				[1] = 16.094291687011719,
 				[2] = 88.578071594238281,
@@ -9007,7 +9007,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 215,
+			smart_object_index = 216,
 			pos1 = {
 				[1] = 16.004053115844727,
 				[2] = 87.594520568847656,
@@ -19273,7 +19273,7 @@ local smart_objects = {
 				scale = 0.87499964237213135,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 218,
+			smart_object_index = 207,
 			pos1 = {
 				[1] = -109.57136535644531,
 				[2] = 36.0203857421875,
@@ -25697,7 +25697,7 @@ local smart_objects = {
 				scale = 0.87499940395355225,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 196,
+			smart_object_index = 190,
 			pos1 = {
 				[1] = -43.789913177490234,
 				[2] = 102.85638427734375,
@@ -25715,7 +25715,7 @@ local smart_objects = {
 				scale = 0.87499940395355225,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 197,
+			smart_object_index = 191,
 			pos1 = {
 				[1] = -42.893966674804688,
 				[2] = 102.68318176269531,
@@ -25733,7 +25733,7 @@ local smart_objects = {
 				scale = 0.87499940395355225,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 198,
+			smart_object_index = 192,
 			pos1 = {
 				[1] = -41.998012542724609,
 				[2] = 102.50996398925781,
@@ -25751,7 +25751,7 @@ local smart_objects = {
 				scale = 0.87499940395355225,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 199,
+			smart_object_index = 193,
 			pos1 = {
 				[1] = -41.102066040039063,
 				[2] = 102.33676147460938,
@@ -25769,7 +25769,7 @@ local smart_objects = {
 				scale = 0.87499940395355225,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 200,
+			smart_object_index = 194,
 			pos1 = {
 				[1] = -40.206111907958984,
 				[2] = 102.16354370117188,
@@ -25787,7 +25787,7 @@ local smart_objects = {
 				scale = 0.87499940395355225,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 201,
+			smart_object_index = 195,
 			pos1 = {
 				[1] = -39.310157775878906,
 				[2] = 101.99033355712891,
@@ -26512,7 +26512,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 216,
+			smart_object_index = 217,
 			pos1 = {
 				[1] = -50.229030609130859,
 				[2] = 44.188602447509766,
@@ -26535,7 +26535,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 217,
+			smart_object_index = 218,
 			pos1 = {
 				[1] = -50.109630584716797,
 				[2] = 45.048820495605469,
@@ -28866,7 +28866,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 190,
+			smart_object_index = 196,
 			pos1 = {
 				[1] = 63.439472198486328,
 				[2] = 62.750007629394531,
@@ -28889,7 +28889,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 191,
+			smart_object_index = 197,
 			pos1 = {
 				[1] = 63.439476013183594,
 				[2] = 61.750007629394531,

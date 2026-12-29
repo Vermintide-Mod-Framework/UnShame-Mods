@@ -300,6 +300,9 @@ hand, and a Steam update of the Content undoes them.
 
 - Raster precision is 0.15. At 0.1 the spawn zones had 67,907 spawn positions, over the 65,536 constants LuaJIT allows
   in a file. At 0.15 they have 10,177. Vermintide 1's had 8,083.
+- After generating a nav mesh, save and reload the level before generating the spawn zones. The Path Generator loads the
+  compiled mesh as well as the new file, and the mesh is compiled when the level is saved. Otherwise the spawn zones
+  cover the old mesh too.
 - Without `world_spawn_zones.lua` the game stops loading the level with a Lua error ("Cant get .../world_spawn_zones",
   in `enemy_package_loader.lua`).
 - Some seedpoints were moved onto the nav mesh, and some beams widened, so that rats have nav on them.
@@ -877,7 +880,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The nav mesh is kept to the play area by 12 volumes of `volume_types/gwnavexclusivetagvolume` around it,
   `volume_nav_edge_exclusive_01` to `_12` (2026-12-29). They follow the outline of Vermintide 1's mesh. Without them the
   mesh covered the whole 600 m terrain and the spawn zones had 245,548 positions, too many for LuaJIT to compile.
-  Vermintide 1's had 35,377.
+  With them there are 42,550 at raster precision 0.1. Vermintide 1's had 35,377.
 - Vermintide 1's flow has three triggers twice, and their boxes name the second copy. `port_flow.py` gave them to nodes
   that don't exist, so three triggers did nothing. It now uses the first copy, and the level is fixed.
 - Units Vermintide 2 doesn't have are ported in `wheat_and_chaff/units`, named by their hashes.

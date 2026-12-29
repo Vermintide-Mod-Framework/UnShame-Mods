@@ -214265,16 +214265,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 0.230695
-				Y = 56.002243
-				Z = 106.872871
+				X = -28.644581
+				Y = 54.802925
+				Z = 96.117416
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.664964
-				X = 0.055227
-				Y = 0.061647
-				Z = -0.742275
+				W = -0.685952
+				X = 0.087143
+				Y = 0.091042
+				Z = -0.71665
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.9999
