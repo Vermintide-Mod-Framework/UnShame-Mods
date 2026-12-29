@@ -1,6 +1,6 @@
 common = {
 	input = {
-		filename = "levels/mini_missions_v1_port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_420da219"
+		filename = "levels/mini_missions_v1_port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_5b5ee287"
 	}
 	output = {
 		apply_processing = false

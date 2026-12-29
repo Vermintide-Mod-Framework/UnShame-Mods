@@ -138,6 +138,15 @@ Steps for one level:
 - `port_unit.py` can't read skinned units.
 - Vermintide 2's raw terrain images have their rows the other way along y than Vermintide 1's compiled samples.
   `port_terrain.py` turns the terrain north to south for that.
+- A terrain's blend map says which ground texture shows where. The end of Vermintide 1's compiled terrain unit names it,
+  and `port_terrain.py` takes it from there (2026-12-29).
+  - Before that, the blend map was made from the cells' ground types, read in the wrong order. The red layer was left
+    out, so the base showed there. Red and blue were also swapped: Vermintide 2's raw blend maps are blue, green, red
+    and alpha, though their `.texture` says `R8G8B8A8`.
+  - Well Watch's, Waterfront's and Black Powder's terrains, and Stromdorf's, still have such blend maps.
+  - Vermintide 1's base has a blend mask, slot `9933e9d8`, and Vermintide 2 has no slot for it. The blue layer's is
+    `e9c9c6d3`. Well Watch, Waterfront and Black Powder only have `9933e9d8`, and their base and blue layer have the
+    same texture.
 - Vermintide 2's terrain shader blends in a normal map called the large tile, even when the material has no texture for
   it. The ground is black then. `port_terrain.py` sets its strength to 0 when Vermintide 1's material has none.
 - `port_flow.py` leaves out a node that makes a particle effect the level doesn't have. A level with such a node
@@ -248,9 +257,7 @@ hand, and a Steam update of the Content undoes them.
 - The terrain is Vermintide 1's terrain unit `2a8e5fd329b60bd9`, at -8.00 0.75 -11.00. It is 128 by 128 samples over
   75 m. `port_terrain.py` made it `levels/mini_missions_v1_port/well_watch/terrain/well_watch_terrain`, with Vermintide
   2's three-layer terrain material (`shaders/honduras_terrain_3_blend`).
-- The terrain's blend map is made from the cells' physics materials, a layer a cell, so the layers' edges are softer
-  than painted. Which of the three blend masks is the red layer's and which the green's is not known. The cobblestone
-  one is the blue layer's.
+- The terrain's blend map is the old, wrong kind (see the terrain notes above).
 - The compiled terrain has no holes to carry over. No cell has PhysX's hole material, its samples' material bytes are 0
   to 3, and the flags after the samples are the same as in dwarf_fest's.
 - The scatter is all 20 pools, 2374 instances, in groups of the units they were painted on. 2149 are on the terrain.
@@ -875,8 +882,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
     lens dirt is lower than Against the Grain's.
   - The light shafts are multiplied by the fog's albedo and the sun, so their strength is lowered to match.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
-  `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
-  material and is left out.
+  `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. Its base is rock, the red layer is forest ground with roots and
+  stones, the green is moss and the blue is a dirt path. The base's blend mask is left out.
 - The nav mesh is kept to the play area by 12 volumes of `volume_types/gwnavexclusivetagvolume` around it,
   `volume_nav_edge_exclusive_01` to `_12` (2026-12-29). They follow the outline of Vermintide 1's mesh. Without them the
   mesh covered the whole 600 m terrain and the spawn zones had 245,548 positions, too many for LuaJIT to compile.
