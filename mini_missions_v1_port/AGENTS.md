@@ -881,8 +881,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `volume_nav_edge_exclusive_01` to `_12` (2026-12-29). They follow the outline of Vermintide 1's mesh. Without them the
   mesh covered the whole 600 m terrain and the spawn zones had 245,548 positions, too many for LuaJIT to compile.
   With them there are 42,550 at raster precision 0.1. Vermintide 1's had 35,377.
-- Vermintide 1's flow has three triggers twice, and their boxes name the second copy. `port_flow.py` gave them to nodes
-  that don't exist, so three triggers did nothing. It now uses the first copy, and the level is fixed.
+- In Vermintide 1's flow, a node can have several numbers. `port_flow.py` keeps the first, but Vermintide 1's tables can
+  name another. Three triggers lost their boxes this way, and two events their names, which became `00000000`
+  (2026-12-29). The events were a Level Loaded, which registers the sack spawners, volumes and sounds, and
+  `level_start_local_player_spawned`, which starts the intro. `port_flow.py` now looks at all of a node's numbers, and
+  the level is fixed. Black Powder's flow still has one such event, whose hash is `c65b061c`. Its name isn't known.
 - Units Vermintide 2 doesn't have are ported in `wheat_and_chaff/units`, named by their hashes.
   - Fence and wall pieces, all solid: `unit_8a52940e` x25, `unit_cb905301` x28, `unit_a9c34168` x11, `unit_99b819ab`
     x15 and `unit_764579f7`.

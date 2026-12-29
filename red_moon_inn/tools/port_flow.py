@@ -341,7 +341,9 @@ class FlowPort:
         node = {'Id': self.ids[k], 'Width': 160}
 
         if node_type == EVENT:
-            event = self.name(self.flow.events.get(k, 0))
+            # The table of events can name the node by another of its numbers
+            numbers = [k] + [alias for alias, original in self.alias.items() if original == k]
+            event = self.name(next((self.flow.events[n] for n in numbers if n in self.flow.events), 0))
 
             if event == 'level_loaded':
                 node['Class'] = 'Stingray.Flow.LevelLoaded'

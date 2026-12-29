@@ -8309,10 +8309,7 @@ editor_metadata = {
 				Width = 240
 			}
 			{
-				Class = "Stingray.Flow.ExternalEvent"
-				EventName = {
-					Value = "00000000"
-				}
+				Class = "Stingray.Flow.LevelLoaded"
 				Id = "6c860659-4a63-51b9-bf06-cd857e3df12b"
 				NodeLocation = {
 					X = 0
@@ -15573,7 +15570,7 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.ExternalEvent"
 				EventName = {
-					Value = "00000000"
+					Value = "level_start_local_player_spawned"
 				}
 				Id = "ce879a01-33df-5f6c-a110-4cc178716276"
 				NodeLocation = {
@@ -382300,10 +382297,7 @@ flow = {
 					}
 				]
 			}
-			type = "external_event"
-			variable_values = {
-				event_name = "00000000"
-			}
+			type = "level_loaded"
 		}
 		{
 			flow_nodes_resource = "global"
@@ -389015,7 +389009,7 @@ flow = {
 			}
 			type = "external_event"
 			variable_values = {
-				event_name = "00000000"
+				event_name = "level_start_local_player_spawned"
 			}
 		}
 		{
