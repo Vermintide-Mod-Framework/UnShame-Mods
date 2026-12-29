@@ -16532,7 +16532,7 @@ editor_metadata = {
 	]
 	GwNavGenSettings = {
 		altitudeTolerance = 0.5
-		cellSize = 20
+		cellSize = 3
 		consumeAllPrototypes = true
 		consumeGwNavGenExclusiveObjectSets = true
 		consumeGwNavGenObjectSets = true
@@ -16545,10 +16545,10 @@ editor_metadata = {
 		entityRadius = 0.379999995231628
 		generatedNavDataPath = "navigation\\levels\\mini_missions_v1_port\\wheat_and_chaff\\world"
 		minNavigableSurface = 0.5
-		rasterPrecision = 0.200000002980232
+		rasterPrecision = 0.100000001490116
 		slopeMax = 60
-		stepMax = 0.600000023841858
-		terrainSamplingInMeters = 10
+		stepMax = 0.5
+		terrainSamplingInMeters = 1
 	}
 	Layers = [
 		"Default"
@@ -214265,19 +214265,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -181.344925
-				Y = 127.127235
-				Z = 109.191231
+				X = -63.069324
+				Y = 6.636531
+				Z = 82.479736
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.523917
-				X = 0.045837
-				Y = -0.074129
-				Z = 0.847299
+				W = -0.804109
+				X = 0.323769
+				Y = -0.186224
+				Z = 0.462495
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 1.5
+			TranslationSpeed = 0.197531
 		}
 	}
 	Triggers = [
@@ -214863,7 +214863,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "e13d6f45-997b-4bc0-b9c50c204691b448"
-				smart_object_id = "e13d6f45-997b-4bc0-b9c50c204691b448"
+				smart_object_id = "3bcff0c3-d812-5459-acd0-bf9f18e7fdf4"
 			}
 			StoryOverridePoses = {
 			}
@@ -214905,7 +214905,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "2c9c5262-451f-4900-8a66f5d4464646db"
-				smart_object_id = "2c9c5262-451f-4900-8a66f5d4464646db"
+				smart_object_id = "6cdba4fa-bfad-510e-92fd-1e17e20a07ad"
 			}
 			StoryOverridePoses = {
 			}
@@ -215668,7 +215668,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f59984c6-0f8a-4f52-af1dcdb380a60700"
+				smart_object_id = "5f88c6ad-15b8-5cff-8e8c-9548d04cb8a6"
 			}
 			StoryOverridePoses = {
 			}
@@ -215709,7 +215709,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "857bb005-9f9b-4918-ba157bcef2ef6e47"
+				smart_object_id = "9e7fb342-b142-534c-a25d-512f1eeb92a1"
 			}
 			StoryOverridePoses = {
 			}
@@ -215750,7 +215750,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1a326bc3-6598-4bc9-9481fda3e1ffccc3"
+				smart_object_id = "5e6c8509-814d-5a6b-b5fd-f64e6f2c90df"
 			}
 			StoryOverridePoses = {
 			}
@@ -215911,7 +215911,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "072f081b-aef5-438d-a4611bfaa2f4d997"
+				smart_object_id = "56efbc8e-2f2d-5dfc-bab7-60147114493d"
 			}
 			StoryOverridePoses = {
 			}
@@ -215952,7 +215952,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5bba64bf-bac3-434b-90443abe2f8d5756"
+				smart_object_id = "23aa5ab9-ecab-5f12-845d-767ba089d40a"
 			}
 			StoryOverridePoses = {
 			}
@@ -215993,7 +215993,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1f20866a-34a0-47ba-be25cb4be840ce55"
+				smart_object_id = "f69e7cee-87c8-5a58-bcf6-0bc5626b91ea"
 			}
 			StoryOverridePoses = {
 			}
@@ -217738,7 +217738,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c2574225-8762-4e48-8dba99980c18fd73"
+				smart_object_id = "98c94c94-963d-5946-b62e-8f490531a410"
 			}
 			StoryOverridePoses = {
 			}
@@ -219380,7 +219380,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "48d586f2-cd31-4dd8-82161977f565b6d8"
+				smart_object_id = "1b1509c4-206e-5ff2-b50b-d619b636d622"
 			}
 			StoryOverridePoses = {
 			}
@@ -221622,7 +221622,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "2f493a03-71d2-4f1b-a2d1c4ecb6bd7d8f"
-				smart_object_id = "2f493a03-71d2-4f1b-a2d1c4ecb6bd7d8f"
+				smart_object_id = "8a6bc6a7-d891-52c6-be4f-17e89c0ebd8c"
 			}
 			StoryOverridePoses = {
 			}
@@ -223424,7 +223424,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "e9aa0201-f2a0-42b4-8f30271e528b82fd"
-				smart_object_id = "e9aa0201-f2a0-42b4-8f30271e528b82fd"
+				smart_object_id = "b7642352-8ade-5772-a752-04eade92a175"
 			}
 			StoryOverridePoses = {
 			}
@@ -223466,7 +223466,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "e46fa10a-1203-4856-a2795b039382b6c5"
-				smart_object_id = "e46fa10a-1203-4856-a2795b039382b6c5"
+				smart_object_id = "a4aedb87-915c-59b1-baf8-669d4ee3d440"
 			}
 			StoryOverridePoses = {
 			}
@@ -223908,7 +223908,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "39b22dc1-5c89-4dd5-97422fddea25b4f9"
-				smart_object_id = "39b22dc1-5c89-4dd5-97422fddea25b4f9"
+				smart_object_id = "62c934e4-1b50-5f09-92ce-3483f1ca539c"
 			}
 			StoryOverridePoses = {
 			}
@@ -223950,7 +223950,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "794caef2-0b85-4b28-bc2e4a2196fe61f7"
-				smart_object_id = "794caef2-0b85-4b28-bc2e4a2196fe61f7"
+				smart_object_id = "14164b8b-803f-5924-b0d2-76b35156fb8e"
 			}
 			StoryOverridePoses = {
 			}
@@ -224113,7 +224113,7 @@ editor_metadata = {
 				Z = 0.63123095035553
 			}
 			ScriptData = {
-				smart_object_id = "8c96a674-1eb9-4a61-a3aff99a426634be"
+				smart_object_id = "d4b99864-7c4a-56df-b922-d0e692d076f0"
 			}
 			StoryOverridePoses = {
 			}
@@ -224154,7 +224154,7 @@ editor_metadata = {
 				Z = 0.63123095035553
 			}
 			ScriptData = {
-				smart_object_id = "c7bb60f2-19ea-4c88-9515df333611b6c9"
+				smart_object_id = "fc47384b-8010-550a-a570-42a4c098225d"
 			}
 			StoryOverridePoses = {
 			}
@@ -224235,6 +224235,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "fd395824-dbff-59b7-a46d-17c70375475c"
 			}
 			StoryOverridePoses = {
 			}
@@ -225676,7 +225677,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "c4b7325f-4cb1-4b12-8bc0e9da317b2418"
-				smart_object_id = "c4b7325f-4cb1-4b12-8bc0e9da317b2418"
+				smart_object_id = "083c8a8d-b373-5b96-9548-38e3b73ea34f"
 			}
 			StoryOverridePoses = {
 			}
@@ -226717,7 +226718,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5a1068cf-0e99-4622-af868a8129b6f2da"
+				smart_object_id = "f78ea91e-cd27-5835-988d-4147ee154e42"
 			}
 			StoryOverridePoses = {
 			}
@@ -226798,7 +226799,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a7c8e22e-4ec8-4b6b-8b70fa9ee94922a3"
+				smart_object_id = "d582be31-b29d-51b7-adb5-31292b37f582"
 			}
 			StoryOverridePoses = {
 			}
@@ -227279,7 +227280,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "18ee1243-1ec3-4d31-88145445f1819a4f"
+				smart_object_id = "7300b177-6b2c-5759-b85f-8c45c8730668"
 			}
 			StoryOverridePoses = {
 			}
@@ -227760,7 +227761,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "61dd2872-7c72-4457-a0a9487545372a35"
+				smart_object_id = "bba72e48-efe3-556b-8ec9-f0519faa4e35"
 			}
 			StoryOverridePoses = {
 			}
@@ -227801,7 +227802,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "997af2c6-2a10-42e9-96c41acf91d7fe10"
+				smart_object_id = "0497a741-1546-5d5f-b5c2-54cd75b46749"
 			}
 			StoryOverridePoses = {
 			}
@@ -227842,7 +227843,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1a3369f6-6279-4991-872a11d2fad599e4"
+				smart_object_id = "f1a065ef-e0d7-5a39-a70b-9a35bd36642d"
 			}
 			StoryOverridePoses = {
 			}
@@ -227963,7 +227964,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "26a9d6a0-908f-49ed-a990e579599c6a17"
+				smart_object_id = "770d91b1-39c2-5670-acc5-2e8d5af0ff16"
 			}
 			StoryOverridePoses = {
 			}
@@ -229565,7 +229566,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "ecce1496-f047-4be4-8872c0f83ad04f92"
-				smart_object_id = "ecce1496-f047-4be4-8872c0f83ad04f92"
+				smart_object_id = "51e19da3-8c7a-5d5a-8efa-3b8c9cd878be"
 			}
 			StoryOverridePoses = {
 			}
@@ -230167,7 +230168,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "a2da885d-d51c-412d-8c8ddf910e6b2b63"
-				smart_object_id = "a2da885d-d51c-412d-8c8ddf910e6b2b63"
+				smart_object_id = "2b3bd357-30a4-5a9f-9468-56c98af38ee0"
 			}
 			StoryOverridePoses = {
 			}
@@ -231369,7 +231370,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "d3de2769-5b70-4f7f-9332350ffe6fc92b"
-				smart_object_id = "d3de2769-5b70-4f7f-9332350ffe6fc92b"
+				smart_object_id = "e7c0c207-b7d6-5e54-bade-2749b3609e75"
 			}
 			StoryOverridePoses = {
 			}
@@ -231971,7 +231972,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "e8b5c3bc-0fea-4f01-8508bca2984431f1"
-				smart_object_id = "e8b5c3bc-0fea-4f01-8508bca2984431f1"
+				smart_object_id = "18ae381e-0c85-5bf4-b66a-2c8a7c144cba"
 			}
 			StoryOverridePoses = {
 			}
@@ -233932,7 +233933,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "369f6590-c5de-4d88-929c586d8ae1f585"
+				smart_object_id = "6ea5e9b8-9ce3-56a5-9954-6356fcc8b4b7"
 			}
 			StoryOverridePoses = {
 			}
@@ -233973,7 +233974,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "385fefd8-20b1-4b98-8b4506a463ee1d75"
+				smart_object_id = "2d55d405-a49e-5f66-8ed3-14f90d8c2ae0"
 			}
 			StoryOverridePoses = {
 			}
@@ -234014,7 +234015,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0be0f3b3-de95-4193-8b142d0fd7fa5d27"
+				smart_object_id = "0ab3c9b4-4916-5f5b-8f90-1e8edacb3b13"
 			}
 			StoryOverridePoses = {
 			}
@@ -237135,7 +237136,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "91641131-ac77-4504-99a0b8524650d246"
+				smart_object_id = "6b9cc450-c0da-5f91-8429-7359f1946f5d"
 			}
 			StoryOverridePoses = {
 			}
@@ -237299,7 +237300,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e54bb20a-85cc-423e-97b831613b28bce6"
+				smart_object_id = "c5ef136b-de39-5cf2-96a3-b06df287ced9"
 			}
 			StoryOverridePoses = {
 			}
@@ -238541,7 +238542,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "acedc782-7477-4b8b-b1200f0c217b2fe8"
-				smart_object_id = "acedc782-7477-4b8b-b1200f0c217b2fe8"
+				smart_object_id = "f1a595a9-379c-5bbc-b3fe-d49ee6d28e47"
 			}
 			StoryOverridePoses = {
 			}
@@ -238703,7 +238704,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "a3f40fe8-00f5-4587-99ffa81359fcaea8"
-				smart_object_id = "a3f40fe8-00f5-4587-99ffa81359fcaea8"
+				smart_object_id = "a2a142d3-e073-5e22-ab50-75ea32661c16"
 			}
 			StoryOverridePoses = {
 			}
@@ -239388,7 +239389,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "29d22ae9-540d-42ba-a8a6fcf297c34f28"
-				smart_object_id = "29d22ae9-540d-42ba-a8a6fcf297c34f28"
+				smart_object_id = "042bb0c6-135f-5c9a-8846-59e25b261ab2"
 			}
 			StoryOverridePoses = {
 			}
@@ -239470,7 +239471,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "b2236815-6126-4cb2-9bef1286d848fa68"
-				smart_object_id = "b2236815-6126-4cb2-9bef1286d848fa68"
+				smart_object_id = "640ed598-d28f-5c57-96cf-fcf657a3c1dd"
 			}
 			StoryOverridePoses = {
 			}
@@ -239596,7 +239597,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "e740c304-9ce6-4d84-b71e2e5127668357"
-				smart_object_id = "e740c304-9ce6-4d84-b71e2e5127668357"
+				smart_object_id = "72f573ac-95a7-551e-bed9-74cf0e2f42a3"
 			}
 			StoryOverridePoses = {
 			}
@@ -239638,7 +239639,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "fd4c5c12-61df-48b0-bc0b0897fe442c0d"
-				smart_object_id = "fd4c5c12-61df-48b0-bc0b0897fe442c0d"
+				smart_object_id = "651e8101-9d3b-5d86-bae6-d6d381dcb651"
 			}
 			StoryOverridePoses = {
 			}
@@ -242968,7 +242969,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b5881f67-bbbc-4618-94f23d028f58be32"
+				smart_object_id = "397102c5-8184-5a8f-a91e-c76636ecb059"
 			}
 			StoryOverridePoses = {
 			}
@@ -243974,7 +243975,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "29d22ae9-540d-42ba-a8a6fcf297c34f28"
-				smart_object_id = "041fab99-e448-4df8-9176040dd356f732"
+				smart_object_id = "fbc6da58-9e14-53e5-bdba-4df8ffd06948"
 			}
 			StoryOverridePoses = {
 			}
@@ -244015,7 +244016,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e82d96ca-b435-4d7d-8ba686185a22e5a7"
+				smart_object_id = "8239d6a6-3e21-51c9-b4ab-baad24eff513"
 			}
 			StoryOverridePoses = {
 			}
@@ -244097,7 +244098,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fea2b200-e2d3-45fb-97854afc2c2f119c"
+				smart_object_id = "1e9aaed8-176f-5b09-a438-03c2a75a9e6e"
 			}
 			StoryOverridePoses = {
 			}
@@ -244220,7 +244221,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4e6aac17-1d17-4071-b889-0780830ddfb1"
+				smart_object_id = "3fb4c19f-c618-54a2-93a5-24d6779cc656"
 			}
 			StoryOverridePoses = {
 			}
@@ -244302,7 +244303,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c18aa97c-ac93-45b3-8f61652780563236"
+				smart_object_id = "d7ce6aca-aea5-52f6-a894-b585ff3409c7"
 			}
 			StoryOverridePoses = {
 			}
@@ -244343,7 +244344,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "94c916e4-d82f-4b00-9a97-8848f67f8e8e"
+				smart_object_id = "16a06bfe-a582-5c8a-8f5d-14b3504da279"
 			}
 			StoryOverridePoses = {
 			}
@@ -244384,7 +244385,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7e5e43f5-419f-4e86-ad8fb6992c51762c"
+				smart_object_id = "0ad66572-6408-553a-98e1-ff53fe68aa30"
 			}
 			StoryOverridePoses = {
 			}
@@ -244507,7 +244508,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				ledge_id = "dfeeb72f-7480-4466-a47944126b6643ec"
-				smart_object_id = "927bd554-c5d5-4040-9672cff65e8b03a2"
+				smart_object_id = "243a9ede-3f77-5cd1-9c58-c1b9c0f34179"
 			}
 			StoryOverridePoses = {
 			}
@@ -244668,7 +244669,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "298447e7-c820-4a70-b6e0-fef3fc7f5603"
+				smart_object_id = "b96eaf13-0a5e-58f8-963e-639d0d417c8c"
 			}
 			StoryOverridePoses = {
 			}
@@ -244709,7 +244710,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "53291df8-4c94-4f08-b9c6-101216a62735"
+				smart_object_id = "2a1e2cea-8abe-56aa-8a9b-296bc2272a6a"
 			}
 			StoryOverridePoses = {
 			}
@@ -244750,7 +244751,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "46a725a2-d13b-4b3d-b782-57a69858c361"
+				smart_object_id = "754779ef-d3ab-5f8e-96d8-72f264e7c782"
 			}
 			StoryOverridePoses = {
 			}
@@ -245323,7 +245324,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "3af334f5-3b20-423f-b2489f918bc2c95c"
+				smart_object_id = "ed3bed7e-6fe4-552b-96b4-609176799093"
 			}
 			StoryOverridePoses = {
 			}
@@ -245724,7 +245725,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9d1d1972-5f54-4e47-814a48af92b96353"
+				smart_object_id = "69a5cd39-e8f8-5c6d-8fe3-ef4331d5545b"
 			}
 			StoryOverridePoses = {
 			}
@@ -245765,7 +245766,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2ea004c7-7e96-4d5c-bb71a5109b9a09d7"
+				smart_object_id = "2ce0e450-d102-51bd-b444-fdcd2efb2045"
 			}
 			StoryOverridePoses = {
 			}
@@ -245806,7 +245807,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4a0fa8ac-3890-4ab6-8ec5a4e2ed5c83d9"
+				smart_object_id = "f9a3bd67-96bb-5ad8-85aa-59a7874b4ae2"
 			}
 			StoryOverridePoses = {
 			}
@@ -253277,7 +253278,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "cbd5d09f-ccac-41b7-8910ed74506449e8"
+				smart_object_id = "363cbb1a-3a26-593a-9cbe-597f0f06ebd9"
 			}
 			StoryOverridePoses = {
 			}
@@ -253358,7 +253359,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0e9db1ff-8e8a-4217-906b308ace90c8d5"
+				smart_object_id = "d4c2c3e0-fa9c-5150-885f-2e7c6e9f385c"
 			}
 			StoryOverridePoses = {
 			}
@@ -253399,7 +253400,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fdad531f-b170-4be9-b8971c0ca36592b0"
+				smart_object_id = "9e7b019f-f683-5700-b3e3-34646eed7ce6"
 			}
 			StoryOverridePoses = {
 			}
@@ -253522,7 +253523,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b665276b-5e65-42f9-ab53891c8a83f226"
+				smart_object_id = "6be4684c-1ec7-5eef-9062-2a7cb2aa4bfa"
 			}
 			StoryOverridePoses = {
 			}
@@ -253563,7 +253564,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a962c910-361f-4318-b40cb21a2bae0428"
+				smart_object_id = "341d6f33-c487-511f-8091-89fe58620557"
 			}
 			StoryOverridePoses = {
 			}
@@ -253645,7 +253646,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7038a812-fea8-4e84-b0f25c85f850aaae"
+				smart_object_id = "b44375e3-3dc9-5793-a419-2619be0a08bc"
 			}
 			StoryOverridePoses = {
 			}
@@ -253686,7 +253687,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "396f6322-46ce-45f0-a5fa1086f9d33d99"
+				smart_object_id = "a0297f80-48a5-5393-99e7-722696dfe7e4"
 			}
 			StoryOverridePoses = {
 			}
@@ -253727,7 +253728,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "59c05498-c37e-41f9-899a85c48fc42953"
+				smart_object_id = "6c292992-96b9-59d1-957c-296482d314fc"
 			}
 			StoryOverridePoses = {
 			}
@@ -253768,7 +253769,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b4e6f80f-e355-48ed-90d033a246e4443d"
+				smart_object_id = "b126de25-9000-5243-977b-d985812f5df4"
 			}
 			StoryOverridePoses = {
 			}
@@ -253930,7 +253931,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d1167bb2-5a20-46f3-a3412bcba97e7ef0"
+				smart_object_id = "ecece451-395f-5ddf-82d6-9454955d495d"
 			}
 			StoryOverridePoses = {
 			}
@@ -253971,7 +253972,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "59c05498-c37e-41f9-899a85c48fc42953"
+				smart_object_id = "8b3e85eb-4e08-5ed0-833f-7842ed371443"
 			}
 			StoryOverridePoses = {
 			}
@@ -254012,7 +254013,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6d1a9356-8a1a-43e0-89aa56a30101e0ba"
+				smart_object_id = "d607c811-f748-5a91-a026-d94d9c2ebc51"
 			}
 			StoryOverridePoses = {
 			}
@@ -254053,7 +254054,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2a4c8982-e7d0-4bd5-a60b67c16057342e"
+				smart_object_id = "a5f4a552-65c6-579d-bf29-d57f47726d57"
 			}
 			StoryOverridePoses = {
 			}
@@ -254135,7 +254136,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "624650d1-7b5d-4ce0-b17e06973021fef1"
+				smart_object_id = "5a27f255-3b70-55d3-bba4-da1bace88f86"
 			}
 			StoryOverridePoses = {
 			}
@@ -254217,7 +254218,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9ce416c2-c729-4151-a387bb5c59e98d0b"
+				smart_object_id = "12d7f1f9-1673-5e94-8150-8630a2cb3961"
 			}
 			StoryOverridePoses = {
 			}
@@ -254258,7 +254259,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fa5745b8-77fb-401c-a4b01d17d7253448"
+				smart_object_id = "e1a15d69-fd44-5926-8502-33db4058f68a"
 			}
 			StoryOverridePoses = {
 			}
@@ -254340,7 +254341,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "21072940-1e69-4721-a2a1d0fc4ded80f6"
+				smart_object_id = "da166f60-e1eb-5e99-9e1a-6c211cd718e9"
 			}
 			StoryOverridePoses = {
 			}
@@ -254422,7 +254423,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "79b21e00-c022-492c-bde23a7a8d3f1b4e"
+				smart_object_id = "fdd33b69-d65a-5b95-9e66-ad9e8af00752"
 			}
 			StoryOverridePoses = {
 			}
@@ -254463,7 +254464,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d6ea629b-87d4-4f28-9c9c8bf0f86293b1"
+				smart_object_id = "fd3c56b4-b936-5d1a-b884-28b2f13d44e2"
 			}
 			StoryOverridePoses = {
 			}
@@ -254504,7 +254505,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "389fdcd5-6a9c-4135-bf1ccdf4929d72a4"
+				smart_object_id = "d618dd63-d7e6-560d-933f-38ba027223b7"
 			}
 			StoryOverridePoses = {
 			}
@@ -254545,7 +254546,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f7bc94a2-0181-46d2-89f47c94a2e961ae"
+				smart_object_id = "e4032de3-f0fe-58ff-9a00-478a1c23a2f3"
 			}
 			StoryOverridePoses = {
 			}
@@ -254586,7 +254587,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "caf39c2b-d2b9-4d95-ae97a1da1cb9895c"
+				smart_object_id = "a4620601-3391-554b-9818-e9e4f4ef4c2d"
 			}
 			StoryOverridePoses = {
 			}
@@ -254627,7 +254628,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1f0429fd-bf8f-461d-989d1a2945f8a6a3"
+				smart_object_id = "8ac4b9df-6620-5599-a8da-c14e8b32541c"
 			}
 			StoryOverridePoses = {
 			}
@@ -254709,7 +254710,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2ab898cf-3812-4ad9-811f57d60d5193bd"
+				smart_object_id = "88cec16c-e755-5980-ba4a-b9899c016ba6"
 			}
 			StoryOverridePoses = {
 			}
@@ -254750,7 +254751,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9d919d0d-fc4e-4410-a30e806349392bee"
+				smart_object_id = "896e84bd-41f1-5b22-9b75-d856d4384843"
 			}
 			StoryOverridePoses = {
 			}
@@ -254832,7 +254833,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "356c2d57-428f-4011-939238fdcff3cfae"
+				smart_object_id = "a2cba8d7-48da-5981-86e7-1b48b88c6336"
 			}
 			StoryOverridePoses = {
 			}
@@ -254873,7 +254874,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "3698c13c-e565-4146-b8b11b3ce01b638e"
+				smart_object_id = "4a38b2b7-975d-5d08-b037-37eeaebc3e2e"
 			}
 			StoryOverridePoses = {
 			}
@@ -254914,7 +254915,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "682fafbd-e48f-43f6-8b09dba0611d094b"
+				smart_object_id = "a60754af-c362-5c36-9d74-e1e89c9d33a8"
 			}
 			StoryOverridePoses = {
 			}
@@ -254955,7 +254956,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "27908ea2-047c-407b-99a852dd81d233e7"
+				smart_object_id = "a518978e-2ded-5cc5-af46-d7d7b5b49597"
 			}
 			StoryOverridePoses = {
 			}
@@ -254996,7 +254997,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ebc619e7-1622-40c6-b697a1140621c914"
+				smart_object_id = "a885ba4b-3f6b-5ae3-a568-20cb7322e5c5"
 			}
 			StoryOverridePoses = {
 			}
@@ -255037,7 +255038,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "efe2ff51-b521-4b62-9782f62e665ccc1d"
+				smart_object_id = "5d2c38a1-e6c7-53f8-b40a-a169c46c3351"
 			}
 			StoryOverridePoses = {
 			}
@@ -255078,7 +255079,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "527fae82-9033-4c49-b44a85f14be604ad"
+				smart_object_id = "4170a0f8-43bd-51b8-97e4-e1dffa21ff96"
 			}
 			StoryOverridePoses = {
 			}
@@ -255160,7 +255161,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "bdd4203d-c2a9-454f-9c178b48ba248aae"
+				smart_object_id = "227a3607-9bb8-5f4d-a0f3-7c0f4595c984"
 			}
 			StoryOverridePoses = {
 			}
@@ -255201,7 +255202,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "3a0562bd-91a6-4b1f-a62365ca96792823"
+				smart_object_id = "f69b1693-d7d8-53ab-9bce-0d4c121d6faf"
 			}
 			StoryOverridePoses = {
 			}
@@ -255282,7 +255283,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "92ee5a37-4a7d-4d91-84f4d355750b5a78"
+				smart_object_id = "349a8802-0bae-525c-af1f-b9442c407122"
 			}
 			StoryOverridePoses = {
 			}
@@ -255323,7 +255324,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7a234982-35ad-470b-9ed00c93d70cd9bd"
+				smart_object_id = "0b525442-3549-541f-a81c-0e3de314d34e"
 			}
 			StoryOverridePoses = {
 			}
@@ -255364,7 +255365,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "97a0db2f-3636-4b4d-a65efc25243cfc96"
+				smart_object_id = "89ea51ce-a5a5-5563-af84-81f08760b0af"
 			}
 			StoryOverridePoses = {
 			}
@@ -255405,7 +255406,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9601fed4-e63a-45bc-9472e2332e63506f"
+				smart_object_id = "fae5ca1b-8813-52b4-b8af-d0398f205786"
 			}
 			StoryOverridePoses = {
 			}
@@ -255526,7 +255527,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "525b9dcb-61d7-410f-a1ef03dbae11a6fe"
+				smart_object_id = "5f82a6b1-5c15-5d09-8650-2da0c5d8cb66"
 			}
 			StoryOverridePoses = {
 			}
@@ -255567,7 +255568,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5f77ab99-149c-4667-b3dcea20e0b576ad"
+				smart_object_id = "6e274284-5d1c-5356-8468-5ff7c4fca059"
 			}
 			StoryOverridePoses = {
 			}
@@ -255608,7 +255609,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "59167be9-cd42-4691-878b2412545ba53e"
+				smart_object_id = "0d5f2db9-55d1-5335-9497-78fba8a70e5b"
 			}
 			StoryOverridePoses = {
 			}
@@ -255649,7 +255650,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0e2e167f-38e8-4c9e-982c3ce80c6a291c"
+				smart_object_id = "e595397d-3ac5-54da-8449-e030f8dd4973"
 			}
 			StoryOverridePoses = {
 			}
@@ -255715,23 +255716,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -58.0707969665527
-				Y = 4.20504283905029
-				Z = 77.7169647216797
+				X = -58.070797
+				Y = 4.101898
+				Z = 77.716965
 			}
 			Rot = {
-				W = -0.961163997650146
+				W = -0.961164
 				X = 0
 				Y = 0
-				Z = 0.275977998971939
+				Z = 0.275978
 			}
 			Scl = {
-				X = 1.37778699398041
+				X = 1.377787
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ac4fad52-468f-40ec-9cbe79ad42e768f5"
+				smart_object_id = "080dca95-eb78-5323-a97c-b9dca1a7feb9"
 			}
 			StoryOverridePoses = {
 			}
@@ -255772,7 +255773,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ce3af3c7-5f23-48b0-83d869166e2a4abb"
+				smart_object_id = "d712178b-9ba6-5ec1-acc4-538e0a8afe6d"
 			}
 			StoryOverridePoses = {
 			}
@@ -255813,7 +255814,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "806768a8-326b-4891-8358d2b6fbdbbfbd"
+				smart_object_id = "68e4c1b7-d518-5060-a65c-0c44a1e505b9"
 			}
 			StoryOverridePoses = {
 			}
@@ -256018,7 +256019,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "88a8393f-6084-4530-9f2245425d994f0a"
+				smart_object_id = "b98bc7f7-aa98-5307-b8f1-ecb0d0330a49"
 			}
 			StoryOverridePoses = {
 			}
@@ -256059,7 +256060,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8e878d2a-fc30-4a1f-b8f8ef3f74bfad34"
+				smart_object_id = "ef934d62-ddf6-5a44-88c1-0a679ac505b1"
 			}
 			StoryOverridePoses = {
 			}
@@ -256180,7 +256181,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fe0ddca3-eaa3-481d-93fe-939e21445e83"
+				smart_object_id = "2d1651cd-5f5d-5d68-8780-7bd4adb13c17"
 			}
 			StoryOverridePoses = {
 			}
@@ -256221,7 +256222,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6634b51c-1255-47da-9c0d-fc916b9a9381"
+				smart_object_id = "6d162ddb-2a3b-5b5c-9ed6-49a55a57784b"
 			}
 			StoryOverridePoses = {
 			}
@@ -256262,7 +256263,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5978514e-e6b2-4dbe-9de5-3c96fb37bdfd"
+				smart_object_id = "6695aed4-0521-55d1-ab5e-77e6a7d2173a"
 			}
 			StoryOverridePoses = {
 			}
@@ -256303,7 +256304,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a53c6ece-3cd5-427b-ab55-25bb52e4e48f"
+				smart_object_id = "c091dc31-615c-5042-81c7-a540e321193e"
 			}
 			StoryOverridePoses = {
 			}
@@ -256344,7 +256345,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c47435e5-07ab-4eb2-a0d64b8a5575fd0d"
+				smart_object_id = "886b58a9-bfee-5e91-be7c-f45db0df1599"
 			}
 			StoryOverridePoses = {
 			}
@@ -256425,7 +256426,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5b6b116d-9614-45b1-bc8f8234252ed7f3"
+				smart_object_id = "46aeae52-16a9-53c8-b01e-57d3731f3ce0"
 			}
 			StoryOverridePoses = {
 			}
@@ -256506,7 +256507,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "26344306-a9de-4f8e-9a2d80aa8ee0f4fd"
+				smart_object_id = "7a011945-e1d8-598f-9402-19fa402e07be"
 			}
 			StoryOverridePoses = {
 			}
@@ -256547,7 +256548,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e884dc07-e12f-4451-ad52fdffd0abdf52"
+				smart_object_id = "5b9a6a71-aacc-52ff-b0d7-01a410d0115a"
 			}
 			StoryOverridePoses = {
 			}
@@ -256588,7 +256589,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "360939c5-5605-483c-ba4c1ae69907737b"
+				smart_object_id = "8fd61bee-1b8d-5b26-aa99-e12cc3aea332"
 			}
 			StoryOverridePoses = {
 			}
@@ -256670,7 +256671,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a70769de-334e-49ce-a42f7d2874e361e2"
+				smart_object_id = "2473dd22-3d07-54b5-825b-6801b6a2bb45"
 			}
 			StoryOverridePoses = {
 			}
@@ -256752,7 +256753,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "605c2580-9134-4835-9d1fde11cafd7cac"
+				smart_object_id = "fbb19577-e253-5495-bb15-ee809f78d634"
 			}
 			StoryOverridePoses = {
 			}
@@ -256793,7 +256794,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c7db0896-2252-4ec4-a2ab8a734e4f6b13"
+				smart_object_id = "cc2409c1-13a7-5388-a76d-0d876d0851c5"
 			}
 			StoryOverridePoses = {
 			}
@@ -256834,7 +256835,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "524721f1-d0e1-4cf2-b59ef28ff7f2c07f"
+				smart_object_id = "fd39d94e-ba96-5f9b-83c7-7f9a0f781845"
 			}
 			StoryOverridePoses = {
 			}
@@ -256875,7 +256876,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4467fb81-8c47-4026-be1ac9b552880379"
+				smart_object_id = "d716e5da-b46a-5cda-8ead-c054b915787a"
 			}
 			StoryOverridePoses = {
 			}
@@ -256916,7 +256917,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c2d1695d-96b5-4c56-9cffda6f7466dd6a"
+				smart_object_id = "dc44bec1-b977-5607-9ec5-440e8451185e"
 			}
 			StoryOverridePoses = {
 			}
@@ -256957,7 +256958,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ab5c9f7c-1764-470d-a1a1345df29a6abf"
+				smart_object_id = "b0d0463b-1a8c-56d5-93cb-d4e4b716d3d3"
 			}
 			StoryOverridePoses = {
 			}
@@ -256998,7 +256999,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "51a87457-9d1f-4ce1-a0bd1900d2a2e7ea"
+				smart_object_id = "c26b0fea-1000-5393-9848-7ae0ff5474bd"
 			}
 			StoryOverridePoses = {
 			}
@@ -257080,7 +257081,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d75f0b3b-2743-4f94-bc5ba7635858bf4b"
+				smart_object_id = "cc5233e9-e6a0-54be-8284-918c2c704d54"
 			}
 			StoryOverridePoses = {
 			}
@@ -257162,7 +257163,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b1c5b2a4-5f21-43a3-bd7408e975f98343"
+				smart_object_id = "07b337e7-fc79-547d-9d9b-b40502ca3641"
 			}
 			StoryOverridePoses = {
 			}
@@ -257244,7 +257245,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2515074c-adb6-4d83-bc220693b1cc7462"
+				smart_object_id = "a16053d9-2338-54fb-8ae1-5fad0f9d295f"
 			}
 			StoryOverridePoses = {
 			}
@@ -257285,7 +257286,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5ee70a7c-20a3-46f4-9091acacfeb847dd"
+				smart_object_id = "dbb2321c-1c23-50cb-996c-78ea91fb6a79"
 			}
 			StoryOverridePoses = {
 			}
@@ -257326,7 +257327,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b5864621-5963-40cf-a89090918a1c80e9"
+				smart_object_id = "64054800-a949-5f0f-a9e9-23c5741b1520"
 			}
 			StoryOverridePoses = {
 			}
@@ -257449,7 +257450,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a5959258-9df4-4898-b286e6dc11e8bb1a"
+				smart_object_id = "683c7ae7-7a91-539a-af85-16db03c022f9"
 			}
 			StoryOverridePoses = {
 			}
@@ -257490,7 +257491,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "89e0f204-fa7b-4d69-a22e600a70c4236b"
+				smart_object_id = "8063dd46-ff50-54f5-a8dc-a8b6dd2d6fa7"
 			}
 			StoryOverridePoses = {
 			}
@@ -257571,7 +257572,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "59fc1ac6-e8c0-4d6f-b277635c003adf8a"
+				smart_object_id = "ae755f36-0678-5cbb-aeaf-bff4509ce4b5"
 			}
 			StoryOverridePoses = {
 			}
@@ -257653,7 +257654,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8e764277-b224-4502-aa7d063ec09168c3"
+				smart_object_id = "b03644b3-5634-5150-8d27-c7b289868520"
 			}
 			StoryOverridePoses = {
 			}
@@ -257694,7 +257695,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6a94fe74-1401-4d7d-a36f1fc62a897fac"
+				smart_object_id = "789b2d2c-d631-5c6d-b32c-c470389fa02d"
 			}
 			StoryOverridePoses = {
 			}
@@ -257735,7 +257736,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "cb866a7f-264f-4fbf-b2253843d41824c6"
+				smart_object_id = "08a613e3-a8d7-54bc-afc2-369163b5d360"
 			}
 			StoryOverridePoses = {
 			}
@@ -257817,7 +257818,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1c1e2749-5c8b-4db5-a9c07f62f13f0e06"
+				smart_object_id = "0f757088-988a-5bd3-970b-7842cb369474"
 			}
 			StoryOverridePoses = {
 			}
@@ -257899,7 +257900,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b211c5e5-68fc-4988-95d3baefe6257a95"
+				smart_object_id = "41f7d238-887e-5f05-a502-1bcb5f93cf64"
 			}
 			StoryOverridePoses = {
 			}
@@ -257980,7 +257981,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "aef4dc4f-0448-4fdd-b044a2d1d09c0b55"
+				smart_object_id = "3f9f90e3-4e16-5ee4-bc8e-24f4c7e2dbbc"
 			}
 			StoryOverridePoses = {
 			}
@@ -260701,7 +260702,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c8286aa1-68e6-468d-9b7b59d4622877d7"
+				smart_object_id = "b45cc7a6-1603-5cfa-920c-eec8540111cc"
 			}
 			StoryOverridePoses = {
 			}
@@ -260742,7 +260743,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c320a2f0-5a50-498d-b339-017ff45bd87f"
+				smart_object_id = "cdd9975c-6579-50a4-82bb-424a22cc2c45"
 			}
 			StoryOverridePoses = {
 			}
@@ -260783,7 +260784,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "dbda90ab-9201-46d5-bdec1209f4833c8f"
+				smart_object_id = "f6809b53-abea-5630-ae21-615d90478c16"
 			}
 			StoryOverridePoses = {
 			}
@@ -260824,7 +260825,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "784d6a49-144e-490c-8aef24f8d0afe6a5"
+				smart_object_id = "3858140f-b9c3-58fd-995e-fb02dfb487f3"
 			}
 			StoryOverridePoses = {
 			}
@@ -260865,7 +260866,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "3f72778b-9937-4c82-a99ba6328e829f92"
+				smart_object_id = "57046a21-81d6-5d83-b057-77683c931dc9"
 			}
 			StoryOverridePoses = {
 			}
@@ -260906,7 +260907,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9216cd94-f90e-427c-b36598973a0cc52f"
+				smart_object_id = "22876f22-cc9a-52e2-aa34-f7f0e3c3da98"
 			}
 			StoryOverridePoses = {
 			}
@@ -260947,7 +260948,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "39835022-e913-4455-b5a0dfa8e700a6d1"
+				smart_object_id = "506c5795-fc22-5ad5-aaf3-e2bcc80ed5f9"
 			}
 			StoryOverridePoses = {
 			}
@@ -261029,7 +261030,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "91049337-8e86-40bb-86fd6877fea9b139"
+				smart_object_id = "2e220058-83ab-599c-b8a1-1819c0367afa"
 			}
 			StoryOverridePoses = {
 			}
@@ -261070,7 +261071,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4134c10a-7f3d-49c3-b62b26bf11d2789b"
+				smart_object_id = "266e412a-6bc7-5723-ba0a-4729113aad9a"
 			}
 			StoryOverridePoses = {
 			}
@@ -261111,7 +261112,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "747eaffb-3754-4033-82020519834e43bd"
+				smart_object_id = "4722af18-5cdb-57c0-8ef5-901dbff8f049"
 			}
 			StoryOverridePoses = {
 			}
@@ -261152,7 +261153,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fbc0a530-98ad-4804-bd86467181c96580"
+				smart_object_id = "36c015a5-7ff9-59d4-b700-a9b1adaffea1"
 			}
 			StoryOverridePoses = {
 			}
@@ -261233,7 +261234,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "555b31a0-5d43-419e-8548-2866b43e2359"
+				smart_object_id = "7ce3e5cf-0ecc-5459-9e1c-87eaddfd01a7"
 			}
 			StoryOverridePoses = {
 			}
@@ -261354,7 +261355,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1fea82a6-c5a6-43b3-9cd3-783e43e87725"
+				smart_object_id = "70b3b2ba-09c4-5c94-b3a3-0816303283f7"
 			}
 			StoryOverridePoses = {
 			}
@@ -261395,7 +261396,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c108dd8b-c9bd-4af5-ae30-edb7c85638fd"
+				smart_object_id = "90acc967-4e7e-5842-b6ef-67543393d451"
 			}
 			StoryOverridePoses = {
 			}
@@ -261436,7 +261437,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "17f84c43-c349-4763-9a70-e9987f15c65c"
+				smart_object_id = "1adb47c0-d1ca-55ca-8bf8-48166ce1c429"
 			}
 			StoryOverridePoses = {
 			}
@@ -261477,7 +261478,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c26c44c7-df85-4993-8a3de11c4ea4afc4"
+				smart_object_id = "217a4385-aad6-50ec-bf08-a8f0eb8a0121"
 			}
 			StoryOverridePoses = {
 			}
@@ -261518,7 +261519,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "37d5d96c-60a7-4081-9bd4d38b27348ec0"
+				smart_object_id = "cbb1affc-f553-5dba-b617-1bcebaf40a63"
 			}
 			StoryOverridePoses = {
 			}
@@ -261559,7 +261560,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f9878c21-a3ca-4a5e-938a08578a741e81"
+				smart_object_id = "eb3d8448-66b8-5f48-833f-25f440ad0273"
 			}
 			StoryOverridePoses = {
 			}
@@ -261640,7 +261641,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fbee28da-8475-464e-959d845f3ca20c0d"
+				smart_object_id = "9b5aaeab-ea37-5334-b99b-1fabec45c398"
 			}
 			StoryOverridePoses = {
 			}
@@ -261844,7 +261845,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7125fcc3-1b3b-4175-812475f3d9ce2069"
+				smart_object_id = "64dbc37f-7e24-5289-9752-7553407ed114"
 			}
 			StoryOverridePoses = {
 			}
@@ -261885,7 +261886,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "41535a42-ea3e-4189-b99be041667353b2"
+				smart_object_id = "e9f245bd-1186-526c-9ba5-62dd8ed4ac83"
 			}
 			StoryOverridePoses = {
 			}
@@ -261926,7 +261927,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ea97ea96-1855-4300-a96f875f5e438003"
+				smart_object_id = "081106fe-e444-5a58-bb38-96b30fb2b082"
 			}
 			StoryOverridePoses = {
 			}
@@ -261967,7 +261968,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "bbad8a90-a293-47a1-9dc337130e0c0a6b"
+				smart_object_id = "c709069d-aaac-585c-b3a6-aa1277eda2c7"
 			}
 			StoryOverridePoses = {
 			}
@@ -262008,7 +262009,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b8504f44-876a-4289-86ad04335d8e770d"
+				smart_object_id = "3dff580c-9516-52b8-8015-fefc2647a6b8"
 			}
 			StoryOverridePoses = {
 			}
@@ -262611,7 +262612,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f96edecf-1562-4ec4-b8bc-f16476f27fef"
+				smart_object_id = "1bd21b31-cc2f-5bc9-9228-e3b6d437e868"
 			}
 			StoryOverridePoses = {
 			}
@@ -262692,7 +262693,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "02c1c3f3-7baa-4f5d-820d-cf9f284e5ed1"
+				smart_object_id = "1dee1d20-aea2-59dd-8643-f92154a5ad11"
 			}
 			StoryOverridePoses = {
 			}
@@ -263413,7 +263414,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ee17ab8f-8f93-4279-84d6-7d6552c0486a"
+				smart_object_id = "93b76c9a-0e8a-53a9-9e8b-9efc724df9d3"
 			}
 			StoryOverridePoses = {
 			}
@@ -265054,6 +265055,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "9f5636c4-9333-598f-8167-1a849357f055"
 			}
 			StoryOverridePoses = {
 			}
@@ -265335,7 +265337,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ad9055b7-662f-400a-8cfd68153554af22"
+				smart_object_id = "30e27a6a-1722-57a1-bec0-e3b57ca8a477"
 			}
 			StoryOverridePoses = {
 			}
@@ -265859,7 +265861,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f311961d-cda2-44d3-bbc660b8c563e53a"
+				smart_object_id = "05413aec-57a4-5658-a6ed-43b48696d46a"
 			}
 			StoryOverridePoses = {
 			}
@@ -266181,7 +266183,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e041d235-b476-451f-8bf2cb7e033689a3"
+				smart_object_id = "d2a4e885-5151-56e8-a542-e469d30cfd21"
 			}
 			StoryOverridePoses = {
 			}
@@ -266911,7 +266913,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "32d4decb-579c-40da-82d7617553ef5cac"
+				smart_object_id = "5af7ebfb-7403-51fe-a49c-80bab4358eec"
 			}
 			StoryOverridePoses = {
 			}
@@ -267440,7 +267442,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b836e3d0-ceff-4659-a70a4ddb48c6fc97"
+				smart_object_id = "91723b95-a291-520d-b84b-39c15fc0062a"
 			}
 			StoryOverridePoses = {
 			}
@@ -269702,7 +269704,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d7b29fa0-e987-4b15-b0ba05fe9e3014fe"
+				smart_object_id = "f75eb23e-7894-52b9-93b0-e160d8034148"
 			}
 			StoryOverridePoses = {
 			}
@@ -269905,7 +269907,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "674b3ce6-262b-44bb-a425ac86887d55d9"
+				smart_object_id = "5b78a6de-b8be-50d6-b28a-f2d930bf1816"
 			}
 			StoryOverridePoses = {
 			}
@@ -269946,7 +269948,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d61151e7-096c-4ca8-98f7525558c763ec"
+				smart_object_id = "83b8272a-8566-56b8-a190-f367a435db26"
 			}
 			StoryOverridePoses = {
 			}
@@ -269987,7 +269989,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7eefffd1-aa8b-47fb-b306c5ab5acb3c4b"
+				smart_object_id = "c8fe6163-8151-5e83-a51c-8cb28bac0aab"
 			}
 			StoryOverridePoses = {
 			}
@@ -270028,7 +270030,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e5d3ad08-abfb-4539-ba762a85ba8f111b"
+				smart_object_id = "afb9f0a4-0b54-5c74-b6e0-caf78401a476"
 			}
 			StoryOverridePoses = {
 			}
@@ -270109,7 +270111,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4c2fd1cf-4f3e-4892-a652bcde5a319fac"
+				smart_object_id = "4b5d4245-c83d-5d26-aed0-8fda691c26f4"
 			}
 			StoryOverridePoses = {
 			}
@@ -270432,7 +270434,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e3416638-fa7d-4e44-8f6c6669962383ce"
+				smart_object_id = "8f0c8a50-05e4-50d3-aaed-1da0de0bc161"
 			}
 			StoryOverridePoses = {
 			}
@@ -270674,7 +270676,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9512b3ff-5ebd-4750-882cc745d99a1737"
+				smart_object_id = "3132f124-9cd6-5b8c-a5e7-6d1968bf7aa5"
 			}
 			StoryOverridePoses = {
 			}
@@ -270715,7 +270717,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "bffa7148-9292-41b3-a375ba8e4a95b9c3"
+				smart_object_id = "97f8dec8-8cd3-5350-a7a0-9eb2b3d334c8"
 			}
 			StoryOverridePoses = {
 			}
@@ -270916,7 +270918,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f96b914f-21d5-478b-96373797fab036fe"
+				smart_object_id = "537059de-234f-5af4-9de3-7c54b2c851dd"
 			}
 			StoryOverridePoses = {
 			}
@@ -270957,7 +270959,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9dd9fdac-53df-44a4-943a9b27ff42c948"
+				smart_object_id = "38a1c642-94a6-52c9-a138-4d6063e358c0"
 			}
 			StoryOverridePoses = {
 			}
@@ -271080,7 +271082,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "79a088f1-14e8-42f0-88af4bd9a8a2aebe"
+				smart_object_id = "3d644a3c-b229-536f-9d72-1ed0ffb51b55"
 			}
 			StoryOverridePoses = {
 			}
@@ -271121,7 +271123,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5437bb2b-8f42-45e8-ad006e6a2e090508"
+				smart_object_id = "c032b1ab-ef6e-5188-ad10-904b8c74deff"
 			}
 			StoryOverridePoses = {
 			}
@@ -271322,7 +271324,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f61e17d7-1249-415c-9751e970f8393f35"
+				smart_object_id = "c9d3857c-794c-56d1-9899-1f85f4d891e2"
 			}
 			StoryOverridePoses = {
 			}
@@ -271363,7 +271365,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5058684b-4734-4fa4-91b2cddfc4b58879"
+				smart_object_id = "dbbb4615-b8fb-58de-8351-719822eb8514"
 			}
 			StoryOverridePoses = {
 			}
@@ -271404,7 +271406,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ddef50cc-e175-46c4-b489efda4b25bd82"
+				smart_object_id = "deeb34cc-e3b7-519c-b32a-127d1bc528b0"
 			}
 			StoryOverridePoses = {
 			}
@@ -271445,7 +271447,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ce7da3d6-1335-4dad-a85ad36ec95a86a5"
+				smart_object_id = "0aa514e6-3244-5c82-b9be-d8be6a6ae9f1"
 			}
 			StoryOverridePoses = {
 			}
@@ -271568,7 +271570,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "debdf6ae-02a3-4acf-aaa161a810e79a09"
+				smart_object_id = "fddf8410-56ac-55f2-a45e-1e44b37be369"
 			}
 			StoryOverridePoses = {
 			}
@@ -271609,7 +271611,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8cadcc15-9ff7-4d0d-934335b8652c25a8"
+				smart_object_id = "519f47dc-9c2e-5b1d-b537-3b8fc12b815d"
 			}
 			StoryOverridePoses = {
 			}
@@ -271650,7 +271652,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4c91fe42-cc36-4093-b97840c668020d6c"
+				smart_object_id = "bf108197-a3ee-5da9-989d-15fbf050e950"
 			}
 			StoryOverridePoses = {
 			}
@@ -271691,7 +271693,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "79e60115-70ea-4dac-8f72aa9553e8fbeb"
+				smart_object_id = "fb735497-eaf6-5aa4-a8a4-184a8ecaa5a9"
 			}
 			StoryOverridePoses = {
 			}
@@ -273347,7 +273349,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "adc20224-e002-49e5-90281ef723050ae8"
+				smart_object_id = "858c1e04-73bb-5c3e-aedd-e36e200fdc9a"
 			}
 			StoryOverridePoses = {
 			}
@@ -273388,7 +273390,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1577980f-7632-4393-99899b81ad604de7"
+				smart_object_id = "6513fffe-9cd2-588a-8c77-3f2eae812e43"
 			}
 			StoryOverridePoses = {
 			}
@@ -273509,7 +273511,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "960b2406-7200-49b0-b25f1f336be88420"
+				smart_object_id = "26392d57-d66c-5e1d-8aac-492d9dd8fd98"
 			}
 			StoryOverridePoses = {
 			}
@@ -273755,7 +273757,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "297f2f6c-6125-4f40-b7922f43ed3f70da"
+				smart_object_id = "4bf75309-f350-5431-a35b-933303f9925f"
 			}
 			StoryOverridePoses = {
 			}
@@ -273796,7 +273798,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "55b6bf17-4818-4218-bb6855000e61bce1"
+				smart_object_id = "d15e304c-66af-5daf-9608-d17ce54ac0c1"
 			}
 			StoryOverridePoses = {
 			}
@@ -273837,7 +273839,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c9c9b4e9-6158-45a1-89de27b0cc2f79c5"
+				smart_object_id = "5f210a8c-ada8-53cb-9506-284093f170b7"
 			}
 			StoryOverridePoses = {
 			}
@@ -273878,7 +273880,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "98231ad4-984c-438f-a7a246cd96bb0cc2"
+				smart_object_id = "da0eace7-1ef7-5d4c-95c5-61295a3a5db6"
 			}
 			StoryOverridePoses = {
 			}
@@ -273919,7 +273921,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "469d49fe-7a7d-46fb-bcd2c7cd1e6e1d4a"
+				smart_object_id = "71d0224d-96da-5b2a-8f86-6549b0f93ffe"
 			}
 			StoryOverridePoses = {
 			}
@@ -274082,7 +274084,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0aa758e5-f104-44ac-b37bcf935e0306b9"
+				smart_object_id = "98fd7cf8-679f-558d-9fe5-f298ab921ae0"
 			}
 			StoryOverridePoses = {
 			}
@@ -274364,7 +274366,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b1654d80-aebc-48e2-a8c0b4bfe743f588"
+				smart_object_id = "51880d05-293c-5500-9dfa-0ebac9a490dd"
 			}
 			StoryOverridePoses = {
 			}
@@ -274405,7 +274407,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "960c30d1-db0a-4dcc-993bd90ad6b3b153"
+				smart_object_id = "3c8d3f4e-f665-5a47-8250-7c9b436c29c5"
 			}
 			StoryOverridePoses = {
 			}
@@ -274446,7 +274448,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7155d5ce-f498-4ba3-9216c696d6d766c2"
+				smart_object_id = "9caf5ec0-978e-5b3c-8595-5a52ebf7592b"
 			}
 			StoryOverridePoses = {
 			}
@@ -274487,7 +274489,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b941360b-3680-4fb8-a0d79f2ee2abd710"
+				smart_object_id = "18d37ea5-4bcd-5ca2-bc3f-c977db4ac95a"
 			}
 			StoryOverridePoses = {
 			}
@@ -274528,7 +274530,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ceedee16-c124-47a4-a0dd3d7abf172ba1"
+				smart_object_id = "34c73c33-8e18-5874-b5eb-2ec613bb1c0f"
 			}
 			StoryOverridePoses = {
 			}
@@ -274609,7 +274611,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "09bae310-95b7-4076-867198483e838098"
+				smart_object_id = "fb7834e3-1098-5661-9c7b-3d3fd48f0213"
 			}
 			StoryOverridePoses = {
 			}
@@ -274814,7 +274816,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0f4020c8-ae97-499c-9c4e792495616521"
+				smart_object_id = "ae0d7e87-9d1a-5943-94cb-a62bb02688dd"
 			}
 			StoryOverridePoses = {
 			}
@@ -274855,7 +274857,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2c9effd7-3a3d-42c9-8006374d62169b96"
+				smart_object_id = "d47ae3fb-cfce-5736-a452-e4eaa63b5e31"
 			}
 			StoryOverridePoses = {
 			}
@@ -274896,7 +274898,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "305762dd-a9a7-4cd3-917122db59e84c5c"
+				smart_object_id = "ada92f1c-46b3-5dc2-adfc-29a782432bd9"
 			}
 			StoryOverridePoses = {
 			}
@@ -274937,7 +274939,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f22d4420-4be2-40e6-94618185186fab77"
+				smart_object_id = "1dd5aafd-935f-56dc-bef3-4975ccbd584e"
 			}
 			StoryOverridePoses = {
 			}
@@ -274978,7 +274980,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b58da41a-173c-4414-b5ea772f6977f4cd"
+				smart_object_id = "ea362cb4-89d0-5d16-811f-666179b9a3d0"
 			}
 			StoryOverridePoses = {
 			}
@@ -275060,7 +275062,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ec67847c-e7b6-4aa5-bc413a66cc46af0a"
+				smart_object_id = "206e037d-d300-5085-9b46-2eae95f86802"
 			}
 			StoryOverridePoses = {
 			}
@@ -275429,7 +275431,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4e03f873-38fd-4076-9e285fd0c8705f51"
+				smart_object_id = "f3e85b5b-4667-5e75-bdfe-969b7e6b4e1b"
 			}
 			StoryOverridePoses = {
 			}
@@ -275470,7 +275472,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e27ee717-8193-4c9d-aeba0b43c0c86fcb"
+				smart_object_id = "c3b8366d-f11d-5987-ae17-1279541fb115"
 			}
 			StoryOverridePoses = {
 			}
@@ -275552,7 +275554,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "deeea742-69c7-49da-bfcc412464d91782"
+				smart_object_id = "99ce6baa-f06f-5885-96c8-17c926991f73"
 			}
 			StoryOverridePoses = {
 			}
@@ -275593,7 +275595,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "afeb44f1-fe15-4f6d-83038208174bdf38"
+				smart_object_id = "c384a947-a8d9-56a7-81e1-dab93ff59ff1"
 			}
 			StoryOverridePoses = {
 			}
@@ -275634,7 +275636,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5b585642-b70b-4a80-913a5faf2347cb2c"
+				smart_object_id = "1b6b458f-7632-5f04-b8c4-ea0817ee00b1"
 			}
 			StoryOverridePoses = {
 			}
@@ -279065,7 +279067,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "708c7785-782d-4777-b4873e1586d9f60d"
+				smart_object_id = "fa2b0dcd-b9e9-54bb-8bbb-d908d29ba72b"
 			}
 			StoryOverridePoses = {
 			}
@@ -279227,7 +279229,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ecf83dd8-f3c4-4320-bd6b200f6193b345"
+				smart_object_id = "ff817811-b243-563d-846e-622b7834540d"
 			}
 			StoryOverridePoses = {
 			}
@@ -279268,7 +279270,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "31742b01-0788-41b0-8d21666d7f4c3a0a"
+				smart_object_id = "bb3d82a8-94ce-5f58-a67c-edbc45a793c3"
 			}
 			StoryOverridePoses = {
 			}
@@ -279309,7 +279311,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "98961be2-687e-48c4-8a206ebd23a7ae5c"
+				smart_object_id = "fc5f488b-6b67-5c97-83f8-c1ceff0ffde1"
 			}
 			StoryOverridePoses = {
 			}
@@ -279350,7 +279352,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6f94883a-a49e-4ba7-b5ede2433e71ed64"
+				smart_object_id = "df380d79-2fe3-5b47-80bf-6fec1a2800cf"
 			}
 			StoryOverridePoses = {
 			}
@@ -279391,7 +279393,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4258f35e-494a-4d3e-b84de5bc5391cfee"
+				smart_object_id = "bd8f4de4-02cc-5114-a836-9124123ea301"
 			}
 			StoryOverridePoses = {
 			}
@@ -279432,7 +279434,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b209e24a-0378-4e90-9594b93f99739c83"
+				smart_object_id = "abb7943f-d8fa-5f81-affd-aef0467a658f"
 			}
 			StoryOverridePoses = {
 			}
@@ -279473,7 +279475,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "967985d3-3e3c-44c1-bbca5bd6a71ed21d"
+				smart_object_id = "8eadec35-f42c-5c92-81ab-367970d0a3c2"
 			}
 			StoryOverridePoses = {
 			}
@@ -279514,7 +279516,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "dc481fbd-cf93-4043-b4478c90f931f90a"
+				smart_object_id = "b1812997-1c85-5ac6-a68f-fd80115f3c95"
 			}
 			StoryOverridePoses = {
 			}
@@ -279555,7 +279557,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a627a5b0-0788-4c71-9c2cb86d36a4b995"
+				smart_object_id = "787a2218-3f53-510d-a81f-c189d5c3a63d"
 			}
 			StoryOverridePoses = {
 			}
@@ -279596,7 +279598,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c9fd9f0d-c272-40cb-8c5e8f38b3a39b56"
+				smart_object_id = "b018a460-69ff-5df4-a8ca-3ff45f7c9b5e"
 			}
 			StoryOverridePoses = {
 			}
@@ -279678,7 +279680,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "03dc75e8-0eb4-4053-83319b26593a7b67"
+				smart_object_id = "368627ee-b067-5fb8-97ae-6de4836bdc97"
 			}
 			StoryOverridePoses = {
 			}
@@ -279760,7 +279762,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6dc75f4f-1313-4774-b6ff9d0370e1af83"
+				smart_object_id = "29c7f1cd-3e11-58c0-b455-7c8f20ce71a6"
 			}
 			StoryOverridePoses = {
 			}
@@ -279801,7 +279803,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8b76323c-0327-4a16-9be05687c2871e4f"
+				smart_object_id = "f5228ab5-d3ba-52de-9991-e2e053599470"
 			}
 			StoryOverridePoses = {
 			}
@@ -279842,7 +279844,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "98fbd7c1-2b1f-4dda-ba3a3b8a9f50282f"
+				smart_object_id = "7970cd02-c312-52a4-a3d1-f79903ca6f86"
 			}
 			StoryOverridePoses = {
 			}
@@ -279883,7 +279885,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "595ff66b-4996-4670-a5f69224b476f464"
+				smart_object_id = "00d990ea-9a40-5400-b9ec-8427fc4bd4eb"
 			}
 			StoryOverridePoses = {
 			}
@@ -279924,7 +279926,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "516040a4-2731-4137-a1e5563e7211c53e"
+				smart_object_id = "fac4b7f5-d0de-56c2-933d-162eb659c852"
 			}
 			StoryOverridePoses = {
 			}
@@ -279965,7 +279967,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "93d97d3d-6d5c-4309-949d90beefec3053"
+				smart_object_id = "1614383d-2ef8-5168-a7cb-13f706163a6e"
 			}
 			StoryOverridePoses = {
 			}
@@ -280006,7 +280008,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "df321e0f-5db0-47a1-a20b14e4efb8304e"
+				smart_object_id = "44a917eb-82d6-5b16-98bb-3cb1befa8487"
 			}
 			StoryOverridePoses = {
 			}
@@ -280047,7 +280049,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "541e45f3-c306-4c18-91543aae427cf12d"
+				smart_object_id = "72efaec2-b281-5141-8564-082703dafbe9"
 			}
 			StoryOverridePoses = {
 			}
@@ -280088,7 +280090,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1cdec109-866e-453a-ad8b2a0419294154"
+				smart_object_id = "1474b16d-b6ac-5b4f-8c8f-90f3568a0fd2"
 			}
 			StoryOverridePoses = {
 			}
@@ -280169,7 +280171,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d38150f9-3c3e-4cbb-84f629c1f59c5686"
+				smart_object_id = "95d8450d-bc78-591a-b474-115e34d75442"
 			}
 			StoryOverridePoses = {
 			}
@@ -280210,7 +280212,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "98d14592-9215-4d48-84fb1fdb039e1c11"
+				smart_object_id = "556c920e-bc25-5119-97f7-66fec3493d38"
 			}
 			StoryOverridePoses = {
 			}
@@ -280251,7 +280253,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1233d94a-fcf3-4a8e-869fdc7f70ac8a05"
+				smart_object_id = "0e653106-89a5-5d38-9508-a2c5b53385c9"
 			}
 			StoryOverridePoses = {
 			}
@@ -280292,7 +280294,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "313142cd-e1a1-4de0-b2fcd334b2ca02fa"
+				smart_object_id = "1bd850b9-a959-533d-bcc9-32df21be3cac"
 			}
 			StoryOverridePoses = {
 			}
@@ -280333,7 +280335,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ccb11f27-54e4-4c19-880887ae6df94525"
+				smart_object_id = "c6342475-8341-5016-81c4-46cef8c36786"
 			}
 			StoryOverridePoses = {
 			}
@@ -280374,7 +280376,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4cde8807-17ee-4598-a0fcf6915883d6c4"
+				smart_object_id = "6d32b609-a1af-5f64-b109-78f63ae5a159"
 			}
 			StoryOverridePoses = {
 			}
@@ -280415,7 +280417,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a90aeb6c-03a2-43e4-9da19cc73f5d5da5"
+				smart_object_id = "3e8a09f0-9bc1-5891-adc6-649fd0e5e4c7"
 			}
 			StoryOverridePoses = {
 			}
@@ -280456,7 +280458,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fc7299ab-1527-4d0a-b0143009f2d35653"
+				smart_object_id = "9ad45f9c-691f-5d26-8cac-8f90074603ec"
 			}
 			StoryOverridePoses = {
 			}
@@ -280538,7 +280540,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fb92e44a-26b3-4183-9cff2a8b5b0aa9ac"
+				smart_object_id = "4eaefc4d-28fb-58e6-a8cf-7d996f196cb5"
 			}
 			StoryOverridePoses = {
 			}
@@ -280579,7 +280581,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1a10f4c2-74b6-4095-90369ae4c967663a"
+				smart_object_id = "3a0b401c-0096-5b5f-933f-c2c12f0fecbe"
 			}
 			StoryOverridePoses = {
 			}
@@ -280620,7 +280622,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9ca85845-6e09-45f8-968fd364f3af51cd"
+				smart_object_id = "7231fa77-03df-5580-85cf-6cc3e4cf24e7"
 			}
 			StoryOverridePoses = {
 			}
@@ -280661,7 +280663,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4146360e-25ce-43b9-a5471f8ff714db29"
+				smart_object_id = "d44158f1-cd6b-5de6-9fe5-212dbed5e38f"
 			}
 			StoryOverridePoses = {
 			}
@@ -280743,7 +280745,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8d413b54-d492-4aa5-813305e66fe666a1"
+				smart_object_id = "8c0f2ce8-bca8-5eb7-b793-373ae8e54752"
 			}
 			StoryOverridePoses = {
 			}
@@ -280784,7 +280786,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "76ab6df2-169f-4b04-af7ffe266c78c893"
+				smart_object_id = "e87d10f0-1808-558a-982e-fa7aced1686f"
 			}
 			StoryOverridePoses = {
 			}
@@ -280825,7 +280827,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4120dd43-7a84-4e52-b1257e8ac31684bd"
+				smart_object_id = "d1447f77-7ac7-542b-a691-a4890c3b53da"
 			}
 			StoryOverridePoses = {
 			}
@@ -280866,7 +280868,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f5cb45c3-3c3c-4ec8-8ef5c9bea9bffde4"
+				smart_object_id = "15692732-82ac-5753-8498-9759300c8f52"
 			}
 			StoryOverridePoses = {
 			}
@@ -280907,7 +280909,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "bbb8d8c0-0403-4fb9-9b2d66b47a1c6844"
+				smart_object_id = "b0674b6e-559e-5558-9ab9-d388e03a800e"
 			}
 			StoryOverridePoses = {
 			}
@@ -280948,7 +280950,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ed1e1b27-358b-4178-9c8ea603aea0c5bf"
+				smart_object_id = "b59b5d5c-c6be-549b-be46-309b1b8684fe"
 			}
 			StoryOverridePoses = {
 			}
@@ -280989,7 +280991,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c16ece3d-cb9d-497e-8ada2eb16a003dfd"
+				smart_object_id = "d8e1fe5a-2ef7-57a0-af5b-43677ab5aec3"
 			}
 			StoryOverridePoses = {
 			}
@@ -281030,7 +281032,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "3215e178-e6ca-4aed-ab95a3082e2418fc"
+				smart_object_id = "f9fa4038-ccfe-568d-950b-bef45b8c5b73"
 			}
 			StoryOverridePoses = {
 			}
@@ -281232,7 +281234,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0124ba2a-4c0f-4c11-bf60961d42bc92b3"
+				smart_object_id = "1ceca896-152e-5507-80d6-7fa01a4f1588"
 			}
 			StoryOverridePoses = {
 			}
@@ -281313,7 +281315,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2c517485-035c-4aaa-a6b3e5b279588314"
+				smart_object_id = "895b0a2f-c26b-5bf3-80f9-f8dcacefc40d"
 			}
 			StoryOverridePoses = {
 			}
@@ -281354,7 +281356,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1295898f-f45c-48fe-a927a4828bb58cc5"
+				smart_object_id = "ba651373-c01a-59f5-b85f-9bcc76e1598c"
 			}
 			StoryOverridePoses = {
 			}
@@ -281379,15 +281381,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -70.5
+				X = -70.180824
 				Y = 9.25
-				Z = 82.7409973144531
+				Z = 82.740997
 			}
 			Rot = {
-				W = -0.712506949901581
+				W = -0.712507
 				X = 0
 				Y = 0
-				Z = 0.701664984226227
+				Z = 0.701665
 			}
 			Scl = {
 				X = 1
@@ -281395,7 +281397,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "63ffa887-ca1a-408f-be58cc18f674cec4"
+				smart_object_id = "15d33665-facb-5b7a-b501-547829620b66"
 			}
 			StoryOverridePoses = {
 			}
@@ -281436,7 +281438,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5908d710-7315-46a9-a074a1158b234228"
+				smart_object_id = "79f6989b-db75-5003-9993-60632f161718"
 			}
 			StoryOverridePoses = {
 			}
@@ -281518,7 +281520,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "553903f9-aac5-409e-a15dd4db122e531c"
+				smart_object_id = "91c044ef-80f5-5389-9760-8d9c1d3d1893"
 			}
 			StoryOverridePoses = {
 			}
@@ -281663,15 +281665,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -99.75
+				X = -99.590858
 				Y = -1.25
-				Z = 78.1330032348633
+				Z = 78.133003
 			}
 			Rot = {
-				W = -0.841401040554047
+				W = -0.841401
 				X = 0
 				Y = 0
-				Z = -0.540411055088043
+				Z = -0.540411
 			}
 			Scl = {
 				X = 1
@@ -281679,7 +281681,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b472d5f2-161c-4596-92ae8c3a3140610a"
+				smart_object_id = "1a6eac9e-143c-508d-acc7-7beeec8baeed"
 			}
 			StoryOverridePoses = {
 			}
@@ -281704,23 +281706,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -100.895500183105
-				Y = 0.971681952476501
-				Z = 78.1392059326172
+				X = -100.8955
+				Y = 1.228305
+				Z = 78.139206
 			}
 			Rot = {
-				W = -0.978537976741791
+				W = -0.978538
 				X = 0
 				Y = 0
-				Z = 0.206066012382507
+				Z = 0.206066
 			}
 			Scl = {
-				X = 1.37479197978973
+				X = 1.374792
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "63f27543-4a3a-4285-828945a5ff9880fc"
+				smart_object_id = "177ea355-5375-5e7d-9c19-a1c21c67705f"
 			}
 			StoryOverridePoses = {
 			}
@@ -281761,7 +281763,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4e8c9b3f-04b8-444b-9c52ab73df0c365b"
+				smart_object_id = "33a92353-d149-5a45-83d0-cd78e76fe3f8"
 			}
 			StoryOverridePoses = {
 			}
@@ -281802,7 +281804,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6448d58b-d8fc-474f-a7013daa510ef245"
+				smart_object_id = "944dfadd-defb-5f28-8d12-c56d6314d032"
 			}
 			StoryOverridePoses = {
 			}
@@ -281843,7 +281845,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "78208cd6-3614-400b-a76a32b908c2e5a5"
+				smart_object_id = "1fa1c80f-ddd7-58b3-9fa0-594132402038"
 			}
 			StoryOverridePoses = {
 			}
@@ -281868,23 +281870,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -98.0020523071289
-				Y = 15.6725206375122
-				Z = 79.5210037231445
+				X = -97.893005
+				Y = 15.672521
+				Z = 79.521004
 			}
 			Rot = {
-				W = -0.805686950683594
+				W = -0.805687
 				X = 0
 				Y = 0
-				Z = -0.592341005802155
+				Z = -0.592341
 			}
 			Scl = {
-				X = 2.14173793792725
+				X = 2.141738
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "82d957c4-83da-4284-bfd9499b84c93d40"
+				smart_object_id = "6e29769f-14c5-5bc2-8afd-890b3408fe40"
 			}
 			StoryOverridePoses = {
 			}
@@ -281925,7 +281927,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "954def09-d456-4b3b-9ff3835da89093b9"
+				smart_object_id = "d9d959f9-40aa-5d64-b56b-8b6c59ff9452"
 			}
 			StoryOverridePoses = {
 			}
@@ -281966,7 +281968,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "49433c2e-0d20-402f-940548225ad6921f"
+				smart_object_id = "47011018-b894-5a8d-97b6-b0e6127e3f61"
 			}
 			StoryOverridePoses = {
 			}
@@ -282171,7 +282173,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5ee5c41a-292b-418f-a3ba66b78f163e9d"
+				smart_object_id = "b19fbefb-0e2e-5859-95e2-5384f5125006"
 			}
 			StoryOverridePoses = {
 			}
@@ -282212,7 +282214,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d0cb505d-a945-4f9c-95e9d7758ad82b69"
+				smart_object_id = "d616403d-b5f8-5532-8abe-65931a6bd7c8"
 			}
 			StoryOverridePoses = {
 			}
@@ -282253,7 +282255,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6cd2ce2c-5809-4470-b81dfa5500cdb026"
+				smart_object_id = "f5fe28c4-d443-53cc-9222-49bca9c7452e"
 			}
 			StoryOverridePoses = {
 			}
@@ -282294,7 +282296,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "cd8e1f5a-8419-4450-907ee3500e6ccbb8"
+				smart_object_id = "a7454244-3476-58ed-8553-f12216ebdb73"
 			}
 			StoryOverridePoses = {
 			}
@@ -282458,7 +282460,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "31d62317-061c-44e8-b0e57291beb7a427"
+				smart_object_id = "0aaf16e7-9378-58d7-a3dd-761308e23cf3"
 			}
 			StoryOverridePoses = {
 			}
@@ -282619,7 +282621,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8360113b-1f76-41b0-890c17939a7355e6"
+				smart_object_id = "b9bf2d25-1baf-5584-9e6b-15b9052e877e"
 			}
 			StoryOverridePoses = {
 			}
@@ -282701,7 +282703,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "945ef1e9-9777-408b-836d8a354b4dced7"
+				smart_object_id = "c4d22b5f-5c1a-57ca-a06a-2546b9df3e9c"
 			}
 			StoryOverridePoses = {
 			}
@@ -282824,7 +282826,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "06e8ecc7-0c9d-40a3-9598d132a2aaf6ad"
+				smart_object_id = "41c310f2-1605-50de-bfed-beac15eeb1d9"
 			}
 			StoryOverridePoses = {
 			}
@@ -282865,7 +282867,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ab944aa5-eb9d-42f5-b3e355572a6252dd"
+				smart_object_id = "e2910cc9-5601-5575-9655-4a7339bbacd0"
 			}
 			StoryOverridePoses = {
 			}
@@ -282947,7 +282949,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9dc296b7-3821-4e66-89c2f68db578504d"
+				smart_object_id = "d23a6d65-6c8a-5e4b-808f-803f212e1616"
 			}
 			StoryOverridePoses = {
 			}
@@ -283029,7 +283031,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "dffa93cf-3b83-4513-b8dab34d33817851"
+				smart_object_id = "13da4ee9-e55f-5d68-afe4-8107c001c997"
 			}
 			StoryOverridePoses = {
 			}
@@ -283111,7 +283113,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "04fdf727-2bed-4840-a95357f8ca47deec"
+				smart_object_id = "603f910d-2049-56db-a83c-d5d2d0d66055"
 			}
 			StoryOverridePoses = {
 			}
@@ -283234,7 +283236,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c94541ce-562f-484a-ba54bb9483375ae5"
+				smart_object_id = "9d4f99ab-dad4-52cd-bf08-9f801983a8ab"
 			}
 			StoryOverridePoses = {
 			}
@@ -283275,7 +283277,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "fef4f307-d338-4562-9528f555c7d6b03d"
+				smart_object_id = "736a7ed0-539a-5bd2-888a-6ed4fb48ece0"
 			}
 			StoryOverridePoses = {
 			}
@@ -283357,7 +283359,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c2454876-0ba6-4bf1-af8deb33a3796fe7"
+				smart_object_id = "4b82f184-c2ee-531d-a5fb-c8b0294b0d1d"
 			}
 			StoryOverridePoses = {
 			}
@@ -283642,7 +283644,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "28073851-6ecf-49a9-9e35b74427b1e96d"
+				smart_object_id = "98723107-35a9-5736-afff-0a1195e7a2ba"
 			}
 			StoryOverridePoses = {
 			}
@@ -283683,7 +283685,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a7d4f63d-f047-4f87-90d22f62d6a42028"
+				smart_object_id = "02bf27de-3a2c-5e59-9264-6c06cdcfaaf3"
 			}
 			StoryOverridePoses = {
 			}
@@ -283969,7 +283971,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "737dcfb7-2f94-4905-b48984997e839e92"
+				smart_object_id = "8740420b-d98f-5aac-9b97-04f7d0bbadd7"
 			}
 			StoryOverridePoses = {
 			}
@@ -284212,7 +284214,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "68bf7a16-97b2-4f5c-9a446beab006f38f"
+				smart_object_id = "1c5dfe9d-f728-5d6e-ab5f-35c684d8b530"
 			}
 			StoryOverridePoses = {
 			}
@@ -284253,7 +284255,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "da505dec-e13e-44c4-b4f0e20d7d85924a"
+				smart_object_id = "a3970e6b-ccad-5710-a140-d7302a580250"
 			}
 			StoryOverridePoses = {
 			}
@@ -284498,7 +284500,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2e7804ce-3adb-4921-a39f5dabae9fecd3"
+				smart_object_id = "f3421355-7115-513d-a195-0f5e4d5cd1ee"
 			}
 			StoryOverridePoses = {
 			}
@@ -284580,7 +284582,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ec9e82af-f501-41d0-8bb9aa4c2e6cf636"
+				smart_object_id = "e28c37b7-3435-5707-a213-122dee437025"
 			}
 			StoryOverridePoses = {
 			}
@@ -284621,7 +284623,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "18f59bb3-db48-4c93-9d6a0932017538f2"
+				smart_object_id = "3898739a-901a-5945-9f49-52a20854282b"
 			}
 			StoryOverridePoses = {
 			}
@@ -284662,7 +284664,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9d8bf27e-3e12-414d-b02407d87c30b288"
+				smart_object_id = "994c6e2c-17b9-5eef-a8c1-14b0ad2b847a"
 			}
 			StoryOverridePoses = {
 			}
@@ -289775,7 +289777,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0be0e184-7618-4cd6-a9a5b2b8c0d1515b"
+				smart_object_id = "e14b0418-5877-5270-a145-f5f88f8ca46f"
 			}
 			StoryOverridePoses = {
 			}
@@ -289816,7 +289818,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "824824ac-3dad-41e0-87f9716f64897505"
+				smart_object_id = "470e53f6-0671-50d5-8940-0006bd78fc93"
 			}
 			StoryOverridePoses = {
 			}
@@ -289898,7 +289900,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "9d28b9d7-d027-48d8-97ab54b078dc5fcd"
+				smart_object_id = "a12f2645-ef38-53e5-835f-c9cf8fd9b7bd"
 			}
 			StoryOverridePoses = {
 			}
@@ -290060,7 +290062,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4b274a3f-f03f-4cc1-bf13e48ebd0eaa17"
+				smart_object_id = "7f3f089a-959d-543b-9075-2d82f16e301c"
 			}
 			StoryOverridePoses = {
 			}
@@ -290662,7 +290664,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a32a52ad-66c4-4ecd-b71ef59f2e053608"
+				smart_object_id = "73f8cc01-ca52-5591-b99c-6beefc3217db"
 			}
 			StoryOverridePoses = {
 			}
@@ -292468,7 +292470,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "47ed743f-3097-42d4-b98b-eaa7ca17b5a1"
+				smart_object_id = "976796fc-44cf-51e6-9ecb-db88d5287860"
 			}
 			StoryOverridePoses = {
 			}
@@ -292509,7 +292511,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "43c67d15-93ef-4266-92fa-2c21d1bdcdd3"
+				smart_object_id = "91eff847-cbc0-5663-95ae-03b6de7c33b9"
 			}
 			StoryOverridePoses = {
 			}
@@ -292550,7 +292552,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6c1d2fae-70fb-4549-ade1-a6ce28f995f9"
+				smart_object_id = "f02abca6-2a82-5b79-b340-39b06a815a25"
 			}
 			StoryOverridePoses = {
 			}
@@ -292591,7 +292593,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ab3eb656-ca00-4f7a-882825e731c7bd80"
+				smart_object_id = "212b0ec1-67eb-538a-9a3a-3cae0e21a72f"
 			}
 			StoryOverridePoses = {
 			}
@@ -292712,7 +292714,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a7c2ccd2-8a67-4a62-b888f72a965a17dc"
+				smart_object_id = "d324ab8c-8761-5582-917c-5a66a9614d60"
 			}
 			StoryOverridePoses = {
 			}
@@ -292753,7 +292755,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "74d1c85f-6da1-4b56-b02a07e327650406"
+				smart_object_id = "38d41c2c-70cb-5eee-a640-635e25374c3f"
 			}
 			StoryOverridePoses = {
 			}
@@ -292794,7 +292796,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d0797fe3-31dc-48f5-84f78b7bc4640097"
+				smart_object_id = "079e24e4-4254-58a0-a66a-c5659befe5f3"
 			}
 			StoryOverridePoses = {
 			}
@@ -292835,7 +292837,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0cb1a7ce-a5bc-401f-85f7ed810ae0c21e"
+				smart_object_id = "bad2bc78-62a9-541b-8e1d-2f42c106b879"
 			}
 			StoryOverridePoses = {
 			}
@@ -292876,7 +292878,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4d5bc2f7-c55c-4f3e-ba8578b208db5423"
+				smart_object_id = "bc1cfb9c-ef83-57dc-b951-447c15c4b455"
 			}
 			StoryOverridePoses = {
 			}
@@ -292999,7 +293001,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c781c742-d30d-48fd-b109f13b1dea5846"
+				smart_object_id = "8d90fa40-7438-55ed-8711-17e9cb6fd867"
 			}
 			StoryOverridePoses = {
 			}
@@ -293040,7 +293042,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "482a87cc-ce75-42f2-b963e409eb9071b0"
+				smart_object_id = "2dfab499-17d6-5e90-8135-a9d6cafa92b2"
 			}
 			StoryOverridePoses = {
 			}
@@ -293081,7 +293083,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "39ddb20f-5d7d-4031-88caeb7a41b50c6a"
+				smart_object_id = "caacee1c-2e84-5513-b916-de5de0095f94"
 			}
 			StoryOverridePoses = {
 			}
@@ -293407,7 +293409,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "2b72095c-e05f-4039-ac48c0541dc8bf49"
+				smart_object_id = "35e49de1-f9ec-5772-8ea3-f58c6ce8ecc3"
 			}
 			StoryOverridePoses = {
 			}
@@ -293611,7 +293613,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ac35a942-8454-4aa0-8de7927d15d3c62d"
+				smart_object_id = "2c711bd3-9ab1-515b-8bf6-3e4cd64dd3a7"
 			}
 			StoryOverridePoses = {
 			}
@@ -293652,7 +293654,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0edd54ec-643c-432b-8dee48bf52c0b277"
+				smart_object_id = "35f8078d-e42b-505e-8e07-c48208b29099"
 			}
 			StoryOverridePoses = {
 			}
@@ -293733,7 +293735,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "47869251-f453-438a-81bf3f94b23967d6"
+				smart_object_id = "7026351a-2bcd-5703-985f-602e5ae4682f"
 			}
 			StoryOverridePoses = {
 			}
@@ -293774,7 +293776,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "bbd48f29-df83-4099-97136fbf2a58104f"
+				smart_object_id = "a074885d-badc-5c09-acb2-58196ebb9746"
 			}
 			StoryOverridePoses = {
 			}
@@ -293881,18 +293883,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -59.9472198486328
-				Y = 9.00600433349609
-				Z = 78.0905990600586
+				X = -59.862843
+				Y = 9.006004
+				Z = 78.090599
 			}
 			Rot = {
-				W = -0.51001900434494
-				X = 0.0467500016093254
-				Y = 0.0411249995231628
-				Z = 0.857906997203827
+				W = -0.510019
+				X = 0.04675
+				Y = 0.041125
+				Z = 0.857907
 			}
 			Scl = {
-				X = 2.59026908874512
+				X = 2.590269
 				Y = 1
 				Z = 1
 			}
@@ -294004,15 +294006,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -67.86767578125
-				Y = 43.4023704528809
-				Z = 76.4940032958984
+				X = -67.409981
+				Y = 43.40237
+				Z = 76.494003
 			}
 			Rot = {
-				W = -0.891653954982758
-				X = 0.0214820001274347
-				Y = -0.0425479970872402
-				Z = -0.450200021266937
+				W = -0.891655
+				X = 0.021482
+				Y = -0.042548
+				Z = -0.4502
 			}
 			Scl = {
 				X = 1
@@ -294020,6 +294022,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "ad56fc6c-ce79-5827-bb19-31a9ff7ab89f"
 			}
 			StoryOverridePoses = {
 			}
@@ -294044,15 +294047,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -69.7154159545898
-				Y = 43.110424041748
-				Z = 76.6214065551758
+				X = -69.62767
+				Y = 43.110424
+				Z = 76.621407
 			}
 			Rot = {
-				W = -0.900490999221802
-				X = 0.0223299991339445
-				Y = -0.0421090014278889
-				Z = -0.432254016399384
+				W = -0.900491
+				X = 0.02233
+				Y = -0.042109
+				Z = -0.432254
 			}
 			Scl = {
 				X = 1
@@ -294060,7 +294063,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d98d78ba-9e49-4591-b5ca0c62be6b7bd6"
+				smart_object_id = "6dcd9bcd-d048-5b7a-90c5-25d70ee526a8"
 			}
 			StoryOverridePoses = {
 			}
@@ -294101,7 +294104,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "dc20ddcc-cb85-433c-92e928a64ff2af89"
+				smart_object_id = "4afe388a-607d-5757-97e5-18df8430fc6c"
 			}
 			StoryOverridePoses = {
 			}
@@ -294183,7 +294186,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "7febb12b-a51d-4b07-b529b72e3fb4578a"
+				smart_object_id = "b1f6625c-92f4-5eff-9a26-b174ba8921fa"
 			}
 			StoryOverridePoses = {
 			}
@@ -294224,7 +294227,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "13f98158-5690-4da6-97b95abd247a5f26"
+				smart_object_id = "b36b1130-a69e-5089-b306-cb70284bb1ac"
 			}
 			StoryOverridePoses = {
 			}
@@ -311757,7 +311760,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e2e42b95-0111-4e70-8c7b-f8046bdecb45"
+				smart_object_id = "f97793da-97f1-59f4-a3e2-5f78929bfc5d"
 			}
 			StoryOverridePoses = {
 			}
@@ -311798,7 +311801,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5dfe5541-0546-4be6-9da4-addada7df8e0"
+				smart_object_id = "03bdfb2c-4bf5-554a-afa4-0cdfce79f0c7"
 			}
 			StoryOverridePoses = {
 			}
@@ -315924,7 +315927,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "04f11e26-ac9d-4a28-bc25-8614105268a7"
+				smart_object_id = "69b51473-1623-5937-b65a-f20b3bd9d6da"
 			}
 			StoryOverridePoses = {
 			}
@@ -317085,7 +317088,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "36f6eb61-7476-4ad2-acc5-6051265a063f"
+				smart_object_id = "96f322fc-5dd1-5f73-91d8-962cd31fe9a2"
 			}
 			StoryOverridePoses = {
 			}
@@ -317726,7 +317729,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d47fc6c2-3eb2-45bc-9e9f-439dde059409"
+				smart_object_id = "5303813d-3484-5059-b2aa-e2699fe2f83d"
 			}
 			StoryOverridePoses = {
 			}
@@ -323930,7 +323933,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b3d81ff1-4399-45ee-bcf6-ccdeffd71826"
+				smart_object_id = "6e265919-61ed-555b-9571-274b2f7669ae"
 			}
 			StoryOverridePoses = {
 			}
@@ -348273,7 +348276,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b9ac2132-ae90-4b59-b7e315400f96cc90"
+				smart_object_id = "4bd89c53-6a40-5c1a-a62e-e154b0d679e4"
 			}
 			StoryOverridePoses = {
 			}
@@ -348882,7 +348885,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "d3a50a0c-8937-4589-84ef-c702fd04e739"
+				smart_object_id = "4ad976d2-244c-57dd-974a-5128dfa502b2"
 			}
 			StoryOverridePoses = {
 			}
@@ -348964,7 +348967,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "ac2c8544-bbe8-4177-b04387b06221cf35"
+				smart_object_id = "d5f37438-7610-5041-a590-98a690c2c002"
 			}
 			StoryOverridePoses = {
 			}
@@ -349046,7 +349049,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a6bbf867-fd1b-4fe4-82d9e28c12de6030"
+				smart_object_id = "6e8275bb-ea3a-5c2f-ad13-e4313cd22ee0"
 			}
 			StoryOverridePoses = {
 			}
@@ -349087,7 +349090,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "0fbe72f6-3d0c-457f-af3b44728972f750"
+				smart_object_id = "84286f90-7667-5ac5-bf5e-5b62fa208d94"
 			}
 			StoryOverridePoses = {
 			}
@@ -349128,7 +349131,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "181b6e70-aa56-4a3a-b9ded2868b12e8db"
+				smart_object_id = "37bcc74f-c086-573e-b52d-fa1d1422f4ea"
 			}
 			StoryOverridePoses = {
 			}
@@ -349331,7 +349334,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "732a265a-29a6-4947-af830983298be487"
+				smart_object_id = "7f4a8091-26ff-53d4-b1f9-a8390e787f88"
 			}
 			StoryOverridePoses = {
 			}
@@ -354419,7 +354422,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "eed177bb-7a39-4bb5-89c8b124516565a2"
+				smart_object_id = "3c44f30d-32e0-5ced-bc15-17465f15c542"
 			}
 			StoryOverridePoses = {
 			}
@@ -361108,7 +361111,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "67c2dca6-83c5-477b-9e5919d5b4efdf50"
+				smart_object_id = "b0e5f284-e5d1-538c-8cb1-0c099c0261b6"
 			}
 			StoryOverridePoses = {
 			}
@@ -361149,7 +361152,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e1a4029d-c702-434a-ba2c34219307bdd8"
+				smart_object_id = "4d0f89df-2781-5e89-b289-5b2bfe00b6e2"
 			}
 			StoryOverridePoses = {
 			}
@@ -361190,7 +361193,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a1f7caa4-1ef4-49a1-be8daf1d9ff3f333"
+				smart_object_id = "d953947f-697f-5875-9d3b-b4615d65e965"
 			}
 			StoryOverridePoses = {
 			}
@@ -361462,6 +361465,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "1eac57c5-c843-5eae-8e76-29dbbc300a56"
 			}
 			StoryOverridePoses = {
 			}
@@ -363339,7 +363343,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b04b2c1d-0025-472f-b2e25979a7d38375"
+				smart_object_id = "c984f902-d228-5b19-88f5-f2c4c2333796"
 			}
 			StoryOverridePoses = {
 			}
@@ -363502,7 +363506,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "c1f3c68a-a9d1-4e10-b5a3ef53e4a1274e"
+				smart_object_id = "4de4d548-68f9-514f-a205-059271b0b589"
 			}
 			StoryOverridePoses = {
 			}
@@ -363543,7 +363547,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "be239289-0e64-48b4-92ee0003fd986f09"
+				smart_object_id = "33ffcc1d-f72a-55aa-a20b-1154f28574b4"
 			}
 			StoryOverridePoses = {
 			}
@@ -363584,7 +363588,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1b28dde6-b730-4bdc-b7beb07da7ac8149"
+				smart_object_id = "b08ca2d2-ddd8-5675-a486-b5956859d83b"
 			}
 			StoryOverridePoses = {
 			}
@@ -363747,7 +363751,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "81f9f5b0-d8cf-4e2e-b8cb-9ae8b4c13f51"
+				smart_object_id = "7e61aa26-90fb-51c9-869b-dfffa60dd845"
 			}
 			StoryOverridePoses = {
 			}
@@ -363788,7 +363792,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1acdf31b-aaff-4c1d-b633-4c380c67ef84"
+				smart_object_id = "790d6e18-fd3c-5511-a0bb-2dec86a1835a"
 			}
 			StoryOverridePoses = {
 			}
@@ -363829,7 +363833,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "cbae7f81-700d-4ead-8b88-a370ed36af89"
+				smart_object_id = "6710c6fd-3e74-569c-9b15-74e6ca5e6327"
 			}
 			StoryOverridePoses = {
 			}
@@ -363870,7 +363874,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "44308b2b-090d-4d4e-957f-49f5d9c0795f"
+				smart_object_id = "80b75870-ec9b-5bce-acb8-047fa1c8eca7"
 			}
 			StoryOverridePoses = {
 			}
@@ -364674,20 +364678,20 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 17.4838485717773
-				Y = 46.4368057250977
-				Z = 74.9642562866211
+				X = 17.483849
+				Y = 46.436806
+				Z = 74.964256
 			}
 			Rot = {
-				W = -0.560783982276917
-				X = -0.430721998214722
-				Y = -0.560783982276917
-				Z = 0.430721998214722
+				W = -0.602132
+				X = -0.490787
+				Y = -0.509808
+				Z = 0.369676
 			}
 			Scl = {
-				X = 1.27090907096863
-				Y = 1.83833289146423
-				Z = 1.27090907096863
+				X = 1.270909
+				Y = 1.838333
+				Z = 1.270909
 			}
 			ScriptData = {
 			}
@@ -365090,7 +365094,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "28e53f91-2f3e-4bf1-bcbf-923c26ca82b0"
+				smart_object_id = "da4c2cf2-f0b5-517c-8576-0cc4c84c9161"
 			}
 			StoryOverridePoses = {
 			}
@@ -366909,7 +366913,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8b93f19e-3425-474d-a09f-ae866b8a5dfb"
+				smart_object_id = "592265df-ffc9-5767-a266-837c88dbf8f8"
 			}
 			StoryOverridePoses = {
 			}
@@ -366950,7 +366954,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "6d24b0e3-7fa1-4939-a6b5-badff3f3e0ae"
+				smart_object_id = "57f4624d-84f2-59a3-b0b4-b7c153ed011f"
 			}
 			StoryOverridePoses = {
 			}
@@ -366991,7 +366995,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "245f8a40-ad28-47b0-94f5-82b953585720"
+				smart_object_id = "29da213b-39af-553e-8881-fa2797ca6a73"
 			}
 			StoryOverridePoses = {
 			}
@@ -367032,7 +367036,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "968f34a8-b428-4b56-8c7f-71f9f11c35e5"
+				smart_object_id = "5ec0ccf8-3e30-5c1d-ae6e-b459b1fe803f"
 			}
 			StoryOverridePoses = {
 			}
@@ -367073,7 +367077,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "4c36af42-d2d5-45a2-b910-fb580a07cf4e"
+				smart_object_id = "576e4fbf-0f09-589a-a17f-15fb85e7a006"
 			}
 			StoryOverridePoses = {
 			}
@@ -367195,6 +367199,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "eec35b90-f06d-52c9-8caf-073aa5240395"
 			}
 			StoryOverridePoses = {
 			}
@@ -367523,7 +367528,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "aa74542e-4f5b-46bd-ab70-7e5d03d22fb7"
+				smart_object_id = "1d38a53d-9615-51cf-9332-c65c36e51570"
 			}
 			StoryOverridePoses = {
 			}
@@ -367646,7 +367651,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "683990db-6c4b-4823-b64a-e2bf1208c53d"
+				smart_object_id = "a3a97912-debb-555a-ae07-90d2c8c5a086"
 			}
 			StoryOverridePoses = {
 			}
@@ -369630,6 +369635,63 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_f3dc9d61"
+		}
+		{
+			Cameras = {
+			}
+			Id = "2a036481-5d8c-41c4-9bbb-43d099df2c3c"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_194"
+			OverridePoses = {
+				rp_climb_unit_edge = {
+					Pos = {
+						X = -77.011055
+						Y = 24.092329
+						Z = 78.237442
+					}
+					Rot = {
+						W = -0.999904
+						X = 0
+						Y = 0
+						Z = 0.013853
+					}
+					Scl = {
+						X = 0.931122
+						Y = 1
+						Z = 1
+					}
+				}
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -73.826683
+				Y = 24.149315
+				Z = 79.193314
+			}
+			Rot = {
+				W = -0.999904
+				X = 0
+				Y = 0
+				Z = 0.013853
+			}
+			Scl = {
+				X = 5.87099
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "2a036481-5d8c-41c4-9bbb-43d099df2c3c"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 	]
 	Volumes = [
@@ -597651,7 +597713,7 @@ units = [
 		}
 		data = {
 			ledge_id = "e13d6f45-997b-4bc0-b9c50c204691b448"
-			smart_object_id = "e13d6f45-997b-4bc0-b9c50c204691b448"
+			smart_object_id = "3bcff0c3-d812-5459-acd0-bf9f18e7fdf4"
 		}
 		id = "3bcff0c3-d812-5459-acd0-bf9f18e7fdf4"
 		lights = {
@@ -597683,7 +597745,7 @@ units = [
 		}
 		data = {
 			ledge_id = "2c9c5262-451f-4900-8a66f5d4464646db"
-			smart_object_id = "2c9c5262-451f-4900-8a66f5d4464646db"
+			smart_object_id = "6cdba4fa-bfad-510e-92fd-1e17e20a07ad"
 		}
 		id = "6cdba4fa-bfad-510e-92fd-1e17e20a07ad"
 		lights = {
@@ -598256,7 +598318,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f59984c6-0f8a-4f52-af1dcdb380a60700"
+			smart_object_id = "5f88c6ad-15b8-5cff-8e8c-9548d04cb8a6"
 		}
 		id = "5f88c6ad-15b8-5cff-8e8c-9548d04cb8a6"
 		lights = {
@@ -598287,7 +598349,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "857bb005-9f9b-4918-ba157bcef2ef6e47"
+			smart_object_id = "9e7fb342-b142-534c-a25d-512f1eeb92a1"
 		}
 		id = "9e7fb342-b142-534c-a25d-512f1eeb92a1"
 		lights = {
@@ -598318,7 +598380,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1a326bc3-6598-4bc9-9481fda3e1ffccc3"
+			smart_object_id = "5e6c8509-814d-5a6b-b5fd-f64e6f2c90df"
 		}
 		id = "5e6c8509-814d-5a6b-b5fd-f64e6f2c90df"
 		lights = {
@@ -598439,7 +598501,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "072f081b-aef5-438d-a4611bfaa2f4d997"
+			smart_object_id = "56efbc8e-2f2d-5dfc-bab7-60147114493d"
 		}
 		id = "56efbc8e-2f2d-5dfc-bab7-60147114493d"
 		lights = {
@@ -598470,7 +598532,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5bba64bf-bac3-434b-90443abe2f8d5756"
+			smart_object_id = "23aa5ab9-ecab-5f12-845d-767ba089d40a"
 		}
 		id = "23aa5ab9-ecab-5f12-845d-767ba089d40a"
 		lights = {
@@ -598501,7 +598563,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1f20866a-34a0-47ba-be25cb4be840ce55"
+			smart_object_id = "f69e7cee-87c8-5a58-bcf6-0bc5626b91ea"
 		}
 		id = "f69e7cee-87c8-5a58-bcf6-0bc5626b91ea"
 		lights = {
@@ -599816,7 +599878,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c2574225-8762-4e48-8dba99980c18fd73"
+			smart_object_id = "98c94c94-963d-5946-b62e-8f490531a410"
 		}
 		id = "98c94c94-963d-5946-b62e-8f490531a410"
 		lights = {
@@ -601048,7 +601110,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "48d586f2-cd31-4dd8-82161977f565b6d8"
+			smart_object_id = "1b1509c4-206e-5ff2-b50b-d619b636d622"
 		}
 		id = "1b1509c4-206e-5ff2-b50b-d619b636d622"
 		lights = {
@@ -602730,7 +602792,7 @@ units = [
 		}
 		data = {
 			ledge_id = "2f493a03-71d2-4f1b-a2d1c4ecb6bd7d8f"
-			smart_object_id = "2f493a03-71d2-4f1b-a2d1c4ecb6bd7d8f"
+			smart_object_id = "8a6bc6a7-d891-52c6-be4f-17e89c0ebd8c"
 		}
 		id = "8a6bc6a7-d891-52c6-be4f-17e89c0ebd8c"
 		lights = {
@@ -604082,7 +604144,7 @@ units = [
 		}
 		data = {
 			ledge_id = "e9aa0201-f2a0-42b4-8f30271e528b82fd"
-			smart_object_id = "e9aa0201-f2a0-42b4-8f30271e528b82fd"
+			smart_object_id = "b7642352-8ade-5772-a752-04eade92a175"
 		}
 		id = "b7642352-8ade-5772-a752-04eade92a175"
 		lights = {
@@ -604114,7 +604176,7 @@ units = [
 		}
 		data = {
 			ledge_id = "e46fa10a-1203-4856-a2795b039382b6c5"
-			smart_object_id = "e46fa10a-1203-4856-a2795b039382b6c5"
+			smart_object_id = "a4aedb87-915c-59b1-baf8-669d4ee3d440"
 		}
 		id = "a4aedb87-915c-59b1-baf8-669d4ee3d440"
 		lights = {
@@ -604446,7 +604508,7 @@ units = [
 		}
 		data = {
 			ledge_id = "39b22dc1-5c89-4dd5-97422fddea25b4f9"
-			smart_object_id = "39b22dc1-5c89-4dd5-97422fddea25b4f9"
+			smart_object_id = "62c934e4-1b50-5f09-92ce-3483f1ca539c"
 		}
 		id = "62c934e4-1b50-5f09-92ce-3483f1ca539c"
 		lights = {
@@ -604478,7 +604540,7 @@ units = [
 		}
 		data = {
 			ledge_id = "794caef2-0b85-4b28-bc2e4a2196fe61f7"
-			smart_object_id = "794caef2-0b85-4b28-bc2e4a2196fe61f7"
+			smart_object_id = "14164b8b-803f-5924-b0d2-76b35156fb8e"
 		}
 		id = "14164b8b-803f-5924-b0d2-76b35156fb8e"
 		lights = {
@@ -604601,7 +604663,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8c96a674-1eb9-4a61-a3aff99a426634be"
+			smart_object_id = "d4b99864-7c4a-56df-b922-d0e692d076f0"
 		}
 		id = "d4b99864-7c4a-56df-b922-d0e692d076f0"
 		lights = {
@@ -604632,7 +604694,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c7bb60f2-19ea-4c88-9515df333611b6c9"
+			smart_object_id = "fc47384b-8010-550a-a570-42a4c098225d"
 		}
 		id = "fc47384b-8010-550a-a570-42a4c098225d"
 		lights = {
@@ -604693,6 +604755,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "fd395824-dbff-59b7-a46d-17c70375475c"
 		}
 		id = "fd395824-dbff-59b7-a46d-17c70375475c"
 		lights = {
@@ -605774,7 +605837,7 @@ units = [
 		}
 		data = {
 			ledge_id = "c4b7325f-4cb1-4b12-8bc0e9da317b2418"
-			smart_object_id = "c4b7325f-4cb1-4b12-8bc0e9da317b2418"
+			smart_object_id = "083c8a8d-b373-5b96-9548-38e3b73ea34f"
 		}
 		id = "083c8a8d-b373-5b96-9548-38e3b73ea34f"
 		lights = {
@@ -606555,7 +606618,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5a1068cf-0e99-4622-af868a8129b6f2da"
+			smart_object_id = "f78ea91e-cd27-5835-988d-4147ee154e42"
 		}
 		id = "f78ea91e-cd27-5835-988d-4147ee154e42"
 		lights = {
@@ -606616,7 +606679,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a7c8e22e-4ec8-4b6b-8b70fa9ee94922a3"
+			smart_object_id = "d582be31-b29d-51b7-adb5-31292b37f582"
 		}
 		id = "d582be31-b29d-51b7-adb5-31292b37f582"
 		lights = {
@@ -606977,7 +607040,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "18ee1243-1ec3-4d31-88145445f1819a4f"
+			smart_object_id = "7300b177-6b2c-5759-b85f-8c45c8730668"
 		}
 		id = "7300b177-6b2c-5759-b85f-8c45c8730668"
 		lights = {
@@ -607338,7 +607401,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "61dd2872-7c72-4457-a0a9487545372a35"
+			smart_object_id = "bba72e48-efe3-556b-8ec9-f0519faa4e35"
 		}
 		id = "bba72e48-efe3-556b-8ec9-f0519faa4e35"
 		lights = {
@@ -607369,7 +607432,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "997af2c6-2a10-42e9-96c41acf91d7fe10"
+			smart_object_id = "0497a741-1546-5d5f-b5c2-54cd75b46749"
 		}
 		id = "0497a741-1546-5d5f-b5c2-54cd75b46749"
 		lights = {
@@ -607400,7 +607463,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1a3369f6-6279-4991-872a11d2fad599e4"
+			smart_object_id = "f1a065ef-e0d7-5a39-a70b-9a35bd36642d"
 		}
 		id = "f1a065ef-e0d7-5a39-a70b-9a35bd36642d"
 		lights = {
@@ -607491,7 +607554,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "26a9d6a0-908f-49ed-a990e579599c6a17"
+			smart_object_id = "770d91b1-39c2-5670-acc5-2e8d5af0ff16"
 		}
 		id = "770d91b1-39c2-5670-acc5-2e8d5af0ff16"
 		lights = {
@@ -608693,7 +608756,7 @@ units = [
 		}
 		data = {
 			ledge_id = "ecce1496-f047-4be4-8872c0f83ad04f92"
-			smart_object_id = "ecce1496-f047-4be4-8872c0f83ad04f92"
+			smart_object_id = "51e19da3-8c7a-5d5a-8efa-3b8c9cd878be"
 		}
 		id = "51e19da3-8c7a-5d5a-8efa-3b8c9cd878be"
 		lights = {
@@ -609145,7 +609208,7 @@ units = [
 		}
 		data = {
 			ledge_id = "a2da885d-d51c-412d-8c8ddf910e6b2b63"
-			smart_object_id = "a2da885d-d51c-412d-8c8ddf910e6b2b63"
+			smart_object_id = "2b3bd357-30a4-5a9f-9468-56c98af38ee0"
 		}
 		id = "2b3bd357-30a4-5a9f-9468-56c98af38ee0"
 		lights = {
@@ -610047,7 +610110,7 @@ units = [
 		}
 		data = {
 			ledge_id = "d3de2769-5b70-4f7f-9332350ffe6fc92b"
-			smart_object_id = "d3de2769-5b70-4f7f-9332350ffe6fc92b"
+			smart_object_id = "e7c0c207-b7d6-5e54-bade-2749b3609e75"
 		}
 		id = "e7c0c207-b7d6-5e54-bade-2749b3609e75"
 		lights = {
@@ -610499,7 +610562,7 @@ units = [
 		}
 		data = {
 			ledge_id = "e8b5c3bc-0fea-4f01-8508bca2984431f1"
-			smart_object_id = "e8b5c3bc-0fea-4f01-8508bca2984431f1"
+			smart_object_id = "18ae381e-0c85-5bf4-b66a-2c8a7c144cba"
 		}
 		id = "18ae381e-0c85-5bf4-b66a-2c8a7c144cba"
 		lights = {
@@ -611970,7 +612033,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "369f6590-c5de-4d88-929c586d8ae1f585"
+			smart_object_id = "6ea5e9b8-9ce3-56a5-9954-6356fcc8b4b7"
 		}
 		id = "6ea5e9b8-9ce3-56a5-9954-6356fcc8b4b7"
 		lights = {
@@ -612001,7 +612064,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "385fefd8-20b1-4b98-8b4506a463ee1d75"
+			smart_object_id = "2d55d405-a49e-5f66-8ed3-14f90d8c2ae0"
 		}
 		id = "2d55d405-a49e-5f66-8ed3-14f90d8c2ae0"
 		lights = {
@@ -612032,7 +612095,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0be0f3b3-de95-4193-8b142d0fd7fa5d27"
+			smart_object_id = "0ab3c9b4-4916-5f5b-8f90-1e8edacb3b13"
 		}
 		id = "0ab3c9b4-4916-5f5b-8f90-1e8edacb3b13"
 		lights = {
@@ -614373,7 +614436,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "91641131-ac77-4504-99a0b8524650d246"
+			smart_object_id = "6b9cc450-c0da-5f91-8429-7359f1946f5d"
 		}
 		id = "6b9cc450-c0da-5f91-8429-7359f1946f5d"
 		lights = {
@@ -614497,7 +614560,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e54bb20a-85cc-423e-97b831613b28bce6"
+			smart_object_id = "c5ef136b-de39-5cf2-96a3-b06df287ced9"
 		}
 		id = "c5ef136b-de39-5cf2-96a3-b06df287ced9"
 		lights = {
@@ -615429,7 +615492,7 @@ units = [
 		}
 		data = {
 			ledge_id = "acedc782-7477-4b8b-b1200f0c217b2fe8"
-			smart_object_id = "acedc782-7477-4b8b-b1200f0c217b2fe8"
+			smart_object_id = "f1a595a9-379c-5bbc-b3fe-d49ee6d28e47"
 		}
 		id = "f1a595a9-379c-5bbc-b3fe-d49ee6d28e47"
 		lights = {
@@ -615551,7 +615614,7 @@ units = [
 		}
 		data = {
 			ledge_id = "a3f40fe8-00f5-4587-99ffa81359fcaea8"
-			smart_object_id = "a3f40fe8-00f5-4587-99ffa81359fcaea8"
+			smart_object_id = "a2a142d3-e073-5e22-ab50-75ea32661c16"
 		}
 		id = "a2a142d3-e073-5e22-ab50-75ea32661c16"
 		lights = {
@@ -616066,7 +616129,7 @@ units = [
 		}
 		data = {
 			ledge_id = "29d22ae9-540d-42ba-a8a6fcf297c34f28"
-			smart_object_id = "29d22ae9-540d-42ba-a8a6fcf297c34f28"
+			smart_object_id = "042bb0c6-135f-5c9a-8846-59e25b261ab2"
 		}
 		id = "042bb0c6-135f-5c9a-8846-59e25b261ab2"
 		lights = {
@@ -616128,7 +616191,7 @@ units = [
 		}
 		data = {
 			ledge_id = "b2236815-6126-4cb2-9bef1286d848fa68"
-			smart_object_id = "b2236815-6126-4cb2-9bef1286d848fa68"
+			smart_object_id = "640ed598-d28f-5c57-96cf-fcf657a3c1dd"
 		}
 		id = "640ed598-d28f-5c57-96cf-fcf657a3c1dd"
 		lights = {
@@ -616224,7 +616287,7 @@ units = [
 		}
 		data = {
 			ledge_id = "e740c304-9ce6-4d84-b71e2e5127668357"
-			smart_object_id = "e740c304-9ce6-4d84-b71e2e5127668357"
+			smart_object_id = "72f573ac-95a7-551e-bed9-74cf0e2f42a3"
 		}
 		id = "72f573ac-95a7-551e-bed9-74cf0e2f42a3"
 		lights = {
@@ -616256,7 +616319,7 @@ units = [
 		}
 		data = {
 			ledge_id = "fd4c5c12-61df-48b0-bc0b0897fe442c0d"
-			smart_object_id = "fd4c5c12-61df-48b0-bc0b0897fe442c0d"
+			smart_object_id = "651e8101-9d3b-5d86-bae6-d6d381dcb651"
 		}
 		id = "651e8101-9d3b-5d86-bae6-d6d381dcb651"
 		lights = {
@@ -618756,7 +618819,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b5881f67-bbbc-4618-94f23d028f58be32"
+			smart_object_id = "397102c5-8184-5a8f-a91e-c76636ecb059"
 		}
 		id = "397102c5-8184-5a8f-a91e-c76636ecb059"
 		lights = {
@@ -619512,7 +619575,7 @@ units = [
 		}
 		data = {
 			ledge_id = "29d22ae9-540d-42ba-a8a6fcf297c34f28"
-			smart_object_id = "041fab99-e448-4df8-9176040dd356f732"
+			smart_object_id = "fbc6da58-9e14-53e5-bdba-4df8ffd06948"
 		}
 		id = "fbc6da58-9e14-53e5-bdba-4df8ffd06948"
 		lights = {
@@ -619543,7 +619606,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e82d96ca-b435-4d7d-8ba686185a22e5a7"
+			smart_object_id = "8239d6a6-3e21-51c9-b4ab-baad24eff513"
 		}
 		id = "8239d6a6-3e21-51c9-b4ab-baad24eff513"
 		lights = {
@@ -619605,7 +619668,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fea2b200-e2d3-45fb-97854afc2c2f119c"
+			smart_object_id = "1e9aaed8-176f-5b09-a438-03c2a75a9e6e"
 		}
 		id = "1e9aaed8-176f-5b09-a438-03c2a75a9e6e"
 		lights = {
@@ -619698,7 +619761,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4e6aac17-1d17-4071-b889-0780830ddfb1"
+			smart_object_id = "3fb4c19f-c618-54a2-93a5-24d6779cc656"
 		}
 		id = "3fb4c19f-c618-54a2-93a5-24d6779cc656"
 		lights = {
@@ -619760,7 +619823,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c18aa97c-ac93-45b3-8f61652780563236"
+			smart_object_id = "d7ce6aca-aea5-52f6-a894-b585ff3409c7"
 		}
 		id = "d7ce6aca-aea5-52f6-a894-b585ff3409c7"
 		lights = {
@@ -619791,7 +619854,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "94c916e4-d82f-4b00-9a97-8848f67f8e8e"
+			smart_object_id = "16a06bfe-a582-5c8a-8f5d-14b3504da279"
 		}
 		id = "16a06bfe-a582-5c8a-8f5d-14b3504da279"
 		lights = {
@@ -619822,7 +619885,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7e5e43f5-419f-4e86-ad8fb6992c51762c"
+			smart_object_id = "0ad66572-6408-553a-98e1-ff53fe68aa30"
 		}
 		id = "0ad66572-6408-553a-98e1-ff53fe68aa30"
 		lights = {
@@ -619915,7 +619978,7 @@ units = [
 		}
 		data = {
 			ledge_id = "dfeeb72f-7480-4466-a47944126b6643ec"
-			smart_object_id = "927bd554-c5d5-4040-9672cff65e8b03a2"
+			smart_object_id = "243a9ede-3f77-5cd1-9c58-c1b9c0f34179"
 		}
 		id = "243a9ede-3f77-5cd1-9c58-c1b9c0f34179"
 		lights = {
@@ -620036,7 +620099,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "298447e7-c820-4a70-b6e0-fef3fc7f5603"
+			smart_object_id = "b96eaf13-0a5e-58f8-963e-639d0d417c8c"
 		}
 		id = "b96eaf13-0a5e-58f8-963e-639d0d417c8c"
 		lights = {
@@ -620067,7 +620130,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "53291df8-4c94-4f08-b9c6-101216a62735"
+			smart_object_id = "2a1e2cea-8abe-56aa-8a9b-296bc2272a6a"
 		}
 		id = "2a1e2cea-8abe-56aa-8a9b-296bc2272a6a"
 		lights = {
@@ -620098,7 +620161,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "46a725a2-d13b-4b3d-b782-57a69858c361"
+			smart_object_id = "754779ef-d3ab-5f8e-96d8-72f264e7c782"
 		}
 		id = "754779ef-d3ab-5f8e-96d8-72f264e7c782"
 		lights = {
@@ -620531,7 +620594,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "3af334f5-3b20-423f-b2489f918bc2c95c"
+			smart_object_id = "ed3bed7e-6fe4-552b-96b4-609176799093"
 		}
 		id = "ed3bed7e-6fe4-552b-96b4-609176799093"
 		lights = {
@@ -620832,7 +620895,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9d1d1972-5f54-4e47-814a48af92b96353"
+			smart_object_id = "69a5cd39-e8f8-5c6d-8fe3-ef4331d5545b"
 		}
 		id = "69a5cd39-e8f8-5c6d-8fe3-ef4331d5545b"
 		lights = {
@@ -620863,7 +620926,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2ea004c7-7e96-4d5c-bb71a5109b9a09d7"
+			smart_object_id = "2ce0e450-d102-51bd-b444-fdcd2efb2045"
 		}
 		id = "2ce0e450-d102-51bd-b444-fdcd2efb2045"
 		lights = {
@@ -620894,7 +620957,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4a0fa8ac-3890-4ab6-8ec5a4e2ed5c83d9"
+			smart_object_id = "f9a3bd67-96bb-5ad8-85aa-59a7874b4ae2"
 		}
 		id = "f9a3bd67-96bb-5ad8-85aa-59a7874b4ae2"
 		lights = {
@@ -626505,7 +626568,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "cbd5d09f-ccac-41b7-8910ed74506449e8"
+			smart_object_id = "363cbb1a-3a26-593a-9cbe-597f0f06ebd9"
 		}
 		id = "363cbb1a-3a26-593a-9cbe-597f0f06ebd9"
 		lights = {
@@ -626566,7 +626629,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0e9db1ff-8e8a-4217-906b308ace90c8d5"
+			smart_object_id = "d4c2c3e0-fa9c-5150-885f-2e7c6e9f385c"
 		}
 		id = "d4c2c3e0-fa9c-5150-885f-2e7c6e9f385c"
 		lights = {
@@ -626597,7 +626660,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fdad531f-b170-4be9-b8971c0ca36592b0"
+			smart_object_id = "9e7b019f-f683-5700-b3e3-34646eed7ce6"
 		}
 		id = "9e7b019f-f683-5700-b3e3-34646eed7ce6"
 		lights = {
@@ -626690,7 +626753,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b665276b-5e65-42f9-ab53891c8a83f226"
+			smart_object_id = "6be4684c-1ec7-5eef-9062-2a7cb2aa4bfa"
 		}
 		id = "6be4684c-1ec7-5eef-9062-2a7cb2aa4bfa"
 		lights = {
@@ -626721,7 +626784,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a962c910-361f-4318-b40cb21a2bae0428"
+			smart_object_id = "341d6f33-c487-511f-8091-89fe58620557"
 		}
 		id = "341d6f33-c487-511f-8091-89fe58620557"
 		lights = {
@@ -626783,7 +626846,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7038a812-fea8-4e84-b0f25c85f850aaae"
+			smart_object_id = "b44375e3-3dc9-5793-a419-2619be0a08bc"
 		}
 		id = "b44375e3-3dc9-5793-a419-2619be0a08bc"
 		lights = {
@@ -626814,7 +626877,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "396f6322-46ce-45f0-a5fa1086f9d33d99"
+			smart_object_id = "a0297f80-48a5-5393-99e7-722696dfe7e4"
 		}
 		id = "a0297f80-48a5-5393-99e7-722696dfe7e4"
 		lights = {
@@ -626845,7 +626908,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "59c05498-c37e-41f9-899a85c48fc42953"
+			smart_object_id = "6c292992-96b9-59d1-957c-296482d314fc"
 		}
 		id = "6c292992-96b9-59d1-957c-296482d314fc"
 		lights = {
@@ -626876,7 +626939,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b4e6f80f-e355-48ed-90d033a246e4443d"
+			smart_object_id = "b126de25-9000-5243-977b-d985812f5df4"
 		}
 		id = "b126de25-9000-5243-977b-d985812f5df4"
 		lights = {
@@ -626998,7 +627061,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d1167bb2-5a20-46f3-a3412bcba97e7ef0"
+			smart_object_id = "ecece451-395f-5ddf-82d6-9454955d495d"
 		}
 		id = "ecece451-395f-5ddf-82d6-9454955d495d"
 		lights = {
@@ -627029,7 +627092,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "59c05498-c37e-41f9-899a85c48fc42953"
+			smart_object_id = "8b3e85eb-4e08-5ed0-833f-7842ed371443"
 		}
 		id = "8b3e85eb-4e08-5ed0-833f-7842ed371443"
 		lights = {
@@ -627060,7 +627123,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6d1a9356-8a1a-43e0-89aa56a30101e0ba"
+			smart_object_id = "d607c811-f748-5a91-a026-d94d9c2ebc51"
 		}
 		id = "d607c811-f748-5a91-a026-d94d9c2ebc51"
 		lights = {
@@ -627091,7 +627154,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2a4c8982-e7d0-4bd5-a60b67c16057342e"
+			smart_object_id = "a5f4a552-65c6-579d-bf29-d57f47726d57"
 		}
 		id = "a5f4a552-65c6-579d-bf29-d57f47726d57"
 		lights = {
@@ -627153,7 +627216,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "624650d1-7b5d-4ce0-b17e06973021fef1"
+			smart_object_id = "5a27f255-3b70-55d3-bba4-da1bace88f86"
 		}
 		id = "5a27f255-3b70-55d3-bba4-da1bace88f86"
 		lights = {
@@ -627215,7 +627278,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9ce416c2-c729-4151-a387bb5c59e98d0b"
+			smart_object_id = "12d7f1f9-1673-5e94-8150-8630a2cb3961"
 		}
 		id = "12d7f1f9-1673-5e94-8150-8630a2cb3961"
 		lights = {
@@ -627246,7 +627309,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fa5745b8-77fb-401c-a4b01d17d7253448"
+			smart_object_id = "e1a15d69-fd44-5926-8502-33db4058f68a"
 		}
 		id = "e1a15d69-fd44-5926-8502-33db4058f68a"
 		lights = {
@@ -627308,7 +627371,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "21072940-1e69-4721-a2a1d0fc4ded80f6"
+			smart_object_id = "da166f60-e1eb-5e99-9e1a-6c211cd718e9"
 		}
 		id = "da166f60-e1eb-5e99-9e1a-6c211cd718e9"
 		lights = {
@@ -627370,7 +627433,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "79b21e00-c022-492c-bde23a7a8d3f1b4e"
+			smart_object_id = "fdd33b69-d65a-5b95-9e66-ad9e8af00752"
 		}
 		id = "fdd33b69-d65a-5b95-9e66-ad9e8af00752"
 		lights = {
@@ -627401,7 +627464,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d6ea629b-87d4-4f28-9c9c8bf0f86293b1"
+			smart_object_id = "fd3c56b4-b936-5d1a-b884-28b2f13d44e2"
 		}
 		id = "fd3c56b4-b936-5d1a-b884-28b2f13d44e2"
 		lights = {
@@ -627432,7 +627495,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "389fdcd5-6a9c-4135-bf1ccdf4929d72a4"
+			smart_object_id = "d618dd63-d7e6-560d-933f-38ba027223b7"
 		}
 		id = "d618dd63-d7e6-560d-933f-38ba027223b7"
 		lights = {
@@ -627463,7 +627526,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f7bc94a2-0181-46d2-89f47c94a2e961ae"
+			smart_object_id = "e4032de3-f0fe-58ff-9a00-478a1c23a2f3"
 		}
 		id = "e4032de3-f0fe-58ff-9a00-478a1c23a2f3"
 		lights = {
@@ -627494,7 +627557,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "caf39c2b-d2b9-4d95-ae97a1da1cb9895c"
+			smart_object_id = "a4620601-3391-554b-9818-e9e4f4ef4c2d"
 		}
 		id = "a4620601-3391-554b-9818-e9e4f4ef4c2d"
 		lights = {
@@ -627525,7 +627588,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1f0429fd-bf8f-461d-989d1a2945f8a6a3"
+			smart_object_id = "8ac4b9df-6620-5599-a8da-c14e8b32541c"
 		}
 		id = "8ac4b9df-6620-5599-a8da-c14e8b32541c"
 		lights = {
@@ -627587,7 +627650,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2ab898cf-3812-4ad9-811f57d60d5193bd"
+			smart_object_id = "88cec16c-e755-5980-ba4a-b9899c016ba6"
 		}
 		id = "88cec16c-e755-5980-ba4a-b9899c016ba6"
 		lights = {
@@ -627618,7 +627681,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9d919d0d-fc4e-4410-a30e806349392bee"
+			smart_object_id = "896e84bd-41f1-5b22-9b75-d856d4384843"
 		}
 		id = "896e84bd-41f1-5b22-9b75-d856d4384843"
 		lights = {
@@ -627680,7 +627743,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "356c2d57-428f-4011-939238fdcff3cfae"
+			smart_object_id = "a2cba8d7-48da-5981-86e7-1b48b88c6336"
 		}
 		id = "a2cba8d7-48da-5981-86e7-1b48b88c6336"
 		lights = {
@@ -627711,7 +627774,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "3698c13c-e565-4146-b8b11b3ce01b638e"
+			smart_object_id = "4a38b2b7-975d-5d08-b037-37eeaebc3e2e"
 		}
 		id = "4a38b2b7-975d-5d08-b037-37eeaebc3e2e"
 		lights = {
@@ -627742,7 +627805,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "682fafbd-e48f-43f6-8b09dba0611d094b"
+			smart_object_id = "a60754af-c362-5c36-9d74-e1e89c9d33a8"
 		}
 		id = "a60754af-c362-5c36-9d74-e1e89c9d33a8"
 		lights = {
@@ -627773,7 +627836,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "27908ea2-047c-407b-99a852dd81d233e7"
+			smart_object_id = "a518978e-2ded-5cc5-af46-d7d7b5b49597"
 		}
 		id = "a518978e-2ded-5cc5-af46-d7d7b5b49597"
 		lights = {
@@ -627804,7 +627867,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ebc619e7-1622-40c6-b697a1140621c914"
+			smart_object_id = "a885ba4b-3f6b-5ae3-a568-20cb7322e5c5"
 		}
 		id = "a885ba4b-3f6b-5ae3-a568-20cb7322e5c5"
 		lights = {
@@ -627835,7 +627898,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "efe2ff51-b521-4b62-9782f62e665ccc1d"
+			smart_object_id = "5d2c38a1-e6c7-53f8-b40a-a169c46c3351"
 		}
 		id = "5d2c38a1-e6c7-53f8-b40a-a169c46c3351"
 		lights = {
@@ -627866,7 +627929,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "527fae82-9033-4c49-b44a85f14be604ad"
+			smart_object_id = "4170a0f8-43bd-51b8-97e4-e1dffa21ff96"
 		}
 		id = "4170a0f8-43bd-51b8-97e4-e1dffa21ff96"
 		lights = {
@@ -627928,7 +627991,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "bdd4203d-c2a9-454f-9c178b48ba248aae"
+			smart_object_id = "227a3607-9bb8-5f4d-a0f3-7c0f4595c984"
 		}
 		id = "227a3607-9bb8-5f4d-a0f3-7c0f4595c984"
 		lights = {
@@ -627959,7 +628022,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "3a0562bd-91a6-4b1f-a62365ca96792823"
+			smart_object_id = "f69b1693-d7d8-53ab-9bce-0d4c121d6faf"
 		}
 		id = "f69b1693-d7d8-53ab-9bce-0d4c121d6faf"
 		lights = {
@@ -628020,7 +628083,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "92ee5a37-4a7d-4d91-84f4d355750b5a78"
+			smart_object_id = "349a8802-0bae-525c-af1f-b9442c407122"
 		}
 		id = "349a8802-0bae-525c-af1f-b9442c407122"
 		lights = {
@@ -628051,7 +628114,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7a234982-35ad-470b-9ed00c93d70cd9bd"
+			smart_object_id = "0b525442-3549-541f-a81c-0e3de314d34e"
 		}
 		id = "0b525442-3549-541f-a81c-0e3de314d34e"
 		lights = {
@@ -628082,7 +628145,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "97a0db2f-3636-4b4d-a65efc25243cfc96"
+			smart_object_id = "89ea51ce-a5a5-5563-af84-81f08760b0af"
 		}
 		id = "89ea51ce-a5a5-5563-af84-81f08760b0af"
 		lights = {
@@ -628113,7 +628176,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9601fed4-e63a-45bc-9472e2332e63506f"
+			smart_object_id = "fae5ca1b-8813-52b4-b8af-d0398f205786"
 		}
 		id = "fae5ca1b-8813-52b4-b8af-d0398f205786"
 		lights = {
@@ -628204,7 +628267,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "525b9dcb-61d7-410f-a1ef03dbae11a6fe"
+			smart_object_id = "5f82a6b1-5c15-5d09-8650-2da0c5d8cb66"
 		}
 		id = "5f82a6b1-5c15-5d09-8650-2da0c5d8cb66"
 		lights = {
@@ -628235,7 +628298,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5f77ab99-149c-4667-b3dcea20e0b576ad"
+			smart_object_id = "6e274284-5d1c-5356-8468-5ff7c4fca059"
 		}
 		id = "6e274284-5d1c-5356-8468-5ff7c4fca059"
 		lights = {
@@ -628266,7 +628329,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "59167be9-cd42-4691-878b2412545ba53e"
+			smart_object_id = "0d5f2db9-55d1-5335-9497-78fba8a70e5b"
 		}
 		id = "0d5f2db9-55d1-5335-9497-78fba8a70e5b"
 		lights = {
@@ -628297,7 +628360,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0e2e167f-38e8-4c9e-982c3ce80c6a291c"
+			smart_object_id = "e595397d-3ac5-54da-8449-e030f8dd4973"
 		}
 		id = "e595397d-3ac5-54da-8449-e030f8dd4973"
 		lights = {
@@ -628359,7 +628422,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ac4fad52-468f-40ec-9cbe79ad42e768f5"
+			smart_object_id = "080dca95-eb78-5323-a97c-b9dca1a7feb9"
 		}
 		id = "080dca95-eb78-5323-a97c-b9dca1a7feb9"
 		lights = {
@@ -628369,18 +628432,18 @@ units = [
 		}
 		name = "climb_unit_edge_101"
 		pos = [
-			-58.0707969665527
-			4.20504283905029
-			77.7169647216797
+			-58.070797
+			4.101898
+			77.716965
 		]
 		rot = [
 			0
 			0
-			0.275977998971939
-			-0.961163997650146
+			0.275978
+			-0.961164
 		]
 		scl = [
-			1.37778699398041
+			1.377787
 			1
 			1
 		]
@@ -628390,7 +628453,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ce3af3c7-5f23-48b0-83d869166e2a4abb"
+			smart_object_id = "d712178b-9ba6-5ec1-acc4-538e0a8afe6d"
 		}
 		id = "d712178b-9ba6-5ec1-acc4-538e0a8afe6d"
 		lights = {
@@ -628421,7 +628484,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "806768a8-326b-4891-8358d2b6fbdbbfbd"
+			smart_object_id = "68e4c1b7-d518-5060-a65c-0c44a1e505b9"
 		}
 		id = "68e4c1b7-d518-5060-a65c-0c44a1e505b9"
 		lights = {
@@ -628576,7 +628639,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "88a8393f-6084-4530-9f2245425d994f0a"
+			smart_object_id = "b98bc7f7-aa98-5307-b8f1-ecb0d0330a49"
 		}
 		id = "b98bc7f7-aa98-5307-b8f1-ecb0d0330a49"
 		lights = {
@@ -628607,7 +628670,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8e878d2a-fc30-4a1f-b8f8ef3f74bfad34"
+			smart_object_id = "ef934d62-ddf6-5a44-88c1-0a679ac505b1"
 		}
 		id = "ef934d62-ddf6-5a44-88c1-0a679ac505b1"
 		lights = {
@@ -628698,7 +628761,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fe0ddca3-eaa3-481d-93fe-939e21445e83"
+			smart_object_id = "2d1651cd-5f5d-5d68-8780-7bd4adb13c17"
 		}
 		id = "2d1651cd-5f5d-5d68-8780-7bd4adb13c17"
 		lights = {
@@ -628729,7 +628792,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6634b51c-1255-47da-9c0d-fc916b9a9381"
+			smart_object_id = "6d162ddb-2a3b-5b5c-9ed6-49a55a57784b"
 		}
 		id = "6d162ddb-2a3b-5b5c-9ed6-49a55a57784b"
 		lights = {
@@ -628760,7 +628823,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5978514e-e6b2-4dbe-9de5-3c96fb37bdfd"
+			smart_object_id = "6695aed4-0521-55d1-ab5e-77e6a7d2173a"
 		}
 		id = "6695aed4-0521-55d1-ab5e-77e6a7d2173a"
 		lights = {
@@ -628791,7 +628854,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a53c6ece-3cd5-427b-ab55-25bb52e4e48f"
+			smart_object_id = "c091dc31-615c-5042-81c7-a540e321193e"
 		}
 		id = "c091dc31-615c-5042-81c7-a540e321193e"
 		lights = {
@@ -628822,7 +628885,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c47435e5-07ab-4eb2-a0d64b8a5575fd0d"
+			smart_object_id = "886b58a9-bfee-5e91-be7c-f45db0df1599"
 		}
 		id = "886b58a9-bfee-5e91-be7c-f45db0df1599"
 		lights = {
@@ -628883,7 +628946,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5b6b116d-9614-45b1-bc8f8234252ed7f3"
+			smart_object_id = "46aeae52-16a9-53c8-b01e-57d3731f3ce0"
 		}
 		id = "46aeae52-16a9-53c8-b01e-57d3731f3ce0"
 		lights = {
@@ -628944,7 +629007,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "26344306-a9de-4f8e-9a2d80aa8ee0f4fd"
+			smart_object_id = "7a011945-e1d8-598f-9402-19fa402e07be"
 		}
 		id = "7a011945-e1d8-598f-9402-19fa402e07be"
 		lights = {
@@ -628975,7 +629038,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e884dc07-e12f-4451-ad52fdffd0abdf52"
+			smart_object_id = "5b9a6a71-aacc-52ff-b0d7-01a410d0115a"
 		}
 		id = "5b9a6a71-aacc-52ff-b0d7-01a410d0115a"
 		lights = {
@@ -629006,7 +629069,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "360939c5-5605-483c-ba4c1ae69907737b"
+			smart_object_id = "8fd61bee-1b8d-5b26-aa99-e12cc3aea332"
 		}
 		id = "8fd61bee-1b8d-5b26-aa99-e12cc3aea332"
 		lights = {
@@ -629068,7 +629131,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a70769de-334e-49ce-a42f7d2874e361e2"
+			smart_object_id = "2473dd22-3d07-54b5-825b-6801b6a2bb45"
 		}
 		id = "2473dd22-3d07-54b5-825b-6801b6a2bb45"
 		lights = {
@@ -629130,7 +629193,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "605c2580-9134-4835-9d1fde11cafd7cac"
+			smart_object_id = "fbb19577-e253-5495-bb15-ee809f78d634"
 		}
 		id = "fbb19577-e253-5495-bb15-ee809f78d634"
 		lights = {
@@ -629161,7 +629224,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c7db0896-2252-4ec4-a2ab8a734e4f6b13"
+			smart_object_id = "cc2409c1-13a7-5388-a76d-0d876d0851c5"
 		}
 		id = "cc2409c1-13a7-5388-a76d-0d876d0851c5"
 		lights = {
@@ -629192,7 +629255,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "524721f1-d0e1-4cf2-b59ef28ff7f2c07f"
+			smart_object_id = "fd39d94e-ba96-5f9b-83c7-7f9a0f781845"
 		}
 		id = "fd39d94e-ba96-5f9b-83c7-7f9a0f781845"
 		lights = {
@@ -629223,7 +629286,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4467fb81-8c47-4026-be1ac9b552880379"
+			smart_object_id = "d716e5da-b46a-5cda-8ead-c054b915787a"
 		}
 		id = "d716e5da-b46a-5cda-8ead-c054b915787a"
 		lights = {
@@ -629254,7 +629317,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c2d1695d-96b5-4c56-9cffda6f7466dd6a"
+			smart_object_id = "dc44bec1-b977-5607-9ec5-440e8451185e"
 		}
 		id = "dc44bec1-b977-5607-9ec5-440e8451185e"
 		lights = {
@@ -629285,7 +629348,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ab5c9f7c-1764-470d-a1a1345df29a6abf"
+			smart_object_id = "b0d0463b-1a8c-56d5-93cb-d4e4b716d3d3"
 		}
 		id = "b0d0463b-1a8c-56d5-93cb-d4e4b716d3d3"
 		lights = {
@@ -629316,7 +629379,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "51a87457-9d1f-4ce1-a0bd1900d2a2e7ea"
+			smart_object_id = "c26b0fea-1000-5393-9848-7ae0ff5474bd"
 		}
 		id = "c26b0fea-1000-5393-9848-7ae0ff5474bd"
 		lights = {
@@ -629378,7 +629441,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d75f0b3b-2743-4f94-bc5ba7635858bf4b"
+			smart_object_id = "cc5233e9-e6a0-54be-8284-918c2c704d54"
 		}
 		id = "cc5233e9-e6a0-54be-8284-918c2c704d54"
 		lights = {
@@ -629440,7 +629503,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b1c5b2a4-5f21-43a3-bd7408e975f98343"
+			smart_object_id = "07b337e7-fc79-547d-9d9b-b40502ca3641"
 		}
 		id = "07b337e7-fc79-547d-9d9b-b40502ca3641"
 		lights = {
@@ -629502,7 +629565,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2515074c-adb6-4d83-bc220693b1cc7462"
+			smart_object_id = "a16053d9-2338-54fb-8ae1-5fad0f9d295f"
 		}
 		id = "a16053d9-2338-54fb-8ae1-5fad0f9d295f"
 		lights = {
@@ -629533,7 +629596,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5ee70a7c-20a3-46f4-9091acacfeb847dd"
+			smart_object_id = "dbb2321c-1c23-50cb-996c-78ea91fb6a79"
 		}
 		id = "dbb2321c-1c23-50cb-996c-78ea91fb6a79"
 		lights = {
@@ -629564,7 +629627,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b5864621-5963-40cf-a89090918a1c80e9"
+			smart_object_id = "64054800-a949-5f0f-a9e9-23c5741b1520"
 		}
 		id = "64054800-a949-5f0f-a9e9-23c5741b1520"
 		lights = {
@@ -629657,7 +629720,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a5959258-9df4-4898-b286e6dc11e8bb1a"
+			smart_object_id = "683c7ae7-7a91-539a-af85-16db03c022f9"
 		}
 		id = "683c7ae7-7a91-539a-af85-16db03c022f9"
 		lights = {
@@ -629688,7 +629751,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "89e0f204-fa7b-4d69-a22e600a70c4236b"
+			smart_object_id = "8063dd46-ff50-54f5-a8dc-a8b6dd2d6fa7"
 		}
 		id = "8063dd46-ff50-54f5-a8dc-a8b6dd2d6fa7"
 		lights = {
@@ -629749,7 +629812,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "59fc1ac6-e8c0-4d6f-b277635c003adf8a"
+			smart_object_id = "ae755f36-0678-5cbb-aeaf-bff4509ce4b5"
 		}
 		id = "ae755f36-0678-5cbb-aeaf-bff4509ce4b5"
 		lights = {
@@ -629811,7 +629874,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8e764277-b224-4502-aa7d063ec09168c3"
+			smart_object_id = "b03644b3-5634-5150-8d27-c7b289868520"
 		}
 		id = "b03644b3-5634-5150-8d27-c7b289868520"
 		lights = {
@@ -629842,7 +629905,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6a94fe74-1401-4d7d-a36f1fc62a897fac"
+			smart_object_id = "789b2d2c-d631-5c6d-b32c-c470389fa02d"
 		}
 		id = "789b2d2c-d631-5c6d-b32c-c470389fa02d"
 		lights = {
@@ -629873,7 +629936,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "cb866a7f-264f-4fbf-b2253843d41824c6"
+			smart_object_id = "08a613e3-a8d7-54bc-afc2-369163b5d360"
 		}
 		id = "08a613e3-a8d7-54bc-afc2-369163b5d360"
 		lights = {
@@ -629935,7 +629998,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1c1e2749-5c8b-4db5-a9c07f62f13f0e06"
+			smart_object_id = "0f757088-988a-5bd3-970b-7842cb369474"
 		}
 		id = "0f757088-988a-5bd3-970b-7842cb369474"
 		lights = {
@@ -629997,7 +630060,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b211c5e5-68fc-4988-95d3baefe6257a95"
+			smart_object_id = "41f7d238-887e-5f05-a502-1bcb5f93cf64"
 		}
 		id = "41f7d238-887e-5f05-a502-1bcb5f93cf64"
 		lights = {
@@ -630058,7 +630121,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "aef4dc4f-0448-4fdd-b044a2d1d09c0b55"
+			smart_object_id = "3f9f90e3-4e16-5ee4-bc8e-24f4c7e2dbbc"
 		}
 		id = "3f9f90e3-4e16-5ee4-bc8e-24f4c7e2dbbc"
 		lights = {
@@ -632099,7 +632162,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c8286aa1-68e6-468d-9b7b59d4622877d7"
+			smart_object_id = "b45cc7a6-1603-5cfa-920c-eec8540111cc"
 		}
 		id = "b45cc7a6-1603-5cfa-920c-eec8540111cc"
 		lights = {
@@ -632130,7 +632193,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c320a2f0-5a50-498d-b339-017ff45bd87f"
+			smart_object_id = "cdd9975c-6579-50a4-82bb-424a22cc2c45"
 		}
 		id = "cdd9975c-6579-50a4-82bb-424a22cc2c45"
 		lights = {
@@ -632161,7 +632224,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "dbda90ab-9201-46d5-bdec1209f4833c8f"
+			smart_object_id = "f6809b53-abea-5630-ae21-615d90478c16"
 		}
 		id = "f6809b53-abea-5630-ae21-615d90478c16"
 		lights = {
@@ -632192,7 +632255,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "784d6a49-144e-490c-8aef24f8d0afe6a5"
+			smart_object_id = "3858140f-b9c3-58fd-995e-fb02dfb487f3"
 		}
 		id = "3858140f-b9c3-58fd-995e-fb02dfb487f3"
 		lights = {
@@ -632223,7 +632286,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "3f72778b-9937-4c82-a99ba6328e829f92"
+			smart_object_id = "57046a21-81d6-5d83-b057-77683c931dc9"
 		}
 		id = "57046a21-81d6-5d83-b057-77683c931dc9"
 		lights = {
@@ -632254,7 +632317,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9216cd94-f90e-427c-b36598973a0cc52f"
+			smart_object_id = "22876f22-cc9a-52e2-aa34-f7f0e3c3da98"
 		}
 		id = "22876f22-cc9a-52e2-aa34-f7f0e3c3da98"
 		lights = {
@@ -632285,7 +632348,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "39835022-e913-4455-b5a0dfa8e700a6d1"
+			smart_object_id = "506c5795-fc22-5ad5-aaf3-e2bcc80ed5f9"
 		}
 		id = "506c5795-fc22-5ad5-aaf3-e2bcc80ed5f9"
 		lights = {
@@ -632347,7 +632410,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "91049337-8e86-40bb-86fd6877fea9b139"
+			smart_object_id = "2e220058-83ab-599c-b8a1-1819c0367afa"
 		}
 		id = "2e220058-83ab-599c-b8a1-1819c0367afa"
 		lights = {
@@ -632378,7 +632441,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4134c10a-7f3d-49c3-b62b26bf11d2789b"
+			smart_object_id = "266e412a-6bc7-5723-ba0a-4729113aad9a"
 		}
 		id = "266e412a-6bc7-5723-ba0a-4729113aad9a"
 		lights = {
@@ -632409,7 +632472,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "747eaffb-3754-4033-82020519834e43bd"
+			smart_object_id = "4722af18-5cdb-57c0-8ef5-901dbff8f049"
 		}
 		id = "4722af18-5cdb-57c0-8ef5-901dbff8f049"
 		lights = {
@@ -632440,7 +632503,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fbc0a530-98ad-4804-bd86467181c96580"
+			smart_object_id = "36c015a5-7ff9-59d4-b700-a9b1adaffea1"
 		}
 		id = "36c015a5-7ff9-59d4-b700-a9b1adaffea1"
 		lights = {
@@ -632501,7 +632564,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "555b31a0-5d43-419e-8548-2866b43e2359"
+			smart_object_id = "7ce3e5cf-0ecc-5459-9e1c-87eaddfd01a7"
 		}
 		id = "7ce3e5cf-0ecc-5459-9e1c-87eaddfd01a7"
 		lights = {
@@ -632592,7 +632655,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1fea82a6-c5a6-43b3-9cd3-783e43e87725"
+			smart_object_id = "70b3b2ba-09c4-5c94-b3a3-0816303283f7"
 		}
 		id = "70b3b2ba-09c4-5c94-b3a3-0816303283f7"
 		lights = {
@@ -632623,7 +632686,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c108dd8b-c9bd-4af5-ae30-edb7c85638fd"
+			smart_object_id = "90acc967-4e7e-5842-b6ef-67543393d451"
 		}
 		id = "90acc967-4e7e-5842-b6ef-67543393d451"
 		lights = {
@@ -632654,7 +632717,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "17f84c43-c349-4763-9a70-e9987f15c65c"
+			smart_object_id = "1adb47c0-d1ca-55ca-8bf8-48166ce1c429"
 		}
 		id = "1adb47c0-d1ca-55ca-8bf8-48166ce1c429"
 		lights = {
@@ -632685,7 +632748,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c26c44c7-df85-4993-8a3de11c4ea4afc4"
+			smart_object_id = "217a4385-aad6-50ec-bf08-a8f0eb8a0121"
 		}
 		id = "217a4385-aad6-50ec-bf08-a8f0eb8a0121"
 		lights = {
@@ -632716,7 +632779,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "37d5d96c-60a7-4081-9bd4d38b27348ec0"
+			smart_object_id = "cbb1affc-f553-5dba-b617-1bcebaf40a63"
 		}
 		id = "cbb1affc-f553-5dba-b617-1bcebaf40a63"
 		lights = {
@@ -632747,7 +632810,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f9878c21-a3ca-4a5e-938a08578a741e81"
+			smart_object_id = "eb3d8448-66b8-5f48-833f-25f440ad0273"
 		}
 		id = "eb3d8448-66b8-5f48-833f-25f440ad0273"
 		lights = {
@@ -632808,7 +632871,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fbee28da-8475-464e-959d845f3ca20c0d"
+			smart_object_id = "9b5aaeab-ea37-5334-b99b-1fabec45c398"
 		}
 		id = "9b5aaeab-ea37-5334-b99b-1fabec45c398"
 		lights = {
@@ -632962,7 +633025,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7125fcc3-1b3b-4175-812475f3d9ce2069"
+			smart_object_id = "64dbc37f-7e24-5289-9752-7553407ed114"
 		}
 		id = "64dbc37f-7e24-5289-9752-7553407ed114"
 		lights = {
@@ -632993,7 +633056,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "41535a42-ea3e-4189-b99be041667353b2"
+			smart_object_id = "e9f245bd-1186-526c-9ba5-62dd8ed4ac83"
 		}
 		id = "e9f245bd-1186-526c-9ba5-62dd8ed4ac83"
 		lights = {
@@ -633024,7 +633087,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ea97ea96-1855-4300-a96f875f5e438003"
+			smart_object_id = "081106fe-e444-5a58-bb38-96b30fb2b082"
 		}
 		id = "081106fe-e444-5a58-bb38-96b30fb2b082"
 		lights = {
@@ -633055,7 +633118,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "bbad8a90-a293-47a1-9dc337130e0c0a6b"
+			smart_object_id = "c709069d-aaac-585c-b3a6-aa1277eda2c7"
 		}
 		id = "c709069d-aaac-585c-b3a6-aa1277eda2c7"
 		lights = {
@@ -633086,7 +633149,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b8504f44-876a-4289-86ad04335d8e770d"
+			smart_object_id = "3dff580c-9516-52b8-8015-fefc2647a6b8"
 		}
 		id = "3dff580c-9516-52b8-8015-fefc2647a6b8"
 		lights = {
@@ -633539,7 +633602,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f96edecf-1562-4ec4-b8bc-f16476f27fef"
+			smart_object_id = "1bd21b31-cc2f-5bc9-9228-e3b6d437e868"
 		}
 		id = "1bd21b31-cc2f-5bc9-9228-e3b6d437e868"
 		lights = {
@@ -633600,7 +633663,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "02c1c3f3-7baa-4f5d-820d-cf9f284e5ed1"
+			smart_object_id = "1dee1d20-aea2-59dd-8643-f92154a5ad11"
 		}
 		id = "1dee1d20-aea2-59dd-8643-f92154a5ad11"
 		lights = {
@@ -634141,7 +634204,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ee17ab8f-8f93-4279-84d6-7d6552c0486a"
+			smart_object_id = "93b76c9a-0e8a-53a9-9e8b-9efc724df9d3"
 		}
 		id = "93b76c9a-0e8a-53a9-9e8b-9efc724df9d3"
 		lights = {
@@ -635372,6 +635435,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "9f5636c4-9333-598f-8167-1a849357f055"
 		}
 		id = "9f5636c4-9333-598f-8167-1a849357f055"
 		lights = {
@@ -635583,7 +635647,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ad9055b7-662f-400a-8cfd68153554af22"
+			smart_object_id = "30e27a6a-1722-57a1-bec0-e3b57ca8a477"
 		}
 		id = "30e27a6a-1722-57a1-bec0-e3b57ca8a477"
 		lights = {
@@ -635977,7 +636041,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f311961d-cda2-44d3-bbc660b8c563e53a"
+			smart_object_id = "05413aec-57a4-5658-a6ed-43b48696d46a"
 		}
 		id = "05413aec-57a4-5658-a6ed-43b48696d46a"
 		lights = {
@@ -636219,7 +636283,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e041d235-b476-451f-8bf2cb7e033689a3"
+			smart_object_id = "d2a4e885-5151-56e8-a542-e469d30cfd21"
 		}
 		id = "d2a4e885-5151-56e8-a542-e469d30cfd21"
 		lights = {
@@ -636769,7 +636833,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "32d4decb-579c-40da-82d7617553ef5cac"
+			smart_object_id = "5af7ebfb-7403-51fe-a49c-80bab4358eec"
 		}
 		id = "5af7ebfb-7403-51fe-a49c-80bab4358eec"
 		lights = {
@@ -637168,7 +637232,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b836e3d0-ceff-4659-a70a4ddb48c6fc97"
+			smart_object_id = "91723b95-a291-520d-b84b-39c15fc0062a"
 		}
 		id = "91723b95-a291-520d-b84b-39c15fc0062a"
 		lights = {
@@ -638876,7 +638940,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d7b29fa0-e987-4b15-b0ba05fe9e3014fe"
+			smart_object_id = "f75eb23e-7894-52b9-93b0-e160d8034148"
 		}
 		id = "f75eb23e-7894-52b9-93b0-e160d8034148"
 		lights = {
@@ -639029,7 +639093,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "674b3ce6-262b-44bb-a425ac86887d55d9"
+			smart_object_id = "5b78a6de-b8be-50d6-b28a-f2d930bf1816"
 		}
 		id = "5b78a6de-b8be-50d6-b28a-f2d930bf1816"
 		lights = {
@@ -639060,7 +639124,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d61151e7-096c-4ca8-98f7525558c763ec"
+			smart_object_id = "83b8272a-8566-56b8-a190-f367a435db26"
 		}
 		id = "83b8272a-8566-56b8-a190-f367a435db26"
 		lights = {
@@ -639091,7 +639155,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7eefffd1-aa8b-47fb-b306c5ab5acb3c4b"
+			smart_object_id = "c8fe6163-8151-5e83-a51c-8cb28bac0aab"
 		}
 		id = "c8fe6163-8151-5e83-a51c-8cb28bac0aab"
 		lights = {
@@ -639122,7 +639186,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e5d3ad08-abfb-4539-ba762a85ba8f111b"
+			smart_object_id = "afb9f0a4-0b54-5c74-b6e0-caf78401a476"
 		}
 		id = "afb9f0a4-0b54-5c74-b6e0-caf78401a476"
 		lights = {
@@ -639183,7 +639247,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4c2fd1cf-4f3e-4892-a652bcde5a319fac"
+			smart_object_id = "4b5d4245-c83d-5d26-aed0-8fda691c26f4"
 		}
 		id = "4b5d4245-c83d-5d26-aed0-8fda691c26f4"
 		lights = {
@@ -639426,7 +639490,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e3416638-fa7d-4e44-8f6c6669962383ce"
+			smart_object_id = "8f0c8a50-05e4-50d3-aaed-1da0de0bc161"
 		}
 		id = "8f0c8a50-05e4-50d3-aaed-1da0de0bc161"
 		lights = {
@@ -639608,7 +639672,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9512b3ff-5ebd-4750-882cc745d99a1737"
+			smart_object_id = "3132f124-9cd6-5b8c-a5e7-6d1968bf7aa5"
 		}
 		id = "3132f124-9cd6-5b8c-a5e7-6d1968bf7aa5"
 		lights = {
@@ -639639,7 +639703,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "bffa7148-9292-41b3-a375ba8e4a95b9c3"
+			smart_object_id = "97f8dec8-8cd3-5350-a7a0-9eb2b3d334c8"
 		}
 		id = "97f8dec8-8cd3-5350-a7a0-9eb2b3d334c8"
 		lights = {
@@ -639790,7 +639854,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f96b914f-21d5-478b-96373797fab036fe"
+			smart_object_id = "537059de-234f-5af4-9de3-7c54b2c851dd"
 		}
 		id = "537059de-234f-5af4-9de3-7c54b2c851dd"
 		lights = {
@@ -639821,7 +639885,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9dd9fdac-53df-44a4-943a9b27ff42c948"
+			smart_object_id = "38a1c642-94a6-52c9-a138-4d6063e358c0"
 		}
 		id = "38a1c642-94a6-52c9-a138-4d6063e358c0"
 		lights = {
@@ -639914,7 +639978,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "79a088f1-14e8-42f0-88af4bd9a8a2aebe"
+			smart_object_id = "3d644a3c-b229-536f-9d72-1ed0ffb51b55"
 		}
 		id = "3d644a3c-b229-536f-9d72-1ed0ffb51b55"
 		lights = {
@@ -639945,7 +640009,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5437bb2b-8f42-45e8-ad006e6a2e090508"
+			smart_object_id = "c032b1ab-ef6e-5188-ad10-904b8c74deff"
 		}
 		id = "c032b1ab-ef6e-5188-ad10-904b8c74deff"
 		lights = {
@@ -640096,7 +640160,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f61e17d7-1249-415c-9751e970f8393f35"
+			smart_object_id = "c9d3857c-794c-56d1-9899-1f85f4d891e2"
 		}
 		id = "c9d3857c-794c-56d1-9899-1f85f4d891e2"
 		lights = {
@@ -640127,7 +640191,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5058684b-4734-4fa4-91b2cddfc4b58879"
+			smart_object_id = "dbbb4615-b8fb-58de-8351-719822eb8514"
 		}
 		id = "dbbb4615-b8fb-58de-8351-719822eb8514"
 		lights = {
@@ -640158,7 +640222,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ddef50cc-e175-46c4-b489efda4b25bd82"
+			smart_object_id = "deeb34cc-e3b7-519c-b32a-127d1bc528b0"
 		}
 		id = "deeb34cc-e3b7-519c-b32a-127d1bc528b0"
 		lights = {
@@ -640189,7 +640253,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ce7da3d6-1335-4dad-a85ad36ec95a86a5"
+			smart_object_id = "0aa514e6-3244-5c82-b9be-d8be6a6ae9f1"
 		}
 		id = "0aa514e6-3244-5c82-b9be-d8be6a6ae9f1"
 		lights = {
@@ -640282,7 +640346,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "debdf6ae-02a3-4acf-aaa161a810e79a09"
+			smart_object_id = "fddf8410-56ac-55f2-a45e-1e44b37be369"
 		}
 		id = "fddf8410-56ac-55f2-a45e-1e44b37be369"
 		lights = {
@@ -640313,7 +640377,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8cadcc15-9ff7-4d0d-934335b8652c25a8"
+			smart_object_id = "519f47dc-9c2e-5b1d-b537-3b8fc12b815d"
 		}
 		id = "519f47dc-9c2e-5b1d-b537-3b8fc12b815d"
 		lights = {
@@ -640344,7 +640408,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4c91fe42-cc36-4093-b97840c668020d6c"
+			smart_object_id = "bf108197-a3ee-5da9-989d-15fbf050e950"
 		}
 		id = "bf108197-a3ee-5da9-989d-15fbf050e950"
 		lights = {
@@ -640375,7 +640439,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "79e60115-70ea-4dac-8f72aa9553e8fbeb"
+			smart_object_id = "fb735497-eaf6-5aa4-a8a4-184a8ecaa5a9"
 		}
 		id = "fb735497-eaf6-5aa4-a8a4-184a8ecaa5a9"
 		lights = {
@@ -641629,7 +641693,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "adc20224-e002-49e5-90281ef723050ae8"
+			smart_object_id = "858c1e04-73bb-5c3e-aedd-e36e200fdc9a"
 		}
 		id = "858c1e04-73bb-5c3e-aedd-e36e200fdc9a"
 		lights = {
@@ -641660,7 +641724,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1577980f-7632-4393-99899b81ad604de7"
+			smart_object_id = "6513fffe-9cd2-588a-8c77-3f2eae812e43"
 		}
 		id = "6513fffe-9cd2-588a-8c77-3f2eae812e43"
 		lights = {
@@ -641751,7 +641815,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "960b2406-7200-49b0-b25f1f336be88420"
+			smart_object_id = "26392d57-d66c-5e1d-8aac-492d9dd8fd98"
 		}
 		id = "26392d57-d66c-5e1d-8aac-492d9dd8fd98"
 		lights = {
@@ -641937,7 +642001,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "297f2f6c-6125-4f40-b7922f43ed3f70da"
+			smart_object_id = "4bf75309-f350-5431-a35b-933303f9925f"
 		}
 		id = "4bf75309-f350-5431-a35b-933303f9925f"
 		lights = {
@@ -641968,7 +642032,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "55b6bf17-4818-4218-bb6855000e61bce1"
+			smart_object_id = "d15e304c-66af-5daf-9608-d17ce54ac0c1"
 		}
 		id = "d15e304c-66af-5daf-9608-d17ce54ac0c1"
 		lights = {
@@ -641999,7 +642063,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c9c9b4e9-6158-45a1-89de27b0cc2f79c5"
+			smart_object_id = "5f210a8c-ada8-53cb-9506-284093f170b7"
 		}
 		id = "5f210a8c-ada8-53cb-9506-284093f170b7"
 		lights = {
@@ -642030,7 +642094,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "98231ad4-984c-438f-a7a246cd96bb0cc2"
+			smart_object_id = "da0eace7-1ef7-5d4c-95c5-61295a3a5db6"
 		}
 		id = "da0eace7-1ef7-5d4c-95c5-61295a3a5db6"
 		lights = {
@@ -642061,7 +642125,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "469d49fe-7a7d-46fb-bcd2c7cd1e6e1d4a"
+			smart_object_id = "71d0224d-96da-5b2a-8f86-6549b0f93ffe"
 		}
 		id = "71d0224d-96da-5b2a-8f86-6549b0f93ffe"
 		lights = {
@@ -642184,7 +642248,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0aa758e5-f104-44ac-b37bcf935e0306b9"
+			smart_object_id = "98fd7cf8-679f-558d-9fe5-f298ab921ae0"
 		}
 		id = "98fd7cf8-679f-558d-9fe5-f298ab921ae0"
 		lights = {
@@ -642396,7 +642460,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b1654d80-aebc-48e2-a8c0b4bfe743f588"
+			smart_object_id = "51880d05-293c-5500-9dfa-0ebac9a490dd"
 		}
 		id = "51880d05-293c-5500-9dfa-0ebac9a490dd"
 		lights = {
@@ -642427,7 +642491,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "960c30d1-db0a-4dcc-993bd90ad6b3b153"
+			smart_object_id = "3c8d3f4e-f665-5a47-8250-7c9b436c29c5"
 		}
 		id = "3c8d3f4e-f665-5a47-8250-7c9b436c29c5"
 		lights = {
@@ -642458,7 +642522,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7155d5ce-f498-4ba3-9216c696d6d766c2"
+			smart_object_id = "9caf5ec0-978e-5b3c-8595-5a52ebf7592b"
 		}
 		id = "9caf5ec0-978e-5b3c-8595-5a52ebf7592b"
 		lights = {
@@ -642489,7 +642553,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b941360b-3680-4fb8-a0d79f2ee2abd710"
+			smart_object_id = "18d37ea5-4bcd-5ca2-bc3f-c977db4ac95a"
 		}
 		id = "18d37ea5-4bcd-5ca2-bc3f-c977db4ac95a"
 		lights = {
@@ -642520,7 +642584,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ceedee16-c124-47a4-a0dd3d7abf172ba1"
+			smart_object_id = "34c73c33-8e18-5874-b5eb-2ec613bb1c0f"
 		}
 		id = "34c73c33-8e18-5874-b5eb-2ec613bb1c0f"
 		lights = {
@@ -642581,7 +642645,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "09bae310-95b7-4076-867198483e838098"
+			smart_object_id = "fb7834e3-1098-5661-9c7b-3d3fd48f0213"
 		}
 		id = "fb7834e3-1098-5661-9c7b-3d3fd48f0213"
 		lights = {
@@ -642736,7 +642800,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0f4020c8-ae97-499c-9c4e792495616521"
+			smart_object_id = "ae0d7e87-9d1a-5943-94cb-a62bb02688dd"
 		}
 		id = "ae0d7e87-9d1a-5943-94cb-a62bb02688dd"
 		lights = {
@@ -642767,7 +642831,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2c9effd7-3a3d-42c9-8006374d62169b96"
+			smart_object_id = "d47ae3fb-cfce-5736-a452-e4eaa63b5e31"
 		}
 		id = "d47ae3fb-cfce-5736-a452-e4eaa63b5e31"
 		lights = {
@@ -642798,7 +642862,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "305762dd-a9a7-4cd3-917122db59e84c5c"
+			smart_object_id = "ada92f1c-46b3-5dc2-adfc-29a782432bd9"
 		}
 		id = "ada92f1c-46b3-5dc2-adfc-29a782432bd9"
 		lights = {
@@ -642829,7 +642893,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f22d4420-4be2-40e6-94618185186fab77"
+			smart_object_id = "1dd5aafd-935f-56dc-bef3-4975ccbd584e"
 		}
 		id = "1dd5aafd-935f-56dc-bef3-4975ccbd584e"
 		lights = {
@@ -642860,7 +642924,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b58da41a-173c-4414-b5ea772f6977f4cd"
+			smart_object_id = "ea362cb4-89d0-5d16-811f-666179b9a3d0"
 		}
 		id = "ea362cb4-89d0-5d16-811f-666179b9a3d0"
 		lights = {
@@ -642922,7 +642986,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ec67847c-e7b6-4aa5-bc413a66cc46af0a"
+			smart_object_id = "206e037d-d300-5085-9b46-2eae95f86802"
 		}
 		id = "206e037d-d300-5085-9b46-2eae95f86802"
 		lights = {
@@ -643201,7 +643265,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4e03f873-38fd-4076-9e285fd0c8705f51"
+			smart_object_id = "f3e85b5b-4667-5e75-bdfe-969b7e6b4e1b"
 		}
 		id = "f3e85b5b-4667-5e75-bdfe-969b7e6b4e1b"
 		lights = {
@@ -643232,7 +643296,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e27ee717-8193-4c9d-aeba0b43c0c86fcb"
+			smart_object_id = "c3b8366d-f11d-5987-ae17-1279541fb115"
 		}
 		id = "c3b8366d-f11d-5987-ae17-1279541fb115"
 		lights = {
@@ -643294,7 +643358,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "deeea742-69c7-49da-bfcc412464d91782"
+			smart_object_id = "99ce6baa-f06f-5885-96c8-17c926991f73"
 		}
 		id = "99ce6baa-f06f-5885-96c8-17c926991f73"
 		lights = {
@@ -643325,7 +643389,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "afeb44f1-fe15-4f6d-83038208174bdf38"
+			smart_object_id = "c384a947-a8d9-56a7-81e1-dab93ff59ff1"
 		}
 		id = "c384a947-a8d9-56a7-81e1-dab93ff59ff1"
 		lights = {
@@ -643356,7 +643420,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5b585642-b70b-4a80-913a5faf2347cb2c"
+			smart_object_id = "1b6b458f-7632-5f04-b8c4-ea0817ee00b1"
 		}
 		id = "1b6b458f-7632-5f04-b8c4-ea0817ee00b1"
 		lights = {
@@ -645947,7 +646011,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "708c7785-782d-4777-b4873e1586d9f60d"
+			smart_object_id = "fa2b0dcd-b9e9-54bb-8bbb-d908d29ba72b"
 		}
 		id = "fa2b0dcd-b9e9-54bb-8bbb-d908d29ba72b"
 		lights = {
@@ -646069,7 +646133,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ecf83dd8-f3c4-4320-bd6b200f6193b345"
+			smart_object_id = "ff817811-b243-563d-846e-622b7834540d"
 		}
 		id = "ff817811-b243-563d-846e-622b7834540d"
 		lights = {
@@ -646100,7 +646164,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "31742b01-0788-41b0-8d21666d7f4c3a0a"
+			smart_object_id = "bb3d82a8-94ce-5f58-a67c-edbc45a793c3"
 		}
 		id = "bb3d82a8-94ce-5f58-a67c-edbc45a793c3"
 		lights = {
@@ -646131,7 +646195,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "98961be2-687e-48c4-8a206ebd23a7ae5c"
+			smart_object_id = "fc5f488b-6b67-5c97-83f8-c1ceff0ffde1"
 		}
 		id = "fc5f488b-6b67-5c97-83f8-c1ceff0ffde1"
 		lights = {
@@ -646162,7 +646226,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6f94883a-a49e-4ba7-b5ede2433e71ed64"
+			smart_object_id = "df380d79-2fe3-5b47-80bf-6fec1a2800cf"
 		}
 		id = "df380d79-2fe3-5b47-80bf-6fec1a2800cf"
 		lights = {
@@ -646193,7 +646257,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4258f35e-494a-4d3e-b84de5bc5391cfee"
+			smart_object_id = "bd8f4de4-02cc-5114-a836-9124123ea301"
 		}
 		id = "bd8f4de4-02cc-5114-a836-9124123ea301"
 		lights = {
@@ -646224,7 +646288,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b209e24a-0378-4e90-9594b93f99739c83"
+			smart_object_id = "abb7943f-d8fa-5f81-affd-aef0467a658f"
 		}
 		id = "abb7943f-d8fa-5f81-affd-aef0467a658f"
 		lights = {
@@ -646255,7 +646319,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "967985d3-3e3c-44c1-bbca5bd6a71ed21d"
+			smart_object_id = "8eadec35-f42c-5c92-81ab-367970d0a3c2"
 		}
 		id = "8eadec35-f42c-5c92-81ab-367970d0a3c2"
 		lights = {
@@ -646286,7 +646350,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "dc481fbd-cf93-4043-b4478c90f931f90a"
+			smart_object_id = "b1812997-1c85-5ac6-a68f-fd80115f3c95"
 		}
 		id = "b1812997-1c85-5ac6-a68f-fd80115f3c95"
 		lights = {
@@ -646317,7 +646381,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a627a5b0-0788-4c71-9c2cb86d36a4b995"
+			smart_object_id = "787a2218-3f53-510d-a81f-c189d5c3a63d"
 		}
 		id = "787a2218-3f53-510d-a81f-c189d5c3a63d"
 		lights = {
@@ -646348,7 +646412,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c9fd9f0d-c272-40cb-8c5e8f38b3a39b56"
+			smart_object_id = "b018a460-69ff-5df4-a8ca-3ff45f7c9b5e"
 		}
 		id = "b018a460-69ff-5df4-a8ca-3ff45f7c9b5e"
 		lights = {
@@ -646410,7 +646474,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "03dc75e8-0eb4-4053-83319b26593a7b67"
+			smart_object_id = "368627ee-b067-5fb8-97ae-6de4836bdc97"
 		}
 		id = "368627ee-b067-5fb8-97ae-6de4836bdc97"
 		lights = {
@@ -646472,7 +646536,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6dc75f4f-1313-4774-b6ff9d0370e1af83"
+			smart_object_id = "29c7f1cd-3e11-58c0-b455-7c8f20ce71a6"
 		}
 		id = "29c7f1cd-3e11-58c0-b455-7c8f20ce71a6"
 		lights = {
@@ -646503,7 +646567,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8b76323c-0327-4a16-9be05687c2871e4f"
+			smart_object_id = "f5228ab5-d3ba-52de-9991-e2e053599470"
 		}
 		id = "f5228ab5-d3ba-52de-9991-e2e053599470"
 		lights = {
@@ -646534,7 +646598,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "98fbd7c1-2b1f-4dda-ba3a3b8a9f50282f"
+			smart_object_id = "7970cd02-c312-52a4-a3d1-f79903ca6f86"
 		}
 		id = "7970cd02-c312-52a4-a3d1-f79903ca6f86"
 		lights = {
@@ -646565,7 +646629,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "595ff66b-4996-4670-a5f69224b476f464"
+			smart_object_id = "00d990ea-9a40-5400-b9ec-8427fc4bd4eb"
 		}
 		id = "00d990ea-9a40-5400-b9ec-8427fc4bd4eb"
 		lights = {
@@ -646596,7 +646660,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "516040a4-2731-4137-a1e5563e7211c53e"
+			smart_object_id = "fac4b7f5-d0de-56c2-933d-162eb659c852"
 		}
 		id = "fac4b7f5-d0de-56c2-933d-162eb659c852"
 		lights = {
@@ -646627,7 +646691,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "93d97d3d-6d5c-4309-949d90beefec3053"
+			smart_object_id = "1614383d-2ef8-5168-a7cb-13f706163a6e"
 		}
 		id = "1614383d-2ef8-5168-a7cb-13f706163a6e"
 		lights = {
@@ -646658,7 +646722,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "df321e0f-5db0-47a1-a20b14e4efb8304e"
+			smart_object_id = "44a917eb-82d6-5b16-98bb-3cb1befa8487"
 		}
 		id = "44a917eb-82d6-5b16-98bb-3cb1befa8487"
 		lights = {
@@ -646689,7 +646753,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "541e45f3-c306-4c18-91543aae427cf12d"
+			smart_object_id = "72efaec2-b281-5141-8564-082703dafbe9"
 		}
 		id = "72efaec2-b281-5141-8564-082703dafbe9"
 		lights = {
@@ -646720,7 +646784,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1cdec109-866e-453a-ad8b2a0419294154"
+			smart_object_id = "1474b16d-b6ac-5b4f-8c8f-90f3568a0fd2"
 		}
 		id = "1474b16d-b6ac-5b4f-8c8f-90f3568a0fd2"
 		lights = {
@@ -646781,7 +646845,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d38150f9-3c3e-4cbb-84f629c1f59c5686"
+			smart_object_id = "95d8450d-bc78-591a-b474-115e34d75442"
 		}
 		id = "95d8450d-bc78-591a-b474-115e34d75442"
 		lights = {
@@ -646812,7 +646876,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "98d14592-9215-4d48-84fb1fdb039e1c11"
+			smart_object_id = "556c920e-bc25-5119-97f7-66fec3493d38"
 		}
 		id = "556c920e-bc25-5119-97f7-66fec3493d38"
 		lights = {
@@ -646843,7 +646907,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1233d94a-fcf3-4a8e-869fdc7f70ac8a05"
+			smart_object_id = "0e653106-89a5-5d38-9508-a2c5b53385c9"
 		}
 		id = "0e653106-89a5-5d38-9508-a2c5b53385c9"
 		lights = {
@@ -646874,7 +646938,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "313142cd-e1a1-4de0-b2fcd334b2ca02fa"
+			smart_object_id = "1bd850b9-a959-533d-bcc9-32df21be3cac"
 		}
 		id = "1bd850b9-a959-533d-bcc9-32df21be3cac"
 		lights = {
@@ -646905,7 +646969,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ccb11f27-54e4-4c19-880887ae6df94525"
+			smart_object_id = "c6342475-8341-5016-81c4-46cef8c36786"
 		}
 		id = "c6342475-8341-5016-81c4-46cef8c36786"
 		lights = {
@@ -646936,7 +647000,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4cde8807-17ee-4598-a0fcf6915883d6c4"
+			smart_object_id = "6d32b609-a1af-5f64-b109-78f63ae5a159"
 		}
 		id = "6d32b609-a1af-5f64-b109-78f63ae5a159"
 		lights = {
@@ -646967,7 +647031,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a90aeb6c-03a2-43e4-9da19cc73f5d5da5"
+			smart_object_id = "3e8a09f0-9bc1-5891-adc6-649fd0e5e4c7"
 		}
 		id = "3e8a09f0-9bc1-5891-adc6-649fd0e5e4c7"
 		lights = {
@@ -646998,7 +647062,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fc7299ab-1527-4d0a-b0143009f2d35653"
+			smart_object_id = "9ad45f9c-691f-5d26-8cac-8f90074603ec"
 		}
 		id = "9ad45f9c-691f-5d26-8cac-8f90074603ec"
 		lights = {
@@ -647060,7 +647124,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fb92e44a-26b3-4183-9cff2a8b5b0aa9ac"
+			smart_object_id = "4eaefc4d-28fb-58e6-a8cf-7d996f196cb5"
 		}
 		id = "4eaefc4d-28fb-58e6-a8cf-7d996f196cb5"
 		lights = {
@@ -647091,7 +647155,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1a10f4c2-74b6-4095-90369ae4c967663a"
+			smart_object_id = "3a0b401c-0096-5b5f-933f-c2c12f0fecbe"
 		}
 		id = "3a0b401c-0096-5b5f-933f-c2c12f0fecbe"
 		lights = {
@@ -647122,7 +647186,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9ca85845-6e09-45f8-968fd364f3af51cd"
+			smart_object_id = "7231fa77-03df-5580-85cf-6cc3e4cf24e7"
 		}
 		id = "7231fa77-03df-5580-85cf-6cc3e4cf24e7"
 		lights = {
@@ -647153,7 +647217,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4146360e-25ce-43b9-a5471f8ff714db29"
+			smart_object_id = "d44158f1-cd6b-5de6-9fe5-212dbed5e38f"
 		}
 		id = "d44158f1-cd6b-5de6-9fe5-212dbed5e38f"
 		lights = {
@@ -647215,7 +647279,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8d413b54-d492-4aa5-813305e66fe666a1"
+			smart_object_id = "8c0f2ce8-bca8-5eb7-b793-373ae8e54752"
 		}
 		id = "8c0f2ce8-bca8-5eb7-b793-373ae8e54752"
 		lights = {
@@ -647246,7 +647310,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "76ab6df2-169f-4b04-af7ffe266c78c893"
+			smart_object_id = "e87d10f0-1808-558a-982e-fa7aced1686f"
 		}
 		id = "e87d10f0-1808-558a-982e-fa7aced1686f"
 		lights = {
@@ -647277,7 +647341,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4120dd43-7a84-4e52-b1257e8ac31684bd"
+			smart_object_id = "d1447f77-7ac7-542b-a691-a4890c3b53da"
 		}
 		id = "d1447f77-7ac7-542b-a691-a4890c3b53da"
 		lights = {
@@ -647308,7 +647372,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f5cb45c3-3c3c-4ec8-8ef5c9bea9bffde4"
+			smart_object_id = "15692732-82ac-5753-8498-9759300c8f52"
 		}
 		id = "15692732-82ac-5753-8498-9759300c8f52"
 		lights = {
@@ -647339,7 +647403,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "bbb8d8c0-0403-4fb9-9b2d66b47a1c6844"
+			smart_object_id = "b0674b6e-559e-5558-9ab9-d388e03a800e"
 		}
 		id = "b0674b6e-559e-5558-9ab9-d388e03a800e"
 		lights = {
@@ -647370,7 +647434,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ed1e1b27-358b-4178-9c8ea603aea0c5bf"
+			smart_object_id = "b59b5d5c-c6be-549b-be46-309b1b8684fe"
 		}
 		id = "b59b5d5c-c6be-549b-be46-309b1b8684fe"
 		lights = {
@@ -647401,7 +647465,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c16ece3d-cb9d-497e-8ada2eb16a003dfd"
+			smart_object_id = "d8e1fe5a-2ef7-57a0-af5b-43677ab5aec3"
 		}
 		id = "d8e1fe5a-2ef7-57a0-af5b-43677ab5aec3"
 		lights = {
@@ -647432,7 +647496,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "3215e178-e6ca-4aed-ab95a3082e2418fc"
+			smart_object_id = "f9fa4038-ccfe-568d-950b-bef45b8c5b73"
 		}
 		id = "f9fa4038-ccfe-568d-950b-bef45b8c5b73"
 		lights = {
@@ -647584,7 +647648,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0124ba2a-4c0f-4c11-bf60961d42bc92b3"
+			smart_object_id = "1ceca896-152e-5507-80d6-7fa01a4f1588"
 		}
 		id = "1ceca896-152e-5507-80d6-7fa01a4f1588"
 		lights = {
@@ -647645,7 +647709,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2c517485-035c-4aaa-a6b3e5b279588314"
+			smart_object_id = "895b0a2f-c26b-5bf3-80f9-f8dcacefc40d"
 		}
 		id = "895b0a2f-c26b-5bf3-80f9-f8dcacefc40d"
 		lights = {
@@ -647676,7 +647740,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1295898f-f45c-48fe-a927a4828bb58cc5"
+			smart_object_id = "ba651373-c01a-59f5-b85f-9bcc76e1598c"
 		}
 		id = "ba651373-c01a-59f5-b85f-9bcc76e1598c"
 		lights = {
@@ -647707,7 +647771,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "63ffa887-ca1a-408f-be58cc18f674cec4"
+			smart_object_id = "15d33665-facb-5b7a-b501-547829620b66"
 		}
 		id = "15d33665-facb-5b7a-b501-547829620b66"
 		lights = {
@@ -647717,15 +647781,15 @@ units = [
 		}
 		name = "climb_unit_edge_343"
 		pos = [
-			-70.5
+			-70.180824
 			9.25
-			82.7409973144531
+			82.740997
 		]
 		rot = [
 			0
 			0
-			0.701664984226227
-			-0.712506949901581
+			0.701665
+			-0.712507
 		]
 		scl = [
 			1
@@ -647738,7 +647802,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5908d710-7315-46a9-a074a1158b234228"
+			smart_object_id = "79f6989b-db75-5003-9993-60632f161718"
 		}
 		id = "79f6989b-db75-5003-9993-60632f161718"
 		lights = {
@@ -647800,7 +647864,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "553903f9-aac5-409e-a15dd4db122e531c"
+			smart_object_id = "91c044ef-80f5-5389-9760-8d9c1d3d1893"
 		}
 		id = "91c044ef-80f5-5389-9760-8d9c1d3d1893"
 		lights = {
@@ -647921,7 +647985,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b472d5f2-161c-4596-92ae8c3a3140610a"
+			smart_object_id = "1a6eac9e-143c-508d-acc7-7beeec8baeed"
 		}
 		id = "1a6eac9e-143c-508d-acc7-7beeec8baeed"
 		lights = {
@@ -647931,15 +647995,15 @@ units = [
 		}
 		name = "climb_unit_edge_349"
 		pos = [
-			-99.75
+			-99.590858
 			-1.25
-			78.1330032348633
+			78.133003
 		]
 		rot = [
 			0
 			0
-			-0.540411055088043
-			-0.841401040554047
+			-0.540411
+			-0.841401
 		]
 		scl = [
 			1
@@ -647952,7 +648016,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "63f27543-4a3a-4285-828945a5ff9880fc"
+			smart_object_id = "177ea355-5375-5e7d-9c19-a1c21c67705f"
 		}
 		id = "177ea355-5375-5e7d-9c19-a1c21c67705f"
 		lights = {
@@ -647962,18 +648026,18 @@ units = [
 		}
 		name = "climb_unit_edge_350"
 		pos = [
-			-100.895500183105
-			0.971681952476501
-			78.1392059326172
+			-100.8955
+			1.228305
+			78.139206
 		]
 		rot = [
 			0
 			0
-			0.206066012382507
-			-0.978537976741791
+			0.206066
+			-0.978538
 		]
 		scl = [
-			1.37479197978973
+			1.374792
 			1
 			1
 		]
@@ -647983,7 +648047,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4e8c9b3f-04b8-444b-9c52ab73df0c365b"
+			smart_object_id = "33a92353-d149-5a45-83d0-cd78e76fe3f8"
 		}
 		id = "33a92353-d149-5a45-83d0-cd78e76fe3f8"
 		lights = {
@@ -648014,7 +648078,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6448d58b-d8fc-474f-a7013daa510ef245"
+			smart_object_id = "944dfadd-defb-5f28-8d12-c56d6314d032"
 		}
 		id = "944dfadd-defb-5f28-8d12-c56d6314d032"
 		lights = {
@@ -648045,7 +648109,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "78208cd6-3614-400b-a76a32b908c2e5a5"
+			smart_object_id = "1fa1c80f-ddd7-58b3-9fa0-594132402038"
 		}
 		id = "1fa1c80f-ddd7-58b3-9fa0-594132402038"
 		lights = {
@@ -648076,7 +648140,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "82d957c4-83da-4284-bfd9499b84c93d40"
+			smart_object_id = "6e29769f-14c5-5bc2-8afd-890b3408fe40"
 		}
 		id = "6e29769f-14c5-5bc2-8afd-890b3408fe40"
 		lights = {
@@ -648086,18 +648150,18 @@ units = [
 		}
 		name = "climb_unit_edge_354"
 		pos = [
-			-98.0020523071289
-			15.6725206375122
-			79.5210037231445
+			-97.893005
+			15.672521
+			79.521004
 		]
 		rot = [
 			0
 			0
-			-0.592341005802155
-			-0.805686950683594
+			-0.592341
+			-0.805687
 		]
 		scl = [
-			2.14173793792725
+			2.141738
 			1
 			1
 		]
@@ -648107,7 +648171,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "954def09-d456-4b3b-9ff3835da89093b9"
+			smart_object_id = "d9d959f9-40aa-5d64-b56b-8b6c59ff9452"
 		}
 		id = "d9d959f9-40aa-5d64-b56b-8b6c59ff9452"
 		lights = {
@@ -648138,7 +648202,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "49433c2e-0d20-402f-940548225ad6921f"
+			smart_object_id = "47011018-b894-5a8d-97b6-b0e6127e3f61"
 		}
 		id = "47011018-b894-5a8d-97b6-b0e6127e3f61"
 		lights = {
@@ -648293,7 +648357,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5ee5c41a-292b-418f-a3ba66b78f163e9d"
+			smart_object_id = "b19fbefb-0e2e-5859-95e2-5384f5125006"
 		}
 		id = "b19fbefb-0e2e-5859-95e2-5384f5125006"
 		lights = {
@@ -648324,7 +648388,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d0cb505d-a945-4f9c-95e9d7758ad82b69"
+			smart_object_id = "d616403d-b5f8-5532-8abe-65931a6bd7c8"
 		}
 		id = "d616403d-b5f8-5532-8abe-65931a6bd7c8"
 		lights = {
@@ -648355,7 +648419,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6cd2ce2c-5809-4470-b81dfa5500cdb026"
+			smart_object_id = "f5fe28c4-d443-53cc-9222-49bca9c7452e"
 		}
 		id = "f5fe28c4-d443-53cc-9222-49bca9c7452e"
 		lights = {
@@ -648386,7 +648450,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "cd8e1f5a-8419-4450-907ee3500e6ccbb8"
+			smart_object_id = "a7454244-3476-58ed-8553-f12216ebdb73"
 		}
 		id = "a7454244-3476-58ed-8553-f12216ebdb73"
 		lights = {
@@ -648510,7 +648574,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "31d62317-061c-44e8-b0e57291beb7a427"
+			smart_object_id = "0aaf16e7-9378-58d7-a3dd-761308e23cf3"
 		}
 		id = "0aaf16e7-9378-58d7-a3dd-761308e23cf3"
 		lights = {
@@ -648631,7 +648695,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8360113b-1f76-41b0-890c17939a7355e6"
+			smart_object_id = "b9bf2d25-1baf-5584-9e6b-15b9052e877e"
 		}
 		id = "b9bf2d25-1baf-5584-9e6b-15b9052e877e"
 		lights = {
@@ -648693,7 +648757,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "945ef1e9-9777-408b-836d8a354b4dced7"
+			smart_object_id = "c4d22b5f-5c1a-57ca-a06a-2546b9df3e9c"
 		}
 		id = "c4d22b5f-5c1a-57ca-a06a-2546b9df3e9c"
 		lights = {
@@ -648786,7 +648850,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "06e8ecc7-0c9d-40a3-9598d132a2aaf6ad"
+			smart_object_id = "41c310f2-1605-50de-bfed-beac15eeb1d9"
 		}
 		id = "41c310f2-1605-50de-bfed-beac15eeb1d9"
 		lights = {
@@ -648817,7 +648881,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ab944aa5-eb9d-42f5-b3e355572a6252dd"
+			smart_object_id = "e2910cc9-5601-5575-9655-4a7339bbacd0"
 		}
 		id = "e2910cc9-5601-5575-9655-4a7339bbacd0"
 		lights = {
@@ -648879,7 +648943,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9dc296b7-3821-4e66-89c2f68db578504d"
+			smart_object_id = "d23a6d65-6c8a-5e4b-808f-803f212e1616"
 		}
 		id = "d23a6d65-6c8a-5e4b-808f-803f212e1616"
 		lights = {
@@ -648941,7 +649005,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "dffa93cf-3b83-4513-b8dab34d33817851"
+			smart_object_id = "13da4ee9-e55f-5d68-afe4-8107c001c997"
 		}
 		id = "13da4ee9-e55f-5d68-afe4-8107c001c997"
 		lights = {
@@ -649003,7 +649067,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "04fdf727-2bed-4840-a95357f8ca47deec"
+			smart_object_id = "603f910d-2049-56db-a83c-d5d2d0d66055"
 		}
 		id = "603f910d-2049-56db-a83c-d5d2d0d66055"
 		lights = {
@@ -649096,7 +649160,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c94541ce-562f-484a-ba54bb9483375ae5"
+			smart_object_id = "9d4f99ab-dad4-52cd-bf08-9f801983a8ab"
 		}
 		id = "9d4f99ab-dad4-52cd-bf08-9f801983a8ab"
 		lights = {
@@ -649127,7 +649191,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "fef4f307-d338-4562-9528f555c7d6b03d"
+			smart_object_id = "736a7ed0-539a-5bd2-888a-6ed4fb48ece0"
 		}
 		id = "736a7ed0-539a-5bd2-888a-6ed4fb48ece0"
 		lights = {
@@ -649189,7 +649253,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c2454876-0ba6-4bf1-af8deb33a3796fe7"
+			smart_object_id = "4b82f184-c2ee-531d-a5fb-c8b0294b0d1d"
 		}
 		id = "4b82f184-c2ee-531d-a5fb-c8b0294b0d1d"
 		lights = {
@@ -649404,7 +649468,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "28073851-6ecf-49a9-9e35b74427b1e96d"
+			smart_object_id = "98723107-35a9-5736-afff-0a1195e7a2ba"
 		}
 		id = "98723107-35a9-5736-afff-0a1195e7a2ba"
 		lights = {
@@ -649435,7 +649499,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a7d4f63d-f047-4f87-90d22f62d6a42028"
+			smart_object_id = "02bf27de-3a2c-5e59-9264-6c06cdcfaaf3"
 		}
 		id = "02bf27de-3a2c-5e59-9264-6c06cdcfaaf3"
 		lights = {
@@ -649651,7 +649715,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "737dcfb7-2f94-4905-b48984997e839e92"
+			smart_object_id = "8740420b-d98f-5aac-9b97-04f7d0bbadd7"
 		}
 		id = "8740420b-d98f-5aac-9b97-04f7d0bbadd7"
 		lights = {
@@ -649834,7 +649898,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "68bf7a16-97b2-4f5c-9a446beab006f38f"
+			smart_object_id = "1c5dfe9d-f728-5d6e-ab5f-35c684d8b530"
 		}
 		id = "1c5dfe9d-f728-5d6e-ab5f-35c684d8b530"
 		lights = {
@@ -649865,7 +649929,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "da505dec-e13e-44c4-b4f0e20d7d85924a"
+			smart_object_id = "a3970e6b-ccad-5710-a140-d7302a580250"
 		}
 		id = "a3970e6b-ccad-5710-a140-d7302a580250"
 		lights = {
@@ -650050,7 +650114,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2e7804ce-3adb-4921-a39f5dabae9fecd3"
+			smart_object_id = "f3421355-7115-513d-a195-0f5e4d5cd1ee"
 		}
 		id = "f3421355-7115-513d-a195-0f5e4d5cd1ee"
 		lights = {
@@ -650112,7 +650176,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ec9e82af-f501-41d0-8bb9aa4c2e6cf636"
+			smart_object_id = "e28c37b7-3435-5707-a213-122dee437025"
 		}
 		id = "e28c37b7-3435-5707-a213-122dee437025"
 		lights = {
@@ -650143,7 +650207,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "18f59bb3-db48-4c93-9d6a0932017538f2"
+			smart_object_id = "3898739a-901a-5945-9f49-52a20854282b"
 		}
 		id = "3898739a-901a-5945-9f49-52a20854282b"
 		lights = {
@@ -650174,7 +650238,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9d8bf27e-3e12-414d-b02407d87c30b288"
+			smart_object_id = "994c6e2c-17b9-5eef-a8c1-14b0ad2b847a"
 		}
 		id = "994c6e2c-17b9-5eef-a8c1-14b0ad2b847a"
 		lights = {
@@ -654015,7 +654079,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0be0e184-7618-4cd6-a9a5b2b8c0d1515b"
+			smart_object_id = "e14b0418-5877-5270-a145-f5f88f8ca46f"
 		}
 		id = "e14b0418-5877-5270-a145-f5f88f8ca46f"
 		lights = {
@@ -654046,7 +654110,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "824824ac-3dad-41e0-87f9716f64897505"
+			smart_object_id = "470e53f6-0671-50d5-8940-0006bd78fc93"
 		}
 		id = "470e53f6-0671-50d5-8940-0006bd78fc93"
 		lights = {
@@ -654108,7 +654172,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "9d28b9d7-d027-48d8-97ab54b078dc5fcd"
+			smart_object_id = "a12f2645-ef38-53e5-835f-c9cf8fd9b7bd"
 		}
 		id = "a12f2645-ef38-53e5-835f-c9cf8fd9b7bd"
 		lights = {
@@ -654230,7 +654294,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4b274a3f-f03f-4cc1-bf13e48ebd0eaa17"
+			smart_object_id = "7f3f089a-959d-543b-9075-2d82f16e301c"
 		}
 		id = "7f3f089a-959d-543b-9075-2d82f16e301c"
 		lights = {
@@ -654682,7 +654746,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a32a52ad-66c4-4ecd-b71ef59f2e053608"
+			smart_object_id = "73f8cc01-ca52-5591-b99c-6beefc3217db"
 		}
 		id = "73f8cc01-ca52-5591-b99c-6beefc3217db"
 		lights = {
@@ -656038,7 +656102,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "47ed743f-3097-42d4-b98b-eaa7ca17b5a1"
+			smart_object_id = "976796fc-44cf-51e6-9ecb-db88d5287860"
 		}
 		id = "976796fc-44cf-51e6-9ecb-db88d5287860"
 		lights = {
@@ -656069,7 +656133,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "43c67d15-93ef-4266-92fa-2c21d1bdcdd3"
+			smart_object_id = "91eff847-cbc0-5663-95ae-03b6de7c33b9"
 		}
 		id = "91eff847-cbc0-5663-95ae-03b6de7c33b9"
 		lights = {
@@ -656100,7 +656164,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6c1d2fae-70fb-4549-ade1-a6ce28f995f9"
+			smart_object_id = "f02abca6-2a82-5b79-b340-39b06a815a25"
 		}
 		id = "f02abca6-2a82-5b79-b340-39b06a815a25"
 		lights = {
@@ -656131,7 +656195,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ab3eb656-ca00-4f7a-882825e731c7bd80"
+			smart_object_id = "212b0ec1-67eb-538a-9a3a-3cae0e21a72f"
 		}
 		id = "212b0ec1-67eb-538a-9a3a-3cae0e21a72f"
 		lights = {
@@ -656222,7 +656286,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a7c2ccd2-8a67-4a62-b888f72a965a17dc"
+			smart_object_id = "d324ab8c-8761-5582-917c-5a66a9614d60"
 		}
 		id = "d324ab8c-8761-5582-917c-5a66a9614d60"
 		lights = {
@@ -656253,7 +656317,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "74d1c85f-6da1-4b56-b02a07e327650406"
+			smart_object_id = "38d41c2c-70cb-5eee-a640-635e25374c3f"
 		}
 		id = "38d41c2c-70cb-5eee-a640-635e25374c3f"
 		lights = {
@@ -656284,7 +656348,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d0797fe3-31dc-48f5-84f78b7bc4640097"
+			smart_object_id = "079e24e4-4254-58a0-a66a-c5659befe5f3"
 		}
 		id = "079e24e4-4254-58a0-a66a-c5659befe5f3"
 		lights = {
@@ -656315,7 +656379,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0cb1a7ce-a5bc-401f-85f7ed810ae0c21e"
+			smart_object_id = "bad2bc78-62a9-541b-8e1d-2f42c106b879"
 		}
 		id = "bad2bc78-62a9-541b-8e1d-2f42c106b879"
 		lights = {
@@ -656346,7 +656410,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4d5bc2f7-c55c-4f3e-ba8578b208db5423"
+			smart_object_id = "bc1cfb9c-ef83-57dc-b951-447c15c4b455"
 		}
 		id = "bc1cfb9c-ef83-57dc-b951-447c15c4b455"
 		lights = {
@@ -656439,7 +656503,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c781c742-d30d-48fd-b109f13b1dea5846"
+			smart_object_id = "8d90fa40-7438-55ed-8711-17e9cb6fd867"
 		}
 		id = "8d90fa40-7438-55ed-8711-17e9cb6fd867"
 		lights = {
@@ -656470,7 +656534,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "482a87cc-ce75-42f2-b963e409eb9071b0"
+			smart_object_id = "2dfab499-17d6-5e90-8135-a9d6cafa92b2"
 		}
 		id = "2dfab499-17d6-5e90-8135-a9d6cafa92b2"
 		lights = {
@@ -656501,7 +656565,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "39ddb20f-5d7d-4031-88caeb7a41b50c6a"
+			smart_object_id = "caacee1c-2e84-5513-b916-de5de0095f94"
 		}
 		id = "caacee1c-2e84-5513-b916-de5de0095f94"
 		lights = {
@@ -656747,7 +656811,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "2b72095c-e05f-4039-ac48c0541dc8bf49"
+			smart_object_id = "35e49de1-f9ec-5772-8ea3-f58c6ce8ecc3"
 		}
 		id = "35e49de1-f9ec-5772-8ea3-f58c6ce8ecc3"
 		lights = {
@@ -656901,7 +656965,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ac35a942-8454-4aa0-8de7927d15d3c62d"
+			smart_object_id = "2c711bd3-9ab1-515b-8bf6-3e4cd64dd3a7"
 		}
 		id = "2c711bd3-9ab1-515b-8bf6-3e4cd64dd3a7"
 		lights = {
@@ -656932,7 +656996,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0edd54ec-643c-432b-8dee48bf52c0b277"
+			smart_object_id = "35f8078d-e42b-505e-8e07-c48208b29099"
 		}
 		id = "35f8078d-e42b-505e-8e07-c48208b29099"
 		lights = {
@@ -656993,7 +657057,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "47869251-f453-438a-81bf3f94b23967d6"
+			smart_object_id = "7026351a-2bcd-5703-985f-602e5ae4682f"
 		}
 		id = "7026351a-2bcd-5703-985f-602e5ae4682f"
 		lights = {
@@ -657024,7 +657088,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "bbd48f29-df83-4099-97136fbf2a58104f"
+			smart_object_id = "a074885d-badc-5c09-acb2-58196ebb9746"
 		}
 		id = "a074885d-badc-5c09-acb2-58196ebb9746"
 		lights = {
@@ -657127,18 +657191,18 @@ units = [
 		}
 		name = "climb_unit_edge_187"
 		pos = [
-			-59.9472198486328
-			9.00600433349609
-			78.0905990600586
+			-59.862843
+			9.006004
+			78.090599
 		]
 		rot = [
-			0.0467500016093254
-			0.0411249995231628
-			0.857906997203827
-			-0.51001900434494
+			0.04675
+			0.041125
+			0.857907
+			-0.510019
 		]
 		scl = [
-			2.59026908874512
+			2.590269
 			1
 			1
 		]
@@ -657210,6 +657274,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "ad56fc6c-ce79-5827-bb19-31a9ff7ab89f"
 		}
 		id = "ad56fc6c-ce79-5827-bb19-31a9ff7ab89f"
 		lights = {
@@ -657219,15 +657284,15 @@ units = [
 		}
 		name = "climb_unit_edge_457"
 		pos = [
-			-67.86767578125
-			43.4023704528809
-			76.4940032958984
+			-67.409981
+			43.40237
+			76.494003
 		]
 		rot = [
-			0.0214820001274347
-			-0.0425479970872402
-			-0.450200021266937
-			-0.891653954982758
+			0.021482
+			-0.042548
+			-0.4502
+			-0.891655
 		]
 		scl = [
 			1
@@ -657240,7 +657305,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d98d78ba-9e49-4591-b5ca0c62be6b7bd6"
+			smart_object_id = "6dcd9bcd-d048-5b7a-90c5-25d70ee526a8"
 		}
 		id = "6dcd9bcd-d048-5b7a-90c5-25d70ee526a8"
 		lights = {
@@ -657250,15 +657315,15 @@ units = [
 		}
 		name = "climb_unit_edge_458"
 		pos = [
-			-69.7154159545898
-			43.110424041748
-			76.6214065551758
+			-69.62767
+			43.110424
+			76.621407
 		]
 		rot = [
-			0.0223299991339445
-			-0.0421090014278889
-			-0.432254016399384
-			-0.900490999221802
+			0.02233
+			-0.042109
+			-0.432254
+			-0.900491
 		]
 		scl = [
 			1
@@ -657271,7 +657336,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "dc20ddcc-cb85-433c-92e928a64ff2af89"
+			smart_object_id = "4afe388a-607d-5757-97e5-18df8430fc6c"
 		}
 		id = "4afe388a-607d-5757-97e5-18df8430fc6c"
 		lights = {
@@ -657333,7 +657398,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "7febb12b-a51d-4b07-b529b72e3fb4578a"
+			smart_object_id = "b1f6625c-92f4-5eff-9a26-b174ba8921fa"
 		}
 		id = "b1f6625c-92f4-5eff-9a26-b174ba8921fa"
 		lights = {
@@ -657364,7 +657429,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "13f98158-5690-4da6-97b95abd247a5f26"
+			smart_object_id = "b36b1130-a69e-5089-b306-cb70284bb1ac"
 		}
 		id = "b36b1130-a69e-5089-b306-cb70284bb1ac"
 		lights = {
@@ -670517,7 +670582,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e2e42b95-0111-4e70-8c7b-f8046bdecb45"
+			smart_object_id = "f97793da-97f1-59f4-a3e2-5f78929bfc5d"
 		}
 		id = "f97793da-97f1-59f4-a3e2-5f78929bfc5d"
 		lights = {
@@ -670548,7 +670613,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5dfe5541-0546-4be6-9da4-addada7df8e0"
+			smart_object_id = "03bdfb2c-4bf5-554a-afa4-0cdfce79f0c7"
 		}
 		id = "03bdfb2c-4bf5-554a-afa4-0cdfce79f0c7"
 		lights = {
@@ -673644,7 +673709,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "04f11e26-ac9d-4a28-bc25-8614105268a7"
+			smart_object_id = "69b51473-1623-5937-b65a-f20b3bd9d6da"
 		}
 		id = "69b51473-1623-5937-b65a-f20b3bd9d6da"
 		lights = {
@@ -674515,7 +674580,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "36f6eb61-7476-4ad2-acc5-6051265a063f"
+			smart_object_id = "96f322fc-5dd1-5f73-91d8-962cd31fe9a2"
 		}
 		id = "96f322fc-5dd1-5f73-91d8-962cd31fe9a2"
 		lights = {
@@ -674996,7 +675061,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d47fc6c2-3eb2-45bc-9e9f-439dde059409"
+			smart_object_id = "5303813d-3484-5059-b2aa-e2699fe2f83d"
 		}
 		id = "5303813d-3484-5059-b2aa-e2699fe2f83d"
 		lights = {
@@ -679650,7 +679715,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b3d81ff1-4399-45ee-bcf6-ccdeffd71826"
+			smart_object_id = "6e265919-61ed-555b-9571-274b2f7669ae"
 		}
 		id = "6e265919-61ed-555b-9571-274b2f7669ae"
 		lights = {
@@ -697979,7 +698044,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b9ac2132-ae90-4b59-b7e315400f96cc90"
+			smart_object_id = "4bd89c53-6a40-5c1a-a62e-e154b0d679e4"
 		}
 		id = "4bd89c53-6a40-5c1a-a62e-e154b0d679e4"
 		lights = {
@@ -698438,7 +698503,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "d3a50a0c-8937-4589-84ef-c702fd04e739"
+			smart_object_id = "4ad976d2-244c-57dd-974a-5128dfa502b2"
 		}
 		id = "4ad976d2-244c-57dd-974a-5128dfa502b2"
 		lights = {
@@ -698500,7 +698565,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "ac2c8544-bbe8-4177-b04387b06221cf35"
+			smart_object_id = "d5f37438-7610-5041-a590-98a690c2c002"
 		}
 		id = "d5f37438-7610-5041-a590-98a690c2c002"
 		lights = {
@@ -698562,7 +698627,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a6bbf867-fd1b-4fe4-82d9e28c12de6030"
+			smart_object_id = "6e8275bb-ea3a-5c2f-ad13-e4313cd22ee0"
 		}
 		id = "6e8275bb-ea3a-5c2f-ad13-e4313cd22ee0"
 		lights = {
@@ -698593,7 +698658,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "0fbe72f6-3d0c-457f-af3b44728972f750"
+			smart_object_id = "84286f90-7667-5ac5-bf5e-5b62fa208d94"
 		}
 		id = "84286f90-7667-5ac5-bf5e-5b62fa208d94"
 		lights = {
@@ -698624,7 +698689,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "181b6e70-aa56-4a3a-b9ded2868b12e8db"
+			smart_object_id = "37bcc74f-c086-573e-b52d-fa1d1422f4ea"
 		}
 		id = "37bcc74f-c086-573e-b52d-fa1d1422f4ea"
 		lights = {
@@ -698777,7 +698842,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "732a265a-29a6-4947-af830983298be487"
+			smart_object_id = "7f4a8091-26ff-53d4-b1f9-a8390e787f88"
 		}
 		id = "7f4a8091-26ff-53d4-b1f9-a8390e787f88"
 		lights = {
@@ -702605,7 +702670,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "eed177bb-7a39-4bb5-89c8b124516565a2"
+			smart_object_id = "3c44f30d-32e0-5ced-bc15-17465f15c542"
 		}
 		id = "3c44f30d-32e0-5ced-bc15-17465f15c542"
 		lights = {
@@ -707682,7 +707747,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "67c2dca6-83c5-477b-9e5919d5b4efdf50"
+			smart_object_id = "b0e5f284-e5d1-538c-8cb1-0c099c0261b6"
 		}
 		id = "b0e5f284-e5d1-538c-8cb1-0c099c0261b6"
 		lights = {
@@ -707713,7 +707778,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e1a4029d-c702-434a-ba2c34219307bdd8"
+			smart_object_id = "4d0f89df-2781-5e89-b289-5b2bfe00b6e2"
 		}
 		id = "4d0f89df-2781-5e89-b289-5b2bfe00b6e2"
 		lights = {
@@ -707744,7 +707809,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a1f7caa4-1ef4-49a1-be8daf1d9ff3f333"
+			smart_object_id = "d953947f-697f-5875-9d3b-b4615d65e965"
 		}
 		id = "d953947f-697f-5875-9d3b-b4615d65e965"
 		lights = {
@@ -707956,6 +708021,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "1eac57c5-c843-5eae-8e76-29dbbc300a56"
 		}
 		id = "1eac57c5-c843-5eae-8e76-29dbbc300a56"
 		lights = {
@@ -709373,7 +709439,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b04b2c1d-0025-472f-b2e25979a7d38375"
+			smart_object_id = "c984f902-d228-5b19-88f5-f2c4c2333796"
 		}
 		id = "c984f902-d228-5b19-88f5-f2c4c2333796"
 		lights = {
@@ -709496,7 +709562,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "c1f3c68a-a9d1-4e10-b5a3ef53e4a1274e"
+			smart_object_id = "4de4d548-68f9-514f-a205-059271b0b589"
 		}
 		id = "4de4d548-68f9-514f-a205-059271b0b589"
 		lights = {
@@ -709527,7 +709593,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "be239289-0e64-48b4-92ee0003fd986f09"
+			smart_object_id = "33ffcc1d-f72a-55aa-a20b-1154f28574b4"
 		}
 		id = "33ffcc1d-f72a-55aa-a20b-1154f28574b4"
 		lights = {
@@ -709558,7 +709624,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1b28dde6-b730-4bdc-b7beb07da7ac8149"
+			smart_object_id = "b08ca2d2-ddd8-5675-a486-b5956859d83b"
 		}
 		id = "b08ca2d2-ddd8-5675-a486-b5956859d83b"
 		lights = {
@@ -709681,7 +709747,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "81f9f5b0-d8cf-4e2e-b8cb-9ae8b4c13f51"
+			smart_object_id = "7e61aa26-90fb-51c9-869b-dfffa60dd845"
 		}
 		id = "7e61aa26-90fb-51c9-869b-dfffa60dd845"
 		lights = {
@@ -709712,7 +709778,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1acdf31b-aaff-4c1d-b633-4c380c67ef84"
+			smart_object_id = "790d6e18-fd3c-5511-a0bb-2dec86a1835a"
 		}
 		id = "790d6e18-fd3c-5511-a0bb-2dec86a1835a"
 		lights = {
@@ -709743,7 +709809,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "cbae7f81-700d-4ead-8b88-a370ed36af89"
+			smart_object_id = "6710c6fd-3e74-569c-9b15-74e6ca5e6327"
 		}
 		id = "6710c6fd-3e74-569c-9b15-74e6ca5e6327"
 		lights = {
@@ -709774,7 +709840,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "44308b2b-090d-4d4e-957f-49f5d9c0795f"
+			smart_object_id = "80b75870-ec9b-5bce-acb8-047fa1c8eca7"
 		}
 		id = "80b75870-ec9b-5bce-acb8-047fa1c8eca7"
 		lights = {
@@ -710439,20 +710505,20 @@ units = [
 		}
 		name = "rubble_plank_01_59"
 		pos = [
-			17.4838485717773
-			46.4368057250977
-			74.9642562866211
+			17.483849
+			46.436806
+			74.964256
 		]
 		rot = [
-			-0.430721998214722
-			-0.560783982276917
-			0.430721998214722
-			-0.560783982276917
+			-0.490787
+			-0.509808
+			0.369676
+			-0.602132
 		]
 		scl = [
-			1.27090907096863
-			1.83833289146423
-			1.27090907096863
+			1.270909
+			1.838333
+			1.270909
 		]
 		type = "units/props/rubble/rubble_plank_01"
 	}
@@ -710730,7 +710796,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "28e53f91-2f3e-4bf1-bcbf-923c26ca82b0"
+			smart_object_id = "da4c2cf2-f0b5-517c-8576-0cc4c84c9161"
 		}
 		id = "da4c2cf2-f0b5-517c-8576-0cc4c84c9161"
 		lights = {
@@ -712149,7 +712215,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8b93f19e-3425-474d-a09f-ae866b8a5dfb"
+			smart_object_id = "592265df-ffc9-5767-a266-837c88dbf8f8"
 		}
 		id = "592265df-ffc9-5767-a266-837c88dbf8f8"
 		lights = {
@@ -712180,7 +712246,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "6d24b0e3-7fa1-4939-a6b5-badff3f3e0ae"
+			smart_object_id = "57f4624d-84f2-59a3-b0b4-b7c153ed011f"
 		}
 		id = "57f4624d-84f2-59a3-b0b4-b7c153ed011f"
 		lights = {
@@ -712211,7 +712277,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "245f8a40-ad28-47b0-94f5-82b953585720"
+			smart_object_id = "29da213b-39af-553e-8881-fa2797ca6a73"
 		}
 		id = "29da213b-39af-553e-8881-fa2797ca6a73"
 		lights = {
@@ -712242,7 +712308,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "968f34a8-b428-4b56-8c7f-71f9f11c35e5"
+			smart_object_id = "5ec0ccf8-3e30-5c1d-ae6e-b459b1fe803f"
 		}
 		id = "5ec0ccf8-3e30-5c1d-ae6e-b459b1fe803f"
 		lights = {
@@ -712273,7 +712339,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "4c36af42-d2d5-45a2-b910-fb580a07cf4e"
+			smart_object_id = "576e4fbf-0f09-589a-a17f-15fb85e7a006"
 		}
 		id = "576e4fbf-0f09-589a-a17f-15fb85e7a006"
 		lights = {
@@ -712365,6 +712431,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "eec35b90-f06d-52c9-8caf-073aa5240395"
 		}
 		id = "eec35b90-f06d-52c9-8caf-073aa5240395"
 		lights = {
@@ -712613,7 +712680,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "aa74542e-4f5b-46bd-ab70-7e5d03d22fb7"
+			smart_object_id = "1d38a53d-9615-51cf-9332-c65c36e51570"
 		}
 		id = "1d38a53d-9615-51cf-9332-c65c36e51570"
 		lights = {
@@ -712706,7 +712773,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "683990db-6c4b-4823-b64a-e2bf1208c53d"
+			smart_object_id = "a3a97912-debb-555a-ae07-90d2c8c5a086"
 		}
 		id = "a3a97912-debb-555a-ae07-90d2c8c5a086"
 		lights = {
@@ -714261,6 +714328,58 @@ units = [
 			1
 		]
 		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_f3dc9d61"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "2a036481-5d8c-41c4-9bbb-43d099df2c3c"
+		}
+		id = "2a036481-5d8c-41c4-9bbb-43d099df2c3c"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_194"
+		pos = [
+			-73.826683
+			24.149315
+			79.193314
+		]
+		rot = [
+			0
+			0
+			0.013853
+			-0.999904
+		]
+		scl = [
+			5.87099
+			1
+			1
+		]
+		sub_orientations = [
+			{
+				name = "rp_climb_unit_edge"
+				pos = [
+					-77.011055
+					24.092329
+					78.237442
+				]
+				rot = [
+					0
+					0
+					0.013853
+					-0.999904
+				]
+				scl = [
+					0.931122
+					1
+					1
+				]
+			}
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
 	}
 	{
 		cameras = {

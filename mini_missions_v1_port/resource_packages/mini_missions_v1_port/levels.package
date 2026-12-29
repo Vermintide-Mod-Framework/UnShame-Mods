@@ -334,6 +334,7 @@ material = [
 navdata = [
 	"levels/mini_missions_v1_port/waterfront/world"
 	"levels/mini_missions_v1_port/well_watch/world"
+	"levels/mini_missions_v1_port/wheat_and_chaff/world"
 ]
 
 particles = [
