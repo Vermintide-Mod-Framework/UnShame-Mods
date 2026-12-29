@@ -847,20 +847,27 @@ them Onslaught's, and the changes from those are below. The level has no random 
     before the tone mapping, against the same view in the editor.
   - The exposure is 0.034. In that view the eye adaptation is at its brightest limit, so the picture is 1.22 times the
     light.
-  - Vermintide 1's fog is a blue grey away from the sun, whatever the light, and glows with the sun's colour toward it
-    (`fog_sun_blend`). Vermintide 2's fog is lit. The ambient light gives it the blue grey and the sun, through
-    `volumetric_phase` 0.3, the glow. Its albedo and the two volumetric multipliers are solved for both directions, from
-    a screenshot of each (2026-12-29). With an even mix of the two lights the whole level was brown, and with no phase
-    it was grey toward the sun.
+  - Vermintide 1's fog is a blue grey, whatever the light, and glows with the sun's colour toward it (`fog_sun_blend`).
+    Vermintide 2's fog is lit. The ambient light gives it the blue grey and the sun, through `volumetric_phase`, the
+    glow. Its albedo, phase and the two volumetric multipliers are fitted to Vermintide 1's formula at every angle to the
+    sun, in each setting (2026-12-29). With an even mix of the two lights the whole level was brown.
   - The ambient map is warm, and Vermintide 1's shade is neutral, so the ambient tint is a little blue.
   - The two height fogs are together about 0.011 per metre at 80 m, where players are, and end at 140 m.
   - `ambient_tint_top_enabled` is on, which the user found better in the editor (2026-12-29). Surfaces facing up get
     Vermintide 1's ambient tint, and surfaces facing down a quarter of it. The fog gets the average of the two, so its
     colour is worked out from that.
   - The sun is 1.56 times Vermintide 1's. With less, sunlit ground was less than half as bright as in Vermintide 1.
-  - The sky is about as bright as Vermintide 1's and nearly neutral. At 1.8 times that, the side toward the sun was blown
-    out (2026-12-29). The bloom adds up five blurred layers of all that is brighter than its threshold, so a sky above it
-    spreads over the trees. `bloom_tint` is a warm third, and the lens dirt is lower than Against the Grain's.
+  - The sky has Vermintide 1's tints and its fade into the fog, `skydome_fog_height_falloff` 0.254 and -1.71. That fade
+    gives the blue between the clouds. The conversion had taken Vermintide 2's from `holly_forest_ambush_01`, and the sky
+    was grey (2026-12-29).
+  - Vermintide 1's sky shader draws a second layer of clouds, `skydome_cloud_map`, and the sun's glow on them.
+    Vermintide 2's has neither. They are baked into `skydome_map_with_clouds`, made from `skydome_map_3493e283` and
+    Vermintide 1's `skydome_cloud_texture_01` with its shader's formula. The clouds of that layer don't drift. The
+    settings `default`, `86b8fbd5` and `f64cf6da` use it.
+  - Both shaders show the sky map squared, times the tint and the cube of the intensity.
+  - A sky 1.8 times as bright blew out the side toward the sun (2026-12-29). The bloom adds up five blurred layers of all
+    that is brighter than its threshold, so a sky above it spreads over the trees. `bloom_tint` is a warm third, and the
+    lens dirt is lower than Against the Grain's.
   - The light shafts are multiplied by the fog's albedo and the sun, so their strength is lowered to match.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain

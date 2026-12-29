@@ -82,8 +82,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.5815
-				0.7184
+				0.5162
+				0.7007
 				0.95
 			]
 			fog_debug = 0
@@ -141,7 +141,7 @@ settings = {
 			lens_quality_swirl_enabled = 0
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.5756
+				0.5976
 				0.089
 			]
 			light_shafts_weigth = 0.01
@@ -197,15 +197,15 @@ settings = {
 			skydome_flow_speed = 0
 			skydome_flow_tiling = 0
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.654
+				-6.34
 			]
-			skydome_intensity = 0.9552
+			skydome_intensity = 0.905
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
 			skydome_tint_color = [
-				0.6765374
-				0.6765374
-				0.6765374
+				0.6765
+				0.6765
+				0.6765
 			]
 			skydome_u_offset = 0.517
 			ssm_center = [
@@ -315,14 +315,14 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 4.094
+			volumetric_ambient_multiplier = 4.748
 			volumetric_distance = 512
 			volumetric_esm_constant = 5
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.0655
+			volumetric_global_light_multiplier = 0.0276
 			volumetric_lighting_enabled = 1
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.3
+			volumetric_phase = 0.6
 			volumetric_reprojection_boost = 0
 			volumetric_shadow_type = 0
 			wind_amount = [
@@ -408,8 +408,8 @@ settings = {
 			eye_intensity = 0.97
 			fog_color = [
 				0.95
-				0.8861
-				0.8528
+				0.9153
+				0.8894
 			]
 			fog_enabled = 1
 			fog0_settings = [
@@ -434,7 +434,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.02571
+				0.0251
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -464,15 +464,15 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.254
+				-1.71
 			]
-			skydome_intensity = 1.9
-			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_intensity = 1.8
+			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
-				2.782748
-				1.63691
-				0.8730189
+				2.783
+				1.637
+				0.873
 			]
 			skydome_u_offset = 0.517
 			ssm_center = [
@@ -538,12 +538,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2.656
+			volumetric_ambient_multiplier = 2.838
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.1049
+			volumetric_global_light_multiplier = 0.02648
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.3
+			volumetric_phase = 0.4
 			wind_amount = [
 				0
 				0
@@ -624,8 +624,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.6895
-				0.8307
+				0.5976
+				0.7922
 				0.95
 			]
 			fog_enabled = 1
@@ -651,7 +651,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.07025
+				0.07417
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -681,15 +681,15 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.254
+				-1.71
 			]
-			skydome_intensity = 1.9
+			skydome_intensity = 1.8
 			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
 			skydome_tint_color = [
-				1.527783
-				2.147883
-				2.782748
+				1.528
+				2.148
+				2.783
 			]
 			skydome_u_offset = 0.517
 			ssm_center = [
@@ -755,12 +755,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 10.08
+			volumetric_ambient_multiplier = 11.39
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.06552
+			volumetric_global_light_multiplier = 0.03259
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.3
+			volumetric_phase = 0.45
 			wind_amount = [
 				0
 				0
@@ -1027,8 +1027,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.6689
-				0.8073
+				0.6131
+				0.7943
 				0.95
 			]
 			fog_enabled = 1
@@ -1054,7 +1054,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.04264
+				0.04389
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1084,15 +1084,15 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.254
+				-1.71
 			]
-			skydome_intensity = 1.9
-			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_intensity = 1.8
+			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
-				2.5
-				2.2
-				2
+				2.783
+				2.199
+				1.681
 			]
 			skydome_u_offset = 0.517
 			ssm_center = [
@@ -1158,12 +1158,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 3.056
+			volumetric_ambient_multiplier = 3.521
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.1345
+			volumetric_global_light_multiplier = 0.03285
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.3
+			volumetric_phase = 0.4
 			wind_amount = [
 				0
 				0
@@ -1246,9 +1246,9 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
+				0.6384
+				0.8201
 				0.95
-				0.9321
-				0.935
 			]
 			fog_enabled = 1
 			fog0_settings = [
@@ -1273,7 +1273,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.007941
+				0.009287
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1303,15 +1303,15 @@ settings = {
 				0.117
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.234
+				-1.71
 			]
-			skydome_intensity = 0.7644
-			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_intensity = 0.7242
+			skydome_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
-				2.782748
-				1.178576
-				0.1091274
+				2.783
+				1.179
+				0.1091
 			]
 			skydome_u_offset = 0.517
 			ssm_center = [
@@ -1377,12 +1377,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 0.7913
+			volumetric_ambient_multiplier = 0.7873
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.01741
+			volumetric_global_light_multiplier = 0.02542
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.3
+			volumetric_phase = 0.45
 			wind_amount = [
 				0
 				0

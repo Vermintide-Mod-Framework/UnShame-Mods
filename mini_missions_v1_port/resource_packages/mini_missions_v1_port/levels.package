@@ -489,6 +489,7 @@ texture = [
 	"levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 	"levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_specular_map_7bcffd6d"
 	"levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_729aa369"
+	"levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/skydome_map_with_clouds"
 	"levels/mini_missions_v1_port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_df_51821f81"
 	"levels/mini_missions_v1_port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_3a8698ae"
 	"levels/mini_missions_v1_port/wheat_and_chaff/terrain/textures/wheat_and_chaff_terrain_hm_420da219"
