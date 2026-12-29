@@ -233,7 +233,9 @@ Steps for one level:
   `vt1_event_level_with_roaming` and `vt1_city_wall`. Each picks it in its `level_settings.lua`. Their breeds are
   worked out as the game does for its own directors. Their specials, roaming, packs and hordes are Vermintide 2's
   defaults, as Vermintide 1's were its defaults.
-- Waterfront, Wheat and Chaff and Black Powder use the game's default director.
+- Waterfront, Wheat and Chaff and Black Powder use the game's default director. Waterfront's and Wheat and Chaff's
+  `boss_spawning_method` is `"bypassed"`, so the game places no random bosses or patrols. The user chose it for Wheat and
+  Chaff (2026-12-29), which has no patrol routes. Loot rats are still placed.
 
 ### Content setup for test runs
 
