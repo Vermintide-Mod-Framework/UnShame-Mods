@@ -61,9 +61,20 @@ IDENTITY = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
 MATERIAL_VERSIONS = (0x23, 0x2b)
 
 # The parents of materials that have a shader of Vermintide 1's own, or one whose slots don't fit Vermintide 2's: (parent,
-# {Vermintide 1's slot hash: Vermintide 2's slot})
+# {Vermintide 1's slot hash: Vermintide 2's slot}), and for some the parent's own variables and a flat normal map
 LEAVES = ('shaders/env_veg_foliage_sway', {0x985af338: 'texture_map_b1e5220a', 0xd62c9cf6: 'texture_map_cc2a0934'})
-FAR_LEAVES = ('shaders/basic_veg_backdrop', {0x985af338: 'texture_map_b1e5220a'})
+
+
+
+def far_leaves(density):
+    """The parent of leaves that only have a colour map. The density is how much of the sun behind a leaf it stops, which
+    the parent reads from the alpha of the normal map. Its own tint is black."""
+    return ('shaders/env_veg_foliage_still', {0x985af338: 'texture_map_b1e5220a'}, {
+        'material_variable': {'type': 'scalar', 'value': 2},
+        'material_variable_bde2af22': {'type': 'vector3', 'value': [1, 1, 1]},
+    }, ('texture_map_2ac53419', density))
+
+
 MATERIAL_PARENTS = {
     # Wheat and Chaff's far elm leaves, ferns, hanging moss and far pine needles
     0x599bb02d72170290: LEAVES,
@@ -71,11 +82,13 @@ MATERIAL_PARENTS = {
     0xe667c63b21df1a4d: LEAVES,
     0x2497849fedabc99d: LEAVES,
     0xbee5ad044808e5dc: LEAVES,
-    # Leaves with only a colour map: the far ferns and the backdrop pines
-    0x102580dd5944ef03: FAR_LEAVES,
-    0x3bb88f285c0c12f1: FAR_LEAVES,
-    # The backdrop redwoods' needles, which are on the grass shader
-    0x61279c749eabd81d: ('shaders/env_veg_foliage_backdrop', LEAVES[1]),
+    # Leaves with only a colour map: the far ferns, whose density is the average of their vertices', and the backdrop pines
+    0x102580dd5944ef03: far_leaves(0.5),
+    0x3bb88f285c0c12f1: far_leaves(0.7),
+    # The backdrop redwoods' needles, which are on the grass shader. Vermintide 1's density is 0.51. Vermintide 2's shader
+    # lowers it on leaves that face up, to about a third of this on average.
+    0x61279c749eabd81d: ('shaders/env_veg_foliage_backdrop', LEAVES[1],
+                         {'material_variable_37d8ef17': {'type': 'scalar', 'value': 1.5}}),
     # The pines' bark: Vermintide 2's bark shader needs a height map, and Vermintide 1's has none
     0x339215e1ba8e2e9e: ('shaders/env_standard_no_detail', {0x985af338: 'texture_map_b1e5220a',
                                                             0xd62c9cf6: 'texture_map_aeb505ca'}),
@@ -791,6 +804,17 @@ def dxt3_as_dxt5(data):
     return data[:84] + b'DXT5' + data[88:128] + bytes(blocks)
 
 
+def flat_normal_dds(alpha):
+    """A DXT5 normal map of 4 x 4 pixels, flat, without shadow in its blue, with the alpha"""
+    size, mips = 4, 3
+    level = round(alpha * 255)
+    colour = 16 << 11 | 32 << 5 | 31
+    block = struct.pack('<BB6xHHI', level, level, colour, colour, 0)
+    header = struct.pack('<4s7I44x', b'DDS ', 124, 0xa1007, size, size, len(block), 0, mips)
+    header += struct.pack('<2I4s5I', 32, 4, b'DXT5', 0, 0, 0, 0, 0) + struct.pack('<5I', 0x401008, 0, 0, 0, 0)
+    return header + block * mips
+
+
 def dds_size(data):
     """The length of a DXT1 or DXT5 DDS file, from its header."""
     height, width = struct.unpack_from('<II', data, 12)
@@ -1363,9 +1387,12 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
     parent_hash, textures, contexts, variables = read_material(data, substitute is not None)
     parent = substitute or content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
 
-    # A substitute parent whose slots have other names: (parent, {Vermintide 1's slot hash: Vermintide 2's slot})
+    own_variables, flat_normal = {}, None
+
+    # A substitute parent whose slots have other names: (parent, {Vermintide 1's slot hash: Vermintide 2's slot}, the
+    # variables to give it, (the slot of a flat normal map, its alpha))
     if isinstance(parent, tuple):
-        parent, slot_names = parent
+        parent, slot_names, own_variables, flat_normal = (*parent, *({}, None)[len(parent) - 2:])
     else:
         slot_names = content.slots(parent)
     material = {'parent_material': parent, 'textures': {}}
@@ -1421,6 +1448,25 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
         write(os.path.join(mod_dir, resource + '.texture'), sjson.dumps(settings))
         material['textures'][texture_slot] = resource
         report.append('Texture %016x is %s' % (texture_h, resource))
+
+    if flat_normal:
+        texture_slot, alpha = flat_normal
+        settings, kind = content.texture_settings(parent, texture_slot)
+        resource = '%s/textures/flat_%s_%d' % (folder, kind, round(alpha * 100))
+        texture = flat_normal_dds(alpha)
+        settings['common']['input']['filename'] = resource
+        keep_dds_format(settings, texture)
+        settings['common']['output']['streamable'] = False
+        os.makedirs(os.path.dirname(os.path.join(mod_dir, resource)), exist_ok=True)
+
+        with open(os.path.join(mod_dir, resource + '.dds'), 'wb') as f:
+            f.write(texture)
+
+        write(os.path.join(mod_dir, resource + '.texture'), sjson.dumps(settings))
+        material['textures'][texture_slot] = resource
+
+    if own_variables:
+        material['variables'] = {name: dict(value) for name, value in own_variables.items()}
 
     # The material's own values of the parent's variables: without them it would have the parent's
     variable_names = content.variables(parent)

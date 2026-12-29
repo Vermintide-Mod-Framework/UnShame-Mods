@@ -1,6 +1,11 @@
+android = {
+	output = {
+		format = "DXT5"
+	}
+}
 common = {
 	input = {
-		filename = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_102580dd_snow_ebe588fc"
+		filename = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_102580dd_df_ebe588fc"
 	}
 	output = {
 		apply_processing = false
@@ -16,5 +21,30 @@ common = {
 		srgb = true
 		streamable = false
 		streamable_mips = 0
+	}
+}
+ios = {
+	output = {
+		format = "DXT5"
+	}
+}
+ps4 = {
+	output = {
+		format = "DXT5"
+	}
+}
+win32 = {
+	output = {
+		format = "DXT5"
+	}
+}
+xb1 = {
+	output = {
+		format = "DXT5"
+	}
+}
+xb12 = {
+	output = {
+		format = "DXT5"
 	}
 }

@@ -850,7 +850,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Vermintide 1's fog is a blue grey, whatever the light, and glows with the sun's colour toward it (`fog_sun_blend`).
     Vermintide 2's fog is lit. The ambient light gives it the blue grey and the sun, through `volumetric_phase`, the
     glow. Its albedo, phase and the two volumetric multipliers are fitted to Vermintide 1's formula at every angle to the
-    sun, in each setting (2026-12-29). With an even mix of the two lights the whole level was brown.
+    sun, in each setting (2026-12-29). With an even mix of the two lights the whole level was brown. With too little of
+    the sun the side toward it was dim and blue, so the fit counts that side more, and takes the trees to shade a fifth of
+    the sun in the fog.
   - The ambient map is warm, and Vermintide 1's shade is neutral, so the ambient tint is a little blue.
   - The two height fogs are together about 0.011 per metre at 80 m, where players are, and end at 140 m.
   - `ambient_tint_top_enabled` is on, which the user found better in the editor (2026-12-29). Surfaces facing up get
@@ -897,6 +899,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Leaves use Vermintide 2's `shaders/env_veg_foliage_sway`. Its `env_veg_foliage_flowers_bd` has the same slots as
     Vermintide 1's, but doesn't cut out the leaves and triples their colour, which made the elm orange.
   - Leaves whose material has a shader of Vermintide 1's own get a parent in `MATERIAL_PARENTS`.
+  - A leaf's density is how much of the sun behind it is stopped. The backdrop pines and far ferns were on
+    `shaders/basic_veg_backdrop`, whose density is 0, so they were pale toward the sun. They are on
+    `shaders/env_veg_foliage_still` with Vermintide 1's densities, 0.7 and about 0.5, in the alpha of a flat normal map.
+    The backdrop redwoods' density is raised to about Vermintide 1's 0.51 (2026-12-29).
   - Mushrooms, dead twigs and tree fungus look the same in both games and are Vermintide 2's. So are the two spawners in
     a fallen tree and a stump.
 - The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.

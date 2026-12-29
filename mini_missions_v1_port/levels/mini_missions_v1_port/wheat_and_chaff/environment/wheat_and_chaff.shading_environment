@@ -82,8 +82,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.5162
-				0.7007
+				0.5471
+				0.732
 				0.95
 			]
 			fog_debug = 0
@@ -141,7 +141,7 @@ settings = {
 			lens_quality_swirl_enabled = 0
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.5976
+				0.581
 				0.089
 			]
 			light_shafts_weigth = 0.01
@@ -315,14 +315,14 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 4.748
+			volumetric_ambient_multiplier = 4.057
 			volumetric_distance = 512
 			volumetric_esm_constant = 5
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.0276
+			volumetric_global_light_multiplier = 0.06836
 			volumetric_lighting_enabled = 1
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.6
+			volumetric_phase = 0.55
 			volumetric_reprojection_boost = 0
 			volumetric_shadow_type = 0
 			wind_amount = [
@@ -407,9 +407,9 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
+				0.7227
+				0.8543
 				0.95
-				0.9153
-				0.8894
 			]
 			fog_enabled = 1
 			fog0_settings = [
@@ -434,7 +434,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.0251
+				0.02736
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -538,12 +538,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2.838
+			volumetric_ambient_multiplier = 2.638
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.02648
+			volumetric_global_light_multiplier = 0.1017
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.4
+			volumetric_phase = 0.35
 			wind_amount = [
 				0
 				0
@@ -624,8 +624,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.5976
-				0.7922
+				0.6008
+				0.7914
 				0.95
 			]
 			fog_enabled = 1
@@ -651,7 +651,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.07417
+				0.07409
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -755,12 +755,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 11.39
+			volumetric_ambient_multiplier = 9.243
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.03259
+			volumetric_global_light_multiplier = 0.08623
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.45
+			volumetric_phase = 0.4
 			wind_amount = [
 				0
 				0
@@ -1027,8 +1027,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.6131
-				0.7943
+				0.5545
+				0.7447
 				0.95
 			]
 			fog_enabled = 1
@@ -1054,7 +1054,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.04389
+				0.046
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1158,12 +1158,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 3.521
+			volumetric_ambient_multiplier = 3.178
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.03285
+			volumetric_global_light_multiplier = 0.119
 			volumetric_local_light_multiplier = 1
-			volumetric_phase = 0.4
+			volumetric_phase = 0.35
 			wind_amount = [
 				0
 				0
@@ -1246,8 +1246,8 @@ settings = {
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.97
 			fog_color = [
-				0.6384
-				0.8201
+				0.5656
+				0.754
 				0.95
 			]
 			fog_enabled = 1
@@ -1273,7 +1273,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.009287
+				0.009856
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1377,10 +1377,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 0.7873
+			volumetric_ambient_multiplier = 0.6834
 			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.02542
+			volumetric_global_light_multiplier = 0.05356
 			volumetric_local_light_multiplier = 1
 			volumetric_phase = 0.45
 			wind_amount = [

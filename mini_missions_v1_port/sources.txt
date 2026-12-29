@@ -600,7 +600,6 @@ shaders/basic_self_illumination.material
 shaders/basic_topdown_blend.material
 shaders/basic_topdown_blend_parallax.material
 shaders/basic_transparency.material
-shaders/basic_veg_backdrop.material
 shaders/characters/character_shadow.material
 shaders/characters/critter/skin_ds_climate.material
 shaders/characters/critter/skin_tint_climate.material
@@ -647,6 +646,7 @@ shaders/env_veg_bark.material
 shaders/env_veg_foliage_backdrop.material
 shaders/env_veg_foliage_grass.material
 shaders/env_veg_foliage_grass_bd.material
+shaders/env_veg_foliage_still.material
 shaders/env_veg_foliage_sway.material
 shaders/env_window_solid.material
 shaders/env_window_solid_02.material
