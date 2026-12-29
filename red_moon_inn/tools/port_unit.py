@@ -85,9 +85,10 @@ MATERIAL_PARENTS = {
     # Leaves with only a colour map: the far ferns, whose density is the average of their vertices', and the backdrop pines
     0x102580dd5944ef03: far_leaves(0.5),
     0x3bb88f285c0c12f1: far_leaves(0.7),
-    # The backdrop redwoods' needles, which are on the grass shader. Their normal map is flat, so it can be left out.
-    # Vermintide 2's shaders/env_veg_foliage_backdrop lowers the density on leaves that face up, so they glowed.
-    0x61279c749eabd81d: far_leaves(0.51),
+    # The backdrop redwoods' needles, which are on the grass shader. Vermintide 1's density is 0.51. Vermintide 2's shader
+    # lowers it on leaves that face up, to about a third of this on average.
+    0x61279c749eabd81d: ('shaders/env_veg_foliage_backdrop', LEAVES[1],
+                         {'material_variable_37d8ef17': {'type': 'scalar', 'value': 1.5}}),
     # The pines' bark: Vermintide 2's bark shader needs a height map, and Vermintide 1's has none
     0x339215e1ba8e2e9e: ('shaders/env_standard_no_detail', {0x985af338: 'texture_map_b1e5220a',
                                                             0xd62c9cf6: 'texture_map_aeb505ca'}),

@@ -1,22 +1,14 @@
 material_contexts = {
 	surface_material = "grass"
 }
-parent_material = "shaders/env_veg_foliage_still"
+parent_material = "shaders/env_veg_foliage_backdrop"
 textures = {
-	texture_map_2ac53419 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/flat_nm_51"
-	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_61279c74_df_ef08fb4e"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_61279c74_dfa_ef08fb4e"
+	texture_map_cc2a0934 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_61279c74_nmr_b5926ab4"
 }
 variables = {
-	material_variable = {
+	material_variable_37d8ef17 = {
 		type = "scalar"
-		value = 2
-	}
-	material_variable_bde2af22 = {
-		type = "vector3"
-		value = [
-			1
-			1
-			1
-		]
+		value = 1.5
 	}
 }
