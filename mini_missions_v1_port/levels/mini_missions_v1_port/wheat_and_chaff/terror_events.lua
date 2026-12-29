@@ -3,6 +3,9 @@
 -- Onslaught's, on every difficulty. Vermintide 2 has every step they use, and the horde Vermintide 1 calls large is
 -- Vermintide 2's event_large. The flow also names farm_event_brutal and farm_event_shit, which exist nowhere, but
 -- nothing reaches those nodes.
+-- The events turn off the pacing's hordes with control_hordes. Vermintide 1's control_pacing would turn off the specials
+-- too in Vermintide 2. The pacing turns its hordes back on when it changes state, so each wave turns them off again.
+-- Specials also come during the rat ogre event, which Vermintide 1 paused them for.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_wheat_and_chaff.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
@@ -16,7 +19,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -43,7 +46,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -74,7 +77,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -101,7 +104,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -131,7 +134,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -158,7 +161,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -188,11 +191,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
-			enable = false
-		},
-		{
-			"control_specials",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -232,10 +231,6 @@ local terror_events = {
 			condition = function (t)
 				return count_breed("skaven_rat_ogre") < 1 and count_breed("skaven_slave") < 12
 			end
-		},
-		{
-			"control_specials",
-			enable = true
 		}
 	},
 	farm_event = {
@@ -247,7 +242,7 @@ local terror_events = {
 			name = "farm"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -260,6 +255,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -283,6 +282,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -298,6 +301,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -321,21 +328,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -353,6 +347,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -376,6 +395,10 @@ local terror_events = {
 			duration = 10
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -391,6 +414,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -412,6 +439,10 @@ local terror_events = {
 		{
 			"delay",
 			duration = 10
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -435,6 +466,10 @@ local terror_events = {
 			duration = 25
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -456,6 +491,10 @@ local terror_events = {
 			duration = 10
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -471,6 +510,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -497,6 +540,10 @@ local terror_events = {
 			duration = 10
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -512,6 +559,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -535,21 +586,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -569,6 +607,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -584,6 +626,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -607,21 +674,8 @@ local terror_events = {
 			duration = 25
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -639,6 +693,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -662,21 +741,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -694,6 +760,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -713,6 +804,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -734,21 +829,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -768,21 +850,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -802,8 +871,54 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
 			"delay",
 			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -827,21 +942,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -861,25 +963,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"delay",
-			duration = 25
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -899,169 +984,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"delay",
-			duration = 10
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_large"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"delay",
-			duration = 10
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"delay",
-			duration = 10
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_large"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1085,21 +1009,8 @@ local terror_events = {
 			duration = 25
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1119,63 +1030,8 @@ local terror_events = {
 			end
 		},
 		{
-			"delay",
-			duration = 10
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_large"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
-		},
-		{
-			"delay",
-			duration = 25
-		},
-		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1199,21 +1055,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1233,8 +1076,8 @@ local terror_events = {
 			end
 		},
 		{
-			"delay",
-			duration = 25
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1252,6 +1095,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1275,6 +1122,10 @@ local terror_events = {
 			duration = 10
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -1290,6 +1141,190 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 25
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1313,21 +1348,8 @@ local terror_events = {
 			duration = 25
 		},
 		{
-			"event_horde",
-			limit_spawners = 5,
-			spawner_id = "farm_vermin",
-			composition_type = "event_extra_spice_medium"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 80,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1347,6 +1369,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 5,
 			spawner_id = "farm_vermin",
@@ -1362,6 +1388,215 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
 			end
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 25
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 10
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_large"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"delay",
+			duration = 25
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 5,
+			spawner_id = "farm_vermin",
+			composition_type = "event_extra_spice_medium"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 80,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 8 and count_event_breed("skaven_slave") < 12 and count_event_breed("skaven_storm_vermin_commander") < 2 and count_event_breed("skaven_rat_ogre") == 0
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",

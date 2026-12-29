@@ -978,6 +978,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Vermintide 1's "larger" events use spawner id `farm_vermin_larger_third`, which no spawner has, so those hordes
     never came. The level's three spawners are `farm_larger_third`. The events use that id here, since the user wanted
     the hordes (2026-12-29).
+  - The events turn off the pacing's hordes with `control_hordes` before each wave, as Waterfront's do. They had
+    Vermintide 1's `control_pacing`, which in Vermintide 2 also stops the specials. The first event stopped them for the
+    rest of the level. Vermintide 1's kept them coming.
+  - Specials also come during the rat ogre event, as the user chose (2026-12-30). Vermintide 1 paused them for it.
   - As in Vermintide 1, the flow starts `farm_event_brutal` and `farm_event_shit`, which don't exist, from nodes nothing
     reaches.
 - The missions are "Grain Sacks Collected" (6), the hidden `farm_dont_drop_sacks`, and Vermintide 2's `escape_wagon`.
