@@ -1,3 +1,4 @@
+
 materials = {
 	default = "levels/mini_missions_v1_port/wheat_and_chaff/terrain/wheat_and_chaff_terrain_mat"
 }
@@ -6,7 +7,7 @@ terrains = {
 		base_material = "default"
 		height = [
 			0
-			138.00210571289062
+			138.002105712891
 		]
 		layers = [
 			{
@@ -24,8 +25,8 @@ terrains = {
 		]
 		node = "rp"
 		size = [
-			600.5865102639297
-			600.5865102639297
+			600.58651026393
+			600.58651026393
 		]
 		surface_properties = {
 			surface_material = {
