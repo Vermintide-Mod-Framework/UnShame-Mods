@@ -168,6 +168,9 @@ PARENT_SUBSTITUTES = {
 # The material of the boxes that Vermintide 1 only collides with
 HELPER_MATERIAL = 'units/materials/d/default_blue'
 
+# A shape template that only notices who walks through it, as the leaves of a tree. It doesn't block.
+TRIGGER_TEMPLATE = name_hash32('character_trigger')
+
 # The material slot of the hulls that --vt1-collision adds
 COLLISION_SLOT = 'collision'
 
@@ -1330,6 +1333,9 @@ def vt1_collision(source, unit_source, unit_data, actors, name):
     simple, detailed, solid = [], set(), set()
 
     for shape in (shape for actor in actors for shape in actor['shapes']):
+        if shape['template'] == TRIGGER_TEMPLATE:
+            continue
+
         if shape['type'] == 'mesh':
             detailed.add(shape['node'])
 
