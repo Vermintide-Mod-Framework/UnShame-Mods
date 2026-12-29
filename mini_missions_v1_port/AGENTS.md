@@ -1168,8 +1168,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Each level's `missions.lua` and `terror_events.lua` are Lua files in the mod's levels folder, which editor test runs
   load too. Custom Missions adds the missions and terror events to the game, and their names to the network lists in
   the host's order.
-- Wheat and Chaff, Black Powder and Man the Ramparts are hidden from the map (`hidden = true` in their `level.lua`)
-  until work on them starts.
+- Black Powder and Man the Ramparts are hidden from the map (`hidden = true` in their `level.lua`) until work on them
+  starts. Wheat and Chaff is on the map since 2026-12-29.
 - The names are Vermintide 1's: "Well Watch", "Waterfront", "Wheat and Chaff", "Black Powder" and "Man the Ramparts".
   The descriptions are Lohner's briefings for each level (`nik_map_brief_*` in Vermintide 1's localization).
 - No map group is given, so the map shows the levels under the mod's name. Their order is Vermintide 1's `map_sorting`:

@@ -6,8 +6,8 @@ This file lists what is left to do. How the mod and its levels work, and why, is
 
 - Well Watch and Waterfront are checked by the user in the editor and the game.
 - Wheat and Chaff, Black Powder and Man the Ramparts are converted up to the user's steps. For each, those are the nav
-  mesh in the editor, then a test run. They are hidden from the map (`hidden = true` in their `level.lua`) until work
-  on them starts.
+  mesh in the editor, then a test run. Black Powder and Man the Ramparts are hidden from the map (`hidden = true` in
+  their `level.lua`) until work on them starts. Wheat and Chaff is on the map.
 
 ## Every level
 
