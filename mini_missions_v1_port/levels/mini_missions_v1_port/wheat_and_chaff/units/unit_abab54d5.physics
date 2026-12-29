@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_unit_abab54d5_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_unit_abab54d5_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]

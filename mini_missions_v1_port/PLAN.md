@@ -49,13 +49,9 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 ## Wheat and Chaff
 
-- [ ] Left out: units whose materials are Vermintide 1's own compiled shaders, with no names to find them by. They are
-  small props of 1 to 4 m: `111a5adf` x8, `cfe1dfc1` x9, `abab54d5` x2, `fcc468ba` and `71af51a0` x3. Also left out are
-  three units `port_unit.py` can't read (`625fde822ac67b98` 70 m below the play area, `96a060a8bab7dc11` far out,
-  `f3dc9d6154f89200` x3), the scatter of ten unknown kinds (about 620 instances) and `forest_veg_fern_03`.
 - [ ] For the user in the editor: open `levels/mini_missions_v1_port/wheat_and_chaff/world`, generate the nav mesh and
   ledges, save, then add the three nav Lua files to the mod's package. Look at the fences, the terrain, the backdrop
-  foliage, and the substituted trees and rocks.
+  foliage, the ferns, the giant redwoods and the elms' leaves.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
 

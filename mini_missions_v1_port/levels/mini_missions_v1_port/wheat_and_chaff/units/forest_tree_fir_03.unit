@@ -1,0 +1,68 @@
+lod = [
+	{
+		bounding_volume = "g_forest_tree_fir_03"
+		name = "lod"
+		orientation = "g_forest_tree_fir_03"
+		steps = [
+			{
+				renderables = [
+					"g_forest_tree_fir_03"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	collision = "units/materials/d/default_blue"
+	m_8a994348 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_8a994348"
+	m_a0189887 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_a0189887"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_03"
+renderables = {
+	c_forest_tree_fir_03_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_forest_tree_fir_03_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_forest_tree_fir_03 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

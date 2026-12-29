@@ -1,0 +1,35 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_unit_f3dc9d61_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_unit_f3dc9d61_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_f3dc9d61_1"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_f3dc9d61_2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_f3dc9d61_3"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]

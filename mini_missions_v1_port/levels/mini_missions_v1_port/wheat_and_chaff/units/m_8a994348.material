@@ -1,0 +1,5 @@
+parent_material = "shaders/env_veg_foliage_sway"
+textures = {
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/forest_tree_fir_df_62188e11"
+	texture_map_cc2a0934 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/forest_tree_fir_nm_6925b726"
+}

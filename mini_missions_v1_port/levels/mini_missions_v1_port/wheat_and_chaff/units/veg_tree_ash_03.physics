@@ -1,0 +1,17 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_veg_tree_ash_03_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_veg_tree_ash_03_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+]

@@ -1,0 +1,56 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_tunnels_segment_wall_convex_02_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_tunnels_segment_wall_convex_02_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_tunnels_segment_wall_convex_02_1"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_tunnels_segment_wall_convex_02_2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_tunnels_segment_wall_convex_02_3"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_tunnels_segment_wall_convex_02_4"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_tunnels_segment_wall_convex_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_tunnels_segment_wall_convex_02"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

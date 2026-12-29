@@ -1,0 +1,38 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_forest_tree_fir_02_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_forest_tree_fir_02_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fir_02_1"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_0"
+		node = "g_forest_tree_fir_02"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_forest_tree_fir_02"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

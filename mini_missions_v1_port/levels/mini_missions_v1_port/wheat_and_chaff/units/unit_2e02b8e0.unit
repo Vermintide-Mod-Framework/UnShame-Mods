@@ -33,7 +33,7 @@ lod = [
 	}
 ]
 materials = {
-	m_259b9c09 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_259b9c09"
+	m_259b9c09 = "units/materials/v/veg_tree_elm_leaves_01"
 	m_9a6a52df = "units/materials/b/blend_tree_bark_pine_01_to_moss_01"
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_2e02b8e0"

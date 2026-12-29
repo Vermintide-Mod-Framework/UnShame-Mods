@@ -646,7 +646,6 @@ shaders/env_veg_bark.material
 shaders/env_veg_bark_heightfade.material
 shaders/env_veg_bark_moss_heightfade.material
 shaders/env_veg_foliage_backdrop.material
-shaders/env_veg_foliage_flowers_bd.material
 shaders/env_veg_foliage_grass.material
 shaders/env_veg_foliage_grass_bd.material
 shaders/env_veg_foliage_sway.material
@@ -3460,7 +3459,6 @@ units/materials/v/veg_tree_fungus_01.material
 units/materials/v/veg_tree_leaves_01.material
 units/materials/v/veg_tree_leaves_01_solid.material
 units/materials/v/veg_tree_leaves_02.material
-units/materials/v/veg_tree_leaves_ash_01.material
 units/materials/v/veg_tree_leaves_birch_01.material
 units/materials/v/veg_undergrowth_01.material
 units/materials/v/veg_undergrowth_01_grass.material
@@ -6132,10 +6130,6 @@ units/textures/v/veg_tree_leaves_02_df.png
 units/textures/v/veg_tree_leaves_02_df.texture
 units/textures/v/veg_tree_leaves_02_nm.png
 units/textures/v/veg_tree_leaves_02_nm.texture
-units/textures/v/veg_tree_leaves_ash_01_df.png
-units/textures/v/veg_tree_leaves_ash_01_df.texture
-units/textures/v/veg_tree_leaves_ash_01_nm.png
-units/textures/v/veg_tree_leaves_ash_01_nm.texture
 units/textures/v/veg_undergrowth_01_df.png
 units/textures/v/veg_undergrowth_01_df.texture
 units/textures/v/veg_undergrowth_01_nm.png
@@ -6408,11 +6402,6 @@ units/vegetation/veg_moss_hanging_03.bsi
 units/vegetation/veg_moss_hanging_03.unit
 units/vegetation/veg_moss_hanging_overhang_01.bsi
 units/vegetation/veg_moss_hanging_overhang_01.unit
-units/vegetation/veg_tree_ash_01.bsi
-units/vegetation/veg_tree_ash_01.flow
-units/vegetation/veg_tree_ash_01.flow_editor
-units/vegetation/veg_tree_ash_01.physics
-units/vegetation/veg_tree_ash_01.unit
 units/water/generic_waterplane.bsi
 units/water/generic_waterplane.physics
 units/water/generic_waterplane.unit

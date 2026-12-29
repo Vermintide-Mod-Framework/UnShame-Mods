@@ -62,6 +62,16 @@ MATERIAL_VERSIONS = (0x23, 0x2b)
 
 # Materials of Vermintide 1 made with its own shaders, which can't be ported, and the Vermintide 2 material used instead
 MATERIAL_SUBSTITUTES = {
+    # Wheat and Chaff's ferns, on fern shaders of Vermintide 1's own: Vermintide 2's fern, with the same textures
+    0x102580dd5944ef03: 'units/materials/v/veg_fern_01',
+    0xc3f32a1255a771f0: 'units/materials/v/veg_fern_01',
+    0xe667c63b21df1a4d: 'units/materials/v/veg_fern_01',
+    # The elm leaves of Wheat and Chaff's ash tree: Vermintide 2's, with the same colour map
+    0x8de76175de1c9531: 'units/materials/v/veg_tree_elm_leaves_01',
+    0x599bb02d72170290: 'units/materials/v/veg_tree_elm_leaves_01',
+    # The leaves of Wheat and Chaff's and Stromdorf's elm: the same. Made with Vermintide 2's backdrop flowers shader, they
+    # were orange in the editor.
+    0x071f4777ecdffbd6: 'units/materials/v/veg_tree_elm_leaves_01',
     # Well Watch's well water: Vermintide 1's water shader with water_a_nm; Vermintide 2's water with the same texture
     0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
     # Waterfront's pillar weak points (the Screaming Bell's weak point mesh), on a shader of Vermintide 1's own: rotten
@@ -111,6 +121,9 @@ PARENT_SUBSTITUTES = {
 
 # The material of the boxes that Vermintide 1 only collides with
 HELPER_MATERIAL = 'units/materials/d/default_blue'
+
+# The material slot of the hulls that --vt1-collision adds
+COLLISION_SLOT = 'collision'
 
 # The types of a compiled material's variables, with their number of floats
 VARIABLE_TYPES = {0: ('scalar', 1), 1: ('vector2', 2), 2: ('vector3', 3), 3: ('vector4', 4)}
@@ -577,6 +590,7 @@ def _actors_at(data, pos, node_names):
 
             shape_type, material, shape_template = struct.unpack_from('<3I', data, pos)
             size = struct.unpack_from('<I', data, pos + 76)[0]
+            matrix = struct.unpack_from('<16f', data, pos + 12)
             cooked = data[pos + 80:pos + 80 + size]
             pos += 80 + size
 
@@ -584,13 +598,16 @@ def _actors_at(data, pos, node_names):
                 return None
 
             shape_node = struct.unpack_from('<I', data, pos)[0]
+            sizes = data[pos + 4:pos + 4 + SHAPE_SIZES[shape_type]]
             pos += 4 + SHAPE_SIZES[shape_type]
 
             if shape_node not in node_names:
                 return None
 
             shapes.append({'type': SHAPE_TYPES[shape_type], 'material': material, 'template': shape_template,
-                           'node': shape_node, 'cooked': cooked})
+                           'node': shape_node, 'cooked': cooked,
+                           'matrix': matrix,
+                           'size': struct.unpack('<%df' % (len(sizes) // 4), sizes)})
 
         if pos + 25 > len(data):
             return None
@@ -606,6 +623,10 @@ def cooked_hull(cooked):
     """The points and polygons of a convex shape's cooked PhysX mesh: ([[x, y, z]], [(normal, [point index])]), or None
     for another kind of cooked mesh. After the headers come the numbers of points, edges, polygons and polygon corners,
     the points, the polygons (a plane, where its corners start and how many there are) and the corners."""
+    # Vermintide 1's have one header more
+    if cooked[28:36] == b'ICE\x01CVHL':
+        cooked = cooked[:28] + cooked[40:]
+
     if cooked[:8] != b'NXS\x01CVXM' or cooked[16:24] != b'ICE\x01CLHL':
         return None
 
@@ -1195,6 +1216,79 @@ def physics(name, unit_data, solid, mesh_solid=False, no_actors=()):
     return {'actors': actors}
 
 
+def vt1_collision(source, unit_source, unit_data, actors, name):
+    """Gives a unit the collision it has in Vermintide 1: its convex hulls and capsules, which block, and the meshes that
+    queries and shots hit. Adds the hulls to the .bsi and the .unit as meshes that aren't drawn, and returns the .physics."""
+    root = 'rp_' + name
+    nodes = unit_data['nodes']
+    indices = {node['name']: k for k, node in enumerate(nodes)}
+    simple, detailed = [], set()
+
+    for shape in (shape for actor in actors for shape in actor['shapes']):
+        if shape['type'] == 'mesh':
+            detailed.add(shape['node'])
+            continue
+
+        hull = capsule_hull(*shape['size']) if shape['type'] == 'capsule' else cooked_hull(shape['cooked'])
+
+        if hull is None or shape['type'] == 'box':
+            raise ValueError('a %s of the collision is not read' % shape['type'])
+
+        # A shape is posed in its actor's node. A capsule's or hull's points become the unit's.
+        actor_node = next(actor['node'] for actor in actors if shape in actor['shapes'])
+        matrix = multiply_matrices(shape['matrix'], node_in_unit(nodes, indices[actor_node]))
+        points = [[sum(p[i] * matrix[4 * i + axis] for i in range(3)) + matrix[12 + axis] for axis in range(3)]
+                  for p in hull[0]]
+        polygons = [([sum(n[i] * matrix[4 * i + axis] for i in range(3)) for axis in range(3)], corners)
+                    for n, corners in hull[1]]
+        shape_name = 'c_%s_%d' % (name, len(simple))
+        source['geometries'][shape_name] = hull_geometry(points, polygons, COLLISION_SLOT)
+        source['nodes'][root]['children'][shape_name] = {'geometries': [shape_name], 'local': IDENTITY, 'parent': root}
+        unit_source['materials'][COLLISION_SLOT] = HELPER_MATERIAL
+        unit_source['renderables'][shape_name] = dict(HELPER_RENDERABLE)
+        simple.append({'material': 'default', 'shape': shape_name, 'template': 'simple', 'type': 'convex_computed'})
+
+    out = []
+
+    if simple:
+        out.append({'enabled': True, 'mass': 0, 'name': 'c_simple', 'node': simple[0]['shape'], 'template': 'static',
+                    'shapes': simple})
+
+    for k, mesh in enumerate(unit_data['meshes']):
+        if mesh['node_name'] in detailed:
+            n = geometry_name(name, k, len(unit_data['meshes']))
+            out.append({'enabled': True, 'mass': 0, 'name': 'c_detailed_%d' % k, 'node': n, 'template': 'static',
+                        'shapes': [{'material': 'default', 'shape': n, 'template': 'detailed', 'type': 'mesh'}]})
+
+    return {'actors': out}
+
+
+def multiply_matrices(a, b):
+    """a, then b, of 4 by 4 matrices written row by row, as the engine has them"""
+    return [sum(a[4 * row + k] * b[4 * k + column] for k in range(4)) for row in range(4) for column in range(4)]
+
+
+def node_in_unit(nodes, k):
+    """The matrix of a node in the unit's own space"""
+    matrix = IDENTITY
+
+    while nodes[k]['parent'] is not None:
+        matrix = multiply_matrices(matrix, node_matrix(nodes[k]['local']))
+        k = nodes[k]['parent']
+
+    return matrix
+
+
+def capsule_hull(radius, height):
+    """The points and polygons of a prism with eight sides around a capsule, which lies along x"""
+    half = height / 2 + radius
+    turns = [math.pi / 4 * k for k in range(8)]
+    points = [[x, radius * math.cos(a), radius * math.sin(a)] for x in (-half, half) for a in turns]
+    sides = [([0, math.cos(a + math.pi / 8), math.sin(a + math.pi / 8)], [k, (k + 1) % 8, (k + 1) % 8 + 8, k + 8])
+             for k, a in enumerate(turns)]
+    return points, sides + [([-1, 0, 0], list(range(7, -1, -1))), ([1, 0, 0], list(range(8, 16)))]
+
+
 def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
 
@@ -1281,7 +1375,7 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
 
 
 def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PACKAGE, solid=False, mesh_solid=False,
-         collision=True, vt1_materials=False, animated=False, visibility_groups=()):
+         collision=True, vt1_materials=False, animated=False, visibility_groups=(), own_collision=False):
     unit_type, material_type = name_hash('unit'), name_hash('material')
     compiled = resources(vt1_dir, {(unit_type, unit_hash)}, package)[(unit_type, unit_hash)]
     unit_data = read_unit(compiled, unit_hash)
@@ -1341,12 +1435,6 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         add_animation(source, unit_data, animation, name)
         report.append('Animation: %d nodes, %.2f s' % (len(animation[1]), animation[0]))
 
-    text = sjson.dumps(source).encode()
-    os.makedirs(out, exist_ok=True)
-
-    with open(os.path.join(out, name + '.bsi'), 'wb') as f:
-        f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
-
     shadows = shadow_meshes(unit_data, slot_names, unit_materials)
     helpers = helper_meshes(unit_data, slot_names, unit_materials)
     lower_lods = mesh_lods(unit_data['meshes'], shadows | helpers)
@@ -1357,9 +1445,21 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
             group: [geometry_name(name, k, len(unit_data['meshes'])) for k, mesh in enumerate(unit_data['meshes'])
                     if any(mesh is m for m in meshes)] for group, meshes in groups.items()}
 
+    if own_collision:
+        actors = vt1_collision(source, unit_source, unit_data, read_actors(compiled, unit_data), name)
+
+    text = sjson.dumps(source).encode()
+    os.makedirs(out, exist_ok=True)
+
+    with open(os.path.join(out, name + '.bsi'), 'wb') as f:
+        f.write(b'bsiz' + struct.pack('<I', len(text)) + zlib.compress(text, 9))
+
     write(os.path.join(out, name + '.unit'), sjson.dumps(unit_source))
 
-    if collision:
+    if own_collision:
+        write(os.path.join(out, name + '.physics'), sjson.dumps(actors))
+        report.append('%d actors, %d shapes' % (len(actors['actors']), sum(len(a['shapes']) for a in actors['actors'])))
+    elif collision:
         no_actors = shadows | {k for lods in lower_lods.values() for k in lods}
         write(os.path.join(out, name + '.physics'), sjson.dumps(physics(name, unit_data, solid, mesh_solid, no_actors)))
     report.append('%d meshes, %d vertices, %d triangles' % (
@@ -1423,6 +1523,9 @@ def main():
     parser.add_argument('--solid', action='store_true', help='players collide with the unit, as with a wall')
     parser.add_argument('--mesh-solid', action='store_true',
                         help='players collide with each of the unit\'s meshes as it is, as with a bridge they walk on')
+    parser.add_argument('--vt1-collision', action='store_true',
+                        help='players collide with the unit\'s convex hulls and capsules from Vermintide 1, as with a '
+                             'tree whose trunk blocks and whose leaves don\'t')
     parser.add_argument('--no-collision', action='store_true',
                         help='no .physics: nothing hits the unit, as with scatter (grass, pebbles)')
     parser.add_argument('--materials-only', action='store_true',
@@ -1449,7 +1552,7 @@ def main():
 
     for line in port(args.vt1_dir, args.content_dir, int(args.unit, 16), args.mod_dir, args.folder, args.name,
                      args.package, args.solid, args.mesh_solid, not args.no_collision, args.vt1_materials, args.animation,
-                     args.visibility_group):
+                     args.visibility_group, args.vt1_collision):
         print(line)
 
 

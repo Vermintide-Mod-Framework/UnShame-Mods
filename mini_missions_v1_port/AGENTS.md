@@ -130,6 +130,7 @@ Steps for one level:
   Vermintide 2's parent.
 - `port_unit.py --mesh-solid` makes a unit collide by its meshes' own triangles, where a convex hull would close it
   off.
+- `port_unit.py --vt1-collision` gives a unit the convex hulls and capsules it has in Vermintide 1, as for a tree.
 - `port_unit.py` finds a material or texture in other bundles when the level's doesn't have it. `port_terrain.py` does
   the same for textures.
 - `port_unit.py --animation` ports a unit's simple animation, which its flow plays. `--visibility-group` ports a group
@@ -834,7 +835,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 ## Wheat and Chaff
 
-- The level is Vermintide 1's `levels/farm/world`. It has 3792 of 3820 units, all 15 particle effects and 65 volumes.
+- The level is Vermintide 1's `levels/farm/world`. It has 3816 of 3820 units, all 15 particle effects and 65
+  volumes. The other four are a water plane and three copies of units in the same place.
 - The environment is `environment/farm_01`. It is the only one of the five levels in daylight, so it can't have the
   night cemetery's camera (`environment/holly_cemetery_01`). Its eye adaptation stops at a brightness of 0.003, and the
   whole screen was white.
@@ -859,11 +861,25 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - A tunnel piece: `unit_91477c1c`.
   - Backdrop trees and forest clumps: `unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4
     and `unit_d053c891`. `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
+  - The leaves of the elm `unit_2e02b8e0` are Vermintide 2's `veg_tree_elm_leaves_01`, with the same colour map. They
+    were orange in the editor with the backdrop flowers shader. The unit has Vermintide 1's whole mesh, and Vermintide 1
+    has no lower LODs of it.
+- More of them were ported and added to `world.level` in place on 2026-12-29, after the user had saved the level.
+  - Ferns: `unit_111a5adf` x8, `unit_cfe1dfc1` x9 and `unit_71af51a0` x3. With `unit_4a1afe44`, `unit_d3ca442f` and
+    `forest_veg_fern_03`, they are also scattered. Their materials are Vermintide 2's fern `veg_fern_01`, as Vermintide
+    1's have shaders of their own. They have no collision.
+  - Tree ferns of 4 m: `unit_abab54d5` x2 and `unit_fcc468ba`.
+  - Giant redwoods of 82 to 92 m: `unit_96a060a8` and `unit_f3dc9d61` x3.
+  - `forest_tree_fir_02` x3, `forest_tree_fir_03`, `veg_tree_ash_03` x2 and `tunnels_segment_wall_convex_02`, which were
+    placed as Vermintide 2's nearest before. The two firs share their materials and textures.
+  - The trees and the tunnel wall have Vermintide 1's own hulls (`port_unit.py --vt1-collision`), so a tree's trunk
+    blocks and its leaves don't.
+- The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.
+- A water plane 246 m wide (`625fde822ac67b98`) is left out. It is under the terrain, about 70 m below the play area.
 - The escape coach (`prop_armoured_coach_01`) is the mod's copy, placed by `convert_level.py --replace` (see "The escape
   coach").
-- Some units are placed as Vermintide 2's nearest. `forest_tree_fir_02` and `_03` are `forest_tree_fir_01`.
-  `veg_tree_ash_03` is `veg_tree_ash_01`. `forest_rock_wall_corner_02` is its moss version.
-  `tunnels_segment_wall_convex_02` is `_01`. The tunnel curve, red in Vermintide 2, has Vermintide 2's tunnel mud blend.
+- `forest_rock_wall_corner_02` is placed as Vermintide 2's moss version, which has the same shape. The tunnel curve, red
+  in Vermintide 2, has Vermintide 2's tunnel mud blend.
 - The flow has 312 nodes, 16 triggers and 1 story. Vermintide 1's node table names 94 of its nodes twice. `port_flow.py`
   takes the second number as the first node. It learnt the random number node (a delay's random time). The Wwise state
   groups `level_mix_farm` and `windy` are left out.
