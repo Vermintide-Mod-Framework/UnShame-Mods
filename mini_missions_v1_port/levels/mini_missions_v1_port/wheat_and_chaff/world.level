@@ -214222,19 +214222,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -24.884777
-				Y = 59.933094
-				Z = 74.688766
+				X = -93.050407
+				Y = -0.24523
+				Z = 83.143578
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.89668
-				X = 0.289626
-				Y = -0.102906
-				Z = 0.318578
+				W = -0.862042
+				X = 0.116139
+				Y = -0.065874
+				Z = 0.488934
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.66645
+			TranslationSpeed = 0.4443
 		}
 	}
 	Triggers = [
@@ -367962,6 +367962,44 @@ editor_metadata = {
 				disable_ledge_collision = true
 			}
 			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8f655ffe-323d-4b86-95d5-0d2000a17528"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "forest_rock_block_01_moss_004"
+			OverridePoses = {
+			}
+			Path = "units/rock/forest_rock/forest_rock_block_01_moss"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -107.22654
+				Y = 36.362507
+				Z = 91.928268
+			}
+			Rot = {
+				W = -0.691879
+				X = 0.074411
+				Y = -0.715457
+				Z = -0.06235
+			}
+			Scl = {
+				X = 1.723826
+				Y = 2.924779
+				Z = 2.042279
+			}
+			ScriptData = {
+			}
+			Type = "units/rock/forest_rock/forest_rock_block_01_moss"
 		}
 	]
 	Volumes = [
@@ -712110,6 +712148,36 @@ units = [
 			1
 		]
 		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "8f655ffe-323d-4b86-95d5-0d2000a17528"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "forest_rock_block_01_moss_004"
+		pos = [
+			-107.22654
+			36.362507
+			91.928268
+		]
+		rot = [
+			0.074411
+			-0.715457
+			-0.06235
+			-0.691879
+		]
+		scl = [
+			1.723826
+			2.924779
+			2.042279
+		]
+		type = "units/rock/forest_rock/forest_rock_block_01_moss"
 	}
 	{
 		cameras = {
