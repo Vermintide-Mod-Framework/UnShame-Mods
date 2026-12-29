@@ -17016,7 +17016,7 @@ editor_metadata = {
 	Prototypes = [
 	]
 	Scatter = {
-		Dirty = true
+		Dirty = false
 		PoolSettings = {
 			"levels/mini_missions_v1_port/well_watch/scatter/scatter_0439ebdb7473f7a4" = {
 				ScaleFadeMethod = {
@@ -214262,19 +214262,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -72.033127
-				Y = 25.601404
-				Z = 75.657692
+				X = -0.612416
+				Y = 43.390099
+				Z = 75.664253
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.790466
-				X = 0.066857
-				Y = 0.051312
-				Z = -0.606681
+				W = -0.926933
+				X = 0.015646
+				Y = 0.006327
+				Z = -0.374846
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.296267
+			TranslationSpeed = 0.4443
 		}
 	}
 	Triggers = [
@@ -239062,7 +239062,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f19722c9-c4bc-42b4-bfeef3e10211211b"
+				smart_object_id = "bcce3d42-48bf-51ae-bc05-d14c4ae07da3"
 			}
 			StoryOverridePoses = {
 			}
@@ -368429,9 +368429,6 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				gwnavgenexcluded = true
-			}
-			StoryOverridePoses = {
 			}
 			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
 		}
@@ -615419,7 +615416,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f19722c9-c4bc-42b4-bfeef3e10211211b"
+			smart_object_id = "bcce3d42-48bf-51ae-bc05-d14c4ae07da3"
 		}
 		id = "bcce3d42-48bf-51ae-bc05-d14c4ae07da3"
 		lights = {
@@ -712941,7 +712938,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			gwnavgenexcluded = true
 		}
 		id = "133fd9f1-a6fe-58ab-b995-c8660c754d7a"
 		lights = {
