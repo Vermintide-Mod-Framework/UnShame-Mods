@@ -1025,6 +1025,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Fog and sky are 2.08 times Vermintide 1's, since the ambient light is brighter here too. That is 0.73 of the fog's
     average before. The sky was as dark as Vermintide 1's, against a fog three times as bright.
   - The fog's albedo is as bright as before, so lamps light the fog as they did.
+  - Vermintide 1 adapts its exposure to the view, for an average brightness of 0.25, down to a view as dark as 0.01.
+    The cemetery's camera hardly adapts and was made for a far darker level, so the view toward the moon was white
+    (2026-12-30). The range is now 0.0208 to 0.06: Vermintide 1's lower limit times 2.08, and an upper limit so the
+    moon can't darken everything. The exposure is 0.125, half of Vermintide 1's, as the fog in Wheat and Chaff matched
+    to screenshots is about half as bright as its exposure alone gives. The bloom and the lens dirt are Wheat and
+    Chaff's, with a neutral tint.
+  - Vermintide 1's `underwater`, for a volume in the river, fades to black with an exposure of 0.001. It is as bright as
+    `default` here.
   - The flow only blends to `underwater`. `d707d37a` isn't used, and has the fade and the fog but not the second clouds.
 - The terrain is `cf7c60b70b8a30ed`, 80 m with 256 samples, ported as `black_powder/terrain/black_powder_terrain`.
 - Units Vermintide 2 doesn't have are ported in `black_powder/units`.

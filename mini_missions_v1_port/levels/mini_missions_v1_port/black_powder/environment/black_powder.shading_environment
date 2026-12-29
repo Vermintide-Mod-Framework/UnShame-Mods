@@ -35,16 +35,16 @@ settings = {
 			ao_enabled = 1
 			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 1
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
 			bloom_tint = [
-				1
-				1
-				1
+				0.3
+				0.3
+				0.3
 			]
 			color_grading_enabled = 0
 			color_grading_map = "environment/textures/color_grading_coaching_inn"
@@ -57,12 +57,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.045
+			exposure = 0.125
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.0208
+				0.06
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -275,16 +275,16 @@ settings = {
 			ao_enabled = 1
 			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 1
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
 			bloom_tint = [
-				1
-				1
-				1
+				0.3
+				0.3
+				0.3
 			]
 			color_grading_enabled = 0
 			color_grading_map = "environment/textures/color_grading_identity"
@@ -297,12 +297,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.045
+			exposure = 0.125
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.0208
+				0.06
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -735,16 +735,16 @@ settings = {
 			ao_enabled = 1
 			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 1
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
 			bloom_tint = [
-				1
-				1
-				1
+				0.3
+				0.3
+				0.3
 			]
 			color_grading_enabled = 0
 			color_grading_map = "environment/textures/color_grading_coaching_inn"
@@ -757,12 +757,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.045
+			exposure = 0.125
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.0208
+				0.06
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -975,16 +975,16 @@ settings = {
 			ao_enabled = 1
 			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 1
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
 			bloom_tint = [
-				1
-				1
-				1
+				0.3
+				0.3
+				0.3
 			]
 			color_grading_enabled = 0
 			color_grading_map = "environment/textures/color_grading_identity"
@@ -997,12 +997,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.045
+			exposure = 0.125
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.0208
+				0.06
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
