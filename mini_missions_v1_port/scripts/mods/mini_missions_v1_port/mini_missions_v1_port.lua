@@ -73,14 +73,9 @@ end)
 -- difficulty_achievements.lua lists the difficulties that each achievement has a version for.
 local DIFFICULTIES = mod:dofile("scripts/mods/mini_missions_v1_port/difficulty_achievements").difficulties
 
--- Counts a level's achievement for the difficulty the game is on and the ones below it. highest_difficulty is the
--- hardest one the achievement has a version for. Without it, the achievement has one for every difficulty in the list.
-local function increment_difficulty_achievements(level, id, highest_difficulty)
+-- Counts a level's achievement for the difficulty the game is on and the ones below it
+local function increment_difficulty_achievements(level, id)
 	local difficulty_rank = Managers.state.difficulty:get_difficulty_rank()
-
-	if highest_difficulty then
-		difficulty_rank = math.min(difficulty_rank, DifficultySettings[highest_difficulty].rank)
-	end
 
 	for _, entry in ipairs(DIFFICULTIES) do
 		if difficulty_rank >= DifficultySettings[entry.difficulty].rank then
@@ -192,12 +187,13 @@ mod:hook_safe("GameModeManager", "complete_level", function (self)
 	if level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
 	elseif level_key == levels.wheat_and_chaff.key and sacks_let_go <= SACKS_TO_DELIVER then
-		increment_difficulty_achievements(levels.wheat_and_chaff, "special_delivery", "hardest")
+		increment_difficulty_achievements(levels.wheat_and_chaff, "special_delivery")
 	end
 end)
 
 -- In Wheat and Chaff, a player who uses their career skill drops the sack they carry. The game already does this for the
--- skills that bring out a weapon of their own.
+-- skills that bring out a weapon of their own. The Outcast Engineer, the Necromancer and the Sister of the Thorn can't use
+-- their skill with a sack.
 
 local function carries_a_sack(inventory_extension)
 	return Managers.state.game_mode:level_key() == levels.wheat_and_chaff.key and
@@ -230,36 +226,6 @@ for _, class_name in ipairs(SKILLS_WITHOUT_A_WEAPON) do
 		end
 	end)
 end
-
--- The Outcast Engineer, the Necromancer and the Sister of the Thorn can't use their skill while the item they hold keeps
--- them from switching weapons, as a sack does. Their skills drop the sack when they start, so here a sack doesn't stop
--- them.
-local SKILLS_BLOCKED_BY_A_SACK = {
-	"action_career_dr_4",
-	"action_career_bw_necromancer",
-	"action_career_we_thornsister",
-}
-
-local checking_a_blocked_skill = false
-
-local function check_blocked_skill(condition_func, ...)
-	checking_a_blocked_skill = true
-
-	local can_use = condition_func(...)
-
-	checking_a_blocked_skill = false
-
-	return can_use
-end
-
-for _, action_name in ipairs(SKILLS_BLOCKED_BY_A_SACK) do
-	mod:hook(ActionTemplates[action_name].default, "condition_func", check_blocked_skill)
-	mod:hook(ActionTemplates[action_name].default, "chain_condition_func", check_blocked_skill)
-end
-
-mod:hook("SimpleInventoryExtension", "can_wield", function (func, self)
-	return checking_a_blocked_skill and carries_a_sack(self) or func(self)
-end)
 
 -- When Waterfront's shipyard or warehouse caves in, the level's flow registers kill volumes over it. The game's kill
 -- volumes kill a player who walks in, but not a bot, and a downed player already lying inside isn't seen walking in.
@@ -300,7 +266,7 @@ mod.on_all_mods_loaded = function ()
 	if dev_tools then
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch.key)
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/waterfront")(dev_tools.test_runner, levels.waterfront.key)
-		mod:dofile("scripts/mods/mini_missions_v1_port/tests/wheat_and_chaff")(dev_tools.test_runner, levels.wheat_and_chaff.key)
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/wheat_and_chaff")(dev_tools.test_runner, levels.wheat_and_chaff)
 		-- Commands for testing the levels alone
 		mod:dofile("scripts/mods/mini_missions_v1_port/dev_commands")(levels.waterfront.key)
 	end

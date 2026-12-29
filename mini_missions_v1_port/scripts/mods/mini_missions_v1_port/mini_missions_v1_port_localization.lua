@@ -173,12 +173,15 @@ local texts = {
 	achievement_none_the_wiser_description = {
 		en = "Complete Waterfront without a patrol noticing you.",
 	},
-	-- Wheat and Chaff's achievements, Vermintide 1's "Special Delivery"
+	-- Wheat and Chaff's achievements, Vermintide 1's "Special Delivery", one for each difficulty
 	achievement_vt1_special_delivery_champion = {
 		en = "Special Delivery (Champion)",
 	},
 	achievement_vt1_special_delivery_legend = {
 		en = "Special Delivery (Legend)",
+	},
+	achievement_vt1_special_delivery_cataclysm = {
+		en = "Special Delivery (Cataclysm)",
 	},
 	achievement_vt1_special_delivery_description = {
 		en = "Deliver all sacks to the wagon without dropping them once on Wheat and Chaff.",

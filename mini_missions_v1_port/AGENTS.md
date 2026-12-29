@@ -990,13 +990,16 @@ them Onslaught's, and the changes from those are below. The level has no random 
     spot the Slayer's and Battle Wizard's leaps read. The start of the cooldown doesn't fit either, as some talents start
     it later or without a skill.
   - The Outcast Engineer's, Necromancer's and Sister of the Thorn's skills ask `can_wield`, which a sack's
-    `block_wielding` makes false. So they couldn't use them with a sack at all. The mod lets them through in this level,
-    and the skills' own start drops the sack.
+    `block_wielding` makes false. So they can't use them with a sack, and the user wants that kept (2026-12-30).
 - There are three locations with their names.
 - Pickups: healing 12, 9, 7 and 7, 5 ammo, 4 potions and 6 grenades. The surface is `stone`.
 - The Content is set up for test runs as for Waterfront.
 - `tests/wheat_and_chaff.lua` is the `wheat_and_chaff` suite, run with `/test wheat_and_chaff`. It has Waterfront's
   spawner checks. It also checks stormvermin from the hidden spawners and the ones the terror events name.
+- The suite's sack checks are in `tests/sacks.lua`. They respawn the player as each career, pick up a sack the game's
+  way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
+  and a seventh, with stand-ins for the win and the achievement's count, so nothing is won or saved. Drops by clients
+  and the throws into the coach aren't covered.
 
 ## Black Powder
 
@@ -1264,7 +1267,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 - The achievements go through Custom Missions' `achievements`. Each level's are in its `achievements.lua`, so Toolcenter
   has them too.
-- Each achievement but Special Delivery has one for each difficulty, as the game's own do
+- Each achievement has one for each difficulty, as the game's own do
   (`bell_destroy_bell_flee_timed` and `_cata`, `achievements_outline.lua`).
   `scripts/mods/mini_missions_v1_port/difficulty_achievements.lua` lists the difficulties: Champion `harder`, Legend
   `hardest` and Cataclysm `cataclysm`. Each gets the difficulty after its id and its name's text id, and
@@ -1338,8 +1341,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 ### Special Delivery
 
-- These are Vermintide 1's "Special Delivery (Nightmare)" and "(Cataclysm)", named for Champion and Legend here. There
-  is no Cataclysm one, as the user asked for these two (2026-12-30). A win on Cataclysm counts both.
+- These are Vermintide 1's "Special Delivery (Nightmare)" and "(Cataclysm)", named for Champion, Legend and Cataclysm
+  here.
 - The description is "Deliver all sacks to the wagon without dropping them once on Wheat and Chaff" from Vermintide 1's
   Steam page, without its "and then complete the Mission".
 - Vermintide 1 counted one when the game was won on its difficulty or higher and the hidden `farm_dont_drop_sacks`

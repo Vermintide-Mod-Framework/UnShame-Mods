@@ -53,13 +53,13 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
   ledges, save, then add the three nav Lua files to the mod's package. Look at the fences, the terrain, the backdrop
   foliage, the ferns, the giant redwoods, and the trees, bushes and grass, which are now all
   Vermintide 1's.
-- [ ] Run `/test wheat_and_chaff`, which checks the spawners. It hasn't run yet.
+- [ ] Run `/test wheat_and_chaff`, which checks the spawners, the sack drops and Special Delivery. It hasn't run yet.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
 - [ ] For the user in the game: a win on Champion without dropping a sack completes Special Delivery (Champion), and one
   with a drop doesn't.
-- [ ] For the user in the game: using a career skill drops the sack. Try a skill without a weapon, a leap (Slayer or
-  Battle Wizard), and the Outcast Engineer, Necromancer or Sister of the Thorn.
+- [ ] For the user in the game: using a career skill drops the sack. Try a skill without a weapon and a leap (Slayer or
+  Battle Wizard). The Outcast Engineer, Necromancer and Sister of the Thorn can't use theirs with a sack.
 
 ## Black Powder
 
