@@ -941,7 +941,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - A leaf's density is how much of the sun behind it is stopped. The backdrop pines and far ferns were on
     `shaders/basic_veg_backdrop`, whose density is 0, so they were pale toward the sun. They are on
     `shaders/env_veg_foliage_still` with Vermintide 1's densities, 0.7 and about 0.5, in the alpha of a flat normal map.
-    The backdrop redwoods' density is raised to about Vermintide 1's 0.51 (2026-12-29).
+    The backdrop redwoods' needles are on it too, with Vermintide 1's 0.51 (2026-12-30). They were on
+    `shaders/env_veg_foliage_backdrop`, which lowers the density of leaves that face up to 0. Most of theirs do, so they
+    glowed yellow-green. Both games' lighting uses the density the same way.
   - Mushrooms, dead twigs and tree fungus look the same in both games and are Vermintide 2's. So are the two spawners in
     a fallen tree and a stump.
 - The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.
