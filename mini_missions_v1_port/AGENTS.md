@@ -835,10 +835,18 @@ them Onslaught's, and the changes from those are below. The level has no random 
 ## Wheat and Chaff
 
 - The level is Vermintide 1's `levels/farm/world`. It has 3792 of 3820 units, all 15 particle effects and 65 volumes.
-- The environment is `environment/farm_01`, with the remake `environment/holly_cemetery_01` and Well Watch's lower fog
-  falloff, as Waterfront. Both height fogs are at about a ninth of Well Watch's densities (0.024 and 0.1). The fog's
-  top is as far above the level's ground: 119.5 m instead of 44.4. The farm is at 73 to 87 m, above the remake's fog
-  entirely.
+- The environment is `environment/farm_01`. It is the only one of the five levels in daylight, so it can't have the
+  night cemetery's camera (`environment/holly_cemetery_01`). Its eye adaptation stops at a brightness of 0.003, and the
+  whole screen was white.
+  - The camera, bloom, emissive and volumetric light values are Against the Grain's
+    (`environment/honduras_farm_lands_02`), whose sun is nearly the same. The eye adaptation's range is Against the
+    Grain's (0.003 to 0.02) times 1.4, as the farm's sun is that much brighter.
+  - The ambient tint is 2.22 times Vermintide 1's, as in Waterfront. That is close to Against the Grain's ambient light.
+  - The fog's albedo is Vermintide 1's fog colour divided by the light the fog gets from the sun and the ambient. The
+    light shafts are multiplied by the albedo, so their strength is lowered to match.
+  - Both height fogs are at about a ninth of Well Watch's densities (0.024 and 0.1), with Well Watch's lower falloff.
+    The fog's top is 119.5 m, as the farm is at 73 to 87 m.
+  - The values are worked out, not tuned by eye.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
   material and is left out.

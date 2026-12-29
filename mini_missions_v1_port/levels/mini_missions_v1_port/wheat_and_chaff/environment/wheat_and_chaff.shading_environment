@@ -1,5 +1,6 @@
+
 settings = {
-	"0cc4ce2b" = {
+	0cc4ce2b = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -13,40 +14,34 @@ settings = {
 			]
 		}
 		variable_weights = {
-			dof_enabled = 0
-			dof_focal_distance = 0
-			dof_focal_far_scale = 0
-			dof_focal_near_scale = 0
-			dof_focal_region = 0
-			dof_focal_region_end = 0
-			dof_focal_region_start = 0
-			skydome_cloud_map = 0
-			skydome_cloud_speed_scale = 0
-			ssm_center = 0
-			ssm_constant_update_enabled = 0
-			ssm_enabled = 0
-			ssm_near_far = 0
-			ssm_radius = 0
-			ssm_rotation = 0
-			sun_shadow_slice_depth_ranges = 0
 		}
 		variables = {
+			ambient_global_tint = [
+				1
+				1
+				1
+			]
+			ambient_specular_intensity = 1
 			ambient_tint = [
-				1.68935
-				1.41312
-				1.84792
+				2.22
+				2.22
+				2.22
 			]
 			ambient_tint_top = [
 				0.945706
 				0.945706
 				0.945706
 			]
+			ambient_tint_top_enabled = 0
+			amd_fsr_sharpen_amount = 0.2
 			ao_enabled = 1
-			ao_quality = 1
+			ao_intensity2 = 0.4
+			ao_intensity3 = 0.3
+			ao_secondary_enabled = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 2.39
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
@@ -64,17 +59,35 @@ settings = {
 			dof_focal_region = 5
 			dof_focal_region_end = 5
 			dof_focal_region_start = 5
-			emissive_intensity = 0.15
-			emissive_particle_intensity = 0.3
+			dynamic_clear_enabled = 0
+			emissive_intensity = 0.489
+			emissive_particle_intensity = 0.503
 			exposure = 0.045
+			exposure_auto_enabled = 0
+			exposure_dampening_down = 0.8
+			exposure_dampening_up = 1
+			exposure_ignore_darks = 0
+			exposure_ignore_lights = 0
+			exposure_max_log_luma = 5
+			exposure_max_speed = 0.8
+			exposure_maximum = 20
+			exposure_min_log_luma = -12
+			exposure_minimum = -20
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.004184
+				0.0279
 			]
 			eye_adaptation_use_new = 1
-			eye_intensity = 0.5
+			eye_intensity = 0.97
+			fog_color = [
+				0.1086
+				0.1938
+				0.3055
+			]
+			fog_debug = 0
+			fog_enabled = 1
 			fog0_settings = [
 				0.024
 				119.5
@@ -85,23 +98,38 @@ settings = {
 				119.5
 				3414.67
 			]
-			fog_color = [
-				0.1585298
-				0.198772
-				0.2591352
-			]
-			fog_enabled = 1
+			fullscreen_blur_amount = 0
+			fullscreen_blur_enabled = 0
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
+			global_probe_rgbm_encoded = 1
 			global_roughness_multiplier = 1
 			global_specular_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_specular_map_7bcffd6d"
-			heatmap_world_extents = [
-				1000
-				1000
+			grey_scale_amount = 0
+			grey_scale_enabled = 0
+			grey_scale_weights = [
+				0.33
+				0.33
+				0.33
 			]
-			heatmap_world_position = [
-				-500
-				-500
+			lens_quality_animation_amplitude = [
+				0
+				0
+				0
+				0
+			]
+			lens_quality_animation_enabled = 0
+			lens_quality_animation_frequency = [
+				1
+				1
+				1
+				1
+			]
+			lens_quality_animation_offset = [
+				0
+				0
+				0
+				0
 			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
@@ -109,9 +137,11 @@ settings = {
 				0
 				0
 			]
+			lens_quality_swirl_angle = 0.75
+			lens_quality_swirl_enabled = 0
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				8
+				3.323
 				0.089
 			]
 			light_shafts_weigth = 0.01
@@ -120,30 +150,27 @@ settings = {
 				0.015
 				50
 			]
+			mirror_uv = 0
 			motion_blur_amount = 0.2
 			motion_blur_enabled = 1
 			offscreen_target_projection = 0
-			outline_color_alpha = [
-				1
-				1
-				0.3
-			]
-			outline_color_blue = [
-				1
-				1
-				0.3
-			]
-			outline_color_green = [
-				1
-				1
-				0.3
-			]
-			outline_color_red = [
-				1
-				1
-				0.3
-			]
 			outline_enabled = 1
+			outline_inner_params = [
+				0.25
+				0.45
+			]
+			saturate_amount = 1
+			saturate_color = [
+				1
+				1
+				1
+			]
+			saturate_enabled = 0
+			saturate_weights = [
+				0.2127
+				0.7152
+				0.0721
+			]
 			secondary_sun_color = [
 				1
 				1
@@ -155,11 +182,20 @@ settings = {
 				-1
 			]
 			secondary_sun_enabled = 0
+			sharpen_amount = 0.2
+			sharpen_enabled = 1
 			skydome_cloud_map = "environment/textures/skydome_cloud_texture_01"
 			skydome_cloud_speed_scale = [
 				0.4
 				0.25
 			]
+			skydome_flow_direction = [
+				1
+				0
+				0
+			]
+			skydome_flow_speed = 0
+			skydome_flow_tiling = 0
 			skydome_fog_height_falloff = [
 				0.178
 				-3.56
@@ -192,6 +228,8 @@ settings = {
 			]
 			ssr_enabled = 0
 			ssr_ray_bending_enabled = 0
+			ssr_reference_enabled = 0
+			ssr_reference_samples = 64
 			ssr_screen_edge_threshold = 0.05
 			ssr_surface_thickness_threshold = [
 				0.001
@@ -208,6 +246,30 @@ settings = {
 				-0.596476
 			]
 			sun_enabled = 1
+			sun_flare_enabled = 0
+			sun_flare_fade_angle = [
+				0
+				0
+				0
+				0
+			]
+			sun_flare_fade_time = 0.1
+			sun_flare_radial_map = ""
+			sun_flare_scales = [
+				0.7
+				0.25
+				0.7
+				0.35
+			]
+			sun_flare_star_map = ""
+			sun_flare_streaks_map = ""
+			sun_flare_stripe_map = ""
+			sun_flare_weights = [
+				0.3
+				0.5
+				0.1
+				0.4
+			]
 			sun_shadow_map_bias = [
 				0.0001
 				0.001
@@ -215,15 +277,33 @@ settings = {
 			]
 			sun_shadow_slice_depth_ranges = [
 				0
-				0.956971
-				0.956971
-				2.41255
-				2.41255
-				5.61306
-				5.61306
+				0.956970913824131
+				0.956970913824131
+				2.41254640737049
+				2.41254640737049
+				5.61305619434946
+				5.61305619434946
 				14.9202
 			]
 			sun_shadows_enabled = 1
+			temp_sun_flare_radial_alignment = 0
+			temp_sun_flare_star_alignment = 0
+			temp_sun_flare_streaks_alignment = 0
+			temp_sun_flare_stripe_alignment = 0
+			tone_mapping_enabled = 1
+			ui_bloom_enabled = 0
+			ui_bloom_lens_dirt_amount = 0
+			ui_bloom_threshold_offset_falloff = [
+				0.8
+				1
+				1
+			]
+			ui_bloom_tint = [
+				1
+				1
+				1
+			]
+			ui_enable_hdr_layer = 0
 			vignette_color = [
 				0
 				0
@@ -235,12 +315,16 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
-			volumetric_distance = 256
+			volumetric_ambient_multiplier = 1
+			volumetric_distance = 512
+			volumetric_esm_constant = 5
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
-			volumetric_local_light_multiplier = 2
-			volumetric_phase = 0.4
+			volumetric_global_light_multiplier = 0.8
+			volumetric_lighting_enabled = 1
+			volumetric_local_light_multiplier = 1
+			volumetric_phase = -0.05
+			volumetric_reprojection_boost = 0
+			volumetric_shadow_type = 0
 			wind_amount = [
 				0
 				0
@@ -248,7 +332,7 @@ settings = {
 			]
 		}
 	}
-	"86b8fbd5" = {
+	86b8fbd5 = {
 		editor_variables = {
 			shadow_slice_depth_ranges = [
 				0
@@ -279,9 +363,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.68935
-				1.41312
-				1.84792
+				1.247
+				1.247
+				1.247
 			]
 			ambient_tint_top = [
 				0.945706
@@ -289,11 +373,10 @@ settings = {
 				0.945706
 			]
 			ao_enabled = 1
-			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 2.39
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
@@ -311,17 +394,23 @@ settings = {
 			dof_focal_region = 231.71
 			dof_focal_region_end = 621.95
 			dof_focal_region_start = 5
-			emissive_intensity = 0.15
-			emissive_particle_intensity = 0.3
-			exposure = 0.045
+			emissive_intensity = 0.489
+			emissive_particle_intensity = 0.503
+			exposure = 0.08163
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.004184
+				0.0279
 			]
 			eye_adaptation_use_new = 1
-			eye_intensity = 0.5
+			eye_intensity = 0.97
+			fog_color = [
+				0.1909
+				0.3535
+				0.5793
+			]
+			fog_enabled = 1
 			fog0_settings = [
 				0.024
 				119.5
@@ -332,24 +421,10 @@ settings = {
 				119.5
 				3414.67
 			]
-			fog_color = [
-				0.240696
-				0.1982868
-				0.1774542
-			]
-			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1
 			global_specular_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_specular_map_7bcffd6d"
-			heatmap_world_extents = [
-				1000
-				1000
-			]
-			heatmap_world_position = [
-				-500
-				-500
-			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
 				0
@@ -358,7 +433,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.9761219
+				0.09597
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -370,26 +445,6 @@ settings = {
 			motion_blur_amount = 0.2
 			motion_blur_enabled = 1
 			offscreen_target_projection = 0
-			outline_color_alpha = [
-				1
-				1
-				0.3
-			]
-			outline_color_blue = [
-				1
-				1
-				0.3
-			]
-			outline_color_green = [
-				1
-				1
-				0.3
-			]
-			outline_color_red = [
-				1
-				1
-				0.3
-			]
 			outline_enabled = 1
 			secondary_sun_color = [
 				1
@@ -482,12 +537,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
-			volumetric_distance = 256
+			volumetric_ambient_multiplier = 1
+			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
-			volumetric_local_light_multiplier = 2
-			volumetric_phase = 0.4
+			volumetric_global_light_multiplier = 0.8
+			volumetric_local_light_multiplier = 1
+			volumetric_phase = -0.05
 			wind_amount = [
 				0
 				0
@@ -524,9 +579,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.68935
-				1.41312
-				1.84792
+				0.9016
+				0.9016
+				0.9016
 			]
 			ambient_tint_top = [
 				0.945706
@@ -534,11 +589,10 @@ settings = {
 				0.945706
 			]
 			ao_enabled = 1
-			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 2.39
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
@@ -556,17 +610,23 @@ settings = {
 			dof_focal_region = 5
 			dof_focal_region_end = 30
 			dof_focal_region_start = 5
-			emissive_intensity = 0.15
-			emissive_particle_intensity = 0.3
+			emissive_intensity = 0.489
+			emissive_particle_intensity = 0.503
 			exposure = 0.045
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.004184
+				0.0279
 			]
 			eye_adaptation_use_new = 1
-			eye_intensity = 0.5
+			eye_intensity = 0.97
+			fog_color = [
+				0.1387
+				0.2448
+				0.3356
+			]
+			fog_enabled = 1
 			fog0_settings = [
 				0.024
 				119.5
@@ -577,24 +637,10 @@ settings = {
 				119.5
 				3414.67
 			]
-			fog_color = [
-				0.1711871
-				0.2092893
-				0.2359606
-			]
-			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1
 			global_specular_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_specular_map_7bcffd6d"
-			heatmap_world_extents = [
-				1000
-				1000
-			]
-			heatmap_world_position = [
-				-500
-				-500
-			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
 				0
@@ -603,7 +649,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.9761219
+				0.3765
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -615,26 +661,6 @@ settings = {
 			motion_blur_amount = 0.2
 			motion_blur_enabled = 1
 			offscreen_target_projection = 0
-			outline_color_alpha = [
-				1
-				1
-				0.3
-			]
-			outline_color_blue = [
-				1
-				1
-				0.3
-			]
-			outline_color_green = [
-				1
-				1
-				0.3
-			]
-			outline_color_red = [
-				1
-				1
-				0.3
-			]
 			outline_enabled = 1
 			secondary_sun_color = [
 				1
@@ -727,12 +753,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
-			volumetric_distance = 256
+			volumetric_ambient_multiplier = 1
+			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
-			volumetric_local_light_multiplier = 2
-			volumetric_phase = 0.4
+			volumetric_global_light_multiplier = 0.8
+			volumetric_local_light_multiplier = 1
+			volumetric_phase = -0.05
 			wind_amount = [
 				0
 				0
@@ -778,7 +804,6 @@ settings = {
 				0
 			]
 			ao_enabled = 1
-			ao_quality = 1
 			bloom_enabled = 1
 			bloom_lens_dirt_amount = 9
 			bloom_threshold_offset_falloff = [
@@ -819,14 +844,6 @@ settings = {
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 2
 			global_specular_map = "levels/mini_missions_v1_port/environment/textures/global_specular_map_153eee00"
-			heatmap_world_extents = [
-				1000
-				1000
-			]
-			heatmap_world_position = [
-				-500
-				-500
-			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
 				0
@@ -847,26 +864,6 @@ settings = {
 			motion_blur_amount = 0.2
 			motion_blur_enabled = 1
 			offscreen_target_projection = 0
-			outline_color_alpha = [
-				1
-				1
-				0.3
-			]
-			outline_color_blue = [
-				1
-				1
-				0.3
-			]
-			outline_color_green = [
-				1
-				1
-				0.3
-			]
-			outline_color_red = [
-				1
-				1
-				0.3
-			]
 			outline_enabled = 0
 			secondary_sun_color = [
 				0
@@ -984,9 +981,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.68935
-				1.41312
-				1.84792
+				1.803
+				1.803
+				1.803
 			]
 			ambient_tint_top = [
 				0.945706
@@ -994,11 +991,10 @@ settings = {
 				0.945706
 			]
 			ao_enabled = 1
-			ao_quality = 3
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 2.39
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
@@ -1016,17 +1012,23 @@ settings = {
 			dof_focal_region = 20
 			dof_focal_region_end = 48.7902
 			dof_focal_region_start = 0.01
-			emissive_intensity = 0.15
-			emissive_particle_intensity = 0.3
+			emissive_intensity = 0.489
+			emissive_particle_intensity = 0.503
 			exposure = 0.045
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.004184
+				0.0279
 			]
 			eye_adaptation_use_new = 1
-			eye_intensity = 0.5
+			eye_intensity = 0.97
+			fog_color = [
+				0.1964
+				0.3465
+				0.5628
+			]
+			fog_enabled = 1
 			fog0_settings = [
 				0.024
 				119.5
@@ -1037,24 +1039,10 @@ settings = {
 				119.5
 				3414.67
 			]
-			fog_color = [
-				0.1745201
-				0.2089189
-				0.2329979
-			]
-			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1
 			global_specular_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_specular_map_7bcffd6d"
-			heatmap_world_extents = [
-				1000
-				1000
-			]
-			heatmap_world_position = [
-				-500
-				-500
-			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
 				0
@@ -1063,7 +1051,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.9761219
+				0.146
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1075,26 +1063,6 @@ settings = {
 			motion_blur_amount = 0.2
 			motion_blur_enabled = 1
 			offscreen_target_projection = 0
-			outline_color_alpha = [
-				1
-				1
-				0.3
-			]
-			outline_color_blue = [
-				1
-				1
-				0.3
-			]
-			outline_color_green = [
-				1
-				1
-				0.3
-			]
-			outline_color_red = [
-				1
-				1
-				0.3
-			]
 			outline_enabled = 1
 			secondary_sun_color = [
 				1
@@ -1187,12 +1155,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
-			volumetric_distance = 256
+			volumetric_ambient_multiplier = 1
+			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
-			volumetric_local_light_multiplier = 2
-			volumetric_phase = 0.4
+			volumetric_global_light_multiplier = 0.8
+			volumetric_local_light_multiplier = 1
+			volumetric_phase = -0.05
 			wind_amount = [
 				0
 				0
@@ -1231,9 +1199,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.68935
-				1.41312
-				1.84792
+				1.294
+				1.294
+				1.294
 			]
 			ambient_tint_top = [
 				0.945706
@@ -1241,11 +1209,10 @@ settings = {
 				0.945706
 			]
 			ao_enabled = 1
-			ao_quality = 1
 			bloom_enabled = 1
-			bloom_lens_dirt_amount = 5
+			bloom_lens_dirt_amount = 2.39
 			bloom_threshold_offset_falloff = [
-				0.6
+				0.927
 				1.32
 				1
 			]
@@ -1263,17 +1230,23 @@ settings = {
 			dof_focal_region = 231.71
 			dof_focal_region_end = 621.95
 			dof_focal_region_start = 5
-			emissive_intensity = 0.15
-			emissive_particle_intensity = 0.3
-			exposure = 0.045
+			emissive_intensity = 0.489
+			emissive_particle_intensity = 0.503
+			exposure = 0.08163
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.0025
-				0.003
+				0.004184
+				0.0279
 			]
 			eye_adaptation_use_new = 1
-			eye_intensity = 0.5
+			eye_intensity = 0.97
+			fog_color = [
+				0.03497
+				0.07078
+				0.1248
+			]
+			fog_enabled = 1
 			fog0_settings = [
 				0.024
 				119.5
@@ -1284,24 +1257,10 @@ settings = {
 				119.5
 				3414.67
 			]
-			fog_color = [
-				0.2282221
-				0.2002673
-				0.1879476
-			]
-			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_diffuse_map_baba3dbc"
 			global_lens_dirt_map = "environment/textures/lensdirt"
 			global_roughness_multiplier = 1
 			global_specular_map = "levels/mini_missions_v1_port/wheat_and_chaff/environment/textures/global_specular_map_7bcffd6d"
-			heatmap_world_extents = [
-				1000
-				1000
-			]
-			heatmap_world_position = [
-				-500
-				-500
-			]
 			lens_quality_enabled = 0
 			lens_quality_properties = [
 				0
@@ -1310,7 +1269,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.9761219
+				0.1513
 				0.43
 			]
 			light_shafts_weigth = 0.01
@@ -1322,26 +1281,6 @@ settings = {
 			motion_blur_amount = 0.2
 			motion_blur_enabled = 1
 			offscreen_target_projection = 0
-			outline_color_alpha = [
-				1
-				1
-				0.3
-			]
-			outline_color_blue = [
-				1
-				1
-				0.3
-			]
-			outline_color_green = [
-				1
-				1
-				0.3
-			]
-			outline_color_red = [
-				1
-				1
-				0.3
-			]
 			outline_enabled = 1
 			secondary_sun_color = [
 				1
@@ -1434,12 +1373,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
-			volumetric_distance = 256
+			volumetric_ambient_multiplier = 1
+			volumetric_distance = 512
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
-			volumetric_local_light_multiplier = 2
-			volumetric_phase = 0.4
+			volumetric_global_light_multiplier = 0.8
+			volumetric_local_light_multiplier = 1
+			volumetric_phase = -0.05
 			wind_amount = [
 				0
 				0
