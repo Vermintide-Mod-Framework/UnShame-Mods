@@ -1,0 +1,68 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_forest_veg_root_big_02_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_1"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_3"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_4"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_5"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_veg_root_big_02_6"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_2"
+		node = "g_forest_veg_root_big_02_2"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_forest_veg_root_big_02_2"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

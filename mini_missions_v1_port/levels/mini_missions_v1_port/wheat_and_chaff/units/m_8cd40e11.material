@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "wood_hollow"
+}
+parent_material = "shaders/basic_backdrop"
+textures = {
+	texture_map_396aacf1 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_8cd40e11_df_dc834a89"
+	texture_map_4fb4d9e2 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_8cd40e11_nm_7c1d5d28"
+}

@@ -1,0 +1,39 @@
+lod = [
+	{
+		bounding_volume = "g_forest_veg_tree_branch_01"
+		name = "lod"
+		orientation = "g_forest_veg_tree_branch_01"
+		steps = [
+			{
+				renderables = [
+					"g_forest_veg_tree_branch_01"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_0689c15a = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_b93aeeb8"
+	m_69c9a884 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_6b32c2e1"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+renderables = {
+	g_forest_veg_tree_branch_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

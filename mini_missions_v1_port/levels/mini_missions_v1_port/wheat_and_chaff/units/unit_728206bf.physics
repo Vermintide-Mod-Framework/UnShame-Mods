@@ -2,44 +2,86 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_detailed_0"
-		node = "g_unit_728206bf_0"
+		name = "c_simple"
+		node = "c_unit_728206bf_0"
 		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_728206bf_0"
-				template = "detailed"
-				type = "mesh"
+				shape = "c_unit_728206bf_0"
+				template = "simple"
+				type = "convex_computed"
 			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_1"
-		node = "g_unit_728206bf_1"
-		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_728206bf_1"
-				template = "detailed"
-				type = "mesh"
+				shape = "c_unit_728206bf_1"
+				template = "simple"
+				type = "convex_computed"
 			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_2"
-		node = "g_unit_728206bf_2"
-		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_728206bf_2"
-				template = "detailed"
-				type = "mesh"
+				shape = "c_unit_728206bf_2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_3"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_4"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_5"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_6"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_7"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_8"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_9"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_10"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_11"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_728206bf_12"
+				template = "simple"
+				type = "convex_computed"
 			}
 		]
 		template = "static"

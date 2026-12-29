@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "grass"
+}
+parent_material = "shaders/env_veg_foliage_backdrop"
+textures = {
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_61279c74_dfa_ef08fb4e"
+	texture_map_cc2a0934 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_61279c74_nmr_b5926ab4"
+}

@@ -2,44 +2,212 @@ actors = [
 	{
 		enabled = true
 		mass = 0
-		name = "c_detailed_0"
-		node = "g_unit_a20fec58_0"
+		name = "c_simple"
+		node = "c_unit_a20fec58_0"
 		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_a20fec58_0"
-				template = "detailed"
-				type = "mesh"
+				shape = "c_unit_a20fec58_0"
+				template = "simple"
+				type = "convex_computed"
 			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_1"
-		node = "g_unit_a20fec58_1"
-		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_a20fec58_1"
-				template = "detailed"
-				type = "mesh"
+				shape = "c_unit_a20fec58_1"
+				template = "simple"
+				type = "convex_computed"
 			}
-		]
-		template = "static"
-	}
-	{
-		enabled = true
-		mass = 0
-		name = "c_detailed_2"
-		node = "g_unit_a20fec58_2"
-		shapes = [
 			{
 				material = "default"
-				shape = "g_unit_a20fec58_2"
-				template = "detailed"
-				type = "mesh"
+				shape = "c_unit_a20fec58_2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_3"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_4"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_5"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_6"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_7"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_8"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_9"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_10"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_11"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_12"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_13"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_14"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_15"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_16"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_17"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_18"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_19"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_20"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_21"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_22"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_23"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_24"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_25"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_26"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_27"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_28"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_29"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_30"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_31"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_32"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_unit_a20fec58_33"
+				template = "simple"
+				type = "convex_computed"
 			}
 		]
 		template = "static"

@@ -18,8 +18,8 @@ lod = [
 ]
 materials = {
 	collision = "units/materials/d/default_blue"
-	m_8a994348 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_8a994348"
-	m_a0189887 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_a0189887"
+	m_8a994348 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_5136173f"
+	m_a0189887 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_e68ec0ec"
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
 renderables = {

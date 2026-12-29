@@ -1,0 +1,54 @@
+lod = [
+	{
+		bounding_volume = "g_veg_haystack_01"
+		name = "lod"
+		orientation = "g_veg_haystack_01"
+		steps = [
+			{
+				renderables = [
+					"g_veg_haystack_01"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	collision = "units/materials/d/default_blue"
+	m_215c6d22 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_e2a3b56e"
+	m_ce75dd52 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_cb866876"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_haystack_01"
+renderables = {
+	c_veg_haystack_01_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_veg_haystack_01 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

@@ -1,0 +1,140 @@
+actors = [
+	{
+		enabled = true
+		mass = 0
+		name = "c_simple"
+		node = "c_forest_tree_fallen_hollow_02_0"
+		shapes = [
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_0"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_1"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_2"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_3"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_4"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_5"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_6"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_7"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_8"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_9"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_10"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_11"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_12"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_13"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_14"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_15"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_16"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_17"
+				template = "simple"
+				type = "convex_computed"
+			}
+			{
+				material = "default"
+				shape = "c_forest_tree_fallen_hollow_02_18"
+				template = "simple"
+				type = "convex_computed"
+			}
+		]
+		template = "static"
+	}
+	{
+		enabled = true
+		mass = 0
+		name = "c_detailed_1"
+		node = "g_forest_tree_fallen_hollow_02_1"
+		shapes = [
+			{
+				material = "default"
+				shape = "g_forest_tree_fallen_hollow_02_1"
+				template = "detailed"
+				type = "mesh"
+			}
+		]
+		template = "static"
+	}
+]

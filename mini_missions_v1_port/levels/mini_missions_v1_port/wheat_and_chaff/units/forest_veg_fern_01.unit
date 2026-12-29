@@ -1,0 +1,62 @@
+lod = [
+	{
+		bounding_volume = "g_forest_veg_fern_01_0"
+		name = "lod_0"
+		orientation = "g_forest_veg_fern_01_0"
+		steps = [
+			{
+				renderables = [
+					"g_forest_veg_fern_01_0"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_forest_veg_fern_01_1"
+				]
+				visible_height_range = [
+					0.5
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_94fd9ddb = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_8931562a"
+	m_9eca4f42 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_102580dd"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_fern_01"
+renderables = {
+	g_forest_veg_fern_01_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_forest_veg_fern_01_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

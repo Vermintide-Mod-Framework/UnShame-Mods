@@ -1,0 +1,84 @@
+lod = [
+	{
+		bounding_volume = "g_forest_veg_root_03_0"
+		name = "lod_0"
+		orientation = "g_forest_veg_root_03_0"
+		steps = [
+			{
+				renderables = [
+					"g_forest_veg_root_03_0"
+				]
+				visible_height_range = [
+					1
+					0.67
+				]
+			}
+			{
+				renderables = [
+					"g_forest_veg_root_03_1"
+				]
+				visible_height_range = [
+					0.67
+					0.33
+				]
+			}
+			{
+				renderables = [
+					"g_forest_veg_root_03_2"
+				]
+				visible_height_range = [
+					0.33
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	forest_veg_root_03 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_42e73b11"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_root_03"
+renderables = {
+	g_forest_veg_root_03_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_forest_veg_root_03_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_forest_veg_root_03_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

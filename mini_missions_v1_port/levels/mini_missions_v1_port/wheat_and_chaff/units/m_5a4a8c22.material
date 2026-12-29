@@ -1,0 +1,24 @@
+material_contexts = {
+	surface_material = "wood_hollow"
+}
+parent_material = "shaders/forest_bark"
+textures = {
+	texture_map_020c5ceb = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_5a4a8c22_df_6c3bd9c4"
+	texture_map_0b7e05e8 = "units/textures/detail_textures/detail_stone_02_nm"
+	texture_map_12e36ac1 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_5a4a8c22_nm_89a19191"
+	texture_map_c01156b8 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_5a4a8c22_nm_9e738e41"
+	texture_map_fcfa8b8d = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_5a4a8c22_df_51821f81"
+}
+variables = {
+	material_variable_9fd36d0d = {
+		type = "vector2"
+		value = [
+			2
+			2
+		]
+	}
+	moss_falloff = {
+		type = "scalar"
+		value = 2
+	}
+}

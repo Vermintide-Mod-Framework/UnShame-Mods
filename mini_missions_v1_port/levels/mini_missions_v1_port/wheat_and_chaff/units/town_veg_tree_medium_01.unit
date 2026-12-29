@@ -1,0 +1,279 @@
+lod = [
+	{
+		bounding_volume = "g_town_veg_tree_medium_01_0"
+		name = "lod_0"
+		orientation = "g_town_veg_tree_medium_01_0"
+		steps = [
+			{
+				renderables = [
+					"g_town_veg_tree_medium_01_0"
+				]
+				visible_height_range = [
+					1
+					0.5
+				]
+			}
+			{
+				renderables = [
+					"g_town_veg_tree_medium_01_1"
+				]
+				visible_height_range = [
+					0.5
+					0.01
+				]
+			}
+		]
+	}
+	{
+		bounding_volume = "g_town_veg_tree_medium_01_2"
+		name = "lod_2"
+		orientation = "g_town_veg_tree_medium_01_2"
+		steps = [
+			{
+				renderables = [
+					"g_town_veg_tree_medium_01_2"
+				]
+				visible_height_range = [
+					1
+					0.67
+				]
+			}
+			{
+				renderables = [
+					"g_town_veg_tree_medium_01_3"
+				]
+				visible_height_range = [
+					0.67
+					0.33
+				]
+			}
+			{
+				renderables = [
+					"g_town_veg_tree_medium_01_4"
+				]
+				visible_height_range = [
+					0.33
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	collision = "units/materials/d/default_blue"
+	m_6b33a97d = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_1c41c6b9"
+	m_d3912f8c = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_77d53ef2"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+renderables = {
+	c_town_veg_tree_medium_01_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_3 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_4 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_5 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_6 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_7 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_8 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	c_town_veg_tree_medium_01_9 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
+	g_town_veg_tree_medium_01_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_town_veg_tree_medium_01_1 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_town_veg_tree_medium_01_2 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_town_veg_tree_medium_01_3 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+	g_town_veg_tree_medium_01_4 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

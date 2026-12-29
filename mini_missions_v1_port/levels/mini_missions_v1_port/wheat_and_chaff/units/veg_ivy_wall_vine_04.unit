@@ -1,0 +1,39 @@
+lod = [
+	{
+		bounding_volume = "g_veg_ivy_wall_vine_04"
+		name = "lod"
+		orientation = "g_veg_ivy_wall_vine_04"
+		steps = [
+			{
+				renderables = [
+					"g_veg_ivy_wall_vine_04"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	m_2217a199 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_8e412ac1"
+	m_a0189887 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_42e73b11"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_ivy_wall_vine_04"
+renderables = {
+	g_veg_ivy_wall_vine_04 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

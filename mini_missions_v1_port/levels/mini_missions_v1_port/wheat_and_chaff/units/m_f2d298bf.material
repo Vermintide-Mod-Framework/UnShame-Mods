@@ -1,0 +1,11 @@
+material_contexts = {
+	surface_material = "wood_solid"
+}
+parent_material = "shaders/env_topdown_moss"
+textures = {
+	texture_map_5fdd2834 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_f2d298bf_hm_164eaa8a"
+	texture_map_871dd4d7 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_f2d298bf_df_8a74f05d"
+	texture_map_ac93ba11 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_f2d298bf_nm_7c1d5d28"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_f2d298bf_df_dc834a89"
+	texture_map_e4087a35 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_f2d298bf_nm_4ce074c2"
+}

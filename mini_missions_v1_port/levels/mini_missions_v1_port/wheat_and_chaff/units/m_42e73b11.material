@@ -1,0 +1,20 @@
+material_contexts = {
+	surface_material = "wood_hollow"
+}
+parent_material = "shaders/basic_parallax"
+textures = {
+	texture_map_073106ab = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_42e73b11_df_c6ede1af"
+	texture_map_210ab329 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_42e73b11_hm_ce1b7584"
+	texture_map_4068ab27 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_42e73b11_ma_b9c7c944"
+	texture_map_535bc097 = "units/textures/detail_textures/detail_wood_02_nm"
+	texture_map_8f9ecaf5 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_42e73b11_nm_eeed241b"
+}
+variables = {
+	material_variable_b5c77864 = {
+		type = "vector2"
+		value = [
+			5
+			5
+		]
+	}
+}

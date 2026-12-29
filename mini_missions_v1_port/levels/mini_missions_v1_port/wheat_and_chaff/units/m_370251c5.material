@@ -1,0 +1,22 @@
+material_contexts = {
+	surface_material = "wood_hollow"
+}
+parent_material = "shaders/env_topdown_moss"
+textures = {
+	texture_map_06d47a4f = "units/textures/detail_textures/detail_wood_02_nm"
+	texture_map_5fdd2834 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_370251c5_hm_164eaa8a"
+	texture_map_871dd4d7 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_370251c5_df_8a74f05d"
+	texture_map_99939b78 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_370251c5_ma_74c8e26d"
+	texture_map_ac93ba11 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_370251c5_nm_eeed241b"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_370251c5_df_c6ede1af"
+	texture_map_e4087a35 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_370251c5_nm_4ce074c2"
+}
+variables = {
+	material_variable_937c4af7 = {
+		type = "vector2"
+		value = [
+			1
+			1
+		]
+	}
+}

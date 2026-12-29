@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "stone"
+}
+parent_material = "shaders/basic_backdrop"
+textures = {
+	texture_map_396aacf1 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_d164cd07_df_7ce8a9cb"
+	texture_map_4fb4d9e2 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_d164cd07_nm_b5926ab4"
+}

@@ -34,9 +34,9 @@ lod = [
 ]
 materials = {
 	collision = "units/materials/d/default_blue"
-	m_94fd9ddb = "units/materials/v/veg_fern_01"
-	m_9eca4f42 = "units/materials/v/veg_fern_01"
-	m_a603b256 = "units/materials/b/blend_top_tree_bark_02_to_moss_01"
+	m_94fd9ddb = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_8931562a"
+	m_9eca4f42 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_102580dd"
+	m_a603b256 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_370251c5"
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_fcc468ba"
 renderables = {

@@ -871,19 +871,26 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - A tunnel piece: `unit_91477c1c`.
   - Backdrop trees and forest clumps: `unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4
     and `unit_d053c891`. `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
-  - The leaves of the elm `unit_2e02b8e0` are Vermintide 2's `veg_tree_elm_leaves_01`, with the same colour map. They
-    were orange in the editor with the backdrop flowers shader. The unit has Vermintide 1's whole mesh, and Vermintide 1
-    has no lower LODs of it.
+  - The elm `unit_2e02b8e0` has Vermintide 1's whole mesh. Vermintide 1 has no lower LODs of it.
 - More of them were ported and added to `world.level` in place on 2026-12-29, after the user had saved the level.
   - Ferns: `unit_111a5adf` x8, `unit_cfe1dfc1` x9 and `unit_71af51a0` x3. With `unit_4a1afe44`, `unit_d3ca442f` and
-    `forest_veg_fern_03`, they are also scattered. Their materials are Vermintide 2's fern `veg_fern_01`, as Vermintide
-    1's have shaders of their own. They have no collision.
+    `forest_veg_fern_03`, they are also scattered. They have no collision.
   - Tree ferns of 4 m: `unit_abab54d5` x2 and `unit_fcc468ba`.
   - Giant redwoods of 82 to 92 m: `unit_96a060a8` and `unit_f3dc9d61` x3.
   - `forest_tree_fir_02` x3, `forest_tree_fir_03`, `veg_tree_ash_03` x2 and `tunnels_segment_wall_convex_02`, which were
     placed as Vermintide 2's nearest before. The two firs share their materials and textures.
   - The trees and the tunnel wall have Vermintide 1's own hulls (`port_unit.py --vt1-collision`), so a tree's trunk
     blocks and its leaves don't.
+- All the level's foliage is Vermintide 1's, meshes and textures (`port_unit.py --vt1-materials`, 2026-12-29). Vermintide
+  2 has most of it under the same names, but remodelled the trees and bushes and gave them autumn textures: its elm and
+  birch leaves are orange and yellow, and its bark, moss, ferns, ivy, hay and grass have other colours.
+  - 56 placed units (367 placements) and 20 scattered ones (7821 pieces) were swapped in place in `world.level`. Each has
+    its Vermintide 1 name in `wheat_and_chaff/units`, with Vermintide 1's collision. The scattered ones have none.
+  - Leaves use Vermintide 2's `shaders/env_veg_foliage_sway`. Its `env_veg_foliage_flowers_bd` has the same slots as
+    Vermintide 1's, but doesn't cut out the leaves and triples their colour, which made the elm orange.
+  - Leaves whose material has a shader of Vermintide 1's own get a parent in `MATERIAL_PARENTS`.
+  - Mushrooms, dead twigs and tree fungus look the same in both games and are Vermintide 2's. So are the two spawners in
+    a fallen tree and a stump.
 - The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.
 - A water plane 246 m wide (`625fde822ac67b98`) is left out. It is under the terrain, about 70 m below the play area.
 - The escape coach (`prop_armoured_coach_01`) is the mod's copy, placed by `convert_level.py --replace` (see "The escape

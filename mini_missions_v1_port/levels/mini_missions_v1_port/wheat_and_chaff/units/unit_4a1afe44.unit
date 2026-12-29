@@ -33,8 +33,8 @@ lod = [
 	}
 ]
 materials = {
-	m_9eca4f42 = "units/materials/v/veg_fern_01"
-	m_d7ccb148 = "units/materials/v/veg_fern_01"
+	m_9eca4f42 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_c3f32a12"
+	m_d7ccb148 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_e667c63b"
 }
 mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/unit_4a1afe44"
 renderables = {

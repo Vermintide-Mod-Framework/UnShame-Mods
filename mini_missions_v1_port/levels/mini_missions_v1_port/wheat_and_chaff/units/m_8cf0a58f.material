@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "cloth"
+}
+parent_material = "shaders/env_veg_foliage_sway"
+textures = {
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_8cf0a58f_df_2bdb2f38"
+	texture_map_cc2a0934 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_8cf0a58f_nm_57d48753"
+}

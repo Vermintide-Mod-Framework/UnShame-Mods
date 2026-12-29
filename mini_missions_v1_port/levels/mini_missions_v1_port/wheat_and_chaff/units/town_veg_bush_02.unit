@@ -1,0 +1,38 @@
+lod = [
+	{
+		bounding_volume = "g_town_veg_bush_02"
+		name = "lod"
+		orientation = "g_town_veg_bush_02"
+		steps = [
+			{
+				renderables = [
+					"g_town_veg_bush_02"
+				]
+				visible_height_range = [
+					1
+					0.01
+				]
+			}
+		]
+	}
+]
+materials = {
+	town_veg_bush_02 = "levels/mini_missions_v1_port/wheat_and_chaff/units/m_7f47cd92"
+}
+mesh = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_bush_02"
+renderables = {
+	g_town_veg_bush_02 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = true
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

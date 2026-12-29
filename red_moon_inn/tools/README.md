@@ -68,9 +68,10 @@ A unit of another level is ported from its package, with `--package`; `--solid` 
 hull, as with a wall, and `--mesh-solid` with its meshes as they are, for a bridge or a building players walk on or in.
 `--vt1-collision` gives it the hulls and capsules it has in Vermintide 1, as for a tree whose trunk blocks and whose leaves
 don't. Materials Vermintide 2 has are used as they are, and those it doesn't are ported or, when made with Vermintide 1's own
-shaders, given a Vermintide 2 material in `MATERIAL_SUBSTITUTES`. With `--vt1-materials`, Vermintide 1's materials and textures are ported even
+shaders, given a Vermintide 2 material in `MATERIAL_SUBSTITUTES` or a Vermintide 2 parent in `MATERIAL_PARENTS`. With `--vt1-materials`, Vermintide 1's materials and textures are ported even
 where Vermintide 2 has ones of the same names, for a unit whose look Vermintide 2 changed. They're named after the material's
-hash, so units that share a material share one copy. A texture that isn't DXT1 or DXT5 is Vermintide 2's of the same name.
+hash, so units that share a material share one copy. A DXT3 texture is made DXT5. One in another format
+is Vermintide 2's of the same name.
 
 A unit with shadow meshes casts its shadow from them. One without casts it from the meshes it shows.
 

@@ -1,0 +1,8 @@
+material_contexts = {
+	surface_material = "hay"
+}
+parent_material = "shaders/basic_no_detail"
+textures = {
+	texture_map_aeb505ca = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_e2a3b56e_nm_8ba0b30d"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_e2a3b56e_df_74cf4b85"
+}

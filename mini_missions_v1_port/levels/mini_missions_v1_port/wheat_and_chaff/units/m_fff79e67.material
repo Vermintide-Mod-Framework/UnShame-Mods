@@ -1,0 +1,45 @@
+material_contexts = {
+	surface_material = "cloth"
+}
+parent_material = "shaders/env_veg_foliage_grass"
+textures = {
+	texture_map_39684367 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_fff79e67_nm_96a850da"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_fff79e67_df_0517c4d0"
+	texture_map_cc2a0934 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_fff79e67_nm_83dc42a5"
+}
+variables = {
+	material_variable_01242137 = {
+		type = "scalar"
+		value = 0.019
+	}
+	material_variable_0524ccfe = {
+		type = "scalar"
+		value = 5
+	}
+	material_variable_1af5aa54 = {
+		type = "scalar"
+		value = 0.1
+	}
+	material_variable_9b50ee75 = {
+		type = "vector2"
+		value = [
+			1
+			1
+		]
+	}
+	material_variable_a40197a5 = {
+		type = "vector2"
+		value = [
+			5
+			3
+		]
+	}
+	material_variable_e2d7a21d = {
+		type = "scalar"
+		value = 2
+	}
+	material_variable_fc951a44 = {
+		type = "scalar"
+		value = 0.3
+	}
+}

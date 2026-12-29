@@ -1,0 +1,20 @@
+material_contexts = {
+	surface_material = "wood_solid"
+}
+parent_material = "shaders/basic_parallax"
+textures = {
+	texture_map_073106ab = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_01270ba3_df_6c3bd9c4"
+	texture_map_210ab329 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_01270ba3_hm_0099498f"
+	texture_map_4068ab27 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_01270ba3_ma_78383eaa"
+	texture_map_535bc097 = "units/textures/d/detail_rock_new_nm"
+	texture_map_8f9ecaf5 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_01270ba3_nm_9e738e41"
+}
+variables = {
+	material_variable_b5c77864 = {
+		type = "vector2"
+		value = [
+			5
+			5
+		]
+	}
+}

@@ -60,18 +60,49 @@ IDENTITY = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
 # The material versions this reads: Vermintide 1's and Vermintide 2's, which are the same where this reads them
 MATERIAL_VERSIONS = (0x23, 0x2b)
 
+# The parents of materials that have a shader of Vermintide 1's own, or one whose slots don't fit Vermintide 2's: (parent,
+# {Vermintide 1's slot hash: Vermintide 2's slot})
+LEAVES = ('shaders/env_veg_foliage_sway', {0x985af338: 'texture_map_b1e5220a', 0xd62c9cf6: 'texture_map_cc2a0934'})
+FAR_LEAVES = ('shaders/basic_veg_backdrop', {0x985af338: 'texture_map_b1e5220a'})
+MATERIAL_PARENTS = {
+    # Wheat and Chaff's far elm leaves, ferns, hanging moss and far pine needles
+    0x599bb02d72170290: LEAVES,
+    0xc3f32a1255a771f0: LEAVES,
+    0xe667c63b21df1a4d: LEAVES,
+    0x2497849fedabc99d: LEAVES,
+    0xbee5ad044808e5dc: LEAVES,
+    # Leaves with only a colour map: the far ferns and the backdrop pines
+    0x102580dd5944ef03: FAR_LEAVES,
+    0x3bb88f285c0c12f1: FAR_LEAVES,
+    # The backdrop redwoods' needles, which are on the grass shader
+    0x61279c749eabd81d: ('shaders/env_veg_foliage_backdrop', LEAVES[1]),
+    # The pines' bark: Vermintide 2's bark shader needs a height map, and Vermintide 1's has none
+    0x339215e1ba8e2e9e: ('shaders/env_standard_no_detail', {0x985af338: 'texture_map_b1e5220a',
+                                                            0xd62c9cf6: 'texture_map_aeb505ca'}),
+    # The giant trunks' bark with moss on top
+    0xf2d298bf59adf85f: ('shaders/env_topdown_moss', {
+        0x985af338: 'texture_map_b1e5220a', 0x30af1f0f: 'texture_map_ac93ba11', 0x744e8957: 'texture_map_871dd4d7',
+        0xd16022ce: 'texture_map_5fdd2834', 0xa96e94fd: 'texture_map_e4087a35'}),
+}
+
+# Variables that a parent's shader has and its own list of variables leaves out
+UNLISTED_VARIABLES = {
+    # Below the alpha fc951a44, a leaf's pixel is cut out
+    'shaders/env_veg_foliage_sway': ('material_variable_fc951a44',),
+    'shaders/basic_veg_backdrop': ('material_variable_fc951a44',),
+    'shaders/env_veg_foliage_backdrop': ('material_variable_fc951a44',),
+    # The same, and the wind's scale, strength and speed
+    'shaders/env_veg_foliage_grass': (
+        'material_variable_fc951a44', 'material_variable_01242137', 'material_variable_0524ccfe',
+        'material_variable_1af5aa54', 'material_variable_9b50ee75', 'material_variable_a40197a5',
+        'material_variable_e2d7a21d'),
+    # The moss's scale and where it starts, and the detail normal map's scale
+    'shaders/forest_bark': ('material_variable_9fd36d0d', 'moss_falloff'),
+    'shaders/basic_parallax': ('material_variable_b5c77864',),
+}
+
 # Materials of Vermintide 1 made with its own shaders, which can't be ported, and the Vermintide 2 material used instead
 MATERIAL_SUBSTITUTES = {
-    # Wheat and Chaff's ferns, on fern shaders of Vermintide 1's own: Vermintide 2's fern, with the same textures
-    0x102580dd5944ef03: 'units/materials/v/veg_fern_01',
-    0xc3f32a1255a771f0: 'units/materials/v/veg_fern_01',
-    0xe667c63b21df1a4d: 'units/materials/v/veg_fern_01',
-    # The elm leaves of Wheat and Chaff's ash tree: Vermintide 2's, with the same colour map
-    0x8de76175de1c9531: 'units/materials/v/veg_tree_elm_leaves_01',
-    0x599bb02d72170290: 'units/materials/v/veg_tree_elm_leaves_01',
-    # The leaves of Wheat and Chaff's and Stromdorf's elm: the same. Made with Vermintide 2's backdrop flowers shader, they
-    # were orange in the editor.
-    0x071f4777ecdffbd6: 'units/materials/v/veg_tree_elm_leaves_01',
     # Well Watch's well water: Vermintide 1's water shader with water_a_nm; Vermintide 2's water with the same texture
     0x33f10c75fbf74901: 'units/materials/d/drachenfels_water_01',
     # Waterfront's pillar weak points (the Screaming Bell's weak point mesh), on a shader of Vermintide 1's own: rotten
@@ -97,8 +128,10 @@ MATERIAL_SUBSTITUTES = {
 PARENT_SUBSTITUTES = {
     # Well Watch's grass brushes' parent: the parent of Vermintide 2's own grass brushes (veg_undergrowth_01_grass)
     0xd1c52f0e68baee4b: 'shaders/env_veg_foliage_grass',
-    # Wheat and Chaff's backdrop foliage: Vermintide 2's backdrop flowers, with the same four slots
-    0x473dc609456dcc39: 'shaders/env_veg_foliage_flowers_bd',
+    # Wheat and Chaff's leaves: Vermintide 2's swaying foliage, which it gives its own trees. Its backdrop flowers have the
+    # same four slots, but don't cut out the leaves, and triple the colour where the mask is black.
+    0x473dc609456dcc39: 'shaders/env_veg_foliage_sway',
+    0xc10017b8a455d96c: 'shaders/env_veg_foliage_sway',
     # Wheat and Chaff's backdrop tree leaves: a colour map (the slot that is the colour map of Vermintide 1's rocks) and a
     # normal map, as Vermintide 2's swaying foliage has them
     0x546e3565ddfbbd49: ('shaders/env_veg_foliage_sway', {0x985af338: 'texture_map_b1e5220a',
@@ -681,9 +714,10 @@ def read_actors(data, unit_data):
     return []
 
 
-def read_material(data):
+def read_material(data, own_shader=False):
     """A compiled material: (parent hash, [(slot hash32, texture hash)], [(context key hash32, value hash32)],
-    [(variable name hash32, type, [floats])]), or None for a material that has no parent material. The parent is at 0x24,
+    [(variable name hash32, type, [floats])]), or None for a material that has no parent material. With own_shader, such a
+    material is read too, with a parent hash of 0. The parent is at 0x24,
     or at 0x1c when the header's second number is 1. The variables follow the contexts: their number, 20 bytes for each
     (its type, its name and where its value is among the values), the length of the values, and the values."""
     version, layout = struct.unpack_from('<II', data, 0)
@@ -699,7 +733,7 @@ def read_material(data):
 
     parent = struct.unpack_from('<Q', data, pos)[0]
 
-    if parent == 0:
+    if parent == 0 and not own_shader:
         return None
 
     count = struct.unpack_from('<I', data, pos + 8)[0]
@@ -731,6 +765,30 @@ def legacy_dds(data):
         return data
 
     return data[:84] + DX10_FORMATS[struct.unpack_from('<I', data, 128)[0]] + data[88:128] + data[148:]
+
+
+def dxt3_as_dxt5(data):
+    """A DXT3 DDS file as DXT5. The colours are stored alike. DXT3 has 4 bits of alpha for each pixel, and DXT5 gets the
+    nearest of 8 steps between the block's lowest and highest. Other files are as they are."""
+    if data[84:88] != b'DXT3':
+        return data
+
+    blocks = bytearray(data[128:])
+
+    for pos in range(0, len(blocks) - 15, 16):
+        bits = int.from_bytes(blocks[pos:pos + 8], 'little')
+        alphas = [(bits >> 4 * k & 15) * 17 for k in range(16)]
+        high, low = max(alphas), min(alphas)
+        indices = 0
+
+        if high > low:
+            for k, alpha in enumerate(alphas):
+                step = round((high - alpha) * 7 / (high - low))
+                indices |= (0 if step == 0 else 1 if step == 7 else step + 1) << 3 * k
+
+        blocks[pos:pos + 8] = bytes((high, low)) + indices.to_bytes(6, 'little')
+
+    return data[:84] + b'DXT5' + data[88:128] + bytes(blocks)
 
 
 def dds_size(data):
@@ -819,7 +877,7 @@ class ContentMaterials:
         """{Vermintide 1's name hash32: name} of the variables a parent material has."""
         path = os.path.join(self.content_dir, parent + '.material')
         names = sjson.loads(open(path, encoding='utf8').read()).get('variables', {})
-        variables = {name_hash32(name): name for name in names}
+        variables = {name_hash32(name): name for name in (*names, *UNLISTED_VARIABLES.get(parent, ()))}
 
         for old_name, name in VARIABLE_SUBSTITUTES.get(parent, {}).items():
             if name in names:
@@ -1301,8 +1359,9 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
     hash, name hash), as vt1_finder does. Textures are named texture_name(kind). With vt1_textures, the material's own
     textures are ported even when Vermintide 2 has textures of the same names."""
     texture_type = name_hash('texture')
-    parent_hash, textures, contexts, variables = read_material(data)
-    parent = content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
+    substitute = MATERIAL_PARENTS.get(material_hash)
+    parent_hash, textures, contexts, variables = read_material(data, substitute is not None)
+    parent = substitute or content.names.get(parent_hash) or PARENT_SUBSTITUTES[parent_hash]
 
     # A substitute parent whose slots have other names: (parent, {Vermintide 1's slot hash: Vermintide 2's slot})
     if isinstance(parent, tuple):
@@ -1331,7 +1390,7 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
             material['textures'][texture_slot] = known[texture_h]
             continue
 
-        texture = legacy_dds(dds[(texture_type, texture_h)])
+        texture = dxt3_as_dxt5(legacy_dds(dds[(texture_type, texture_h)]))
 
         # Only DXT1 and DXT5 DDS files are kept as they are. For another format, Vermintide 2's texture of the same name
         # is used, if it has one.
@@ -1342,7 +1401,14 @@ def port_material(find, content, material_hash, data, mod_dir, folder, texture_n
             continue
 
         texture = texture[:dds_size(texture)]
-        settings, kind = content.texture_settings(parent, texture_slot)
+
+        # Vermintide 2's materials still name slots their shader no longer has, with textures the Content doesn't have
+        try:
+            settings, kind = content.texture_settings(parent, texture_slot)
+        except KeyError as e:
+            report.append('Texture %016x is left out: %s' % (texture_h, e.args[0]))
+            continue
+
         resource = '%s/textures/%s' % (folder, texture_name(kind, texture_h))
         settings['common']['input']['filename'] = resource
         keep_dds_format(settings, texture)
@@ -1400,7 +1466,10 @@ def port(vt1_dir, content_dir, unit_hash, mod_dir, folder, name, package=INN_PAC
         data.update(resources_anywhere(vt1_dir, wanted - set(data)))
 
     for slot, material_hash in materials:
-        if material_hash in content.names and not vt1_materials:
+        vt2_name = content.names.get(material_hash)
+
+        # Shadow meshes and helper boxes are told by Vermintide 2's materials
+        if vt2_name and (not vt1_materials or vt2_name in SHADOW_MATERIALS or vt2_name == HELPER_MATERIAL):
             unit_materials[slot_names[slot]] = content.names[material_hash]
             report.append('Material %s is Vermintide 2\'s' % content.names[material_hash])
             continue

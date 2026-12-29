@@ -1,0 +1,10 @@
+material_contexts = {
+	surface_material = "wood_solid"
+}
+parent_material = "shaders/env_standard"
+textures = {
+	texture_map_06d47a4f = "units/textures/detail_textures/detail_wood_01_nm"
+	texture_map_35e14de4 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_6b32c2e1_ma_5a8b1b24"
+	texture_map_ac93ba11 = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_6b32c2e1_nm_c8ba2d5c"
+	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_6b32c2e1_df_a60afb87"
+}
