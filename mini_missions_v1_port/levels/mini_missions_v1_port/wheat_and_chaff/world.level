@@ -7177,7 +7177,7 @@ editor_metadata = {
 					Y = 13460
 				}
 				Shape = {
-					Id = "51a82462-c7fb-53d6-acf9-ae9b8cd11d5f"
+					Id = "e02ee0eb-7509-5c90-872c-5ae318b1bced"
 				}
 				Touched = {
 				}
@@ -11737,7 +11737,7 @@ editor_metadata = {
 					Y = 17380
 				}
 				Shape = {
-					Id = "288192e8-9919-5e72-a82a-fc7a3459af60"
+					Id = "447e6691-fe60-5e0f-a683-794ee63610c7"
 				}
 				Touched = {
 				}
@@ -13665,7 +13665,7 @@ editor_metadata = {
 					Y = 21140
 				}
 				Shape = {
-					Id = "edf8c214-e334-522f-9700-d915cfa91883"
+					Id = "dffc6c41-b198-58ae-bf51-aaec5e8aaa43"
 				}
 				Touched = {
 				}
@@ -214265,16 +214265,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -83.487587
-				Y = 108.252831
-				Z = 93.374275
+				X = 0.230695
+				Y = 56.002243
+				Z = 106.872871
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.590053
-				X = 0.232506
-				Y = -0.283448
-				Z = 0.71933
+				W = -0.664964
+				X = 0.055227
+				Y = 0.061647
+				Z = -0.742275
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.9999
@@ -253319,7 +253319,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "1d776c51-4325-46fc-94b30b3b352439ab"
+				smart_object_id = "d2f69325-5bd4-512f-85d3-0f6132f83594"
 			}
 			StoryOverridePoses = {
 			}
@@ -255733,7 +255733,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "45e33db0-f65c-49fa-b91b5df8a895b456"
+				smart_object_id = "43365554-015e-5ee0-8947-a62b9ef44b5e"
 			}
 			StoryOverridePoses = {
 			}
@@ -257451,7 +257451,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "e9d0debd-6652-4b42-b41e878c64419771"
+				smart_object_id = "f09faf6b-ee79-5bd7-8d0a-bde3a486c5a5"
 			}
 			StoryOverridePoses = {
 			}
@@ -281689,7 +281689,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "b87f8017-c285-4535-9beab7ef80c04cce"
+				smart_object_id = "518de37c-f843-55c1-9f73-0f8845a4d37b"
 			}
 			StoryOverridePoses = {
 			}
@@ -292885,7 +292885,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "8e796ea1-46cc-4958-879c4672e769b5b3"
+				smart_object_id = "1e4b9b22-d704-584d-95e2-b4c6866bd87b"
 			}
 			StoryOverridePoses = {
 			}
@@ -365777,7 +365777,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "77220a50-b9ff-4044-9420-7be5d6b1c98d"
+				smart_object_id = "d13e874a-a150-5b01-ae17-3c85439429d5"
 			}
 			StoryOverridePoses = {
 			}
@@ -368400,6 +368400,726 @@ editor_metadata = {
 		}
 	]
 	Volumes = [
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "79487966-818a-58e8-bc28-baaef9123cad"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_01"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -7.500333
+					Y = -28.467388
+					Z = 0
+				}
+				{
+					X = 7.499667
+					Y = -32.486626
+					Z = 0
+				}
+				{
+					X = 7.499667
+					Y = 32.487079
+					Z = 0
+				}
+				{
+					X = -7.500333
+					Y = 28.467841
+					Z = 0
+				}
+			]
+			Pos = {
+				X = 80.787
+				Y = 64.794
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "f187ed5c-e55a-5833-b987-3e75349f0e77"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_02"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -3.408333
+					Y = -9.097159
+					Z = 0
+				}
+				{
+					X = 11.591667
+					Y = -5.077921
+					Z = 0
+				}
+				{
+					X = 1.398368
+					Y = 12.577391
+					Z = 0
+				}
+				{
+					X = -9.582394
+					Y = 1.596629
+					Z = 0
+				}
+			]
+			Pos = {
+				X = 76.695
+				Y = 102.359
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "14095da7-763e-50c6-ac33-ef3e476c4467"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_03"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = 43.120606
+					Y = -33.556371
+					Z = 0
+				}
+				{
+					X = 54.101368
+					Y = -22.575609
+					Z = 0
+				}
+				{
+					X = -46.601642
+					Y = 35.565301
+					Z = 0
+				}
+				{
+					X = -50.62088
+					Y = 20.565301
+					Z = 0
+				}
+			]
+			Pos = {
+				X = 23.992
+				Y = 137.512
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "85de7b76-9cea-5d24-85c6-8780d652fa0f"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_04"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = 35.38212
+					Y = -7.499699
+					Z = 0
+				}
+				{
+					X = 39.401358
+					Y = 7.500301
+					Z = 0
+				}
+				{
+					X = -39.400546
+					Y = 7.500301
+					Z = 0
+				}
+				{
+					X = -35.381308
+					Y = -7.499699
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -62.011
+				Y = 165.577
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "0bda0d0a-ab30-53a1-826d-5cab16ccf143"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_05"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = 26.200692
+					Y = 6.467301
+					Z = 0
+				}
+				{
+					X = 22.181454
+					Y = 21.467301
+					Z = 0
+				}
+				{
+					X = -29.682071
+					Y = -8.476119
+					Z = 0
+				}
+				{
+					X = -18.701309
+					Y = -19.456881
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -123.593
+				Y = 151.61
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "4a9e39a5-4a6b-53d8-9402-648ce98f4556"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_06"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = 21.169691
+					Y = 21.667119
+					Z = 0
+				}
+				{
+					X = 10.188929
+					Y = 32.647881
+					Z = 0
+				}
+				{
+					X = -23.179341
+					Y = -25.147658
+					Z = 0
+				}
+				{
+					X = -8.179341
+					Y = -29.166896
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -163.464
+				Y = 110.486
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "1ffaa3f2-b671-50ce-9259-0b2ed01419fd"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_07"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = 7.499659
+					Y = 36.839104
+					Z = 0
+				}
+				{
+					X = -7.500341
+					Y = 40.858342
+					Z = 0
+				}
+				{
+					X = -7.500341
+					Y = -40.858713
+					Z = 0
+				}
+				{
+					X = 7.499659
+					Y = -36.839475
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -179.143
+				Y = 44.48
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "a1bd2b8c-b392-562e-9fc8-7d0be3a547fc"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_08"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -8.107341
+					Y = 29.041525
+					Z = 0
+				}
+				{
+					X = -23.107341
+					Y = 25.022287
+					Z = 0
+				}
+				{
+					X = 10.11604
+					Y = -32.522298
+					Z = 0
+				}
+				{
+					X = 21.096802
+					Y = -21.541536
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -163.536
+				Y = -21.401
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "2838dde9-d766-50f5-bf8a-344ff1a13f26"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_09"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -15.508198
+					Y = 17.613464
+					Z = 0
+				}
+				{
+					X = -26.48896
+					Y = 6.632702
+					Z = 0
+				}
+				{
+					X = 18.988983
+					Y = -19.624
+					Z = 0
+				}
+				{
+					X = 23.008221
+					Y = -4.624
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -126.931
+				Y = -60.556
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "a122570f-6088-54ac-96ad-955dca2c239a"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_10"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -35.029779
+					Y = 7.5
+					Z = 0
+				}
+				{
+					X = -39.049017
+					Y = -7.5
+					Z = 0
+				}
+				{
+					X = 39.049204
+					Y = -7.5
+					Z = 0
+				}
+				{
+					X = 35.029966
+					Y = 7.5
+					Z = 0
+				}
+			]
+			Pos = {
+				X = -68.893
+				Y = -72.68
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "ce0fe405-f84c-5480-882b-b82a2c27427f"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_11"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -40.159034
+					Y = -14.525
+					Z = 0
+				}
+				{
+					X = -36.139796
+					Y = -29.525
+					Z = 0
+				}
+				{
+					X = 43.638975
+					Y = 16.535294
+					Z = 0
+				}
+				{
+					X = 32.658213
+					Y = 27.516056
+					Z = 0
+				}
+			]
+			Pos = {
+				X = 6.296
+				Y = -50.655
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
+		{
+			Bottom = 0
+			CapTriangulation = [
+				4
+				1
+				2
+				3
+				4
+				2
+			]
+			Id = "e31183e7-359b-5938-abdf-fcee6c716a94"
+			Layer = "volumes"
+			Name = "volume_nav_edge_exclusive_12"
+			Path = "volume"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Points = [
+				{
+					X = -23.661787
+					Y = -25.982944
+					Z = 0
+				}
+				{
+					X = -12.681025
+					Y = -36.963706
+					Z = 0
+				}
+				{
+					X = 25.670667
+					Y = 29.463374
+					Z = 0
+				}
+				{
+					X = 10.670667
+					Y = 33.482612
+					Z = 0
+				}
+			]
+			Pos = {
+				X = 62.616
+				Y = 2.844
+				Z = 10
+			}
+			Rot = {
+				W = 1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			Top = 120
+			Type = "volume_types/gwnavexclusivetagvolume"
+		}
 		{
 			Bottom = 0
 			CapTriangulation = [
@@ -380532,7 +381252,32 @@ flow = {
 			}
 			type = "trigger"
 			variable_values = {
-				shape = null
+				shape = {
+					actor_template = "static"
+					id = "e02ee0eb-7509-5c90-872c-5ae318b1bced"
+					pos = [
+						-99.703743
+						-3.335439
+						80.664001
+					]
+					radius = [
+						28.020378
+						28.775528
+						8.773998
+					]
+					rot = [
+						0
+						0
+						-0.279329
+						0.960195
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "player_and_husk_trigger"
+				}
 				touching_actor = null
 				touching_unit = null
 			}
@@ -384622,7 +385367,32 @@ flow = {
 			}
 			type = "trigger"
 			variable_values = {
-				shape = null
+				shape = {
+					actor_template = "static"
+					id = "447e6691-fe60-5e0f-a683-794ee63610c7"
+					pos = [
+						-77.208649
+						128.837845
+						84.77417
+					]
+					radius = [
+						14.25
+						25.316408
+						8.773998
+					]
+					rot = [
+						0
+						0
+						-0.279329
+						0.960195
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "player_and_husk_trigger"
+				}
 				touching_actor = null
 				touching_unit = null
 			}
@@ -386489,7 +387259,32 @@ flow = {
 			}
 			type = "trigger"
 			variable_values = {
-				shape = null
+				shape = {
+					actor_template = "static"
+					id = "dffc6c41-b198-58ae-bf51-aaec5e8aaa43"
+					pos = [
+						50.260277
+						81.832733
+						80.664001
+					]
+					radius = [
+						28.020378
+						31.335859
+						8.773998
+					]
+					rot = [
+						0
+						0
+						-0.279329
+						0.960195
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "player_and_husk_trigger"
+				}
 				touching_actor = null
 				touching_unit = null
 			}
@@ -625304,7 +626099,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "1d776c51-4325-46fc-94b30b3b352439ab"
+			smart_object_id = "d2f69325-5bd4-512f-85d3-0f6132f83594"
 		}
 		id = "d2f69325-5bd4-512f-85d3-0f6132f83594"
 		lights = {
@@ -627128,7 +627923,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "45e33db0-f65c-49fa-b91b5df8a895b456"
+			smart_object_id = "43365554-015e-5ee0-8947-a62b9ef44b5e"
 		}
 		id = "43365554-015e-5ee0-8947-a62b9ef44b5e"
 		lights = {
@@ -628426,7 +629221,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "e9d0debd-6652-4b42-b41e878c64419771"
+			smart_object_id = "f09faf6b-ee79-5bd7-8d0a-bde3a486c5a5"
 		}
 		id = "f09faf6b-ee79-5bd7-8d0a-bde3a486c5a5"
 		lights = {
@@ -646698,7 +647493,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "b87f8017-c285-4535-9beab7ef80c04cce"
+			smart_object_id = "518de37c-f843-55c1-9f73-0f8845a4d37b"
 		}
 		id = "518de37c-f843-55c1-9f73-0f8845a4d37b"
 		lights = {
@@ -655122,7 +655917,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "8e796ea1-46cc-4958-879c4672e769b5b3"
+			smart_object_id = "1e4b9b22-d704-584d-95e2-b4c6866bd87b"
 		}
 		id = "1e4b9b22-d704-584d-95e2-b4c6866bd87b"
 		lights = {
@@ -710064,7 +710859,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "77220a50-b9ff-4044-9420-7be5d6b1c98d"
+			smart_object_id = "d13e874a-a150-5b01-ae17-3c85439429d5"
 		}
 		id = "d13e874a-a150-5b01-ae17-3c85439429d5"
 		lights = {
@@ -712141,6 +712936,642 @@ units = [
 	}
 ]
 volumes = [
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "79487966-818a-58e8-bc28-baaef9123cad"
+		name = "volume_nav_edge_exclusive_01"
+		points = [
+			[
+				-7.500333
+				-28.467388
+				0
+			]
+			[
+				7.499667
+				-32.486626
+				0
+			]
+			[
+				7.499667
+				32.487079
+				0
+			]
+			[
+				-7.500333
+				28.467841
+				0
+			]
+		]
+		pos = [
+			80.787
+			64.794
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "f187ed5c-e55a-5833-b987-3e75349f0e77"
+		name = "volume_nav_edge_exclusive_02"
+		points = [
+			[
+				-3.408333
+				-9.097159
+				0
+			]
+			[
+				11.591667
+				-5.077921
+				0
+			]
+			[
+				1.398368
+				12.577391
+				0
+			]
+			[
+				-9.582394
+				1.596629
+				0
+			]
+		]
+		pos = [
+			76.695
+			102.359
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "14095da7-763e-50c6-ac33-ef3e476c4467"
+		name = "volume_nav_edge_exclusive_03"
+		points = [
+			[
+				43.120606
+				-33.556371
+				0
+			]
+			[
+				54.101368
+				-22.575609
+				0
+			]
+			[
+				-46.601642
+				35.565301
+				0
+			]
+			[
+				-50.62088
+				20.565301
+				0
+			]
+		]
+		pos = [
+			23.992
+			137.512
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "85de7b76-9cea-5d24-85c6-8780d652fa0f"
+		name = "volume_nav_edge_exclusive_04"
+		points = [
+			[
+				35.38212
+				-7.499699
+				0
+			]
+			[
+				39.401358
+				7.500301
+				0
+			]
+			[
+				-39.400546
+				7.500301
+				0
+			]
+			[
+				-35.381308
+				-7.499699
+				0
+			]
+		]
+		pos = [
+			-62.011
+			165.577
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "0bda0d0a-ab30-53a1-826d-5cab16ccf143"
+		name = "volume_nav_edge_exclusive_05"
+		points = [
+			[
+				26.200692
+				6.467301
+				0
+			]
+			[
+				22.181454
+				21.467301
+				0
+			]
+			[
+				-29.682071
+				-8.476119
+				0
+			]
+			[
+				-18.701309
+				-19.456881
+				0
+			]
+		]
+		pos = [
+			-123.593
+			151.61
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "4a9e39a5-4a6b-53d8-9402-648ce98f4556"
+		name = "volume_nav_edge_exclusive_06"
+		points = [
+			[
+				21.169691
+				21.667119
+				0
+			]
+			[
+				10.188929
+				32.647881
+				0
+			]
+			[
+				-23.179341
+				-25.147658
+				0
+			]
+			[
+				-8.179341
+				-29.166896
+				0
+			]
+		]
+		pos = [
+			-163.464
+			110.486
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "1ffaa3f2-b671-50ce-9259-0b2ed01419fd"
+		name = "volume_nav_edge_exclusive_07"
+		points = [
+			[
+				7.499659
+				36.839104
+				0
+			]
+			[
+				-7.500341
+				40.858342
+				0
+			]
+			[
+				-7.500341
+				-40.858713
+				0
+			]
+			[
+				7.499659
+				-36.839475
+				0
+			]
+		]
+		pos = [
+			-179.143
+			44.48
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "a1bd2b8c-b392-562e-9fc8-7d0be3a547fc"
+		name = "volume_nav_edge_exclusive_08"
+		points = [
+			[
+				-8.107341
+				29.041525
+				0
+			]
+			[
+				-23.107341
+				25.022287
+				0
+			]
+			[
+				10.11604
+				-32.522298
+				0
+			]
+			[
+				21.096802
+				-21.541536
+				0
+			]
+		]
+		pos = [
+			-163.536
+			-21.401
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "2838dde9-d766-50f5-bf8a-344ff1a13f26"
+		name = "volume_nav_edge_exclusive_09"
+		points = [
+			[
+				-15.508198
+				17.613464
+				0
+			]
+			[
+				-26.48896
+				6.632702
+				0
+			]
+			[
+				18.988983
+				-19.624
+				0
+			]
+			[
+				23.008221
+				-4.624
+				0
+			]
+		]
+		pos = [
+			-126.931
+			-60.556
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "a122570f-6088-54ac-96ad-955dca2c239a"
+		name = "volume_nav_edge_exclusive_10"
+		points = [
+			[
+				-35.029779
+				7.5
+				0
+			]
+			[
+				-39.049017
+				-7.5
+				0
+			]
+			[
+				39.049204
+				-7.5
+				0
+			]
+			[
+				35.029966
+				7.5
+				0
+			]
+		]
+		pos = [
+			-68.893
+			-72.68
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "ce0fe405-f84c-5480-882b-b82a2c27427f"
+		name = "volume_nav_edge_exclusive_11"
+		points = [
+			[
+				-40.159034
+				-14.525
+				0
+			]
+			[
+				-36.139796
+				-29.525
+				0
+			]
+			[
+				43.638975
+				16.535294
+				0
+			]
+			[
+				32.658213
+				27.516056
+				0
+			]
+		]
+		pos = [
+			6.296
+			-50.655
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
+	{
+		bottom = 0
+		cap_triangulation = [
+			4
+			1
+			2
+			3
+			4
+			2
+		]
+		id = "e31183e7-359b-5938-abdf-fcee6c716a94"
+		name = "volume_nav_edge_exclusive_12"
+		points = [
+			[
+				-23.661787
+				-25.982944
+				0
+			]
+			[
+				-12.681025
+				-36.963706
+				0
+			]
+			[
+				25.670667
+				29.463374
+				0
+			]
+			[
+				10.670667
+				33.482612
+				0
+			]
+		]
+		pos = [
+			62.616
+			2.844
+			10
+		]
+		rot = [
+			0
+			0
+			0
+			1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		top = 120
+		type = "volume_types/gwnavexclusivetagvolume"
+	}
 	{
 		bottom = 0
 		cap_triangulation = [

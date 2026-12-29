@@ -749,6 +749,8 @@ class FlowPort:
         return self._state_groups
 
     def trigger_id(self, k):
+        # A trigger can be in the flow twice, as two nodes with one place, and its record can name the second
+        k = self.flow.nodes.index(self.flow.nodes[k])
         return str(uuid.uuid5(ID_NAMESPACE, 'trigger %s %d' % (self.level_resource, k)))
 
     def triggers(self):

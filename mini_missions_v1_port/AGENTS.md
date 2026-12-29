@@ -874,6 +874,12 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
   material and is left out.
+- The nav mesh is kept to the play area by 12 volumes of `volume_types/gwnavexclusivetagvolume` around it,
+  `volume_nav_edge_exclusive_01` to `_12` (2026-12-29). They follow the outline of Vermintide 1's mesh. Without them the
+  mesh covered the whole 600 m terrain and the spawn zones had 245,548 positions, too many for LuaJIT to compile.
+  Vermintide 1's had 35,377.
+- Vermintide 1's flow has three triggers twice, and their boxes name the second copy. `port_flow.py` gave them to nodes
+  that don't exist, so three triggers did nothing. It now uses the first copy, and the level is fixed.
 - Units Vermintide 2 doesn't have are ported in `wheat_and_chaff/units`, named by their hashes.
   - Fence and wall pieces, all solid: `unit_8a52940e` x25, `unit_cb905301` x28, `unit_a9c34168` x11, `unit_99b819ab`
     x15 and `unit_764579f7`.
