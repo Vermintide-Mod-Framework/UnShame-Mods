@@ -1,4 +1,4 @@
-"""Ports the heroes' lines in the five levels and Well Watch's music from Vermintide 1.
+"""Ports the heroes' lines in the five levels, Well Watch's music and the grain sack's landing sound from Vermintide 1.
 
 Writes:
 - each level's dialogue files, levels/mini_missions_v1_port/<level>/dialogue_<hero>.lua: Vermintide 1's
@@ -13,10 +13,13 @@ Writes:
 The lines play like Vermintide 2's own hero lines: on the vo_player bus, at the speaker, with the attenuation of
 Vermintide 2's player_honduras_vo bank (silent at 40 m, and a high-pass filter that grows with distance). The music
 plays once, unplaced, on the music bus, 12 dB lower as in Vermintide 1.
-"""
-import argparse, os, re, struct
 
-import vt1_audio, vt1_bundles, wwise_bank
+Vermintide 2's grain sack still plays its landing sound's event, but no bank of the game has it. Wheat and Chaff's bank
+has it, as in Vermintide 1: one of four recordings, with random changes. It falls off as Vermintide 2's barrel does.
+"""
+import argparse, os, re, struct, tempfile
+
+import vt1_audio, vt1_bundles, wwise_adpcm, wwise_bank
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.dirname(HERE)
@@ -50,8 +53,26 @@ MUSIC_BUS = 'music'
 # Vermintide 1 plays the music about 12 dB lower: its segment, its bus and its track each lower it
 MUSIC_VOLUME = -12
 
+SACK = 'Play_object_bag_hit_ground'
+SACK_LEVEL = 'wheat_and_chaff'
+SACK_BANK = 'wwise/general_props'
+SACK_ATTENUATION = wwise_bank.Attenuation('props', 25, 'Linear', 0)
+
 SOUND_EVENTS = re.compile(r'(\n(\t+)sound_events = \{([^}]*)\},)')
 LOCALIZATION_STRINGS = re.compile(r'localization_strings = \{([^}]*)\}')
+
+
+def sack_sound(bundle_dir, folder):
+    """The grain sack's landing sound. Its files are ADPCM, so they are written to the folder for Wwise to encode."""
+    wavs = {}
+
+    for k, wem in enumerate(vt1_audio.event_takes(bundle_dir, SACK_BANK, SACK)):
+        name = '%s_%d' % (SACK, k + 1)
+        wavs[name] = os.path.join(folder, name + '.wav')
+        wwise_adpcm.write_wav(wavs[name], wem)
+
+    return wwise_bank.RandomSounds(SACK, wavs, 'sfx', SACK_ATTENUATION.name, volume=-8, volume_range=(-4, 0),
+                                   pitch_range=(-253, 101), low_pass_range=(0, 13))
 
 
 def names(block):
@@ -151,7 +172,15 @@ def main():
         if level == MUSIC_LEVEL:
             sounds.append(wwise_bank.Sound(MUSIC, files[MUSIC], MUSIC_BUS, volume=MUSIC_VOLUME))
 
-        path = wwise_bank.build(PROJECT, BANK % level, sounds, args.wwise, [LINE_ATTENUATION])
+        attenuations = [LINE_ATTENUATION]
+
+        with tempfile.TemporaryDirectory() as folder:
+            if level == SACK_LEVEL:
+                sounds.append(sack_sound(bundle_dir, folder))
+                attenuations.append(SACK_ATTENUATION)
+
+            path = wwise_bank.build(PROJECT, BANK % level, sounds, args.wwise, attenuations)
+
         print('wrote', path, os.path.getsize(path), 'bytes')
 
 

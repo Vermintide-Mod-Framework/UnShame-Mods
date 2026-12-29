@@ -58,6 +58,7 @@ events = [
 	"pdr_objective_farm_supply_successful_02"
 	"pdr_objective_farm_supply_successful_03"
 	"pdr_objective_farm_supply_successful_04"
+	"Play_object_bag_hit_ground"
 	"pwe_farm_intro_a_01"
 	"pwe_farm_intro_a_02"
 	"pwe_farm_intro_b_01"

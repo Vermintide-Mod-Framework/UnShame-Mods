@@ -54,12 +54,12 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{
@@ -111,12 +111,12 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{
@@ -163,17 +163,17 @@ local terror_events = {
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{
 			"event_horde",
-			spawner_id = "farm_vermin_larger_third",
+			spawner_id = "farm_larger_third",
 			composition_type = "storm_vermin_small"
 		},
 		{

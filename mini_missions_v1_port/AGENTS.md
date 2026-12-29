@@ -4,6 +4,9 @@ The mod makes Vermintide 1's short levels missions of Vermintide 2: Well Watch, 
 Powder and Man the Ramparts. The levels are converted with the Red Moon Inn's tools (`red_moon_inn/tools`), and their
 flow with `port_flow.py`. What is still to do is in `PLAN.md`.
 
+`CHANGELOG.md` lists what players notice on the released levels, Well Watch and Waterfront. Every change to one of them
+adds a line there. An upload gives the lines above it their date.
+
 | Level | Vermintide 1 package | Vermintide 1 level | Vermintide 1 environment | Level name here |
 | --- | --- | --- | --- | --- |
 | Well Watch | `resource_packages/levels/courtyard_level` | `levels/courtyard_level/world` | `environment/courtyard_02` | `well_watch` |
@@ -969,8 +972,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Onslaught's farm hordes are `event_extra_spice_medium` and `event_extra_spice_large`. Onslaught's hordes named
     `large` are Vermintide 2's `event_large`.
   - Vermintide 1's short-level stormvermin horde is `storm_vermin_small`, 3 to 4 on Champion, as Vermintide 1 had.
-  - As in Vermintide 1, the third "larger" events use spawner id `farm_vermin_larger_third`, which no spawner has. The
-    level's are `farm_larger_third`, so they spawn nothing.
+  - Vermintide 1's "larger" events use spawner id `farm_vermin_larger_third`, which no spawner has, so those hordes
+    never came. The level's three spawners are `farm_larger_third`. The events use that id here, since the user wanted
+    the hordes (2026-12-29).
   - As in Vermintide 1, the flow starts `farm_event_brutal` and `farm_event_shit`, which don't exist, from nodes nothing
     reaches.
 - The missions are "Grain Sacks Collected" (6), the hidden `farm_dont_drop_sacks`, and Vermintide 2's `escape_wagon`.
@@ -1368,6 +1372,12 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `level.lua` loads it.
 - The script writes the texts, `mini_missions_v1_port_level_lines.lua`. The localization file adds them.
 
+- Vermintide 2's grain sack plays `Play_object_bag_hit_ground` when it lands, but none of the game's banks has it. Wheat
+  and Chaff's bank has Vermintide 1's, from its `general_props` bank: one of four recordings, with random volume, pitch
+  and low-pass. It keeps Vermintide 1's volume, -8 dB, since the barrel and the statue have the same volume in both
+  games. It falls silent at 25 m, as Vermintide 2's barrel does, where Vermintide 1's does at 20 m. It plays on `sfx`,
+  as the name of the bus the barrel is on, two below `sfx`, isn't known.
+
 ## Sound stand-ins
 
 - The levels' other sounds use Vermintide 2 stand-ins, not rebuilt Vermintide 1 banks. Vermintide 2's Wwise can't load
@@ -1377,4 +1387,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `Play_ambience_reikwald_river_wind` have one.
 - The houses' sound environment is `amb_ussingen_house` in the two night towns, Well Watch and Waterfront. It is
   `amb_farmlands_room` in the farm and in Black Powder's dawn town.
+- A sound environment names its ambient sound without `Play_`. vmb didn't find the banks of such sounds until 2026-12-29,
+  so `levels.package` had none for the houses in four of the levels, or for the outdoors of Waterfront, Wheat and Chaff
+  and Black Powder.
 - `vmb generate` added `morris_common` to `levels.package`.

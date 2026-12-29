@@ -44,6 +44,23 @@ class Sound:
         self.event = event or name
 
 
+class RandomSounds:
+    """Recordings of a sound, of which its event plays one at random. wavs is each recording's file by its name. The
+    ranges are the lowest and highest random change of the volume in dB, the pitch in cents and the low-pass filter. The
+    rest is as in Sound."""
+
+    def __init__(self, name, wavs, bus, attenuation=None, volume=0, volume_range=None, pitch_range=None,
+                 low_pass_range=None):
+        self.name = self.event = name
+        self.takes = [Sound(take, None, bus, wav=wav) for take, wav in wavs.items()]
+        self.bus = bus
+        self.attenuation = attenuation
+        self.volume = volume
+        self.volume_range = volume_range
+        self.pitch_range = pitch_range
+        self.low_pass_range = low_pass_range
+
+
 class Attenuation:
     """An attenuation: the volume falls from 0 dB at 0 m to silence at max_distance along Wwise's curve shape, and the
     high-pass filter grows from 0 at 0 m to max_high_pass at max_distance. With volume, the volume goes through its points
@@ -181,29 +198,73 @@ def attenuation_xml(a):
         usage('HighPassFilterUsage', high_pass), usage('SpreadUsage', spread), usage('FocusUsage', 'None'))
 
 
+def source_xml(sound):
+    """The XML of a sound's audio file"""
+    return ('\t\t\t\t\t<ChildrenList>\n'
+            '\t\t\t\t\t\t<AudioFileSource Name="{name}" ID="{source}" ShortID="{source_id}">\n'
+            '\t\t\t\t\t\t\t<Language>SFX</Language>\n'
+            '\t\t\t\t\t\t\t<AudioFile>{name}.wav</AudioFile>\n'
+            '\t\t\t\t\t\t</AudioFileSource>\n'
+            '\t\t\t\t\t</ChildrenList>\n'
+            '\t\t\t\t\t<ActiveSourceList>\n'
+            '\t\t\t\t\t\t<ActiveSource Name="{name}" ID="{source}" Platform="Linked"/>\n'
+            '\t\t\t\t\t</ActiveSourceList>\n').format(
+        name=sound.name, source=guid('source/' + sound.name), source_id=fnv1('source/' + sound.name))
+
+
+def random_property(owner, name, kind, value, limits):
+    """A property's XML, with a random change between the limits"""
+    return ('\t\t\t\t\t\t<Property Name="%s" Type="%s">\n'
+            '\t\t\t\t\t\t\t<ValueList>\n'
+            '\t\t\t\t\t\t\t\t<Value>%g</Value>\n'
+            '\t\t\t\t\t\t\t</ValueList>\n'
+            '\t\t\t\t\t\t\t<ModifierList>\n'
+            '\t\t\t\t\t\t\t\t<ModifierInfo>\n'
+            '\t\t\t\t\t\t\t\t\t<Modifier Name="" ID="%s">\n'
+            '\t\t\t\t\t\t\t\t\t\t<PropertyList>\n'
+            '\t\t\t\t\t\t\t\t\t\t\t<Property Name="Enabled" Type="bool" Value="True"/>\n'
+            '\t\t\t\t\t\t\t\t\t\t\t<Property Name="Max" Type="Real64" Value="%g"/>\n'
+            '\t\t\t\t\t\t\t\t\t\t\t<Property Name="Min" Type="Real64" Value="%g"/>\n'
+            '\t\t\t\t\t\t\t\t\t\t</PropertyList>\n'
+            '\t\t\t\t\t\t\t\t\t</Modifier>\n'
+            '\t\t\t\t\t\t\t\t</ModifierInfo>\n'
+            '\t\t\t\t\t\t\t</ModifierList>\n'
+            '\t\t\t\t\t\t</Property>\n') % (
+        name, kind, value, guid('modifier/%s/%s' % (owner, name)), limits[1], limits[0])
+
+
 def write_work_units(project_dir, bank, sounds, attenuations):
     sound_xml = inclusions = ''
     actions = {}
 
     for s in sounds:
         sound = guid('sound/' + s.name)
-        source = guid('source/' + s.name)
         properties = references = ''
+        takes = getattr(s, 'takes', None)
+        volume_range = getattr(s, 'volume_range', None)
 
         if s.attenuation:
             properties = ('\t\t\t\t\t\t<Property Name="3DSpatialization" Type="int16" Value="1"/>\n'
                           '\t\t\t\t\t\t<Property Name="ListenerRelativeRouting" Type="bool" Value="True"/>\n'
                           '\t\t\t\t\t\t<Property Name="OverridePositioning" Type="bool" Value="True"/>\n')
 
-        if s.loop:
+        if getattr(s, 'loop', False):
             properties += '\t\t\t\t\t\t<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>\n'
 
-        if s.volume:
+        if volume_range:
+            properties += random_property(s.name, 'Volume', 'Real64', s.volume, volume_range)
+        elif s.volume:
             properties += ('\t\t\t\t\t\t<Property Name="Volume" Type="Real64">\n'
                            '\t\t\t\t\t\t\t<ValueList>\n'
                            '\t\t\t\t\t\t\t\t<Value>%g</Value>\n'
                            '\t\t\t\t\t\t\t</ValueList>\n'
                            '\t\t\t\t\t\t</Property>\n') % s.volume
+
+        if takes and s.pitch_range:
+            properties += random_property(s.name, 'Pitch', 'int32', 0, s.pitch_range)
+
+        if takes and s.low_pass_range:
+            properties += random_property(s.name, 'Lowpass', 'int16', 0, s.low_pass_range)
 
         if properties:
             properties = '\t\t\t\t\t<PropertyList>\n%s\t\t\t\t\t</PropertyList>\n' % properties
@@ -214,7 +275,14 @@ def write_work_units(project_dir, bank, sounds, attenuations):
                           '\t\t\t\t\t\t</Reference>\n') % (
                 s.attenuation, guid('attenuation/' + s.attenuation), ATTENUATIONS_UNIT)
 
-        sound_xml += ('\t\t\t\t<Sound Name="{name}" ID="{sound}" ShortID="{sound_id}">\n'
+        if takes:
+            children = ''.join('\t\t\t\t\t\t<Sound Name="%s" ID="%s" ShortID="%d">\n%s\t\t\t\t\t\t</Sound>\n' % (
+                take.name, guid('sound/' + take.name), fnv1('sound/' + take.name), source_xml(take)) for take in takes)
+            children = '\t\t\t\t\t<ChildrenList>\n%s\t\t\t\t\t</ChildrenList>\n' % children
+        else:
+            children = source_xml(s)
+
+        sound_xml += ('\t\t\t\t<{kind} Name="{name}" ID="{sound}" ShortID="{sound_id}">\n'
                       '{properties}'
                       '\t\t\t\t\t<ReferenceList>\n'
                       '{references}'
@@ -225,18 +293,10 @@ def write_work_units(project_dir, bank, sounds, attenuations):
                       '\t\t\t\t\t\t\t<ObjectRef Name="{bus}" ID="{bus_id}" WorkUnitID="{bus_unit}"/>\n'
                       '\t\t\t\t\t\t</Reference>\n'
                       '\t\t\t\t\t</ReferenceList>\n'
-                      '\t\t\t\t\t<ChildrenList>\n'
-                      '\t\t\t\t\t\t<AudioFileSource Name="{name}" ID="{source}" ShortID="{source_id}">\n'
-                      '\t\t\t\t\t\t\t<Language>SFX</Language>\n'
-                      '\t\t\t\t\t\t\t<AudioFile>{name}.wav</AudioFile>\n'
-                      '\t\t\t\t\t\t</AudioFileSource>\n'
-                      '\t\t\t\t\t</ChildrenList>\n'
-                      '\t\t\t\t\t<ActiveSourceList>\n'
-                      '\t\t\t\t\t\t<ActiveSource Name="{name}" ID="{source}" Platform="Linked"/>\n'
-                      '\t\t\t\t\t</ActiveSourceList>\n'
-                      '\t\t\t\t</Sound>\n').format(
-            name=s.name, sound=sound, sound_id=fnv1('sound/' + s.name), source=source,
-            source_id=fnv1('source/' + s.name), properties=properties, references=references,
+                      '{children}'
+                      '\t\t\t\t</{kind}>\n').format(
+            kind='RandomSequenceContainer' if takes else 'Sound', name=s.name, sound=sound,
+            sound_id=fnv1('sound/' + s.name), children=children, properties=properties, references=references,
             conversion=CONVERSION[0], conversion_id=CONVERSION[1], conversion_unit=CONVERSION[2], bus=s.bus,
             bus_id=guid('bus/' + s.bus), bus_unit=MASTER_MIXER_UNIT)
         actions.setdefault(s.event, []).append(
@@ -367,7 +427,9 @@ def build(project_file, bank, sounds, wwise_dir, attenuations=()):
     generated = os.path.join(project_dir, 'GeneratedSoundBanks', 'Windows')
     os.makedirs(originals, exist_ok=True)
 
-    for s in sounds:
+    files = [take for s in sounds for take in getattr(s, 'takes', [s])]
+
+    for s in files:
         original = os.path.join(originals, s.name + '.wav')
 
         if s.wav:
@@ -383,5 +445,5 @@ def build(project_file, bank, sounds, wwise_dir, attenuations=()):
 
     ids = media_ids(generated)
     path = os.path.join(generated, bank + '.bnk')
-    replace_media(path, {ids[s.name]: s.wem for s in sounds})
+    replace_media(path, {ids[s.name]: s.wem for s in files})
     return path

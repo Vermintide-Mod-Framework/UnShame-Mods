@@ -197,6 +197,13 @@ def fnv1(name):
     return h
 
 
+def event_takes(bundle_dir, bank_name, event):
+    """The files an event plays one of at random. They must be in the bank, not streamed."""
+    bank_key = (vt1_bundles.name_hash('wwise_bank'), vt1_bundles.name_hash(bank_name))
+    bank = Bank(read_newest(bundle_dir, {bank_key})[bank_key])
+    return [bank.embedded[media_id] for media_id, _ in bank.sources(event)]
+
+
 def event_files(bundle_dir, bank_name, events):
     """Each event's file: the one file it plays, embedded or streamed. The bank's events must play one file each."""
     bank_key = (vt1_bundles.name_hash('wwise_bank'), vt1_bundles.name_hash(bank_name))
