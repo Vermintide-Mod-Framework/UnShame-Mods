@@ -847,18 +847,19 @@ them Onslaught's, and the changes from those are below. The level has no random 
     before the tone mapping, against the same view in the editor.
   - The exposure is 0.034. In that view the eye adaptation is at its brightest limit, so the picture is 1.22 times the
     light.
-  - Vermintide 1's fog has a colour of its own, a blue grey, whatever the light. Vermintide 2's fog is lit, and the sun
-    and the ambient map are both warm. With an even mix of them the whole level was brown (2026-12-29). So the fog is lit
-    mostly by ambient light (`volumetric_ambient_multiplier` 6, `volumetric_global_light_multiplier` about 0.3), nearly
-    the same in every direction (`volumetric_phase` 0.02), and its albedo is blue enough to undo the warm light.
-  - `volumetric_phase` isn't 0, since the shader then looks up the ambient map in no direction.
+  - Vermintide 1's fog is a blue grey away from the sun, whatever the light, and glows with the sun's colour toward it
+    (`fog_sun_blend`). Vermintide 2's fog is lit. The ambient light gives it the blue grey and the sun, through
+    `volumetric_phase` 0.3, the glow. Its albedo and the two volumetric multipliers are solved for both directions, from
+    a screenshot of each (2026-12-29). With an even mix of the two lights the whole level was brown, and with no phase
+    it was grey toward the sun.
+  - The ambient map is warm, and Vermintide 1's shade is neutral, so the ambient tint is a little blue.
   - The two height fogs are together about 0.011 per metre at 80 m, where players are, and end at 140 m.
   - `ambient_tint_top_enabled` is on, which the user found better in the editor (2026-12-29). Surfaces facing up get
     Vermintide 1's ambient tint, and surfaces facing down a quarter of it. The fog gets the average of the two, so its
     colour is worked out from that.
   - The sun is 1.56 times Vermintide 1's. With less, sunlit ground was less than half as bright as in Vermintide 1.
-  - The sky is 0.7 times as bright as Vermintide 1's and nearly neutral. Vermintide 1's is orange, but its fog covers the
-    sky and turns it grey. At full strength it was twice as bright as in the screenshot.
+  - The sky is 1.8 times as bright as Vermintide 1's and nearly neutral, since the fog covers more of it here. Toward the
+    sun, Vermintide 1's sky is almost white.
   - The light shafts are multiplied by the fog's albedo and the sun, so their strength is lowered to match.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
