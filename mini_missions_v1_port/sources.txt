@@ -681,7 +681,7 @@ shaders/fx/uvdistort_fire.material
 shaders/fx/uvdistort_fire_flame.material
 shaders/fx/warpstone.material
 shaders/ghost.material
-shaders/honduras_terrain_3_blend.material
+shaders/honduras_terrain_3_blend_simple.material
 shaders/hub_element.material
 shaders/hub_element_unlit.material
 shaders/hub_element_unlit_op.material
@@ -748,6 +748,7 @@ texture_categories/detail_nm.texture_category
 texture_categories/environment_df.texture_category
 texture_categories/environment_dfa.texture_category
 texture_categories/environment_hm.texture_category
+texture_categories/environment_hma.texture_category
 texture_categories/environment_il.texture_category
 texture_categories/environment_ma.texture_category
 texture_categories/environment_nm.texture_category
@@ -5879,8 +5880,6 @@ units/textures/s/snow_02_nm.png
 units/textures/s/snow_02_nm.texture
 units/textures/s/spider_web_df.png
 units/textures/s/spider_web_df.texture
-units/textures/t/terrain_erosion_01_nm.png
-units/textures/t/terrain_erosion_01_nm.texture
 units/textures/t/tiling_gore_01_nm.png
 units/textures/t/tiling_gore_01_nm.texture
 units/textures/t/town_brick_small_01_df.png

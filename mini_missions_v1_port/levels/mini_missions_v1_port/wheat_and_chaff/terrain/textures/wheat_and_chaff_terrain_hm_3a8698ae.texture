@@ -4,7 +4,7 @@ common = {
 	}
 	output = {
 		apply_processing = false
-		category = "texture_categories/environment_hm"
+		category = "texture_categories/environment_hma"
 		cut_alpha_threshold = 0.5
 		enable_cut_alpha_threshold = false
 		format = "DXT5"

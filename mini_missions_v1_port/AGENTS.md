@@ -149,11 +149,16 @@ Steps for one level:
     base is `stone_wet`.
   - The editor changes a blend map a little when it saves the level, in the 4 by 4 blocks where layers mix. It isn't
     hand painting.
-  - Vermintide 1's base has a blend mask, slot `9933e9d8`, and Vermintide 2 has no slot for it. The blue layer's is
-    `e9c9c6d3`. Well Watch, Waterfront and Black Powder only have `9933e9d8`, and their base and blue layer have the
-    same texture.
-- Vermintide 2's terrain shader blends in a normal map called the large tile, even when the material has no texture for
-  it. The ground is black then. `port_terrain.py` sets its strength to 0 when Vermintide 1's material has none.
+- The mini missions' terrains use Vermintide 2's `shaders/honduras_terrain_3_blend_simple` (2026-12-29). It blends the
+  layers with Vermintide 1's formula: a layer shows first where the base is low, as moss does between cobblestones.
+  - They used `shaders/honduras_terrain_3_blend` before. It only adds to a layer by the layer's own height, which it
+    reads from the red channel of a texture. The textures it was given were Vermintide 1's metalness and ambient
+    occlusion, with nothing in red. So a layer only showed where it was painted at almost full strength.
+  - Vermintide 1 has two terrain shaders. In Well Watch's, Waterfront's and Black Powder's, the blue layer is water:
+    the ground under it, smooth, darker and partly metallic. Vermintide 2's shader can't make one layer metallic, so
+    the blue layer has a darkened copy of the cobblestones, `water_df`.
+  - To check a terrain's blend, draw the layers with the shader's formula. The strongest layer in the blend map doesn't
+    say what shows.
 - `port_flow.py` leaves out a node that makes a particle effect the level doesn't have. A level with such a node
   doesn't compile.
 
