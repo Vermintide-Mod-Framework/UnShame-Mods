@@ -851,7 +851,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 - `tests/waterfront.lua` is the `waterfront` suite, run with `/test waterfront`. It checks that the hidden spawners
   have the navmesh where they put enemies. It checks that a clan rat from every spawner, and a Chaos warrior from every
-  hidden spawner and the shipyard's, live for 15 s.
+  hidden spawner and the shipyard's, live for 15 s. The checks are in `tests/spawners.lua`, which Wheat and Chaff's
+  suite uses too.
 - Its enemies are kept from the game's despawn of enemies far from every player.
 - The game's own kills (off the navmesh, kill volumes) are the enemy hurting itself, which `last_damage_data` leaves
   out. So the test reads `recent_damages`.
@@ -983,6 +984,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - There are three locations with their names.
 - Pickups: healing 12, 9, 7 and 7, 5 ammo, 4 potions and 6 grenades. The surface is `stone`.
 - The Content is set up for test runs as for Waterfront.
+- `tests/wheat_and_chaff.lua` is the `wheat_and_chaff` suite, run with `/test wheat_and_chaff`. It has Waterfront's
+  spawner checks. It also checks stormvermin from the hidden spawners and the ones the terror events name.
 
 ## Black Powder
 

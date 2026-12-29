@@ -53,6 +53,7 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
   ledges, save, then add the three nav Lua files to the mod's package. Look at the fences, the terrain, the backdrop
   foliage, the ferns, the giant redwoods, and the trees, bushes and grass, which are now all
   Vermintide 1's.
+- [ ] Run `/test wheat_and_chaff`, which checks the spawners. It hasn't run yet.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
 

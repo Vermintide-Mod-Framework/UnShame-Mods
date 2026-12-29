@@ -203,12 +203,13 @@ mod:hook_safe("VolumeSystem", "register_volume", function (self, volume_name, vo
 end)
 
 mod.on_all_mods_loaded = function ()
-	-- Well Watch's and Waterfront's in-game tests, for the Developer Tools mod's test runner when that mod is loaded
+	-- The levels' in-game tests, for the Developer Tools mod's test runner when that mod is loaded
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch.key)
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/waterfront")(dev_tools.test_runner, levels.waterfront.key)
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/wheat_and_chaff")(dev_tools.test_runner, levels.wheat_and_chaff.key)
 		-- Commands for testing the levels alone
 		mod:dofile("scripts/mods/mini_missions_v1_port/dev_commands")(levels.waterfront.key)
 	end
