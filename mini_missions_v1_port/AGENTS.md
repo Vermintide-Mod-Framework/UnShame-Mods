@@ -840,17 +840,23 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The environment is `environment/farm_01`. It is the only one of the five levels in daylight, so it can't have the
   night cemetery's camera (`environment/holly_cemetery_01`). Its eye adaptation stops at a brightness of 0.003, and the
   whole screen was white.
-  - The bloom, emissive and volumetric light values are Against the Grain's (`environment/honduras_farm_lands_02`), whose
+  - The bloom and emissive values are Against the Grain's (`environment/honduras_farm_lands_02`), whose
     sun is nearly the same. The eye adaptation's range is Against the Grain's (0.003 to 0.02) times 1.4, as the farm's
     sun is that much brighter.
-  - The exposure, ambient light and fog are matched to a screenshot of the level in Vermintide 1. Its brightness was
-    measured before the tone mapping, against the same view in the editor.
-  - The exposure is 0.034, and the ambient tint is Vermintide 1's own. The 2.22 times of Waterfront made the shade
-    almost three times too bright.
-  - The two height fogs are together about 0.01 per metre at 80 m, where players are, and end at 140 m. The fog's albedo
-    makes its colour Vermintide 1's, warmer towards the sun (`volumetric_phase` 0.3).
-  - The fog also covers part of the sky, so the sky is 1.5 times as bright as in Vermintide 1.
-  - The light shafts are multiplied by the fog's albedo, so their strength is lowered to match.
+  - The exposure, light and fog are matched to screenshots of the level in Vermintide 1. Their colours were measured
+    before the tone mapping, against the same view in the editor.
+  - The exposure is 0.034. In that view the eye adaptation is at its brightest limit, so the picture is 1.22 times the
+    light.
+  - Vermintide 1's fog has a colour of its own, a blue grey, whatever the light. Vermintide 2's fog is lit, and the sun
+    and the ambient map are both warm. With an even mix of them the whole level was brown (2026-12-29). So the fog is lit
+    mostly by ambient light (`volumetric_ambient_multiplier` 9, `volumetric_global_light_multiplier` about 0.3), nearly
+    the same in every direction (`volumetric_phase` 0.02), and its albedo is blue enough to undo the warm light.
+  - `volumetric_phase` isn't 0, since the shader then looks up the ambient map in no direction.
+  - The two height fogs are together about 0.008 per metre at 80 m, where players are, and end at 140 m.
+  - The ambient tint is half of Vermintide 1's and the sun 1.25 times its. The fog's ambient light follows the tint too,
+    so its multiplier is raised by as much.
+  - The sky's tint is neutral. Vermintide 1's is orange, but its fog covers the sky and turns it grey.
+  - The light shafts are multiplied by the fog's albedo and the sun, so their strength is lowered to match.
 - The terrain is `6cc7d7a44328c9cb`, 600 m with 1024 samples, ported as
   `wheat_and_chaff/terrain/wheat_and_chaff_terrain`. One of its textures has no slot in Vermintide 2's terrain
   material and is left out.
