@@ -77,9 +77,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.185117
-				0.2302677
-				0.2010523
+				0.2255
+				0.2145
+				0.2386
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -152,11 +152,11 @@ settings = {
 				0.195
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.298
+				-1.46
 			]
-			skydome_intensity = 1.658463
-			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_intensity = 2.117
+			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
 				0.03818319
 				0.04490611
@@ -226,10 +226,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
+			volumetric_ambient_multiplier = 8.403
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
+			volumetric_global_light_multiplier = 0.4057
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -317,9 +317,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.1892145
-				0.2696577
-				0.1575647
+				0.2315
+				0.2537
+				0.1908
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -392,10 +392,10 @@ settings = {
 				0.25
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.078
+				-0.73
 			]
-			skydome_intensity = 1.075839
+			skydome_intensity = 1.079
 			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
 				0.2034496
@@ -466,12 +466,12 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
+			volumetric_ambient_multiplier = 6.978
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
+			volumetric_global_light_multiplier = 0.02831
 			volumetric_local_light_multiplier = 2
-			volumetric_phase = 0.4
+			volumetric_phase = 0.7
 			wind_amount = [
 				0
 				0
@@ -777,9 +777,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.185117
-				0.2302677
-				0.2010523
+				0.2255
+				0.2145
+				0.2386
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -852,11 +852,11 @@ settings = {
 				0.195
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.298
+				-1.46
 			]
-			skydome_intensity = 1.658463
-			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_intensity = 2.117
+			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
 				0.03818319
 				0.04490611
@@ -926,10 +926,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
+			volumetric_ambient_multiplier = 8.403
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
+			volumetric_global_light_multiplier = 0.4057
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -1017,9 +1017,9 @@ settings = {
 				3414.67
 			]
 			fog_color = [
-				0.1812735
-				0.2322851
-				0.2028784
+				0.2193
+				0.2176
+				0.2367
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -1092,11 +1092,11 @@ settings = {
 				0.195
 			]
 			skydome_fog_height_falloff = [
-				0.178
-				-3.56
+				0.298
+				-1.46
 			]
-			skydome_intensity = 1.658463
-			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
+			skydome_intensity = 1.903
+			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
 				0.03818319
 				0.04490611
@@ -1166,10 +1166,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 2
+			volumetric_ambient_multiplier = 11.84
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 2
+			volumetric_global_light_multiplier = 0.2505
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [

@@ -400,6 +400,7 @@ texture = [
 	"fx/textures/seagulls"
 	"levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
 	"levels/mini_missions_v1_port/black_powder/environment/textures/global_specular_map_39516c42"
+	"levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 	"levels/mini_missions_v1_port/black_powder/terrain/black_powder_terrain_hmap"
 	"levels/mini_missions_v1_port/black_powder/terrain/black_powder_terrain_mat0"
 	"levels/mini_missions_v1_port/black_powder/terrain/textures/black_powder_terrain_df_51821f81"

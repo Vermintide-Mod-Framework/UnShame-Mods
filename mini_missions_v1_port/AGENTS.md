@@ -944,6 +944,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
   its own light.
 - The environment is `environment/bridge`, set up as Waterfront's. The fog is Waterfront's first one, with its top as
   far above the level's ground: 87.5 m.
+  - The sky is done as Wheat and Chaff's (2026-12-29). It has Vermintide 1's fade into the fog, 0.298 and -1.46, and its
+    second cloud layer is baked into the level's own `skydome_map_with_clouds`. The clouds of that layer don't drift.
+  - The fog's albedo, phase and volumetric multipliers are fitted to Vermintide 1's fog colour at every angle to the
+    moon. The remake's gave the moon's green too much of the fog, so the lower sky was green instead of grey.
+  - Fog and sky are 2.08 times Vermintide 1's, since the ambient light is brighter here too. That is 0.73 of the fog's
+    average before. The sky was as dark as Vermintide 1's, against a fog three times as bright.
+  - The fog's albedo is as bright as before, so lamps light the fog as they did.
+  - The flow only blends to `underwater`. `d707d37a` isn't used, and has the fade and the fog but not the second clouds.
 - The terrain is `cf7c60b70b8a30ed`, 80 m with 256 samples, ported as `black_powder/terrain/black_powder_terrain`.
 - Units Vermintide 2 doesn't have are ported in `black_powder/units`.
   - The bridge, four units at 193.84 -96.70 (`unit_77f46205`, `unit_ab12d737`, `unit_b0b52a4b`, `unit_15a731c2`), is
