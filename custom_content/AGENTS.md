@@ -738,8 +738,8 @@ statistic the book reads.
 ### Testing them
 
 - `/achievement <level> <achievement> [count]` changes the local player's own count of any custom level's achievement.
-- It marks the statistic as changed, so the game saves it. In the keep that happens at once, and in a mission with the
-  mission's result.
+- It marks the statistic as changed, so the game saves it. In the keep that happens at once. In a mission it's kept if
+  the mission is won, as a real count is.
 - Without a count it makes an incomplete achievement complete, and a complete one 0 again. With a count it sets that
   count.
 - The level is its key or the name its mod gave it, such as `well_watch`. When two mods have a level of that name, it
