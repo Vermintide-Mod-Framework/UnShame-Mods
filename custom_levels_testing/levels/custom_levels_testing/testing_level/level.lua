@@ -32,7 +32,7 @@ return {
 				item_type = "test_reward_type",
 				information_text = "test_reward_information",
 				description = "test_reward_description",
-				inventory_icon = "test_reward_icon",
+				inventory_icon = "custom_levels_testing_medal",
 				rarity = "exotic",
 			},
 		},
