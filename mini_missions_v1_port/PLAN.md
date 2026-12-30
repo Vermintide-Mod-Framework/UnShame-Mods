@@ -40,8 +40,6 @@ changed there since.
 - [ ] For the user in the game, with a client: a player who joins during a well's objective sees the well's health bar.
 - [ ] For the user in the game, with a client: the client sees a destroyed well's poison cloud, and so does a player
   who joins during its 60 seconds.
-- [ ] Run the `well_watch` suite's two coach scenarios again. They haven't run since the suite started the mission
-  through its mission unit instead of from Lua.
 
 ## Waterfront
 
