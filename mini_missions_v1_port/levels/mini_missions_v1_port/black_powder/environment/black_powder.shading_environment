@@ -57,7 +57,7 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.062
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -226,10 +226,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 9.243
+			volumetric_ambient_multiplier = 12.48
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.568
+			volumetric_global_light_multiplier = 1.136
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -757,7 +757,7 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.062
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -926,10 +926,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 9.243
+			volumetric_ambient_multiplier = 12.48
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.568
+			volumetric_global_light_multiplier = 1.136
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -997,7 +997,7 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.062
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
@@ -1166,10 +1166,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 13.024
+			volumetric_ambient_multiplier = 17.58
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.3507
+			volumetric_global_light_multiplier = 0.701
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
