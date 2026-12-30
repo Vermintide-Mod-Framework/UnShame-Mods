@@ -1275,8 +1275,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The lobby browser pictures are cut from the same pictures by `port_level_images.py --small-only`. They are 97 by 58
   with a black edge, as Vermintide 2's small level pictures are, and declared as `small_level_image` and
   `small_level_image_material`. Without them the list of games showed a "?".
-- The loading screens are Vermintide 1's own 1920 by 1080 pictures, as they are, frame included, but for Well Watch's,
-  Waterfront's and Wheat and Chaff's. They are DDS files with their own texture settings.
+- Man the Ramparts' loading screen is Vermintide 1's own 1920 by 1080 picture, as it is, frame included. It is a DDS
+  file with its own texture settings. The others' are the user's screenshots.
   - The game loads a loading screen package by name (`resource_packages/loading_screens/<loading_ui_package_name>`).
     Whether it finds one in a mod's bundle is unknown. So, as the Red Moon Inn does, the levels keep the default package
     and draw their own material, which the mod's package has.
@@ -1293,6 +1293,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Wheat and Chaff's is the user's screenshot of the view in Vermintide 1's picture,
     `tools/loading_screen_wheat_and_chaff_source.webp`, made as Waterfront's (2026-12-30). So is its lobby browser
     picture.
+  - Black Powder's is made the same way from `tools/loading_screen_black_powder_source.webp` (2026-12-30), and so is its
+    lobby browser picture.
 - `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1) is left out. Vermintide 2's music has no
   such state.
 - In Vermintide 1, when every player who isn't disabled is in an end area, the level is completed. That sends
@@ -1323,8 +1325,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   from where the four differ.
 - Each square is 740 by 740 from 160 down. Across, it starts where it shows what the level's map picture shows: Well
   Watch from 630, Waterfront from 560, Wheat and Chaff from 720 and Black Powder from 610.
-- Black Powder's loading screen is the level's own `loading_screen.dds`. The others' are the user's screenshots, so
-  Vermintide 1's are kept as `tools/vt1_loading_screen_well_watch.dds`, `_waterfront.dds` and `_wheat_and_chaff.dds`.
+- The four levels' own loading screens are the user's screenshots, so Vermintide 1's are kept as
+  `tools/vt1_loading_screen_<level>.dds`.
 - Man the Ramparts is not in the picture for now. The four pictures are in a two by two grid in the description's
   order. Well Watch and Waterfront are at the top, Wheat and Chaff and Black Powder at the bottom.
 - The two that aren't available yet keep 40% of their brightness and half their colour.

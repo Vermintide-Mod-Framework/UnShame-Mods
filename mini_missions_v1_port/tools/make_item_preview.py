@@ -5,8 +5,8 @@ squares go in a grid with a black border between them and none at the edges. The
 are faded.
 Vermintide's mark (tools/item_preview_icon.png) is drawn over the middle.
 
-Black Powder's loading screen is the level's own (loading_screen.dds). The others' are the user's screenshots now, so
-Vermintide 1's are kept in tools (vt1_loading_screen_<level>.dds).
+The levels' own loading screens are the user's screenshots, so Vermintide 1's are kept in tools
+(vt1_loading_screen_<level>.dds).
 
 Usage: make_item_preview.py
 """
@@ -14,7 +14,6 @@ import os, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.dirname(HERE)
-LEVELS = os.path.join(MOD, 'levels', 'mini_missions_v1_port')
 
 # The missions in the picture, row by row: the level, whether it is available, its Vermintide 1 loading screen, and
 # how far from the loading screen's left edge its square starts
@@ -22,7 +21,7 @@ MISSIONS = [
     ('well_watch', True, os.path.join(HERE, 'vt1_loading_screen_well_watch.dds'), 630),
     ('waterfront', True, os.path.join(HERE, 'vt1_loading_screen_waterfront.dds'), 560),
     ('wheat_and_chaff', False, os.path.join(HERE, 'vt1_loading_screen_wheat_and_chaff.dds'), 720),
-    ('black_powder', False, os.path.join(LEVELS, 'black_powder', 'loading_screen.dds'), 610),
+    ('black_powder', False, os.path.join(HERE, 'vt1_loading_screen_black_powder.dds'), 610),
 ]
 COLUMNS = 2
 SIZE = 512
