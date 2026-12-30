@@ -3287,7 +3287,6 @@ units/materials/g/generic_wood_planks_01.material
 units/materials/g/grain_01.material
 units/materials/g/grain_sack_01.material
 units/materials/g/green_moon.material
-units/materials/g/green_moon_primary.material
 units/materials/h/helmgart_stones_01.material
 units/materials/h/helmgart_wall_cornerstone_01.material
 units/materials/h/helmgart_window_01.material
@@ -4998,8 +4997,6 @@ units/shadow_box/shadow_box_1x1_01.flow_editor
 units/shadow_box/shadow_box_1x1_01.unit
 units/skydome/green_moon.bsi
 units/skydome/green_moon.unit
-units/skydome/green_moon_primary.bsi
-units/skydome/green_moon_primary.unit
 units/skydome/moon.bsi
 units/skydome/moon.unit
 units/skydome/skydome.material
