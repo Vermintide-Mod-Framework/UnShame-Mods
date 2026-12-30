@@ -1021,8 +1021,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The suite's sack checks are in `tests/sacks.lua`, and the ones for career skills in `tests/carried_items.lua`, which
   Black Powder's suite shares. They respawn the player as each career, pick up a sack the game's
   way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
-  and a seventh, with stand-ins for the win and the achievement's count, so nothing is won or saved. Drops by clients
-  and the throws into the coach aren't covered.
+  and a seventh, with stand-ins for the last delivery, the win and the achievement's count, so nothing is won or saved.
+  Drops by clients and the throws into the coach aren't covered.
 
 ## Black Powder
 
@@ -1138,7 +1138,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `explosive_barrel`, also when they're downed. The boat takes both, and both count as the spawner's barrel.
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
-  spawned Rat Ogre. `tests/wins.lua` has the stand-in for a win, which it shares with `tests/sacks.lua`.
+  spawned Rat Ogre. `tests/wins.lua` has the stand-ins for a win and a mission's end, which it shares with
+  `tests/sacks.lua`.
   - It has Wheat and Chaff's spawner checks. Stormvermin are checked from the hidden spawners and from those the flow can
     give `bridge_event_a`.
   - It has the same career skill checks, with barrels.
@@ -1445,8 +1446,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
   mission's counter was at most 6 (`achievement_templates.lua`). The counter went up each time the host spawned a sack
   that left a player's hands (`rpc_spawn_pickup_projectile_limited`). The six throws into the coach count, so 6 means no
   drop.
-- Vermintide 2 spawns the sacks with the same RPC, but its missions have no such counter. The host counts in Lua and
-  checks the count on the win. The count is cleared when a level starts.
+- Vermintide 2 spawns the sacks with the same RPC, but its missions have no such counter. The host counts in Lua. The
+  count is cleared when a level starts.
+- The host checks the count when `farm_gathering_event` ends, which is at the sixth delivery, as the user asked
+  (2026-12-30). The message to finish the level then comes while there's still a level to finish. A sack dropped after
+  that doesn't matter. None the Wiser and High As A Kite can fail until the end, so they stay on the win.
 
 ### High As A Kite
 

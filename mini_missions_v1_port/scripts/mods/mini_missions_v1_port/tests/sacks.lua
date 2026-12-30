@@ -1,5 +1,5 @@
--- Tests for Wheat and Chaff's sacks: career skills drop a carried sack, and Special Delivery counts a win without a drop.
--- wheat_and_chaff.lua adds them to its suite.
+-- Tests for Wheat and Chaff's sacks: career skills drop a carried sack, and Special Delivery counts six deliveries
+-- without a drop. wheat_and_chaff.lua adds them to its suite.
 
 local mod = get_mod("mini_missions_v1_port")
 local wins = mod:dofile("scripts/mods/mini_missions_v1_port/tests/wins")
@@ -15,8 +15,12 @@ local tests = {
 	add_skill_scenarios = sacks.add_skill_scenarios,
 }
 
--- Checks that a win counts Special Delivery after six throws, which is one for each sack, and doesn't after a seventh. The
--- suites run on Legend, so a win counts for Champion and Legend.
+-- The mission that ends when the sixth sack is delivered
+local SACK_MISSION = "farm_gathering_event"
+
+-- Checks that the end of the sack mission counts Special Delivery after six throws, which is one for each sack, and
+-- doesn't after a seventh. The win doesn't count it again. The suites run on Legend, so it counts for Champion and
+-- Legend.
 function tests.special_delivery(level)
 	return function (t)
 		sacks.drop_afterwards(t)
@@ -44,18 +48,22 @@ function tests.special_delivery(level)
 			end
 		end
 
-		local ids = wins.achievements_of_a_win(t, level)
+		local ids = wins.achievements_of_a_mission(t, level, SACK_MISSION)
 
 		t.expect(ids == "special_delivery_champion, special_delivery_legend",
-			"after six throws a win on Legend counted: %s", ids == "" and "nothing" or ids)
+			"after six throws the last delivery on Legend counted: %s", ids == "" and "nothing" or ids)
+
+		ids = wins.achievements_of_a_win(t, level)
+
+		t.expect(ids == "", "the win counted: %s", ids)
 
 		if not throw_sack() then
 			return
 		end
 
-		ids = wins.achievements_of_a_win(t, level)
+		ids = wins.achievements_of_a_mission(t, level, SACK_MISSION)
 
-		t.expect(ids == "", "after a seventh throw a win counted: %s", ids)
+		t.expect(ids == "", "after a seventh throw the last delivery counted: %s", ids)
 	end
 end
 

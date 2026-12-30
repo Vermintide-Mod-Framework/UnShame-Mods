@@ -102,14 +102,6 @@ local function a_well_was_destroyed()
 	return false
 end
 
--- When the last defense ends, the host counts Not On Your Watch if no well was poisoned. The game tells each player to
--- finish the level and keeps the count only on a win.
-mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
-	if mission_name == "courtyard_defend" and self.is_server and not a_well_was_destroyed() then
-		increment_difficulty_achievements(well_watch, "not_on_your_watch")
-	end
-end)
-
 -- Waterfront's None the Wiser is for winning without a patrol going for a player. The level's terror events time its
 -- other achievement, Coordinated Assault.
 
@@ -157,7 +149,7 @@ mod:hook_safe(AIGroupTemplates.spline_patrol, "update", function (world, nav_wor
 	end
 end)
 
--- Wheat and Chaff's Special Delivery is Vermintide 1's, for winning without dropping a sack.
+-- Wheat and Chaff's Special Delivery is Vermintide 1's, for delivering the six sacks without dropping one, and winning.
 
 -- How many times a sack has left a player's hands in this level. Throwing a sack into the coach counts too, so without a
 -- drop it's one for each of the six sacks.
@@ -169,6 +161,22 @@ mod:hook_safe("ProjectileSystem", "rpc_spawn_pickup_projectile_limited", functio
 		unit_template_name_id, position, rotation, velocity, angular_velocity, pickup_name_id)
 	if NetworkLookup.pickup_names[pickup_name_id] == "grain_sack" then
 		sacks_let_go = sacks_let_go + 1
+	end
+end)
+
+-- The host counts Not On Your Watch when the last defense ends if no well was poisoned, and Special Delivery when the
+-- sixth sack is delivered if none was dropped. The game tells each player to finish the level and keeps the count only
+-- on a win.
+mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
+	if not self.is_server then
+		return
+	end
+
+	if mission_name == "courtyard_defend" and not a_well_was_destroyed() then
+		increment_difficulty_achievements(well_watch, "not_on_your_watch")
+	elseif mission_name == "farm_gathering_event" and sacks_let_go <= SACKS_TO_DELIVER and
+		Managers.state.game_mode:level_key() == levels.wheat_and_chaff.key then
+		increment_difficulty_achievements(levels.wheat_and_chaff, "special_delivery")
 	end
 end)
 
@@ -191,15 +199,13 @@ mod.on_game_state_changed = function (status, state_name)
 	end
 end
 
--- When the players win, the host counts None the Wiser if no patrol went for a player, Special Delivery if no sack was
--- dropped, and High As A Kite if no Rat Ogre died
+-- When the players win, the host counts None the Wiser if no patrol went for a player, and High As A Kite if no Rat Ogre
+-- died. Either could still fail until then.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
 	local level_key = self:level_key()
 
 	if level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
-	elseif level_key == levels.wheat_and_chaff.key and sacks_let_go <= SACKS_TO_DELIVER then
-		increment_difficulty_achievements(levels.wheat_and_chaff, "special_delivery")
 	elseif level_key == levels.black_powder.key and not a_rat_ogre_died then
 		increment_difficulty_achievements(levels.black_powder, "high_as_a_kite")
 	end

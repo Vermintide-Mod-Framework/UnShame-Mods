@@ -34,7 +34,7 @@ return function (test_runner, level)
 			run = spawner_tests.enemies_survive_spawning("chaos_warrior", spawner_tests.hidden_or_with_id({})),
 		},
 		{
-			name = "Special Delivery counts a win without a drop",
+			name = "Special Delivery counts six deliveries without a drop",
 			run = sack_tests.special_delivery(level),
 		},
 	}

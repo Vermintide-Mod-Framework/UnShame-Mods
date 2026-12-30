@@ -55,11 +55,12 @@ changed there since.
 
 ## Wheat and Chaff
 
-- [ ] Run `/test wheat_and_chaff`, which checks the spawners, the sack drops and Special Delivery. It hasn't run yet.
+- [ ] Run `/test wheat_and_chaff` for Special Delivery, which now counts at the sixth delivery. The spawners and the
+  sack drops passed on 2026-12-30.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
-- [ ] For the user in the game: a win on Champion without dropping a sack completes Special Delivery (Champion), and one
-  with a drop doesn't.
+- [ ] For the user in the game: without a dropped sack, the message for Special Delivery comes at the sixth delivery, and a win
+  on Champion completes it (Champion). With a drop, neither happens.
 - [ ] For the user in the game: the specials keep coming during the event, and the ledges connected on 2026-12-30 work.
 - [ ] For the user in the game: using a career skill drops the sack. Try a skill without a weapon and a leap (Slayer or
   Battle Wizard). The Outcast Engineer, Necromancer and Sister of the Thorn can't use theirs with a sack.
