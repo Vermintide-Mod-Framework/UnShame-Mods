@@ -1329,7 +1329,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Well Watch's is the user's screenshot of the courtyard, `tools/loading_screen_well_watch_source.webp`, with the
     game's dark bands at the top and the bottom. `tools/make_loading_screen.py <Content folder> well_watch` writes the
     PNG, as the Red Moon Inn's tool does for the inn. Its lobby browser picture is cut from the same screenshot
-    (`--source tools/loading_screen_well_watch_source.webp`).
+    (`--source tools/loading_screen_well_watch_source.webp`). It was replaced with a newer screenshot once the ground
+    had its original textures (2026-12-30).
   - Waterfront's is the user's screenshot of the port's crane and harbour,
     `tools/loading_screen_waterfront_source.webp`, made the same way (`make_loading_screen.py <Content folder>
     waterfront`), with Well Watch's texture settings. Its lobby browser picture (`small_level_image.png`) is cut from

@@ -42,7 +42,6 @@ changed there since.
   who joins during its 60 seconds.
 - [ ] Run the `well_watch` suite's two coach scenarios again. They haven't run since the suite started the mission
   through its mission unit instead of from Lua.
-- [ ] Run the `well_watch` suite's two scenarios for Not On Your Watch. They haven't run yet.
 
 ## Waterfront
 
@@ -53,11 +52,11 @@ changed there since.
 - [ ] Run `/test waterfront` again: no rats die on the harbour floor, now that `volume_nav_harbour_floor_exclusive`
   keeps the navmesh off it.
 - [ ] For the user in the game: heroes left in a caved-in area die, bots and downed players included.
-- [ ] Run the `waterfront` suite's scenarios for Coordinated Assault, None the Wiser and the boat. They haven't run yet.
+- [ ] Run the `waterfront` suite's scenarios for None the Wiser and the boat again. They failed on 2026-12-30 because of
+  the tests, which are fixed since.
 
 ## Wheat and Chaff
 
-- [ ] Run the `wheat_and_chaff` suite's scenario for the full coach. It hasn't run yet.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
 - [ ] For the user in the game: without a dropped sack, the message for Special Delivery comes at the sixth delivery, and a win
@@ -68,7 +67,8 @@ changed there since.
 
 ## Black Powder
 
-- [ ] Run the `black_powder` suite's scenario for the full boat. It hasn't run yet.
+- [ ] Run the `black_powder` suite's scenario for the full boat again. It failed on 2026-12-30 because of the test, which
+  is fixed since.
 - [ ] For the user in the game: Olesya stands on the boat, moves with it, waves, and speaks with subtitles when the
   players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their
