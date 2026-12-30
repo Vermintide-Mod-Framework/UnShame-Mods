@@ -58005,7 +58005,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 3.206311
+			InterestPointDistance = 3.749792
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -58014,19 +58014,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 167.540009
-				Y = -83.929001
-				Z = 56.352573
+				X = 147.324753
+				Y = 32.735775
+				Z = 62.096146
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.992578
-				X = 0.085587
-				Y = -0.007438
-				Z = 0.08607
+				W = -0.902073
+				X = 0.106499
+				Y = -0.049053
+				Z = 0.41535
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.6658
+			TranslationSpeed = 0.295867
 		}
 	}
 	Triggers = [
@@ -161211,7 +161211,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "77ba743a-5cf9-4f7d-b6dff0ce5518ce7e"
+				smart_object_id = "dbc82d42-3638-5b91-a4fd-5837f17c46ac"
 			}
 			StoryOverridePoses = {
 			}
@@ -161334,7 +161334,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "a0ce5303-670f-4a63-9fc053a9321bdcfe"
+				smart_object_id = "b70f5d19-1308-593a-aea6-f8a31a7bdef7"
 			}
 			StoryOverridePoses = {
 			}
@@ -161416,7 +161416,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "955ea9e0-5357-44b1-ade09d315fcdcf18"
+				smart_object_id = "e5334197-8b4a-5688-a523-d5e40f464d5e"
 			}
 			StoryOverridePoses = {
 			}
@@ -262069,15 +262069,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 148.683776855469
-				Y = 20.8002319335938
-				Z = 54.0191993713379
+				X = 148.635925
+				Y = 21.212482
+				Z = 54.019199
 			}
 			Rot = {
-				W = -0.875815033912659
+				W = -0.875815
 				X = 0
 				Y = 0
-				Z = 0.482647031545639
+				Z = 0.482647
 			}
 			Scl = {
 				X = 1
@@ -262270,9 +262270,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 151.41862487793
-				Y = 35.2120742797852
-				Z = 59.6889991760254
+				X = 150.785019
+				Y = 35.806561
+				Z = 59.688999
 			}
 			Rot = {
 				W = -1
@@ -273936,6 +273936,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "0e0c1ca3-a94a-48f2-be6d-47704324ebce"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -273973,6 +273975,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
@@ -274013,6 +274017,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "69f1c685-eb8e-4e60-a08b-22dccf3c4ba8"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -274051,6 +274057,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "ce5ac90c-8d5f-59f5-ab1f-6dcd54150644"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -274091,6 +274099,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -274129,6 +274139,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "8db9118b-c9e4-4d54-b80f-ee4e7bf4a78a"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -274170,7 +274182,85 @@ editor_metadata = {
 				ledge_enabled = false
 				smart_object_id = "a7675c96-9f68-4b9a-8b1e-efaa1117cfef"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/architecture/docks/docks_wood_scaffold_03_walkable"
+		}
+		{
+			Cameras = {
+			}
+			Id = "23f35c6b-efc3-4266-84e7-33b45fb9582d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "seedpoint_006"
+			OverridePoses = {
+			}
+			Path = "core/gwnav/units/seedpoint/seedpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 159.766022
+				Y = 39.070908
+				Z = 57.829098
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "core/gwnav/units/seedpoint/seedpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b8764f87-e05e-4766-84dd-32ae6ea9a34e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "seedpoint_008"
+			OverridePoses = {
+			}
+			Path = "core/gwnav/units/seedpoint/seedpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 150.48494
+				Y = 37.963009
+				Z = 57.829098
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
 	]
 	Volumes = [
@@ -277498,6 +277588,7 @@ flow = {
 				set_unit = {
 					id = "3e2936f1-8f8f-5228-ba46-09b34eae975e"
 				}
+				unit = null
 			}
 		}
 		{
@@ -277522,7 +277613,9 @@ flow = {
 			}
 			type = "link_unit"
 			variable_values = {
+				child = null
 				child_node = "root_point"
+				parent = null
 				parent_node = "a_ferry_pos_006"
 			}
 		}
@@ -277541,6 +277634,7 @@ flow = {
 			type = "animation_event"
 			variable_values = {
 				event = "wave"
+				unit = null
 			}
 		}
 		{
@@ -284398,13 +284492,13 @@ flow = {
 				out = [
 					{
 						event = 0
-						id = "b102799f-2df3-5eb0-839d-f4797d795048:0"
-						node = "b102799f-2df3-5eb0-839d-f4797d795048"
+						id = "27167812-884b-59dd-b1b1-26e2e43a1913:0"
+						node = "27167812-884b-59dd-b1b1-26e2e43a1913"
 					}
 					{
 						event = 0
-						id = "27167812-884b-59dd-b1b1-26e2e43a1913:0"
-						node = "27167812-884b-59dd-b1b1-26e2e43a1913"
+						id = "b102799f-2df3-5eb0-839d-f4797d795048:0"
+						node = "b102799f-2df3-5eb0-839d-f4797d795048"
 					}
 				]
 			}
@@ -287323,6 +287417,11 @@ flow = {
 				out = [
 					{
 						event = 0
+						id = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02:0"
+						node = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
+					}
+					{
+						event = 0
 						id = "e281c73b-d231-5957-b3c8-0f24c10f1edf:0"
 						node = "e281c73b-d231-5957-b3c8-0f24c10f1edf"
 					}
@@ -287340,11 +287439,6 @@ flow = {
 						event = 0
 						id = "32148378-bc40-5ae8-bf2e-cd750633671d:0"
 						node = "32148378-bc40-5ae8-bf2e-cd750633671d"
-					}
-					{
-						event = 0
-						id = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02:0"
-						node = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
 					}
 				]
 			}
@@ -417087,7 +417181,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "77ba743a-5cf9-4f7d-b6dff0ce5518ce7e"
+			smart_object_id = "dbc82d42-3638-5b91-a4fd-5837f17c46ac"
 		}
 		id = "dbc82d42-3638-5b91-a4fd-5837f17c46ac"
 		lights = {
@@ -417180,7 +417274,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "a0ce5303-670f-4a63-9fc053a9321bdcfe"
+			smart_object_id = "b70f5d19-1308-593a-aea6-f8a31a7bdef7"
 		}
 		id = "b70f5d19-1308-593a-aea6-f8a31a7bdef7"
 		lights = {
@@ -417242,7 +417336,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "955ea9e0-5357-44b1-ade09d315fcdcf18"
+			smart_object_id = "e5334197-8b4a-5688-a523-d5e40f464d5e"
 		}
 		id = "e5334197-8b4a-5688-a523-d5e40f464d5e"
 		lights = {
@@ -494048,15 +494142,15 @@ units = [
 		}
 		name = "spawner_invis_directional_12"
 		pos = [
-			148.683776855469
-			20.8002319335938
-			54.0191993713379
+			148.635925
+			21.212482
+			54.019199
 		]
 		rot = [
 			0
 			0
-			0.482647031545639
-			-0.875815033912659
+			0.482647
+			-0.875815
 		]
 		scl = [
 			1
@@ -494199,9 +494293,9 @@ units = [
 		}
 		name = "spawner_invis_directional_16"
 		pos = [
-			151.41862487793
-			35.2120742797852
-			59.6889991760254
+			150.785019
+			35.806561
+			59.688999
 		]
 		rot = [
 			0
@@ -503535,6 +503629,66 @@ units = [
 			1
 		]
 		type = "units/architecture/docks/docks_wood_scaffold_03_walkable"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "23f35c6b-efc3-4266-84e7-33b45fb9582d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "seedpoint_006"
+		pos = [
+			159.766022
+			39.070908
+			57.829098
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "core/gwnav/units/seedpoint/seedpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b8764f87-e05e-4766-84dd-32ae6ea9a34e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "seedpoint_008"
+		pos = [
+			150.48494
+			37.963009
+			57.829098
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "core/gwnav/units/seedpoint/seedpoint"
 	}
 	{
 		cameras = {
