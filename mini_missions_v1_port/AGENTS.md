@@ -1014,6 +1014,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 - The level is Vermintide 1's `levels/bridge/world`. It has 5011 of 5186 Vermintide 1 units before the ported ones, 31
   of 33 particle effects, 36 volumes and one object set. The two `fx/slow_local_fog_small_02` effects are left out.
+- The scatter is all of Vermintide 1's 2054 pieces. 59 of them are four grasses Vermintide 2 doesn't have, which are Well
+  Watch's ports (`well_watch/scatter`). They were added in place in `world.level` (2026-12-30).
 - Its one box light is left out, since `compiled_level.py` doesn't know where Vermintide 1 keeps the box. Its unit keeps
   its own light.
 - The environment is `environment/bridge`, set up as Waterfront's.
