@@ -15,6 +15,7 @@ function Level.new(owner, name, definition)
 		key = level_keys.make(owner, name),
 		mod = owner,
 		definition = definition,
+		reward_functions = {},
 	}, Level)
 end
 
@@ -59,6 +60,48 @@ function Level:achievement_completed(id)
 	end
 
 	return achievement:is_completed(Managers.player:statistics_db(), player:stats_id())
+end
+
+-- Sets the function to call when the player on this machine claims an achievement's reward in Okri's Challenges. It's
+-- called once, when the reward is claimed. It can be set as soon as the level is added.
+--
+-- Example: a mod gives its reward, and gives it again each time the game starts.
+--
+--   my_level:on_reward_claimed("no_deaths", unlock_my_hat)
+--
+--   mod.on_game_state_changed = function (status, state_name)
+--     if status == "enter" and state_name == "StateIngame" and my_level:reward_claimed("no_deaths") then
+--       unlock_my_hat()
+--     end
+--   end
+function Level:on_reward_claimed(id, func)
+	for _, achievement in ipairs(self.definition.achievements or {}) do
+		if achievement.id == id and achievement.reward then
+			self.reward_functions[id] = func
+			return
+		end
+	end
+
+	self.mod:error("Level '%s' has no achievement '%s' with a reward.", self.name, tostring(id))
+end
+
+-- Whether the player on this machine has claimed an achievement's reward
+function Level:reward_claimed(id)
+	local record = registry:find(self.key)
+	local achievement = record and record:find_achievement(id)
+
+	if not achievement or not achievement.reward then
+		self.mod:error("Level '%s' has no achievement '%s' with a reward.", self.name, tostring(id))
+		return false
+	end
+
+	local player = Managers.player:local_player()
+
+	if not player then
+		return false
+	end
+
+	return achievement:is_reward_claimed(Managers.player:statistics_db(), player:stats_id())
 end
 
 return Level

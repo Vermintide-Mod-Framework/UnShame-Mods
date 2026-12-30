@@ -12,6 +12,10 @@ return {
 	custom_content_achievement_completed = {
 		en = "Completed",
 	},
+	-- The kind of item a custom achievement's reward is, in its tooltip
+	custom_content_reward = {
+		en = "Reward",
+	},
 	-- The pop-up when the Custom Missions area is picked and no mod has missions for it
 	custom_content_no_missions_title = {
 		en = "No Custom Missions Found",

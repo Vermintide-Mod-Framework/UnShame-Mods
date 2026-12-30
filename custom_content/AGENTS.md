@@ -650,6 +650,9 @@ The Mod Page button:
     hasn't completed it to finish the level to complete it.
   - `time_limit` is in seconds, for one that the level's terror events time. `difficulty` is the easiest difficulty it
     counts on (see "Triggering them").
+  - `reward` is what the player can claim in the book once it's complete (see "Rewards"). It is a table with `name`,
+    `icon` and optionally `desc` and `rarity`. `name` and `desc` are text ids. `icon` is a texture of one of the game's
+    atlases. `rarity` is one of the game's, and picks the icon's background. Without one it is `plentiful`.
 - vmb's levels keep the list in `achievements.lua`, which `level.lua` loads, so vmb's Toolcenter files can read it too.
 - `name`, `desc`, `icon`, `display_completion_ui` and `requirements` are named and work as the fields of the game's own
   achievement templates.
@@ -657,7 +660,8 @@ The Mod Page button:
 - A level can have any number of them.
 - If any of a level's achievements is wrong, an error says so and the level is added without them. An achievement is
   wrong when it has no id, an id twice, no name, a goal below 1 or not a whole number, a part without an id or a name,
-  a part id twice, or both a goal and parts.
+  a part id twice, or both a goal and parts. A reward without a name or an icon, or with a rarity the game doesn't have,
+  makes it wrong too.
 
 ### Keeping count
 
@@ -735,6 +739,7 @@ statistic the book reads.
   count.
 - The level is its key or the name its mod gave it, such as `well_watch`. When two mods have a level of that name, it
   needs the key.
+- An achievement that is no longer complete has its reward unclaimed again.
 - Without a known achievement id it lists the level's ids.
 - It counts for this player only, without the host. So it is for checking the book, not the counting.
 - The command is only added when the Developer Tools mod (`dev_tools`) is loaded, once all mods have loaded.
@@ -824,14 +829,30 @@ statistic the book reads.
   doesn't know, both are nil.
 - Completed ones aren't sent to the backend (`AchievementManager.STORE_COMPLETED_LEVEL` is false).
 - The book shows a completed, unclaimed entry as waiting to be claimed, and claiming would send the backend its id. So
-  after `_setup_achievement_data`, a custom achievement's entry counts as claimed once it is complete. The book shows it
-  done.
+  after `_setup_achievement_data`, the entry of a custom achievement without a reward counts as claimed once it is
+  complete. The book shows it done.
 - The backend isn't hooked. Modded play uses either the PlayFab or the local loot backend.
-- No reward is shown. The entry's reward slot would show the game's placeholder, a red X.
-- After the book makes its entries (`_create_entries`), a custom achievement's reward slot is drawn see-through. That
-  covers its background, swirl, icon and hover.
-- Where a claimed one says "Reward Claimed", a complete one says "Completed" (`custom_content_achievement_completed`),
-  on the game's banner.
+- An achievement with a `reward` waits to be claimed, as the game's do. The level mod decides what claiming gives. The
+  game's own items, chests and currency can't be given, since the game's server hands those out.
+- `level:on_reward_claimed(id, func)` sets the function a claim calls. The reward in `achievements.lua` is only data,
+  since Toolcenter test runs read that file too and have no mods. The function runs once, on the claiming player's
+  machine.
+- `level:reward_claimed(id)` says whether this player has claimed it. A mod that unlocks something checks it each time
+  the game starts.
+- Each claim is kept in a statistic, `<mod>_<level>_<id>//claimed`, so it is saved with the player's account. The two
+  slashes keep it apart from a part with the id `claimed`. It has no network lookup name, since other players are never
+  told about a claim.
+- An achievement that gets a reward later can be claimed by players who have already completed it.
+- `AchievementManager.claim_reward` and `claim_multiple_rewards` are hooked. Custom achievements are claimed there, and
+  only the game's go on to the backend. With only custom ones, the book gets an id the backend has no loot for.
+- A claim is saved (`Managers.backend:commit()`) before the level mod's function is called.
+- After the book has shown what the backend gave (`_setup_reward_presentation`), it shows the custom rewards in one
+  pop-up.
+- The entry shows the reward's icon and background, and its name and description in a tooltip.
+- Without a reward, the entry's slot would show the game's placeholder, a red X. So after the book makes its entries
+  (`_create_entries`), the slot is drawn see-through. That covers its background, swirl, icon and hover.
+- For one without a reward, where a claimed one says "Reward Claimed", a complete one says "Completed"
+  (`custom_content_achievement_completed`), on the game's banner.
 - The entry's progress frame is a box on the right. The widget draws it while `draw_bar` is true, its default. It is
   turned off for an achievement whose goal is 1, which has no progress to show.
 

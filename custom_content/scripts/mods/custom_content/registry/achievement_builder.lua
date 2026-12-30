@@ -31,6 +31,29 @@ local function achievement_parts(achievement_statistic, declared)
 	return parts
 end
 
+-- Returns an achievement's reward, with the name of the statistic that keeps its claim, or nil if it's wrong. It needs a
+-- name and an icon. The two slashes keep the statistic apart from the one of a part with the id "claimed".
+local function achievement_reward(achievement_statistic, declared)
+	if type(declared) ~= "table" or type(declared.name) ~= "string" or type(declared.icon) ~= "string"
+		or declared.desc ~= nil and type(declared.desc) ~= "string" then
+		return nil
+	end
+
+	local rarity = declared.rarity or "plentiful"
+
+	if not UISettings.item_rarity_textures[rarity] then
+		return nil
+	end
+
+	return {
+		name = declared.name,
+		desc = declared.desc,
+		icon = declared.icon,
+		rarity = rarity,
+		statistic = achievement_statistic .. "//claimed",
+	}
+end
+
 -- Returns a level's achievements from the ones its definition declares. If one of them is wrong, this logs an error
 -- and returns an empty list. An achievement with parts has as its goal the number of its parts. The statistic is named
 -- with the mod's name, the level's and the achievement's id. No two loaded mods have the same name, and the name is
@@ -44,11 +67,14 @@ local function build(owner_name, level_name, declared)
 		local goal = achievement.goal or 1
 		local statistic = owner_name .. "_" .. level_name .. "_" .. tostring(id)
 		local parts = achievement.requirements ~= nil and achievement_parts(statistic, achievement.requirements)
+		local reward = achievement.reward ~= nil and achievement_reward(statistic, achievement.reward)
 
 		if type(id) ~= "string" or ids[id] or type(achievement.name) ~= "string" or type(goal) ~= "number"
-			or goal < 1 or goal % 1 ~= 0 or parts == nil or parts and achievement.goal ~= nil then
+			or goal < 1 or goal % 1 ~= 0 or parts == nil or parts and achievement.goal ~= nil
+			or reward == nil then
 			mod:error("Level '%s' of mod '%s' has a wrong achievement: each one needs an id of its own, a name, and "
-				.. "either a goal of 1 or more or parts (requirements), each with an id of its own and a name.",
+				.. "either a goal of 1 or more or parts (requirements), each with an id of its own and a name. "
+				.. "A reward needs a name, an icon and, if it has one, a rarity of the game.",
 				level_name, owner_name)
 			return {}
 		end
@@ -65,6 +91,7 @@ local function build(owner_name, level_name, declared)
 			statistic = statistic,
 			time_limit = achievement.time_limit,
 			difficulty = achievement.difficulty,
+			reward = reward or nil,
 		})
 	end
 

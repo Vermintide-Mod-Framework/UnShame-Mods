@@ -144,6 +144,19 @@ function game.new_statistics_db(values)
 		return (self.values[stats_id] or {})[statistic]
 	end
 
+	-- Returns a statistic whose persistent value is the database's own, as tests read it
+	function db:_get_or_create_stat(stats_id, _, statistic)
+		self.values[stats_id] = self.values[stats_id] or {}
+
+		return setmetatable({}, {
+			__newindex = function (_, key, value)
+				if key == "persistent_value" then
+					self.values[stats_id][statistic] = value
+				end
+			end,
+		})
+	end
+
 	function db:increment_stat(stats_id, statistic)
 		self.increments[#self.increments + 1] = { stats_id, statistic }
 	end
@@ -217,6 +230,13 @@ function game.reset()
 		end,
 	}
 
+	_G.UISettings = { item_rarity_textures = { plentiful = "icon_bg_plentiful", exotic = "icon_bg_exotic" } }
+	_G.UIPasses = {}
+	_G.CanWieldAllItemTemplates = {}
+	_G.AchievementTemplates = { achievements = {} }
+	package.loaded["scripts/managers/achievements/achievements_outline"] = { categories = {} }
+	game.commits = 0
+
 	_G.LevelSettings = {}
 	_G.Missions = {}
 	_G.MissionTemplates = {}
@@ -288,6 +308,11 @@ function game.reset()
 	_G.Managers = {
 		localizer = LocalizationManager.new(),
 		state = {},
+		backend = {
+			commit = function ()
+				game.commits = game.commits + 1
+			end,
+		},
 		player = {
 			local_player = function ()
 				return { stats_id = function () return "local" end }

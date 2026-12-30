@@ -34,6 +34,15 @@ local registry = require("scripts/mods/custom_content/registry")
 -- complete once it has been counted goal times, 1 by default, and the book shows the progress of a goal above 1. One
 -- with parts is complete once each part has been counted, and the book lists its parts. Without an icon, the book shows
 -- the level's map picture.
+--
+-- Example: an achievement with a reward, which the player claims in the book. my_level:on_reward_claimed sets what
+-- claiming it does.
+--
+--   { id = "no_deaths", name = "...", desc = "...", reward = {
+--     name = "my_reward_name", desc = "my_reward_description", icon = "icon_shillings_01", rarity = "exotic",
+--   } },
+--
+-- The reward's icon is a texture of one of the game's atlases. desc and rarity are optional.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels
