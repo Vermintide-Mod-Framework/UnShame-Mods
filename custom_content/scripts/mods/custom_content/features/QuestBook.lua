@@ -284,6 +284,8 @@ function QuestBook.new()
 		},
 		-- The rewards claimed since the book last showed the claimed ones
 		_claimed_rewards = {},
+		-- Whether the claimed rewards have been given since the game started or the mods were reloaded
+		_gave_claimed_rewards = false,
 	}, QuestBook)
 	local book = self._book
 
@@ -515,6 +517,29 @@ function QuestBook:_claim_reward(achievement_id)
 
 	if on_claimed then
 		on_claimed.func()
+	end
+end
+
+-- Gives the player on this machine the rewards they claimed before, by calling the level mods' functions that are set to
+-- be called on launch. It's called whenever a level starts, but only gives them the first time.
+function QuestBook:give_claimed_rewards()
+	if self._gave_claimed_rewards then
+		return
+	end
+
+	self._gave_claimed_rewards = true
+
+	local statistics_db = Managers.player:statistics_db()
+	local stats_id = Managers.player:local_player():stats_id()
+
+	for _, level in registry:levels() do
+		for _, achievement in ipairs(level.achievements) do
+			local on_claimed = level.reward_functions[achievement.id]
+
+			if on_claimed and on_claimed.call_on_launch and achievement:is_reward_claimed(statistics_db, stats_id) then
+				on_claimed.func()
+			end
+		end
 	end
 end
 

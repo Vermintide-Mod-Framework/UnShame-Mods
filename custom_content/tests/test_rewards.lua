@@ -19,10 +19,12 @@ local function level_in_book()
 	local QuestBook = require("scripts/mods/custom_content/features/QuestBook")
 
 	LevelSettings[level.key] = { level_image = "level_image_any" }
-	QuestBook.new():setup()
+	local book = QuestBook.new()
+
+	book:setup()
 	game.statistics_db.values["local"] = { my_mod_my_level_hat = 1, my_mod_my_level_coat = 1, my_mod_my_level_plain = 1 }
 
-	return level
+	return level, book
 end
 
 -- A fake achievement manager, whose backend makes the id "no loot"
@@ -136,8 +138,7 @@ test("a reward is given once", function ()
 end)
 
 test("a reward's function is called on launch only if it's claimed and set to be", function ()
-	local level = level_in_book()
-	local launch_rewards = require("scripts/mods/custom_content/features/launch_rewards")
+	local level, book = level_in_book()
 	local calls = {}
 
 	local function record_call(id, call_on_launch)
@@ -148,29 +149,25 @@ test("a reward's function is called on launch only if it's claimed and set to be
 
 	record_call("hat", true)
 	record_call("coat")
-	launch_rewards.call_functions()
-	expect_equal(calls, {}, "before the game has the player's statistics")
 
 	local values = game.statistics_db.values["local"]
 
 	values["my_mod_my_level_hat//claimed"] = 1
 	values["my_mod_my_level_coat//claimed"] = 1
-	game.host()
-	launch_rewards.call_functions()
+	book:give_claimed_rewards()
 	expect_equal(calls, { "hat" })
 
-	launch_rewards.call_functions()
+	book:give_claimed_rewards()
 	expect_equal(calls, { "hat" }, "when the next level starts")
 end)
 
 test("a reward that isn't claimed isn't given on launch", function ()
-	local level = level_in_book()
+	local level, book = level_in_book()
 
 	level:on_reward_claimed("hat", function ()
 		error("the function was called")
 	end, true)
-	game.host()
-	require("scripts/mods/custom_content/features/launch_rewards").call_functions()
+	book:give_claimed_rewards()
 end)
 
 test("claiming all gives the custom rewards and passes only the game's achievements on", function ()

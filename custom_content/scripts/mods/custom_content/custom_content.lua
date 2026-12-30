@@ -15,7 +15,6 @@ local Lookups = require("scripts/mods/custom_content/registry_parts/Lookups")
 local QuestBook = require("scripts/mods/custom_content/features/QuestBook")
 local Map = require("scripts/mods/custom_content/features/Map")
 local Progress = require("scripts/mods/custom_content/features/Progress")
-local launch_rewards = require("scripts/mods/custom_content/features/launch_rewards")
 
 local game_tables = GameTables.new()
 local lookups = Lookups.new()
@@ -51,13 +50,17 @@ mod.on_all_mods_loaded = function ()
 	map:setup()
 	quest_book:setup()
 	progress:add_test_commands()
-	-- After a mod reload, the player is already in the keep.
-	launch_rewards.call_functions()
+
+	-- After a mod reload the player is already in a level. When the game starts, there's no player yet.
+	if Managers.state and Managers.state.network then
+		quest_book:give_claimed_rewards()
+	end
 end
 
+-- The game loads the player's statistics, which say what they claimed, as it enters StateIngame.
 mod.on_game_state_changed = function (status, state_name)
 	if status == "enter" and state_name == "StateIngame" then
-		launch_rewards.call_functions()
+		quest_book:give_claimed_rewards()
 	end
 end
 
