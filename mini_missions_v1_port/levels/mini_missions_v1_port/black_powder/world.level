@@ -4,6 +4,24 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "e728ec53-a983-58e5-add9-2dbba90f9f5b"
+				Id = "bfd25de8-24bf-503f-ab7b-f9e27a2e7eaa"
+				ToItem = "Source"
+				ToNode = "fbd38e7a-5d4e-5679-950c-74eb314e4429"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "35341601-07ef-58a6-a070-be2faf48549b"
+				Id = "6ce13d10-d967-55e8-9e55-b2305db1e96f"
+				ToItem = "Source"
+				ToNode = "087d03b9-a9fa-558e-bc1b-a4f89d169bf7"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "Unit"
 				FromNode = "33c8d729-a364-5728-9973-8e573555ffc9"
 				Id = "7ede3dc6-4a41-59d3-8a88-6ecb77ee3a52"
@@ -282236,7 +282254,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "35341601-07ef-58a6-a070-be2faf48549b"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -284196,6 +284216,11 @@ flow = {
 					}
 				]
 			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
+			}
 			type = "trigger"
 			variable_values = {
 				shape = {
@@ -285570,7 +285595,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "e728ec53-a983-58e5-add9-2dbba90f9f5b"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -286949,6 +286976,11 @@ flow = {
 						node = "837ba19d-ce06-50a7-989f-afdfae5ee1f0"
 					}
 				]
+			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
 			}
 			type = "trigger"
 			variable_values = {
