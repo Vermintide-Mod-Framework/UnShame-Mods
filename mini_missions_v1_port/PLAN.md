@@ -4,14 +4,16 @@ This file lists what is left to do. How the mod and its levels work, and why, is
 
 ## Status
 
-- Well Watch and Waterfront are checked by the user in the editor and the game.
-- Wheat and Chaff, Black Powder and Man the Ramparts are converted up to the user's steps. For each, those are the nav
-  mesh in the editor, then a test run. Man the Ramparts is hidden from the map (`hidden = true` in its `level.lua`)
-  until work on it starts. Wheat and Chaff and Black Powder are on the map.
+- Well Watch and Waterfront are released. Their changes since the last upload are in `CHANGELOG.md`.
+- Wheat and Chaff and Black Powder are on the map and have their nav mesh, ledges and spawn zones. What's left is
+  below, mostly checks in the game.
+- Man the Ramparts is converted up to the user's steps: the nav mesh in the editor, then a test run. It is hidden from
+  the map (`hidden = true` in its `level.lua`) until work on it starts.
 
 ## Every level
 
-Each of these is done for Well Watch and Waterfront (2026-12-19).
+Each of these was done for Well Watch and Waterfront on 2026-12-19. The section "Well Watch and Waterfront" has what
+changed there since.
 
 - [ ] For the user in the editor, for each level: generate the nav mesh again, which bakes the nav tags and writes the
   level's `world_nav_tag_volumes.lua`, and save.
@@ -19,14 +21,19 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 - [ ] For the user in the editor: reload each level and save, for the painting scraps.
 - [ ] For the user in the game: 3 painting scraps spawn on each level. Picking one up counts on the mission panel's
   counter and toward the painting achievements in the quest book, and their rewards can be claimed.
-- [ ] For the user in the editor: reload Wheat and Chaff and Black Powder and save them, so the flow the game runs gets
-  the new sound environments. In those two, that flow has no sound environments at all yet. Then hear them in the game.
+- [ ] For the user in the game: hear the sound environments in Wheat and Chaff and Black Powder.
 - [ ] For the user in the editor: reload each level's environment before saving it, or the save writes back the old
   texture paths. Then the sky and the lighting look the same in the game.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
   a game started from the map, and no random bosses or patrols in the four event levels.
 - [ ] For the user in the game: the lobby browser's list shows the levels' pictures.
 - [ ] For the user in the game: the heroes' lines in each level, with subtitles.
+
+## Well Watch and Waterfront
+
+- [ ] For the user in the game: the ground's moss, dirt and wet patches, the sound inside the houses, and Waterfront's
+  outdoor night ambience.
+- [ ] For the user in the game: enemies use the ledges connected on 2026-12-30.
 
 ## Well Watch
 
@@ -48,24 +55,28 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 ## Wheat and Chaff
 
-- [ ] For the user in the editor: open `levels/mini_missions_v1_port/wheat_and_chaff/world`, generate the nav mesh and
-  ledges, save, then add the three nav Lua files to the mod's package. Look at the fences, the terrain, the backdrop
-  foliage, the ferns, the giant redwoods, and the trees, bushes and grass, which are now all
-  Vermintide 1's.
 - [ ] Run `/test wheat_and_chaff`, which checks the spawners, the sack drops and Special Delivery. It hasn't run yet.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
 - [ ] For the user in the game: a win on Champion without dropping a sack completes Special Delivery (Champion), and one
   with a drop doesn't.
+- [ ] For the user in the game: the specials keep coming during the event, and the ledges connected on 2026-12-30 work.
 - [ ] For the user in the game: using a career skill drops the sack. Try a skill without a weapon and a leap (Slayer or
   Battle Wizard). The Outcast Engineer, Necromancer and Sister of the Thorn can't use theirs with a sack.
 
 ## Black Powder
 
-- [ ] For the user in the editor: open `levels/mini_missions_v1_port/black_powder/world`, generate the nav mesh and
-  ledges, save, then add the three nav Lua files to the mod's package. Look at the bridge and its material, the
-  walkable buildings and roofs, and the river's height.
-- [ ] For the user in the game: a test run, above all whether the barrels still come back as in Vermintide 1.
+- [ ] Olesya, the ferry lady, never appears on the boat, so her two lines are silent. Vermintide 1 plays
+  `nfl_objective_getaway_bridge_orders` and `nfl_objective_getaway_bridge_done`. She has to spawn on
+  `prop_ferry_lady_boat_1` and speak both, with their audio and subtitles.
+- [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their
+  ground more than 12 m below, which is too far for the generator. Fix or delete them.
+- [ ] Run `/test black_powder`, which checks High As A Kite. It hasn't run yet.
+- [ ] For the user in the game: a test run of the whole mission. All 8 barrels come, the boat takes them, and the level
+  ends.
+- [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
+  one with a kill doesn't.
+- [ ] For the user in the game: using a career skill drops the barrel, and specials come during the whole event.
 
 ## Man the Ramparts
 
@@ -89,5 +100,6 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 
 - [x] Publish the mod again as a new Workshop item, so Steam shows it as new. It is 3861289194, and the old one is
   3848609062. Custom Missions' description links the new one.
+- [ ] Upload the mod when the user says so. Then move the changes in `CHANGELOG.md` out of "Not uploaded yet".
 - [ ] Upload Custom Missions, so its Workshop description has the new link.
 - [ ] On Steam, give the new item Custom Missions Support in its Required Items.
