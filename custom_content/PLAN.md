@@ -54,8 +54,11 @@ Steps:
 
 - [ ] `achievement_builder.lua` and `Achievement.lua`: read and check `reward`. A wrong one is an error, as for the other
   fields.
-- [ ] Save the claimed rewards in a setting of this mod, by the achievement's statistic name. A statistic for them would
-  add names to the network lookup.
+- [ ] Save each claim in a statistic of its own, `<mod>_<level>_<id>//claimed`, so it's kept with the player's account.
+  The two slashes keep it apart from a part with the id `claimed`. Only an achievement with a reward has one.
+  `registry_parts/Achievements.lua` adds it. `Lookups.lua` doesn't, since a claim is never sent to other players. So
+  players with and without the reward can still play together.
+- [ ] Set the claim as `Progress.lua` sets a count for `/achievement`, and save it at once with `Managers.backend:commit()`.
 - [ ] `Level.lua`: `on_reward_claimed` and `reward_claimed`.
 - [ ] `QuestBook.lua`, the entry: after `_setup_achievement_data`, an achievement with a reward counts as claimed only
   once it is. After `_create_entries`, it shows its reward's icon, background and tooltip instead of hiding the slot,
@@ -66,7 +69,8 @@ Steps:
   takes as a claim with no loot. Each claim is saved before its function is called.
 - [ ] The popup: after a claim, show the reward's name and icon with the book's `_present_reward`.
 - [ ] `/achievement`: making an achievement 0 again also makes its reward unclaimed.
-- [ ] Unit tests: a wrong `reward`, an achievement without one, one claim, a mixed "claim all", and no second claim.
+- [ ] Unit tests: a wrong `reward`, an achievement without one, one claim, a mixed "claim all", no second claim, and no network
+  lookup name for a claim.
 - [ ] Describe it in `AGENTS.md`, under "Declaring them" and "Rewards".
 
 To check in the game:
@@ -74,11 +78,6 @@ To check in the game:
 - Claiming one reward, and "claim all" with a game achievement among them, in the modded realm.
 - The book takes input again after the popup closes. The game turns it back on itself when a claim has no loot.
 - A claimed reward is still claimed after a restart.
-
-To decide:
-
-- The setting is saved on the computer, while the achievement's count is saved with the player's account. On a second
-  computer the reward can be claimed again.
 
 ## The test plan
 
