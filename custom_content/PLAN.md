@@ -40,7 +40,8 @@ How they work is in `AGENTS.md`, under "Rewards". Left to check in the game:
 - [ ] A mod's own icon in the entry, before and after claiming, and in the pop-up. Custom Missions Testing's `reward`
   has one.
 - [ ] The book takes input again after the pop-up closes.
-- [ ] A claimed reward is still claimed after a restart.
+- [ ] A claimed reward is still claimed after a restart, and its function runs again if it's set to. Custom Missions
+  Testing's `reward` says so in chat.
 
 ## The test plan
 

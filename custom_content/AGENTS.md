@@ -839,11 +839,14 @@ statistic the book reads.
 - The backend isn't hooked. Modded play uses either the PlayFab or the local loot backend.
 - An achievement with a `reward` waits to be claimed, as the game's do. The level mod decides what claiming gives. The
   game's own items, chests and currency can't be given, since the game's server hands those out.
-- `level:on_reward_claimed(id, func)` sets the function a claim calls. The reward in `achievements.lua` is only data,
-  since Toolcenter test runs read that file too and have no mods. The function runs once, on the claiming player's
-  machine.
-- `level:reward_claimed(id)` says whether this player has claimed it. A mod that unlocks something checks it each time
-  the game starts.
+- `level:on_reward_claimed(id, func, call_on_launch)` sets the function a claim calls. The reward in `achievements.lua`
+  is only data, since Toolcenter test runs read that file too and have no mods. The function runs on the claiming
+  player's machine.
+- With `call_on_launch`, the function also runs each time the game starts once the reward is claimed. That is for a
+  reward the mod has to give again then, such as an item it adds. It runs when the player first enters `StateIngame`,
+  since the game loads the player's statistics there. It doesn't run again with each level.
+- After a mod reload it runs as soon as the mods have loaded, since the level mod has started over.
+- `level:reward_claimed(id)` says whether this player has claimed it. It is false until the player is in `StateIngame`.
 - Each claim is kept in a statistic, `<mod>_<level>_<id>//claimed`, so it is saved with the player's account. The two
   slashes keep it apart from a part with the id `claimed`. It has no network lookup name, since other players are never
   told about a claim.

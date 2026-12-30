@@ -514,7 +514,7 @@ function QuestBook:_claim_reward(achievement_id)
 	local on_claimed = registry:find(self._book.levels[achievement_id]).reward_functions[achievement.id]
 
 	if on_claimed then
-		on_claimed()
+		on_claimed.func()
 	end
 end
 

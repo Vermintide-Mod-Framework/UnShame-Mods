@@ -62,22 +62,18 @@ function Level:achievement_completed(id)
 	return achievement:is_completed(Managers.player:statistics_db(), player:stats_id())
 end
 
--- Sets the function to call when the player on this machine claims an achievement's reward in Okri's Challenges. It's
--- called once, when the reward is claimed. It can be set as soon as the level is added.
+-- Sets the function to call when the player on this machine claims an achievement's reward in Okri's Challenges. With
+-- call_on_launch, it's also called each time the game starts once the reward is claimed, for a reward that has to be
+-- given again then. That's when the player first enters the keep or a mission. A mod reload counts as a start. The
+-- function can be set as soon as the level is added.
 --
--- Example: a mod gives its reward, and gives it again each time the game starts.
+-- Example: a mod unlocks a hat, which the game forgets when it closes.
 --
---   my_level:on_reward_claimed("no_deaths", unlock_my_hat)
---
---   mod.on_game_state_changed = function (status, state_name)
---     if status == "enter" and state_name == "StateIngame" and my_level:reward_claimed("no_deaths") then
---       unlock_my_hat()
---     end
---   end
-function Level:on_reward_claimed(id, func)
+--   my_level:on_reward_claimed("no_deaths", unlock_my_hat, true)
+function Level:on_reward_claimed(id, func, call_on_launch)
 	for _, achievement in ipairs(self.definition.achievements or {}) do
 		if achievement.id == id and achievement.reward then
-			self.reward_functions[id] = func
+			self.reward_functions[id] = { func = func, call_on_launch = call_on_launch }
 			return
 		end
 	end

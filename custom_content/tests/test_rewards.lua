@@ -135,6 +135,44 @@ test("a reward is given once", function ()
 	expect_equal(shown_rewards(), nil, "rewards shown again")
 end)
 
+test("a reward's function is called on launch only if it's claimed and set to be", function ()
+	local level = level_in_book()
+	local launch_rewards = require("scripts/mods/custom_content/features/launch_rewards")
+	local calls = {}
+
+	local function record_call(id, call_on_launch)
+		level:on_reward_claimed(id, function ()
+			calls[#calls + 1] = id
+		end, call_on_launch)
+	end
+
+	record_call("hat", true)
+	record_call("coat")
+	launch_rewards.call_functions()
+	expect_equal(calls, {}, "before the game has the player's statistics")
+
+	local values = game.statistics_db.values["local"]
+
+	values["my_mod_my_level_hat//claimed"] = 1
+	values["my_mod_my_level_coat//claimed"] = 1
+	game.host()
+	launch_rewards.call_functions()
+	expect_equal(calls, { "hat" })
+
+	launch_rewards.call_functions()
+	expect_equal(calls, { "hat" }, "when the next level starts")
+end)
+
+test("a reward that isn't claimed isn't given on launch", function ()
+	local level = level_in_book()
+
+	level:on_reward_claimed("hat", function ()
+		error("the function was called")
+	end, true)
+	game.host()
+	require("scripts/mods/custom_content/features/launch_rewards").call_functions()
+end)
+
 test("claiming all gives the custom rewards and passes only the game's achievements on", function ()
 	local level = level_in_book()
 	local passed_on
