@@ -2911,6 +2911,24 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "90e31dc0-a137-5f49-929e-35c45ec20005"
+				Id = "90ef8c3d-f5dd-5bad-8ac1-e274711021cb"
+				Priority = 0
+				ToItem = "Enable"
+				ToNode = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+				Id = "27d30a52-8048-5432-958d-bed9d5b78455"
+				ToItem = "Unit"
+				ToNode = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Less"
 				FromNode = "3e5a44d0-6993-5617-80d3-ab34dfa946b3"
 				Id = "8f6add34-fa51-554d-8f60-72b9a3224b51"
@@ -3350,6 +3368,7 @@ editor_metadata = {
 					"3d3dbd7a-3254-5175-963f-b8b960005c41"
 					"5ace07b8-8b47-5aba-9cb3-b658051ccbf8"
 					"90e31dc0-a137-5f49-929e-35c45ec20005"
+					"3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
 					"8366b86a-ba4f-5b42-b0e2-3766b3268bc1"
 				]
 				Title = "Event: 00000000"
@@ -13515,6 +13534,68 @@ editor_metadata = {
 					Value = 5
 				}
 				Width = 160
+			}
+			{
+				Arguments = [
+					{
+						Name = "LeftBackDownExtents"
+						Type = "vector3"
+						Variable = {
+							Class = "Stingray.Flow.InVariableVector3"
+							Value = "4 9.5 -0.5"
+						}
+					}
+					{
+						Name = "Object"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "c_ferry_lady_boat"
+						}
+					}
+					{
+						Name = "RightForwardUpExtents"
+						Type = "vector3"
+						Variable = {
+							Class = "Stingray.Flow.InVariableVector3"
+							Value = "5 -5 3"
+						}
+					}
+					{
+						Name = "Unit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Game Mode"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
+				InEvents = [
+					"Enable"
+					"Disable"
+					"Debug"
+				]
+				IsQuery = false
+				Name = "End of Level Area"
+				NodeLocation = {
+					X = 840
+					Y = 7160
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
 			}
 			{
 				Arguments = [
@@ -286764,6 +286845,11 @@ flow = {
 			out_events = {
 				out = [
 					{
+						event = 0
+						id = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc:0"
+						node = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
+					}
+					{
 						event = 1
 						id = "3d3dbd7a-3254-5175-963f-b8b960005c41:1"
 						node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
@@ -286774,6 +286860,63 @@ flow = {
 			variable_values = {
 				time = 5
 			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
+			in_variables = {
+				left_back_down_extents = {
+					type = "vector3"
+				}
+				object = {
+					type = "string"
+				}
+				right_forward_up_extents = {
+					type = "vector3"
+				}
+				unit = {
+					node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "End of Level Area"
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				left_back_down_extents = [
+					4
+					9.5
+					-0.5
+				]
+				object = "c_ferry_lady_boat"
+				right_forward_up_extents = [
+					5
+					-5
+					3
+				]
+				unit = null
+			}
+			variables = [
+				{
+					name = "left_back_down_extents"
+					type = "vector3"
+				}
+				{
+					name = "object"
+					type = "string"
+				}
+				{
+					name = "right_forward_up_extents"
+					type = "vector3"
+				}
+				{
+					name = "unit"
+					type = "unit"
+				}
+			]
 		}
 		{
 			flow_nodes_resource = "global"

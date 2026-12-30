@@ -68,9 +68,7 @@ changed there since.
 
 ## Black Powder
 
-- [ ] The level can't be won: its flow has no "End of Level Area" node. After the eighth barrel it only sends the boat
-  `enable_level_end`, which does nothing in Vermintide 2's boat. Waterfront's flow has the node. The `black_powder`
-  suite's boat scenario fails until this one has it too.
+- [ ] Run the `black_powder` suite's scenario for the full boat. It hasn't run yet.
 - [ ] For the user in the game: Olesya stands on the boat, moves with it, waves, and speaks with subtitles when the
   players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their

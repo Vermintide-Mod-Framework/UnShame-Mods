@@ -1157,6 +1157,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - It has the same career skill checks, with barrels.
   - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
     level then has to start `bridge_escape` and turn on the boat's end area.
+  - Vermintide 1's flow turns the end area on with the boat's `enable_level_end` event, which does nothing in Vermintide
+    2's boat. So the level's flow has an "End of Level Area" node on the boat, with the values of Waterfront's.
   - Every check passed on 2026-12-30, after the user moved `spawner_invis_directional_12` and `_16` onto the nav mesh.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.
