@@ -214222,19 +214222,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -93.050407
-				Y = -0.24523
-				Z = 83.143578
+				X = -61.209663
+				Y = 108.100624
+				Z = 85.469307
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.862042
-				X = 0.116139
-				Y = -0.065874
-				Z = 0.488934
+				W = -0.242875
+				X = 0.022019
+				Y = -0.087571
+				Z = 0.965846
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.4443
+			TranslationSpeed = 0.296133
 		}
 	}
 	Triggers = [
@@ -309777,46 +309777,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "cf8553fe-9682-5c86-b14f-215bff3ebea8"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_inventory_chest_1"
-			OverridePoses = {
-			}
-			Path = "units/gameplay/prop_inventory_chest"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -58.5
-				Y = 110.5
-				Z = 82.390998840332
-			}
-			Rot = {
-				W = -0.999857008457184
-				X = 0
-				Y = -0.0169009994715452
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/gameplay/prop_inventory_chest"
-		}
-		{
-			Cameras = {
-			}
 			Id = "2da49313-eb65-567d-b004-1576d689afa7"
 			Layer = "Default"
 			Lights = {
@@ -367884,6 +367844,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
 		}
 		{
@@ -367921,6 +367883,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/architecture/cemetery/cemetery_wall_low_broken_03_moss"
 		}
@@ -367961,6 +367925,8 @@ editor_metadata = {
 			ScriptData = {
 				disable_ledge_collision = true
 			}
+			StoryOverridePoses = {
+			}
 			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
 		}
 		{
@@ -367998,6 +367964,8 @@ editor_metadata = {
 				Z = 2.042279
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/rock/forest_rock/forest_rock_block_01_moss"
 		}
@@ -668183,36 +668151,6 @@ units = [
 			1
 		]
 		type = "levels/mini_missions_v1_port/units/generic_wood_beam_4m_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "cf8553fe-9682-5c86-b14f-215bff3ebea8"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_inventory_chest_1"
-		pos = [
-			-58.5
-			110.5
-			82.390998840332
-		]
-		rot = [
-			0
-			-0.0169009994715452
-			0
-			-0.999857008457184
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/gameplay/prop_inventory_chest"
 	}
 	{
 		cameras = {
