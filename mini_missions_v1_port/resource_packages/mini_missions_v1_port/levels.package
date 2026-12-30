@@ -731,6 +731,7 @@ unit = [
 	"fx/units/chr_horse"
 	"fx/units/skaven_tech_spark"
 	"levels/mini_missions_v1_port/black_powder/terrain/black_powder_terrain"
+	"levels/mini_missions_v1_port/black_powder/units/ferry_boat_collision"
 	"levels/mini_missions_v1_port/black_powder/units/town_roof_walkable_05"
 	"levels/mini_missions_v1_port/black_powder/units/unit_15a731c2"
 	"levels/mini_missions_v1_port/black_powder/units/unit_32765571"
