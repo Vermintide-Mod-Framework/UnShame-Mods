@@ -185,6 +185,10 @@ Steps for one level:
   at the start of the trigger's memory. `port_flow.py` reads it. Without it, the game logs "Calling
   flow_callback_trigger_dialogue_event without passing unit". `port_flow.py --fill-values` adds the connections a level
   is missing.
+- A level unit can have outputs of its own, such as the boat's and the coach's `number_of_sockets_occupied`.
+  `port_flow.py` doesn't connect them. Its report lists each one, and each subroutine out event it leaves out. In Black
+  Powder and Wheat and Chaff, the count comes from the game's Occupied Sockets Query node, connected by hand. Without
+  it the count was always 0, so neither level could end (2026-12-30).
 - `render_static_shadows` and the levels' Wwise state groups are left out of every level's flow. Vermintide 2 has
   neither.
 
@@ -1066,8 +1070,13 @@ them Onslaught's, and the changes from those are below. The level has no random 
   (`trigger_vt1_11`) and `bridge_intro` (`trigger_vt1_2`). The player who touches the trigger speaks now.
 - The event without a name (`c65b061c`) is only a second way to the ending. Placing the 8 barrels doesn't need it.
 - The four barrel groups (`crescendo1` to `4`, pool 2) also use the group subroutine's "Disable Pool", which becomes
-  Deactivate. Its "Pool Empty" is left out. Its counter of empty pools, and the random pick of the next pool that
-  follows it, are never reached. That pick is a node Vermintide 2's numbers don't have, made a Randomize.
+  Deactivate. The random pick of the next group is a node Vermintide 2's numbers don't have, made a Randomize.
+- The subroutine's "Pool Empty" starts the next group in Vermintide 1. Vermintide 2 has no such event, so only the first
+  2 barrels came. The next group now starts when the boat has 2, 4 and 6 barrels (2026-12-30).
+- "Half the barrels" has a dialogue node, but nothing triggers it in Vermintide 1 either.
+- `plank_walkway_platform_1` is an invisible box on the sloping plank walkway by `generic_wood_beam_4m_01_56`, for its
+  nav mesh. It's 5 beams wide, the narrowest that gets nav mesh. Players can stand on it, as the user asked
+  (2026-12-30).
 - The environment setting the flow blends to is named `underwater`.
 - The events of `level_black_powder_v1` have stand-ins.
   - The blast wind's creak is `Play_ambience_magnus_invasion_low_hit_rumble_single`.

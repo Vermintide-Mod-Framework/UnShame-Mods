@@ -5,6 +5,123 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "Unit"
+				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+				Id = "16be74c4-c183-561e-b4aa-d53f346a3570"
+				ToItem = "Socket Unit"
+				ToNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Id = "c19adf9f-a355-5e7c-97bd-a37e09f16b3a"
+				ToItem = "A"
+				ToNode = "a50e1e3e-f38c-5e98-966d-d726c245c746"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Id = "2a409cc5-726e-5ceb-b8cf-8a6cbf148518"
+				ToItem = "A"
+				ToNode = "a79ee942-cc05-5f3a-a08e-8429ac9cbfee"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Id = "c9d4bffa-8f1f-57d4-8a07-190fcb717f69"
+				ToItem = "A"
+				ToNode = "82dc6727-b67a-58c3-9efe-76cf29b4ace3"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Id = "9e759945-c2a5-5e85-82f5-c8337f3a955b"
+				ToItem = "A"
+				ToNode = "ff54396a-4bba-5035-abf6-0f15b89ac6bb"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Id = "d4baadf4-78b7-5e5c-a6fd-0220be710243"
+				ToItem = "A"
+				ToNode = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "720d857b-845d-5207-91e7-4f80d006a474"
+				Id = "d39cc97b-b707-57ce-8b06-19c6f81ea17b"
+				ToItem = "A"
+				ToNode = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "socket_occupied"
+				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+				Id = "0412c402-bcbc-5633-acdc-2b54ceaf76bd"
+				Priority = 0
+				ToItem = "Compare"
+				ToNode = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
+				Id = "a96ff627-c569-5dc3-9f06-47f056e76260"
+				Priority = 0
+				ToItem = "Increase"
+				ToNode = "2139da37-0e52-527a-8223-7f4232bcb0f6"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+				Id = "35b3d805-24e3-52b4-b84f-00bc562756ee"
+				Priority = 0
+				ToItem = "Increase"
+				ToNode = "2139da37-0e52-527a-8223-7f4232bcb0f6"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "a79ee942-cc05-5f3a-a08e-8429ac9cbfee"
+				Id = "df6eefdc-dd0d-59a8-9d21-a16f0434e1af"
+				Priority = 0
+				ToItem = "Increase"
+				ToNode = "2139da37-0e52-527a-8223-7f4232bcb0f6"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "35341601-07ef-58a6-a070-be2faf48549b"
+				Id = "78b62e66-7418-5cfe-8f26-8046168dd215"
+				ToItem = "Source"
+				ToNode = "087d03b9-a9fa-558e-bc1b-a4f89d169bf7"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "TouchingUnit"
+				FromNode = "e728ec53-a983-58e5-add9-2dbba90f9f5b"
+				Id = "79a51c05-47cd-5276-884f-7caa8be12f70"
+				ToItem = "Source"
+				ToNode = "fbd38e7a-5d4e-5679-950c-74eb314e4429"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
 				FromNode = "33c8d729-a364-5728-9973-8e573555ffc9"
 				Id = "7ede3dc6-4a41-59d3-8a88-6ecb77ee3a52"
 				ToItem = "Camera"
@@ -3484,6 +3601,73 @@ editor_metadata = {
 		]
 		Nodes = [
 			{
+				Arguments = [
+					{
+						Name = "Socket Unit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer/Objective Socket"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "720d857b-845d-5207-91e7-4f80d006a474"
+				InEvents = [
+				]
+				IsQuery = true
+				Name = "Occupied Sockets Query"
+				NodeLocation = {
+					X = 1260
+					Y = 6900
+				}
+				OutEvents = [
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "Sockets"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				A = {
+				}
+				B = {
+					Value = 4
+				}
+				Class = "Stingray.Flow.CompareNode"
+				Compare = {
+				}
+				Equal = {
+				}
+				Greater = {
+				}
+				GreaterOrEqual = {
+				}
+				Id = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+				Less = {
+				}
+				LessOrEqual = {
+				}
+				NodeLocation = {
+					X = -300
+					Y = 19940
+				}
+				Width = 160
+			}
+			{
 				Changed = {
 				}
 				Class = "Stingray.Flow.Counter"
@@ -4127,7 +4311,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 4
@@ -7959,7 +8142,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 6
@@ -9154,7 +9336,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 1
@@ -10710,7 +10891,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 8
@@ -12195,7 +12375,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 2
@@ -58025,6 +58204,46 @@ editor_metadata = {
 		}
 	]
 	Units = [
+		{
+			Cameras = {
+			}
+			Id = "5e52a0cb-9a67-5d33-a469-68afd9313375"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "plank_walkway_platform_1"
+			OverridePoses = {
+			}
+			Path = "units/whitebox/whitebox_cube_1x1_invis"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 179.563638
+				Y = -58.506469
+				Z = 45.912117
+			}
+			Rot = {
+				W = -0.96990293264389
+				X = -0.158466026186943
+				Y = -0.0290539991110563
+				Z = -0.18257200717926
+			}
+			Scl = {
+				X = 1.85
+				Y = 14.17
+				Z = 0.1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/whitebox/whitebox_cube_1x1_invis"
+		}
 		{
 			Cameras = {
 			}
@@ -277390,6 +277609,68 @@ editor_metadata = {
 flow = {
 	nodes = [
 		{
+			flow_nodes_resource = "global"
+			id = "720d857b-845d-5207-91e7-4f80d006a474"
+			in_variables = {
+				socket_unit = {
+					node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Occupied Sockets Query"
+			out_variables = {
+				sockets = {
+					type = "float"
+				}
+			}
+			query = true
+			return_values = [
+				{
+					name = "sockets"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				socket_unit = null
+				sockets = null
+			}
+			variables = [
+				{
+					name = "socket_unit"
+					type = "unit"
+				}
+			]
+		}
+		{
+			id = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+			in_variables = {
+				a = {
+					node = "720d857b-845d-5207-91e7-4f80d006a474"
+					type = "float"
+					variable = "sockets"
+				}
+				b = {
+					type = "float"
+				}
+			}
+			out_events = {
+				equal = [
+					{
+						event = 0
+						id = "2139da37-0e52-527a-8223-7f4232bcb0f6:0"
+						node = "2139da37-0e52-527a-8223-7f4232bcb0f6"
+					}
+				]
+			}
+			type = "compare_node"
+			variable_values = {
+				a = null
+				b = 4
+			}
+		}
+		{
 			id = "b6ff159a-1bf1-5255-8dd6-a725f5f48fc0"
 			in_variables = {
 				increment = {
@@ -277950,7 +278231,9 @@ flow = {
 			id = "a50e1e3e-f38c-5e98-966d-d726c245c746"
 			in_variables = {
 				a = {
+					node = "720d857b-845d-5207-91e7-4f80d006a474"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -277967,7 +278250,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 4
 			}
 		}
@@ -281394,7 +281677,9 @@ flow = {
 			id = "a79ee942-cc05-5f3a-a08e-8429ac9cbfee"
 			in_variables = {
 				a = {
+					node = "720d857b-845d-5207-91e7-4f80d006a474"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -281407,11 +281692,16 @@ flow = {
 						id = "7589381d-2903-566f-880c-33b5eeb9f60e:0"
 						node = "7589381d-2903-566f-880c-33b5eeb9f60e"
 					}
+					{
+						event = 0
+						id = "2139da37-0e52-527a-8223-7f4232bcb0f6:0"
+						node = "2139da37-0e52-527a-8223-7f4232bcb0f6"
+					}
 				]
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 6
 			}
 		}
@@ -282194,7 +282484,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "35341601-07ef-58a6-a070-be2faf48549b"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -282535,7 +282827,9 @@ flow = {
 			id = "82dc6727-b67a-58c3-9efe-76cf29b4ace3"
 			in_variables = {
 				a = {
+					node = "720d857b-845d-5207-91e7-4f80d006a474"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -282552,7 +282846,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 1
 			}
 		}
@@ -284011,7 +284305,9 @@ flow = {
 			id = "ff54396a-4bba-5035-abf6-0f15b89ac6bb"
 			in_variables = {
 				a = {
+					node = "720d857b-845d-5207-91e7-4f80d006a474"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -284028,7 +284324,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 8
 			}
 		}
@@ -284153,6 +284449,11 @@ flow = {
 						node = "fbd38e7a-5d4e-5679-950c-74eb314e4429"
 					}
 				]
+			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
 			}
 			type = "trigger"
 			variable_values = {
@@ -285416,7 +285717,9 @@ flow = {
 			id = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
 			in_variables = {
 				a = {
+					node = "720d857b-845d-5207-91e7-4f80d006a474"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -285429,11 +285732,16 @@ flow = {
 						id = "1efbfabe-c13a-523a-9a1e-626a2de108a1:0"
 						node = "1efbfabe-c13a-523a-9a1e-626a2de108a1"
 					}
+					{
+						event = 0
+						id = "2139da37-0e52-527a-8223-7f4232bcb0f6:0"
+						node = "2139da37-0e52-527a-8223-7f4232bcb0f6"
+					}
 				]
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 2
 			}
 		}
@@ -285528,7 +285836,9 @@ flow = {
 					type = "string"
 				}
 				source = {
+					node = "e728ec53-a983-58e5-add9-2dbba90f9f5b"
 					type = "unit"
+					variable = "touching_unit"
 				}
 			}
 			name = "Trigger Dialogue Event"
@@ -286149,7 +286459,17 @@ flow = {
 						id = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad:0"
 						node = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
 					}
+					{
+						event = 0
+						id = "c462545e-9f17-5063-b50a-8ea733b53a2b:0"
+						node = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+					}
 				]
+			}
+			out_variables = {
+				unit = {
+					type = "unit"
+				}
 			}
 			type = "level_unit"
 			variable_values = {
@@ -286907,6 +287227,11 @@ flow = {
 						node = "837ba19d-ce06-50a7-989f-afdfae5ee1f0"
 					}
 				]
+			}
+			out_variables = {
+				touching_unit = {
+					type = "unit"
+				}
 			}
 			type = "trigger"
 			variable_values = {
@@ -338492,6 +338817,36 @@ triggers = [
 	}
 ]
 units = [
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "5e52a0cb-9a67-5d33-a469-68afd9313375"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "plank_walkway_platform_1"
+		pos = [
+			179.563638
+			-58.506469
+			45.912117
+		]
+		rot = [
+			-0.158466026186943
+			-0.0290539991110563
+			-0.18257200717926
+			-0.96990293264389
+		]
+		scl = [
+			1.85
+			14.17
+			0.1
+		]
+		type = "units/whitebox/whitebox_cube_1x1_invis"
+	}
 	{
 		cameras = {
 		}
