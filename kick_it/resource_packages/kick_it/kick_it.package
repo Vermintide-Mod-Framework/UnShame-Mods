@@ -1,0 +1,11 @@
+mod = [
+	"kick_it"
+]
+
+package = [
+	"resource_packages/kick_it/kick_it"
+]
+
+lua = [
+	"scripts/mods/kick_it/*"
+]
