@@ -233,9 +233,9 @@ Steps for one level:
   `vt1_event_level_with_roaming` and `vt1_city_wall`. Each picks it in its `level_settings.lua`. Their breeds are
   worked out as the game does for its own directors. Their specials, roaming, packs and hordes are Vermintide 2's
   defaults, as Vermintide 1's were its defaults.
-- Waterfront, Wheat and Chaff and Black Powder use the game's default director. Waterfront's and Wheat and Chaff's
-  `boss_spawning_method` is `"bypassed"`, so the game places no random bosses or patrols. The user chose it for Wheat and
-  Chaff (2026-12-29), which has no patrol routes. Loot rats are still placed.
+- Waterfront, Wheat and Chaff and Black Powder use the game's default director. Their `boss_spawning_method` is
+  `"bypassed"`, so the game places no random bosses or patrols. The user chose it for Wheat and Chaff (2026-12-29), which
+  has no patrol routes, and for Black Powder (2026-12-30). Loot rats are still placed.
 
 ### Content setup for test runs
 
@@ -1078,9 +1078,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The water splashes are the docks' splashes.
   - The two music cues are `play_calm_city_docks`.
   - The two town dawn emitters (a 2D event on an emitter) and the interior-exterior crossfade emitter are cleared.
-- The terror events are Vermintide 1's `bridge_event_horde_a` with Onslaught's extra Rat Ogre (two in a row at entry
-  26), `generic_specials_fun_a` and `_b`, and the chunk `generic_special_fun`. Its hordes are Well Watch's and
-  Vermintide 2's.
+- The terror events are Vermintide 1's `bridge_event_horde_a` with Onslaught's extra Rat Ogre (two in a row),
+  `generic_specials_fun_a` and `_b`, and the chunk `generic_special_fun`. Its hordes are Well Watch's and Vermintide 2's.
+- Specials come during the whole event, as in Wheat and Chaff and as the user asked (2026-12-30). The event turns off
+  only the pacing's hordes, with `control_hordes` before each wave. It had Vermintide 1's `control_pacing`, which in
+  Vermintide 2 also stops the specials.
+- Using any career skill drops the barrel the player carries, as with Wheat and Chaff's sacks and as the user asked
+  (2026-12-30). When a player is made to drop a keg (`explosive_barrel_objective`), the game spawns an ordinary
+  `explosive_barrel`, also when they're downed. The boat takes both, and both count as the spawner's barrel.
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.

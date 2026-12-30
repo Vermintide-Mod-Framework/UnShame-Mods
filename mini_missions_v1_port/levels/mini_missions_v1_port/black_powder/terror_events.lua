@@ -1,6 +1,8 @@
 -- Black Powder's terror events, as a level's terror events file: it returns the events and the random event chunks.
--- The events are Vermintide 1's, from its terror_event_blueprints.lua, and only the specials bursts are changed.
--- Vermintide 2 has every step they use. Grimalackt's Onslaught change is added at the end, on every difficulty.
+-- The events are Vermintide 1's, from its terror_event_blueprints.lua, with changes to the specials bursts and the pacing.
+-- The second Rat Ogre is from Grimalackt's Onslaught, on every difficulty. Vermintide 2 has every step they use.
+-- The event turns off the pacing's hordes with control_hordes. Vermintide 1's control_pacing would turn off the specials
+-- too in Vermintide 2. The pacing turns its hordes back on when it changes state, so each wave turns them off again.
 -- The mod loads this file for its level. In editor test runs, the Content's terror_events_black_powder.lua returns it.
 
 local count_breed = TerrorEventUtils.count_breed
@@ -34,7 +36,7 @@ local terror_events = {
 			"enable_bots_in_carry_event"
 		},
 		{
-			"control_pacing",
+			"control_hordes",
 			enable = false
 		},
 		{
@@ -67,6 +69,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -84,6 +90,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -92,6 +102,10 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -121,6 +135,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -155,6 +173,11 @@ local terror_events = {
 			"delay",
 			duration = 15
 		},
+		-- Onslaught's second Rat Ogre
+		{
+			"spawn",
+			breed_name = "skaven_rat_ogre"
+		},
 		{
 			"spawn",
 			{
@@ -168,6 +191,10 @@ local terror_events = {
 		},
 		{
 			"disable_kick"
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -187,6 +214,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -202,6 +233,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -233,6 +268,10 @@ local terror_events = {
 			duration = 12
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -258,6 +297,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -273,6 +316,10 @@ local terror_events = {
 			duration = 5
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_smaller"
@@ -285,21 +332,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -319,6 +353,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -334,6 +372,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -357,21 +420,8 @@ local terror_events = {
 			duration = 10
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -389,6 +439,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -424,6 +499,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -437,6 +516,10 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -451,6 +534,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -473,21 +560,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -507,6 +581,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -522,6 +600,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -557,6 +660,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -572,6 +679,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -593,6 +704,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -620,6 +735,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -633,6 +752,10 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -647,6 +770,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -669,21 +796,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -703,6 +817,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -718,6 +836,31 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -753,6 +896,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -774,6 +921,10 @@ local terror_events = {
 			end
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			limit_spawners = 4,
 			spawner_id = "bridge_event_a",
@@ -789,6 +940,10 @@ local terror_events = {
 			condition = function (t)
 				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
 			end
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -824,6 +979,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -837,6 +996,10 @@ local terror_events = {
 		{
 			"delay",
 			duration = 10
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -855,6 +1018,10 @@ local terror_events = {
 			stinger_name = "enemy_horde_stinger"
 		},
 		{
+			"control_hordes",
+			enable = false
+		},
+		{
 			"event_horde",
 			spawner_id = "bridge_event_a",
 			composition_type = "event_medium"
@@ -877,25 +1044,8 @@ local terror_events = {
 			end
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -917,6 +1067,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -940,25 +1119,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -980,6 +1142,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1003,25 +1194,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1043,6 +1217,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1066,25 +1269,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1106,6 +1292,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1129,25 +1344,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1169,6 +1367,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1192,25 +1419,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1232,6 +1442,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1255,25 +1494,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1295,6 +1517,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1318,25 +1569,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1358,6 +1592,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1381,25 +1644,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1421,6 +1667,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1444,25 +1719,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1484,6 +1742,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1507,25 +1794,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1547,6 +1817,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1570,25 +1869,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1610,6 +1892,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1633,25 +1944,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1673,6 +1967,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1696,25 +2019,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1736,6 +2042,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1759,25 +2094,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1799,6 +2117,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1822,25 +2169,8 @@ local terror_events = {
 			duration = 20
 		},
 		{
-			"event_horde",
-			limit_spawners = 4,
-			spawner_id = "bridge_event_a",
-			composition_type = "event_extra_spice_small"
-		},
-		{
-			"delay",
-			duration = 5
-		},
-		{
-			"continue_when",
-			duration = 90,
-			condition = function (t)
-				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
-			end
-		},
-		{
-			"delay",
-			duration = 5
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1862,6 +2192,35 @@ local terror_events = {
 		{
 			"delay",
 			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
+		},
+		{
+			"event_horde",
+			limit_spawners = 4,
+			spawner_id = "bridge_event_a",
+			composition_type = "event_extra_spice_small"
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"continue_when",
+			duration = 90,
+			condition = function (t)
+				return count_event_breed("skaven_clan_rat") < 4 and count_event_breed("skaven_storm_vermin_commander") < 2
+			end
+		},
+		{
+			"delay",
+			duration = 5
+		},
+		{
+			"control_hordes",
+			enable = false
 		},
 		{
 			"event_horde",
@@ -1886,12 +2245,6 @@ local terror_events = {
 		}
 	},
 }
-
--- Onslaught adds a Rat Ogre at entry 26 of the event
-table.insert(terror_events.bridge_event_horde_a, 26, {
-	"spawn",
-	breed_name = "skaven_rat_ogre",
-})
 
 -- The chunk the flow picks an event from, as in Vermintide 1's terror_event_blueprints.lua.
 local weighted_random_terror_events = {

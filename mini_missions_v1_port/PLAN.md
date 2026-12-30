@@ -24,8 +24,7 @@ Each of these is done for Well Watch and Waterfront (2026-12-19).
 - [ ] For the user in the editor: reload each level's environment before saving it, or the save writes back the old
   texture paths. Then the sky and the lighting look the same in the game.
 - [ ] For the user in the game: the map (group, order, pictures, descriptions), a loading screen, the terror events in
-  a game started from the map, and no random bosses or patrols in the four event levels. Black Powder uses the game's
-  default director, which placed a boss patrol in Well Watch and crashed it. Wheat and Chaff turns them off.
+  a game started from the map, and no random bosses or patrols in the four event levels.
 - [ ] For the user in the game: the lobby browser's list shows the levels' pictures.
 - [ ] For the user in the game: the heroes' lines in each level, with subtitles.
 
