@@ -1036,10 +1036,16 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The fog's albedo is as bright as before, so lamps light the fog as they did.
   - Vermintide 1 adapts its exposure to the view, for an average brightness of 0.25, down to a view as dark as 0.01.
     The cemetery's camera hardly adapts and was made for a far darker level, so the view toward the moon was white
-    (2026-12-30). The range is now 0.0208 to 0.06: Vermintide 1's lower limit times 2.08, and an upper limit so the
-    moon can't darken everything. The exposure is 0.125, half of Vermintide 1's, as the fog in Wheat and Chaff matched
-    to screenshots is about half as bright as its exposure alone gives. The bloom and the lens dirt are Wheat and
-    Chaff's, with a neutral tint.
+    (2026-12-30). The exposure is 0.052 and the range 0.007 to 0.1. They were picked so that two of the user's
+    screenshots, away from the moon and toward it, get about as dark as in Vermintide 1. The narrower range before,
+    0.0208 to 0.06 with 0.125, left the fog toward the moon 2.7 times too bright. The bloom and the lens dirt are Wheat
+    and Chaff's, with a neutral tint.
+  - In the same screenshots everything in Vermintide 1 is greener than its settings give, the fog, the sky and the stone
+    alike. So the fog's albedo is 0.945 1.085 0.945 times the fitted one, the sky's tint 0.92 1.11 0.93 times
+    Vermintide 1's and the ambient tint 0.95 1.05 0.97 times the one before (2026-12-30).
+  - `color_grading_coaching_inn` is Vermintide 1's map for the level. Vermintide 2 always applies it, whatever
+    `color_grading_enabled` says. It adds contrast and washes out bright colours.
+  - The moon is Vermintide 2's `green_moon_primary`. Its brightness is fixed in its material.
   - Vermintide 1's `underwater`, for a volume in the river, fades to black with an exposure of 0.001. It is as bright as
     `default` here.
   - The flow only blends to `underwater`. `d707d37a` isn't used, and has the fade and the fog but not the second clouds.
@@ -1059,6 +1065,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The backdrop outside the play area doesn't collide: `unit_32765571`, `unit_9f2af424` and `unit_8f7458f3` x2.
   - The river (`unit_492f025b`, 475 by 383 m at 0) is Vermintide 2's water. It has the harbour water's parent, but its
     Vermintide 1 values are the parent's own.
+  - The river's 11 meshes showed seams, as the harbour water's did. They are welded and merged into one
+    (`weld_unit_meshes.py`, `merge_unit_meshes.py`), and corners up to 1 mm apart are the same now (2026-12-30).
 - `port_unit.py` maps three more Vermintide 1 parents. The standard one and the water have Vermintide 2's slots. The
   bridge's rock blend is matched to Well Watch's shape rock's parent by the textures both have. One texture of that
   blend, whose kind isn't known, is left out, which can make the bridge's top layer look wrong.
