@@ -3,6 +3,19 @@
 
 local mod = get_mod("mini_missions_v1_port")
 local wins = mod:dofile("scripts/mods/mini_missions_v1_port/tests/wins")
+local spawner_tests = mod:dofile("scripts/mods/mini_missions_v1_port/tests/spawners")
+local carried_items = mod:dofile("scripts/mods/mini_missions_v1_port/tests/carried_items")
+
+-- A dropped keg becomes an ordinary explosive barrel, so each scenario gets a new keg
+local barrels = carried_items({
+	name = "barrel",
+	item_names = { "explosive_barrel_objective", "explosive_barrel" },
+	spawner_template = "explosive_barrel_spawner",
+	always_new = true,
+})
+
+-- The level's flow gives the event's id to these spawners too, though they start without an id
+local EVENT_LEDGE = "units/spawners/spawner_invis_ledge_over_2_5"
 
 -- How far from the player the Rat Ogre is spawned
 local SPAWN_DISTANCE = 10 -- m
@@ -67,18 +80,47 @@ local function high_as_a_kite(level)
 	end
 end
 
+local is_hidden = spawner_tests.hidden_or_with_id({})
+
+-- The hidden spawners, and those the event's hordes can come from. The flow gives the event's id to spawners near the
+-- players, and nearly all of them start with an id of their own. The event's hordes have stormvermin.
+local function hidden_or_for_the_event(spawner, spawner_system)
+	return is_hidden(spawner, spawner_system) or (Unit.get_data(spawner, "terror_event_id") or "") ~= "" or
+		Unit.is_a(spawner, EVENT_LEDGE)
+end
+
 -- Adds the suite to the Developer Tools runner. level is Black Powder as mod.levels has it.
 return function (test_runner, level)
+	local scenarios = {
+		{
+			name = "hidden spawners are on the navmesh",
+			run = spawner_tests.hidden_spawners_on_navmesh,
+		},
+		{
+			name = "clan rats from every spawner aren't killed",
+			run = spawner_tests.enemies_survive_spawning("skaven_clan_rat", spawner_tests.any_spawner),
+		},
+		{
+			name = "stormvermin from the hidden and the event's spawners aren't killed",
+			run = spawner_tests.enemies_survive_spawning("skaven_storm_vermin_commander", hidden_or_for_the_event),
+		},
+		{
+			name = "chaos warriors from the hidden spawners aren't killed",
+			run = spawner_tests.enemies_survive_spawning("chaos_warrior", is_hidden),
+		},
+		{
+			name = "High As A Kite counts a win without a killed Rat Ogre",
+			run = high_as_a_kite(level),
+		},
+	}
+
+	barrels.add_skill_scenarios(scenarios)
+
 	test_runner.add_suite({
 		name = "black_powder",
 		level = level.key,
 		-- /test all skips this suite so it doesn't load the level.
 		not_in_all = true,
-		scenarios = {
-			{
-				name = "High As A Kite counts a win without a killed Rat Ogre",
-				run = high_as_a_kite(level),
-			},
-		},
+		scenarios = scenarios,
 	})
 end

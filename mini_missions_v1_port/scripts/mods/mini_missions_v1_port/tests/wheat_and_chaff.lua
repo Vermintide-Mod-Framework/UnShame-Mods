@@ -13,34 +13,6 @@ local EVENT_SPAWNER_IDS = {
 	farm_vermin_larger_second = true,
 }
 
--- The careers whose skill drops a carried sack
-local CAREERS_THAT_DROP_A_SACK = {
-	"bw_adept",
-	"bw_scholar",
-	"bw_unchained",
-	"dr_ironbreaker",
-	"dr_ranger",
-	"dr_slayer",
-	"es_huntsman",
-	"es_knight",
-	"es_mercenary",
-	"es_questingknight",
-	"we_maidenguard",
-	"we_shade",
-	"we_waywatcher",
-	"wh_bountyhunter",
-	"wh_captain",
-	"wh_priest",
-	"wh_zealot",
-}
-
--- The careers that can't use their skill while they carry a sack
-local CAREERS_BLOCKED_BY_A_SACK = {
-	"bw_necromancer",
-	"dr_engineer",
-	"we_thornsister",
-}
-
 -- Adds the suite to the Developer Tools runner. level is Wheat and Chaff as mod.levels has it.
 return function (test_runner, level)
 	local scenarios = {
@@ -65,25 +37,9 @@ return function (test_runner, level)
 			name = "Special Delivery counts a win without a drop",
 			run = sack_tests.special_delivery(level),
 		},
-		{
-			name = "a cancelled skill keeps the sack",
-			run = sack_tests.cancelled_skill_keeps_sack("bw_adept"),
-		},
 	}
 
-	for _, career_name in ipairs(CAREERS_THAT_DROP_A_SACK) do
-		scenarios[#scenarios + 1] = {
-			name = "the skill of " .. career_name .. " drops the sack",
-			run = sack_tests.skill_drops_sack(career_name),
-		}
-	end
-
-	for _, career_name in ipairs(CAREERS_BLOCKED_BY_A_SACK) do
-		scenarios[#scenarios + 1] = {
-			name = career_name .. " can't use their skill with a sack",
-			run = sack_tests.skill_is_blocked_by_sack(career_name),
-		}
-	end
+	sack_tests.add_skill_scenarios(scenarios)
 
 	test_runner.add_suite({
 		name = "wheat_and_chaff",

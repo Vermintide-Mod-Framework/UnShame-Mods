@@ -70,7 +70,8 @@ changed there since.
   players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their
   ground more than 12 m below, which is too far for the generator. Fix or delete them.
-- [ ] Run `/test black_powder`, which checks High As A Kite. It hasn't run yet.
+- [ ] Run `/test black_powder`. High As A Kite passed on 2026-12-30. The spawner checks and the barrels' checks are new
+  and haven't run yet.
 - [ ] For the user in the game: a test run of the whole mission. All 8 barrels come, the boat takes them, and the level
   ends.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and

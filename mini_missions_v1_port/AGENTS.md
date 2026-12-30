@@ -1018,7 +1018,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The Content is set up for test runs as for Waterfront.
 - `tests/wheat_and_chaff.lua` is the `wheat_and_chaff` suite, run with `/test wheat_and_chaff`. It has Waterfront's
   spawner checks. It also checks stormvermin from the hidden spawners and the ones the terror events name.
-- The suite's sack checks are in `tests/sacks.lua`. They respawn the player as each career, pick up a sack the game's
+- The suite's sack checks are in `tests/sacks.lua`, and the ones for career skills in `tests/carried_items.lua`, which
+  Black Powder's suite shares. They respawn the player as each career, pick up a sack the game's
   way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
   and a seventh, with stand-ins for the win and the achievement's count, so nothing is won or saved. Drops by clients
   and the throws into the coach aren't covered.
@@ -1138,6 +1139,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
   spawned Rat Ogre. `tests/wins.lua` has the stand-in for a win, which it shares with `tests/sacks.lua`.
+  - It has Wheat and Chaff's spawner checks. Stormvermin are checked from the hidden spawners and from those the flow can
+    give `bridge_event_a`.
+  - It has the same career skill checks, with barrels.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.
 - There are two locations with their names.
