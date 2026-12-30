@@ -31,18 +31,6 @@ To check in the game:
 - [ ] For the user in the game: the category and each group's part, completed ones shown done without a claim
   button, one with parts listing them, and the button opening the book at the level's group.
 
-## Achievement rewards
-
-How they work is in `AGENTS.md`, under "Rewards". Left to check in the game:
-
-- [ ] Claiming one reward, and "claim all" with a game achievement among them, in the modded realm.
-- [ ] The reward's tooltip and the pop-up.
-- [ ] A mod's own icon in the entry, before and after claiming, and in the pop-up. Custom Missions Testing's `reward`
-  has one.
-- [ ] The book takes input again after the pop-up closes.
-- [ ] A claimed reward is still claimed after a restart, and its function runs again if it's set to. Custom Missions
-  Testing's `reward` says so in chat.
-
 ## The test plan
 
 - To check in the game: every case in `TEST_PLAN.md`.
