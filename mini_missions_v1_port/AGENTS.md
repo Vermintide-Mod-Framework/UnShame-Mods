@@ -1056,6 +1056,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   blend, whose kind isn't known, is left out, which can make the bridge's top layer look wrong.
 - Red units: the mossy scaffold logs (x116), as Waterfront's.
 - The flow has 282 nodes, 16 triggers and 4 stories. The Wwise state group `level_mix_bridge` is left out.
+- One trigger had lost its box, as three did in Wheat and Chaff. It is the one around 167 -8 47, `trigger_vt1_15`. It
+  gives the port's three spawners the event's id while players are there. It has its box back (2026-12-30).
+- The event without a name (`c65b061c`) is only a second way to the ending. Placing the 8 barrels doesn't need it.
 - The four barrel groups (`crescendo1` to `4`, pool 2) also use the group subroutine's "Disable Pool", which becomes
   Deactivate. Its "Pool Empty" is left out. Its counter of empty pools, and the random pick of the next pool that
   follows it, are never reached. That pick is a node Vermintide 2's numbers don't have, made a Randomize.

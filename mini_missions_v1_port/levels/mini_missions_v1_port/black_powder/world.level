@@ -13367,7 +13367,7 @@ editor_metadata = {
 					Y = 18240
 				}
 				Shape = {
-					Id = "6a58eaba-2e3e-5305-b3a6-eef52193c3da"
+					Id = "b39030be-0e48-5b2c-8f82-dc7db891b39a"
 				}
 				Touched = {
 				}
@@ -286641,7 +286641,32 @@ flow = {
 			}
 			type = "trigger"
 			variable_values = {
-				shape = null
+				shape = {
+					actor_template = "static"
+					id = "b39030be-0e48-5b2c-8f82-dc7db891b39a"
+					pos = [
+						166.923203
+						-7.841659
+						46.798458
+					]
+					radius = [
+						27.221676
+						18.842434
+						5.973375
+					]
+					rot = [
+						-0.029179
+						-0.024405
+						-0.584004
+						0.810859
+					]
+					scale = [
+						1
+						1
+						1
+					]
+					shape_template = "player_and_husk_trigger"
+				}
 				touching_actor = null
 				touching_unit = null
 			}
