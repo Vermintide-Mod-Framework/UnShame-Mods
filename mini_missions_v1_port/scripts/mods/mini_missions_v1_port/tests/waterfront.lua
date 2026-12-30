@@ -98,13 +98,14 @@ local function coordinated_assault(t)
 end
 
 -- Updates a patrol of one rat as the game does, up to where it notes its targets. A patrol with a broken path stops
--- there, so the rat doesn't need a route. went_for_player is whether the player hit the rat before.
+-- there, so the rat doesn't need a route. went_for_player is whether the player hit the rat before. The units' stored
+-- positions are stale while the tests run, so Dev Tools makes them valid for the call.
 local function update_patrol(t, rat, group_type, went_for_player)
 	t.on_main_thread(function ()
 		BLACKBOARDS[rat].previous_attacker = went_for_player and Managers.player:local_player().player_unit or nil
 
-		AIGroupTemplates.spline_patrol.update(Managers.world:world("level_world"),
-			Managers.state.entity:system("ai_system"):nav_world(), {
+		get_mod("dev_tools").utils.with_valid_positions(AIGroupTemplates.spline_patrol.update,
+			Managers.world:world("level_world"), Managers.state.entity:system("ai_system"):nav_world(), {
 				group_type = group_type,
 				indexed_members = { rat },
 				num_indexed_members = 1,

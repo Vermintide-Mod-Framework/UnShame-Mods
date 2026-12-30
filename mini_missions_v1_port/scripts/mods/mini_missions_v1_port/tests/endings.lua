@@ -162,6 +162,18 @@ local function wait_for_end_area(t, seconds)
 	end)
 end
 
+-- Whether every player is in an end area. The game reads the players' stored positions, which are stale while the tests
+-- run, so Dev Tools makes them valid for the call.
+local function players_are_in_end_area()
+	local inside
+
+	get_mod("dev_tools").utils.with_valid_positions(function ()
+		inside = level_game_mode():update_end_level_areas()
+	end)
+
+	return inside
+end
+
 -- The middle of a unit's end area
 local function middle_of_end_area(t, unit)
 	return t.on_main_thread(function ()
@@ -309,9 +321,7 @@ function endings.boat_completes_level(start_escape, seconds)
 
 		move_player_to(t, middle_of_end_area(t, boat))
 
-		local inside = t.wait_until(function ()
-			return level_game_mode():update_end_level_areas()
-		end, ENTER_TIMEOUT, "the player to be in the end area")
+		local inside = t.wait_until(players_are_in_end_area, ENTER_TIMEOUT, "the player to be in the end area")
 
 		if t.expect(inside, "the player isn't in the end area on the boat") and
 			expect_completion_after_countdown(t, completions, game_time()) then
