@@ -1036,15 +1036,13 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The fog's albedo is as bright as before, so lamps light the fog as they did.
   - Vermintide 1 adapts its exposure to the view, for an average brightness of 0.25, down to a view as dark as 0.01.
     The cemetery's camera hardly adapts and was made for a far darker level, so the view toward the moon was white
-    (2026-12-30). The exposure is 0.036 and the range 0.0055 to 0.3. They were picked so that two of the user's
+    (2026-12-30). The exposure is 0.052 and the range 0.007 to 0.1. They were picked so that two of the user's
     screenshots, away from the moon and toward it, get about as dark as in Vermintide 1. The narrower range before,
     0.0208 to 0.06 with 0.125, left the fog toward the moon 2.7 times too bright. The bloom and the lens dirt are Wheat
     and Chaff's, with a neutral tint.
   - In the same screenshots everything in Vermintide 1 is greener than its settings give, the fog, the sky and the stone
-    alike. So the fog's albedo is 0.945 1.085 0.983 times the fitted one, the sky's tint 1.01 1.22 1.08 times
+    alike. So the fog's albedo is 0.945 1.085 0.945 times the fitted one, the sky's tint 0.92 1.11 0.93 times
     Vermintide 1's and the ambient tint 0.95 1.05 0.97 times the one before (2026-12-30).
-  - The fog also gets 1.35 times the fitted ambient light and 0.7 times the moonlight. With the fitted ones the sky was
-    too bright toward the moon and too dark away from it (2026-12-30).
   - `color_grading_coaching_inn` is Vermintide 1's map for the level. Vermintide 2 always applies it, whatever
     `color_grading_enabled` says. It adds contrast and washes out bright colours.
   - The moon is Vermintide 2's `green_moon_primary`. Its brightness is fixed in its material.
