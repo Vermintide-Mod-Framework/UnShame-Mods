@@ -1,9 +1,11 @@
-"""Ports the heroes' lines in the five levels, Well Watch's music and the grain sack's landing sound from Vermintide 1.
+"""Ports the heroes' and Olesya's lines in the five levels, Well Watch's music and the grain sack's landing sound from Vermintide 1.
 
 Writes:
 - each level's dialogue files, levels/mini_missions_v1_port/<level>/dialogue_<hero>.lua: Vermintide 1's
   dialogues/generated/<hero>_<level>.lua with each line's length in seconds (sound_events_duration), which Vermintide 2's
   dialogue takes.
+- Olesya's lines in Black Powder, black_powder/dialogue_ferry_lady.lua. They come from Vermintide 1's
+  dialogues/generated/npcs.lua, which has the lines of every level.
 - the lines' texts, scripts/mods/mini_missions_v1_port/mini_missions_v1_port_level_lines.lua, from Vermintide 1's
   localization/game.
 - a bank for each level, tools/level_sounds/GeneratedSoundBanks/Windows/mini_missions_v1_port_<level>_sounds.bnk. Add
@@ -43,6 +45,13 @@ HEROES = [
     ('wood_elf', 'wwise/English(US)/player_wood_elf_vo'),
 ]
 
+# Olesya's lines, by level. They play like the heroes' lines
+FERRY_LADY = 'ferry_lady'
+FERRY_LADY_BANK = 'wwise/English(US)/npc_ferry_lady'
+FERRY_LADY_LINES = {
+    'black_powder': ['nfl_objective_getaway_bridge_orders', 'nfl_objective_getaway_bridge_done'],
+}
+
 LINE_BUS = 'vo_player'
 LINE_ATTENUATION = wwise_bank.Attenuation('vo_player', 40, 'Exp2', 40)
 
@@ -79,6 +88,17 @@ def names(block):
     return re.findall(r'"([^"]+)"', block)
 
 
+def pick_lines(text, lines):
+    """A dialogue file with only the rules and the dialogues of the lines, from the text of one that has more"""
+    rules, dialogues = [], []
+
+    for line in lines:
+        rules.append(re.search(r'\tdefine_rule\(\{\n\t\tresponse = "%s",\n.*?\n\t\}\)\n' % line, text, re.S).group(0))
+        dialogues.append(re.search(r'\t\t%s = \{\n.*?\n\t\t\}' % line, text, re.S).group(0))
+
+    return 'return function ()\n%s\tadd_dialogues({\n%s\n\t})\nend\n' % (''.join(rules), ',\n'.join(dialogues))
+
+
 def vt1_texts(bundle_dir, ids):
     """Vermintide 1's English texts of the ids. The strings resource is a version, a count, each text's 32 bit id hash
     and offset, then the texts."""
@@ -104,7 +124,7 @@ def lua_string(text):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Ports the heroes\' lines in the levels and Well Watch\'s music.')
+    parser = argparse.ArgumentParser(description='Ports the lines in the levels and Well Watch\'s music.')
     parser.add_argument('vt1_source', help='Vermintide 1\'s source code (the folder with dialogues)')
     parser.add_argument('vt1', help='Vermintide 1\'s folder (the one with bundle)')
     parser.add_argument('wwise', help='Wwise 2018.1\'s folder (the one with Authoring)')
@@ -120,9 +140,16 @@ def main():
             with open(path, encoding='utf8') as f:
                 sources[(level, vt1_level, hero)] = f.read()
 
+    with open(os.path.join(args.vt1_source, 'dialogues', 'generated', 'npcs.lua'), encoding='utf8') as f:
+        npcs = f.read()
+
+    for level, vt1_level in LEVELS:
+        if level in FERRY_LADY_LINES:
+            sources[(level, vt1_level, FERRY_LADY)] = pick_lines(npcs, FERRY_LADY_LINES[level])
+
     files = {}
 
-    for hero, vt1_bank in HEROES:
+    for hero, vt1_bank in HEROES + [(FERRY_LADY, FERRY_LADY_BANK)]:
         lines = sorted({line for (_, _, h), text in sources.items() if h == hero
                         for match in SOUND_EVENTS.finditer(text) for line in names(match.group(3))})
         files.update(vt1_audio.event_files(bundle_dir, vt1_bank, lines))
@@ -144,8 +171,9 @@ def main():
 
         ported = SOUND_EVENTS.sub(add_durations, text)
         text_ids.update(line for match in LOCALIZATION_STRINGS.finditer(text) for line in names(match.group(1)))
-        header = ('-- Vermintide 1\'s %s lines in this level (dialogues/generated/%s_%s.lua), with each line\'s length in\n'
-                  '-- seconds. tools/port_level_lines.py writes this file.\n' % (hero, hero, vt1_level))
+        source = 'npcs' if hero == FERRY_LADY else '%s_%s' % (hero, vt1_level)
+        header = ('-- Vermintide 1\'s %s lines in this level (dialogues/generated/%s.lua), with each line\'s length in\n'
+                  '-- seconds. tools/port_level_lines.py writes this file.\n' % (hero, source))
         path = os.path.join(MOD, 'levels', 'mini_missions_v1_port', level, 'dialogue_%s.lua' % hero)
 
         with open(path, 'w', encoding='utf8', newline='\n') as f:
@@ -155,7 +183,7 @@ def main():
     path = os.path.join(MOD, 'scripts', 'mods', 'mini_missions_v1_port', 'mini_missions_v1_port_level_lines.lua')
 
     with open(path, 'w', encoding='utf8', newline='\n') as f:
-        f.write('-- The texts of the heroes\' lines in the levels, from Vermintide 1. tools/port_level_lines.py writes this file.\n'
+        f.write('-- The texts of the lines in the levels, from Vermintide 1. tools/port_level_lines.py writes this file.\n'
                 'return {\n')
 
         for text_id in sorted(texts):

@@ -1,5 +1,26 @@
--- The texts of the heroes' lines in the levels, from Vermintide 1. tools/port_level_lines.py writes this file.
+-- The texts of the lines in the levels, from Vermintide 1. tools/port_level_lines.py writes this file.
 return {
+	nfl_objective_getaway_bridge_done_01 = {
+		en = "Ship is full, now we sail. Get on!",
+	},
+	nfl_objective_getaway_bridge_done_02 = {
+		en = "There, we have enough barrels. Time to leave!",
+	},
+	nfl_objective_getaway_bridge_done_03 = {
+		en = "Get onboard, we are done here! ",
+	},
+	nfl_objective_getaway_bridge_orders_01 = {
+		en = "Gunpowder barrels all around! Bring them here! ",
+	},
+	nfl_objective_getaway_bridge_orders_02 = {
+		en = "Carry barrels here! ",
+	},
+	nfl_objective_getaway_bridge_orders_03 = {
+		en = "Come on, bring me the gunpowder! ",
+	},
+	nfl_objective_getaway_bridge_orders_04 = {
+		en = "Find the barrels, bring them here!",
+	},
 	pbw_bridge_intro_a_01 = {
 		en = "That's the bridge. Let's get to work.",
 	},

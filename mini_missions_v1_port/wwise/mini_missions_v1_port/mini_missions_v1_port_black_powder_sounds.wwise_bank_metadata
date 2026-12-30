@@ -1,5 +1,12 @@
 
 events = [
+	"nfl_objective_getaway_bridge_done_01"
+	"nfl_objective_getaway_bridge_done_02"
+	"nfl_objective_getaway_bridge_done_03"
+	"nfl_objective_getaway_bridge_orders_01"
+	"nfl_objective_getaway_bridge_orders_02"
+	"nfl_objective_getaway_bridge_orders_03"
+	"nfl_objective_getaway_bridge_orders_04"
 	"pbw_bridge_intro_a_01"
 	"pbw_bridge_intro_a_02"
 	"pbw_bridge_intro_b_01"

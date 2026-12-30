@@ -3,6 +3,96 @@ editor_metadata = {
 	Flow = {
 		Connections = [
 			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "d2fde62e-031b-52d8-86a0-b61787d47bef"
+				Id = "efe12917-db31-58ff-8df5-0133814eca0a"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
+				Id = "950121f4-2595-544c-93d8-a5c0d8cc4f85"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+				Id = "ca07cfe3-f7c7-5ec1-bf3e-5eb945abb301"
+				ToItem = "Source"
+				ToNode = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out2"
+				FromNode = "689ad144-3eb8-537b-94ad-ddf002c01d29"
+				Id = "6bbb1723-85e9-564b-9aeb-9726a7c73386"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "03835b16-e556-55fe-bb08-270eaba7a4bd"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "03835b16-e556-55fe-bb08-270eaba7a4bd"
+				Id = "d090e44e-bb3f-5dab-b841-ea1cc4fd9c17"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+				Id = "706b3968-6543-5312-8afb-abd6002f5e77"
+				ToItem = "Source"
+				ToNode = "03835b16-e556-55fe-bb08-270eaba7a4bd"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+				Id = "d279ee67-7aa2-579f-b169-57d15dafd089"
+				ToItem = "Unit"
+				ToNode = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+				Id = "7c547f34-a330-59f7-8691-6ed459ea0d35"
+				ToItem = "Child"
+				ToNode = "27167812-884b-59dd-b1b1-26e2e43a1913"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
+				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+				Id = "4cedfe91-1b67-58dd-b293-80bd32680529"
+				ToItem = "Parent"
+				ToNode = "27167812-884b-59dd-b1b1-26e2e43a1913"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "7bc74b9f-e86c-534a-b256-3efe601a51cd"
+				Id = "a033ec99-fb48-552f-ac42-f7b75ccdc9e7"
+				Priority = 0
+				ToItem = "Link"
+				ToNode = "27167812-884b-59dd-b1b1-26e2e43a1913"
+			}
+			{
 				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "Unit"
 				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
@@ -838,15 +928,6 @@ editor_metadata = {
 				Priority = 0
 				ToItem = "In"
 				ToNode = "8a96d89e-66ab-5601-93be-303cd8fc6d94"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out2"
-				FromNode = "689ad144-3eb8-537b-94ad-ddf002c01d29"
-				Id = "f27918b0-a524-5cb2-808b-9f246c639fc0"
-				Priority = 0
-				ToItem = "trigger_dialog_02"
-				ToNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -3048,15 +3129,6 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "d2fde62e-031b-52d8-86a0-b61787d47bef"
-				Id = "f57d4c16-54b0-5e1a-bd1d-aecd5c2ff402"
-				Priority = 0
-				ToItem = "trigger_dialog"
-				ToNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "d2fde62e-031b-52d8-86a0-b61787d47bef"
 				Id = "392c08fd-100d-56f3-a244-9ec6622f5c3b"
 				Priority = 0
 				ToItem = "In"
@@ -3600,6 +3672,273 @@ editor_metadata = {
 			}
 		]
 		Nodes = [
+			{
+				Class = "Stingray.Flow.LevelUnit"
+				Id = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+				InEvents = [
+				]
+				InVariableNames = [
+				]
+				InVariables = [
+				]
+				NodeLocation = {
+					X = 840
+					Y = 7700
+				}
+				OutEvents = [
+				]
+				OutVariableNames = [
+				]
+				OutVariables = [
+				]
+				SetUnit = {
+					Id = "3e2936f1-8f8f-5228-ba46-09b34eae975e"
+				}
+				Type = "units/beings/npcs/ferry_lady/chr_npc_ferry_lady"
+				Unit = {
+				}
+				Width = 220
+			}
+			{
+				Child = {
+					UseMyUnit = false
+				}
+				ChildNode = {
+					Value = "root_point"
+				}
+				Class = "Stingray.Flow.LinkUnit"
+				Id = "27167812-884b-59dd-b1b1-26e2e43a1913"
+				Link = {
+				}
+				Linked = {
+				}
+				NodeLocation = {
+					X = 1260
+					Y = 8060
+				}
+				Parent = {
+					UseMyUnit = false
+				}
+				ParentNode = {
+					Value = "a_ferry_pos_006"
+				}
+				Unlink = {
+				}
+				Unlinked = {
+				}
+				Width = 180
+			}
+			{
+				Class = "Stingray.Flow.AnimationEvent"
+				Event = {
+					Value = "wave"
+				}
+				Id = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+				In = {
+				}
+				NodeLocation = {
+					X = 1680
+					Y = 7700
+				}
+				Out = {
+				}
+				Unit = {
+					UseMyUnit = false
+				}
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "nfl_objective_getaway_bridge_orders"
+						}
+					}
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "item_tag"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "seen_item"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 1260
+					Y = 7560
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "Argument1"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "nfl_objective_getaway_bridge_done"
+						}
+					}
+					{
+						Name = "Argument1Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "item_tag"
+						}
+					}
+					{
+						Name = "Argument2"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument2Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument3"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Argument3Name"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Concept"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "seen_item"
+						}
+					}
+					{
+						Name = "Identifier"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+						}
+					}
+					{
+						Name = "Source"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer"
+				CustomColor = "SoundDialog"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "03835b16-e556-55fe-bb08-270eaba7a4bd"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Trigger Dialogue Event"
+				NodeLocation = {
+					X = 1260
+					Y = 7820
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+				]
+				Width = 240
+			}
 			{
 				Arguments = [
 					{
@@ -58237,6 +58576,48 @@ editor_metadata = {
 		}
 	]
 	Units = [
+		{
+			Cameras = {
+			}
+			Id = "3e2936f1-8f8f-5228-ba46-09b34eae975e"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "chr_npc_ferry_lady_1"
+			OverridePoses = {
+			}
+			Path = "units/beings/npcs/ferry_lady/chr_npc_ferry_lady"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 197.119723
+				Y = -46.533014
+				Z = 40.608978
+			}
+			Rot = {
+				W = -0.96372
+				X = 0
+				Y = 0
+				Z = -0.266914
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				gwnavgenexcluded = true
+				umbra_dynamic = true
+			}
+			StoryOverridePoses = {
+			}
+			Type = "units/beings/npcs/ferry_lady/chr_npc_ferry_lady"
+		}
 		{
 			Cameras = {
 			}
@@ -277102,6 +277483,263 @@ editor_metadata = {
 flow = {
 	nodes = [
 		{
+			id = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+			in_event_index = [
+			]
+			out_event_index = [
+			]
+			out_variables = {
+				unit = {
+					type = "unit"
+				}
+			}
+			type = "level_unit"
+			variable_values = {
+				set_unit = {
+					id = "3e2936f1-8f8f-5228-ba46-09b34eae975e"
+				}
+			}
+		}
+		{
+			id = "27167812-884b-59dd-b1b1-26e2e43a1913"
+			in_variables = {
+				child = {
+					node = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+					type = "unit"
+					variable = "unit"
+				}
+				child_node = {
+					type = "string"
+				}
+				parent = {
+					node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+					type = "unit"
+					variable = "unit"
+				}
+				parent_node = {
+					type = "string"
+				}
+			}
+			type = "link_unit"
+			variable_values = {
+				child_node = "root_point"
+				parent_node = "a_ferry_pos_006"
+			}
+		}
+		{
+			id = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+			in_variables = {
+				event = {
+					type = "string"
+				}
+				unit = {
+					node = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			type = "animation_event"
+			variable_values = {
+				event = "wave"
+			}
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "0671145b-7df6-5c51-abf0-510be9f6ceeb:0"
+						node = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+					}
+				]
+			}
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = "nfl_objective_getaway_bridge_orders"
+				argument1_name = "item_tag"
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "seen_item"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "03835b16-e556-55fe-bb08-270eaba7a4bd"
+			in_variables = {
+				argument1 = {
+					type = "string"
+				}
+				argument1_name = {
+					type = "string"
+				}
+				argument2 = {
+					type = "string"
+				}
+				argument2_name = {
+					type = "string"
+				}
+				argument3 = {
+					type = "string"
+				}
+				argument3_name = {
+					type = "string"
+				}
+				concept = {
+					type = "string"
+				}
+				identifier = {
+					type = "string"
+				}
+				source = {
+					node = "f1b315aa-ffae-5517-b8c3-738959a3a850"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Trigger Dialogue Event"
+			out_events = {
+				out = [
+					{
+						event = 0
+						id = "0671145b-7df6-5c51-abf0-510be9f6ceeb:0"
+						node = "0671145b-7df6-5c51-abf0-510be9f6ceeb"
+					}
+				]
+			}
+			query = false
+			return_values = [
+			]
+			type = "custom_script_node"
+			variable_values = {
+				argument1 = "nfl_objective_getaway_bridge_done"
+				argument1_name = "item_tag"
+				argument2 = null
+				argument2_name = null
+				argument3 = null
+				argument3_name = null
+				concept = "seen_item"
+				identifier = null
+				source = null
+			}
+			variables = [
+				{
+					name = "argument1"
+					type = "string"
+				}
+				{
+					name = "argument1_name"
+					type = "string"
+				}
+				{
+					name = "argument2"
+					type = "string"
+				}
+				{
+					name = "argument2_name"
+					type = "string"
+				}
+				{
+					name = "argument3"
+					type = "string"
+				}
+				{
+					name = "argument3_name"
+					type = "string"
+				}
+				{
+					name = "concept"
+					type = "string"
+				}
+				{
+					name = "identifier"
+					type = "string"
+				}
+				{
+					name = "source"
+					type = "unit"
+				}
+			]
+		}
+		{
 			flow_nodes_resource = "global"
 			id = "720d857b-845d-5207-91e7-4f80d006a474"
 			in_variables = {
@@ -277563,9 +278201,9 @@ flow = {
 				]
 				out2 = [
 					{
-						event = 18
-						id = "3d3dbd7a-3254-5175-963f-b8b960005c41:18"
-						node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+						event = 0
+						id = "03835b16-e556-55fe-bb08-270eaba7a4bd:0"
+						node = "03835b16-e556-55fe-bb08-270eaba7a4bd"
 					}
 				]
 			}
@@ -283763,6 +284401,11 @@ flow = {
 						id = "b102799f-2df3-5eb0-839d-f4797d795048:0"
 						node = "b102799f-2df3-5eb0-839d-f4797d795048"
 					}
+					{
+						event = 0
+						id = "27167812-884b-59dd-b1b1-26e2e43a1913:0"
+						node = "27167812-884b-59dd-b1b1-26e2e43a1913"
+					}
 				]
 			}
 			type = "level_loaded"
@@ -286689,11 +287332,6 @@ flow = {
 						node = "43c0f6e8-4b71-5ce8-9062-c04415950504"
 					}
 					{
-						event = 17
-						id = "3d3dbd7a-3254-5175-963f-b8b960005c41:17"
-						node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
-					}
-					{
 						event = 0
 						id = "76b2a347-ed1c-5fea-9c1b-db58a991e044:0"
 						node = "76b2a347-ed1c-5fea-9c1b-db58a991e044"
@@ -286702,6 +287340,11 @@ flow = {
 						event = 0
 						id = "32148378-bc40-5ae8-bf2e-cd750633671d:0"
 						node = "32148378-bc40-5ae8-bf2e-cd750633671d"
+					}
+					{
+						event = 0
+						id = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02:0"
+						node = "9e2bff6a-57d5-5d04-ac7c-e78b3f6daa02"
 					}
 				]
 			}
@@ -338310,6 +338953,38 @@ triggers = [
 	}
 ]
 units = [
+	{
+		cameras = {
+		}
+		data = {
+			gwnavgenexcluded = true
+			umbra_dynamic = true
+		}
+		id = "3e2936f1-8f8f-5228-ba46-09b34eae975e"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "chr_npc_ferry_lady_1"
+		pos = [
+			197.119723
+			-46.533014
+			40.608978
+		]
+		rot = [
+			0
+			0
+			-0.266914
+			-0.96372
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/beings/npcs/ferry_lady/chr_npc_ferry_lady"
+	}
 	{
 		cameras = {
 		}
