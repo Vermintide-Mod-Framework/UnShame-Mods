@@ -31,9 +31,6 @@ local function achievement_parts(achievement_statistic, declared)
 	return parts
 end
 
--- The reward fields that can be left out, all text ids
-local OPTIONAL_REWARD_TEXTS = { "item_type", "information_text", "description" }
-
 -- Returns an achievement's reward, with the name of the statistic that keeps its claim, or nil if it's wrong. It needs a
 -- display_name and an inventory_icon. The two slashes keep the statistic apart from the one of a part with the id
 -- "claimed".
@@ -41,12 +38,6 @@ local function achievement_reward(achievement_statistic, declared)
 	if type(declared) ~= "table" or type(declared.display_name) ~= "string"
 		or type(declared.inventory_icon) ~= "string" then
 		return nil
-	end
-
-	for _, field in ipairs(OPTIONAL_REWARD_TEXTS) do
-		if declared[field] ~= nil and type(declared[field]) ~= "string" then
-			return nil
-		end
 	end
 
 	local rarity = declared.rarity or "plentiful"

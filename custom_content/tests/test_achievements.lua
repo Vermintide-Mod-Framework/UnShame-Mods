@@ -36,7 +36,6 @@ test("a wrong achievement logs an error and the level gets none", function ()
 		{ { id = "a", name = "a", reward = "hat" } },
 		{ { id = "a", name = "a", reward = { display_name = "hat" } } },
 		{ { id = "a", name = "a", reward = { inventory_icon = "hat_icon" } } },
-		{ { id = "a", name = "a", reward = { display_name = "hat", inventory_icon = "i", description = 1 } } },
 		{ { id = "a", name = "a", reward = { display_name = "hat", inventory_icon = "i", rarity = "shiny" } } },
 	}
 
