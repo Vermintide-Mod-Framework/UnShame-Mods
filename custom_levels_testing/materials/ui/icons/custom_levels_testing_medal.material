@@ -1,0 +1,22 @@
+custom_levels_testing_medal = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui:DIFFUSE_MAP"
+	textures = {
+		diffuse_map = "materials/ui/icons/custom_levels_testing_medal"
+	}
+	variables = {
+	}
+}
+custom_levels_testing_medal_masked = {
+	material_contexts = {
+		surface_material = ""
+	}
+	shader = "gui_gradient:DIFFUSE_MAP:MASKED"
+	textures = {
+		diffuse_map = "materials/ui/icons/custom_levels_testing_medal"
+	}
+	variables = {
+	}
+}

@@ -8,12 +8,12 @@ return {
 		atlases = {
 			{
 				"scripts/mods/custom_levels_testing/icon_atlas",
-				"level_image_custom_levels_testing_testing_level",
-				"level_image_custom_levels_testing_testing_level_masked",
+				"custom_levels_testing_medal",
+				"custom_levels_testing_medal_masked",
 			},
 		},
 		ui_renderer_injections = {
-			{ "ingame_ui", "levels/custom_levels_testing/testing_level/level_image" },
+			{ "ingame_ui", "materials/ui/icons/custom_levels_testing_medal" },
 		},
 	},
 }

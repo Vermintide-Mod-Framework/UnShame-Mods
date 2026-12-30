@@ -1,4 +1,4 @@
--- The mod's own icons, for VMF. The one icon is the testing level's whole picture.
+-- The mod's own icons, for VMF. The one icon, a medal, is a whole picture.
 return {
 	test_reward_icon = {
 		size = { 80, 80 },
