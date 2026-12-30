@@ -1,0 +1,24 @@
+
+Components = [
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "levels/mini_missions_v1_port/wheat_and_chaff/units/brush_veg_undergrowth_grass_02"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "levels/mini_missions_v1_port/wheat_and_chaff/units/brush_veg_undergrowth_grass_03"
+	}
+	{
+		Frequency = 1
+		IsEnabled = true
+		IsPlane = false
+		Orientation = "SurfaceNormal"
+		Unit = "units/brushes/brush_veg_undergrowth_grass_01"
+	}
+]
