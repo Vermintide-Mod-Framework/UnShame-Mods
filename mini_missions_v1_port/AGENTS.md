@@ -1336,7 +1336,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   its name. The mod's localization has Vermintide 1's English texts for them (2026-12-29).
 - Vermintide 2 has the `escape_wagon` mission, with the text id `generic_escape_wagon`, but no text for it. The mod's
   localization has Vermintide 1's English text, "Reach the Wagon" (from its `localization/game`). Well Watch and Wheat
-  and Chaff start that mission. No other game mission the levels start is missing its text.
+  and Chaff start that mission. Black Powder's `bridge_reach_bridge` had the same problem, and its text is "Reach The
+  Bridge Underbelly" (2026-12-30). No other game mission the levels start is missing its text.
 
 ### The Workshop picture
 

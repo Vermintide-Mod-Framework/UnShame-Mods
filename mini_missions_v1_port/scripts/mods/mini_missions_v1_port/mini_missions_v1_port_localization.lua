@@ -124,6 +124,10 @@ local texts = {
 		en = "Hausler Pig Farm & Granary",
 	},
 	-- Black Powder's mission
+	-- Vermintide 2 has this mission, but not its text
+	mission_goal_bridge_reach_bridge = {
+		en = "Reach The Bridge Underbelly",
+	},
 	mission_objective_bridge_gathering_event = {
 		en = "Black Powder Kegs Collected",
 	},
