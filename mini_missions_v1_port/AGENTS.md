@@ -866,7 +866,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Coordinated Assault is checked with the level's two terror events and a stand-in for the statistic. The test moves the
   deadlines closer instead of waiting: 40 s has to count, and 45 s must not.
 - None the Wiser is checked with a patrol of one rat, which goes through the game's own update of a patrol up to where
-  it notes its targets. Its broken path stops the update there.
+  it notes its targets. Its broken path stops the update there. The test first waits until enemies can target the
+  player, which the game doesn't allow for 5 seconds after a player spawns.
 - The ending is checked from the two collapses, which have to start both terror events of Coordinated Assault and send
   the boat. The test plays the boat's trip ten times as fast, and keeps its monsters and waves from starting. Then the
   player is put in the boat's end area, and the level has to complete 3 seconds later.

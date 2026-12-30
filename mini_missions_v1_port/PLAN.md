@@ -50,8 +50,8 @@ changed there since.
 - [ ] Run `/test waterfront` again: no rats die on the harbour floor, now that `volume_nav_harbour_floor_exclusive`
   keeps the navmesh off it.
 - [ ] For the user in the game: heroes left in a caved-in area die, bots and downed players included.
-- [ ] Run the `waterfront` suite's scenarios for None the Wiser and the boat again. They failed on 2026-12-30 because of
-  the tests, which are fixed since.
+- [ ] Run the `waterfront` suite's scenario for None the Wiser again. It failed on 2026-12-30 because of the test, which
+  is fixed since.
 
 ## Wheat and Chaff
 
@@ -65,8 +65,6 @@ changed there since.
 
 ## Black Powder
 
-- [ ] Run the `black_powder` suite's scenario for the full boat again. It failed on 2026-12-30 because of the test, which
-  is fixed since.
 - [ ] For the user in the game: Olesya stands on the boat, moves with it, waves, and speaks with subtitles when the
   players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their

@@ -36,6 +36,8 @@ local BOAT_TIMEOUT = 40 -- seconds
 
 -- How far from the player the patrol's rat is spawned
 local PATROL_DISTANCE = 10 -- m
+-- How long the game may take to let enemies target the player
+local TARGET_TIMEOUT = 10 -- seconds
 
 -- Has the game run a terror event of the level, which the suite's flags otherwise keep off
 local function run_terror_event(t, event_name)
@@ -142,6 +144,17 @@ local function none_the_wiser(level)
 		local rat = t.spawn_at("skaven_clan_rat", place[1], place[2], place[3])
 
 		if not t.expect(rat, "the patrol's rat didn't spawn") then
+			return
+		end
+
+		-- Enemies can't target a player for the first seconds after they spawn
+		local can_be_targeted = t.wait_until(function ()
+			local player_unit = Managers.player:local_player().player_unit
+
+			return BLACKBOARDS[rat].side.VALID_ENEMY_TARGETS_PLAYERS_AND_BOTS[player_unit]
+		end, TARGET_TIMEOUT, "the player to be a valid target")
+
+		if not t.expect(can_be_targeted, "enemies can't target the player") then
 			return
 		end
 
