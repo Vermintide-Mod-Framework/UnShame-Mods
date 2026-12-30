@@ -924,8 +924,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - Flat pieces: `unit_11234263` x17, `unit_78c4ebf2` and `unit_58cb00dc` x3.
   - A tunnel piece: `unit_91477c1c`.
   - Those four had only the mesh that shots hit, which doesn't block players. They have Vermintide 1's own collision
-    since 2026-12-29 (`port_unit.py --vt1-collision`), as do the trunks of `forest_veg_pine_small_01` and `_02`. The tool
-    now reads boxes, and meshes of Vermintide 1's `default` template, which block players too.
+    since 2026-12-29 (`port_unit.py --vt1-collision`). The tool now reads boxes, and meshes of Vermintide 1's `default` template, which block players too.
   - Backdrop trees and forest clumps: `unit_728206bf` x13, `unit_9c0e726d` x34, `unit_a20fec58` x3, `unit_2e02b8e0` x4
     and `unit_d053c891`. `port_unit.py` learnt a substitute parent whose slots have other names, for their foliage.
   - The elm `unit_2e02b8e0` has Vermintide 1's whole mesh. Vermintide 1 has no lower LODs of it.
@@ -934,28 +933,33 @@ them Onslaught's, and the changes from those are below. The level has no random 
     `forest_veg_fern_03`, they are also scattered. They have no collision.
   - Tree ferns of 4 m: `unit_abab54d5` x2 and `unit_fcc468ba`.
   - Giant redwoods of 82 to 92 m: `unit_96a060a8` and `unit_f3dc9d61` x3.
-  - `forest_tree_fir_02` x3, `forest_tree_fir_03`, `veg_tree_ash_03` x2 and `tunnels_segment_wall_convex_02`, which were
-    placed as Vermintide 2's nearest before. The two firs share their materials and textures.
+  - `tunnels_segment_wall_convex_02`, which was placed as Vermintide 2's nearest before.
   - The trees and the tunnel wall have Vermintide 1's own hulls (`port_unit.py --vt1-collision`), so a tree's trunk
     blocks and its leaves don't.
-- All the level's foliage is Vermintide 1's, meshes and textures (`port_unit.py --vt1-materials`, 2026-12-29). Vermintide
+- The trees, stumps, fallen trunks and logs that Vermintide 2 has are Vermintide 2's (237 placements), as the user chose
+  after comparing both (2026-12-30). Their ports are deleted.
+  - `forest_tree_fir_02` x3 and `forest_tree_fir_03` are Vermintide 2's `forest_tree_fir_01`, and `veg_tree_ash_03` x2 is
+    its `veg_tree_ash_01`. It doesn't have those three.
+  - `town_veg_tree_large_01_7` stays Vermintide 1's, as the user asked. So do the trees Vermintide 2 has no version of.
+- The rest of the foliage is Vermintide 1's, meshes and textures (`port_unit.py --vt1-materials`, 2026-12-29). Vermintide
   2 has most of it under the same names, but remodelled the trees and bushes and gave them autumn textures: its elm and
   birch leaves are orange and yellow, and its bark, moss, ferns, ivy, hay and grass have other colours.
-  - 56 placed units (367 placements) and 20 scattered ones (7821 pieces) were swapped in place in `world.level`. Each has
-    its Vermintide 1 name in `wheat_and_chaff/units`, with Vermintide 1's collision. The scattered ones have none.
+  - The units were swapped in place in `world.level`. Each has its Vermintide 1 name in `wheat_and_chaff/units`, with
+    Vermintide 1's collision. The 20 scattered ones (7821 pieces) have none.
   - Leaves use Vermintide 2's `shaders/env_veg_foliage_sway`. Its `env_veg_foliage_flowers_bd` has the same slots as
     Vermintide 1's, but doesn't cut out the leaves and triples their colour, which made the elm orange.
   - Leaves whose material has a shader of Vermintide 1's own get a parent in `MATERIAL_PARENTS`.
-  - A leaf's density is how much of the sun behind it is stopped. The backdrop pines and far ferns were on
+  - A leaf's density is how much of the sun behind it is stopped. The far ferns were on
     `shaders/basic_veg_backdrop`, whose density is 0, so they were pale toward the sun. They are on
-    `shaders/env_veg_foliage_still` with Vermintide 1's densities, 0.7 and about 0.5, in the alpha of a flat normal map.
+    `shaders/env_veg_foliage_still` with Vermintide 1's density in the alpha of a flat normal map.
     The backdrop redwoods' density is raised to about Vermintide 1's 0.51 (2026-12-29).
     A fixed 0.51 on `shaders/env_veg_foliage_still` looked worse to the user (2026-12-30).
-  - The trees' full models show until the tree is a tenth of the screen's height. The lower LODs share the rest down to
-    0.01. `port_unit.py` shares the whole height evenly, so the first switch was at 0.8 to 0.5 and the trees visibly
-    popped (2026-12-30). These heights were set in the `.unit` files, so porting a tree again undoes them.
-  - `port_unit.py` had put lower LODs of `forest_veg_pine_03`, `forest_veg_pine_04`, `town_veg_tree_medium_01` and
-    `unit_fcc468ba` in a group of their own, so they were drawn over the full model. They are in one group now.
+  - `port_unit.py` shares a mesh's LODs evenly over the screen's height, so a tree first switched at 0.8 to 0.5 of it and
+    visibly popped. The two tree ferns keep their full model until a tenth of the height (2026-12-30). That was set in
+    their `.unit` files, so porting them again undoes it.
+  - `port_unit.py` can put a mesh's lower LODs in a group of their own, which draws them over the full model. The tree fern
+    `unit_fcc468ba` is fixed. The fence and wall pieces, `forest_veg_fern_03`, `unit_4a1afe44`, `unit_71af51a0`,
+    `forest_veg_root_ground_03` and Black Powder's `town_roof_walkable_05` still have it.
   - Mushrooms, dead twigs and tree fungus look the same in both games and are Vermintide 2's. So are the two spawners in
     a fallen tree and a stump.
 - The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.
@@ -1299,7 +1303,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
     the same screenshot.
   - Wheat and Chaff's is the user's screenshot of the view in Vermintide 1's picture,
     `tools/loading_screen_wheat_and_chaff_source.webp`, made as Waterfront's (2026-12-30). So is its lobby browser
-    picture.
+    picture. The small pines in it are Vermintide 1's, from before the trees became Vermintide 2's.
   - Black Powder's is made the same way from `tools/loading_screen_black_powder_source.webp` (2026-12-30), and so is its
     lobby browser picture.
 - `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1) is left out. Vermintide 2's music has no

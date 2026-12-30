@@ -1,8 +1,0 @@
-material_contexts = {
-	surface_material = "grass"
-}
-parent_material = "shaders/env_standard_no_detail"
-textures = {
-	texture_map_aeb505ca = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_339215e1_nm_9e738e41"
-	texture_map_b1e5220a = "levels/mini_missions_v1_port/wheat_and_chaff/units/textures/m_339215e1_df_6c3bd9c4"
-}

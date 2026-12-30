@@ -215162,7 +215162,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215188,7 +215188,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -215202,7 +215202,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215228,7 +215228,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -215242,7 +215242,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215268,7 +215268,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -215444,7 +215444,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215470,7 +215470,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -215604,7 +215604,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215630,7 +215630,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -215807,7 +215807,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_06_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_06"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215833,7 +215833,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 		}
 		{
 			Cameras = {
@@ -215847,7 +215847,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -215873,7 +215873,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -216573,7 +216573,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -216601,7 +216601,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -216615,7 +216615,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_fallen_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_02"
+			Path = "units/vegetation/forest/forest_medium_tree_fallen_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -216643,7 +216643,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_02"
+			Type = "units/vegetation/forest/forest_medium_tree_fallen_02"
 		}
 		{
 			Cameras = {
@@ -216657,7 +216657,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_fallen_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_01"
+			Path = "units/vegetation/forest/forest_medium_tree_fallen_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -216684,7 +216684,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_01"
+			Type = "units/vegetation/forest/forest_medium_tree_fallen_01"
 		}
 		{
 			Cameras = {
@@ -216898,7 +216898,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -216924,7 +216924,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -217314,7 +217314,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_03_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_03"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -217340,7 +217340,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_03"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -217354,7 +217354,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -217380,7 +217380,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -217394,7 +217394,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -217420,7 +217420,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -217674,7 +217674,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_02_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -217700,7 +217700,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -217714,7 +217714,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -217740,7 +217740,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -217955,7 +217955,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_02"
+			Path = "units/vegetation/town/town_veg_tree_large_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -217981,7 +217981,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_02"
+			Type = "units/vegetation/town/town_veg_tree_large_02"
 		}
 		{
 			Cameras = {
@@ -218755,7 +218755,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_02"
+			Path = "units/vegetation/town/town_veg_tree_large_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -218781,7 +218781,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_02"
+			Type = "units/vegetation/town/town_veg_tree_large_02"
 		}
 		{
 			Cameras = {
@@ -219437,7 +219437,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_9"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -219463,7 +219463,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -219477,7 +219477,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -219503,7 +219503,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -220437,7 +220437,7 @@ editor_metadata = {
 			Name = "forest_veg_tree_log_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_01"
+			Path = "units/vegetation/forest/forest_veg_tree_log_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -220463,7 +220463,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_01"
+			Type = "units/vegetation/forest/forest_veg_tree_log_01"
 		}
 		{
 			Cameras = {
@@ -221117,7 +221117,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_vt1_167"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221143,7 +221143,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -221277,7 +221277,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_vt1_171"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221303,7 +221303,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -221317,7 +221317,7 @@ editor_metadata = {
 			Name = "forest_veg_tree_log_02_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_02"
+			Path = "units/vegetation/forest/forest_veg_tree_log_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221343,7 +221343,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_02"
+			Type = "units/vegetation/forest/forest_veg_tree_log_02"
 		}
 		{
 			Cameras = {
@@ -221437,7 +221437,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_9"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221463,7 +221463,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -221477,7 +221477,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_10"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221503,7 +221503,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -221517,7 +221517,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_11"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221543,7 +221543,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -221557,7 +221557,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_12"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221583,7 +221583,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -221597,7 +221597,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_13"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -221623,7 +221623,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -224692,7 +224692,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -224718,7 +224718,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -224732,7 +224732,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_vt1_257"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -224758,7 +224758,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -224772,7 +224772,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_vt1_258"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -224798,7 +224798,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -224852,7 +224852,7 @@ editor_metadata = {
 			Name = "forest_veg_tree_log_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_02"
+			Path = "units/vegetation/forest/forest_veg_tree_log_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -224878,7 +224878,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_02"
+			Type = "units/vegetation/forest/forest_veg_tree_log_02"
 		}
 		{
 			Cameras = {
@@ -224892,7 +224892,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -224918,7 +224918,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -225332,7 +225332,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225358,7 +225358,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -225452,7 +225452,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225478,7 +225478,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -225492,7 +225492,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225518,7 +225518,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -225532,7 +225532,7 @@ editor_metadata = {
 			Name = "forest_tree_fallen_hollow_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fallen_hollow_01"
+			Path = "units/vegetation/forest/forest_tree_fallen_hollow_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225558,7 +225558,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fallen_hollow_01"
+			Type = "units/vegetation/forest/forest_tree_fallen_hollow_01"
 		}
 		{
 			Cameras = {
@@ -225612,7 +225612,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_vt1_279"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225638,7 +225638,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -225774,7 +225774,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225800,7 +225800,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -225814,7 +225814,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225840,7 +225840,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -225854,7 +225854,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225880,7 +225880,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -225894,7 +225894,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225920,7 +225920,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -225934,7 +225934,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -225960,7 +225960,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -225974,7 +225974,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226000,7 +226000,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -226014,7 +226014,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226040,7 +226040,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -226054,7 +226054,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_02_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226080,7 +226080,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -226094,7 +226094,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_vt1_291"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226120,7 +226120,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -226134,7 +226134,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_17"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226160,7 +226160,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -226374,7 +226374,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226400,7 +226400,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -226775,7 +226775,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_06_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_06"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -226801,7 +226801,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 		}
 		{
 			Cameras = {
@@ -227096,7 +227096,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_10"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -227122,7 +227122,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -227337,7 +227337,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -227363,7 +227363,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -227377,7 +227377,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -227403,7 +227403,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -228061,7 +228061,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_06_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_06"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -228087,7 +228087,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 		}
 		{
 			Cameras = {
@@ -228461,7 +228461,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_16"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -228487,7 +228487,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -230585,7 +230585,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_vt1_403"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -230611,7 +230611,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -232029,7 +232029,7 @@ editor_metadata = {
 			Name = "town_veg_tree_small_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_01"
+			Path = "units/vegetation/town/town_veg_tree_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -232055,7 +232055,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_01"
+			Type = "units/vegetation/town/town_veg_tree_small_01"
 		}
 		{
 			Cameras = {
@@ -232069,7 +232069,7 @@ editor_metadata = {
 			Name = "town_veg_tree_small_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_02"
+			Path = "units/vegetation/town/town_veg_tree_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -232095,7 +232095,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_02"
+			Type = "units/vegetation/town/town_veg_tree_small_02"
 		}
 		{
 			Cameras = {
@@ -232109,7 +232109,7 @@ editor_metadata = {
 			Name = "town_veg_tree_small_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_02"
+			Path = "units/vegetation/town/town_veg_tree_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -232135,7 +232135,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_02"
+			Type = "units/vegetation/town/town_veg_tree_small_02"
 		}
 		{
 			Cameras = {
@@ -232149,7 +232149,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_vt1_442"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -232175,7 +232175,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -232389,7 +232389,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -232415,7 +232415,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -232429,7 +232429,7 @@ editor_metadata = {
 			Name = "town_veg_tree_medium_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+			Path = "units/vegetation/town/town_veg_tree_medium_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -232455,7 +232455,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+			Type = "units/vegetation/town/town_veg_tree_medium_01"
 		}
 		{
 			Cameras = {
@@ -234072,7 +234072,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234098,7 +234098,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -234112,7 +234112,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_14"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234138,7 +234138,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -234152,7 +234152,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_9"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234178,7 +234178,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -234192,7 +234192,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_11"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234218,7 +234218,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -234232,7 +234232,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_12"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234258,7 +234258,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -234272,7 +234272,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_06_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_06"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234298,7 +234298,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 		}
 		{
 			Cameras = {
@@ -234312,7 +234312,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_vt1_496"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234338,7 +234338,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -234352,7 +234352,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_15"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234378,7 +234378,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -234392,7 +234392,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_16"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234418,7 +234418,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -234432,7 +234432,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234458,7 +234458,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -234472,7 +234472,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234498,7 +234498,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -234512,7 +234512,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234538,7 +234538,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -234552,7 +234552,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234578,7 +234578,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -234672,7 +234672,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_18"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234698,7 +234698,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -234712,7 +234712,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_19"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -234738,7 +234738,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -235352,7 +235352,7 @@ editor_metadata = {
 			Name = "town_veg_tree_medium_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+			Path = "units/vegetation/town/town_veg_tree_medium_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235378,7 +235378,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+			Type = "units/vegetation/town/town_veg_tree_medium_01"
 		}
 		{
 			Cameras = {
@@ -235432,7 +235432,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_vt1_525"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235458,7 +235458,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -235552,7 +235552,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_9"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235578,7 +235578,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -235592,7 +235592,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_13"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235618,7 +235618,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -235712,7 +235712,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_14"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235738,7 +235738,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -235752,7 +235752,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_20"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235778,7 +235778,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -235792,7 +235792,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_21"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235818,7 +235818,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -235832,7 +235832,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_11"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235858,7 +235858,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -235872,7 +235872,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_12"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -235898,7 +235898,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -236072,7 +236072,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_22"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -236098,7 +236098,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -236152,7 +236152,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_23"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -236178,7 +236178,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -236552,7 +236552,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_24"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -236578,7 +236578,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -236792,7 +236792,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_vt1_559"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -236818,7 +236818,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -238961,7 +238961,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_15"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -238987,7 +238987,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -239162,7 +239162,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_25"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -239188,7 +239188,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -244768,7 +244768,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_759"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -244794,7 +244794,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -244808,7 +244808,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_760"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -244836,7 +244836,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -244850,7 +244850,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_761"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -244878,7 +244878,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -244892,7 +244892,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_762"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -244918,7 +244918,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -244932,7 +244932,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_763"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -244958,7 +244958,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -244972,7 +244972,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_764"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245000,7 +245000,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -245054,7 +245054,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_25"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245080,7 +245080,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -245094,7 +245094,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_29"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245122,7 +245122,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -245136,7 +245136,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_30"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245164,7 +245164,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -245178,7 +245178,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_31"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245204,7 +245204,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -245259,7 +245259,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_03_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Path = "units/vegetation/forest/forest_veg_pine_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245285,7 +245285,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Type = "units/vegetation/forest/forest_veg_pine_03"
 		}
 		{
 			Cameras = {
@@ -245299,7 +245299,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_04_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_04"
+			Path = "units/vegetation/forest/forest_veg_pine_04"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245325,7 +245325,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_04"
+			Type = "units/vegetation/forest/forest_veg_pine_04"
 		}
 		{
 			Cameras = {
@@ -245339,7 +245339,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_vt1_773"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245365,7 +245365,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -245379,7 +245379,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245405,7 +245405,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -245419,7 +245419,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245445,7 +245445,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -245459,7 +245459,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_vt1_776"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245485,7 +245485,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -245499,7 +245499,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245525,7 +245525,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -245539,7 +245539,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245565,7 +245565,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -245579,7 +245579,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245605,7 +245605,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -245943,7 +245943,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -245969,7 +245969,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -245983,7 +245983,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246009,7 +246009,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246023,7 +246023,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246049,7 +246049,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246063,7 +246063,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246089,7 +246089,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246103,7 +246103,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246129,7 +246129,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246223,7 +246223,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246249,7 +246249,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -246263,7 +246263,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_32"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246291,7 +246291,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -246305,7 +246305,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_17"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246331,7 +246331,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -246345,7 +246345,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246371,7 +246371,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246385,7 +246385,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246411,7 +246411,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -246425,7 +246425,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_9"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246451,7 +246451,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246945,7 +246945,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_10"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -246971,7 +246971,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -246985,7 +246985,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_11"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247011,7 +247011,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -247025,7 +247025,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_12"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247051,7 +247051,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -247225,7 +247225,7 @@ editor_metadata = {
 			Name = "forest_veg_tree_branch_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+			Path = "units/vegetation/forest/forest_veg_tree_branch_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247251,7 +247251,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+			Type = "units/vegetation/forest/forest_veg_tree_branch_01"
 		}
 		{
 			Cameras = {
@@ -247265,7 +247265,7 @@ editor_metadata = {
 			Name = "forest_veg_tree_branch_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+			Path = "units/vegetation/forest/forest_veg_tree_branch_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247291,7 +247291,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+			Type = "units/vegetation/forest/forest_veg_tree_branch_01"
 		}
 		{
 			Cameras = {
@@ -247305,7 +247305,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_19"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247331,7 +247331,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -247345,7 +247345,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_vt1_826"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247371,7 +247371,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -247385,7 +247385,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_vt1_827"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247411,7 +247411,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -247545,7 +247545,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_13"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247571,7 +247571,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -247745,7 +247745,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_14"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247771,7 +247771,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -247785,7 +247785,7 @@ editor_metadata = {
 			Name = "forest_veg_tree_branch_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+			Path = "units/vegetation/forest/forest_veg_tree_branch_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247811,7 +247811,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+			Type = "units/vegetation/forest/forest_veg_tree_branch_01"
 		}
 		{
 			Cameras = {
@@ -247865,7 +247865,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_35"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247891,7 +247891,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -247905,7 +247905,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_03_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Path = "units/vegetation/forest/forest_veg_pine_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247931,7 +247931,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Type = "units/vegetation/forest/forest_veg_pine_03"
 		}
 		{
 			Cameras = {
@@ -247945,7 +247945,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_02_15"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Path = "units/vegetation/forest/forest_veg_pine_small_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -247971,7 +247971,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+			Type = "units/vegetation/forest/forest_veg_pine_small_02"
 		}
 		{
 			Cameras = {
@@ -247985,7 +247985,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_21"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248011,7 +248011,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -248025,7 +248025,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_22"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248051,7 +248051,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -248065,7 +248065,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_38"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248091,7 +248091,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248105,7 +248105,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_39"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248131,7 +248131,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248145,7 +248145,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_40"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248171,7 +248171,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248185,7 +248185,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_41"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248211,7 +248211,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248225,7 +248225,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_42"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248251,7 +248251,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248265,7 +248265,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_43"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248291,7 +248291,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248305,7 +248305,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_44"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248331,7 +248331,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248345,7 +248345,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_45"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248371,7 +248371,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248385,7 +248385,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_47"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248413,7 +248413,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248427,7 +248427,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_48"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248455,7 +248455,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248469,7 +248469,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_49"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248497,7 +248497,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -248511,7 +248511,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_02_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Path = "units/backdrop/backdrop_forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248539,7 +248539,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Type = "units/backdrop/backdrop_forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -248795,7 +248795,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_23"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248821,7 +248821,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -248835,7 +248835,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_24"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248861,7 +248861,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -248875,7 +248875,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_19"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248901,7 +248901,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -248915,7 +248915,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_20"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -248943,7 +248943,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -249077,7 +249077,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_25"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -249103,7 +249103,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -249757,7 +249757,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_fallen_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_02"
+			Path = "units/vegetation/forest/forest_medium_tree_fallen_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -249783,7 +249783,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_02"
+			Type = "units/vegetation/forest/forest_medium_tree_fallen_02"
 		}
 		{
 			Cameras = {
@@ -250999,7 +250999,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -251025,7 +251025,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 		}
 		{
 			Cameras = {
@@ -251119,7 +251119,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -251145,7 +251145,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 		}
 		{
 			Cameras = {
@@ -251159,7 +251159,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -251185,7 +251185,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 		}
 		{
 			Cameras = {
@@ -262506,7 +262506,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_01_4"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -262532,7 +262532,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 		}
 		{
 			Cameras = {
@@ -267793,7 +267793,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_21"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -267819,7 +267819,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -267833,7 +267833,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -267859,7 +267859,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -267873,7 +267873,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_9"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -267899,7 +267899,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -268156,7 +268156,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -268182,7 +268182,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -268196,7 +268196,7 @@ editor_metadata = {
 			Name = "forest_tree_fallen_hollow_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fallen_hollow_02"
+			Path = "units/vegetation/forest/forest_tree_fallen_hollow_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -268222,7 +268222,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fallen_hollow_02"
+			Type = "units/vegetation/forest/forest_tree_fallen_hollow_02"
 		}
 		{
 			Cameras = {
@@ -271618,7 +271618,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_8"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -271644,7 +271644,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -292247,7 +292247,7 @@ editor_metadata = {
 			Name = "town_veg_tree_medium_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+			Path = "units/vegetation/town/town_veg_tree_medium_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -292274,7 +292274,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+			Type = "units/vegetation/town/town_veg_tree_medium_01"
 		}
 		{
 			Cameras = {
@@ -292657,7 +292657,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_14"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -292684,7 +292684,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -339163,7 +339163,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_01_vt1_3155"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -339189,7 +339189,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_01"
 		}
 		{
 			Cameras = {
@@ -339368,7 +339368,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_stump_02_vt1_3160"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_02"
+			Path = "units/vegetation/forest/forest_veg_pine_stump_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -339394,7 +339394,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_02"
+			Type = "units/vegetation/forest/forest_veg_pine_stump_02"
 		}
 		{
 			Cameras = {
@@ -344108,7 +344108,7 @@ editor_metadata = {
 			Name = "town_veg_tree_large_01_vt1_3276"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Path = "units/vegetation/town/town_veg_tree_large_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -344134,7 +344134,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+			Type = "units/vegetation/town/town_veg_tree_large_01"
 		}
 		{
 			Cameras = {
@@ -348926,7 +348926,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_10"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -348953,7 +348953,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -350452,7 +350452,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -350479,7 +350479,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -352773,7 +352773,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -352801,7 +352801,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -352815,7 +352815,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_01_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -352842,7 +352842,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -352856,7 +352856,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Path = "units/backdrop/backdrop_forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -352884,7 +352884,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Type = "units/backdrop/backdrop_forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -352898,7 +352898,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Path = "units/backdrop/backdrop_forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -352926,7 +352926,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Type = "units/backdrop/backdrop_forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -352940,7 +352940,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_02_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Path = "units/backdrop/backdrop_forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -352967,7 +352967,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Type = "units/backdrop/backdrop_forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -352981,7 +352981,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_02_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Path = "units/backdrop/backdrop_forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353008,7 +353008,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+			Type = "units/backdrop/backdrop_forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -353022,7 +353022,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_03_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_03"
+			Path = "units/backdrop/backdrop_forest_veg_pine_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353049,7 +353049,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_03"
+			Type = "units/backdrop/backdrop_forest_veg_pine_03"
 		}
 		{
 			Cameras = {
@@ -353063,7 +353063,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353090,7 +353090,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353104,7 +353104,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_24"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353132,7 +353132,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353146,7 +353146,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_28"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353173,7 +353173,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353187,7 +353187,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_36"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353214,7 +353214,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353228,7 +353228,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_46"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353256,7 +353256,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353270,7 +353270,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3509"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353297,7 +353297,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353311,7 +353311,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3510"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353339,7 +353339,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353353,7 +353353,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3511"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353380,7 +353380,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353394,7 +353394,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3512"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353422,7 +353422,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -353436,7 +353436,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3513"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -353463,7 +353463,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -354762,7 +354762,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_7"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -354789,7 +354789,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -354803,7 +354803,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_19"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -354831,7 +354831,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -354845,7 +354845,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_18"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -354873,7 +354873,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -354887,7 +354887,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_03_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Path = "units/vegetation/forest/forest_veg_pine_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -354914,7 +354914,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Type = "units/vegetation/forest/forest_veg_pine_03"
 		}
 		{
 			Cameras = {
@@ -354969,7 +354969,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3552"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -354996,7 +354996,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355010,7 +355010,7 @@ editor_metadata = {
 			Name = "veg_tree_ash_03_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_tree_ash_03"
+			Path = "units/vegetation/veg_tree_ash_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355037,7 +355037,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_tree_ash_03"
+			Type = "units/vegetation/veg_tree_ash_01"
 		}
 		{
 			Cameras = {
@@ -355051,7 +355051,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_17"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355078,7 +355078,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -355092,7 +355092,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_16"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355119,7 +355119,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -355133,7 +355133,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_15"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355160,7 +355160,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -355174,7 +355174,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_14"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355201,7 +355201,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -355215,7 +355215,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_13"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355242,7 +355242,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -355256,7 +355256,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355283,7 +355283,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -355297,7 +355297,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_22"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355324,7 +355324,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -355338,7 +355338,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_21"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355365,7 +355365,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -355379,7 +355379,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_33"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355406,7 +355406,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355420,7 +355420,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3563"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355448,7 +355448,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355462,7 +355462,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3564"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355489,7 +355489,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355503,7 +355503,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3565"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355531,7 +355531,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355545,7 +355545,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3566"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355573,7 +355573,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355587,7 +355587,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3567"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355615,7 +355615,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355629,7 +355629,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_26"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355657,7 +355657,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355797,7 +355797,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3572"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355825,7 +355825,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -355839,7 +355839,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_27"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -355867,7 +355867,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356007,7 +356007,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3577"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356035,7 +356035,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356049,7 +356049,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3578"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356077,7 +356077,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356091,7 +356091,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_34"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356119,7 +356119,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356175,7 +356175,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3581"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356203,7 +356203,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356259,7 +356259,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_vt1_3583"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356287,7 +356287,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356469,7 +356469,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356497,7 +356497,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -356595,7 +356595,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356623,7 +356623,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -356637,7 +356637,7 @@ editor_metadata = {
 			Name = "forest_medium_tree_stump_01_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Path = "units/vegetation/forest/forest_medium_tree_stump_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356665,7 +356665,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+			Type = "units/vegetation/forest/forest_medium_tree_stump_01"
 		}
 		{
 			Cameras = {
@@ -356721,7 +356721,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_small_01_vt1_3594"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Path = "units/vegetation/forest/forest_veg_pine_small_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356749,7 +356749,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+			Type = "units/vegetation/forest/forest_veg_pine_small_01"
 		}
 		{
 			Cameras = {
@@ -356805,7 +356805,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_20"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356833,7 +356833,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -356847,7 +356847,7 @@ editor_metadata = {
 			Name = "backdrop_forest_veg_pine_cluster_01_37"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Path = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356875,7 +356875,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+			Type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 		}
 		{
 			Cameras = {
@@ -356931,7 +356931,7 @@ editor_metadata = {
 			Name = "veg_tree_ash_03_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_tree_ash_03"
+			Path = "units/vegetation/veg_tree_ash_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -356958,7 +356958,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_tree_ash_03"
+			Type = "units/vegetation/veg_tree_ash_01"
 		}
 		{
 			Cameras = {
@@ -356972,7 +356972,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_18"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357000,7 +357000,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -357014,7 +357014,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_18"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357042,7 +357042,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -357056,7 +357056,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_03_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Path = "units/vegetation/forest/forest_veg_pine_03"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357084,7 +357084,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+			Type = "units/vegetation/forest/forest_veg_pine_03"
 		}
 		{
 			Cameras = {
@@ -357098,7 +357098,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_3"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357126,7 +357126,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -357140,7 +357140,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_02_16"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Path = "units/vegetation/forest/forest_veg_pine_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357168,7 +357168,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+			Type = "units/vegetation/forest/forest_veg_pine_02"
 		}
 		{
 			Cameras = {
@@ -357182,7 +357182,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_5"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357209,7 +357209,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -357426,7 +357426,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_6"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -357453,7 +357453,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -361651,7 +361651,7 @@ editor_metadata = {
 			Name = "forest_veg_pine_01_10"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Path = "units/vegetation/forest/forest_veg_pine_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -361678,7 +361678,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+			Type = "units/vegetation/forest/forest_veg_pine_01"
 		}
 		{
 			Cameras = {
@@ -367655,7 +367655,7 @@ editor_metadata = {
 			Name = "forest_tree_fir_01_20"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Path = "units/vegetation/forest/forest_tree_fir_01"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -367683,7 +367683,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+			Type = "units/vegetation/forest/forest_tree_fir_01"
 		}
 		{
 			Cameras = {
@@ -367902,7 +367902,7 @@ editor_metadata = {
 			Name = "town_veg_tree_medium_02_2"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
+			Path = "units/vegetation/town/town_veg_tree_medium_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -367928,7 +367928,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
+			Type = "units/vegetation/town/town_veg_tree_medium_02"
 		}
 		{
 			Cameras = {
@@ -367982,7 +367982,7 @@ editor_metadata = {
 			Name = "forest_small_tree_gnarled_02_1"
 			OverridePoses = {
 			}
-			Path = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Path = "units/vegetation/forest/forest_small_tree_gnarled_02"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -368009,7 +368009,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+			Type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 		}
 		{
 			Cameras = {
@@ -597092,7 +597092,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -597122,7 +597122,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -597152,7 +597152,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -597304,7 +597304,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -597424,7 +597424,7 @@ units = [
 			1.53037893772125
 			1.53037893772125
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -597577,7 +597577,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 	}
 	{
 		cameras = {
@@ -597607,7 +597607,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -598155,7 +598155,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -598187,7 +598187,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_02"
+		type = "units/vegetation/forest/forest_medium_tree_fallen_02"
 	}
 	{
 		cameras = {
@@ -598218,7 +598218,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_01"
+		type = "units/vegetation/forest/forest_medium_tree_fallen_01"
 	}
 	{
 		cameras = {
@@ -598398,7 +598398,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -598714,7 +598714,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_03"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -598744,7 +598744,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -598774,7 +598774,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -598984,7 +598984,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -599014,7 +599014,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -599195,7 +599195,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_02"
+		type = "units/vegetation/town/town_veg_tree_large_02"
 	}
 	{
 		cameras = {
@@ -599795,7 +599795,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_02"
+		type = "units/vegetation/town/town_veg_tree_large_02"
 	}
 	{
 		cameras = {
@@ -600307,7 +600307,7 @@ units = [
 			0.485920011997223
 			0.485920011997223
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -600337,7 +600337,7 @@ units = [
 			1.31775200366974
 			1.31775200366974
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -601057,7 +601057,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_01"
+		type = "units/vegetation/forest/forest_veg_tree_log_01"
 	}
 	{
 		cameras = {
@@ -601567,7 +601567,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -601687,7 +601687,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -601717,7 +601717,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_02"
+		type = "units/vegetation/forest/forest_veg_tree_log_02"
 	}
 	{
 		cameras = {
@@ -601807,7 +601807,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -601837,7 +601837,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -601867,7 +601867,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -601897,7 +601897,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -601927,7 +601927,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -604252,7 +604252,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -604282,7 +604282,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -604312,7 +604312,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -604372,7 +604372,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_log_02"
+		type = "units/vegetation/forest/forest_veg_tree_log_02"
 	}
 	{
 		cameras = {
@@ -604402,7 +604402,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -604732,7 +604732,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -604822,7 +604822,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -604852,7 +604852,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -604882,7 +604882,7 @@ units = [
 			1.36341106891632
 			1.25
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fallen_hollow_01"
+		type = "units/vegetation/forest/forest_tree_fallen_hollow_01"
 	}
 	{
 		cameras = {
@@ -604942,7 +604942,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -605064,7 +605064,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -605094,7 +605094,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -605124,7 +605124,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -605154,7 +605154,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -605184,7 +605184,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -605214,7 +605214,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -605244,7 +605244,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -605274,7 +605274,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_02"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -605304,7 +605304,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -605334,7 +605334,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -605514,7 +605514,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -605815,7 +605815,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 	}
 	{
 		cameras = {
@@ -606056,7 +606056,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -606237,7 +606237,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -606267,7 +606267,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -606781,7 +606781,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 	}
 	{
 		cameras = {
@@ -607081,7 +607081,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -608675,7 +608675,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -609759,7 +609759,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_01"
+		type = "units/vegetation/town/town_veg_tree_small_01"
 	}
 	{
 		cameras = {
@@ -609789,7 +609789,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_02"
+		type = "units/vegetation/town/town_veg_tree_small_02"
 	}
 	{
 		cameras = {
@@ -609819,7 +609819,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_small_02"
+		type = "units/vegetation/town/town_veg_tree_small_02"
 	}
 	{
 		cameras = {
@@ -609849,7 +609849,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -610029,7 +610029,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -610059,7 +610059,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+		type = "units/vegetation/town/town_veg_tree_medium_01"
 	}
 	{
 		cameras = {
@@ -611292,7 +611292,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -611322,7 +611322,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -611352,7 +611352,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -611382,7 +611382,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -611412,7 +611412,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -611442,7 +611442,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_06"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_06"
 	}
 	{
 		cameras = {
@@ -611472,7 +611472,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -611502,7 +611502,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -611532,7 +611532,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -611562,7 +611562,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -611592,7 +611592,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -611622,7 +611622,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -611652,7 +611652,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -611742,7 +611742,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -611772,7 +611772,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -612252,7 +612252,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+		type = "units/vegetation/town/town_veg_tree_medium_01"
 	}
 	{
 		cameras = {
@@ -612312,7 +612312,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -612402,7 +612402,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -612432,7 +612432,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -612522,7 +612522,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -612552,7 +612552,7 @@ units = [
 			1.07440495491028
 			1.07440495491028
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -612582,7 +612582,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -612612,7 +612612,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -612642,7 +612642,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -612792,7 +612792,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -612852,7 +612852,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -613152,7 +613152,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -613332,7 +613332,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -614961,7 +614961,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -615112,7 +615112,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -619328,7 +619328,7 @@ units = [
 			2.46888709068298
 			2.46888709068298
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619360,7 +619360,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619392,7 +619392,7 @@ units = [
 			2.61486196517944
 			2.61486196517944
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619422,7 +619422,7 @@ units = [
 			2.07213497161865
 			2.07213497161865
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619452,7 +619452,7 @@ units = [
 			2.62143301963806
 			2.62143301963806
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619484,7 +619484,7 @@ units = [
 			1.74119699001312
 			1.74119699001312
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619544,7 +619544,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619576,7 +619576,7 @@ units = [
 			1.43333101272583
 			1.43333101272583
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619608,7 +619608,7 @@ units = [
 			1.20027601718903
 			1.20027601718903
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619638,7 +619638,7 @@ units = [
 			1.29679107666016
 			1.29679107666016
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -619699,7 +619699,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+		type = "units/vegetation/forest/forest_veg_pine_03"
 	}
 	{
 		cameras = {
@@ -619729,7 +619729,7 @@ units = [
 			1.62601697444916
 			1.62601697444916
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_04"
+		type = "units/vegetation/forest/forest_veg_pine_04"
 	}
 	{
 		cameras = {
@@ -619759,7 +619759,7 @@ units = [
 			1.28772103786469
 			1.28772103786469
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -619789,7 +619789,7 @@ units = [
 			1.20278596878052
 			1.20278596878052
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -619819,7 +619819,7 @@ units = [
 			1.25522494316101
 			1.25522494316101
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -619849,7 +619849,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -619879,7 +619879,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -619909,7 +619909,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -619939,7 +619939,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -620213,7 +620213,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620243,7 +620243,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620273,7 +620273,7 @@ units = [
 			1.39964008331299
 			1.39964008331299
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620303,7 +620303,7 @@ units = [
 			1.60204195976257
 			1.60204195976257
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620333,7 +620333,7 @@ units = [
 			1.28555393218994
 			1.28555393218994
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620423,7 +620423,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -620455,7 +620455,7 @@ units = [
 			1.43333101272583
 			1.43333101272583
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -620485,7 +620485,7 @@ units = [
 			1.23722004890442
 			1.23722004890442
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -620515,7 +620515,7 @@ units = [
 			1.27169001102448
 			1.27169001102448
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620545,7 +620545,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -620575,7 +620575,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620965,7 +620965,7 @@ units = [
 			1.41024696826935
 			1.41024696826935
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -620995,7 +620995,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -621025,7 +621025,7 @@ units = [
 			2.02641201019287
 			2.02641201019287
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -621175,7 +621175,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+		type = "units/vegetation/forest/forest_veg_tree_branch_01"
 	}
 	{
 		cameras = {
@@ -621205,7 +621205,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+		type = "units/vegetation/forest/forest_veg_tree_branch_01"
 	}
 	{
 		cameras = {
@@ -621235,7 +621235,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -621265,7 +621265,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -621295,7 +621295,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -621415,7 +621415,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -621565,7 +621565,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -621595,7 +621595,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_tree_branch_01"
+		type = "units/vegetation/forest/forest_veg_tree_branch_01"
 	}
 	{
 		cameras = {
@@ -621655,7 +621655,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621685,7 +621685,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+		type = "units/vegetation/forest/forest_veg_pine_03"
 	}
 	{
 		cameras = {
@@ -621715,7 +621715,7 @@ units = [
 			1.46699595451355
 			1.46699595451355
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_02"
+		type = "units/vegetation/forest/forest_veg_pine_small_02"
 	}
 	{
 		cameras = {
@@ -621745,7 +621745,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -621775,7 +621775,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -621805,7 +621805,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621835,7 +621835,7 @@ units = [
 			0.917367994785309
 			0.917367994785309
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621865,7 +621865,7 @@ units = [
 			0.917367994785309
 			0.917367994785309
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621895,7 +621895,7 @@ units = [
 			0.905763983726501
 			0.905763983726501
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621925,7 +621925,7 @@ units = [
 			0.870047986507416
 			0.870047986507416
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621955,7 +621955,7 @@ units = [
 			0.905763983726501
 			0.905763983726501
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -621985,7 +621985,7 @@ units = [
 			1.29679107666016
 			1.29679107666016
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -622015,7 +622015,7 @@ units = [
 			1.55853509902954
 			1.55853509902954
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -622047,7 +622047,7 @@ units = [
 			0.924083948135376
 			0.924083948135376
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -622079,7 +622079,7 @@ units = [
 			1.02346396446228
 			1.02346396446228
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -622111,7 +622111,7 @@ units = [
 			0.809258997440338
 			0.809258997440338
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -622143,7 +622143,7 @@ units = [
 			1.61181807518005
 			1.61181807518005
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+		type = "units/backdrop/backdrop_forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -622355,7 +622355,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -622385,7 +622385,7 @@ units = [
 			1.30762302875519
 			1.30762302875519
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -622415,7 +622415,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -622447,7 +622447,7 @@ units = [
 			1.89166402816772
 			1.89166402816772
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -622567,7 +622567,7 @@ units = [
 			1.30229699611664
 			1.30229699611664
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -623077,7 +623077,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_fallen_02"
+		type = "units/vegetation/forest/forest_medium_tree_fallen_02"
 	}
 	{
 		cameras = {
@@ -624009,7 +624009,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 	}
 	{
 		cameras = {
@@ -624099,7 +624099,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 	}
 	{
 		cameras = {
@@ -624129,7 +624129,7 @@ units = [
 			1.22797095775604
 			1.22797095775604
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 	}
 	{
 		cameras = {
@@ -632676,7 +632676,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_01"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_01"
 	}
 	{
 		cameras = {
@@ -636659,7 +636659,7 @@ units = [
 			0.784166991710663
 			0.784166991710663
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -636689,7 +636689,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -636719,7 +636719,7 @@ units = [
 			0.779358983039856
 			0.779358983039856
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -636932,7 +636932,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -636962,7 +636962,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fallen_hollow_02"
+		type = "units/vegetation/forest/forest_tree_fallen_hollow_02"
 	}
 	{
 		cameras = {
@@ -639542,7 +639542,7 @@ units = [
 			1.46489906311035
 			1.46489906311035
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -655090,7 +655090,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_01"
+		type = "units/vegetation/town/town_veg_tree_medium_01"
 	}
 	{
 		cameras = {
@@ -655400,7 +655400,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -690285,7 +690285,7 @@ units = [
 			0.852178990840912
 			0.852178990840912
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_01"
+		type = "units/vegetation/forest/forest_veg_pine_stump_01"
 	}
 	{
 		cameras = {
@@ -690440,7 +690440,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_stump_02"
+		type = "units/vegetation/forest/forest_veg_pine_stump_02"
 	}
 	{
 		cameras = {
@@ -694040,7 +694040,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_large_01"
+		type = "units/vegetation/town/town_veg_tree_large_01"
 	}
 	{
 		cameras = {
@@ -697685,7 +697685,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -698831,7 +698831,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -700583,7 +700583,7 @@ units = [
 			1.54006409645081
 			1.54006409645081
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -700614,7 +700614,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -700646,7 +700646,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+		type = "units/backdrop/backdrop_forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -700678,7 +700678,7 @@ units = [
 			1.45352506637573
 			1.45352506637573
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+		type = "units/backdrop/backdrop_forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -700709,7 +700709,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+		type = "units/backdrop/backdrop_forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -700740,7 +700740,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_02"
+		type = "units/backdrop/backdrop_forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -700771,7 +700771,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_03"
+		type = "units/backdrop/backdrop_forest_veg_pine_03"
 	}
 	{
 		cameras = {
@@ -700802,7 +700802,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -700834,7 +700834,7 @@ units = [
 			1.68360102176666
 			1.68360102176666
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -700865,7 +700865,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -700896,7 +700896,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -700928,7 +700928,7 @@ units = [
 			1.06629598140717
 			1.06629598140717
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -700959,7 +700959,7 @@ units = [
 			2.46888709068298
 			2.46888709068298
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -700991,7 +700991,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -701022,7 +701022,7 @@ units = [
 			1.85778105258942
 			1.85778105258942
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -701054,7 +701054,7 @@ units = [
 			1.79674994945526
 			1.79674994945526
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -701085,7 +701085,7 @@ units = [
 			2.83604598045349
 			2.83604598045349
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702091,7 +702091,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -702123,7 +702123,7 @@ units = [
 			1.72753298282623
 			1.72753298282623
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -702155,7 +702155,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -702186,7 +702186,7 @@ units = [
 			1.30079400539398
 			1.30079400539398
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+		type = "units/vegetation/forest/forest_veg_pine_03"
 	}
 	{
 		cameras = {
@@ -702248,7 +702248,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702279,7 +702279,7 @@ units = [
 			1.30844497680664
 			1.30844497680664
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_tree_ash_03"
+		type = "units/vegetation/veg_tree_ash_01"
 	}
 	{
 		cameras = {
@@ -702310,7 +702310,7 @@ units = [
 			1.53406500816345
 			1.53406500816345
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -702341,7 +702341,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -702372,7 +702372,7 @@ units = [
 			1.22329103946686
 			1.22329103946686
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -702403,7 +702403,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -702434,7 +702434,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -702465,7 +702465,7 @@ units = [
 			1.7109968662262
 			1.7109968662262
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -702496,7 +702496,7 @@ units = [
 			2.09034204483032
 			2.09034204483032
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -702527,7 +702527,7 @@ units = [
 			2.15322589874268
 			2.15322589874268
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -702558,7 +702558,7 @@ units = [
 			1.61556005477905
 			1.61556005477905
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702590,7 +702590,7 @@ units = [
 			2.20016098022461
 			2.20016098022461
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702621,7 +702621,7 @@ units = [
 			2.46888709068298
 			2.46888709068298
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702653,7 +702653,7 @@ units = [
 			4.32306480407715
 			4.32306480407715
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702685,7 +702685,7 @@ units = [
 			5.87679672241211
 			5.87679672241211
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702717,7 +702717,7 @@ units = [
 			5.87679576873779
 			5.87679672241211
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702749,7 +702749,7 @@ units = [
 			2.556312084198
 			2.556312084198
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702877,7 +702877,7 @@ units = [
 			1.74119699001312
 			1.74119699001312
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -702909,7 +702909,7 @@ units = [
 			1.77338194847107
 			1.77338194847107
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703037,7 +703037,7 @@ units = [
 			2.62143301963806
 			2.62143301963806
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703069,7 +703069,7 @@ units = [
 			2.69679498672485
 			2.69679498672485
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703101,7 +703101,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703165,7 +703165,7 @@ units = [
 			3.84853601455688
 			3.84853601455688
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703229,7 +703229,7 @@ units = [
 			2.28279805183411
 			2.28279805183411
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703389,7 +703389,7 @@ units = [
 			2.11876702308655
 			2.11876702308655
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
@@ -703485,7 +703485,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -703517,7 +703517,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_medium_tree_stump_01"
+		type = "units/vegetation/forest/forest_medium_tree_stump_01"
 	}
 	{
 		cameras = {
@@ -703581,7 +703581,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_small_01"
+		type = "units/vegetation/forest/forest_veg_pine_small_01"
 	}
 	{
 		cameras = {
@@ -703645,7 +703645,7 @@ units = [
 			1.18620800971985
 			1.18620800971985
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -703677,7 +703677,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/backdrop_forest_veg_pine_cluster_01"
+		type = "units/backdrop/backdrop_forest_veg_pine_cluster_01"
 	}
 	{
 		cameras = {
@@ -703740,7 +703740,7 @@ units = [
 			2.17534899711609
 			2.17534899711609
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/veg_tree_ash_03"
+		type = "units/vegetation/veg_tree_ash_01"
 	}
 	{
 		cameras = {
@@ -703772,7 +703772,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -703804,7 +703804,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -703836,7 +703836,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_03"
+		type = "units/vegetation/forest/forest_veg_pine_03"
 	}
 	{
 		cameras = {
@@ -703868,7 +703868,7 @@ units = [
 			2.12756299972534
 			2.12756299972534
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -703900,7 +703900,7 @@ units = [
 			1.61619210243225
 			1.61619210243225
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_02"
+		type = "units/vegetation/forest/forest_veg_pine_02"
 	}
 	{
 		cameras = {
@@ -703931,7 +703931,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -704115,7 +704115,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -707318,7 +707318,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_veg_pine_01"
+		type = "units/vegetation/forest/forest_veg_pine_01"
 	}
 	{
 		cameras = {
@@ -711969,7 +711969,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_tree_fir_01"
+		type = "units/vegetation/forest/forest_tree_fir_01"
 	}
 	{
 		cameras = {
@@ -712154,7 +712154,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/town_veg_tree_medium_02"
+		type = "units/vegetation/town/town_veg_tree_medium_02"
 	}
 	{
 		cameras = {
@@ -712215,7 +712215,7 @@ units = [
 			1
 			1
 		]
-		type = "levels/mini_missions_v1_port/wheat_and_chaff/units/forest_small_tree_gnarled_02"
+		type = "units/vegetation/forest/forest_small_tree_gnarled_02"
 	}
 	{
 		cameras = {
