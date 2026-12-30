@@ -3,6 +3,7 @@
 
 local mod = get_mod("mini_missions_v1_port")
 local wins = mod:dofile("scripts/mods/mini_missions_v1_port/tests/wins")
+local endings = mod:dofile("scripts/mods/mini_missions_v1_port/tests/endings")
 local spawner_tests = mod:dofile("scripts/mods/mini_missions_v1_port/tests/spawners")
 local carried_items = mod:dofile("scripts/mods/mini_missions_v1_port/tests/carried_items")
 
@@ -89,6 +90,21 @@ local function hidden_or_for_the_event(spawner, spawner_system)
 		Unit.is_a(spawner, EVENT_LEDGE)
 end
 
+local BOAT_UNIT = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
+-- How long the boat's end area may take to turn on. The level's flow waits 5 s after the eighth barrel.
+local BOAT_TIMEOUT = 10 -- seconds
+
+-- Fills the boat with the eight barrels, on which the level's flow starts the escape
+local function deliver_the_barrels(t)
+	return endings.fill_sockets(t, endings.find_unit(t, BOAT_UNIT), {
+		spawner_template = "explosive_barrel_spawner",
+		actor = "c_socket_01",
+		-- The trigger is 1.4 m high, from the actor's position up
+		height = 0.5,
+		count = 8,
+	}) and endings.expect_mission_starts(t, "bridge_escape")
+end
+
 -- Adds the suite to the Developer Tools runner. level is Black Powder as mod.levels has it.
 return function (test_runner, level)
 	local scenarios = {
@@ -115,6 +131,12 @@ return function (test_runner, level)
 	}
 
 	barrels.add_skill_scenarios(scenarios)
+
+	-- The boat stays full, so this is the last one
+	scenarios[#scenarios + 1] = {
+		name = "being on the full boat completes the level after the countdown",
+		run = endings.boat_completes_level(deliver_the_barrels, BOAT_TIMEOUT),
+	}
 
 	test_runner.add_suite({
 		name = "black_powder",

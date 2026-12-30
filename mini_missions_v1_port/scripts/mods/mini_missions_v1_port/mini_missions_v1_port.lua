@@ -296,8 +296,8 @@ mod.on_all_mods_loaded = function ()
 	local dev_tools = get_mod("dev_tools")
 
 	if dev_tools then
-		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch.key)
-		mod:dofile("scripts/mods/mini_missions_v1_port/tests/waterfront")(dev_tools.test_runner, levels.waterfront.key)
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch)
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/waterfront")(dev_tools.test_runner, levels.waterfront)
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/wheat_and_chaff")(dev_tools.test_runner, levels.wheat_and_chaff)
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/black_powder")(dev_tools.test_runner, levels.black_powder)
 		-- Commands for testing the levels alone

@@ -5,6 +5,10 @@
 -- game's rats do. Clan rats ignore wells through their breed's perception_exceptions, as in Vermintide 1. The test counts
 -- each rat's hits on the well, and every few seconds it logs what each rat's next attack needs.
 
+local mod = get_mod("mini_missions_v1_port")
+local wins = mod:dofile("scripts/mods/mini_missions_v1_port/tests/wins")
+local endings = mod:dofile("scripts/mods/mini_missions_v1_port/tests/endings")
+
 -- The Developer Tools' runner, which the suite is added to
 local runner
 
@@ -472,193 +476,94 @@ local function hidden_spawners_on_navmesh(t)
 	t.expect(#results > 0, "no hidden spawners")
 end
 
--- The end coach. Its flow turns its end area on when its door is closed, around the node c_trigger_volume. Custom Missions
--- completes the level once every player has been in the end area for the portal end zones' countdown.
-local COACH_UNIT = "levels/mini_missions_v1_port/units/prop_armoured_coach_01_enterable"
-local END_AREA_NODE = "c_trigger_volume"
--- The flow event the door interaction sends the coach, which closes an open door and opens a closed one
-local DOOR_EVENT = "lua_interaction_stopped_door_SUCCESS"
--- How long the coach's flow ignores the door after it moves
-local DOOR_WAIT = 2 -- seconds
--- How far the level's completion may be from the countdown's end
-local COUNTDOWN_MARGIN = 0.5 -- seconds
--- The mission the coach's "Level Finished" flow ends. The level flow starts it through its mission unit, whose flow ends
--- the mission only once it was started with the unit. It starts on the level event open_gate, which the gate opening sends
--- at the end of the event.
-local ESCAPE_MISSION = "escape_wagon"
+-- The level event the opening gate sends at the end of the event. The level's flow starts the escape on it.
 local ESCAPE_EVENT = "open_gate"
 
-local function game_time()
-	return Managers.time:time("game")
+local function open_the_gate(t)
+	endings.send_level_event(t, ESCAPE_EVENT)
 end
 
--- Sets up a scenario at the closed coach: finds the coach, sends the level the event that starts escape_wagon, and stands in
--- for the game mode manager's complete_level on the object itself. Mini-Missions hooks it for the achievements, and a mod
--- may hook a function only once. The stand-in does what the game's does except winning the game: it sends the end areas
--- their lua_level_completed_triggered event, once. Then it turns the coach's end area off, which stops the countdown, and
--- notes the time. Everything is put back after the scenario. Returns the coach and the list of completion times.
-local function at_the_coach(t)
-	local completions = {}
-	local coach = t.on_main_thread(function ()
-		local level = LevelHelper:current_level(Managers.world:world("level_world"))
+-- The mission that ends when the last defense does
+local DEFENSE_MISSION = "courtyard_defend"
 
-		for _, unit in ipairs(Level.units(level)) do
-			if Unit.is_a(unit, COACH_UNIT) then
-				return unit
+-- The level's wells that are standing, and how many are destroyed
+local function count_wells(t)
+	local standing, destroyed = {}, 0
+
+	t.on_main_thread(function ()
+		for _, unit in ipairs(Level.units(LevelHelper:current_level(Managers.world:world("level_world")))) do
+			if Unit.get_data(unit, "target_type") == "poison_well" then
+				if HEALTH_ALIVE[unit] then
+					standing[#standing + 1] = unit
+				else
+					destroyed = destroyed + 1
+				end
 			end
 		end
 	end)
 
-	if not coach then
-		t.skip("the level has no end coach")
-	end
+	return standing, destroyed
+end
 
-	t.on_main_thread(function ()
-		if not Managers.state.entity:system("mission_system").active_missions[ESCAPE_MISSION] then
-			LevelHelper:flow_event(Managers.world:world("level_world"), ESCAPE_EVENT)
+-- Checks that the end of the last defense counts Not On Your Watch while both wells stand. The suites run on Legend, so
+-- it counts for Champion and Legend. This has to run before the scenarios whose rats attack the wells.
+local function defense_counts(level)
+	return function (t)
+		local _, destroyed = count_wells(t)
+
+		if destroyed > 0 then
+			t.skip("a well is already destroyed")
 		end
 
-		local game_mode_manager = Managers.state.game_mode
+		local ids = wins.achievements_of_a_mission(t, level, DEFENSE_MISSION)
 
-		game_mode_manager.complete_level = function (self)
-			completions[#completions + 1] = game_time()
+		t.expect(ids == "not_on_your_watch_champion, not_on_your_watch_legend",
+			"with both wells standing the end of the defense on Legend counted: %s", ids == "" and "nothing" or ids)
+	end
+end
 
-			if #completions == 1 then
-				self._game_mode:trigger_end_level_area_events()
+-- Checks that the end of the last defense doesn't count Not On Your Watch once a well is poisoned. A second destroyed
+-- well would lose the level, so only one is destroyed. It stays destroyed, so this has to run last.
+local function defense_after_a_poisoned_well(level)
+	return function (t)
+		local standing, destroyed = count_wells(t)
+
+		if destroyed == 0 then
+			t.on_main_thread(function ()
+				AiUtils.kill_unit(standing[1], nil, nil, "forced")
+			end)
+
+			local died = t.wait_until(function ()
+				return not HEALTH_ALIVE[standing[1]]
+			end, 5, "the well to be destroyed")
+
+			if not t.expect(died, "the well wasn't destroyed") then
+				return
 			end
 
-			self._game_mode:disable_end_level_area(coach)
+			t.wait(1)
 		end
-	end)
 
-	t.after(function ()
-		Managers.state.game_mode.complete_level = nil
-		Managers.state.game_mode._game_mode:disable_end_level_area(coach)
-	end)
+		local ids = wins.achievements_of_a_mission(t, level, DEFENSE_MISSION)
 
-	return coach, completions
-end
-
--- Where the coach's end area is: the node it is around. Players stand on the coach's floor just below it.
-local function inside_coach(t, coach)
-	return t.on_main_thread(function ()
-		return as_table(Unit.world_position(coach, Unit.node(coach, END_AREA_NODE)))
-	end)
-end
-
-local function move_player_to(t, place)
-	t.on_main_thread(function ()
-		runner.move_player(Managers.player:local_player().player_unit, Vector3(place[1], place[2], place[3]))
-	end)
-end
-
--- Closes or opens the coach's door, as the door interaction does, and waits until the coach's flow takes the door again
-local function use_door(t, coach)
-	t.on_main_thread(function ()
-		Unit.flow_event(coach, DOOR_EVENT)
-	end)
-	t.wait(DOOR_WAIT)
-end
-
-local function escape_mission_running()
-	return Managers.state.entity:system("mission_system").active_missions[ESCAPE_MISSION] ~= nil
-end
-
--- Closes the door with the player inside, and returns when the end area turned on, or nil if it didn't
-local function close_with_player_inside(t, coach)
-	move_player_to(t, inside_coach(t, coach))
-	t.wait(0.5)
-	t.on_main_thread(function ()
-		Unit.flow_event(coach, DOOR_EVENT)
-	end)
-
-	local turned_on = t.wait_until(function ()
-		return Managers.state.game_mode._game_mode._end_level_areas[coach] ~= nil
-	end, 2, "the coach's end area")
-
-	return turned_on and game_time() or nil
-end
-
--- Waits for the level to complete, and checks it came the countdown after the time
-local function expect_completion_after_countdown(t, completions, since)
-	local countdown = EndZoneSettings.end_zone_timer
-
-	t.wait_until(function ()
-		return #completions > 0
-	end, countdown + 2, "the level's completion")
-
-	if not t.expect(#completions > 0, "the level didn't complete") then
-		return false
+		t.expect(ids == "", "after a well was poisoned the end of the defense counted: %s", ids)
 	end
-
-	local took = completions[1] - since
-
-	t.log("the level completed %.2f s after the countdown started", took)
-	t.expect(math.abs(took - countdown) <= COUNTDOWN_MARGIN, "the level completed after %.2f s instead of %.1f s", took,
-		countdown)
-
-	return true
 end
 
-local function coach_completes_level(t)
-	local start = { t.position() }
-	local coach, completions = at_the_coach(t)
-
-	local mission_running = t.wait_until(escape_mission_running, 5, "the escape mission")
-
-	if not t.expect(mission_running, "%s didn't start", ESCAPE_MISSION) then
-		return
-	end
-
-	local closed_at = close_with_player_inside(t, coach)
-
-	if not t.expect(closed_at, "closing the door with the player inside didn't turn the end area on") then
-		return
-	end
-
-	if expect_completion_after_countdown(t, completions, closed_at) then
-		t.wait(1)
-		t.expect(#completions == 1, "the level completed %d times", #completions)
-
-		t.expect(not t.on_main_thread(escape_mission_running), "the coach's flow didn't end %s", ESCAPE_MISSION)
-	end
-
-	use_door(t, coach)
-	move_player_to(t, start)
-end
-
-local function leaving_coach_starts_over(t)
-	local start = { t.position() }
-	local coach, completions = at_the_coach(t)
-	local closed_at = close_with_player_inside(t, coach)
-
-	if not t.expect(closed_at, "closing the door with the player inside didn't turn the end area on") then
-		return
-	end
-
-	t.wait(2)
-	move_player_to(t, start)
-	t.wait(2)
-	t.expect(#completions == 0, "the level completed while the player was out of the coach")
-
-	move_player_to(t, inside_coach(t, coach))
-
-	expect_completion_after_countdown(t, completions, game_time())
-
-	use_door(t, coach)
-	move_player_to(t, start)
-end
-
--- Adds the suite to the Developer Tools runner. level_key is Well Watch's level key.
-return function (test_runner, level_key)
+-- Adds the suite to the Developer Tools runner. level is Well Watch as mod.levels has it.
+return function (test_runner, level)
 	runner = test_runner
 
 	runner.add_suite({
 		name = "well_watch",
-		level = level_key,
+		level = level.key,
 		-- /test all skips this suite so it doesn't load the level.
 		not_in_all = true,
 		scenarios = {
+			{
+				name = "Not On Your Watch counts a defense with both wells standing",
+				run = defense_counts(level),
+			},
 			{
 				name = "slave rats keep attacking a well",
 				run = keeps_attacking("skaven_slave", 4),
@@ -701,11 +606,15 @@ return function (test_runner, level_key)
 			},
 			{
 				name = "closing the coach with the player inside completes the level after the countdown",
-				run = coach_completes_level,
+				run = endings.coach_completes_level(open_the_gate),
 			},
 			{
 				name = "leaving the coach before the countdown ends starts it over",
-				run = leaving_coach_starts_over,
+				run = endings.leaving_coach_starts_over,
+			},
+			{
+				name = "Not On Your Watch doesn't count a defense with a poisoned well",
+				run = defense_after_a_poisoned_well(level),
 			},
 		},
 	})

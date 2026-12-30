@@ -2,6 +2,7 @@
 -- Run it with /test wheat_and_chaff.
 
 local mod = get_mod("mini_missions_v1_port")
+local endings = mod:dofile("scripts/mods/mini_missions_v1_port/tests/endings")
 local spawner_tests = mod:dofile("scripts/mods/mini_missions_v1_port/tests/spawners")
 local sack_tests = mod:dofile("scripts/mods/mini_missions_v1_port/tests/sacks")
 
@@ -12,6 +13,16 @@ local EVENT_SPAWNER_IDS = {
 	farm_vermin_larger = true,
 	farm_vermin_larger_second = true,
 }
+
+-- Fills the coach with the six sacks, on which the level's flow starts the escape
+local function deliver_the_sacks(t, coach)
+	return endings.fill_sockets(t, coach, {
+		spawner_template = "sack_spawner",
+		actor = "c_sack_socket",
+		height = 0,
+		count = 6,
+	})
+end
 
 -- Adds the suite to the Developer Tools runner. level is Wheat and Chaff as mod.levels has it.
 return function (test_runner, level)
@@ -40,6 +51,12 @@ return function (test_runner, level)
 	}
 
 	sack_tests.add_skill_scenarios(scenarios)
+
+	-- The coach stays full, so this is the last one
+	scenarios[#scenarios + 1] = {
+		name = "closing the full coach with the player inside completes the level after the countdown",
+		run = endings.coach_completes_level(deliver_the_sacks),
+	}
 
 	test_runner.add_suite({
 		name = "wheat_and_chaff",

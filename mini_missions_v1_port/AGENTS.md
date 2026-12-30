@@ -519,6 +519,9 @@ changes from those are below.
   (`dev_tools`). The mod adds it when that mod is loaded. Run it with `/test well_watch`, or
   `dev_tools/tools/run_tests.ps1 -Suite well_watch`.
 - It has the end coach's scenarios (see "The escape coach").
+- Not On Your Watch has two scenarios, which start and end `courtyard_defend` from Lua. The first one runs before any
+  rat attacks a well, and has to count it. The last one destroys a well, and must not. A second destroyed well would
+  lose the level.
 
 ## Waterfront
 
@@ -860,6 +863,13 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Its enemies are kept from the game's despawn of enemies far from every player.
 - The game's own kills (off the navmesh, kill volumes) are the enemy hurting itself, which `last_damage_data` leaves
   out. So the test reads `recent_damages`.
+- Coordinated Assault is checked with the level's two terror events and a stand-in for the statistic. The test moves the
+  deadlines closer instead of waiting: 40 s has to count, and 45 s must not.
+- None the Wiser is checked with a patrol of one rat, which goes through the game's own update of a patrol up to where
+  it notes its targets. Its broken path stops the update there.
+- The ending is checked from the two collapses, which have to start both terror events of Coordinated Assault and send
+  the boat. The test plays the boat's trip ten times as fast, and keeps its monsters and waves from starting. Then the
+  player is put in the boat's end area, and the level has to complete 3 seconds later.
 - The run of 2026-12-17 found all 31 hidden spawners on the navmesh, and all 32 Chaos warriors lived. 7 of 91 clan rats
   died. Three came from animated spawners with no id off the navmesh, which the pacing hordes use. Four walked into the
   harbour, which the exclusive volume above is for.
@@ -1145,6 +1155,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - It has Wheat and Chaff's spawner checks. Stormvermin are checked from the hidden spawners and from those the flow can
     give `bridge_event_a`.
   - It has the same career skill checks, with barrels.
+  - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
+    level then has to start `bridge_escape` and turn on the boat's end area.
   - Every check passed on 2026-12-30, after the user moved `spawner_invis_directional_12` and `_16` onto the nav mesh.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.
@@ -1256,6 +1268,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The coach has no animation blender. `Unit.set_bones_lod` on it stops the game with "Unit has no animation blender",
   an engine assertion that `pcall` doesn't catch. The ropes bend without one. A state machine changed nothing and is not
   used.
+- `tests/endings.lua` has the checks of the endings, for the coach and for the boat of Waterfront and Black Powder.
+- Wheat and Chaff's suite checks the coach too. The coach's flow only turns its end area on once six sacks went through
+  its trigger, `c_sack_socket`. So the test takes sacks from the level's spawners and moves each into the trigger. The
+  sixth starts `escape_wagon`.
 - The `well_watch` suite has two scenarios for the coach.
   - "closing the coach with the player inside completes the level after the countdown": the player is put in the
     coach's end area, around its `c_trigger_volume` node. The door is closed the way the door interaction does it, with
