@@ -57463,19 +57463,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 146.27005
-				Y = 9.171819
-				Z = 57.357861
+				X = 195.220459
+				Y = -41.506001
+				Z = 46.246254
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.801373
-				X = 0.167296
-				Y = 0.117362
-				Z = -0.562174
+				W = -0.227929
+				X = 0.054045
+				Y = -0.22429
+				Z = 0.94595
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.296296
+			TranslationSpeed = 0.666666
 		}
 	}
 	Triggers = [
@@ -58025,6 +58025,46 @@ editor_metadata = {
 		}
 	]
 	Units = [
+		{
+			Cameras = {
+			}
+			Id = "f8440927-3c9d-5a8c-9219-e779a601e49d"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "ferry_boat_collision_1"
+			OverridePoses = {
+			}
+			Path = "levels/mini_missions_v1_port/black_powder/units/ferry_boat_collision"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 198.955139160156
+				Y = -47.7294731140137
+				Z = 36.3548278808594
+			}
+			Rot = {
+				W = -0.308697015047073
+				X = 0
+				Y = 0
+				Z = 0.95116001367569
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			StoryOverridePoses = {
+			}
+			Type = "levels/mini_missions_v1_port/black_powder/units/ferry_boat_collision"
+		}
 		{
 			Cameras = {
 			}
@@ -338577,6 +338617,36 @@ triggers = [
 	}
 ]
 units = [
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "f8440927-3c9d-5a8c-9219-e779a601e49d"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "ferry_boat_collision_1"
+		pos = [
+			198.955139160156
+			-47.7294731140137
+			36.3548278808594
+		]
+		rot = [
+			0
+			0
+			0.95116001367569
+			-0.308697015047073
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "levels/mini_missions_v1_port/black_powder/units/ferry_boat_collision"
+	}
 	{
 		cameras = {
 		}

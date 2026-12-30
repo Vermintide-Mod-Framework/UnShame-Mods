@@ -1047,6 +1047,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
     `town_roof_walkable_05` x16 and `unit_544a7516` x8.
   - The stairs, `unit_69cd4f66` x3, collide by Vermintide 1's invisible ramp (`port_unit.py --vt1-collision`,
     2026-12-30). Their steps have open gaps of about 15 cm, and with the steps solid instead, they got no nav mesh.
+  - `ferry_boat_collision` is the hull and deck collision of Vermintide 2's boat, `prop_ferry_lady_boat`, as a unit that
+    draws nothing (2026-12-30). The boat's own is off in its unit file, and its flow turns it on only in the game, not in
+    the editor. So the generator can't see the deck, which had nav mesh in Vermintide 1. It is Vermintide 1's 32 hulls.
+    It has to be moved with the boat.
   - Railings and planks collide by their convex hulls: `unit_b67ba3a1` x77, `unit_a80adaf2` x14 and `unit_69c01c9a` x3.
   - The backdrop outside the play area doesn't collide: `unit_32765571`, `unit_9f2af424` and `unit_8f7458f3` x2.
   - The river (`unit_492f025b`, 475 by 383 m at 0) is Vermintide 2's water. It has the harbour water's parent, but its
