@@ -1,0 +1,326 @@
+
+material_contexts = {
+	surface_material = ""
+}
+shader = {
+	connections = [
+		{
+			destination = {
+				connector_id = "1ee9af1f-65f2-4739-ad28-5ea6a0e68fc3"
+				instance_id = "261048ef-c368-4b2d-9910-33ea2fd9f0dd"
+			}
+			source = {
+				instance_id = "daef5673-6667-4caf-89ba-fb969c66e3ed"
+			}
+		}
+		{
+			destination = {
+				connector_id = "aee6e47b-be7b-4d67-a123-2ab5d660b94e"
+				instance_id = "c3e2728e-8e8b-460f-b288-4ff701747ee2"
+			}
+			source = {
+				instance_id = "fc78e0ea-3d63-492e-abc4-bf2c9a225f99"
+			}
+		}
+		{
+			destination = {
+				connector_id = "c5823c75-4ae5-4c71-b070-315fa4d03e8e"
+				instance_id = "fc78e0ea-3d63-492e-abc4-bf2c9a225f99"
+			}
+			select = [
+				"rgb"
+			]
+			source = {
+				instance_id = "362c00b3-4e88-4deb-b0cc-333c08706dcb"
+			}
+		}
+		{
+			destination = {
+				connector_id = "d5e375bc-daa4-4464-8448-14bf08d97f0e"
+				instance_id = "6c16a8fd-c39d-4621-92e8-243e5b28aa05"
+			}
+			source = {
+				instance_id = "4f3f9a17-70fa-4a1e-8890-2fd3d809c1e2"
+			}
+		}
+		{
+			destination = {
+				connector_id = "242d1648-a626-445b-9534-bccec094112f"
+				instance_id = "fc78e0ea-3d63-492e-abc4-bf2c9a225f99"
+			}
+			source = {
+				instance_id = "6c16a8fd-c39d-4621-92e8-243e5b28aa05"
+			}
+		}
+		{
+			destination = {
+				connector_id = "1ee9af1f-65f2-4739-ad28-5ea6a0e68fc3"
+				instance_id = "73fab0fd-fbac-485e-9b77-7692a81cd985"
+			}
+			source = {
+				instance_id = "daef5673-6667-4caf-89ba-fb969c66e3ed"
+			}
+		}
+		{
+			destination = {
+				connector_id = "34259752-b962-4b65-92c3-903a57338519"
+				instance_id = "c3e2728e-8e8b-460f-b288-4ff701747ee2"
+			}
+			select = [
+				"r"
+			]
+			source = {
+				instance_id = "73fab0fd-fbac-485e-9b77-7692a81cd985"
+			}
+		}
+		{
+			destination = {
+				connector_id = "c5823c75-4ae5-4c71-b070-315fa4d03e8e"
+				instance_id = "5bbce89f-af2b-4f07-9686-6062e0a41884"
+			}
+			select = [
+				"rgb"
+			]
+			source = {
+				instance_id = "261048ef-c368-4b2d-9910-33ea2fd9f0dd"
+			}
+		}
+		{
+			destination = {
+				connector_id = "aca690cb-6305-4a2f-bf3d-69183a493db3"
+				instance_id = "c3e2728e-8e8b-460f-b288-4ff701747ee2"
+			}
+			source = {
+				instance_id = "5bbce89f-af2b-4f07-9686-6062e0a41884"
+			}
+		}
+	]
+	constants = [
+		{
+			connector_id = "cff85d3c-d5da-4ffc-ad20-f3872809ac4f"
+			id = "43b133d5-2635-4c43-b0c2-a46f9f593ddc"
+			instance_id = "6c16a8fd-c39d-4621-92e8-243e5b28aa05"
+			value = [
+				1
+			]
+		}
+		{
+			connector_id = "242d1648-a626-445b-9534-bccec094112f"
+			id = "c247ec06-af07-4de9-9d15-68ea49a3c472"
+			instance_id = "5bbce89f-af2b-4f07-9686-6062e0a41884"
+			value = [
+				4
+			]
+		}
+	]
+	nodes = [
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "362c00b3-4e88-4deb-b0cc-333c08706dcb"
+			options = [
+			]
+			position = [
+				500
+				240
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/vertex_position"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "6c16a8fd-c39d-4621-92e8-243e5b28aa05"
+			options = [
+			]
+			position = [
+				500
+				340
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/subtract"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+				material_variable = {
+					display_name = "Scale"
+					name = "scale"
+					type = "float"
+					ui = {
+						max = 1
+						min = 0
+						step = 0.001
+					}
+					value = 0.5
+				}
+			}
+			id = "4f3f9a17-70fa-4a1e-8890-2fd3d809c1e2"
+			options = [
+			]
+			position = [
+				300
+				300
+			]
+			samplers = {
+			}
+			title = "Scale"
+			type = "core/shader_nodes/material_variable"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "5bbce89f-af2b-4f07-9686-6062e0a41884"
+			options = [
+			]
+			position = [
+				720
+				440
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/mul"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "fc78e0ea-3d63-492e-abc4-bf2c9a225f99"
+			options = [
+			]
+			position = [
+				720
+				280
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/mul"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "daef5673-6667-4caf-89ba-fb969c66e3ed"
+			options = [
+			]
+			position = [
+				300
+				400
+			]
+			samplers = {
+			}
+			type = "core/shader_nodes/texture_coordinate0"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "c3e2728e-8e8b-460f-b288-4ff701747ee2"
+			options = [
+				"da09a694-b81f-4684-9912-61294914fd70"
+				"7afd3648-ebd1-4a40-94b4-a07e59a6fbb2"
+				"435e14e4-556d-4ac1-af14-8dafe63aff8f"
+				"e1bfa889-2503-4ac3-9134-c08a7fa04568"
+				"6a6241cc-7d21-4e2e-87c8-8d9c7bdcd322"
+				"33aec36d-02fd-4494-81b5-02b9d6ebf4bb"
+				"7b8bc0bf-c453-49d2-9415-0e80fec1039f"
+			]
+			position = [
+				1120
+				540
+			]
+			samplers = {
+			}
+			type = "core/stingray_renderer/output_nodes/billboard_unlit_base"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "261048ef-c368-4b2d-9910-33ea2fd9f0dd"
+			options = [
+				"1e067464-12d8-4826-9b72-cfd5765003e3"
+				"acb6ef9d-5ba0-42e4-85f3-2924b4b4be25"
+				"43710e4f-f52a-4038-8ec8-d6cb0546103b"
+			]
+			position = [
+				500
+				440
+			]
+			samplers = {
+				texture_map = {
+					display_name = "DF/x"
+					slot_name = "texture_map_2fd9f0dd"
+					sort_tag = -1
+				}
+			}
+			title = "DF/x"
+			type = "core/shader_nodes/sample_texture"
+		}
+		{
+			content_size = [
+				160
+				0
+			]
+			export = {
+			}
+			id = "73fab0fd-fbac-485e-9b77-7692a81cd985"
+			options = [
+				"fb3f709b-a54a-4e93-ac9f-e9fc76fb8bcd"
+				"1e067464-12d8-4826-9b72-cfd5765003e3"
+				"acb6ef9d-5ba0-42e4-85f3-2924b4b4be25"
+			]
+			position = [
+				500
+				600
+			]
+			samplers = {
+				texture_map = {
+					display_name = "A/x/x/x"
+					slot_name = "texture_map_a81cd985"
+					sort_tag = -1
+				}
+			}
+			title = "A/x/x/x"
+			type = "core/shader_nodes/sample_texture"
+		}
+	]
+	version = 2
+}
+textures = {
+}
+variables = {
+	scale = {
+		type = "scalar"
+		value = 0
+	}
+}

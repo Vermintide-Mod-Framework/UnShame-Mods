@@ -1,0 +1,56 @@
+
+data = {
+	gwnavgenexcluded = true
+	umbra_no_occ = true
+	umbra_not_target = true
+}
+editor_metadata = {
+	camera_settings = {
+		far_range = 1000
+		interest_point_distance = 309.055
+		orthographic_plane = [
+			0
+			0
+			1
+			0
+		]
+		orthographic_zoom = 10
+		position = [
+			49.7726
+			234.21
+			195.406
+		]
+		projection_type = "perspective"
+		rotation = [
+			-0.035073
+			-0.33376
+			0.936847
+			0.098447
+		]
+		rotation_speed = 0.003
+		translation_speed = 0.05
+	}
+	flow_framing = {
+		scale = 1
+		x = -124
+		y = 156
+	}
+}
+materials = {
+	material = "levels/mini_missions_v1_port/black_powder/units/bright_green_moon"
+}
+renderables = {
+	g_sky_body = {
+		always_keep = false
+		culling = "disabled"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		shadow_caster = false
+		surface_queries = false
+		umbra_updated = true
+		viewport_visible = true
+	}
+}

@@ -1045,7 +1045,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
     Vermintide 1's and the ambient tint 0.95 1.05 0.97 times the one before (2026-12-30).
   - `color_grading_coaching_inn` is Vermintide 1's map for the level. Vermintide 2 always applies it, whatever
     `color_grading_enabled` says. It adds contrast and washes out bright colours.
-  - The moon is Vermintide 2's `green_moon_primary`. Its brightness is fixed in its material.
+  - The moon is `black_powder/units/bright_green_moon`, a copy of Vermintide 2's `green_moon_primary` that is 8 times as
+    bright (2026-12-30). The fog is drawn over the moon, and the game's own hardly showed through it. The brightness is
+    the 4 in `bright_green_moon_shader.material`, which is 0.5 in the game's `shaders/sun_primary`.
+  - A lower exposure only makes the whole level darker. It doesn't bring the moon out.
   - Vermintide 1's `underwater`, for a volume in the river, fades to black with an exposure of 0.001. It is as bright as
     `default` here.
   - The flow only blends to `underwater`. `d707d37a` isn't used, and has the fade and the fog but not the second clouds.

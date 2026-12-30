@@ -7,7 +7,7 @@ editor_metadata = {
 				FromItem = "Unit"
 				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
 				Id = "16be74c4-c183-561e-b4aa-d53f346a3570"
-				ToItem = "Socket Unit"
+				ToItem = "SocketUnit"
 				ToNode = "720d857b-845d-5207-91e7-4f80d006a474"
 				Type = "Unit"
 			}
@@ -3605,6 +3605,10 @@ editor_metadata = {
 					{
 						Name = "SocketUnit"
 						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
 					}
 				]
 				Class = "Stingray.Flow.CustomScriptNode"
@@ -240063,7 +240067,7 @@ editor_metadata = {
 			Name = "green_moon_primary_1"
 			OverridePoses = {
 			}
-			Path = "units/skydome/green_moon_primary"
+			Path = "levels/mini_missions_v1_port/black_powder/units/bright_green_moon"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -240091,7 +240095,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/skydome/green_moon_primary"
+			Type = "levels/mini_missions_v1_port/black_powder/units/bright_green_moon"
 		}
 		{
 			Cameras = {
@@ -477156,7 +477160,7 @@ units = [
 			1
 			1
 		]
-		type = "units/skydome/green_moon_primary"
+		type = "levels/mini_missions_v1_port/black_powder/units/bright_green_moon"
 	}
 	{
 		cameras = {

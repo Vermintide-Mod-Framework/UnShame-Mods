@@ -1,0 +1,15 @@
+
+material_contexts = {
+	surface_material = "dirt"
+}
+parent_material = "levels/mini_missions_v1_port/black_powder/units/bright_green_moon_shader"
+textures = {
+	texture_map_2fd9f0dd = "environment/textures/green_moon_02"
+	texture_map_a81cd985 = "environment/textures/green_moon_alpha_02"
+}
+variables = {
+	scale = {
+		type = "scalar"
+		value = 0.4
+	}
+}
