@@ -1324,22 +1324,24 @@ def physics(name, unit_data, solid, mesh_solid=False, no_actors=()):
 
 def vt1_collision(source, unit_source, unit_data, actors, name):
     """Gives a unit the collision it has in Vermintide 1: its convex hulls, capsules and boxes, which block, and the
-    meshes that queries and shots hit. A mesh of the template default blocks too. Adds the hulls to the .bsi and the .unit
-    as meshes that aren't drawn, and returns the .physics."""
+    meshes that queries and shots hit. A mesh of the template default blocks too, and so does one of the template simple,
+    which shots don't hit, such as the ramp of stairs. Adds the hulls to the .bsi and the .unit as meshes that aren't
+    drawn, and returns the .physics."""
     root = 'rp_' + name
     nodes = unit_data['nodes']
     indices = {node['name']: k for k, node in enumerate(nodes)}
     drawn = {mesh['node_name'] for mesh in unit_data['meshes']}
-    simple, detailed, solid = [], set(), set()
+    simple, detailed, solid, shot = [], set(), set(), set()
 
     for shape in (shape for actor in actors for shape in actor['shapes']):
         if shape['template'] == TRIGGER_TEMPLATE:
             continue
 
         if shape['type'] == 'mesh':
-            detailed.add(shape['node'])
+            if shape['template'] != name_hash32('simple'):
+                detailed.add(shape['node'])
 
-            if shape['template'] != name_hash32('default'):
+            if shape['template'] not in (name_hash32('default'), name_hash32('simple')):
                 continue
 
             if shape['node'] in drawn:
@@ -1370,6 +1372,9 @@ def vt1_collision(source, unit_source, unit_data, actors, name):
         source['nodes'][root]['children'][shape_name] = {'geometries': [shape_name], 'local': IDENTITY, 'parent': root}
         unit_source['materials'][COLLISION_SLOT] = HELPER_MATERIAL
         unit_source['renderables'][shape_name] = dict(HELPER_RENDERABLE)
+        if shape['template'] == name_hash32('default'):
+            shot.add(shape_name)
+
         simple.append({'material': 'default', 'shape': shape_name, 'template': 'simple',
                        'type': 'mesh' if shape['type'] == 'mesh' else 'convex_computed'})
 
@@ -1379,8 +1384,9 @@ def vt1_collision(source, unit_source, unit_data, actors, name):
         out.append({'enabled': True, 'mass': 0, 'name': 'c_simple', 'node': simple[0]['shape'], 'template': 'static',
                     'shapes': simple})
 
-        # Shots hit a blocking mesh that isn't drawn too
-        meshes = [dict(shape, template='detailed') for shape in simple if shape['type'] == 'mesh']
+        # Shots hit a blocking mesh of the template default that isn't drawn too
+        meshes = [dict(shape, template='detailed') for shape in simple
+                  if shape['type'] == 'mesh' and shape['shape'] in shot]
 
         if meshes:
             out.append({'enabled': True, 'mass': 0, 'name': 'c_detailed', 'node': meshes[0]['shape'],

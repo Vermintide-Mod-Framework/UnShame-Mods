@@ -17,10 +17,25 @@ lod = [
 	}
 ]
 materials = {
+	collision = "units/materials/d/default_blue"
 	unit_69cd4f66 = "units/materials/m/merchant_silo"
 }
 mesh = "levels/mini_missions_v1_port/black_powder/units/unit_69cd4f66"
 renderables = {
+	c_unit_69cd4f66_0 = {
+		always_keep = false
+		culling = "bounding_volume"
+		double_sided = false
+		generate_uv_unwrap = false
+		not_occluder = false
+		not_target = false
+		occluder = false
+		particle_mesh_spawning = false
+		shadow_caster = false
+		surface_queries = true
+		umbra_updated = true
+		viewport_visible = false
+	}
 	g_unit_69cd4f66 = {
 		always_keep = false
 		culling = "bounding_volume"
