@@ -57463,16 +57463,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 124.295158
-				Y = -92.860054
-				Z = 44.484661
+				X = 145.442856
+				Y = -78.792526
+				Z = 43.959904
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.107178
-				X = 0.044849
-				Y = -0.383403
-				Z = 0.916244
+				W = -0.873323
+				X = 0.057995
+				Y = -0.032049
+				Z = 0.482614
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.6664
