@@ -176,16 +176,32 @@ test("an achievement without a reward counts as claimed once it's complete", fun
 	expect_equal(claimed_in_book("my_mod_my_level_plain"), true)
 end)
 
-test("the book's entries show a reward, and hide the slot without one", function ()
+-- A fake of the book's entry for an achievement
+local function entry(id)
+	return {
+		element = { passes = {} },
+		content = { achievement_id = id, claimed_text = "Reward Claimed" },
+		style = { reward_icon = { color = { 255, 255, 255, 255 } }, icon = { offset = { 0, 0, 0 } } },
+	}
+end
+
+test("a mod's own icon has a material to be drawn with once claimed, and a game icon keeps its own", function ()
 	level_in_book()
 
-	local function entry(id)
-		return {
-			element = { passes = {} },
-			content = { achievement_id = id, claimed_text = "Reward Claimed" },
-			style = { reward_icon = { color = { 255, 255, 255, 255 } }, icon = { offset = { 0, 0, 0 } } },
-		}
-	end
+	local atlas = UIAtlasHelper._ui_atlas_settings
+
+	atlas.hat_icon = { masked_material_name = "my_atlas_masked" }
+	atlas.coat_icon = { masked_material_name = "game_masked", masked_saturated_material_name = "game_saturated" }
+	game.hook("_create_entries")({
+		_achievement_widgets = { entry("my_mod_my_level_hat"), entry("my_mod_my_level_coat") },
+	})
+
+	expect_equal(atlas.hat_icon.masked_saturated_material_name, "my_atlas_masked")
+	expect_equal(atlas.coat_icon.masked_saturated_material_name, "game_saturated")
+end)
+
+test("the book's entries show a reward, and hide the slot without one", function ()
+	level_in_book()
 
 	local with_reward = entry("my_mod_my_level_hat")
 	local without_reward = entry("my_mod_my_level_plain")

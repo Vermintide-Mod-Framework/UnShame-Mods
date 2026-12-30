@@ -22,7 +22,7 @@ return {
 	achievements = {
 		{ id = "plain", name = "test_achievement_plain", desc = "test_achievement_plain_description" },
 		{ id = "counted", name = "test_achievement_counted", desc = "test_achievement_counted_description", goal = 10 },
-		-- A reward with a type of the mod's own
+		-- A reward with a type and an icon of the mod's own
 		{
 			id = "reward",
 			name = "test_achievement_reward",
@@ -32,7 +32,7 @@ return {
 				item_type = "test_reward_type",
 				information_text = "test_reward_information",
 				description = "test_reward_description",
-				inventory_icon = "icon_shillings_01",
+				inventory_icon = "test_reward_icon",
 				rarity = "exotic",
 			},
 		},

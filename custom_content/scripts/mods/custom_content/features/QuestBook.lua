@@ -233,8 +233,21 @@ local function category_indices(book, level_key)
 	return category_index, part_index
 end
 
+-- The game draws a claimed reward's icon with its atlas's masked saturated material. VMF's custom atlases don't have
+-- one, so a mod's own icon is drawn with the masked material then too, as before it was claimed.
+local function add_claimed_icon_material(icon)
+	local settings = UIAtlasHelper.has_atlas_settings_by_texture_name(icon)
+		and UIAtlasHelper.get_atlas_settings_by_texture_name(icon)
+
+	if settings and not settings.masked_saturated_material_name then
+		settings.masked_saturated_material_name = settings.masked_material_name
+	end
+end
+
 -- Shows an achievement's reward in its entry, as the game shows its own. The item is only for the tooltip.
 local function show_reward(content, reward)
+	add_claimed_icon_material(reward.inventory_icon)
+
 	content.reward_icon = reward.inventory_icon
 	content.reward_icon_background = UISettings.item_rarity_textures[reward.rarity]
 	content.reward_item = {

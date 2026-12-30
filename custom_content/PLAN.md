@@ -37,6 +37,8 @@ How they work is in `AGENTS.md`, under "Rewards". Left to check in the game:
 
 - [ ] Claiming one reward, and "claim all" with a game achievement among them, in the modded realm.
 - [ ] The reward's tooltip and the pop-up.
+- [ ] A mod's own icon in the entry, before and after claiming, and in the pop-up. Custom Missions Testing's `reward`
+  has one.
 - [ ] The book takes input again after the pop-up closes.
 - [ ] A claimed reward is still claimed after a restart.
 

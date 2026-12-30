@@ -190,6 +190,12 @@ function game.reset()
 
 	_G.UIAtlasHelper = {
 		_ui_atlas_settings = {},
+		has_atlas_settings_by_texture_name = function (texture_name)
+			return UIAtlasHelper._ui_atlas_settings[texture_name] ~= nil
+		end,
+		get_atlas_settings_by_texture_name = function (texture_name)
+			return UIAtlasHelper._ui_atlas_settings[texture_name]
+		end,
 	}
 
 	-- A fake gui is a table of its materials by name.

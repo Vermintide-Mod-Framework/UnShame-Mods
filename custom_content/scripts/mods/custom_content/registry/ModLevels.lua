@@ -43,8 +43,8 @@ local registry = require("scripts/mods/custom_content/registry")
 --     description = "my_reward_description", inventory_icon = "icon_shillings_01", rarity = "exotic",
 --   } },
 --
--- The fields are those of the game's items. inventory_icon is a texture of one of the game's atlases, rarity is one of
--- the game's, and the others are text ids. Only display_name and inventory_icon are required.
+-- The fields are those of the game's items. inventory_icon is an icon of the game's, or of an atlas the mod adds
+-- with VMF. rarity is one of the game's, and the others are text ids. Only display_name and inventory_icon are required.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels

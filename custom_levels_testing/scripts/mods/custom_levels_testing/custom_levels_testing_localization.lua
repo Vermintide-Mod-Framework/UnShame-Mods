@@ -81,7 +81,7 @@ local localization = {
 		en = "Test Achievement With a Reward",
 	},
 	test_achievement_reward_description = {
-		en = "A test achievement whose reward has a type of the mod's own.",
+		en = "A test achievement whose reward has a type and an icon of the mod's own.",
 	},
 	test_achievement_frame_reward = {
 		en = "Test Achievement With a Frame",

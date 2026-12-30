@@ -652,7 +652,8 @@ The Mod Page button:
     counts on (see "Triggering them").
   - `reward` is what the player can claim in the book once it's complete (see "Rewards"). It is a table with the fields
     of the game's items (`ItemMasterList`), so a modder can copy them from one:
-    - `display_name` and `inventory_icon` are required. The icon is a texture of one of the game's atlases.
+    - `display_name` and `inventory_icon` are required. The icon is one of the game's, or one in an atlas
+      the mod adds with VMF, such as an icon it already has for an item (see "Rewards").
     - `item_type`, `information_text` and `description` are optional text ids. `item_type` says what it is, as the
       game's `frame` does with "Portrait Frame". It is "Reward" without one.
     - `rarity` is one of the game's, and picks the icon's background and the name's colour. It is `plentiful` without
@@ -855,6 +856,10 @@ statistic the book reads.
 - The entry shows the reward's icon and background, and the game's item tooltip for it.
 - That tooltip shows an item's `information_text` only for some of the game's item types. So its drawing is hooked
   (`UITooltipPasses.item_information_text`), and a custom reward's is drawn as a portrait frame's, whatever its type.
+- A mod's own icon needs nothing made for the reward. It has to be in a VMF atlas (`custom_atlas`) with a `size` and a
+  masked material, and the atlas's material has to be injected into `ingame_ui`, whose renderer draws the book.
+- The game draws a claimed reward's icon with its atlas's masked saturated material. VMF has no way to give one. So
+  this mod uses the atlas's masked material then, and a mod's own icon keeps its colours once claimed.
 - `item_type` shouldn't be a type of the game's that needs more than these fields, such as `weapon_skin`, `deed` or
   `loot_chest`. The tooltip reads the item's other data for those.
 - Without a reward, the entry's slot would show the game's placeholder, a red X. So after the book makes its entries
