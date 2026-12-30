@@ -1045,10 +1045,15 @@ them Onslaught's, and the changes from those are below. The level has no random 
     Vermintide 1's and the ambient tint 0.95 1.05 0.97 times the one before (2026-12-30).
   - `color_grading_coaching_inn` is Vermintide 1's map for the level. Vermintide 2 always applies it, whatever
     `color_grading_enabled` says. It adds contrast and washes out bright colours.
-  - The moon is `black_powder/units/bright_green_moon`, a copy of Vermintide 2's `green_moon_primary` that is 8 times as
+  - The moon is `black_powder/units/bright_green_moon`, a copy of Vermintide 2's `green_moon_primary` that is 16 times as
     bright (2026-12-30). The fog is drawn over the moon, and the game's own hardly showed through it. The brightness is
-    the 4 in `bright_green_moon_shader.material`, which is 0.5 in the game's `shaders/sun_primary`.
-  - A lower exposure only makes the whole level darker. It doesn't bring the moon out.
+    the 8 in `bright_green_moon_shader.material`, which is 0.5 in the game's `shaders/sun_primary`.
+  - The light shafts are multiplied by `fog_color`, which is about 17 times Vermintide 1's here. The game adds them after
+    the exposure, so a lower exposure doesn't dim them. At Vermintide 1's strength they were most of the light in the sky
+    and on the river toward the moon. The strength in `light_shafts_settings` is lowered by the ratio of the two fog
+    colours, so it is 0.1416 instead of 2.459 (2026-12-30). When `fog_color` changes, it has to change the other way.
+  - Without that light the fog toward the moon was a bit too dark. So the fog gets 1.1 times the fitted ambient light and
+    1.4 times the fitted moonlight.
   - Vermintide 1's `underwater`, for a volume in the river, fades to black with an exposure of 0.001. It is as bright as
     `default` here.
   - The flow only blends to `underwater`. `d707d37a` isn't used, and has the fade and the fog but not the second clouds.
