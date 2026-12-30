@@ -5,6 +5,51 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.VariableConnection"
 				FromItem = "Unit"
+				FromNode = "b5ef4a70-5453-54b0-bdd5-0cac1522552f"
+				Id = "ba836ff6-8747-5d0a-8b58-613ec2c4777e"
+				ToItem = "Socket Unit"
+				ToNode = "f282941e-963b-5022-873d-6b6e94086969"
+				Type = "Unit"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "f282941e-963b-5022-873d-6b6e94086969"
+				Id = "28501fe6-3747-5110-83a0-160b03310640"
+				ToItem = "A"
+				ToNode = "ee8f4bea-9b0c-54ce-829e-689a5ef0b01f"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "f282941e-963b-5022-873d-6b6e94086969"
+				Id = "118a6726-6a3d-5d2d-96c9-9f7a23cf0835"
+				ToItem = "A"
+				ToNode = "f9bfd1ab-f753-548f-a105-a9fc835a1961"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "f282941e-963b-5022-873d-6b6e94086969"
+				Id = "c624a33d-7201-5865-b061-70d0ad77084b"
+				ToItem = "A"
+				ToNode = "3ae9c276-d10b-5d73-ae3f-8d33a8b4b6bb"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Sockets"
+				FromNode = "f282941e-963b-5022-873d-6b6e94086969"
+				Id = "82eef5a0-c7b7-5225-84c7-8fb3f5c2939a"
+				ToItem = "A"
+				ToNode = "9aa0da88-fb74-527c-8d50-306a49e6c33c"
+				Type = "Float"
+			}
+			{
+				Class = "Stingray.Flow.VariableConnection"
+				FromItem = "Unit"
 				FromNode = "3a9e4938-414b-5e7a-9f10-6d68bf62344b"
 				Id = "db1e56fa-64ae-5b54-bf9c-0594fd58580b"
 				ToItem = "Unit"
@@ -4063,6 +4108,47 @@ editor_metadata = {
 			}
 		]
 		Nodes = [
+			{
+				Arguments = [
+					{
+						Name = "Socket Unit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "Bulldozer/Objective Socket"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "f282941e-963b-5022-873d-6b6e94086969"
+				InEvents = [
+				]
+				IsQuery = true
+				Name = "Occupied Sockets Query"
+				NodeLocation = {
+					X = 0
+					Y = 23200
+				}
+				OutEvents = [
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "Sockets"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
 			{
 				Arguments = [
 					{
@@ -10076,7 +10162,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 2
@@ -13309,7 +13394,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 6
@@ -15713,7 +15797,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 4
@@ -16068,7 +16151,6 @@ editor_metadata = {
 			}
 			{
 				A = {
-					Value = 0
 				}
 				B = {
 					Value = 1
@@ -377907,6 +377989,41 @@ flow = {
 	nodes = [
 		{
 			flow_nodes_resource = "global"
+			id = "f282941e-963b-5022-873d-6b6e94086969"
+			in_variables = {
+				socket_unit = {
+					node = "b5ef4a70-5453-54b0-bdd5-0cac1522552f"
+					type = "unit"
+					variable = "unit"
+				}
+			}
+			name = "Occupied Sockets Query"
+			out_variables = {
+				sockets = {
+					type = "float"
+				}
+			}
+			query = true
+			return_values = [
+				{
+					name = "sockets"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				socket_unit = null
+				sockets = null
+			}
+			variables = [
+				{
+					name = "socket_unit"
+					type = "unit"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
 			id = "8cfb40b7-0321-5848-88bd-6aa26f8e8234"
 			in_variables = {
 				new_spawner_id = {
@@ -378850,6 +378967,11 @@ flow = {
 						node = "ee8f4bea-9b0c-54ce-829e-689a5ef0b01f"
 					}
 				]
+			}
+			out_variables = {
+				unit = {
+					type = "unit"
+				}
 			}
 			type = "level_unit"
 			variable_values = {
@@ -383472,7 +383594,9 @@ flow = {
 			id = "ee8f4bea-9b0c-54ce-829e-689a5ef0b01f"
 			in_variables = {
 				a = {
+					node = "f282941e-963b-5022-873d-6b6e94086969"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -383489,7 +383613,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 2
 			}
 		}
@@ -386490,7 +386614,9 @@ flow = {
 			id = "f9bfd1ab-f753-548f-a105-a9fc835a1961"
 			in_variables = {
 				a = {
+					node = "f282941e-963b-5022-873d-6b6e94086969"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -386522,7 +386648,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 6
 			}
 		}
@@ -388692,7 +388818,9 @@ flow = {
 			id = "3ae9c276-d10b-5d73-ae3f-8d33a8b4b6bb"
 			in_variables = {
 				a = {
+					node = "f282941e-963b-5022-873d-6b6e94086969"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -388709,7 +388837,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 4
 			}
 		}
@@ -388990,7 +389118,9 @@ flow = {
 			id = "9aa0da88-fb74-527c-8d50-306a49e6c33c"
 			in_variables = {
 				a = {
+					node = "f282941e-963b-5022-873d-6b6e94086969"
 					type = "float"
+					variable = "sockets"
 				}
 				b = {
 					type = "float"
@@ -389007,7 +389137,7 @@ flow = {
 			}
 			type = "compare_node"
 			variable_values = {
-				a = 0
+				a = null
 				b = 1
 			}
 		}

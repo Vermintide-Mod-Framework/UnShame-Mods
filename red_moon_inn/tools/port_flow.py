@@ -205,6 +205,8 @@ class FlowPort:
         self.connections = []
         # What each place in the flow's memory holds when a node's output is kept there: (node, its output's name, type)
         self.outputs = {}
+        # The places of the outputs level units have of their own, such as a boat's number of barrels: (node, its name)
+        self.unit_outputs = {}
         # Vermintide 1 nodes left out, and the in and out events of each node, by Vermintide 1's numbers
         self.left_out = set()
         self.in_events = {}
@@ -274,6 +276,10 @@ class FlowPort:
         source = self.outputs.get(pos)
 
         if source is None:
+            if pos in self.unit_outputs:
+                self.report.append('Node %d: its %s is output %s of the unit of node %d. Not connected: do it by hand.' % (
+                    k, item, self.unit_outputs[pos][1], self.unit_outputs[pos][0]))
+
             return False
 
         from_k, from_item, _ = source
@@ -312,6 +318,10 @@ class FlowPort:
 
             if node_type == LEVEL_UNIT:
                 self.outputs[w[2]] = (k, 'Unit', 'unit')
+
+                for n in range(w[9]):
+                    name_h, at, _ = struct.unpack_from('<3I', self.flow.data, w[10] + 12 * n)
+                    self.unit_outputs[at] = (k, self.name(name_h))
             elif node_type == STORY:
                 # The id of the story the node plays, which the networked story nodes are given
                 self.outputs[w[8]] = (k, 'StoryId', 'instance_id')
@@ -507,6 +517,12 @@ class FlowPort:
                      for name, arg_type in self.definitions[function][0].get('args', {}).items()}
             nodes.append(self.simple_script_node(node_id, function, given))
             self.in_events[k].append((node_id, 'In'))
+
+        # The out events' lists follow the 16 words above
+        for name, targets in zip((self.name(x[0]) for x in table(10, 1)), self.lists(k, 16, w[10])):
+            if targets:
+                self.report.append('Node %d: the subroutine\'s out event %s sends %s. Not connected: do it by hand.' % (
+                    k, name, ', '.join('node %d (in %d)' % t for t in targets)))
 
         self.out_events[k] = ([], [])
         return nodes
