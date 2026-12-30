@@ -92608,7 +92608,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				"Wwise.bank_name" = "level_cemetery"
+				"Wwise.bank_name" = ""
 				"Wwise.box_extents[1]" = 18
 				"Wwise.box_extents[2]" = 1
 				"Wwise.event_name" = "Play_ambience_docks_water_under_bridge_splash"
@@ -364484,7 +364484,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			"Wwise.bank_name" = "level_cemetery"
+			"Wwise.bank_name" = ""
 			"Wwise.box_extents[1]" = 18
 			"Wwise.box_extents[2]" = 1
 			"Wwise.event_name" = "Play_ambience_docks_water_under_bridge_splash"
