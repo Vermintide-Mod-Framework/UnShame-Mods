@@ -57463,19 +57463,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 195.241882
-				Y = -38.520706
-				Z = 45.326256
+				X = 202.014771
+				Y = -49.340244
+				Z = 44.613235
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.167214
-				X = 0.017675
-				Y = -0.103616
-				Z = 0.980301
+				W = -0.813287
+				X = 0.420628
+				Y = 0.184694
+				Z = -0.357106
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.999675
+			TranslationSpeed = 0.296178
 		}
 	}
 	Triggers = [
@@ -273271,79 +273271,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "d87907a9-8168-5ebf-8ca8-4d162f10e112"
-			Layer = "Default"
-			Lights = {
-				omni3 = {
-					BoxMax = {
-						X = 10
-						Y = 10
-						Z = 10
-					}
-					BoxMin = {
-						X = -10
-						Y = 0
-						Z = -10
-					}
-					CastShadows = false
-					Color = {
-						A = 255
-						B = 56
-						G = 140
-						R = 255
-					}
-					FalloffEnd = 4
-					FalloffExponent = 0
-					FalloffStart = 0
-					Intensity = 0.300000011920929
-					Material = ""
-					MaterialResource = ""
-					SpotAngleEnd = 60.0000016696521
-					SpotAngleStart = 0
-					Type = "omni"
-					VolumetricIntensity = 0
-				}
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_ferry_lady_boat_1"
-			OverridePoses = {
-			}
-			Path = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 198.955139160156
-				Y = -47.7294731140137
-				Z = 36.3548278808594
-			}
-			Rot = {
-				W = -0.308697015047073
-				X = 0
-				Y = 0
-				Z = 0.95116001367569
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				"ferry_lady.lookat_tag" = ""
-				pick_config = "ordered"
-				socket_enabled = true
-				tutorial_text_id = "tutorial_socket_barrel"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
-		}
-		{
-			Cameras = {
-			}
 			Id = "bd5c1310-7570-509e-b07d-627e9f48a168"
 			Layer = "Default"
 			Lights = {
@@ -274531,6 +274458,77 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "d87907a9-8168-5ebf-8ca8-4d162f10e112"
+			Layer = "Default"
+			Lights = {
+				omni3 = {
+					BoxMax = {
+						X = 10
+						Y = 10
+						Z = 10
+					}
+					BoxMin = {
+						X = -10
+						Y = 0
+						Z = -10
+					}
+					CastShadows = false
+					Color = {
+						A = 255
+						B = 56
+						G = 140
+						R = 255
+					}
+					FalloffEnd = 4
+					FalloffExponent = 0
+					FalloffStart = 0
+					Intensity = 0.300000011920929
+					Material = ""
+					MaterialResource = ""
+					SpotAngleEnd = 60.0000016696521
+					SpotAngleStart = 0
+					Type = "omni"
+					VolumetricIntensity = 0
+				}
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_ferry_lady_boat_1"
+			OverridePoses = {
+			}
+			Path = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 198.955139160156
+				Y = -47.7294731140137
+				Z = 36.3548278808594
+			}
+			Rot = {
+				W = -0.308697015047073
+				X = 0
+				Y = 0
+				Z = 0.95116001367569
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				"ferry_lady.lookat_tag" = ""
+				pick_config = "ordered"
+				socket_enabled = true
+				tutorial_text_id = "tutorial_socket_barrel"
+			}
+			Type = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
 		}
 	]
 	Volumes = [
@@ -502871,67 +502869,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			"ferry_lady.lookat_tag" = ""
-			pick_config = "ordered"
-			socket_enabled = true
-			tutorial_text_id = "tutorial_socket_barrel"
-		}
-		id = "d87907a9-8168-5ebf-8ca8-4d162f10e112"
-		lights = {
-			omni3 = {
-				box_max = [
-					10
-					10
-					10
-				]
-				box_min = [
-					-10
-					0
-					-10
-				]
-				cast_shadows = false
-				color = [
-					1
-					0.549019607843137
-					0.219607843137255
-				]
-				falloff_end = 4
-				falloff_exponent = 0
-				falloff_start = 0
-				intensity = 0.300000011920929
-				material = ""
-				spot_angle_end = 1.04719758033752
-				spot_angle_start = 0
-				type = "omni"
-				volumetric_intensity = 0
-			}
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_ferry_lady_boat_1"
-		pos = [
-			198.955139160156
-			-47.7294731140137
-			36.3548278808594
-		]
-		rot = [
-			0
-			0
-			0.95116001367569
-			-0.308697015047073
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			smart_object_id = "bd5c1310-7570-509e-b07d-627e9f48a168"
 		}
 		id = "bd5c1310-7570-509e-b07d-627e9f48a168"
@@ -503876,6 +503813,67 @@ units = [
 			1
 		]
 		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			"ferry_lady.lookat_tag" = ""
+			pick_config = "ordered"
+			socket_enabled = true
+			tutorial_text_id = "tutorial_socket_barrel"
+		}
+		id = "d87907a9-8168-5ebf-8ca8-4d162f10e112"
+		lights = {
+			omni3 = {
+				box_max = [
+					10
+					10
+					10
+				]
+				box_min = [
+					-10
+					0
+					-10
+				]
+				cast_shadows = false
+				color = [
+					1
+					0.549019607843137
+					0.219607843137255
+				]
+				falloff_end = 4
+				falloff_exponent = 0
+				falloff_start = 0
+				intensity = 0.300000011920929
+				material = ""
+				spot_angle_end = 1.04719758033752
+				spot_angle_start = 0
+				type = "omni"
+				volumetric_intensity = 0
+			}
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_ferry_lady_boat_1"
+		pos = [
+			198.955139160156
+			-47.7294731140137
+			36.3548278808594
+		]
+		rot = [
+			0
+			0
+			0.95116001367569
+			-0.308697015047073
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
 	}
 	{
 		cameras = {
