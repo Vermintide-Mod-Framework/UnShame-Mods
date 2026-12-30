@@ -1023,6 +1023,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
   and a seventh, with stand-ins for the last delivery, the win and the achievement's count, so nothing is won or saved.
   Drops by clients and the throws into the coach aren't covered.
+- Every check of the suite passed on 2026-12-30, after the user moved `spawner_invis_directional_vt1_3403`, `_3389` and
+  `spawner_invis_wall_climb_20_vt1_3418`.
 
 ## Black Powder
 
@@ -1143,6 +1145,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - It has Wheat and Chaff's spawner checks. Stormvermin are checked from the hidden spawners and from those the flow can
     give `bridge_event_a`.
   - It has the same career skill checks, with barrels.
+  - Every check passed on 2026-12-30, after the user moved `spawner_invis_directional_12` and `_16` onto the nav mesh.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.
 - There are two locations with their names.

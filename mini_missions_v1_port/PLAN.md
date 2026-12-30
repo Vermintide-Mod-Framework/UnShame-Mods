@@ -55,8 +55,6 @@ changed there since.
 
 ## Wheat and Chaff
 
-- [ ] Run `/test wheat_and_chaff` for Special Delivery, which now counts at the sixth delivery. The spawners and the
-  sack drops passed on 2026-12-30.
 - [ ] For the user in the game: a test run of the whole mission. Players fit inside the escape coach, and closing its
   door with everyone inside ends the level.
 - [ ] For the user in the game: without a dropped sack, the message for Special Delivery comes at the sixth delivery, and a win
@@ -71,8 +69,6 @@ changed there since.
   players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their
   ground more than 12 m below, which is too far for the generator. Fix or delete them.
-- [ ] Run `/test black_powder`. On 2026-12-30 22 passed and 4 failed. All four are `spawner_invis_directional_12` and
-  `_16`, which are off the nav mesh. Everything they spawn is killed.
 - [ ] For the user in the game: a test run of the whole mission. All 8 barrels come, the boat takes them, and the level
   ends.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
