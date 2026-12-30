@@ -7,7 +7,7 @@ editor_metadata = {
 				FromItem = "Unit"
 				FromNode = "3d3dbd7a-3254-5175-963f-b8b960005c41"
 				Id = "16be74c4-c183-561e-b4aa-d53f346a3570"
-				ToItem = "Socket Unit"
+				ToItem = "SocketUnit"
 				ToNode = "720d857b-845d-5207-91e7-4f80d006a474"
 				Type = "Unit"
 			}
@@ -3605,6 +3605,10 @@ editor_metadata = {
 					{
 						Name = "SocketUnit"
 						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
 					}
 				]
 				Class = "Stingray.Flow.CustomScriptNode"

@@ -7,7 +7,7 @@ editor_metadata = {
 				FromItem = "Unit"
 				FromNode = "b5ef4a70-5453-54b0-bdd5-0cac1522552f"
 				Id = "ba836ff6-8747-5d0a-8b58-613ec2c4777e"
-				ToItem = "Socket Unit"
+				ToItem = "SocketUnit"
 				ToNode = "f282941e-963b-5022-873d-6b6e94086969"
 				Type = "Unit"
 			}
@@ -4111,7 +4111,7 @@ editor_metadata = {
 			{
 				Arguments = [
 					{
-						Name = "Socket Unit"
+						Name = "SocketUnit"
 						Type = "unit"
 						Variable = {
 							Class = "Stingray.Flow.InVariableUnit"
