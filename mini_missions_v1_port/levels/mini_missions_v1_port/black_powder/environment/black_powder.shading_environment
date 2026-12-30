@@ -23,9 +23,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.60488
-				1.48378
-				1.79248
+				0.6212
+				0.5743
+				0.6938
 			]
 			ambient_tint_top = [
 				0.945706
@@ -102,7 +102,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.1416
+				0.55
 				0.752
 			]
 			light_shafts_weigth = 0.01
@@ -226,7 +226,7 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 12.48
+			volumetric_ambient_multiplier = 32.24
 			volumetric_distance = 256
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 1.136
@@ -723,9 +723,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.60488
-				1.48378
-				1.79248
+				0.6212
+				0.5743
+				0.6938
 			]
 			ambient_tint_top = [
 				0.945706
@@ -802,7 +802,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.1416
+				0.55
 				0.752
 			]
 			light_shafts_weigth = 0.01
@@ -926,7 +926,7 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 12.48
+			volumetric_ambient_multiplier = 32.24
 			volumetric_distance = 256
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 1.136
@@ -963,9 +963,9 @@ settings = {
 		}
 		variables = {
 			ambient_tint = [
-				1.60488
-				1.48378
-				1.79248
+				0.6212
+				0.5743
+				0.6938
 			]
 			ambient_tint_top = [
 				0.945706
@@ -1042,7 +1042,7 @@ settings = {
 			]
 			light_shafts_enabled = 1
 			light_shafts_settings = [
-				0.1668
+				0.65
 				0.771
 			]
 			light_shafts_weigth = 0.01
@@ -1166,7 +1166,7 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 17.58
+			volumetric_ambient_multiplier = 45.42
 			volumetric_distance = 256
 			volumetric_extinction = 0
 			volumetric_global_light_multiplier = 0.701

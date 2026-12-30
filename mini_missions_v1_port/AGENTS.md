@@ -1052,10 +1052,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
     screenshots.
   - The light shafts are multiplied by `fog_color`, which is about 17 times Vermintide 1's here. The game adds them after
     the exposure, so a lower exposure doesn't dim them. At Vermintide 1's strength they were most of the light in the sky
-    and on the river toward the moon. The strength in `light_shafts_settings` is lowered by the ratio of the two fog
-    colours, so it is 0.1416 instead of 2.459 (2026-12-30). When `fog_color` changes, it has to change the other way.
+    and on the river toward the moon. Lowered by the ratio of the two fog colours, to 0.1416, they were too weak. The sky in
+    Vermintide 1's screenshot gets brighter toward the moon as if they were 4 to 5 times that. The strength in
+    `light_shafts_settings` is 0.55 (2026-12-30). When `fog_color` changes, it has to change the other way.
   - Without that light the fog was too dark, 0.6 of Vermintide 1's toward the moon and 0.7 away from it, while nearby
     things matched. So the fog gets 1.49 times the fitted ambient light and 2.8 times the fitted moonlight.
+  - The ambient light on surfaces is as strong as Vermintide 1's, an `ambient_tint` of 0.574 in green (2026-12-30). It was
+    2.6 times that, with the same moonlight, so the shade was too bright. The fog uses the tint too, so
+    `volumetric_ambient_multiplier` is 2.6 times higher to keep the fog as it was.
   - Vermintide 1's `underwater`, for a volume in the river, fades to black with an exposure of 0.001. It is as bright as
     `default` here.
   - The flow only blends to `underwater`. `d707d37a` isn't used, and has the fade and the fog but not the second clouds.
