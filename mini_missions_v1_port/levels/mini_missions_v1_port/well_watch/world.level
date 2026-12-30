@@ -53420,8 +53420,96 @@ editor_metadata = {
 		HiddenLayers = [
 		]
 		HiddenObjects = [
+			"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
+			"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
+			"092d29c0-3f7a-5806-9074-8dff5628a95d"
+			"b183d71d-7ea5-5546-b925-af88e7999936"
+			"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
+			"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
+			"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
+			"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
+			"411d68c6-bc38-5002-9690-4574213f3674"
+			"794da1cc-4e9a-54de-900f-8bc200915c7c"
+			"4f29b47a-e712-525c-b3d7-2f771de4559a"
+			"0cb400fa-6b16-5381-9fd9-f08f6641e817"
+			"85beb887-41be-5016-9b65-038888951048"
+			"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
+			"6cf1bb23-627d-58d9-87b8-7ace74c12611"
+			"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
+			"46cf1158-e636-5d4d-962a-1b08107d0cd4"
+			"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
+			"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
+			"4c280074-b492-5d35-b7b3-622cedb2f1c5"
+			"5e967ec0-c16b-53fc-8b12-2aa284452626"
+			"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
+			"d265bd43-ac22-5831-bc8a-50722802c258"
+			"9c22417c-57c2-5032-86b0-10b49903d277"
+			"38122633-14f4-5994-8c46-fda4e5608480"
+			"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
+			"e63b198e-391d-5af1-bffe-32cb993f72b5"
+			"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
+			"0720060c-624a-5607-b20a-f954549abc0a"
+			"9944862a-525d-5cd3-bb3e-42ca75bd829e"
+			"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
+			"af25b389-06f7-5287-923b-c56799fea339"
+			"d329890e-767e-525c-b057-1fa1352fd95f"
+			"901057a7-5a86-57ac-b135-cee83f3bdc7b"
+			"ef1571de-6068-5819-9681-944f7899d601"
+			"beade3d4-9374-52cb-ac77-6b11cfda746b"
+			"880a0957-46d2-5626-ad78-af107cd41fe3"
+			"27ac3cbd-4b79-51db-8ecc-a2474d44fcfc"
+			"954eba58-30f2-578f-8cde-e30c9af3efb1"
+			"1559251e-4e5e-5d87-9496-c4da487cac20"
+			"642f7062-b951-5c0f-ae20-e09425401a44"
 		]
 		LastHiddenObjects = [
+			[
+				"44b20712-a4bb-5103-9d4f-f0fc41bf8e56"
+				"3c0fa2b5-e6f2-50f6-abe2-e18e158e457c"
+				"092d29c0-3f7a-5806-9074-8dff5628a95d"
+				"b183d71d-7ea5-5546-b925-af88e7999936"
+				"0b05c9c6-ceb3-5960-b2c7-a348adc629b7"
+				"b71164a5-cc69-5d9a-a1d0-7253734f92fe"
+				"c5d58670-26b0-5fb7-ae0a-a9853aa10a91"
+				"5fd8e0fc-1dd7-5fe4-8c10-94597269a3c5"
+				"411d68c6-bc38-5002-9690-4574213f3674"
+				"794da1cc-4e9a-54de-900f-8bc200915c7c"
+				"4f29b47a-e712-525c-b3d7-2f771de4559a"
+				"0cb400fa-6b16-5381-9fd9-f08f6641e817"
+				"85beb887-41be-5016-9b65-038888951048"
+				"f56f476b-aa77-5f22-94a0-dd5bd330ed90"
+				"6cf1bb23-627d-58d9-87b8-7ace74c12611"
+				"4c92c33a-ba35-5d6a-9dbd-b3511a7bd09a"
+				"46cf1158-e636-5d4d-962a-1b08107d0cd4"
+				"e25e57bd-5bc8-570b-afb1-c24fbc74b9b8"
+				"85ed4ee7-e85c-56bf-a310-e6421f6f748f"
+				"4c280074-b492-5d35-b7b3-622cedb2f1c5"
+				"5e967ec0-c16b-53fc-8b12-2aa284452626"
+				"e9f6eb5b-ed61-5437-99f1-e2156488d93e"
+				"d265bd43-ac22-5831-bc8a-50722802c258"
+				"9c22417c-57c2-5032-86b0-10b49903d277"
+				"38122633-14f4-5994-8c46-fda4e5608480"
+				"5b4cd52c-6ec3-5afc-8b9f-7fc39a166d5f"
+				"e63b198e-391d-5af1-bffe-32cb993f72b5"
+				"4a9c14c2-98f5-5726-86e2-64ac9bda8302"
+				"0720060c-624a-5607-b20a-f954549abc0a"
+				"9944862a-525d-5cd3-bb3e-42ca75bd829e"
+				"d62b4289-2e8b-56e8-940e-6c4e3b054a8e"
+				"af25b389-06f7-5287-923b-c56799fea339"
+				"d329890e-767e-525c-b057-1fa1352fd95f"
+				"901057a7-5a86-57ac-b135-cee83f3bdc7b"
+			]
+			[
+				"ef1571de-6068-5819-9681-944f7899d601"
+			]
+			[
+				"beade3d4-9374-52cb-ac77-6b11cfda746b"
+				"880a0957-46d2-5626-ad78-af107cd41fe3"
+				"27ac3cbd-4b79-51db-8ecc-a2474d44fcfc"
+				"954eba58-30f2-578f-8cde-e30c9af3efb1"
+				"1559251e-4e5e-5d87-9496-c4da487cac20"
+				"642f7062-b951-5c0f-ae20-e09425401a44"
+			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/well_watch/environment/well_watch"
 		SkydomeUnit = "units/skydome/skydome_hdr"
@@ -54177,7 +54265,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 6.008557
+			InterestPointDistance = 4.194418
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -54186,19 +54274,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -4.664495
-				Y = 1.157802
-				Z = 3.143351
+				X = 31.902859
+				Y = -8.912459
+				Z = 18.884417
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.839714
-				X = 0.137717
-				Y = 0.084982
-				Z = -0.518356
+				W = 0.017623
+				X = -0.004353
+				Y = -0.238238
+				Z = 0.971037
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.29535
+			TranslationSpeed = 0.664425
 		}
 	}
 	Triggers = [
@@ -56389,48 +56477,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_7"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 7.16235399246216
-				Y = -25.5297908782959
-				Z = 1.814297914505
-			}
-			Rot = {
-				W = -0.706866979598999
-				X = -0.70686799287796
-				Y = -0.018394997343421
-				Z = -0.018394997343421
-			}
-			Scl = {
-				X = 1.12647700309753
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-				smart_object_id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
 			Id = "e8f8edf1-2e3f-5d24-b26d-7aceb07ab912"
 			Layer = "Default"
 			Lights = {
@@ -56695,24 +56741,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -16.5955696105957
-				Y = 1.41743099689484
-				Z = 2.68854308128357
+				X = -15.646386
+				Y = 1.149366
+				Z = 2.688543
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = 0.370704
 				X = 0
 				Y = 0
-				Z = -0.70710700750351
+				Z = 0.928751
 			}
 			Scl = {
-				X = 0.910858988761902
+				X = 0.910859
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "4e4ccf3e-9c08-4365-a8925c92ad0dbdf9"
-				smart_object_id = "4e4ccf3e-9c08-4365-a8925c92ad0dbdf9"
+				smart_object_id = "b86583b0-c1d2-563f-a0fb-c2081e0d80de"
 			}
 			StoryOverridePoses = {
 			}
@@ -56905,24 +56951,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 2.20806312561035
-				Y = 30.3755435943604
-				Z = 8.34875392913818
+				X = 2.449244
+				Y = 30.375544
+				Z = 8.348754
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = 0.70710700750351
+				Z = 0.707107
 			}
 			Scl = {
-				X = 1.42998695373535
+				X = 1.429987
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "f712bdef-d2fe-4bde-935595d3cb9b97d9"
-				smart_object_id = "f712bdef-d2fe-4bde-935595d3cb9b97d9"
+				smart_object_id = "489c583c-8d53-5545-a0e5-9cc8c0d5f0df"
 			}
 			StoryOverridePoses = {
 			}
@@ -57091,48 +57137,6 @@ editor_metadata = {
 			ScriptData = {
 				ledge_id = "9846c2fc-1b5c-4d30-a7f2d3638b83d768"
 				smart_object_id = "a81c49c2-ba48-5f0d-9a55-ea552d39100e"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
-			Id = "dd29252c-2c7c-5950-a015-5e5c48e1fa38"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_24"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 4.163489818573
-				Y = 24.1741600036621
-				Z = 4.43707895278931
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1.42998802661896
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "113a73c2-3494-4f72-9d327328584cf49b"
-				smart_object_id = "dd29252c-2c7c-5950-a015-5e5c48e1fa38"
 			}
 			StoryOverridePoses = {
 			}
@@ -57865,18 +57869,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 2.20806312561035
-				Y = 26.6255435943604
-				Z = 8.34875392913818
+				X = 2.364286
+				Y = 26.819746
+				Z = 8.348754
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = 0.70710700750351
+				Z = 0.707107
 			}
 			Scl = {
-				X = 1.42998695373535
+				X = 1.429987
 				Y = 1
 				Z = 1
 			}
@@ -58283,24 +58287,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 3.99425792694092
-				Y = -26.9357280731201
-				Z = 4.5272798538208
+				X = 4.002939
+				Y = -27.230715
+				Z = 4.52728
 			}
 			Rot = {
-				W = -0.707058012485504
-				X = -0.706995964050293
-				Y = -0.012491000816226
-				Z = -0.00831100065261126
+				W = -0.707058
+				X = -0.706996
+				Y = -0.012491
+				Z = -0.008311
 			}
 			Scl = {
-				X = 3.50253891944885
+				X = 3.502539
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "242f127d-d0e2-4238-bcf6b172718a3ddb"
-				smart_object_id = "242f127d-d0e2-4238-bcf6b172718a3ddb"
+				smart_object_id = "2eb50add-778c-5ccc-a72a-a7dad27f654d"
 			}
 			StoryOverridePoses = {
 			}
@@ -58325,18 +58329,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 9.25513362884521
-				Y = -32.1469879150391
-				Z = 5.13838911056519
+				X = 9.255134
+				Y = -31.963156
+				Z = 5.138389
 			}
 			Rot = {
-				W = -0.920353949069977
-				X = 0.380474001169205
-				Y = 0.0366559997200966
-				Z = -0.0827339962124825
+				W = -0.920354
+				X = 0.380474
+				Y = 0.036656
+				Z = -0.082734
 			}
 			Scl = {
-				X = 6.09587907791138
+				X = 6.095879
 				Y = 1
 				Z = 1
 			}
@@ -59061,23 +59065,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.44247198104858
-				Y = -11.3993787765503
-				Z = 2.07728099822998
+				X = 7.221294
+				Y = -11.651533
+				Z = 2.537926
 			}
 			Rot = {
-				W = -0.70710700750351
+				W = -0.707107
 				X = 0
 				Y = 0
-				Z = 0.70710700750351
+				Z = 0.707107
 			}
 			Scl = {
-				X = 0.868602991104126
+				X = 0.868603
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "7e4ce7a6-59ac-45dc-80725a00a65c1f5a"
+				smart_object_id = "4ff42478-221f-5d5b-8c0e-3c02b847ffdc"
 			}
 			StoryOverridePoses = {
 			}
@@ -59390,9 +59395,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 7.85401630401611
-				Y = 45.3517608642578
-				Z = 4.28004503250122
+				X = 7.854016
+				Y = 45.395008
+				Z = 5.303537
 			}
 			Rot = {
 				W = -1
@@ -59401,13 +59406,13 @@ editor_metadata = {
 				Z = 0
 			}
 			Scl = {
-				X = 1.09523701667786
+				X = 1.095237
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "4647ffec-8b7b-47d3-8cc380a8c8c71524"
-				smart_object_id = "4647ffec-8b7b-47d3-8cc380a8c8c71524"
+				smart_object_id = "031c4928-6bab-59d1-b50d-4b33d585191a"
 			}
 			StoryOverridePoses = {
 			}
@@ -73480,24 +73485,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -3.83683204650879
-				Y = -17.9246654510498
-				Z = 4.56717491149902
+				X = -3.840345
+				Y = -17.805292
+				Z = 4.567175
 			}
 			Rot = {
-				W = -0.70702999830246
-				X = -0.70702999830246
-				Y = -0.0104010002687573
-				Z = -0.0104010002687573
+				W = -0.70703
+				X = -0.70703
+				Y = -0.010401
+				Z = -0.010401
 			}
 			Scl = {
-				X = 3.46702599525452
+				X = 3.467026
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "a061c498-dac7-4b58-9e5df791a8569e63"
-				smart_object_id = "a061c498-dac7-4b58-9e5df791a8569e63"
+				smart_object_id = "93f2eedb-86f6-576d-b492-9e204e7f19b3"
 			}
 			StoryOverridePoses = {
 			}
@@ -74492,24 +74497,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -0.492571026086807
-				Y = -32.184642791748
-				Z = 14.965124130249
+				X = -0.492571
+				Y = -32.29232
+				Z = 14.965124
 			}
 			Rot = {
-				W = -0.925892949104309
+				W = -0.925893
 				X = 0
 				Y = 0
-				Z = -0.377785980701447
+				Z = -0.377786
 			}
 			Scl = {
-				X = 1.65216505527496
+				X = 1.652165
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "f9da90cf-fd61-4109-a31e4031f5c7a53d"
-				smart_object_id = "f9da90cf-fd61-4109-a31e4031f5c7a53d"
+				smart_object_id = "1a028730-8ec0-527a-bd75-3f6c4e4ec243"
 			}
 			StoryOverridePoses = {
 			}
@@ -100042,24 +100047,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -4.04183006286621
-				Y = -15.588942527771
-				Z = 12.6334018707275
+				X = -2.705366
+				Y = -15.376505
+				Z = 12.706355
 			}
 			Rot = {
-				W = -0.640846073627472
-				X = -0.299187988042831
-				Y = -0.298574000597
-				Z = -0.640825092792511
+				W = -0.640846
+				X = -0.299188
+				Y = -0.298574
+				Z = -0.640825
 			}
 			Scl = {
-				X = 5.43499994277954
+				X = 5.435
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "eb0bc5c6-0cda-406e-9ab0fa0ba60e89e3"
-				smart_object_id = "eb0bc5c6-0cda-406e-9ab0fa0ba60e89e3"
+				smart_object_id = "617638cf-7bd4-5102-8841-d870e1e38447"
 			}
 			StoryOverridePoses = {
 			}
@@ -105339,47 +105344,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/spawners/spawner_invis_directional"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ae3a1294-92f7-5cb8-941f-a5dda121814e"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_85"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -5.76089000701904
-				Y = -28.1978530883789
-				Z = 19.0254898071289
-			}
-			Rot = {
-				W = -0.853553056716919
-				X = -0.146447002887726
-				Y = 0.353553026914597
-				Z = -0.353553026914597
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "64717928-f98b-4a6f-8287073c0376c875"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
 			Cameras = {
@@ -113823,48 +113787,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "e8c0a002-c89a-516f-84ec-c1d281d3f3ef"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_13"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -20.0679378509521
-				Y = 15.2858514785767
-				Z = 2.66537499427795
-			}
-			Rot = {
-				W = 0.37754300236702
-				X = 0.0537599995732307
-				Y = 0.147730991244316
-				Z = 0.912548959255219
-			}
-			Scl = {
-				X = 4.57237195968628
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "27acac11-40f3-4b4a-9c5ad06e7970a63d"
-				smart_object_id = "eaecc583-5357-4000-903171779a59e556"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
 			Id = "49edb2ce-6de5-5337-aa09-81d767a6d902"
 			Layer = "Default"
 			Lights = {
@@ -121164,130 +121086,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "4ed68927-f73c-5aba-8b0c-96f490cdfb64"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "seedpoint_48"
-			OverridePoses = {
-			}
-			Path = "core/gwnav/units/seedpoint/seedpoint"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 4.5
-				Y = -37
-				Z = 2.22000002861023
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/gwnav/units/seedpoint/seedpoint"
-		}
-		{
-			Cameras = {
-			}
-			Id = "b7639db4-1d3c-5d2e-a398-28ac984c6d21"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_14"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 3.85765600204468
-				Y = -33.8674507141113
-				Z = 2.03661394119263
-			}
-			Rot = {
-				W = -1
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Scl = {
-				X = 0.529356002807617
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "673dc705-f1e9-4b57-aaf535d214b96e12"
-				smart_object_id = "3f2136b2-3108-438d-9eb427e7be84905c"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
-			Id = "ca9d90f8-e9cf-5bec-9173-7096888e7ecc"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_53"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 4.61467790603638
-				Y = -40.1872215270996
-				Z = 2.31466698646545
-			}
-			Rot = {
-				W = -0.998557031154633
-				X = 0
-				Y = 0
-				Z = -0.0537090003490448
-			}
-			Scl = {
-				X = 0.57592099905014
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "673dc705-f1e9-4b57-aaf535d214b96e12"
-				smart_object_id = "48aec6fa-476b-4134-8bf9124480ecee26"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
 			Id = "d3bf9379-4929-54b9-b4dc-c4a0d520c829"
 			Layer = "Default"
 			Lights = {
@@ -121426,9 +121224,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 8.58251953125
-				Y = -26.3711490631104
-				Z = 1.19638895988464
+				X = 8.701975
+				Y = -26.371149
+				Z = 1.196389
 			}
 			Rot = {
 				W = -0.5
@@ -121437,13 +121235,13 @@ editor_metadata = {
 				Z = -0.5
 			}
 			Scl = {
-				X = 0.526419997215271
+				X = 0.52642
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-				smart_object_id = "b2a40e9c-57e4-4908-925630e5283fd6a4"
+				smart_object_id = "3ab3edcd-6282-5f53-856b-d6bf03c187d1"
 			}
 			StoryOverridePoses = {
 			}
@@ -121510,18 +121308,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 6.99991798400879
-				Y = -28.0084667205811
-				Z = 0.419379979372025
+				X = 6.800527
+				Y = -28.008467
+				Z = 0.41938
 			}
 			Rot = {
-				W = 0.489151030778885
-				X = 0.510617971420288
-				Y = 0.489151030778885
-				Z = 0.510618984699249
+				W = 0.489151
+				X = 0.510618
+				Y = 0.489151
+				Z = 0.510619
 			}
 			Scl = {
-				X = 0.526419997215271
+				X = 0.52642
 				Y = 1
 				Z = 1
 			}
@@ -121553,7 +121351,7 @@ editor_metadata = {
 			}
 			Pos = {
 				X = 7.435978
-				Y = -28.827326
+				Y = -28.6476
 				Z = 0.384197
 			}
 			Rot = {
@@ -121570,90 +121368,6 @@ editor_metadata = {
 			ScriptData = {
 				ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
 				smart_object_id = "b30c41b8-1d8c-504f-b355-557b75a20136"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
-			Id = "878d90b7-ca0c-50b8-9658-b7367e0d03f6"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_90"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 6.338583
-				Y = -28.149786
-				Z = 0.480671
-			}
-			Rot = {
-				W = 0.489151
-				X = 0.510618
-				Y = 0.489151
-				Z = 0.510619
-			}
-			Scl = {
-				X = 0.52642
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-				smart_object_id = "878d90b7-ca0c-50b8-9658-b7367e0d03f6"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
-			Id = "1ab2da26-2dfc-566e-8088-33bb8fb1d7ff"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_91"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 7.03233814239502
-				Y = -26.3711490631104
-				Z = 1.19638895988464
-			}
-			Rot = {
-				W = -0.5
-				X = -0.5
-				Y = -0.5
-				Z = -0.5
-			}
-			Scl = {
-				X = 0.526419997215271
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-				smart_object_id = "43c703ac-0ea1-4b13-821d28f748a6b77c"
 			}
 			StoryOverridePoses = {
 			}
@@ -144775,46 +144489,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "5b09b226-da5b-5282-bea1-738f8da681e5"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_92"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = -20.4142036437988
-				Y = 16.4015426635742
-				Z = 0.523086965084076
-			}
-			Rot = {
-				W = 0.379114001989365
-				X = -0.0129869999364018
-				Y = -0.0455399975180626
-				Z = 0.924136936664581
-			}
-			Scl = {
-				X = 0.585352003574371
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
 			Id = "2c441681-d752-566c-b2bf-268b4d0c6c65"
 			Layer = "Default"
 			Lights = {
@@ -151264,47 +150938,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "7acc4e63-6adf-5506-bcf8-9c6f5cf1b28d"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_96"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 0
-				Y = -15.5
-				Z = 0.241691008210182
-			}
-			Rot = {
-				W = -0.99912303686142
-				X = 0
-				Y = 0
-				Z = 0.0418779924511909
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "418eb120-3693-438a-bb40832210ac16f1"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
 			Id = "83977af3-1040-5250-bc40-85209b2b43d4"
 			Layer = "Default"
 			Lights = {
@@ -151526,24 +151159,24 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -7.93236970901489
-				Y = 30.5864276885986
-				Z = 13.2071704864502
+				X = -7.821739
+				Y = 30.48278
+				Z = 13.20717
 			}
 			Rot = {
-				W = -0.186023995280266
-				X = 0.00767700001597404
-				Y = -0.000112999994598795
-				Z = 0.982514977455139
+				W = -0.186024
+				X = 0.007677
+				Y = -0.000113
+				Z = 0.982515
 			}
 			Scl = {
-				X = 1.78510200977325
+				X = 1.785102
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
 				ledge_id = "241ab191-a54e-481d-bd248d3d17747f7d"
-				smart_object_id = "241ab191-a54e-481d-bd248d3d17747f7d"
+				smart_object_id = "e7779e1b-43b6-582e-aab6-1700264e50c6"
 			}
 			StoryOverridePoses = {
 			}
@@ -155438,18 +155071,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -12.3873157501221
-				Y = 26.6125259399414
-				Z = 9.00712966918945
+				X = -12.403662
+				Y = 26.717505
+				Z = 8.784451
 			}
 			Rot = {
-				W = -0.997018039226532
+				W = -0.997018
 				X = 0
 				Y = 0
-				Z = -0.077163003385067
+				Z = -0.077163
 			}
 			Scl = {
-				X = 2.68002200126648
+				X = 2.680022
 				Y = 1
 				Z = 1
 			}
@@ -160932,23 +160565,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -15.638053894043
-				Y = 24.311466217041
-				Z = 8.5587329864502
+				X = -15.77359
+				Y = 24.174109
+				Z = 8.558733
 			}
 			Rot = {
-				W = -0.662218987941742
+				W = -0.662219
 				X = 0
 				Y = 0
-				Z = -0.749311029911041
+				Z = -0.749311
 			}
 			Scl = {
-				X = 1.9545750617981
+				X = 1.954575
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "17d76891-6c1d-4bf5-8cb30c17655647aa"
+				smart_object_id = "29679819-4ef9-502b-b281-6d46168a1d6d"
 			}
 			StoryOverridePoses = {
 			}
@@ -161055,15 +160688,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 9.54675388336182
-				Y = -1.83167290687561
-				Z = 4.36899995803833
+				X = 9.429569
+				Y = -1.961248
+				Z = 4.369
 			}
 			Rot = {
-				W = -0.79612398147583
+				W = -0.796124
 				X = 0
 				Y = 0
-				Z = -0.60513299703598
+				Z = -0.605133
 			}
 			Scl = {
 				X = 1
@@ -161096,15 +160729,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 8.17868900299072
-				Y = -2.75241494178772
-				Z = 4.23299980163574
+				X = 7.870053
+				Y = -2.354522
+				Z = 4.233
 			}
 			Rot = {
-				W = -0.94608598947525
+				W = -0.946086
 				X = 0
 				Y = 0
-				Z = -0.323917031288147
+				Z = -0.323917
 			}
 			Scl = {
 				X = 1
@@ -161112,7 +160745,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "f79123fd-9788-4706-acbd9b5248460989"
+				smart_object_id = "596e4bc7-b8be-5568-99ba-34ab1f73a3df"
 			}
 			StoryOverridePoses = {
 			}
@@ -171629,15 +171262,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 20.8433170318604
-				Y = 11.7926292419434
-				Z = 0.483636021614075
+				X = 20.484068
+				Y = 11.557581
+				Z = 0.483636
 			}
 			Rot = {
-				W = -0.958332002162933
+				W = -0.958332
 				X = 0
 				Y = 0
-				Z = -0.28565502166748
+				Z = -0.285655
 			}
 			Scl = {
 				X = 1
@@ -171645,7 +171278,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "df16cf7a-4b75-4a4b-a25d-d050b39aeb74"
+				smart_object_id = "aa846f42-660b-56fb-bcb8-2a4504115f10"
 			}
 			StoryOverridePoses = {
 			}
@@ -173066,6 +172699,122 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/props/inn/props_generic_bottle_06"
+		}
+		{
+			Cameras = {
+			}
+			Id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_7"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 7.220083
+				Y = -26.301508
+				Z = 1.976979
+			}
+			Rot = {
+				W = -0.706867
+				X = -0.706868
+				Y = -0.018395
+				Z = -0.018395
+			}
+			Scl = {
+				X = 1.126477
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
+				smart_object_id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "fe389467-fb77-4485-9823-0f3a2785efea"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "seedpoint_012"
+			OverridePoses = {
+			}
+			Path = "core/gwnav/units/seedpoint/seedpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = -4.630512
+				Y = -12.516819
+				Z = 14.592319
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "core/gwnav/units/seedpoint/seedpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "b4e501ad-b7b3-4381-a556-4d710d0c9fe0"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "seedpoint_018"
+			OverridePoses = {
+			}
+			Path = "core/gwnav/units/seedpoint/seedpoint"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 28.233393
+				Y = -23
+				Z = 14.468094
+			}
+			Rot = {
+				W = -1
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
 	]
 	Volumes = [
@@ -230628,38 +230377,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-			smart_object_id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
-		}
-		id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_7"
-		pos = [
-			7.16235399246216
-			-25.5297908782959
-			1.814297914505
-		]
-		rot = [
-			-0.70686799287796
-			-0.018394997343421
-			-0.018394997343421
-			-0.706866979598999
-		]
-		scl = [
-			1.12647700309753
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			ledge_id = "dadf80ca-ff84-42c2-8e15c013f203e5da"
 			smart_object_id = "e8f8edf1-2e3f-5d24-b26d-7aceb07ab912"
 		}
@@ -230849,7 +230566,7 @@ units = [
 		}
 		data = {
 			ledge_id = "4e4ccf3e-9c08-4365-a8925c92ad0dbdf9"
-			smart_object_id = "4e4ccf3e-9c08-4365-a8925c92ad0dbdf9"
+			smart_object_id = "b86583b0-c1d2-563f-a0fb-c2081e0d80de"
 		}
 		id = "b86583b0-c1d2-563f-a0fb-c2081e0d80de"
 		lights = {
@@ -230859,18 +230576,18 @@ units = [
 		}
 		name = "climb_unit_edge_12"
 		pos = [
-			-16.5955696105957
-			1.41743099689484
-			2.68854308128357
+			-15.646386
+			1.149366
+			2.688543
 		]
 		rot = [
 			0
 			0
-			-0.70710700750351
-			-0.70710700750351
+			0.928751
+			0.370704
 		]
 		scl = [
-			0.910858988761902
+			0.910859
 			1
 			1
 		]
@@ -231009,7 +230726,7 @@ units = [
 		}
 		data = {
 			ledge_id = "f712bdef-d2fe-4bde-935595d3cb9b97d9"
-			smart_object_id = "f712bdef-d2fe-4bde-935595d3cb9b97d9"
+			smart_object_id = "489c583c-8d53-5545-a0e5-9cc8c0d5f0df"
 		}
 		id = "489c583c-8d53-5545-a0e5-9cc8c0d5f0df"
 		lights = {
@@ -231019,18 +230736,18 @@ units = [
 		}
 		name = "climb_unit_edge_19"
 		pos = [
-			2.20806312561035
-			30.3755435943604
-			8.34875392913818
+			2.449244
+			30.375544
+			8.348754
 		]
 		rot = [
 			0
 			0
-			0.70710700750351
-			-0.70710700750351
+			0.707107
+			-0.707107
 		]
 		scl = [
-			1.42998695373535
+			1.429987
 			1
 			1
 		]
@@ -231159,38 +230876,6 @@ units = [
 		]
 		scl = [
 			4.37457513809204
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			ledge_id = "113a73c2-3494-4f72-9d327328584cf49b"
-			smart_object_id = "dd29252c-2c7c-5950-a015-5e5c48e1fa38"
-		}
-		id = "dd29252c-2c7c-5950-a015-5e5c48e1fa38"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_24"
-		pos = [
-			4.163489818573
-			24.1741600036621
-			4.43707895278931
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1.42998802661896
 			1
 			1
 		]
@@ -231749,18 +231434,18 @@ units = [
 		}
 		name = "climb_unit_edge_41"
 		pos = [
-			2.20806312561035
-			26.6255435943604
-			8.34875392913818
+			2.364286
+			26.819746
+			8.348754
 		]
 		rot = [
 			0
 			0
-			0.70710700750351
-			-0.70710700750351
+			0.707107
+			-0.707107
 		]
 		scl = [
-			1.42998695373535
+			1.429987
 			1
 			1
 		]
@@ -232057,7 +231742,7 @@ units = [
 		}
 		data = {
 			ledge_id = "242f127d-d0e2-4238-bcf6b172718a3ddb"
-			smart_object_id = "242f127d-d0e2-4238-bcf6b172718a3ddb"
+			smart_object_id = "2eb50add-778c-5ccc-a72a-a7dad27f654d"
 		}
 		id = "2eb50add-778c-5ccc-a72a-a7dad27f654d"
 		lights = {
@@ -232067,18 +231752,18 @@ units = [
 		}
 		name = "climb_unit_edge_50"
 		pos = [
-			3.99425792694092
-			-26.9357280731201
-			4.5272798538208
+			4.002939
+			-27.230715
+			4.52728
 		]
 		rot = [
-			-0.706995964050293
-			-0.012491000816226
-			-0.00831100065261126
-			-0.707058012485504
+			-0.706996
+			-0.012491
+			-0.008311
+			-0.707058
 		]
 		scl = [
-			3.50253891944885
+			3.502539
 			1
 			1
 		]
@@ -232099,18 +231784,18 @@ units = [
 		}
 		name = "climb_unit_edge_51"
 		pos = [
-			9.25513362884521
-			-32.1469879150391
-			5.13838911056519
+			9.255134
+			-31.963156
+			5.138389
 		]
 		rot = [
-			0.380474001169205
-			0.0366559997200966
-			-0.0827339962124825
-			-0.920353949069977
+			0.380474
+			0.036656
+			-0.082734
+			-0.920354
 		]
 		scl = [
-			6.09587907791138
+			6.095879
 			1
 			1
 		]
@@ -232645,6 +232330,7 @@ units = [
 		}
 		data = {
 			ledge_id = "7e4ce7a6-59ac-45dc-80725a00a65c1f5a"
+			smart_object_id = "4ff42478-221f-5d5b-8c0e-3c02b847ffdc"
 		}
 		id = "4ff42478-221f-5d5b-8c0e-3c02b847ffdc"
 		lights = {
@@ -232654,18 +232340,18 @@ units = [
 		}
 		name = "climb_unit_edge_60"
 		pos = [
-			7.44247198104858
-			-11.3993787765503
-			2.07728099822998
+			7.221294
+			-11.651533
+			2.537926
 		]
 		rot = [
 			0
 			0
-			0.70710700750351
-			-0.70710700750351
+			0.707107
+			-0.707107
 		]
 		scl = [
-			0.868602991104126
+			0.868603
 			1
 			1
 		]
@@ -232894,7 +232580,7 @@ units = [
 		}
 		data = {
 			ledge_id = "4647ffec-8b7b-47d3-8cc380a8c8c71524"
-			smart_object_id = "4647ffec-8b7b-47d3-8cc380a8c8c71524"
+			smart_object_id = "031c4928-6bab-59d1-b50d-4b33d585191a"
 		}
 		id = "031c4928-6bab-59d1-b50d-4b33d585191a"
 		lights = {
@@ -232904,9 +232590,9 @@ units = [
 		}
 		name = "climb_unit_edge_66"
 		pos = [
-			7.85401630401611
-			45.3517608642578
-			4.28004503250122
+			7.854016
+			45.395008
+			5.303537
 		]
 		rot = [
 			0
@@ -232915,7 +232601,7 @@ units = [
 			-1
 		]
 		scl = [
-			1.09523701667786
+			1.095237
 			1
 			1
 		]
@@ -243474,7 +243160,7 @@ units = [
 		}
 		data = {
 			ledge_id = "a061c498-dac7-4b58-9e5df791a8569e63"
-			smart_object_id = "a061c498-dac7-4b58-9e5df791a8569e63"
+			smart_object_id = "93f2eedb-86f6-576d-b492-9e204e7f19b3"
 		}
 		id = "93f2eedb-86f6-576d-b492-9e204e7f19b3"
 		lights = {
@@ -243484,18 +243170,18 @@ units = [
 		}
 		name = "climb_unit_edge_73"
 		pos = [
-			-3.83683204650879
-			-17.9246654510498
-			4.56717491149902
+			-3.840345
+			-17.805292
+			4.567175
 		]
 		rot = [
-			-0.70702999830246
-			-0.0104010002687573
-			-0.0104010002687573
-			-0.70702999830246
+			-0.70703
+			-0.010401
+			-0.010401
+			-0.70703
 		]
 		scl = [
-			3.46702599525452
+			3.467026
 			1
 			1
 		]
@@ -244236,7 +243922,7 @@ units = [
 		}
 		data = {
 			ledge_id = "f9da90cf-fd61-4109-a31e4031f5c7a53d"
-			smart_object_id = "f9da90cf-fd61-4109-a31e4031f5c7a53d"
+			smart_object_id = "1a028730-8ec0-527a-bd75-3f6c4e4ec243"
 		}
 		id = "1a028730-8ec0-527a-bd75-3f6c4e4ec243"
 		lights = {
@@ -244246,18 +243932,18 @@ units = [
 		}
 		name = "climb_unit_edge_76"
 		pos = [
-			-0.492571026086807
-			-32.184642791748
-			14.965124130249
+			-0.492571
+			-32.29232
+			14.965124
 		]
 		rot = [
 			0
 			0
-			-0.377785980701447
-			-0.925892949104309
+			-0.377786
+			-0.925893
 		]
 		scl = [
-			1.65216505527496
+			1.652165
 			1
 			1
 		]
@@ -263406,7 +263092,7 @@ units = [
 		}
 		data = {
 			ledge_id = "eb0bc5c6-0cda-406e-9ab0fa0ba60e89e3"
-			smart_object_id = "eb0bc5c6-0cda-406e-9ab0fa0ba60e89e3"
+			smart_object_id = "617638cf-7bd4-5102-8841-d870e1e38447"
 		}
 		id = "617638cf-7bd4-5102-8841-d870e1e38447"
 		lights = {
@@ -263416,18 +263102,18 @@ units = [
 		}
 		name = "climb_unit_edge_61"
 		pos = [
-			-4.04183006286621
-			-15.588942527771
-			12.6334018707275
+			-2.705366
+			-15.376505
+			12.706355
 		]
 		rot = [
-			-0.299187988042831
-			-0.298574000597
-			-0.640825092792511
-			-0.640846073627472
+			-0.299188
+			-0.298574
+			-0.640825
+			-0.640846
 		]
 		scl = [
-			5.43499994277954
+			5.435
 			1
 			1
 		]
@@ -267397,37 +267083,6 @@ units = [
 			1
 		]
 		type = "units/spawners/spawner_invis_directional"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			smart_object_id = "64717928-f98b-4a6f-8287073c0376c875"
-		}
-		id = "ae3a1294-92f7-5cb8-941f-a5dda121814e"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_85"
-		pos = [
-			-5.76089000701904
-			-28.1978530883789
-			19.0254898071289
-		]
-		rot = [
-			-0.146447002887726
-			0.353553026914597
-			-0.353553026914597
-			-0.853553056716919
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
 	}
 	{
 		cameras = {
@@ -273772,38 +273427,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			ledge_id = "27acac11-40f3-4b4a-9c5ad06e7970a63d"
-			smart_object_id = "eaecc583-5357-4000-903171779a59e556"
-		}
-		id = "e8c0a002-c89a-516f-84ec-c1d281d3f3ef"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_13"
-		pos = [
-			-20.0679378509521
-			15.2858514785767
-			2.66537499427795
-		]
-		rot = [
-			0.0537599995732307
-			0.147730991244316
-			0.912548959255219
-			0.37754300236702
-		]
-		scl = [
-			4.57237195968628
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
 		}
 		id = "49edb2ce-6de5-5337-aa09-81d767a6d902"
 		lights = {
@@ -279284,100 +278907,6 @@ units = [
 		}
 		data = {
 		}
-		id = "4ed68927-f73c-5aba-8b0c-96f490cdfb64"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "seedpoint_48"
-		pos = [
-			4.5
-			-37
-			2.22000002861023
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/gwnav/units/seedpoint/seedpoint"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			ledge_id = "673dc705-f1e9-4b57-aaf535d214b96e12"
-			smart_object_id = "3f2136b2-3108-438d-9eb427e7be84905c"
-		}
-		id = "b7639db4-1d3c-5d2e-a398-28ac984c6d21"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_14"
-		pos = [
-			3.85765600204468
-			-33.8674507141113
-			2.03661394119263
-		]
-		rot = [
-			0
-			0
-			0
-			-1
-		]
-		scl = [
-			0.529356002807617
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			ledge_id = "673dc705-f1e9-4b57-aaf535d214b96e12"
-			smart_object_id = "48aec6fa-476b-4134-8bf9124480ecee26"
-		}
-		id = "ca9d90f8-e9cf-5bec-9173-7096888e7ecc"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_53"
-		pos = [
-			4.61467790603638
-			-40.1872215270996
-			2.31466698646545
-		]
-		rot = [
-			0
-			0
-			-0.0537090003490448
-			-0.998557031154633
-		]
-		scl = [
-			0.57592099905014
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "d3bf9379-4929-54b9-b4dc-c4a0d520c829"
 		lights = {
 		}
@@ -279470,7 +278999,7 @@ units = [
 		}
 		data = {
 			ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-			smart_object_id = "b2a40e9c-57e4-4908-925630e5283fd6a4"
+			smart_object_id = "3ab3edcd-6282-5f53-856b-d6bf03c187d1"
 		}
 		id = "3ab3edcd-6282-5f53-856b-d6bf03c187d1"
 		lights = {
@@ -279480,9 +279009,9 @@ units = [
 		}
 		name = "climb_unit_edge_86"
 		pos = [
-			8.58251953125
-			-26.3711490631104
-			1.19638895988464
+			8.701975
+			-26.371149
+			1.196389
 		]
 		rot = [
 			-0.5
@@ -279491,7 +279020,7 @@ units = [
 			-0.5
 		]
 		scl = [
-			0.526419997215271
+			0.52642
 			1
 			1
 		]
@@ -279544,18 +279073,18 @@ units = [
 		}
 		name = "climb_unit_edge_88"
 		pos = [
-			6.99991798400879
-			-28.0084667205811
-			0.419379979372025
+			6.800527
+			-28.008467
+			0.41938
 		]
 		rot = [
-			0.510617971420288
-			0.489151030778885
-			0.510618984699249
-			0.489151030778885
+			0.510618
+			0.489151
+			0.510619
+			0.489151
 		]
 		scl = [
-			0.526419997215271
+			0.52642
 			1
 			1
 		]
@@ -279577,7 +279106,7 @@ units = [
 		name = "climb_unit_edge_89"
 		pos = [
 			7.435978
-			-28.827326
+			-28.6476
 			0.384197
 		]
 		rot = [
@@ -279588,70 +279117,6 @@ units = [
 		]
 		scl = [
 			0.52642
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-			smart_object_id = "878d90b7-ca0c-50b8-9658-b7367e0d03f6"
-		}
-		id = "878d90b7-ca0c-50b8-9658-b7367e0d03f6"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_90"
-		pos = [
-			6.338583
-			-28.149786
-			0.480671
-		]
-		rot = [
-			0.510618
-			0.489151
-			0.510619
-			0.489151
-		]
-		scl = [
-			0.52642
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
-			ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
-			smart_object_id = "43c703ac-0ea1-4b13-821d28f748a6b77c"
-		}
-		id = "1ab2da26-2dfc-566e-8088-33bb8fb1d7ff"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_91"
-		pos = [
-			7.03233814239502
-			-26.3711490631104
-			1.19638895988464
-		]
-		rot = [
-			-0.5
-			-0.5
-			-0.5
-			-0.5
-		]
-		scl = [
-			0.526419997215271
 			1
 			1
 		]
@@ -297148,36 +296613,6 @@ units = [
 		cameras = {
 		}
 		data = {
-		}
-		id = "5b09b226-da5b-5282-bea1-738f8da681e5"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_92"
-		pos = [
-			-20.4142036437988
-			16.4015426635742
-			0.523086965084076
-		]
-		rot = [
-			-0.0129869999364018
-			-0.0455399975180626
-			0.924136936664581
-			0.379114001989365
-		]
-		scl = [
-			0.585352003574371
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			smart_object_id = "2c441681-d752-566c-b2bf-268b4d0c6c65"
 		}
 		id = "2c441681-d752-566c-b2bf-268b4d0c6c65"
@@ -302025,37 +301460,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "418eb120-3693-438a-bb40832210ac16f1"
-		}
-		id = "7acc4e63-6adf-5506-bcf8-9c6f5cf1b28d"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_96"
-		pos = [
-			0
-			-15.5
-			0.241691008210182
-		]
-		rot = [
-			0
-			0
-			0.0418779924511909
-			-0.99912303686142
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			smart_object_id = "83977af3-1040-5250-bc40-85209b2b43d4"
 		}
 		id = "83977af3-1040-5250-bc40-85209b2b43d4"
@@ -302212,7 +301616,7 @@ units = [
 		}
 		data = {
 			ledge_id = "241ab191-a54e-481d-bd248d3d17747f7d"
-			smart_object_id = "241ab191-a54e-481d-bd248d3d17747f7d"
+			smart_object_id = "e7779e1b-43b6-582e-aab6-1700264e50c6"
 		}
 		id = "e7779e1b-43b6-582e-aab6-1700264e50c6"
 		lights = {
@@ -302222,18 +301626,18 @@ units = [
 		}
 		name = "climb_unit_edge_99"
 		pos = [
-			-7.93236970901489
-			30.5864276885986
-			13.2071704864502
+			-7.821739
+			30.48278
+			13.20717
 		]
 		rot = [
-			0.00767700001597404
-			-0.000112999994598795
-			0.982514977455139
-			-0.186023995280266
+			0.007677
+			-0.000113
+			0.982515
+			-0.186024
 		]
 		scl = [
-			1.78510200977325
+			1.785102
 			1
 			1
 		]
@@ -305184,18 +304588,18 @@ units = [
 		}
 		name = "climb_unit_edge_109"
 		pos = [
-			-12.3873157501221
-			26.6125259399414
-			9.00712966918945
+			-12.403662
+			26.717505
+			8.784451
 		]
 		rot = [
 			0
 			0
-			-0.077163003385067
-			-0.997018039226532
+			-0.077163
+			-0.997018
 		]
 		scl = [
-			2.68002200126648
+			2.680022
 			1
 			1
 		]
@@ -309337,7 +308741,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "17d76891-6c1d-4bf5-8cb30c17655647aa"
+			smart_object_id = "29679819-4ef9-502b-b281-6d46168a1d6d"
 		}
 		id = "29679819-4ef9-502b-b281-6d46168a1d6d"
 		lights = {
@@ -309347,18 +308751,18 @@ units = [
 		}
 		name = "climb_unit_edge_116"
 		pos = [
-			-15.638053894043
-			24.311466217041
-			8.5587329864502
+			-15.77359
+			24.174109
+			8.558733
 		]
 		rot = [
 			0
 			0
-			-0.749311029911041
-			-0.662218987941742
+			-0.749311
+			-0.662219
 		]
 		scl = [
-			1.9545750617981
+			1.954575
 			1
 			1
 		]
@@ -309440,15 +308844,15 @@ units = [
 		}
 		name = "climb_unit_edge_119"
 		pos = [
-			9.54675388336182
-			-1.83167290687561
-			4.36899995803833
+			9.429569
+			-1.961248
+			4.369
 		]
 		rot = [
 			0
 			0
-			-0.60513299703598
-			-0.79612398147583
+			-0.605133
+			-0.796124
 		]
 		scl = [
 			1
@@ -309461,7 +308865,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "f79123fd-9788-4706-acbd9b5248460989"
+			smart_object_id = "596e4bc7-b8be-5568-99ba-34ab1f73a3df"
 		}
 		id = "596e4bc7-b8be-5568-99ba-34ab1f73a3df"
 		lights = {
@@ -309471,15 +308875,15 @@ units = [
 		}
 		name = "climb_unit_edge_120"
 		pos = [
-			8.17868900299072
-			-2.75241494178772
-			4.23299980163574
+			7.870053
+			-2.354522
+			4.233
 		]
 		rot = [
 			0
 			0
-			-0.323917031288147
-			-0.94608598947525
+			-0.323917
+			-0.946086
 		]
 		scl = [
 			1
@@ -317532,7 +316936,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "df16cf7a-4b75-4a4b-a25d-d050b39aeb74"
+			smart_object_id = "aa846f42-660b-56fb-bcb8-2a4504115f10"
 		}
 		id = "aa846f42-660b-56fb-bcb8-2a4504115f10"
 		lights = {
@@ -317542,15 +316946,15 @@ units = [
 		}
 		name = "climb_unit_edge_139"
 		pos = [
-			20.8433170318604
-			11.7926292419434
-			0.483636021614075
+			20.484068
+			11.557581
+			0.483636
 		]
 		rot = [
 			0
 			0
-			-0.28565502166748
-			-0.958332002162933
+			-0.285655
+			-0.958332
 		]
 		scl = [
 			1
@@ -318664,6 +318068,98 @@ units = [
 			1
 		]
 		type = "units/props/inn/props_generic_bottle_06"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			ledge_id = "368adef2-744c-46f2-96aadc8d777282ae"
+			smart_object_id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
+		}
+		id = "aa73cbc0-bb2e-5c31-ba9d-901da1e987be"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_7"
+		pos = [
+			7.220083
+			-26.301508
+			1.976979
+		]
+		rot = [
+			-0.706868
+			-0.018395
+			-0.018395
+			-0.706867
+		]
+		scl = [
+			1.126477
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "fe389467-fb77-4485-9823-0f3a2785efea"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "seedpoint_012"
+		pos = [
+			-4.630512
+			-12.516819
+			14.592319
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "core/gwnav/units/seedpoint/seedpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "b4e501ad-b7b3-4381-a556-4d710d0c9fe0"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "seedpoint_018"
+		pos = [
+			28.233393
+			-23
+			14.468094
+		]
+		rot = [
+			0
+			0
+			0
+			-1
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "core/gwnav/units/seedpoint/seedpoint"
 	}
 	{
 		cameras = {

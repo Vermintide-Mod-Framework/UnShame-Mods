@@ -10,6 +10,7 @@ Since the upload of 2026-12-23.
 
 - The ground has its original textures in the right places. Moss, dirt and wet patches show between the cobblestones.
 - The sound inside the houses plays. It was silent before.
+- Enemies can climb up and jump down in more places.
 
 ### Waterfront
 
