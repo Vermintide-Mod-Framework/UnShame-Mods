@@ -2,6 +2,7 @@
 -- wheat_and_chaff.lua adds them to its suite.
 
 local mod = get_mod("mini_missions_v1_port")
+local wins = mod:dofile("scripts/mods/mini_missions_v1_port/tests/wins")
 
 local tests = {}
 
@@ -164,31 +165,6 @@ function tests.cancelled_skill_keeps_sack(career_name)
 	end
 end
 
--- Wins the level as the coach does, but the game isn't really won and no achievement is counted. Returns the ids of the
--- achievements that would have been.
-local function achievements_of_a_win(t, level)
-	local ids = {}
-
-	t.on_main_thread(function ()
-		local game_mode = Managers.state.game_mode:game_mode()
-
-		game_mode.complete_level = function () end
-		game_mode.trigger_end_level_area_events = function () end
-		level.increment_achievement = function (_, id)
-			ids[#ids + 1] = id
-		end
-
-		Managers.state.game_mode:complete_level()
-
-		-- Without these the objects use their class's own functions again
-		game_mode.complete_level = nil
-		game_mode.trigger_end_level_area_events = nil
-		level.increment_achievement = nil
-	end)
-
-	return table.concat(ids, ", ")
-end
-
 -- Checks that a win counts Special Delivery after six throws, which is one for each sack, and doesn't after a seventh. The
 -- suites run on Legend, so a win counts for Champion and Legend.
 function tests.special_delivery(level)
@@ -218,7 +194,7 @@ function tests.special_delivery(level)
 			end
 		end
 
-		local ids = achievements_of_a_win(t, level)
+		local ids = wins.achievements_of_a_win(t, level)
 
 		t.expect(ids == "special_delivery_champion, special_delivery_legend",
 			"after six throws a win on Legend counted: %s", ids == "" and "nothing" or ids)
@@ -227,7 +203,7 @@ function tests.special_delivery(level)
 			return
 		end
 
-		ids = achievements_of_a_win(t, level)
+		ids = wins.achievements_of_a_win(t, level)
 
 		t.expect(ids == "", "after a seventh throw a win counted: %s", ids)
 	end

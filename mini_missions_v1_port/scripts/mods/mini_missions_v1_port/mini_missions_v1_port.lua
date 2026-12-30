@@ -172,15 +172,27 @@ mod:hook_safe("ProjectileSystem", "rpc_spawn_pickup_projectile_limited", functio
 	end
 end)
 
+-- Black Powder's High As A Kite is Vermintide 1's, for winning without killing a Rat Ogre.
+
+-- Whether a Rat Ogre has died in this level. As in Vermintide 1, it doesn't matter what killed it.
+local a_rat_ogre_died = false
+
+mod:hook_safe("GameModeManager", "ai_killed", function (self, killed_unit, killer_unit, death_data)
+	if death_data.breed.name == "skaven_rat_ogre" then
+		a_rat_ogre_died = true
+	end
+end)
+
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "enter" then
 		a_patrol_went_for_a_player = false
 		sacks_let_go = 0
+		a_rat_ogre_died = false
 	end
 end
 
--- When the players win, the host counts None the Wiser if no patrol went for a player, and Special Delivery if no sack
--- was dropped
+-- When the players win, the host counts None the Wiser if no patrol went for a player, Special Delivery if no sack was
+-- dropped, and High As A Kite if no Rat Ogre died
 mod:hook_safe("GameModeManager", "complete_level", function (self)
 	local level_key = self:level_key()
 
@@ -188,6 +200,8 @@ mod:hook_safe("GameModeManager", "complete_level", function (self)
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
 	elseif level_key == levels.wheat_and_chaff.key and sacks_let_go <= SACKS_TO_DELIVER then
 		increment_difficulty_achievements(levels.wheat_and_chaff, "special_delivery")
+	elseif level_key == levels.black_powder.key and not a_rat_ogre_died then
+		increment_difficulty_achievements(levels.black_powder, "high_as_a_kite")
 	end
 end)
 
@@ -279,6 +293,7 @@ mod.on_all_mods_loaded = function ()
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/well_watch")(dev_tools.test_runner, well_watch.key)
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/waterfront")(dev_tools.test_runner, levels.waterfront.key)
 		mod:dofile("scripts/mods/mini_missions_v1_port/tests/wheat_and_chaff")(dev_tools.test_runner, levels.wheat_and_chaff)
+		mod:dofile("scripts/mods/mini_missions_v1_port/tests/black_powder")(dev_tools.test_runner, levels.black_powder)
 		-- Commands for testing the levels alone
 		mod:dofile("scripts/mods/mini_missions_v1_port/dev_commands")(levels.waterfront.key)
 	end

@@ -186,6 +186,19 @@ local texts = {
 	achievement_vt1_special_delivery_description = {
 		en = "Deliver all sacks to the wagon without dropping them once on Wheat and Chaff.",
 	},
+	-- Black Powder's achievements, Vermintide 1's "High As A Kite", one for each difficulty
+	achievement_vt1_high_as_a_kite_champion = {
+		en = "High As A Kite (Champion)",
+	},
+	achievement_vt1_high_as_a_kite_legend = {
+		en = "High As A Kite (Legend)",
+	},
+	achievement_vt1_high_as_a_kite_cataclysm = {
+		en = "High As A Kite (Cataclysm)",
+	},
+	achievement_vt1_high_as_a_kite_description = {
+		en = "Complete Black Powder without killing a Rat Ogre.",
+	},
 	-- Man the Ramparts' name, and Lohner's briefing as its description
 	level_man_the_ramparts = {
 		en = "Man the Ramparts",

@@ -1120,6 +1120,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   (2026-12-30). When a player is made to drop a keg (`explosive_barrel_objective`), the game spawns an ordinary
   `explosive_barrel`, also when they're downed. The boat takes both, and both count as the spawner's barrel.
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
+- `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
+  spawned Rat Ogre. `tests/wins.lua` has the stand-in for a win, which it shares with `tests/sacks.lua`.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.
 - There are two locations with their names.
@@ -1424,6 +1426,17 @@ them Onslaught's, and the changes from those are below. The level has no random 
   drop.
 - Vermintide 2 spawns the sacks with the same RPC, but its missions have no such counter. The host counts in Lua and
   checks the count on the win. The count is cleared when a level starts.
+
+### High As A Kite
+
+- These are Vermintide 1's "High As A Kite (Nightmare)" and "(Cataclysm)", named for Champion, Legend and Cataclysm here
+  (2026-12-30). Its description is "Complete Black Powder without killing the Rat Ogre." (from its Steam achievements).
+  The event has two here, so it says "a Rat Ogre".
+- Vermintide 1 counted one when the game was won on its difficulty or higher and the hidden
+  `black_powder_dont_kill_rat_ogre` mission's counter was 0. Any Rat Ogre's death raised the counter, whatever killed it
+  (`death_reactions.lua`).
+- The mod notes a Rat Ogre's death in `GameModeManager.ai_killed`, which the game calls for every enemy that dies, and
+  the host checks it on the win. The note is cleared when a level starts.
 
 ## Briefings
 
