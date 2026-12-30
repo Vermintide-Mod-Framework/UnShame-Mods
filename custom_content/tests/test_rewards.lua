@@ -220,19 +220,51 @@ local function entry(id)
 	}
 end
 
-test("a mod's own icon has a material to be drawn with once claimed, and a game icon keeps its own", function ()
+-- Makes the book's entries for the two rewards, with the materials its renderer has by name. Returns the hat icon's
+-- atlas settings.
+local function hat_icon_in_book(hat_icon, materials)
 	level_in_book()
+	UIAtlasHelper._ui_atlas_settings.hat_icon = hat_icon
 
-	local atlas = UIAtlasHelper._ui_atlas_settings
-
-	atlas.hat_icon = { masked_material_name = "my_atlas_masked" }
-	atlas.coat_icon = { masked_material_name = "game_masked", masked_saturated_material_name = "game_saturated" }
 	game.hook("_create_entries")({
+		ui_renderer = { gui = materials },
 		_achievement_widgets = { entry("my_mod_my_level_hat"), entry("my_mod_my_level_coat") },
 	})
 
-	expect_equal(atlas.hat_icon.masked_saturated_material_name, "my_atlas_masked")
-	expect_equal(atlas.coat_icon.masked_saturated_material_name, "game_saturated")
+	return hat_icon
+end
+
+test("a mod's own icon is drawn with its masked material, also once claimed", function ()
+	local icon = hat_icon_in_book({ material_name = "atlas", masked_material_name = "atlas_masked" },
+		{ atlas = {}, atlas_masked = {} })
+
+	expect_equal(icon.masked_material_name, "atlas_masked")
+	expect_equal(icon.masked_saturated_material_name, "atlas_masked")
+end)
+
+test("a mod's own icon without a masked material is drawn with the only one it has", function ()
+	local without_name = hat_icon_in_book({ material_name = "atlas" }, { atlas = {} })
+
+	expect_equal(without_name.masked_material_name, "atlas")
+	expect_equal(without_name.masked_saturated_material_name, "atlas")
+end)
+
+test("a mod's own icon whose masked material doesn't exist is drawn with the only one it has", function ()
+	local icon = hat_icon_in_book({ material_name = "atlas", masked_material_name = "atlas_masked" }, { atlas = {} })
+
+	expect_equal(icon.masked_material_name, "atlas")
+	expect_equal(icon.masked_saturated_material_name, "atlas")
+end)
+
+test("a game icon keeps its materials", function ()
+	local icon = hat_icon_in_book({
+		material_name = "game",
+		masked_material_name = "game_masked",
+		masked_saturated_material_name = "game_saturated",
+	}, { game = {}, game_masked = {}, game_saturated = {} })
+
+	expect_equal(icon.masked_material_name, "game_masked")
+	expect_equal(icon.masked_saturated_material_name, "game_saturated")
 end)
 
 test("the book's entries show a reward, and hide the slot without one", function ()
@@ -241,7 +273,10 @@ test("the book's entries show a reward, and hide the slot without one", function
 	local with_reward = entry("my_mod_my_level_hat")
 	local without_reward = entry("my_mod_my_level_plain")
 
-	game.hook("_create_entries")({ _achievement_widgets = { with_reward, without_reward } })
+	game.hook("_create_entries")({
+		ui_renderer = { gui = {} },
+		_achievement_widgets = { with_reward, without_reward },
+	})
 
 	expect_equal(with_reward.content.reward_icon, "hat_icon")
 	expect_equal(with_reward.content.reward_icon_background, "icon_bg_exotic")

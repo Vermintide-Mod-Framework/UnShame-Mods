@@ -859,8 +859,11 @@ statistic the book reads.
 - The entry shows the reward's icon and background, and the game's item tooltip for it.
 - That tooltip shows an item's `information_text` only for some of the game's item types. So its drawing is hooked
   (`UITooltipPasses.item_information_text`), and a custom reward's is drawn as a portrait frame's, whatever its type.
-- A mod's own icon needs nothing made for the reward. It has to be in a VMF atlas (`custom_atlas`) with a `size` and a
-  masked material, and the atlas's material has to be injected into `ingame_ui`, whose renderer draws the book.
+- A mod's own icon needs nothing made for the reward. It has to be in a VMF atlas (`custom_atlas`) with a `size`, and
+  the atlas's material has to be injected into `ingame_ui`, whose renderer draws the book.
+- The book draws icons masked, and drawing with a missing material crashes. So as the entries are made, this mod looks
+  for the atlas's masked material in the book's renderer (`Gui.material`), as for the lobby browser's small pictures.
+  An icon without it is drawn unmasked, past the list's edge.
 - The game draws a claimed reward's icon with its atlas's masked saturated material. VMF has no way to give one. So
   this mod uses the atlas's masked material then, and a mod's own icon keeps its colours once claimed.
 - `item_type` shouldn't be a type of the game's that needs more than these fields, such as `weapon_skin`, `deed` or

@@ -233,21 +233,26 @@ local function category_indices(book, level_key)
 	return category_index, part_index
 end
 
--- The game draws a claimed reward's icon with its atlas's masked saturated material. VMF's custom atlases don't have
--- one, so a mod's own icon is drawn with the masked material then too, as before it was claimed.
-local function add_claimed_icon_material(icon)
+-- The book draws a reward's icon with its atlas's masked material, and a claimed one's with the masked saturated one.
+-- A mod's own atlas can have no masked material, and drawing with a missing material crashes. Its icon is then drawn
+-- unmasked, past the list's edge. VMF's atlases have no masked saturated material, so a claimed one looks as before.
+local function add_missing_icon_materials(gui, icon)
 	local settings = UIAtlasHelper.has_atlas_settings_by_texture_name(icon)
 		and UIAtlasHelper.get_atlas_settings_by_texture_name(icon)
 
-	if settings and not settings.masked_saturated_material_name then
-		settings.masked_saturated_material_name = settings.masked_material_name
+	if not settings then
+		return
 	end
+
+	if not settings.masked_material_name or not Gui.material(gui, settings.masked_material_name) then
+		settings.masked_material_name = settings.material_name
+	end
+
+	settings.masked_saturated_material_name = settings.masked_saturated_material_name or settings.masked_material_name
 end
 
 -- Shows an achievement's reward in its entry, as the game shows its own. The item is only for the tooltip.
 local function show_reward(content, reward)
-	add_claimed_icon_material(reward.inventory_icon)
-
 	content.reward_icon = reward.inventory_icon
 	content.reward_icon_background = UISettings.item_rarity_textures[reward.rarity]
 	content.reward_item = {
@@ -386,6 +391,7 @@ function QuestBook.new()
 				end
 
 				if achievement.reward then
+					add_missing_icon_materials(self.ui_renderer.gui, achievement.reward.inventory_icon)
 					show_reward(content, achievement.reward)
 				else
 					for _, style_id in ipairs(REWARD_STYLES) do
