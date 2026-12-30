@@ -15,7 +15,7 @@ return {
 	dialogue = mod:dofile("levels/mini_missions_v1_port/black_powder/dialogue"),
 
 	-- true keeps the level off the map
-	hidden = true,
+	hidden = false,
 	-- The text id of the level's row on the map. Without it, the row is named after the mod.
 	-- group = "my_group",
 	-- Sorts the levels in a row: Vermintide 1's map order
