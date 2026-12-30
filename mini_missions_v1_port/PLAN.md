@@ -66,9 +66,8 @@ changed there since.
 
 ## Black Powder
 
-- [ ] Olesya, the ferry lady, never appears on the boat, so her two lines are silent. Vermintide 1 plays
-  `nfl_objective_getaway_bridge_orders` and `nfl_objective_getaway_bridge_done`. She has to spawn on
-  `prop_ferry_lady_boat_1` and speak both, with their audio and subtitles.
+- [ ] For the user in the game: Olesya stands on the boat, moves with it, waves, and speaks with subtitles when the
+  players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their
   ground more than 12 m below, which is too far for the generator. Fix or delete them.
 - [ ] Run `/test black_powder`, which checks High As A Kite. It hasn't run yet.
