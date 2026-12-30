@@ -1303,7 +1303,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
     the same screenshot.
   - Wheat and Chaff's is the user's screenshot of the view in Vermintide 1's picture,
     `tools/loading_screen_wheat_and_chaff_source.webp`, made as Waterfront's (2026-12-30). So is its lobby browser
-    picture. The small pines in it are Vermintide 1's, from before the trees became Vermintide 2's.
+    picture.
   - Black Powder's is made the same way from `tools/loading_screen_black_powder_source.webp` (2026-12-30), and so is its
     lobby browser picture.
 - `music_won_state = "won_boat"` (Waterfront and Black Powder in Vermintide 1) is left out. Vermintide 2's music has no
