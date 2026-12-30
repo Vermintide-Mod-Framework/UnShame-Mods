@@ -214278,7 +214278,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 4.338757
+			InterestPointDistance = 4.66337
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -214287,19 +214287,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = -117.762726
-				Y = 41.963161
-				Z = 89.211639
+				X = -23.054441
+				Y = 66.772202
+				Z = 77.46241
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.9929
-				X = -0.030688
-				Y = 0.00355
-				Z = 0.114871
+				W = -0.89892
+				X = 0.068097
+				Y = -0.032692
+				Z = 0.431552
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.44415
+			TranslationSpeed = 0.4441
 		}
 	}
 	Triggers = [
@@ -281161,18 +281161,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -6.75
-				Y = -26.75
-				Z = 85.5157012939453
+				X = -6.604918
+				Y = -26.857271
+				Z = 85.582314
 			}
 			Rot = {
-				W = -0.871984958648682
+				W = -0.892895
 				X = 0
 				Y = 0
-				Z = -0.48953303694725
+				Z = -0.450265
 			}
 			Scl = {
-				X = 1.77318501472473
+				X = 1.773185
 				Y = 1
 				Z = 1
 			}
@@ -346149,7 +346149,7 @@ editor_metadata = {
 			Pos = {
 				X = -12.5
 				Y = -23.5
-				Z = 87.5718994140625
+				Z = 86.743652
 			}
 			Rot = {
 				W = -1
@@ -346708,15 +346708,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -54.5
-				Y = 119.75
-				Z = 92.6070022583008
+				X = -56.153679
+				Y = 119.286438
+				Z = 92.607002
 			}
 			Rot = {
-				W = -0.60418701171875
+				W = -0.604187
 				X = 0
 				Y = 0
-				Z = -0.796842932701111
+				Z = -0.796843
 			}
 			Scl = {
 				X = 1
@@ -347308,15 +347308,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = -94.7437133789063
-				Y = 78.5927886962891
-				Z = 82.8460235595703
+				X = -94.881767
+				Y = 78.411575
+				Z = 82.737183
 			}
 			Rot = {
-				W = 0.324468016624451
-				X = 0.00624299980700016
-				Y = 0.0495009981095791
-				Z = 0.944580018520355
+				W = 0.324468
+				X = 0.006243
+				Y = 0.049501
+				Z = 0.94458
 			}
 			Scl = {
 				X = 1
@@ -365250,6 +365250,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
 		{
@@ -365288,6 +365290,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "f2eb882b-9a46-4dd4-943f-f948b2c23687"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -365328,6 +365332,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "16a23920-5c76-58e0-978f-731af2dbd59b"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365366,6 +365372,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "6710c6fd-3e74-569c-9b15-74e6ca5e6327"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -365406,6 +365414,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "5f143025-b3b1-484c-9fe7-2e3692a33633"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365445,6 +365455,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "f62b9c09-4ad5-43f6-8615-a7c0450f0de2"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365482,6 +365494,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
@@ -365522,6 +365536,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "397102c5-8184-5a8f-a91e-c76636ecb059"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365560,6 +365576,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "13edbfe8-463d-5c13-a1d4-d9f9693e2479"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -365600,6 +365618,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "bf108197-a3ee-5da9-989d-15fbf050e950"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365638,6 +365658,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "73e758df-dd58-452e-ace8-114031095466"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -365678,6 +365700,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "f1f42ec9-8fc4-4f16-883c-031fcb3bf767"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365716,6 +365740,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "23aae224-5529-41e7-9025-15c7d6b5df48"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -365756,6 +365782,8 @@ editor_metadata = {
 			ScriptData = {
 				terror_event_id = "botleft"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/spawners/spawner_invis_directional"
 		}
 		{
@@ -365795,6 +365823,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "1a10c1b6-1239-415e-a205-9cac7f11b345"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -365833,6 +365863,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "8b3e85eb-4e08-5ed0-833f-7842ed371443"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -644541,18 +644573,18 @@ units = [
 		}
 		name = "climb_unit_edge_388"
 		pos = [
-			-6.75
-			-26.75
-			85.5157012939453
+			-6.604918
+			-26.857271
+			85.582314
 		]
 		rot = [
 			0
 			0
-			-0.48953303694725
-			-0.871984958648682
+			-0.450265
+			-0.892895
 		]
 		scl = [
-			1.77318501472473
+			1.773185
 			1
 			1
 		]
@@ -693382,7 +693414,7 @@ units = [
 		pos = [
 			-12.5
 			-23.5
-			87.5718994140625
+			86.743652
 		]
 		rot = [
 			0
@@ -693801,15 +693833,15 @@ units = [
 		}
 		name = "spawner_invis_directional_vt1_3403"
 		pos = [
-			-54.5
-			119.75
-			92.6070022583008
+			-56.153679
+			119.286438
+			92.607002
 		]
 		rot = [
 			0
 			0
-			-0.796842932701111
-			-0.60418701171875
+			-0.796843
+			-0.604187
 		]
 		scl = [
 			1
@@ -694251,15 +694283,15 @@ units = [
 		}
 		name = "spawner_invis_wall_climb_20_vt1_3418"
 		pos = [
-			-94.7437133789063
-			78.5927886962891
-			82.8460235595703
+			-94.881767
+			78.411575
+			82.737183
 		]
 		rot = [
-			0.00624299980700016
-			0.0495009981095791
-			0.944580018520355
-			0.324468016624451
+			0.006243
+			0.049501
+			0.94458
+			0.324468
 		]
 		scl = [
 			1
