@@ -7,6 +7,13 @@ if not levels then
 	return
 end
 
+-- Says in chat when one of the testing level's rewards is claimed. The rewards give nothing.
+for _, id in ipairs({ "reward", "frame_reward", "small_reward" }) do
+	levels.testing_level:on_reward_claimed(id, function ()
+		mod:echo("Claimed the reward of '%s'.", id)
+	end)
+end
+
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages, and fake achievements for
 -- checking Okri's Challenges and the mission panel's Challenges button. They all load the testing level.
 local TESTING_LEVEL = levels.testing_level.definition.level_settings.level_name
