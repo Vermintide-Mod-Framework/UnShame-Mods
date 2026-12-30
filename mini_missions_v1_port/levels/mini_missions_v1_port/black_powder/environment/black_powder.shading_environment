@@ -57,12 +57,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.036
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.007
-				0.1
+				0.0055
+				0.3
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -79,7 +79,7 @@ settings = {
 			fog_color = [
 				0.213097
 				0.232732
-				0.225477
+				0.234496
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -158,9 +158,9 @@ settings = {
 			skydome_intensity = 2.117
 			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
-				0.0351285
-				0.0498458
-				0.0327551
+				0.0386414
+				0.0548304
+				0.0381924
 			]
 			skydome_u_offset = 0
 			ssm_center = [
@@ -226,10 +226,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 8.403
+			volumetric_ambient_multiplier = 11.34
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.4057
+			volumetric_global_light_multiplier = 0.284
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -297,12 +297,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.036
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.007
-				0.1
+				0.0055
+				0.3
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -319,7 +319,7 @@ settings = {
 			fog_color = [
 				0.218768
 				0.275264
-				0.180306
+				0.187518
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -398,9 +398,9 @@ settings = {
 			skydome_intensity = 1.079
 			skydome_map = "levels/mini_missions_v1_port/environment/textures/skydome_map_3493e283"
 			skydome_tint_color = [
-				0.187174
-				0.343715
-				0.145683
+				0.205891
+				0.378087
+				0.169866
 			]
 			skydome_u_offset = 0
 			ssm_center = [
@@ -466,10 +466,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 6.978
+			volumetric_ambient_multiplier = 9.42
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.02831
+			volumetric_global_light_multiplier = 0.01982
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.7
 			wind_amount = [
@@ -757,12 +757,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.036
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.007
-				0.1
+				0.0055
+				0.3
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -779,7 +779,7 @@ settings = {
 			fog_color = [
 				0.213097
 				0.232732
-				0.225477
+				0.234496
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -858,9 +858,9 @@ settings = {
 			skydome_intensity = 2.117
 			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
-				0.0351285
-				0.0498458
-				0.0327551
+				0.0386414
+				0.0548304
+				0.0381924
 			]
 			skydome_u_offset = 0
 			ssm_center = [
@@ -926,10 +926,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 8.403
+			volumetric_ambient_multiplier = 11.34
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.4057
+			volumetric_global_light_multiplier = 0.284
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
@@ -997,12 +997,12 @@ settings = {
 			dof_focal_region_start = 5
 			emissive_intensity = 0.15
 			emissive_particle_intensity = 0.3
-			exposure = 0.052
+			exposure = 0.036
 			eye_adaptation_enabled = 1
 			eye_adaptation_speed_min_max = [
 				2
-				0.007
-				0.1
+				0.0055
+				0.3
 			]
 			eye_adaptation_use_new = 1
 			eye_intensity = 0.5
@@ -1019,7 +1019,7 @@ settings = {
 			fog_color = [
 				0.207238
 				0.236096
-				0.223681
+				0.232628
 			]
 			fog_enabled = 1
 			global_diffuse_map = "levels/mini_missions_v1_port/black_powder/environment/textures/global_diffuse_map_d2892d1e"
@@ -1098,9 +1098,9 @@ settings = {
 			skydome_intensity = 1.903
 			skydome_map = "levels/mini_missions_v1_port/black_powder/environment/textures/skydome_map_with_clouds"
 			skydome_tint_color = [
-				0.0351285
-				0.0498458
-				0.0327551
+				0.0386414
+				0.0548304
+				0.0381924
 			]
 			skydome_u_offset = 0
 			ssm_center = [
@@ -1166,10 +1166,10 @@ settings = {
 				5
 				0.5
 			]
-			volumetric_ambient_multiplier = 11.84
+			volumetric_ambient_multiplier = 15.98
 			volumetric_distance = 256
 			volumetric_extinction = 0
-			volumetric_global_light_multiplier = 0.2505
+			volumetric_global_light_multiplier = 0.1753
 			volumetric_local_light_multiplier = 2
 			volumetric_phase = 0.4
 			wind_amount = [
