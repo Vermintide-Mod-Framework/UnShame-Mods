@@ -650,9 +650,13 @@ The Mod Page button:
     hasn't completed it to finish the level to complete it.
   - `time_limit` is in seconds, for one that the level's terror events time. `difficulty` is the easiest difficulty it
     counts on (see "Triggering them").
-  - `reward` is what the player can claim in the book once it's complete (see "Rewards"). It is a table with `name`,
-    `icon` and optionally `desc` and `rarity`. `name` and `desc` are text ids. `icon` is a texture of one of the game's
-    atlases. `rarity` is one of the game's, and picks the icon's background. Without one it is `plentiful`.
+  - `reward` is what the player can claim in the book once it's complete (see "Rewards"). It is a table with the fields
+    of the game's items (`ItemMasterList`), so a modder can copy them from one:
+    - `display_name` and `inventory_icon` are required. The icon is a texture of one of the game's atlases.
+    - `item_type`, `information_text` and `description` are optional text ids. `item_type` says what it is, as the
+      game's `frame` does with "Portrait Frame". It is "Reward" without one.
+    - `rarity` is one of the game's, and picks the icon's background and the name's colour. It is `plentiful` without
+      one.
 - vmb's levels keep the list in `achievements.lua`, which `level.lua` loads, so vmb's Toolcenter files can read it too.
 - `name`, `desc`, `icon`, `display_completion_ui` and `requirements` are named and work as the fields of the game's own
   achievement templates.
@@ -660,8 +664,8 @@ The Mod Page button:
 - A level can have any number of them.
 - If any of a level's achievements is wrong, an error says so and the level is added without them. An achievement is
   wrong when it has no id, an id twice, no name, a goal below 1 or not a whole number, a part without an id or a name,
-  a part id twice, or both a goal and parts. A reward without a name or an icon, or with a rarity the game doesn't have,
-  makes it wrong too.
+  a part id twice, or both a goal and parts. A reward without a `display_name` or an
+  `inventory_icon`, or with a rarity the game doesn't have, makes it wrong too.
 
 ### Keeping count
 
@@ -848,7 +852,11 @@ statistic the book reads.
 - A claim is saved (`Managers.backend:commit()`) before the level mod's function is called.
 - After the book has shown what the backend gave (`_setup_reward_presentation`), it shows the custom rewards in one
   pop-up.
-- The entry shows the reward's icon and background, and its name and description in a tooltip.
+- The entry shows the reward's icon and background, and the game's item tooltip for it.
+- That tooltip shows an item's `information_text` only for some of the game's item types. So its drawing is hooked
+  (`UITooltipPasses.item_information_text`), and a custom reward's is drawn as a portrait frame's, whatever its type.
+- `item_type` shouldn't be a type of the game's that needs more than these fields, such as `weapon_skin`, `deed` or
+  `loot_chest`. The tooltip reads the item's other data for those.
 - Without a reward, the entry's slot would show the game's placeholder, a red X. So after the book makes its entries
   (`_create_entries`), the slot is drawn see-through. That covers its background, swirl, icon and hover.
 - For one without a reward, where a claimed one says "Reward Claimed", a complete one says "Completed"

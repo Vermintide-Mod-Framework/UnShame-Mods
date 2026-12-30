@@ -1,8 +1,15 @@
 local helpers = dofile(game.mod_folder .. "/tests/helpers.lua")
 
 local ACHIEVEMENTS = {
-	{ id = "hat", name = "hat_name", reward = { name = "hat_reward", icon = "hat_icon", rarity = "exotic" } },
-	{ id = "coat", name = "coat_name", reward = { name = "coat_reward", icon = "coat_icon" } },
+	{ id = "hat", name = "hat_name", reward = {
+		display_name = "hat_reward",
+		item_type = "hat_type",
+		information_text = "hat_information",
+		description = "hat_description",
+		inventory_icon = "hat_icon",
+		rarity = "exotic",
+	} },
+	{ id = "coat", name = "coat_name", reward = { display_name = "coat_reward", inventory_icon = "coat_icon" } },
 	{ id = "plain", name = "plain_name" },
 }
 
@@ -55,13 +62,14 @@ local function claimed_in_book(statistic)
 	return manager._achievement_data[statistic].claimed
 end
 
-test("a reward is plentiful without a rarity, and its claim has a statistic of its own", function ()
+test("a reward without a type or rarity gets the defaults, and its claim has a statistic of its own", function ()
 	local level = level_in_book()
 	local record = require("scripts/mods/custom_content/registry"):find(level.key)
 
 	expect_equal(record:find_achievement("coat").reward, {
-		name = "coat_reward",
-		icon = "coat_icon",
+		display_name = "coat_reward",
+		item_type = "custom_content_reward",
+		inventory_icon = "coat_icon",
 		rarity = "plentiful",
 		statistic = "my_mod_my_level_coat//claimed",
 	})
@@ -187,11 +195,43 @@ test("the book's entries show a reward, and hide the slot without one", function
 	expect_equal(with_reward.content.reward_icon, "hat_icon")
 	expect_equal(with_reward.content.reward_icon_background, "icon_bg_exotic")
 	expect_equal(with_reward.content.reward_item.data.display_name, "hat_reward")
+	expect_equal(with_reward.content.reward_item.data.item_type, "hat_type")
+	expect_equal(with_reward.content.reward_item.data.description, "hat_description")
 	expect_equal(with_reward.content.claimed_text, "Reward Claimed")
 	expect_equal(with_reward.style.reward_icon.color[1], 255)
 	expect_equal(without_reward.content.reward_item, nil)
 	expect_equal(without_reward.content.claimed_text, "custom_content_achievement_completed")
 	expect_equal(without_reward.style.reward_icon.color[1], 0)
+end)
+
+test("a reward's tooltip shows its information text, whatever its type", function ()
+	level_in_book()
+
+	-- Returns the height of the tooltip's information text, and the item the game drew it for
+	local function draw(item)
+		local drawn
+		local height = game.hook("draw")(function (...)
+			drawn = select(14, ...)
+
+			return 20
+		end, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, item)
+
+		return height, drawn
+	end
+
+	local height, drawn = draw({
+		custom_content_reward = true,
+		data = { item_type = "hat_type", information_text = "hat_information" },
+	})
+
+	expect_equal(height, 20)
+	expect_equal(drawn.data, { item_type = "frame", information_text = "hat_information" })
+	expect_equal(draw({ custom_content_reward = true, data = { item_type = "hat_type" } }), 0, "without the text")
+
+	local game_item = { data = { item_type = "melee" } }
+	local _, drawn_game_item = draw(game_item)
+
+	expect(drawn_game_item == game_item, "a game item is drawn as it is")
 end)
 
 test("a level logs an error for a reward it doesn't have", function ()

@@ -235,16 +235,18 @@ end
 
 -- Shows an achievement's reward in its entry, as the game shows its own. The item is only for the tooltip.
 local function show_reward(content, reward)
-	content.reward_icon = reward.icon
+	content.reward_icon = reward.inventory_icon
 	content.reward_icon_background = UISettings.item_rarity_textures[reward.rarity]
 	content.reward_item = {
+		-- Marks the item for the tooltip hook
+		custom_content_reward = true,
 		data = {
-			item_type = "custom_content_reward",
+			item_type = reward.item_type,
 			slot_type = "custom_content_reward",
-			display_name = reward.name,
-			description = reward.desc or "custom_content_empty",
-			information_text = "custom_content_empty",
-			inventory_icon = reward.icon,
+			display_name = reward.display_name,
+			information_text = reward.information_text,
+			description = reward.description,
+			inventory_icon = reward.inventory_icon,
 			rarity = reward.rarity,
 			can_wield = CanWieldAllItemTemplates,
 		},
@@ -388,6 +390,24 @@ function QuestBook.new()
 		end
 	end)
 
+	-- An item's tooltip shows its information_text only for some of the game's item types. A custom reward can have any
+	-- type, so its text is drawn as a portrait frame's. Without the text, nothing is drawn.
+	mod:hook(UITooltipPasses.item_information_text, "draw", function (func, data, draw, draw_downwards, ui_renderer,
+			pass_data, ui_scenegraph, pass_definition, ui_style, ui_content, position, size, input_service, dt, item, ...)
+		if item.custom_content_reward then
+			local information_text = item.data.information_text
+
+			if not information_text then
+				return 0
+			end
+
+			item = { data = { item_type = "frame", information_text = information_text } }
+		end
+
+		return func(data, draw, draw_downwards, ui_renderer, pass_data, ui_scenegraph, pass_definition, ui_style,
+			ui_content, position, size, input_service, dt, item, ...)
+	end)
+
 	-- The backend doesn't know the custom achievements, so they are never claimed there. The book shows a complete
 	-- achievement that isn't claimed as waiting to be claimed. So one without a reward counts as claimed once it's
 	-- complete, and the book shows it done.
@@ -446,9 +466,9 @@ function QuestBook.new()
 			presentation[i] = {
 				{
 					widget_type = "description",
-					value = { Localize(reward.name), Localize("achv_menu_reward_claimed_title") },
+					value = { Localize(reward.display_name), Localize("achv_menu_reward_claimed_title") },
 				},
-				{ widget_type = "icon", value = reward.icon },
+				{ widget_type = "icon", value = reward.inventory_icon },
 			}
 		end
 

@@ -232,6 +232,7 @@ function game.reset()
 
 	_G.UISettings = { item_rarity_textures = { plentiful = "icon_bg_plentiful", exotic = "icon_bg_exotic" } }
 	_G.UIPasses = {}
+	_G.UITooltipPasses = { item_information_text = {} }
 	_G.CanWieldAllItemTemplates = {}
 	_G.AchievementTemplates = { achievements = {} }
 	package.loaded["scripts/managers/achievements/achievements_outline"] = { categories = {} }

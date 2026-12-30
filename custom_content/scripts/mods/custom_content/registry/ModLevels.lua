@@ -39,10 +39,12 @@ local registry = require("scripts/mods/custom_content/registry")
 -- claiming it does.
 --
 --   { id = "no_deaths", name = "...", desc = "...", reward = {
---     name = "my_reward_name", desc = "my_reward_description", icon = "icon_shillings_01", rarity = "exotic",
+--     display_name = "my_reward_name", item_type = "my_reward_type", information_text = "my_reward_information",
+--     description = "my_reward_description", inventory_icon = "icon_shillings_01", rarity = "exotic",
 --   } },
 --
--- The reward's icon is a texture of one of the game's atlases. desc and rarity are optional.
+-- The fields are those of the game's items. inventory_icon is a texture of one of the game's atlases, rarity is one of
+-- the game's, and the others are text ids. Only display_name and inventory_icon are required.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels

@@ -31,12 +31,22 @@ local function achievement_parts(achievement_statistic, declared)
 	return parts
 end
 
+-- The reward fields that can be left out, all text ids
+local OPTIONAL_REWARD_TEXTS = { "item_type", "information_text", "description" }
+
 -- Returns an achievement's reward, with the name of the statistic that keeps its claim, or nil if it's wrong. It needs a
--- name and an icon. The two slashes keep the statistic apart from the one of a part with the id "claimed".
+-- display_name and an inventory_icon. The two slashes keep the statistic apart from the one of a part with the id
+-- "claimed".
 local function achievement_reward(achievement_statistic, declared)
-	if type(declared) ~= "table" or type(declared.name) ~= "string" or type(declared.icon) ~= "string"
-		or declared.desc ~= nil and type(declared.desc) ~= "string" then
+	if type(declared) ~= "table" or type(declared.display_name) ~= "string"
+		or type(declared.inventory_icon) ~= "string" then
 		return nil
+	end
+
+	for _, field in ipairs(OPTIONAL_REWARD_TEXTS) do
+		if declared[field] ~= nil and type(declared[field]) ~= "string" then
+			return nil
+		end
 	end
 
 	local rarity = declared.rarity or "plentiful"
@@ -46,9 +56,11 @@ local function achievement_reward(achievement_statistic, declared)
 	end
 
 	return {
-		name = declared.name,
-		desc = declared.desc,
-		icon = declared.icon,
+		display_name = declared.display_name,
+		item_type = declared.item_type or "custom_content_reward",
+		information_text = declared.information_text,
+		description = declared.description,
+		inventory_icon = declared.inventory_icon,
 		rarity = rarity,
 		statistic = achievement_statistic .. "//claimed",
 	}
@@ -74,7 +86,7 @@ local function build(owner_name, level_name, declared)
 			or reward == nil then
 			mod:error("Level '%s' of mod '%s' has a wrong achievement: each one needs an id of its own, a name, and "
 				.. "either a goal of 1 or more or parts (requirements), each with an id of its own and a name. "
-				.. "A reward needs a name, an icon and, if it has one, a rarity of the game.",
+				.. "A reward needs a display_name, an inventory_icon and, if it has one, a rarity of the game.",
 				level_name, owner_name)
 			return {}
 		end

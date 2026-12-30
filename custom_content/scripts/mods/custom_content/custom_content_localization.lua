@@ -12,7 +12,7 @@ return {
 	custom_content_achievement_completed = {
 		en = "Completed",
 	},
-	-- The kind of item a custom achievement's reward is, in its tooltip
+	-- What a custom achievement's reward is, in its tooltip, when the level mod doesn't say
 	custom_content_reward = {
 		en = "Reward",
 	},
