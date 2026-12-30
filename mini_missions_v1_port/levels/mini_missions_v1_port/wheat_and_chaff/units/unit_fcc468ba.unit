@@ -10,22 +10,15 @@ lod = [
 				]
 				visible_height_range = [
 					1
-					0.01
+					0.1
 				]
 			}
-		]
-	}
-	{
-		bounding_volume = "g_unit_fcc468ba_1"
-		name = "lod_1"
-		orientation = "g_unit_fcc468ba_1"
-		steps = [
 			{
 				renderables = [
 					"g_unit_fcc468ba_1"
 				]
 				visible_height_range = [
-					1
+					0.1
 					0.01
 				]
 			}

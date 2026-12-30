@@ -10,7 +10,7 @@ lod = [
 				]
 				visible_height_range = [
 					1
-					0.5
+					0.1
 				]
 			}
 			{
@@ -18,24 +18,17 @@ lod = [
 					"g_town_veg_tree_medium_01_1"
 				]
 				visible_height_range = [
-					0.5
-					0.01
+					0.1
+					0.075
 				]
 			}
-		]
-	}
-	{
-		bounding_volume = "g_town_veg_tree_medium_01_2"
-		name = "lod_2"
-		orientation = "g_town_veg_tree_medium_01_2"
-		steps = [
 			{
 				renderables = [
 					"g_town_veg_tree_medium_01_2"
 				]
 				visible_height_range = [
-					1
-					0.67
+					0.075
+					0.05
 				]
 			}
 			{
@@ -43,8 +36,8 @@ lod = [
 					"g_town_veg_tree_medium_01_3"
 				]
 				visible_height_range = [
-					0.67
-					0.33
+					0.05
+					0.025
 				]
 			}
 			{
@@ -52,7 +45,7 @@ lod = [
 					"g_town_veg_tree_medium_01_4"
 				]
 				visible_height_range = [
-					0.33
+					0.025
 					0.01
 				]
 			}

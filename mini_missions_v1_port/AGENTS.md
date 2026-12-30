@@ -951,6 +951,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
     `shaders/env_veg_foliage_still` with Vermintide 1's densities, 0.7 and about 0.5, in the alpha of a flat normal map.
     The backdrop redwoods' density is raised to about Vermintide 1's 0.51 (2026-12-29).
     A fixed 0.51 on `shaders/env_veg_foliage_still` looked worse to the user (2026-12-30).
+  - The trees' full models show until the tree is a tenth of the screen's height. The lower LODs share the rest down to
+    0.01. `port_unit.py` shares the whole height evenly, so the first switch was at 0.8 to 0.5 and the trees visibly
+    popped (2026-12-30). These heights were set in the `.unit` files, so porting a tree again undoes them.
+  - `port_unit.py` had put lower LODs of `forest_veg_pine_03`, `forest_veg_pine_04`, `town_veg_tree_medium_01` and
+    `unit_fcc468ba` in a group of their own, so they were drawn over the full model. They are in one group now.
   - Mushrooms, dead twigs and tree fungus look the same in both games and are Vermintide 2's. So are the two spawners in
     a fallen tree and a stump.
 - The five grass brushes in the scatter are Well Watch's (`well_watch/scatter`), since they are the same units.

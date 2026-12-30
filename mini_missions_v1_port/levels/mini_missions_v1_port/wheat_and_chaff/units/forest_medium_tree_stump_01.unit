@@ -10,7 +10,7 @@ lod = [
 				]
 				visible_height_range = [
 					1
-					0.67
+					0.1
 				]
 			}
 			{
@@ -18,8 +18,8 @@ lod = [
 					"g_forest_medium_tree_stump_01_1"
 				]
 				visible_height_range = [
-					0.67
-					0.33
+					0.1
+					0.05
 				]
 			}
 			{
@@ -27,7 +27,7 @@ lod = [
 					"g_forest_medium_tree_stump_01_2"
 				]
 				visible_height_range = [
-					0.33
+					0.05
 					0.01
 				]
 			}
