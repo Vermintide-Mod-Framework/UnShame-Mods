@@ -65,8 +65,9 @@ mod.kick = function()
 	leg:set_visible(true)
 end
 
-mod.update = function(dt)
-	if not kick_time then
+-- Runs once the player's view has turned, so that the leg isn't a frame behind it
+mod:hook_safe("PlayerUnitFirstPerson", "update", function(self, unit, input, dt)
+	if not kick_time or leg.first_person_extension ~= self then
 		return
 	end
 
@@ -77,7 +78,7 @@ mod.update = function(dt)
 	else
 		leg:set_time(kick_time)
 	end
-end
+end)
 
 mod:hook_safe("PlayerUnitFirstPerson", "destroy", function(self)
 	if leg and leg.first_person_extension == self then

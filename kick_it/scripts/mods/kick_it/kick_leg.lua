@@ -48,10 +48,9 @@ KickLeg.init = function(self, first_person_extension)
 
 	World.link_unit(self._world, unit, 0, first_person_extension.first_person_unit, 0)
 	Unit.set_local_position(unit, 0, Vector3.zero())
-	Unit.set_local_rotation(unit, 0, Quaternion.identity())
 end
 
--- Remembers the lengths and rotations of the leg's bones while the body stands straight
+-- Remembers the rotations of the leg's bones while the body stands straight, and how long they are once enlarged
 KickLeg._read_rest_pose = function(self)
 	local unit = self._unit
 
@@ -64,8 +63,12 @@ KickLeg._read_rest_pose = function(self)
 
 	local knee_position = Unit.world_position(unit, self._shin)
 
-	self._thigh_length = Vector3.distance(Unit.world_position(unit, self._thigh), knee_position)
-	self._shin_length = Vector3.distance(knee_position, Unit.world_position(unit, self._foot))
+	local thigh_length = Vector3.distance(Unit.world_position(unit, self._thigh), knee_position)
+	local shin_length = Vector3.distance(knee_position, Unit.world_position(unit, self._foot))
+
+	self._scale = KickMotion.scale(thigh_length + shin_length)
+	self._thigh_length = thigh_length * self._scale
+	self._shin_length = shin_length * self._scale
 
 	self._thigh_rest_rotation = QuaternionBox(Unit.world_rotation(unit, self._thigh))
 	self._shin_rest_rotation = QuaternionBox(Unit.world_rotation(unit, self._shin))
@@ -77,7 +80,7 @@ KickLeg._hide_rest_of_body = function(self)
 	local unit = self._unit
 
 	Unit.scene_graph_link(unit, self._thigh, 0)
-	Unit.set_local_scale(unit, self._thigh, Vector3(1, 1, 1))
+	Unit.set_local_scale(unit, self._thigh, Vector3(self._scale, self._scale, self._scale))
 
 	-- The body isn't drawn when its culling volume is out of view, so the volume stays around the camera
 	if Unit.has_lod_object(unit, "lod") then
@@ -107,11 +110,19 @@ KickLeg.set_visible = function(self, visible)
 	end
 end
 
--- Moves the leg to where the kick has it at the time
+-- Moves the leg to where the kick has it at the time. The leg turns left and right with the player, but stays under them
+-- when they look up or down.
 KickLeg.set_time = function(self, time)
 	local unit = self._unit
+	local look_rotation = self.first_person_extension:current_rotation()
+	local look_pitch = math.radians_to_degrees(Quaternion.pitch(look_rotation))
+	local body_rotation = Quaternion(Vector3.up(), Quaternion.yaw(look_rotation))
+
+	-- The unit is linked to the first person unit, so its own rotation has to undo the pitch
+	Unit.set_local_rotation(unit, 0, Quaternion.multiply(Quaternion.inverse(look_rotation), body_rotation))
+
 	local hip_x, hip_y, hip_z, thigh_angle, shin_angle, foot_angle, turn_left =
-		KickMotion.pose(time, self._thigh_length, self._shin_length)
+		KickMotion.pose(time, self._thigh_length, self._shin_length, look_pitch)
 	local hip_position = Vector3(hip_x, hip_y, hip_z)
 	local turn = Quaternion.axis_angle(Vector3.up(), math.rad(turn_left))
 
