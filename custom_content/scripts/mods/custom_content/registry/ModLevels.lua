@@ -34,6 +34,17 @@ local registry = require("scripts/mods/custom_content/registry")
 -- complete once it has been counted goal times, 1 by default, and the book shows the progress of a goal above 1. One
 -- with parts is complete once each part has been counted, and the book lists its parts. Without an icon, the book shows
 -- the level's map picture.
+--
+-- Example: an achievement with a reward, which the player claims in the book. my_level:on_reward_claimed sets what
+-- claiming it does.
+--
+--   { id = "no_deaths", name = "...", desc = "...", reward = {
+--     display_name = "my_reward_name", item_type = "my_reward_type", information_text = "my_reward_information",
+--     description = "my_reward_description", inventory_icon = "icon_shillings_01", rarity = "exotic",
+--   } },
+--
+-- The fields are those of the game's items. inventory_icon is an icon of the game's, or of an atlas the mod adds
+-- with VMF. rarity is one of the game's, and the others are text ids. Only display_name and inventory_icon are required.
 local ModLevels = {}
 
 ModLevels.__index = ModLevels

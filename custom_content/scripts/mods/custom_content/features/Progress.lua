@@ -1,6 +1,7 @@
 local mod = get_mod("custom_content")
 
 local registry = require("scripts/mods/custom_content/registry")
+local statistics = require("scripts/mods/custom_content/utils/statistics")
 
 local function local_stats_id()
 	return PlayerUtils.unique_player_id(Network.peer_id(), 1)
@@ -57,15 +58,8 @@ local function change_achievement(level_name, achievement_id, count)
 		return
 	end
 
-	-- The game saves a statistic that is marked as changed (dirty). The mirror is the value it goes back to when a
-	-- mission is lost.
 	local function set(statistic, value)
-		local stat = statistics_db:_get_or_create_stat(local_stats_id(), 0, statistic)
-
-		stat.value = value
-		stat.persistent_value = value
-		stat.persistent_value_mirror = value
-		stat.dirty = true
+		statistics.set(statistics_db, local_stats_id(), statistic, value)
 	end
 
 	local completed = achievement:is_completed(statistics_db, local_stats_id())
@@ -109,6 +103,11 @@ local function change_achievement(level_name, achievement_id, count)
 		end
 
 		set(achievement.statistic, value)
+	end
+
+	-- The reward can be claimed again once the achievement is completed again.
+	if achievement.reward and not achievement:is_completed(statistics_db, local_stats_id()) then
+		set(achievement.reward.statistic, 0)
 	end
 
 	-- In the keep, this makes the game save the changed statistics.

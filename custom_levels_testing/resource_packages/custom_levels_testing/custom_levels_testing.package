@@ -14,5 +14,6 @@ lua = [
 material = [
 	"levels/custom_levels_testing/testing_level/level_image"
 	"levels/custom_levels_testing/testing_level/small_level_image"
+	"materials/ui/icons/custom_levels_testing_medal"
 	"materials/ui/loading_screens/loading_screen_custom_levels_testing_testing_level"
 ]

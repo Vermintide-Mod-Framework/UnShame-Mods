@@ -7,6 +7,7 @@ local outline = require("scripts/managers/achievements/achievements_outline")
 local level_groups = require("scripts/mods/custom_content/utils/level_groups")
 local picture_atlas = require("scripts/mods/custom_content/utils/picture_atlas")
 local registry = require("scripts/mods/custom_content/registry")
+local statistics = require("scripts/mods/custom_content/utils/statistics")
 
 -- The category's name: "Custom Missions", as the map's area is named
 local CATEGORY_NAME = "custom_content_area_name"
@@ -196,7 +197,7 @@ local LEVEL_PICTURE_OFFSET = {
 local OPENING_IN_PICTURE_LEFT = FRAME_OFFSET_X + OPENING.left - LEVEL_PICTURE_OFFSET[1]
 local OPENING_IN_PICTURE_TOP = LEVEL_PICTURE_SIZE[2] / 2 - (FRAME_SIZE[2] / 2 - OPENING.top - LEVEL_PICTURE_OFFSET[2])
 
--- The styles that show an entry's reward. Custom achievements have none, so they're hidden.
+-- The styles that show an entry's reward. They're hidden for a custom achievement without one.
 local REWARD_STYLES = {
 	"reward_background",
 	"reward_swirl",
@@ -232,6 +233,44 @@ local function category_indices(book, level_key)
 	return category_index, part_index
 end
 
+-- The book draws a reward's icon with its atlas's masked material, and a claimed one's with the masked saturated one.
+-- A mod's own atlas can have no masked material, and drawing with a missing material crashes. Its icon is then drawn
+-- unmasked, past the list's edge. VMF's atlases have no masked saturated material, so a claimed one looks as before.
+local function add_missing_icon_materials(gui, icon)
+	local settings = UIAtlasHelper.has_atlas_settings_by_texture_name(icon)
+		and UIAtlasHelper.get_atlas_settings_by_texture_name(icon)
+
+	if not settings then
+		return
+	end
+
+	if not settings.masked_material_name or not Gui.material(gui, settings.masked_material_name) then
+		settings.masked_material_name = settings.material_name
+	end
+
+	settings.masked_saturated_material_name = settings.masked_saturated_material_name or settings.masked_material_name
+end
+
+-- Shows an achievement's reward in its entry, as the game shows its own. The item is only for the tooltip.
+local function show_reward(content, reward)
+	content.reward_icon = reward.inventory_icon
+	content.reward_icon_background = UISettings.item_rarity_textures[reward.rarity]
+	content.reward_item = {
+		-- Marks the item for the tooltip hook
+		custom_content_reward = true,
+		data = {
+			item_type = reward.item_type,
+			slot_type = "custom_content_reward",
+			display_name = reward.display_name,
+			information_text = reward.information_text,
+			description = reward.description,
+			inventory_icon = reward.inventory_icon,
+			rarity = reward.rarity,
+			can_wield = CanWieldAllItemTemplates,
+		},
+	}
+end
+
 -- Adds a Custom Missions category to Okri's Challenges, with a part for each map group that has achievements.
 local QuestBook = {}
 
@@ -248,6 +287,10 @@ function QuestBook.new()
 			icons = {},
 			icons_by_level = {},
 		},
+		-- The rewards claimed since the book last showed the claimed ones
+		_claimed_rewards = {},
+		-- Whether the claimed rewards have been given since the game started or the mods were reloaded
+		_gave_claimed_rewards = false,
 	}, QuestBook)
 	local book = self._book
 
@@ -318,8 +361,8 @@ function QuestBook.new()
 		end,
 	}
 
-	-- A custom achievement's entry shows its level's map picture as its icon, unless it names one, and hides the reward.
-	-- A complete one says "Completed" in place of "Reward Claimed".
+	-- A custom achievement's entry shows its level's map picture as its icon, unless it names one, and
+	-- its reward. Without a reward the slot is hidden, and a complete one says "Completed" in place of "Reward Claimed".
 	mod:hook_safe("HeroViewStateAchievements", "_create_entries", function (self)
 		for _, widget in ipairs(self._achievement_widgets or {}) do
 			local content, style = widget.content, widget.style
@@ -347,34 +390,163 @@ function QuestBook.new()
 					widget.element.passes = passes
 				end
 
-				for _, style_id in ipairs(REWARD_STYLES) do
-					if style[style_id] then
-						style[style_id].color = { 0, 255, 255, 255 }
+				if achievement.reward then
+					add_missing_icon_materials(self.ui_renderer.gui, achievement.reward.inventory_icon)
+					show_reward(content, achievement.reward)
+				else
+					for _, style_id in ipairs(REWARD_STYLES) do
+						if style[style_id] then
+							style[style_id].color = { 0, 255, 255, 255 }
+						end
 					end
+
+					content.reward_item = nil
+					content.claimed_text = mod:localize("custom_content_achievement_completed")
 				end
 
 				if achievement.goal <= 1 then
 					content.draw_bar = false
 				end
-
-				content.reward_item = nil
-				content.claimed_text = mod:localize("custom_content_achievement_completed")
 			end
 		end
 	end)
 
-	-- A custom achievement has no reward, and the backend doesn't know it, so it is never claimed there. The book shows
-	-- a complete achievement that isn't claimed as waiting to be claimed, and claiming it would send the backend its id.
-	-- So a complete custom achievement counts as claimed, and the book shows it done.
+	-- An item's tooltip shows its information_text only for some of the game's item types. A custom reward can have any
+	-- type, so its text is drawn as a portrait frame's. Without the text, nothing is drawn.
+	mod:hook(UITooltipPasses.item_information_text, "draw", function (func, data, draw, draw_downwards, ui_renderer,
+			pass_data, ui_scenegraph, pass_definition, ui_style, ui_content, position, size, input_service, dt, item, ...)
+		if item.custom_content_reward then
+			local information_text = item.data.information_text
+
+			if not information_text then
+				return 0
+			end
+
+			item = { data = { item_type = "frame", information_text = information_text } }
+		end
+
+		return func(data, draw, draw_downwards, ui_renderer, pass_data, ui_scenegraph, pass_definition, ui_style,
+			ui_content, position, size, input_service, dt, item, ...)
+	end)
+
+	-- The backend doesn't know the custom achievements, so they are never claimed there. The book shows a complete
+	-- achievement that isn't claimed as waiting to be claimed. So one without a reward counts as claimed once it's
+	-- complete, and the book shows it done.
 	mod:hook_safe("AchievementManager", "_setup_achievement_data", function (self, achievement_id)
 		local data = book.achievements[achievement_id] and self._achievement_data[achievement_id]
 
 		if data then
-			data.claimed = data.completed
+			local achievement = book.achievements[achievement_id]
+			local player = Managers.player:local_player()
+
+			if achievement.reward then
+				data.claimed = player ~= nil
+					and achievement:is_reward_claimed(Managers.player:statistics_db(), player:stats_id())
+			else
+				data.claimed = data.completed
+			end
+		end
+	end)
+
+	-- The backend gives the game's rewards, and doesn't know the custom ones. So they are claimed here, and only the
+	-- game's achievements go on to it. The book waits for a claim by its id, and finds no loot from the backend for the
+	-- id of a claim with only custom achievements.
+	mod:hook("AchievementManager", "claim_reward", function (func, achievement_manager, achievement_id)
+		if not book.achievements[achievement_id] then
+			return func(achievement_manager, achievement_id)
+		end
+
+		self:_claim_reward(achievement_id)
+
+		return achievement_manager._backend_interface_loot:generate_reward_loot_id()
+	end)
+
+	mod:hook("AchievementManager", "claim_multiple_rewards", function (func, achievement_manager, achievement_ids)
+		local game_achievement_ids = {}
+
+		for _, achievement_id in ipairs(achievement_ids) do
+			if book.achievements[achievement_id] then
+				self:_claim_reward(achievement_id)
+			else
+				game_achievement_ids[#game_achievement_ids + 1] = achievement_id
+			end
+		end
+
+		if #game_achievement_ids == 0 then
+			return achievement_manager._backend_interface_loot:generate_reward_loot_id()
+		end
+
+		return func(achievement_manager, game_achievement_ids)
+	end)
+
+	-- The book shows what the backend gave. The claimed custom rewards are shown after it, in one pop-up.
+	mod:hook_safe("HeroViewStateAchievements", "_setup_reward_presentation", function (view)
+		local presentation = {}
+
+		for i, reward in ipairs(self._claimed_rewards) do
+			presentation[i] = {
+				{
+					widget_type = "description",
+					value = { Localize(reward.display_name), Localize("achv_menu_reward_claimed_title") },
+				},
+				{ widget_type = "icon", value = reward.inventory_icon },
+			}
+		end
+
+		self._claimed_rewards = {}
+
+		if #presentation > 0 then
+			view:_present_reward(presentation)
 		end
 	end)
 
 	return self
+end
+
+-- Claims a custom achievement's reward for the player on this machine, and calls the level mod's function for it. The
+-- claim is saved first, so a reward is never given twice.
+function QuestBook:_claim_reward(achievement_id)
+	local achievement = self._book.achievements[achievement_id]
+	local statistics_db = Managers.player:statistics_db()
+	local stats_id = Managers.player:local_player():stats_id()
+
+	if not achievement.reward or achievement:is_reward_claimed(statistics_db, stats_id) then
+		return
+	end
+
+	statistics.set(statistics_db, stats_id, achievement.reward.statistic, 1)
+	Managers.backend:commit()
+
+	self._claimed_rewards[#self._claimed_rewards + 1] = achievement.reward
+
+	local on_claimed = registry:find(self._book.levels[achievement_id]).reward_functions[achievement.id]
+
+	if on_claimed then
+		on_claimed.func()
+	end
+end
+
+-- Gives the player on this machine the rewards they claimed before, by calling the level mods' functions that are set to
+-- be called on launch. It's called whenever a level starts, but only gives them the first time.
+function QuestBook:give_claimed_rewards()
+	if self._gave_claimed_rewards then
+		return
+	end
+
+	self._gave_claimed_rewards = true
+
+	local statistics_db = Managers.player:statistics_db()
+	local stats_id = Managers.player:local_player():stats_id()
+
+	for _, level in registry:levels() do
+		for _, achievement in ipairs(level.achievements) do
+			local on_claimed = level.reward_functions[achievement.id]
+
+			if on_claimed and on_claimed.call_on_launch and achievement:is_reward_claimed(statistics_db, stats_id) then
+				on_claimed.func()
+			end
+		end
+	end
 end
 
 -- Takes the category, the templates and the book icons out, as a mod reload or a new setup needs

@@ -17,6 +17,7 @@ function Achievement.new(fields)
 		requirements = fields.requirements,
 		time_limit = fields.time_limit,
 		difficulty = fields.difficulty,
+		reward = fields.reward,
 	}, Achievement)
 end
 
@@ -49,6 +50,11 @@ end
 -- Whether a player has completed the achievement
 function Achievement:is_completed(statistics_db, stats_id)
 	return self:count(statistics_db, stats_id) >= self.goal
+end
+
+-- Whether a player has claimed the achievement's reward. False without a reward.
+function Achievement:is_reward_claimed(statistics_db, stats_id)
+	return self.reward ~= nil and (statistics_db:get_persistent_stat(stats_id, self.reward.statistic) or 0) > 0
 end
 
 -- Adds 1 to the count for every player in the game. For an achievement with parts, it marks the part with this id

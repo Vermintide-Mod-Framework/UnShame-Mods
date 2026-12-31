@@ -22,5 +22,40 @@ return {
 	achievements = {
 		{ id = "plain", name = "test_achievement_plain", desc = "test_achievement_plain_description" },
 		{ id = "counted", name = "test_achievement_counted", desc = "test_achievement_counted_description", goal = 10 },
+		-- A reward with a type and an icon of the mod's own
+		{
+			id = "reward",
+			name = "test_achievement_reward",
+			desc = "test_achievement_reward_description",
+			reward = {
+				display_name = "test_reward_name",
+				item_type = "test_reward_type",
+				information_text = "test_reward_information",
+				description = "test_reward_description",
+				inventory_icon = "custom_levels_testing_medal",
+				rarity = "exotic",
+			},
+		},
+		-- A reward with the type and texts of the game's portrait frames
+		{
+			id = "frame_reward",
+			name = "test_achievement_frame_reward",
+			desc = "test_achievement_frame_reward_description",
+			reward = {
+				display_name = "test_frame_reward_name",
+				item_type = "frame",
+				information_text = "information_text_frame",
+				description = "test_reward_description",
+				inventory_icon = "icon_portrait_frame_celebration_07",
+				rarity = "promo",
+			},
+		},
+		-- A reward with only the required fields
+		{
+			id = "small_reward",
+			name = "test_achievement_small_reward",
+			desc = "test_achievement_small_reward_description",
+			reward = { display_name = "test_small_reward_name", inventory_icon = "icon_shillings_02" },
+		},
 	},
 }
