@@ -77,6 +77,42 @@ local localization = {
 			.. "have: win the mission on Champion or higher, with no hero downed, and with every tome and grimoire carried "
 			.. "to the end.",
 	},
+	test_achievement_reward = {
+		en = "Test Achievement With a Reward",
+	},
+	test_achievement_reward_description = {
+		en = "A test achievement whose reward has a type and an icon of the mod's own.",
+	},
+	test_achievement_frame_reward = {
+		en = "Test Achievement With a Frame",
+	},
+	test_achievement_frame_reward_description = {
+		en = "A test achievement whose reward is shown as a portrait frame.",
+	},
+	test_achievement_small_reward = {
+		en = "Test Achievement With a Small Reward",
+	},
+	test_achievement_small_reward_description = {
+		en = "A test achievement whose reward has only a name and an icon.",
+	},
+	test_reward_name = {
+		en = "Test Reward",
+	},
+	test_reward_type = {
+		en = "Test Reward Type",
+	},
+	test_reward_information = {
+		en = "A test reward that gives nothing.",
+	},
+	test_reward_description = {
+		en = "You completed a test achievement.",
+	},
+	test_frame_reward_name = {
+		en = "Test Portrait Frame",
+	},
+	test_small_reward_name = {
+		en = "Small Test Reward",
+	},
 	level_testing_level = {
 		en = "Testing Level",
 	},

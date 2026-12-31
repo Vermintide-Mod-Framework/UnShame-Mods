@@ -50,6 +50,18 @@ mod.on_all_mods_loaded = function ()
 	map:setup()
 	quest_book:setup()
 	progress:add_test_commands()
+
+	-- After a mod reload the player is already in a level. When the game starts, there's no player yet.
+	if Managers.state and Managers.state.network then
+		quest_book:give_claimed_rewards()
+	end
+end
+
+-- The game loads the player's statistics, which say what they claimed, as it enters StateIngame.
+mod.on_game_state_changed = function (status, state_name)
+	if status == "enter" and state_name == "StateIngame" then
+		quest_book:give_claimed_rewards()
+	end
 end
 
 -- Menus can be opened while the mods reload, before the levels are added again.

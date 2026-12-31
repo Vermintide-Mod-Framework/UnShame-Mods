@@ -33,6 +33,10 @@ test("a wrong achievement logs an error and the level gets none", function ()
 		{ { id = "a", name = "a", requirements = {} } },
 		{ { id = "a", name = "a", requirements = { { id = "p" } } } },
 		{ { id = "a", name = "a", requirements = { { id = "p", name = "p" }, { id = "p", name = "q" } } } },
+		{ { id = "a", name = "a", reward = "hat" } },
+		{ { id = "a", name = "a", reward = { display_name = "hat" } } },
+		{ { id = "a", name = "a", reward = { inventory_icon = "hat_icon" } } },
+		{ { id = "a", name = "a", reward = { display_name = "hat", inventory_icon = "i", rarity = "shiny" } } },
 	}
 
 	for i, declared in ipairs(wrong) do

@@ -24,13 +24,18 @@ local function add_time_challenge(achievement)
 	QuestSettings.allowed_difficulties[achievement.statistic] = difficulties
 end
 
--- Adds the statistics of each of a level's achievements and its parts, and the time challenge of each timed one.
+-- Adds the statistics of each of a level's achievements, its parts and its reward's claim, and the time challenge of each timed one.
 function Achievements:add_level(record)
 	for _, achievement in ipairs(record.achievements) do
 		statistics.add(achievement.statistic)
 
 		for _, part in ipairs(achievement.requirements or {}) do
 			statistics.add(part.statistic)
+		end
+
+		-- Other players are never told about a claim, so its statistic has no network lookup name.
+		if achievement.reward then
+			statistics.add(achievement.reward.statistic)
 		end
 
 		if achievement.time_limit then

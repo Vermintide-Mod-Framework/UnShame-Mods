@@ -71,6 +71,8 @@ function RegisteredLevel.new(level)
 		key = level.key,
 		mod = level.mod,
 		definition = level.definition,
+		-- What to call when a reward is claimed, by achievement id. The mod can still add to it.
+		reward_functions = level.reward_functions,
 		settings = build_level_settings(level.key, level.definition),
 		achievements = achievement_builder.build(level.mod:get_name(), level.name, level.definition.achievements),
 	}, RegisteredLevel)

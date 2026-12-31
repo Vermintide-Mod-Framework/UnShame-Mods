@@ -7,6 +7,18 @@ if not levels then
 	return
 end
 
+-- The testing level's rewards only write to chat. With call_on_launch, one does it when it's claimed and each time the
+-- game starts after that.
+local function echo_when_claimed(id, call_on_launch)
+	levels.testing_level:on_reward_claimed(id, function ()
+		mod:echo("The function of '%s' was called.", id)
+	end, call_on_launch)
+end
+
+echo_when_claimed("reward", true)
+echo_when_claimed("frame_reward")
+echo_when_claimed("small_reward")
+
 -- Test missions for checking how the Custom Missions map lays out groups, rows and pages, and fake achievements for
 -- checking Okri's Challenges and the mission panel's Challenges button. They all load the testing level.
 local TESTING_LEVEL = levels.testing_level.definition.level_settings.level_name
