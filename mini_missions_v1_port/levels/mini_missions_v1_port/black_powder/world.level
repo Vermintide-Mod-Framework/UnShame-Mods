@@ -58086,7 +58086,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 3.749792
+			InterestPointDistance = 2.310996
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -58095,19 +58095,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 147.324753
-				Y = 32.735775
-				Z = 62.096146
+				X = 156.889816
+				Y = -79.181351
+				Z = 53.872116
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.902073
-				X = 0.106499
-				Y = -0.049053
-				Z = 0.41535
+				W = -0.376581
+				X = 0.173847
+				Y = -0.381415
+				Z = 0.826127
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.295867
+			TranslationSpeed = 0.2958
 		}
 	}
 	Triggers = [
@@ -78228,6 +78228,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "5f04852e-f766-51bf-871d-90d4b5195cf9"
 			}
 			StoryOverridePoses = {
 			}
@@ -88644,18 +88645,18 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 160.244018554688
-				Y = -83.1100692749023
-				Z = 52.1075019836426
+				X = 160.239212
+				Y = -83.107689
+				Z = 52.183762
 			}
 			Rot = {
-				W = -0.934921979904175
-				X = 0.0256919991225004
-				Y = 0.0239030010998249
-				Z = -0.353115022182465
+				W = -0.934922
+				X = 0.025692
+				Y = 0.023903
+				Z = -0.353115
 			}
 			Scl = {
-				X = 1.88459610939026
+				X = 1.884596
 				Y = 1
 				Z = 1
 			}
@@ -274303,6 +274304,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
 		{
@@ -274340,6 +274343,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
 		}
@@ -353860,6 +353865,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "5f04852e-f766-51bf-871d-90d4b5195cf9"
 		}
 		id = "5f04852e-f766-51bf-871d-90d4b5195cf9"
 		lights = {
@@ -361702,18 +361708,18 @@ units = [
 		}
 		name = "climb_unit_edge_5"
 		pos = [
-			160.244018554688
-			-83.1100692749023
-			52.1075019836426
+			160.239212
+			-83.107689
+			52.183762
 		]
 		rot = [
-			0.0256919991225004
-			0.0239030010998249
-			-0.353115022182465
-			-0.934921979904175
+			0.025692
+			0.023903
+			-0.353115
+			-0.934922
 		]
 		scl = [
-			1.88459610939026
+			1.884596
 			1
 			1
 		]
