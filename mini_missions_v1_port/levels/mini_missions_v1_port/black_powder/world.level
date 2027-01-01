@@ -58086,7 +58086,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 3.749792
+			InterestPointDistance = 3.292931
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -58095,16 +58095,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 176.476028
-				Y = -61.30769
-				Z = 42.576042
+				X = 172.761917
+				Y = -54.660351
+				Z = 41.74271
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.030756
-				X = 0.001569
-				Y = -0.051481
-				Z = 0.998199
+				W = -0.146911
+				X = 0.016439
+				Y = -0.110082
+				Z = 0.982868
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.2958
@@ -163603,46 +163603,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "8d42f753-73c3-5f9d-8e58-2b323ad39018"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "decal_blood_01_4"
-			OverridePoses = {
-			}
-			Path = "units/decals/decal_blood_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 181.477233886719
-				Y = -74.2239456176758
-				Z = 40.257999420166
-			}
-			Rot = {
-				W = -0.978075981140137
-				X = 0
-				Y = 0
-				Z = -0.208250001072884
-			}
-			Scl = {
-				X = 1.30610203742981
-				Y = 1.30610203742981
-				Z = 1.30610203742981
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/decals/decal_blood_01"
-		}
-		{
-			Cameras = {
-			}
 			Id = "37b8c488-95b5-5d87-8d72-9fcdb8b511b4"
 			Layer = "Default"
 			Lights = {
@@ -219278,46 +219238,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "0bcb3528-aebc-525d-91bd-d2ff0ce9e0ac"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "reflection_probe_1"
-			OverridePoses = {
-			}
-			Path = "core/stingray_renderer/helper_units/reflection_probe/reflection_probe"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 174.469024658203
-				Y = -60.0517501831055
-				Z = 40.1269874572754
-			}
-			Rot = {
-				W = -0.969968974590302
-				X = 0
-				Y = 0
-				Z = -0.243228018283844
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "core/stingray_renderer/helper_units/reflection_probe/reflection_probe"
-		}
-		{
-			Cameras = {
-			}
 			Id = "754e26ea-eb48-5279-935e-03f290c584ae"
 			Layer = "Default"
 			Lights = {
@@ -265812,46 +265732,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "634d2a7d-19a9-5666-b38c-242c0b17bbc1"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_lamp_post_03_vt1_4997"
-			OverridePoses = {
-			}
-			Path = "units/props/merchant/prop_lamp_post_03"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 187.259216308594
-				Y = -71.8162460327148
-				Z = 41.8788223266602
-			}
-			Rot = {
-				W = -0.948656022548676
-				X = -0.00192000006791204
-				Y = -0.0098919989541173
-				Z = -0.316148996353149
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/merchant/prop_lamp_post_03"
-		}
-		{
-			Cameras = {
-			}
 			Id = "679928c3-e7ac-5e26-b3e1-6032ebcc93b2"
 			Layer = "Default"
 			Lights = {
@@ -266197,46 +266077,6 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/lights/light"
-		}
-		{
-			Cameras = {
-			}
-			Id = "67b6cd8d-dea3-5b24-bbe1-10877421faf8"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "prop_beacon_pole_01_vt1_5006"
-			OverridePoses = {
-			}
-			Path = "units/props/merchant/prop_beacon_pole_01"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 172.5
-				Y = -72.75
-				Z = 40.8170013427734
-			}
-			Rot = {
-				W = -0.995817005634308
-				X = 0.0448589995503426
-				Y = -0.0410379953682423
-				Z = 0.0682040005922318
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/props/merchant/prop_beacon_pole_01"
 		}
 		{
 			Cameras = {
@@ -274388,6 +274228,120 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
+			Id = "67b6cd8d-dea3-5b24-bbe1-10877421faf8"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_beacon_pole_01_vt1_5006"
+			OverridePoses = {
+			}
+			Path = "units/props/merchant/prop_beacon_pole_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 172.5
+				Y = -72.75
+				Z = 40.8170013427734
+			}
+			Rot = {
+				W = -0.995817005634308
+				X = 0.0448589995503426
+				Y = -0.0410379953682423
+				Z = 0.0682040005922318
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/merchant/prop_beacon_pole_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "8d42f753-73c3-5f9d-8e58-2b323ad39018"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "decal_blood_01_4"
+			OverridePoses = {
+			}
+			Path = "units/decals/decal_blood_01"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 181.477233886719
+				Y = -74.2239456176758
+				Z = 40.257999420166
+			}
+			Rot = {
+				W = -0.978075981140137
+				X = 0
+				Y = 0
+				Z = -0.208250001072884
+			}
+			Scl = {
+				X = 1.30610203742981
+				Y = 1.30610203742981
+				Z = 1.30610203742981
+			}
+			ScriptData = {
+			}
+			Type = "units/decals/decal_blood_01"
+		}
+		{
+			Cameras = {
+			}
+			Id = "634d2a7d-19a9-5666-b38c-242c0b17bbc1"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "prop_lamp_post_03_vt1_4997"
+			OverridePoses = {
+			}
+			Path = "units/props/merchant/prop_lamp_post_03"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 187.259216308594
+				Y = -71.8162460327148
+				Z = 41.8788223266602
+			}
+			Rot = {
+				W = -0.948656022548676
+				X = -0.00192000006791204
+				Y = -0.0098919989541173
+				Z = -0.316148996353149
+			}
+			Scl = {
+				X = 1
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+			}
+			Type = "units/props/merchant/prop_lamp_post_03"
+		}
+		{
+			Cameras = {
+			}
 			Id = "7f7566a8-068c-4292-a7d1-5141bb9e45ef"
 			Layer = "Default"
 			Lights = {
@@ -274404,9 +274358,9 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 188.8582
-				Y = -70.343506
-				Z = 50.932682
+				X = 188.91008
+				Y = -70.315666
+				Z = 50.931561
 			}
 			Rot = {
 				W = -0.243798
@@ -274415,13 +274369,11 @@ editor_metadata = {
 				Z = 0.969756
 			}
 			Scl = {
-				X = 2
-				Y = 2
+				X = 1
+				Y = 1
 				Z = 0.1
 			}
 			ScriptData = {
-				disable_ledge_collision = true
-				gwnavgenexcluded = true
 			}
 			Type = "units/whitebox/whitebox_cube_1x1_invis"
 		}
@@ -419170,36 +419122,6 @@ units = [
 		}
 		data = {
 		}
-		id = "8d42f753-73c3-5f9d-8e58-2b323ad39018"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "decal_blood_01_4"
-		pos = [
-			181.477233886719
-			-74.2239456176758
-			40.257999420166
-		]
-		rot = [
-			0
-			0
-			-0.208250001072884
-			-0.978075981140137
-		]
-		scl = [
-			1.30610203742981
-			1.30610203742981
-			1.30610203742981
-		]
-		type = "units/decals/decal_blood_01"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "37b8c488-95b5-5d87-8d72-9fcdb8b511b4"
 		lights = {
 		}
@@ -461104,36 +461026,6 @@ units = [
 		cameras = {
 		}
 		data = {
-		}
-		id = "0bcb3528-aebc-525d-91bd-d2ff0ce9e0ac"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "reflection_probe_1"
-		pos = [
-			174.469024658203
-			-60.0517501831055
-			40.1269874572754
-		]
-		rot = [
-			0
-			0
-			-0.243228018283844
-			-0.969968974590302
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "core/stingray_renderer/helper_units/reflection_probe/reflection_probe"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			distance_through_level = 158.013138
 		}
 		id = "754e26ea-eb48-5279-935e-03f290c584ae"
@@ -497307,36 +497199,6 @@ units = [
 		}
 		data = {
 		}
-		id = "634d2a7d-19a9-5666-b38c-242c0b17bbc1"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_lamp_post_03_vt1_4997"
-		pos = [
-			187.259216308594
-			-71.8162460327148
-			41.8788223266602
-		]
-		rot = [
-			-0.00192000006791204
-			-0.0098919989541173
-			-0.316148996353149
-			-0.948656022548676
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/merchant/prop_lamp_post_03"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "679928c3-e7ac-5e26-b3e1-6032ebcc93b2"
 		lights = {
 		}
@@ -497598,36 +497460,6 @@ units = [
 			1
 		]
 		type = "units/lights/light"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
-		id = "67b6cd8d-dea3-5b24-bbe1-10877421faf8"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "prop_beacon_pole_01_vt1_5006"
-		pos = [
-			172.5
-			-72.75
-			40.8170013427734
-		]
-		rot = [
-			0.0448589995503426
-			-0.0410379953682423
-			0.0682040005922318
-			-0.995817005634308
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/props/merchant/prop_beacon_pole_01"
 	}
 	{
 		cameras = {
@@ -503949,8 +503781,96 @@ units = [
 		cameras = {
 		}
 		data = {
-			disable_ledge_collision = true
-			gwnavgenexcluded = true
+		}
+		id = "67b6cd8d-dea3-5b24-bbe1-10877421faf8"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_beacon_pole_01_vt1_5006"
+		pos = [
+			172.5
+			-72.75
+			40.8170013427734
+		]
+		rot = [
+			0.0448589995503426
+			-0.0410379953682423
+			0.0682040005922318
+			-0.995817005634308
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/merchant/prop_beacon_pole_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "8d42f753-73c3-5f9d-8e58-2b323ad39018"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "decal_blood_01_4"
+		pos = [
+			181.477233886719
+			-74.2239456176758
+			40.257999420166
+		]
+		rot = [
+			0
+			0
+			-0.208250001072884
+			-0.978075981140137
+		]
+		scl = [
+			1.30610203742981
+			1.30610203742981
+			1.30610203742981
+		]
+		type = "units/decals/decal_blood_01"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "634d2a7d-19a9-5666-b38c-242c0b17bbc1"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "prop_lamp_post_03_vt1_4997"
+		pos = [
+			187.259216308594
+			-71.8162460327148
+			41.8788223266602
+		]
+		rot = [
+			-0.00192000006791204
+			-0.0098919989541173
+			-0.316148996353149
+			-0.948656022548676
+		]
+		scl = [
+			1
+			1
+			1
+		]
+		type = "units/props/merchant/prop_lamp_post_03"
+	}
+	{
+		cameras = {
+		}
+		data = {
 		}
 		id = "7f7566a8-068c-4292-a7d1-5141bb9e45ef"
 		lights = {
@@ -503960,9 +503880,9 @@ units = [
 		}
 		name = "plank_walkway_platform_004"
 		pos = [
-			188.8582
-			-70.343506
-			50.932682
+			188.91008
+			-70.315666
+			50.931561
 		]
 		rot = [
 			0.007579
@@ -503971,8 +503891,8 @@ units = [
 			-0.243798
 		]
 		scl = [
-			2
-			2
+			1
+			1
 			0.1
 		]
 		type = "units/whitebox/whitebox_cube_1x1_invis"
