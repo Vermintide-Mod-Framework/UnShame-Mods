@@ -58086,7 +58086,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 2.310996
+			InterestPointDistance = 3.749792
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -58095,16 +58095,16 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 156.889816
-				Y = -79.181351
-				Z = 53.872116
+				X = 176.476028
+				Y = -61.30769
+				Z = 42.576042
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.376581
-				X = 0.173847
-				Y = -0.381415
-				Z = 0.826127
+				W = -0.030756
+				X = 0.001569
+				Y = -0.051481
+				Z = 0.998199
 			}
 			RotationSpeed = 0.003
 			TranslationSpeed = 0.2958
@@ -58676,15 +58676,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 197.119723
-				Y = -46.533014
-				Z = 40.608978
+				X = 202.686844
+				Y = -45.029739
+				Z = 42.034996
 			}
 			Rot = {
-				W = -0.96372
+				W = 0.461612
 				X = 0
 				Y = 0
-				Z = -0.266914
+				Z = 0.887082
 			}
 			Scl = {
 				X = 1
@@ -78228,7 +78228,6 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				smart_object_id = "5f04852e-f766-51bf-871d-90d4b5195cf9"
 			}
 			StoryOverridePoses = {
 			}
@@ -88650,13 +88649,13 @@ editor_metadata = {
 				Z = 52.183762
 			}
 			Rot = {
-				W = -0.934922
-				X = 0.025692
-				Y = 0.023903
-				Z = -0.353115
+				W = -0.934921979904175
+				X = 0.0256919991225004
+				Y = 0.0239030010998249
+				Z = -0.353115022182465
 			}
 			Scl = {
-				X = 1.884596
+				X = 1.88459610939026
 				Y = 1
 				Z = 1
 			}
@@ -273960,15 +273959,15 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 200.221344
-				Y = -46.663578
-				Z = 40.554169
+				X = 217.965942
+				Y = -74.318871
+				Z = 47.691673
 			}
 			Rot = {
-				W = -0.308697
-				X = 0
-				Y = 0
-				Z = 0.95116
+				W = 0.376739
+				X = 0.609411
+				Y = -0.357313
+				Z = 0.599177
 			}
 			Scl = {
 				X = 2.021985
@@ -274347,6 +274346,84 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "core/gwnav/units/seedpoint/seedpoint"
+		}
+		{
+			Cameras = {
+			}
+			Id = "89874bbe-972b-4d43-a34c-939e359ab859"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "plank_walkway_platform_003"
+			OverridePoses = {
+			}
+			Path = "units/whitebox/whitebox_cube_1x1_invis"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 200.221344
+				Y = -46.663578
+				Z = 40.554169
+			}
+			Rot = {
+				W = -0.308697
+				X = 0
+				Y = 0
+				Z = 0.95116
+			}
+			Scl = {
+				X = 2.021985
+				Y = 4.814654
+				Z = 0.1
+			}
+			ScriptData = {
+			}
+			Type = "units/whitebox/whitebox_cube_1x1_invis"
+		}
+		{
+			Cameras = {
+			}
+			Id = "7f7566a8-068c-4292-a7d1-5141bb9e45ef"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "plank_walkway_platform_004"
+			OverridePoses = {
+			}
+			Path = "units/whitebox/whitebox_cube_1x1_invis"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 188.8582
+				Y = -70.343506
+				Z = 50.932682
+			}
+			Rot = {
+				W = -0.243798
+				X = 0.007579
+				Y = 0.00885
+				Z = 0.969756
+			}
+			Scl = {
+				X = 2
+				Y = 2
+				Z = 0.1
+			}
+			ScriptData = {
+				disable_ledge_collision = true
+				gwnavgenexcluded = true
+			}
+			Type = "units/whitebox/whitebox_cube_1x1_invis"
 		}
 	]
 	Volumes = [
@@ -339210,15 +339287,15 @@ units = [
 		}
 		name = "chr_npc_ferry_lady_1"
 		pos = [
-			197.119723
-			-46.533014
-			40.608978
+			202.686844
+			-45.029739
+			42.034996
 		]
 		rot = [
 			0
 			0
-			-0.266914
-			-0.96372
+			0.887082
+			0.461612
 		]
 		scl = [
 			1
@@ -353865,7 +353942,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "5f04852e-f766-51bf-871d-90d4b5195cf9"
 		}
 		id = "5f04852e-f766-51bf-871d-90d4b5195cf9"
 		lights = {
@@ -361713,13 +361789,13 @@ units = [
 			52.183762
 		]
 		rot = [
-			0.025692
-			0.023903
-			-0.353115
-			-0.934922
+			0.0256919991225004
+			0.0239030010998249
+			-0.353115022182465
+			-0.934921979904175
 		]
 		scl = [
-			1.884596
+			1.88459610939026
 			1
 			1
 		]
@@ -503545,15 +503621,15 @@ units = [
 		}
 		name = "plank_walkway_platform_002"
 		pos = [
-			200.221344
-			-46.663578
-			40.554169
+			217.965942
+			-74.318871
+			47.691673
 		]
 		rot = [
-			0
-			0
-			0.95116
-			-0.308697
+			0.609411
+			-0.357313
+			0.599177
+			0.376739
 		]
 		scl = [
 			2.021985
@@ -503838,6 +503914,68 @@ units = [
 			1
 		]
 		type = "core/gwnav/units/seedpoint/seedpoint"
+	}
+	{
+		cameras = {
+		}
+		data = {
+		}
+		id = "89874bbe-972b-4d43-a34c-939e359ab859"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "plank_walkway_platform_003"
+		pos = [
+			200.221344
+			-46.663578
+			40.554169
+		]
+		rot = [
+			0
+			0
+			0.95116
+			-0.308697
+		]
+		scl = [
+			2.021985
+			4.814654
+			0.1
+		]
+		type = "units/whitebox/whitebox_cube_1x1_invis"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			disable_ledge_collision = true
+			gwnavgenexcluded = true
+		}
+		id = "7f7566a8-068c-4292-a7d1-5141bb9e45ef"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "plank_walkway_platform_004"
+		pos = [
+			188.8582
+			-70.343506
+			50.932682
+		]
+		rot = [
+			0.007579
+			0.00885
+			0.969756
+			-0.243798
+		]
+		scl = [
+			2
+			2
+			0.1
+		]
+		type = "units/whitebox/whitebox_cube_1x1_invis"
 	}
 	{
 		cameras = {
