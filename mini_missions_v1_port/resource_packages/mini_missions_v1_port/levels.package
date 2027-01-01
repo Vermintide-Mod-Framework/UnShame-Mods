@@ -58,7 +58,6 @@ level = [
 
 material = [
 	"core/gwnav/units/seedpoint/seedpoint"
-	"core/stingray_renderer/helper_units/reflection_probe/reflection_probe"
 	"core/units/camera_mesh"
 	"core/units/wwise_source"
 	"fx/cata_torch_wall_01/sparks"
@@ -698,7 +697,6 @@ tome = [
 
 unit = [
 	"core/editor_slave/units/sound_source_icon/sound_source_icon"
-	"core/stingray_renderer/helper_units/reflection_probe/reflection_probe"
 	"core/units/camera_mesh"
 	"fx/units/chr_horse"
 	"fx/units/skaven_tech_spark"

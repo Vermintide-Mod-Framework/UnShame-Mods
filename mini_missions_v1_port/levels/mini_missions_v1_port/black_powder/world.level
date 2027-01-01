@@ -58095,19 +58095,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 172.761917
-				Y = -54.660351
-				Z = 41.74271
+				X = 185.066528
+				Y = -62.141663
+				Z = 52.425365
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.146911
-				X = 0.016439
-				Y = -0.110082
-				Z = 0.982868
+				W = 0.420052
+				X = -0.123322
+				Y = -0.253238
+				Z = 0.862681
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2958
+			TranslationSpeed = 0.4437
 		}
 	}
 	Triggers = [
@@ -274223,6 +274223,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/whitebox/whitebox_cube_1x1_invis"
 		}
 		{
@@ -274260,6 +274262,8 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/props/merchant/prop_beacon_pole_01"
 		}
@@ -274299,6 +274303,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/decals/decal_blood_01"
 		}
 		{
@@ -274337,6 +274343,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/props/merchant/prop_lamp_post_03"
 		}
 		{
@@ -274374,6 +274382,8 @@ editor_metadata = {
 				Z = 0.1
 			}
 			ScriptData = {
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/whitebox/whitebox_cube_1x1_invis"
 		}
@@ -286879,14 +286889,14 @@ flow = {
 			out_events = {
 				out = [
 					{
-						event = 0
-						id = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc:0"
-						node = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
-					}
-					{
 						event = 1
 						id = "3d3dbd7a-3254-5175-963f-b8b960005c41:1"
 						node = "3d3dbd7a-3254-5175-963f-b8b960005c41"
+					}
+					{
+						event = 0
+						id = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc:0"
+						node = "3ca805ed-8c7c-59b9-8bd4-5e555f5594fc"
 					}
 				]
 			}
