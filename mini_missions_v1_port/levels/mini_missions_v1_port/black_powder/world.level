@@ -3784,7 +3784,7 @@ editor_metadata = {
 					UseMyUnit = false
 				}
 				ParentNode = {
-					Value = "a_ferry_pos_006"
+					Value = "a_ferry_pos_01"
 				}
 				Unlink = {
 				}
@@ -276586,7 +276586,7 @@ flow = {
 				child = null
 				child_node = "root_point"
 				parent = null
-				parent_node = "a_ferry_pos_006"
+				parent_node = "a_ferry_pos_01"
 			}
 		}
 		{
