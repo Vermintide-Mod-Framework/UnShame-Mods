@@ -239,7 +239,8 @@ Steps for one level:
   `vt1_event_level_with_roaming` and `vt1_city_wall`. Each picks it in its `level_settings.lua`. Their breeds are
   worked out as the game does for its own directors. Their specials, roaming, packs and hordes are Vermintide 2's
   defaults, as Vermintide 1's were its defaults.
-- Waterfront, Wheat and Chaff and Black Powder use the game's default director. Their `boss_spawning_method` is
+- Waterfront and Wheat and Chaff use the game's default director, and Black Powder one of its own that differs only in
+  when specials are held back. The three levels' `boss_spawning_method` is
   `"bypassed"`, so the game places no random bosses or patrols. The user chose it for Wheat and Chaff (2026-12-29), which
   has no patrol routes, and for Black Powder (2026-12-30). Loot rats are still placed.
 
@@ -1167,6 +1168,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Specials come during the whole event, as in Wheat and Chaff and as the user asked (2026-12-30). The event turns off
   only the pacing's hordes, with `control_hordes` before each wave. It had Vermintide 1's `control_pacing`, which in
   Vermintide 2 also stops the specials.
+- The level's director, `vt1_black_powder`, is the default one without `delay_specials_threat_value` (2027-01-02). With
+  it, no special comes while the threat of the enemies in the fight is over 40 to 60 below Cataclysm, and a dead
+  special's cooldown doesn't start either. A wave is over that for most of its time: 40 clan rats are 60. The user
+  noticed that specials were much rarer with the bigger waves.
+  - The pacing still stops specials for its break of 50 to 70 s after the players had a hard time, as in Waterfront.
 - The mod doesn't make career skills drop the barrel, as the user asked (2027-01-02). Only Wheat and Chaff's sacks have
   that. The game itself still drops it for the skills that bring out a weapon.
 - When a player is made to drop a keg (`explosive_barrel_objective`), the game spawns an ordinary `explosive_barrel`, also

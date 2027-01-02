@@ -8,6 +8,8 @@ return {
 	-- The picture on the map and the small picture in the lobby browser. They are PNGs in the level's folder.
 	level_image = "level_image_mini_missions_v1_port_black_powder",
 	small_level_image = "level_image_mini_missions_v1_port_black_powder_small",
+	-- The level's own director, from conflict_settings.lua
+	conflict_settings = "vt1_black_powder",
 	-- No random bosses or patrols. The level's terror event sends the rat ogres.
 	boss_spawning_method = "bypassed",
 	default_surface_material = "stone",
