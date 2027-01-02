@@ -181,18 +181,6 @@ local bridge_event_repeat = {}
 add_all_waves(bridge_event, true)
 add_all_waves(bridge_event_repeat, false)
 
--- A step that spawns one disabler, picked at random
-local function random_disabler()
-	return {
-		"spawn_special",
-		breed_name = {
-			"skaven_pack_master",
-			"skaven_gutter_runner",
-			"chaos_corruptor_sorcerer"
-		}
-	}
-end
-
 local terror_events = {
 	-- Vermintide 1's specials bursts. Vermintide 1's spawn step ignored the amount after "spawn" and spawned one special.
 	-- These spawn_special steps spawn the amount, picking one of its numbers at random.
@@ -237,27 +225,76 @@ local terror_events = {
 			composition_type = "storm_vermin_shields_small"
 		}
 	},
-	-- The flow starts these when the boat has two, four and six barrels
+	-- The flow starts these when the boat has two, four and six barrels. Each disabler is picked at random.
 	two_barrels_placed = {
-		random_disabler(),
-		random_disabler()
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		},
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		}
 	},
 	four_barrels_placed = {
 		{
 			"spawn",
 			breed_name = "skaven_rat_ogre"
 		},
-		random_disabler(),
-		random_disabler()
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		},
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		}
 	},
 	six_barrels_placed = {
 		{
 			"spawn",
 			breed_name = "skaven_rat_ogre"
 		},
-		random_disabler(),
-		random_disabler(),
-		random_disabler()
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		},
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		},
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
+			}
+		}
 	},
 	-- The mod starts one of these when a player takes a barrel from its spawner. They come from spawners near the players.
 	pickup_berzerkers = {
