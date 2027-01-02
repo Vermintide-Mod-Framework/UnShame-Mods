@@ -1,115 +1,118 @@
 local smart_objects = {
-	["535cb7ac-c4e6-5eca-b8d4-fce0ed4e9859"] = {
+	["da79bad0-129f-5f59-a65e-4e40baac45d6"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 181.77957153320313,
-					[2] = -30.647380828857422,
-					[3] = 47.332828521728516,
+					[1] = 196.46308898925781,
+					[2] = -62.477169036865234,
+					[3] = 45.902252197265625,
 				},
-				is_on_edge = true,
-				is_bidirectional = false,
+				is_on_edge = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 667,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 747,
 			pos1 = {
-				[1] = 181.07774353027344,
-				[2] = -29.93510627746582,
-				[3] = 47.410274505615234,
+				[1] = 196.89456176757813,
+				[2] = -63.379299163818359,
+				[3] = 45.790740966796875,
 			},
 			pos2 = {
-				[1] = 182.48149108886719,
-				[2] = -31.359685897827148,
-				[3] = 39.791824340820313,
+				[1] = 196.0316162109375,
+				[2] = -61.575038909912109,
+				[3] = 41.495708465576172,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 182.166015625,
-					[2] = -30.266597747802734,
-					[3] = 46.596828460693359,
+					[1] = 195.65216064453125,
+					[2] = -62.865016937255859,
+					[3] = 45.902252197265625,
 				},
-				is_on_edge = true,
-				is_bidirectional = false,
+				is_on_edge = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 668,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 748,
 			pos1 = {
-				[1] = 181.46418762207031,
-				[2] = -29.554317474365234,
-				[3] = 46.719200134277344,
+				[1] = 196.08363342285156,
+				[2] = -63.767147064208984,
+				[3] = 45.790740966796875,
 			},
 			pos2 = {
-				[1] = 182.867919921875,
-				[2] = -30.978902816772461,
-				[3] = 39.758506774902344,
+				[1] = 195.22068786621094,
+				[2] = -61.962886810302734,
+				[3] = 41.496570587158203,
 			},
 		},
 		[3] = {
 			data = {
-				ledge_position1 = {
-					[1] = 179.76228332519531,
-					[2] = -30.708227157592773,
-					[3] = 47.911705017089844,
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 194.84123229980469,
+					[2] = -63.252864837646484,
+					[3] = 45.902252197265625,
 				},
 				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 180.53437805175781,
-					[2] = -29.935335159301758,
-					[3] = 47.841300964355469,
-				},
-				ledge_position = {
-					[1] = 180.44691467285156,
-					[2] = -30.022861480712891,
-					[3] = 48.027645111083984,
-				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 669,
+			smart_object_index = 749,
 			pos1 = {
-				[1] = 179.05558776855469,
-				[2] = -31.415735244750977,
-				[3] = 46.625785827636719,
+				[1] = 195.272705078125,
+				[2] = -64.154991149902344,
+				[3] = 45.790740966796875,
 			},
 			pos2 = {
-				[1] = 181.24114990234375,
-				[2] = -29.22789192199707,
-				[3] = 46.626274108886719,
+				[1] = 194.40975952148438,
+				[2] = -62.350734710693359,
+				[3] = 41.501480102539063,
 			},
 		},
 		[4] = {
 			data = {
-				ledge_position1 = {
-					[1] = 181.13557434082031,
-					[2] = -30.579057693481445,
-					[3] = 47.830284118652344,
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 194.03030395507813,
+					[2] = -63.640708923339844,
+					[3] = 45.902252197265625,
 				},
 				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 180.38876342773438,
-					[2] = -31.32664680480957,
-					[3] = 47.910537719726563,
-				},
-				ledge_position = {
-					[1] = 181.06965637207031,
-					[2] = -30.64494514465332,
-					[3] = 48.017112731933594,
-				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 670,
+			smart_object_index = 750,
 			pos1 = {
-				[1] = 181.84231567382813,
-				[2] = -29.871606826782227,
-				[3] = 46.6771240234375,
+				[1] = 194.46177673339844,
+				[2] = -64.542839050292969,
+				[3] = 45.798694610595703,
 			},
 			pos2 = {
-				[1] = 179.68208312988281,
-				[2] = -32.034175872802734,
-				[3] = 46.602790832519531,
+				[1] = 193.59883117675781,
+				[2] = -62.738578796386719,
+				[3] = 41.529277801513672,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 193.21937561035156,
+					[2] = -64.028556823730469,
+					[3] = 45.902252197265625,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 751,
+			pos1 = {
+				[1] = 193.65084838867188,
+				[2] = -64.930686950683594,
+				[3] = 45.864566802978516,
+			},
+			pos2 = {
+				[1] = 192.78790283203125,
+				[2] = -63.126426696777344,
+				[3] = 41.557071685791016,
 			},
 		},
 	},
@@ -134,7 +137,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 509,
+			smart_object_index = 513,
 			pos1 = {
 				[1] = 166.72882080078125,
 				[2] = -95.861869812011719,
@@ -166,7 +169,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 510,
+			smart_object_index = 514,
 			pos1 = {
 				[1] = 166.24198913574219,
 				[2] = -95.308845520019531,
@@ -198,7 +201,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 511,
+			smart_object_index = 515,
 			pos1 = {
 				[1] = 165.75515747070313,
 				[2] = -94.755813598632813,
@@ -223,7 +226,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 130,
+			smart_object_index = 129,
 			pos1 = {
 				[1] = 154.37986755371094,
 				[2] = 14.324995040893555,
@@ -246,7 +249,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 131,
+			smart_object_index = 130,
 			pos1 = {
 				[1] = 155.11883544921875,
 				[2] = 14.882441520690918,
@@ -269,7 +272,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 132,
+			smart_object_index = 131,
 			pos1 = {
 				[1] = 156.59675598144531,
 				[2] = 15.997345924377441,
@@ -292,7 +295,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 133,
+			smart_object_index = 132,
 			pos1 = {
 				[1] = 157.33573913574219,
 				[2] = 16.554794311523438,
@@ -315,7 +318,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 134,
+			smart_object_index = 133,
 			pos1 = {
 				[1] = 158.81367492675781,
 				[2] = 17.669715881347656,
@@ -338,7 +341,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 135,
+			smart_object_index = 134,
 			pos1 = {
 				[1] = 159.55264282226563,
 				[2] = 18.227163314819336,
@@ -361,7 +364,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 136,
+			smart_object_index = 135,
 			pos1 = {
 				[1] = 160.29161071777344,
 				[2] = 18.784616470336914,
@@ -384,7 +387,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 137,
+			smart_object_index = 136,
 			pos1 = {
 				[1] = 161.76954650878906,
 				[2] = 19.899511337280273,
@@ -418,7 +421,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 234,
+			smart_object_index = 233,
 			pos1 = {
 				[1] = 156.49931335449219,
 				[2] = 38.994220733642578,
@@ -450,7 +453,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 235,
+			smart_object_index = 234,
 			pos1 = {
 				[1] = 156.97402954101563,
 				[2] = 39.655807495117188,
@@ -476,7 +479,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 262,
+			smart_object_index = 261,
 			pos1 = {
 				[1] = 160.23831176757813,
 				[2] = -46.592082977294922,
@@ -500,7 +503,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 263,
+			smart_object_index = 262,
 			pos1 = {
 				[1] = 161.07284545898438,
 				[2] = -46.127147674560547,
@@ -524,7 +527,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 264,
+			smart_object_index = 263,
 			pos1 = {
 				[1] = 161.90736389160156,
 				[2] = -45.662208557128906,
@@ -548,7 +551,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 265,
+			smart_object_index = 264,
 			pos1 = {
 				[1] = 162.74188232421875,
 				[2] = -45.197269439697266,
@@ -573,7 +576,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 866,
+			smart_object_index = 547,
 			pos1 = {
 				[1] = 186.33424377441406,
 				[2] = -81.240005493164063,
@@ -596,7 +599,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 867,
+			smart_object_index = 548,
 			pos1 = {
 				[1] = 185.61862182617188,
 				[2] = -81.681854248046875,
@@ -619,7 +622,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 868,
+			smart_object_index = 549,
 			pos1 = {
 				[1] = 182.75611877441406,
 				[2] = -83.449272155761719,
@@ -654,7 +657,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 482,
+			smart_object_index = 484,
 			pos1 = {
 				[1] = 154.2684326171875,
 				[2] = -70.422584533691406,
@@ -687,7 +690,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 483,
+			smart_object_index = 485,
 			pos1 = {
 				[1] = 153.42950439453125,
 				[2] = -70.827461242675781,
@@ -844,7 +847,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 512,
+			smart_object_index = 516,
 			pos1 = {
 				[1] = 157.56640625,
 				[2] = -4.2305755615234375,
@@ -869,7 +872,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 393,
+			smart_object_index = 388,
 			pos1 = {
 				[1] = 194.9017333984375,
 				[2] = -59.877376556396484,
@@ -892,7 +895,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 394,
+			smart_object_index = 389,
 			pos1 = {
 				[1] = 195.76870727539063,
 				[2] = -59.433055877685547,
@@ -915,7 +918,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 395,
+			smart_object_index = 390,
 			pos1 = {
 				[1] = 196.63568115234375,
 				[2] = -58.988731384277344,
@@ -935,7 +938,7 @@ local smart_objects = {
 				scale = 1.5000083446502686,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 733,
+			smart_object_index = 893,
 			pos1 = {
 				[1] = 145.72645568847656,
 				[2] = -62.3001708984375,
@@ -953,7 +956,7 @@ local smart_objects = {
 				scale = 1.6250094175338745,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 734,
+			smart_object_index = 894,
 			pos1 = {
 				[1] = 145.75123596191406,
 				[2] = -62.799560546875,
@@ -1109,7 +1112,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 923,
+			smart_object_index = 928,
 			pos1 = {
 				[1] = 159.94842529296875,
 				[2] = -84.869644165039063,
@@ -1132,7 +1135,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 924,
+			smart_object_index = 929,
 			pos1 = {
 				[1] = 160.55506896972656,
 				[2] = -84.162689208984375,
@@ -1155,7 +1158,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 925,
+			smart_object_index = 930,
 			pos1 = {
 				[1] = 161.24679565429688,
 				[2] = -83.552169799804688,
@@ -1180,7 +1183,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 671,
+			smart_object_index = 683,
 			pos1 = {
 				[1] = 189.51103210449219,
 				[2] = -80.708412170410156,
@@ -1203,7 +1206,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 672,
+			smart_object_index = 684,
 			pos1 = {
 				[1] = 190.2939453125,
 				[2] = -80.284141540527344,
@@ -1228,7 +1231,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 966,
+			smart_object_index = 971,
 			pos1 = {
 				[1] = 156.49699401855469,
 				[2] = -95.745758056640625,
@@ -1251,7 +1254,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 967,
+			smart_object_index = 972,
 			pos1 = {
 				[1] = 157.15965270996094,
 				[2] = -95.271018981933594,
@@ -1274,7 +1277,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 968,
+			smart_object_index = 973,
 			pos1 = {
 				[1] = 157.82232666015625,
 				[2] = -94.796295166015625,
@@ -1297,7 +1300,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 969,
+			smart_object_index = 974,
 			pos1 = {
 				[1] = 158.48501586914063,
 				[2] = -94.321548461914063,
@@ -1320,7 +1323,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 970,
+			smart_object_index = 975,
 			pos1 = {
 				[1] = 159.14767456054688,
 				[2] = -93.846809387207031,
@@ -1411,7 +1414,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 546,
+			smart_object_index = 646,
 			pos1 = {
 				[1] = 143.57798767089844,
 				[2] = -59.356468200683594,
@@ -1434,7 +1437,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 547,
+			smart_object_index = 647,
 			pos1 = {
 				[1] = 144.56161499023438,
 				[2] = -59.17626953125,
@@ -1447,28 +1450,97 @@ local smart_objects = {
 			},
 		},
 	},
-	["530e54b4-5725-542f-b951-e8dacdad346b"] = {
+	["6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 189.4232177734375,
-					[2] = -72.387138366699219,
-					[3] = 43.844757080078125,
+					[1] = 131.15937805175781,
+					[2] = -64.658416748046875,
+					[3] = 46.988906860351563,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 745,
+			smart_object_index = 341,
 			pos1 = {
-				[1] = 189.92379760742188,
-				[2] = -73.252830505371094,
-				[3] = 43.805400848388672,
+				[1] = 132.14653015136719,
+				[2] = -64.498725891113281,
+				[3] = 46.265323638916016,
 			},
 			pos2 = {
-				[1] = 188.92263793945313,
-				[2] = -71.521446228027344,
-				[3] = 40.109432220458984,
+				[1] = 130.17221069335938,
+				[2] = -64.818138122558594,
+				[3] = 44.521438598632813,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 131.295166015625,
+					[2] = -65.497749328613281,
+					[3] = 46.988906860351563,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 342,
+			pos1 = {
+				[1] = 132.28233337402344,
+				[2] = -65.338050842285156,
+				[3] = 46.289989471435547,
+			},
+			pos2 = {
+				[1] = 130.30799865722656,
+				[2] = -65.657470703125,
+				[3] = 44.498218536376953,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 131.43096923828125,
+					[2] = -66.337074279785156,
+					[3] = 46.988906860351563,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 343,
+			pos1 = {
+				[1] = 132.41812133789063,
+				[2] = -66.177375793457031,
+				[3] = 46.314338684082031,
+			},
+			pos2 = {
+				[1] = 130.44380187988281,
+				[2] = -66.496795654296875,
+				[3] = 44.475189208984375,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 131.5667724609375,
+					[2] = -67.176406860351563,
+					[3] = 46.988906860351563,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 344,
+			pos1 = {
+				[1] = 132.55393981933594,
+				[2] = -67.016700744628906,
+				[3] = 46.367546081542969,
+			},
+			pos2 = {
+				[1] = 130.57960510253906,
+				[2] = -67.336128234863281,
+				[3] = 44.4527587890625,
 			},
 		},
 	},
@@ -1493,7 +1565,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 396,
+			smart_object_index = 391,
 			pos1 = {
 				[1] = 202.47564697265625,
 				[2] = -53.309246063232422,
@@ -1525,7 +1597,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 397,
+			smart_object_index = 392,
 			pos1 = {
 				[1] = 203.22547912597656,
 				[2] = -52.889060974121094,
@@ -1557,7 +1629,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 398,
+			smart_object_index = 393,
 			pos1 = {
 				[1] = 203.97525024414063,
 				[2] = -52.468860626220703,
@@ -1581,7 +1653,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 399,
+			smart_object_index = 394,
 			pos1 = {
 				[1] = 202.12689208984375,
 				[2] = -51.639705657958984,
@@ -1605,7 +1677,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 400,
+			smart_object_index = 395,
 			pos1 = {
 				[1] = 201.75981140136719,
 				[2] = -50.949409484863281,
@@ -1630,7 +1702,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 236,
+			smart_object_index = 235,
 			pos1 = {
 				[1] = 152.76573181152344,
 				[2] = -52.523998260498047,
@@ -1648,7 +1720,7 @@ local smart_objects = {
 				scale = 1.3750113248825073,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 237,
+			smart_object_index = 236,
 			pos1 = {
 				[1] = 154.77888488769531,
 				[2] = -53.746967315673828,
@@ -1666,7 +1738,7 @@ local smart_objects = {
 				scale = 1.2500096559524536,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 238,
+			smart_object_index = 237,
 			pos1 = {
 				[1] = 153.87327575683594,
 				[2] = -54.107860565185547,
@@ -1684,7 +1756,7 @@ local smart_objects = {
 				scale = 1.1250112056732178,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 239,
+			smart_object_index = 238,
 			pos1 = {
 				[1] = 152.96766662597656,
 				[2] = -54.468757629394531,
@@ -1709,7 +1781,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 710,
+			smart_object_index = 703,
 			pos1 = {
 				[1] = 201.59011840820313,
 				[2] = -68.803153991699219,
@@ -1734,7 +1806,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 673,
+			smart_object_index = 872,
 			pos1 = {
 				[1] = 178.76008605957031,
 				[2] = -34.217510223388672,
@@ -1757,7 +1829,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 674,
+			smart_object_index = 873,
 			pos1 = {
 				[1] = 178.63020324707031,
 				[2] = -35.093730926513672,
@@ -1780,7 +1852,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 675,
+			smart_object_index = 874,
 			pos1 = {
 				[1] = 178.50030517578125,
 				[2] = -35.969936370849609,
@@ -1803,7 +1875,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 676,
+			smart_object_index = 875,
 			pos1 = {
 				[1] = 178.37040710449219,
 				[2] = -36.846153259277344,
@@ -1828,7 +1900,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 549,
+			smart_object_index = 550,
 			pos1 = {
 				[1] = 183.3472900390625,
 				[2] = -74.233016967773438,
@@ -1853,7 +1925,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 349,
+			smart_object_index = 345,
 			pos1 = {
 				[1] = 159.86329650878906,
 				[2] = -87.039314270019531,
@@ -1876,7 +1948,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 350,
+			smart_object_index = 346,
 			pos1 = {
 				[1] = 160.49409484863281,
 				[2] = -86.515480041503906,
@@ -1901,7 +1973,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 316,
+			smart_object_index = 310,
 			pos1 = {
 				[1] = 145.15400695800781,
 				[2] = -65.271568298339844,
@@ -1924,7 +1996,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 317,
+			smart_object_index = 311,
 			pos1 = {
 				[1] = 144.73616027832031,
 				[2] = -64.411125183105469,
@@ -1947,7 +2019,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 318,
+			smart_object_index = 312,
 			pos1 = {
 				[1] = 144.31831359863281,
 				[2] = -63.550739288330078,
@@ -1973,7 +2045,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 87,
+			smart_object_index = 86,
 			pos1 = {
 				[1] = 216.39895629882813,
 				[2] = -65.525688171386719,
@@ -1993,7 +2065,7 @@ local smart_objects = {
 				scale = 1.8749934434890747,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 190,
+			smart_object_index = 191,
 			pos1 = {
 				[1] = 175.49882507324219,
 				[2] = 55.656192779541016,
@@ -2018,7 +2090,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 822,
+			smart_object_index = 655,
 			pos1 = {
 				[1] = 167.57992553710938,
 				[2] = 56.030845642089844,
@@ -2041,7 +2113,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 823,
+			smart_object_index = 656,
 			pos1 = {
 				[1] = 167.17739868164063,
 				[2] = 55.129135131835938,
@@ -2064,7 +2136,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 824,
+			smart_object_index = 657,
 			pos1 = {
 				[1] = 166.77487182617188,
 				[2] = 54.227432250976563,
@@ -2087,7 +2159,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 825,
+			smart_object_index = 658,
 			pos1 = {
 				[1] = 166.37229919433594,
 				[2] = 53.325725555419922,
@@ -2112,7 +2184,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 138,
+			smart_object_index = 137,
 			pos1 = {
 				[1] = 218.49105834960938,
 				[2] = -69.615379333496094,
@@ -2144,7 +2216,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 139,
+			smart_object_index = 138,
 			pos1 = {
 				[1] = 221.2410888671875,
 				[2] = -68.327926635742188,
@@ -2170,7 +2242,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 319,
+			smart_object_index = 313,
 			pos1 = {
 				[1] = 210.13932800292969,
 				[2] = -72.107437133789063,
@@ -2194,7 +2266,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 320,
+			smart_object_index = 314,
 			pos1 = {
 				[1] = 210.64488220214844,
 				[2] = -72.919410705566406,
@@ -2220,7 +2292,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 933,
+			smart_object_index = 830,
 			pos1 = {
 				[1] = 173.08268737792969,
 				[2] = -53.078887939453125,
@@ -2244,7 +2316,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 934,
+			smart_object_index = 831,
 			pos1 = {
 				[1] = 173.54747009277344,
 				[2] = -53.809780120849609,
@@ -2264,7 +2336,7 @@ local smart_objects = {
 				scale = 1.3750013113021851,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 585,
+			smart_object_index = 586,
 			pos1 = {
 				[1] = 175.1259765625,
 				[2] = -35.208694458007813,
@@ -2282,7 +2354,7 @@ local smart_objects = {
 				scale = 1.3750020265579224,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 586,
+			smart_object_index = 587,
 			pos1 = {
 				[1] = 175.90109252929688,
 				[2] = -35.840476989746094,
@@ -2308,7 +2380,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 930,
+			smart_object_index = 937,
 			pos1 = {
 				[1] = 144.38656616210938,
 				[2] = -64.046051025390625,
@@ -2332,7 +2404,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 931,
+			smart_object_index = 938,
 			pos1 = {
 				[1] = 145.20620727539063,
 				[2] = -63.79412841796875,
@@ -2355,7 +2427,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 932,
+			smart_object_index = 939,
 			pos1 = {
 				[1] = 146.02584838867188,
 				[2] = -63.542205810546875,
@@ -2478,7 +2550,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 829,
+			smart_object_index = 837,
 			pos1 = {
 				[1] = 176.8294677734375,
 				[2] = -26.561195373535156,
@@ -2503,7 +2575,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 746,
+			smart_object_index = 745,
 			pos1 = {
 				[1] = 131.8619384765625,
 				[2] = -63.986637115478516,
@@ -2529,7 +2601,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 266,
+			smart_object_index = 265,
 			pos1 = {
 				[1] = 175.64103698730469,
 				[2] = -44.866661071777344,
@@ -2553,7 +2625,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 267,
+			smart_object_index = 266,
 			pos1 = {
 				[1] = 176.09429931640625,
 				[2] = -45.656681060791016,
@@ -2577,7 +2649,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 268,
+			smart_object_index = 267,
 			pos1 = {
 				[1] = 176.54756164550781,
 				[2] = -46.446701049804688,
@@ -2601,7 +2673,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 269,
+			smart_object_index = 268,
 			pos1 = {
 				[1] = 177.00080871582031,
 				[2] = -47.236721038818359,
@@ -2627,7 +2699,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 950,
+			smart_object_index = 728,
 			pos1 = {
 				[1] = 209.3397216796875,
 				[2] = -70.82318115234375,
@@ -2661,7 +2733,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 26,
+			smart_object_index = 795,
 			pos1 = {
 				[1] = 177.24482727050781,
 				[2] = -29.535617828369141,
@@ -2686,7 +2758,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 538,
+			smart_object_index = 569,
 			pos1 = {
 				[1] = 186.31625366210938,
 				[2] = -87.217155456542969,
@@ -2709,7 +2781,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 539,
+			smart_object_index = 570,
 			pos1 = {
 				[1] = 186.67599487304688,
 				[2] = -87.847999572753906,
@@ -2732,7 +2804,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 540,
+			smart_object_index = 571,
 			pos1 = {
 				[1] = 187.03570556640625,
 				[2] = -88.478866577148438,
@@ -2757,7 +2829,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 321,
+			smart_object_index = 315,
 			pos1 = {
 				[1] = 178.99803161621094,
 				[2] = -28.6295166015625,
@@ -2782,7 +2854,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 403,
+			smart_object_index = 398,
 			pos1 = {
 				[1] = 152.45599365234375,
 				[2] = 41.025569915771484,
@@ -2805,7 +2877,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 404,
+			smart_object_index = 399,
 			pos1 = {
 				[1] = 152.30975341796875,
 				[2] = 40.547428131103516,
@@ -2828,7 +2900,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 405,
+			smart_object_index = 400,
 			pos1 = {
 				[1] = 152.16351318359375,
 				[2] = 40.069297790527344,
@@ -2853,7 +2925,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 351,
+			smart_object_index = 347,
 			pos1 = {
 				[1] = 187.09906005859375,
 				[2] = -73.276519775390625,
@@ -2876,7 +2948,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 352,
+			smart_object_index = 348,
 			pos1 = {
 				[1] = 186.42732238769531,
 				[2] = -73.6759033203125,
@@ -2899,7 +2971,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 353,
+			smart_object_index = 349,
 			pos1 = {
 				[1] = 185.75563049316406,
 				[2] = -74.075286865234375,
@@ -2922,7 +2994,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 354,
+			smart_object_index = 350,
 			pos1 = {
 				[1] = 185.08390808105469,
 				[2] = -74.474678039550781,
@@ -2945,7 +3017,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 355,
+			smart_object_index = 351,
 			pos1 = {
 				[1] = 187.43220520019531,
 				[2] = -75.314506530761719,
@@ -2968,7 +3040,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 356,
+			smart_object_index = 352,
 			pos1 = {
 				[1] = 186.74662780761719,
 				[2] = -75.722137451171875,
@@ -2993,7 +3065,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 592,
+			smart_object_index = 602,
 			pos1 = {
 				[1] = 166.73985290527344,
 				[2] = -42.008346557617188,
@@ -3018,7 +3090,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 88,
+			smart_object_index = 87,
 			pos1 = {
 				[1] = 171.02992248535156,
 				[2] = -73.165313720703125,
@@ -3041,7 +3113,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 89,
+			smart_object_index = 88,
 			pos1 = {
 				[1] = 170.19398498535156,
 				[2] = -73.691734313964844,
@@ -3066,7 +3138,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 679,
+			smart_object_index = 685,
 			pos1 = {
 				[1] = 171.68411254882813,
 				[2] = -44.101306915283203,
@@ -3089,7 +3161,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 680,
+			smart_object_index = 686,
 			pos1 = {
 				[1] = 172.49600219726563,
 				[2] = -43.601711273193359,
@@ -3112,7 +3184,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 681,
+			smart_object_index = 687,
 			pos1 = {
 				[1] = 174.11981201171875,
 				[2] = -42.602512359619141,
@@ -3137,7 +3209,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 839,
+			smart_object_index = 770,
 			pos1 = {
 				[1] = 152.629150390625,
 				[2] = 39.726360321044922,
@@ -3160,7 +3232,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 840,
+			smart_object_index = 771,
 			pos1 = {
 				[1] = 151.853515625,
 				[2] = 40.064048767089844,
@@ -3183,7 +3255,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 841,
+			smart_object_index = 772,
 			pos1 = {
 				[1] = 151.07786560058594,
 				[2] = 40.4017333984375,
@@ -3206,7 +3278,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 842,
+			smart_object_index = 773,
 			pos1 = {
 				[1] = 151.98329162597656,
 				[2] = 39.477535247802734,
@@ -3229,7 +3301,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 843,
+			smart_object_index = 774,
 			pos1 = {
 				[1] = 152.3936767578125,
 				[2] = 40.384990692138672,
@@ -3252,7 +3324,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 844,
+			smart_object_index = 775,
 			pos1 = {
 				[1] = 152.8040771484375,
 				[2] = 41.292438507080078,
@@ -3275,7 +3347,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 845,
+			smart_object_index = 776,
 			pos1 = {
 				[1] = 152.73518371582031,
 				[2] = 44.079898834228516,
@@ -3298,7 +3370,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 846,
+			smart_object_index = 777,
 			pos1 = {
 				[1] = 153.5062255859375,
 				[2] = 43.721199035644531,
@@ -3321,7 +3393,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 847,
+			smart_object_index = 778,
 			pos1 = {
 				[1] = 154.27726745605469,
 				[2] = 43.362506866455078,
@@ -3347,7 +3419,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 90,
+			smart_object_index = 89,
 			pos1 = {
 				[1] = 173.57627868652344,
 				[2] = -46.458744049072266,
@@ -3371,7 +3443,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 91,
+			smart_object_index = 90,
 			pos1 = {
 				[1] = 173.11807250976563,
 				[2] = -45.619194030761719,
@@ -3395,7 +3467,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 92,
+			smart_object_index = 91,
 			pos1 = {
 				[1] = 174.06056213378906,
 				[2] = -44.688133239746094,
@@ -3419,7 +3491,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 93,
+			smart_object_index = 92,
 			pos1 = {
 				[1] = 173.24755859375,
 				[2] = -45.090995788574219,
@@ -3451,7 +3523,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 94,
+			smart_object_index = 93,
 			pos1 = {
 				[1] = 176.32710266113281,
 				[2] = -45.080619812011719,
@@ -3483,7 +3555,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 95,
+			smart_object_index = 94,
 			pos1 = {
 				[1] = 175.85951232910156,
 				[2] = -44.250743865966797,
@@ -3509,7 +3581,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 96,
+			smart_object_index = 95,
 			pos1 = {
 				[1] = 149.32087707519531,
 				[2] = -89.681236267089844,
@@ -3533,7 +3605,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 97,
+			smart_object_index = 96,
 			pos1 = {
 				[1] = 149.41229248046875,
 				[2] = -90.491714477539063,
@@ -3557,7 +3629,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 98,
+			smart_object_index = 97,
 			pos1 = {
 				[1] = 149.503662109375,
 				[2] = -91.302192687988281,
@@ -3581,7 +3653,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 99,
+			smart_object_index = 98,
 			pos1 = {
 				[1] = 149.68641662597656,
 				[2] = -92.923141479492188,
@@ -3615,7 +3687,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 513,
+			smart_object_index = 517,
 			pos1 = {
 				[1] = 218.63926696777344,
 				[2] = -86.746498107910156,
@@ -3647,7 +3719,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 514,
+			smart_object_index = 518,
 			pos1 = {
 				[1] = 218.99163818359375,
 				[2] = -87.420814514160156,
@@ -3679,7 +3751,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 515,
+			smart_object_index = 519,
 			pos1 = {
 				[1] = 219.343994140625,
 				[2] = -88.09515380859375,
@@ -3711,7 +3783,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 516,
+			smart_object_index = 520,
 			pos1 = {
 				[1] = 219.69633483886719,
 				[2] = -88.769462585449219,
@@ -3736,7 +3808,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 940,
+			smart_object_index = 941,
 			pos1 = {
 				[1] = 189.76107788085938,
 				[2] = -71.662094116210938,
@@ -3754,7 +3826,7 @@ local smart_objects = {
 				scale = 0.87499737739562988,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 941,
+			smart_object_index = 942,
 			pos1 = {
 				[1] = 189.76107788085938,
 				[2] = -71.662094116210938,
@@ -3779,7 +3851,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 593,
+			smart_object_index = 578,
 			pos1 = {
 				[1] = 205.11068725585938,
 				[2] = -58.432575225830078,
@@ -3802,7 +3874,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 594,
+			smart_object_index = 579,
 			pos1 = {
 				[1] = 204.80459594726563,
 				[2] = -57.818275451660156,
@@ -3815,51 +3887,29 @@ local smart_objects = {
 			},
 		},
 	},
-	["660e979c-d90f-5a2f-80b4-bda4826235d5"] = {
+	["21d253f9-3005-5fdc-930b-31860c1ff6c2"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = true,
+				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 160.27200317382813,
-					[2] = -52.813217163085938,
-					[3] = 50.047340393066406,
+					[1] = 179.84544372558594,
+					[2] = -76.994316101074219,
+					[3] = 61.308464050292969,
 				},
-				is_on_edge = false,
+				is_on_edge = true,
+				is_bidirectional = false,
 			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 484,
+			smart_object_type = "ledges",
+			smart_object_index = 654,
 			pos1 = {
-				[1] = 161.12550354003906,
-				[2] = -52.292236328125,
-				[3] = 49.801856994628906,
+				[1] = 180.6651611328125,
+				[2] = -76.421493530273438,
+				[3] = 61.205665588378906,
 			},
 			pos2 = {
-				[1] = 159.41838073730469,
-				[2] = -53.334224700927734,
-				[3] = 46.602077484130859,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 160.64059448242188,
-					[2] = -53.417068481445313,
-					[3] = 49.668022155761719,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 485,
-			pos1 = {
-				[1] = 161.49411010742188,
-				[2] = -52.896080017089844,
-				[3] = 49.381008148193359,
-			},
-			pos2 = {
-				[1] = 159.78697204589844,
-				[2] = -53.938083648681641,
-				[3] = 46.582408905029297,
+				[1] = 179.0257568359375,
+				[2] = -77.567108154296875,
+				[3] = 50.027641296386719,
 			},
 		},
 	},
@@ -3876,7 +3926,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 357,
+			smart_object_index = 353,
 			pos1 = {
 				[1] = 210.25263977050781,
 				[2] = -81.039199829101563,
@@ -3900,7 +3950,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 358,
+			smart_object_index = 354,
 			pos1 = {
 				[1] = 210.2930908203125,
 				[2] = -81.908851623535156,
@@ -3925,7 +3975,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 831,
+			smart_object_index = 841,
 			pos1 = {
 				[1] = 133.21974182128906,
 				[2] = -63.132587432861328,
@@ -3948,7 +3998,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 832,
+			smart_object_index = 842,
 			pos1 = {
 				[1] = 133.36940002441406,
 				[2] = -64.016738891601563,
@@ -3971,7 +4021,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 833,
+			smart_object_index = 843,
 			pos1 = {
 				[1] = 133.81831359863281,
 				[2] = -66.669174194335938,
@@ -3994,7 +4044,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 834,
+			smart_object_index = 844,
 			pos1 = {
 				[1] = 133.96795654296875,
 				[2] = -67.553321838378906,
@@ -4019,7 +4069,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 359,
+			smart_object_index = 355,
 			pos1 = {
 				[1] = 177.2926025390625,
 				[2] = -68.848594665527344,
@@ -4042,7 +4092,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 360,
+			smart_object_index = 356,
 			pos1 = {
 				[1] = 178.08255004882813,
 				[2] = -68.3582763671875,
@@ -4065,7 +4115,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 361,
+			smart_object_index = 357,
 			pos1 = {
 				[1] = 178.87248229980469,
 				[2] = -67.867950439453125,
@@ -4089,7 +4139,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 362,
+			smart_object_index = 358,
 			pos1 = {
 				[1] = 178.02149963378906,
 				[2] = -70.903030395507813,
@@ -4112,7 +4162,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 363,
+			smart_object_index = 359,
 			pos1 = {
 				[1] = 177.56929016113281,
 				[2] = -70.156242370605469,
@@ -4135,7 +4185,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 364,
+			smart_object_index = 360,
 			pos1 = {
 				[1] = 177.11708068847656,
 				[2] = -69.409469604492188,
@@ -4158,7 +4208,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 365,
+			smart_object_index = 361,
 			pos1 = {
 				[1] = 176.66487121582031,
 				[2] = -68.662673950195313,
@@ -4183,7 +4233,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 406,
+			smart_object_index = 401,
 			pos1 = {
 				[1] = 149.96905517578125,
 				[2] = -86.454299926757813,
@@ -4218,7 +4268,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 191,
+			smart_object_index = 192,
 			pos1 = {
 				[1] = 165.51411437988281,
 				[2] = -97.791305541992188,
@@ -4244,7 +4294,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 682,
+			smart_object_index = 757,
 			pos1 = {
 				[1] = 176.26382446289063,
 				[2] = -51.7952880859375,
@@ -4268,7 +4318,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 683,
+			smart_object_index = 758,
 			pos1 = {
 				[1] = 175.44578552246094,
 				[2] = -52.244838714599609,
@@ -4292,7 +4342,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 684,
+			smart_object_index = 759,
 			pos1 = {
 				[1] = 174.62776184082031,
 				[2] = -52.694377899169922,
@@ -4316,7 +4366,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 685,
+			smart_object_index = 760,
 			pos1 = {
 				[1] = 173.80973815917969,
 				[2] = -53.1439208984375,
@@ -4340,7 +4390,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 686,
+			smart_object_index = 761,
 			pos1 = {
 				[1] = 172.99169921875,
 				[2] = -53.593463897705078,
@@ -4365,7 +4415,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 322,
+			smart_object_index = 316,
 			pos1 = {
 				[1] = 185.31826782226563,
 				[2] = -85.23968505859375,
@@ -4390,7 +4440,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 140,
+			smart_object_index = 139,
 			pos1 = {
 				[1] = 187.86138916015625,
 				[2] = -80.209785461425781,
@@ -4415,7 +4465,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 837,
+			smart_object_index = 847,
 			pos1 = {
 				[1] = 170.61978149414063,
 				[2] = 31.149259567260742,
@@ -4438,7 +4488,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 838,
+			smart_object_index = 848,
 			pos1 = {
 				[1] = 171.37973022460938,
 				[2] = 30.694957733154297,
@@ -4463,7 +4513,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 366,
+			smart_object_index = 362,
 			pos1 = {
 				[1] = 173.998779296875,
 				[2] = -42.283603668212891,
@@ -4488,7 +4538,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 323,
+			smart_object_index = 317,
 			pos1 = {
 				[1] = 154.04573059082031,
 				[2] = 9.090754508972168,
@@ -4511,7 +4561,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 324,
+			smart_object_index = 318,
 			pos1 = {
 				[1] = 154.35922241210938,
 				[2] = 9.7987575531005859,
@@ -4536,7 +4586,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 27,
+			smart_object_index = 26,
 			pos1 = {
 				[1] = 153.23052978515625,
 				[2] = -95.529380798339844,
@@ -4559,7 +4609,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 28,
+			smart_object_index = 27,
 			pos1 = {
 				[1] = 153.99061584472656,
 				[2] = -95.630569458007813,
@@ -4582,7 +4632,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 29,
+			smart_object_index = 28,
 			pos1 = {
 				[1] = 154.75070190429688,
 				[2] = -95.731758117675781,
@@ -4605,7 +4655,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 30,
+			smart_object_index = 29,
 			pos1 = {
 				[1] = 155.51078796386719,
 				[2] = -95.832977294921875,
@@ -4630,7 +4680,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 486,
+			smart_object_index = 488,
 			pos1 = {
 				[1] = 180.88987731933594,
 				[2] = -30.451608657836914,
@@ -4653,7 +4703,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 487,
+			smart_object_index = 489,
 			pos1 = {
 				[1] = 181.17169189453125,
 				[2] = -30.75385856628418,
@@ -4673,7 +4723,7 @@ local smart_objects = {
 				scale = 0.87500029802322388,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 31,
+			smart_object_index = 30,
 			pos1 = {
 				[1] = 145.22908020019531,
 				[2] = -97.714691162109375,
@@ -4698,7 +4748,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 601,
+			smart_object_index = 588,
 			pos1 = {
 				[1] = 180.47674560546875,
 				[2] = -31.472803115844727,
@@ -4724,7 +4774,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 687,
+			smart_object_index = 693,
 			pos1 = {
 				[1] = 202.75517272949219,
 				[2] = -65.102149963378906,
@@ -4748,7 +4798,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 688,
+			smart_object_index = 694,
 			pos1 = {
 				[1] = 203.22593688964844,
 				[2] = -65.984382629394531,
@@ -4773,7 +4823,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 935,
+			smart_object_index = 825,
 			pos1 = {
 				[1] = 139.68205261230469,
 				[2] = -101.19207000732422,
@@ -4797,7 +4847,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 936,
+			smart_object_index = 826,
 			pos1 = {
 				[1] = 139.61895751953125,
 				[2] = -102.83011627197266,
@@ -4829,7 +4879,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 937,
+			smart_object_index = 827,
 			pos1 = {
 				[1] = 138.04301452636719,
 				[2] = -102.60730743408203,
@@ -4861,7 +4911,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 938,
+			smart_object_index = 828,
 			pos1 = {
 				[1] = 138.94511413574219,
 				[2] = -102.30197906494141,
@@ -4893,7 +4943,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 939,
+			smart_object_index = 829,
 			pos1 = {
 				[1] = 139.84721374511719,
 				[2] = -101.99666595458984,
@@ -4919,7 +4969,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 102,
+			smart_object_index = 101,
 			pos1 = {
 				[1] = 209.11434936523438,
 				[2] = -86.376396179199219,
@@ -4943,7 +4993,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 103,
+			smart_object_index = 102,
 			pos1 = {
 				[1] = 209.65225219726563,
 				[2] = -87.189460754394531,
@@ -4967,7 +5017,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 104,
+			smart_object_index = 103,
 			pos1 = {
 				[1] = 210.19013977050781,
 				[2] = -88.002540588378906,
@@ -4991,7 +5041,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 105,
+			smart_object_index = 104,
 			pos1 = {
 				[1] = 210.72802734375,
 				[2] = -88.815605163574219,
@@ -5026,7 +5076,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 192,
+			smart_object_index = 193,
 			pos1 = {
 				[1] = 157.8450927734375,
 				[2] = -4.0284337997436523,
@@ -5059,7 +5109,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 193,
+			smart_object_index = 194,
 			pos1 = {
 				[1] = 159.24940490722656,
 				[2] = -2.9936966896057129,
@@ -5092,7 +5142,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 194,
+			smart_object_index = 195,
 			pos1 = {
 				[1] = 159.95401000976563,
 				[2] = -2.4799304008483887,
@@ -5125,7 +5175,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 195,
+			smart_object_index = 196,
 			pos1 = {
 				[1] = 160.65066528320313,
 				[2] = -1.9545361995697021,
@@ -5158,7 +5208,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 196,
+			smart_object_index = 197,
 			pos1 = {
 				[1] = 161.35479736328125,
 				[2] = -1.4399893283843994,
@@ -5192,7 +5242,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 197,
+			smart_object_index = 920,
 			pos1 = {
 				[1] = 161.04562377929688,
 				[2] = -0.61052393913269043,
@@ -5218,7 +5268,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 32,
+			smart_object_index = 31,
 			pos1 = {
 				[1] = 179.53526306152344,
 				[2] = -75.341377258300781,
@@ -5242,7 +5292,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 33,
+			smart_object_index = 32,
 			pos1 = {
 				[1] = 180.35368347167969,
 				[2] = -74.847366333007813,
@@ -5266,7 +5316,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 34,
+			smart_object_index = 33,
 			pos1 = {
 				[1] = 181.17208862304688,
 				[2] = -74.353370666503906,
@@ -5298,7 +5348,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 35,
+			smart_object_index = 34,
 			pos1 = {
 				[1] = 179.75741577148438,
 				[2] = -75.988105773925781,
@@ -5330,7 +5380,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 36,
+			smart_object_index = 35,
 			pos1 = {
 				[1] = 180.57440185546875,
 				[2] = -75.49969482421875,
@@ -5362,7 +5412,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 37,
+			smart_object_index = 36,
 			pos1 = {
 				[1] = 181.39132690429688,
 				[2] = -75.011314392089844,
@@ -5430,7 +5480,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 851,
+			smart_object_index = 853,
 			pos1 = {
 				[1] = 219.63658142089844,
 				[2] = -88.777641296386719,
@@ -5462,7 +5512,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 852,
+			smart_object_index = 854,
 			pos1 = {
 				[1] = 219.27279663085938,
 				[2] = -88.109024047851563,
@@ -5494,7 +5544,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 853,
+			smart_object_index = 855,
 			pos1 = {
 				[1] = 218.90907287597656,
 				[2] = -87.440391540527344,
@@ -5526,7 +5576,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 854,
+			smart_object_index = 856,
 			pos1 = {
 				[1] = 218.54531860351563,
 				[2] = -86.771781921386719,
@@ -5552,7 +5602,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 689,
+			smart_object_index = 695,
 			pos1 = {
 				[1] = 177.89035034179688,
 				[2] = -87.834297180175781,
@@ -5576,7 +5626,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 690,
+			smart_object_index = 696,
 			pos1 = {
 				[1] = 178.7008056640625,
 				[2] = -87.325950622558594,
@@ -5600,7 +5650,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 691,
+			smart_object_index = 697,
 			pos1 = {
 				[1] = 179.51130676269531,
 				[2] = -86.817619323730469,
@@ -5624,7 +5674,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 692,
+			smart_object_index = 698,
 			pos1 = {
 				[1] = 180.32177734375,
 				[2] = -86.309288024902344,
@@ -5647,7 +5697,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 693,
+			smart_object_index = 699,
 			pos1 = {
 				[1] = 181.13226318359375,
 				[2] = -85.800949096679688,
@@ -5722,7 +5772,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 716,
+			smart_object_index = 717,
 			pos1 = {
 				[1] = 222.28343200683594,
 				[2] = -70.227218627929688,
@@ -5745,7 +5795,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 717,
+			smart_object_index = 718,
 			pos1 = {
 				[1] = 221.91619873046875,
 				[2] = -69.528457641601563,
@@ -5771,7 +5821,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 407,
+			smart_object_index = 402,
 			pos1 = {
 				[1] = 172.58341979980469,
 				[2] = -50.929424285888672,
@@ -5795,7 +5845,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 408,
+			smart_object_index = 403,
 			pos1 = {
 				[1] = 171.8199462890625,
 				[2] = -51.365871429443359,
@@ -5819,7 +5869,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 409,
+			smart_object_index = 404,
 			pos1 = {
 				[1] = 170.29290771484375,
 				[2] = -52.23876953125,
@@ -5853,7 +5903,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 270,
+			smart_object_index = 269,
 			pos1 = {
 				[1] = 139.84466552734375,
 				[2] = -102.04799652099609,
@@ -5885,7 +5935,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 271,
+			smart_object_index = 270,
 			pos1 = {
 				[1] = 138.94816589355469,
 				[2] = -102.37039184570313,
@@ -5917,7 +5967,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 272,
+			smart_object_index = 271,
 			pos1 = {
 				[1] = 138.0516357421875,
 				[2] = -102.69277954101563,
@@ -6159,7 +6209,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 211,
+			smart_object_index = 787,
 			pos1 = {
 				[1] = 191.01455688476563,
 				[2] = -80.21490478515625,
@@ -6184,7 +6234,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 488,
+			smart_object_index = 490,
 			pos1 = {
 				[1] = 153.08370971679688,
 				[2] = 15.943022727966309,
@@ -6207,7 +6257,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 489,
+			smart_object_index = 491,
 			pos1 = {
 				[1] = 153.89259338378906,
 				[2] = 16.523290634155273,
@@ -6232,7 +6282,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 826,
+			smart_object_index = 799,
 			pos1 = {
 				[1] = 142.80259704589844,
 				[2] = -81.528976440429688,
@@ -6255,7 +6305,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 827,
+			smart_object_index = 800,
 			pos1 = {
 				[1] = 143.23188781738281,
 				[2] = -82.191902160644531,
@@ -6281,7 +6331,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 635,
+			smart_object_index = 669,
 			pos1 = {
 				[1] = 184.65010070800781,
 				[2] = -77.27825927734375,
@@ -6301,7 +6351,7 @@ local smart_objects = {
 				scale = 0.99998956918716431,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 328,
+			smart_object_index = 322,
 			pos1 = {
 				[1] = 150.92768859863281,
 				[2] = -92.322120666503906,
@@ -6327,7 +6377,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 367,
+			smart_object_index = 363,
 			pos1 = {
 				[1] = 207.21568298339844,
 				[2] = -74.534278869628906,
@@ -6351,7 +6401,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 368,
+			smart_object_index = 364,
 			pos1 = {
 				[1] = 207.82774353027344,
 				[2] = -74.156051635742188,
@@ -6371,7 +6421,7 @@ local smart_objects = {
 				scale = 1.4999891519546509,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 141,
+			smart_object_index = 140,
 			pos1 = {
 				[1] = 184.92251586914063,
 				[2] = -84.22540283203125,
@@ -6389,7 +6439,7 @@ local smart_objects = {
 				scale = 1.4999848604202271,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 142,
+			smart_object_index = 141,
 			pos1 = {
 				[1] = 184.50126647949219,
 				[2] = -83.328422546386719,
@@ -6414,7 +6464,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 369,
+			smart_object_index = 365,
 			pos1 = {
 				[1] = 195.19596862792969,
 				[2] = -67.063156127929688,
@@ -6437,7 +6487,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 370,
+			smart_object_index = 366,
 			pos1 = {
 				[1] = 196.07679748535156,
 				[2] = -66.5897216796875,
@@ -6462,7 +6512,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 490,
+			smart_object_index = 492,
 			pos1 = {
 				[1] = 170.29725646972656,
 				[2] = -70.390922546386719,
@@ -6486,7 +6536,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 491,
+			smart_object_index = 493,
 			pos1 = {
 				[1] = 170.71638488769531,
 				[2] = -71.0538330078125,
@@ -6510,7 +6560,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 492,
+			smart_object_index = 494,
 			pos1 = {
 				[1] = 171.13551330566406,
 				[2] = -71.716743469238281,
@@ -6534,7 +6584,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 493,
+			smart_object_index = 495,
 			pos1 = {
 				[1] = 171.55464172363281,
 				[2] = -72.379661560058594,
@@ -6560,7 +6610,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 747,
+			smart_object_index = 756,
 			pos1 = {
 				[1] = 176.76240539550781,
 				[2] = -27.048101425170898,
@@ -6585,7 +6635,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 605,
+			smart_object_index = 627,
 			pos1 = {
 				[1] = 205.84210205078125,
 				[2] = -66.196601867675781,
@@ -6608,7 +6658,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 606,
+			smart_object_index = 628,
 			pos1 = {
 				[1] = 207.05126953125,
 				[2] = -65.592887878417969,
@@ -6633,7 +6683,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 212,
+			smart_object_index = 211,
 			pos1 = {
 				[1] = 162.79084777832031,
 				[2] = 20.301750183105469,
@@ -6656,7 +6706,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 213,
+			smart_object_index = 212,
 			pos1 = {
 				[1] = 163.20458984375,
 				[2] = 20.582481384277344,
@@ -6681,7 +6731,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 757,
+			smart_object_index = 762,
 			pos1 = {
 				[1] = 170.7745361328125,
 				[2] = -28.020660400390625,
@@ -6707,7 +6757,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 926,
+			smart_object_index = 931,
 			pos1 = {
 				[1] = 181.1207275390625,
 				[2] = -77.34075927734375,
@@ -6739,7 +6789,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 927,
+			smart_object_index = 932,
 			pos1 = {
 				[1] = 181.421630859375,
 				[2] = -75.099433898925781,
@@ -6771,7 +6821,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 928,
+			smart_object_index = 933,
 			pos1 = {
 				[1] = 180.61228942871094,
 				[2] = -75.6016845703125,
@@ -6803,7 +6853,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 929,
+			smart_object_index = 934,
 			pos1 = {
 				[1] = 179.80294799804688,
 				[2] = -76.103958129882813,
@@ -6837,7 +6887,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 809,
+			smart_object_index = 945,
 			pos1 = {
 				[1] = 221.29289245605469,
 				[2] = -68.322227478027344,
@@ -6863,7 +6913,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 701,
+			smart_object_index = 700,
 			pos1 = {
 				[1] = 205.26641845703125,
 				[2] = -73.871864318847656,
@@ -6887,7 +6937,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 702,
+			smart_object_index = 701,
 			pos1 = {
 				[1] = 204.97474670410156,
 				[2] = -73.218986511230469,
@@ -6911,7 +6961,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 703,
+			smart_object_index = 702,
 			pos1 = {
 				[1] = 204.68309020996094,
 				[2] = -72.56610107421875,
@@ -6937,7 +6987,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 143,
+			smart_object_index = 142,
 			pos1 = {
 				[1] = 199.49647521972656,
 				[2] = -69.3436279296875,
@@ -6971,7 +7021,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 273,
+			smart_object_index = 272,
 			pos1 = {
 				[1] = 217.20100402832031,
 				[2] = -84.043022155761719,
@@ -7003,7 +7053,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 274,
+			smart_object_index = 273,
 			pos1 = {
 				[1] = 217.56120300292969,
 				[2] = -84.7322998046875,
@@ -7035,7 +7085,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 275,
+			smart_object_index = 274,
 			pos1 = {
 				[1] = 217.92132568359375,
 				[2] = -85.421546936035156,
@@ -7067,7 +7117,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 276,
+			smart_object_index = 275,
 			pos1 = {
 				[1] = 218.28147888183594,
 				[2] = -86.11083984375,
@@ -7091,7 +7141,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 277,
+			smart_object_index = 276,
 			pos1 = {
 				[1] = 216.77015686035156,
 				[2] = -84.851783752441406,
@@ -7109,7 +7159,7 @@ local smart_objects = {
 				scale = 1.75002121925354,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 278,
+			smart_object_index = 277,
 			pos1 = {
 				[1] = 216.77015686035156,
 				[2] = -84.851783752441406,
@@ -7133,7 +7183,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 279,
+			smart_object_index = 278,
 			pos1 = {
 				[1] = 217.46992492675781,
 				[2] = -84.517036437988281,
@@ -7157,7 +7207,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 280,
+			smart_object_index = 279,
 			pos1 = {
 				[1] = 218.16969299316406,
 				[2] = -84.182281494140625,
@@ -7180,7 +7230,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 281,
+			smart_object_index = 280,
 			pos1 = {
 				[1] = 218.86946105957031,
 				[2] = -83.847526550292969,
@@ -7206,7 +7256,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 106,
+			smart_object_index = 105,
 			pos1 = {
 				[1] = 145.28749084472656,
 				[2] = -87.905349731445313,
@@ -7224,7 +7274,7 @@ local smart_objects = {
 				scale = 1.3750035762786865,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 107,
+			smart_object_index = 106,
 			pos1 = {
 				[1] = 145.28749084472656,
 				[2] = -87.905349731445313,
@@ -7249,7 +7299,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 626,
+			smart_object_index = 670,
 			pos1 = {
 				[1] = 179.6068115234375,
 				[2] = -73.377731323242188,
@@ -7272,7 +7322,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 627,
+			smart_object_index = 671,
 			pos1 = {
 				[1] = 180.36331176757813,
 				[2] = -72.933975219726563,
@@ -7292,7 +7342,7 @@ local smart_objects = {
 				scale = 1.8750073909759521,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 214,
+			smart_object_index = 213,
 			pos1 = {
 				[1] = 130.07366943359375,
 				[2] = -76.275032043457031,
@@ -7310,7 +7360,7 @@ local smart_objects = {
 				scale = 2.0000085830688477,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 215,
+			smart_object_index = 214,
 			pos1 = {
 				[1] = 130.28985595703125,
 				[2] = -77.202659606933594,
@@ -7344,7 +7394,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 431,
+			smart_object_index = 426,
 			pos1 = {
 				[1] = 189.29548645019531,
 				[2] = -90.078506469726563,
@@ -7369,7 +7419,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 859,
+			smart_object_index = 862,
 			pos1 = {
 				[1] = 196.51924133300781,
 				[2] = -64.39752197265625,
@@ -7387,7 +7437,7 @@ local smart_objects = {
 				scale = 0.87499886751174927,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 860,
+			smart_object_index = 863,
 			pos1 = {
 				[1] = 196.51924133300781,
 				[2] = -64.39752197265625,
@@ -7460,7 +7510,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 748,
+			smart_object_index = 496,
 			pos1 = {
 				[1] = 158.21235656738281,
 				[2] = 49.002197265625,
@@ -7483,7 +7533,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 749,
+			smart_object_index = 497,
 			pos1 = {
 				[1] = 157.73065185546875,
 				[2] = 48.165512084960938,
@@ -7503,7 +7553,7 @@ local smart_objects = {
 				scale = 1.5000072717666626,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 864,
+			smart_object_index = 870,
 			pos1 = {
 				[1] = 128.73435974121094,
 				[2] = -73.582977294921875,
@@ -7528,7 +7578,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 38,
+			smart_object_index = 37,
 			pos1 = {
 				[1] = 158.42684936523438,
 				[2] = 29.553810119628906,
@@ -7551,7 +7601,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 39,
+			smart_object_index = 38,
 			pos1 = {
 				[1] = 158.98898315429688,
 				[2] = 30.358169555664063,
@@ -7569,7 +7619,7 @@ local smart_objects = {
 				scale = 1.000002384185791,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 40,
+			smart_object_index = 39,
 			pos1 = {
 				[1] = 158.98898315429688,
 				[2] = 30.358169555664063,
@@ -7592,7 +7642,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 41,
+			smart_object_index = 40,
 			pos1 = {
 				[1] = 159.55111694335938,
 				[2] = 31.162519454956055,
@@ -7610,7 +7660,7 @@ local smart_objects = {
 				scale = 1.0000063180923462,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 42,
+			smart_object_index = 41,
 			pos1 = {
 				[1] = 159.55111694335938,
 				[2] = 31.162519454956055,
@@ -7628,7 +7678,7 @@ local smart_objects = {
 				scale = 1.0000052452087402,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 43,
+			smart_object_index = 42,
 			pos1 = {
 				[1] = 160.11322021484375,
 				[2] = 31.966875076293945,
@@ -7646,7 +7696,7 @@ local smart_objects = {
 				scale = 0.99999982118606567,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 44,
+			smart_object_index = 43,
 			pos1 = {
 				[1] = 160.67532348632813,
 				[2] = 32.771224975585938,
@@ -7664,7 +7714,7 @@ local smart_objects = {
 				scale = 0.99999922513961792,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 45,
+			smart_object_index = 44,
 			pos1 = {
 				[1] = 161.23745727539063,
 				[2] = 33.575576782226563,
@@ -7688,7 +7738,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 46,
+			smart_object_index = 45,
 			pos1 = {
 				[1] = 161.79957580566406,
 				[2] = 34.379928588867188,
@@ -7706,7 +7756,7 @@ local smart_objects = {
 				scale = 0.87500429153442383,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 47,
+			smart_object_index = 46,
 			pos1 = {
 				[1] = 161.79957580566406,
 				[2] = 34.379928588867188,
@@ -7724,7 +7774,7 @@ local smart_objects = {
 				scale = 0.87500429153442383,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 48,
+			smart_object_index = 47,
 			pos1 = {
 				[1] = 162.36170959472656,
 				[2] = 35.184276580810547,
@@ -7742,7 +7792,7 @@ local smart_objects = {
 				scale = 0.87500375509262085,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 49,
+			smart_object_index = 48,
 			pos1 = {
 				[1] = 162.923828125,
 				[2] = 35.988620758056641,
@@ -7760,7 +7810,7 @@ local smart_objects = {
 				scale = 0.8749995231628418,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 50,
+			smart_object_index = 49,
 			pos1 = {
 				[1] = 163.48593139648438,
 				[2] = 36.792991638183594,
@@ -7778,7 +7828,7 @@ local smart_objects = {
 				scale = 0.87500059604644775,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 51,
+			smart_object_index = 50,
 			pos1 = {
 				[1] = 164.04803466796875,
 				[2] = 37.597335815429688,
@@ -7802,7 +7852,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 52,
+			smart_object_index = 51,
 			pos1 = {
 				[1] = 164.61015319824219,
 				[2] = 38.401683807373047,
@@ -7820,7 +7870,7 @@ local smart_objects = {
 				scale = 0.8749995231628418,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 53,
+			smart_object_index = 52,
 			pos1 = {
 				[1] = 164.61015319824219,
 				[2] = 38.401683807373047,
@@ -7844,7 +7894,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 54,
+			smart_object_index = 53,
 			pos1 = {
 				[1] = 165.17228698730469,
 				[2] = 39.206031799316406,
@@ -7862,7 +7912,7 @@ local smart_objects = {
 				scale = 1.3750033378601074,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 55,
+			smart_object_index = 54,
 			pos1 = {
 				[1] = 165.17228698730469,
 				[2] = 39.206031799316406,
@@ -7886,7 +7936,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 56,
+			smart_object_index = 55,
 			pos1 = {
 				[1] = 165.73442077636719,
 				[2] = 40.010387420654297,
@@ -7904,7 +7954,7 @@ local smart_objects = {
 				scale = 1.7500180006027222,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 57,
+			smart_object_index = 56,
 			pos1 = {
 				[1] = 165.73442077636719,
 				[2] = 40.010387420654297,
@@ -7929,7 +7979,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 517,
+			smart_object_index = 521,
 			pos1 = {
 				[1] = 141.64906311035156,
 				[2] = -82.628349304199219,
@@ -7954,7 +8004,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 624,
+			smart_object_index = 615,
 			pos1 = {
 				[1] = 141.53239440917969,
 				[2] = -79.257072448730469,
@@ -7977,7 +8027,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 625,
+			smart_object_index = 616,
 			pos1 = {
 				[1] = 141.92024230957031,
 				[2] = -79.572578430175781,
@@ -8002,7 +8052,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 800,
+			smart_object_index = 804,
 			pos1 = {
 				[1] = 206.93302917480469,
 				[2] = -69.634368896484375,
@@ -8028,7 +8078,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 432,
+			smart_object_index = 427,
 			pos1 = {
 				[1] = 221.99607849121094,
 				[2] = -65.043182373046875,
@@ -8052,7 +8102,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 433,
+			smart_object_index = 428,
 			pos1 = {
 				[1] = 221.62884521484375,
 				[2] = -64.344413757324219,
@@ -8075,7 +8125,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 434,
+			smart_object_index = 429,
 			pos1 = {
 				[1] = 221.26161193847656,
 				[2] = -63.645633697509766,
@@ -8100,7 +8150,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 144,
+			smart_object_index = 143,
 			pos1 = {
 				[1] = 151.53163146972656,
 				[2] = -59.760356903076172,
@@ -8118,7 +8168,7 @@ local smart_objects = {
 				scale = 1.1250009536743164,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 145,
+			smart_object_index = 144,
 			pos1 = {
 				[1] = 151.53163146972656,
 				[2] = -59.760356903076172,
@@ -8136,7 +8186,7 @@ local smart_objects = {
 				scale = 1.1250009536743164,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 146,
+			smart_object_index = 145,
 			pos1 = {
 				[1] = 152.28892517089844,
 				[2] = -59.663913726806641,
@@ -8168,7 +8218,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 147,
+			smart_object_index = 146,
 			pos1 = {
 				[1] = 151.98806762695313,
 				[2] = -63.091232299804688,
@@ -8200,7 +8250,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 148,
+			smart_object_index = 147,
 			pos1 = {
 				[1] = 152.74114990234375,
 				[2] = -62.984046936035156,
@@ -8232,7 +8282,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 149,
+			smart_object_index = 148,
 			pos1 = {
 				[1] = 153.49421691894531,
 				[2] = -62.876846313476563,
@@ -8264,7 +8314,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 150,
+			smart_object_index = 149,
 			pos1 = {
 				[1] = 154.24726867675781,
 				[2] = -62.769649505615234,
@@ -8287,7 +8337,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 151,
+			smart_object_index = 150,
 			pos1 = {
 				[1] = 152.24615478515625,
 				[2] = -61.169197082519531,
@@ -8305,7 +8355,7 @@ local smart_objects = {
 				scale = 1.5000172853469849,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 152,
+			smart_object_index = 151,
 			pos1 = {
 				[1] = 152.24615478515625,
 				[2] = -61.169197082519531,
@@ -8328,7 +8378,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 153,
+			smart_object_index = 152,
 			pos1 = {
 				[1] = 152.15374755859375,
 				[2] = -60.508857727050781,
@@ -8353,7 +8403,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 216,
+			smart_object_index = 215,
 			pos1 = {
 				[1] = 148.4268798828125,
 				[2] = -93.856246948242188,
@@ -8473,7 +8523,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 694,
+			smart_object_index = 690,
 			pos1 = {
 				[1] = 166.8919677734375,
 				[2] = -42.653823852539063,
@@ -8497,7 +8547,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 695,
+			smart_object_index = 691,
 			pos1 = {
 				[1] = 167.73915100097656,
 				[2] = -42.13250732421875,
@@ -8521,7 +8571,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 696,
+			smart_object_index = 692,
 			pos1 = {
 				[1] = 168.58636474609375,
 				[2] = -41.611179351806641,
@@ -8547,7 +8597,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 435,
+			smart_object_index = 430,
 			pos1 = {
 				[1] = 201.97297668457031,
 				[2] = -63.717155456542969,
@@ -8572,7 +8622,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 329,
+			smart_object_index = 325,
 			pos1 = {
 				[1] = 131.72737121582031,
 				[2] = -63.890628814697266,
@@ -8598,7 +8648,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 217,
+			smart_object_index = 216,
 			pos1 = {
 				[1] = 171.78399658203125,
 				[2] = -29.344263076782227,
@@ -8622,7 +8672,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 218,
+			smart_object_index = 217,
 			pos1 = {
 				[1] = 173.5009765625,
 				[2] = -28.711019515991211,
@@ -8635,51 +8685,133 @@ local smart_objects = {
 			},
 		},
 	},
-	["318dc505-ddac-4553-9e6a-d10b923a7703"] = {
+	["45406afc-4b33-5651-9d52-27e871f8378b"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 173.78016662597656,
-					[2] = -88.022209167480469,
-					[3] = 52.260765075683594,
+				ledge_position1 = {
+					[1] = 217.79954528808594,
+					[2] = -87.436820983886719,
+					[3] = 56.265861511230469,
 				},
 				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 217.30001831054688,
+					[2] = -87.678092956542969,
+					[3] = 56.266456604003906,
+				},
+				ledge_position = {
+					[1] = 217.53875732421875,
+					[2] = -87.562782287597656,
+					[3] = 56.456398010253906,
+				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 583,
+			smart_object_index = 543,
 			pos1 = {
-				[1] = 173.13957214355469,
-				[2] = -87.25433349609375,
-				[3] = 51.490440368652344,
+				[1] = 218.69993591308594,
+				[2] = -87.001670837402344,
+				[3] = 55.274757385253906,
 			},
 			pos2 = {
-				[1] = 174.42076110839844,
-				[2] = -88.790084838867188,
-				[3] = 51.303199768066406,
+				[1] = 216.39967346191406,
+				[2] = -88.11322021484375,
+				[3] = 55.326938629150391,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 173.24627685546875,
-					[2] = -88.467597961425781,
-					[3] = 52.262706756591797,
+				ledge_position1 = {
+					[1] = 217.3538818359375,
+					[2] = -86.596176147460938,
+					[3] = 56.265903472900391,
 				},
 				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 216.87513732910156,
+					[2] = -86.827484130859375,
+					[3] = 56.266445159912109,
+				},
+				ledge_position = {
+					[1] = 217.125,
+					[2] = -86.706756591796875,
+					[3] = 56.456398010253906,
+				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 584,
+			smart_object_index = 544,
 			pos1 = {
-				[1] = 172.60568237304688,
-				[2] = -87.699722290039063,
-				[3] = 51.533287048339844,
+				[1] = 218.25424194335938,
+				[2] = -86.161026000976563,
+				[3] = 55.361991882324219,
 			},
 			pos2 = {
-				[1] = 173.88687133789063,
-				[2] = -89.2354736328125,
-				[3] = 51.338092803955078,
+				[1] = 215.97479248046875,
+				[2] = -87.262626647949219,
+				[3] = 55.330860137939453,
+			},
+		},
+		[3] = {
+			data = {
+				ledge_position1 = {
+					[1] = 216.89591979980469,
+					[2] = -85.76153564453125,
+					[3] = 56.265899658203125,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 216.43820190429688,
+					[2] = -85.982658386230469,
+					[3] = 56.266445159912109,
+				},
+				ledge_position = {
+					[1] = 216.71127319335938,
+					[2] = -85.850723266601563,
+					[3] = 56.456398010253906,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 545,
+			pos1 = {
+				[1] = 217.79627990722656,
+				[2] = -85.326385498046875,
+				[3] = 55.375137329101563,
+			},
+			pos2 = {
+				[1] = 215.53785705566406,
+				[2] = -86.417800903320313,
+				[3] = 55.338344573974609,
+			},
+		},
+		[4] = {
+			data = {
+				ledge_position1 = {
+					[1] = 216.43794250488281,
+					[2] = -84.926872253417969,
+					[3] = 56.265892028808594,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 216.00123596191406,
+					[2] = -85.137847900390625,
+					[3] = 56.266429901123047,
+				},
+				ledge_position = {
+					[1] = 216.29751586914063,
+					[2] = -84.994697570800781,
+					[3] = 56.456398010253906,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 546,
+			pos1 = {
+				[1] = 217.33831787109375,
+				[2] = -84.491737365722656,
+				[3] = 55.355178833007813,
+			},
+			pos2 = {
+				[1] = 215.10089111328125,
+				[2] = -85.572990417480469,
+				[3] = 55.346099853515625,
 			},
 		},
 	},
@@ -8690,7 +8822,7 @@ local smart_objects = {
 				scale = 0.87500250339508057,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 282,
+			smart_object_index = 281,
 			pos1 = {
 				[1] = 201.06959533691406,
 				[2] = -72.637275695800781,
@@ -8708,7 +8840,7 @@ local smart_objects = {
 				scale = 1.3749990463256836,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 283,
+			smart_object_index = 282,
 			pos1 = {
 				[1] = 200.52397155761719,
 				[2] = -71.891342163085938,
@@ -8732,7 +8864,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 284,
+			smart_object_index = 283,
 			pos1 = {
 				[1] = 205.15052795410156,
 				[2] = -73.767425537109375,
@@ -8756,7 +8888,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 285,
+			smart_object_index = 284,
 			pos1 = {
 				[1] = 204.64031982421875,
 				[2] = -72.937820434570313,
@@ -8781,7 +8913,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 628,
+			smart_object_index = 617,
 			pos1 = {
 				[1] = 143.74543762207031,
 				[2] = -63.063400268554688,
@@ -8804,7 +8936,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 629,
+			smart_object_index = 618,
 			pos1 = {
 				[1] = 143.48448181152344,
 				[2] = -62.143215179443359,
@@ -8824,7 +8956,7 @@ local smart_objects = {
 				scale = 1.2500008344650269,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 286,
+			smart_object_index = 285,
 			pos1 = {
 				[1] = 172.94102478027344,
 				[2] = -36.102027893066406,
@@ -8844,7 +8976,7 @@ local smart_objects = {
 				scale = 0.87499278783798218,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 872,
+			smart_object_index = 877,
 			pos1 = {
 				[1] = 161.88780212402344,
 				[2] = 22.843490600585938,
@@ -8878,7 +9010,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 287,
+			smart_object_index = 286,
 			pos1 = {
 				[1] = 183.71214294433594,
 				[2] = -73.694931030273438,
@@ -8910,7 +9042,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 288,
+			smart_object_index = 287,
 			pos1 = {
 				[1] = 182.90278625488281,
 				[2] = -74.197181701660156,
@@ -8942,7 +9074,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 289,
+			smart_object_index = 288,
 			pos1 = {
 				[1] = 182.09346008300781,
 				[2] = -74.699455261230469,
@@ -8966,7 +9098,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 290,
+			smart_object_index = 289,
 			pos1 = {
 				[1] = 184.20758056640625,
 				[2] = -75.502471923828125,
@@ -8990,7 +9122,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 291,
+			smart_object_index = 290,
 			pos1 = {
 				[1] = 184.67658996582031,
 				[2] = -76.29144287109375,
@@ -9014,7 +9146,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 292,
+			smart_object_index = 291,
 			pos1 = {
 				[1] = 185.14559936523438,
 				[2] = -77.080413818359375,
@@ -9039,7 +9171,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 330,
+			smart_object_index = 326,
 			pos1 = {
 				[1] = 213.54124450683594,
 				[2] = -71.428558349609375,
@@ -9062,7 +9194,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 331,
+			smart_object_index = 327,
 			pos1 = {
 				[1] = 213.96102905273438,
 				[2] = -72.201469421386719,
@@ -9085,7 +9217,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 332,
+			smart_object_index = 328,
 			pos1 = {
 				[1] = 214.38082885742188,
 				[2] = -72.974388122558594,
@@ -9119,7 +9251,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 59,
+			smart_object_index = 58,
 			pos1 = {
 				[1] = 184.82041931152344,
 				[2] = -70.196983337402344,
@@ -9151,7 +9283,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 60,
+			smart_object_index = 59,
 			pos1 = {
 				[1] = 184.43179321289063,
 				[2] = -69.362274169921875,
@@ -9176,7 +9308,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 293,
+			smart_object_index = 292,
 			pos1 = {
 				[1] = 160.70756530761719,
 				[2] = 19.526756286621094,
@@ -9199,7 +9331,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 294,
+			smart_object_index = 293,
 			pos1 = {
 				[1] = 159.90065002441406,
 				[2] = 18.957849502563477,
@@ -9222,7 +9354,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 295,
+			smart_object_index = 294,
 			pos1 = {
 				[1] = 161.39035034179688,
 				[2] = 19.424947738647461,
@@ -9247,7 +9379,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 697,
+			smart_object_index = 708,
 			pos1 = {
 				[1] = 175.85014343261719,
 				[2] = -44.066970825195313,
@@ -9270,7 +9402,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 698,
+			smart_object_index = 709,
 			pos1 = {
 				[1] = 175.00831604003906,
 				[2] = -44.558544158935547,
@@ -9293,7 +9425,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 699,
+			smart_object_index = 710,
 			pos1 = {
 				[1] = 174.16648864746094,
 				[2] = -45.050113677978516,
@@ -9316,7 +9448,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 700,
+			smart_object_index = 711,
 			pos1 = {
 				[1] = 173.32466125488281,
 				[2] = -45.541683197021484,
@@ -9341,7 +9473,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 623,
+			smart_object_index = 610,
 			pos1 = {
 				[1] = 204.82650756835938,
 				[2] = -64.17340087890625,
@@ -9366,7 +9498,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 108,
+			smart_object_index = 107,
 			pos1 = {
 				[1] = 188.11538696289063,
 				[2] = -68.519462585449219,
@@ -9392,7 +9524,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 244,
+			smart_object_index = 243,
 			pos1 = {
 				[1] = 143.76095581054688,
 				[2] = 9.0692863464355469,
@@ -9416,7 +9548,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 245,
+			smart_object_index = 244,
 			pos1 = {
 				[1] = 144.47999572753906,
 				[2] = 9.5385036468505859,
@@ -9440,7 +9572,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 246,
+			smart_object_index = 245,
 			pos1 = {
 				[1] = 145.19903564453125,
 				[2] = 10.007716178894043,
@@ -9465,7 +9597,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 873,
+			smart_object_index = 878,
 			pos1 = {
 				[1] = 187.20599365234375,
 				[2] = -70.940933227539063,
@@ -9491,7 +9623,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 737,
+			smart_object_index = 815,
 			pos1 = {
 				[1] = 211.54087829589844,
 				[2] = -74.399955749511719,
@@ -9515,7 +9647,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 738,
+			smart_object_index = 816,
 			pos1 = {
 				[1] = 212.552001953125,
 				[2] = -76.023895263671875,
@@ -9540,7 +9672,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 333,
+			smart_object_index = 329,
 			pos1 = {
 				[1] = 154.65644836425781,
 				[2] = -3.2242321968078613,
@@ -9565,7 +9697,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 494,
+			smart_object_index = 498,
 			pos1 = {
 				[1] = 160.29316711425781,
 				[2] = -84.382820129394531,
@@ -9588,7 +9720,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 495,
+			smart_object_index = 499,
 			pos1 = {
 				[1] = 161.02978515625,
 				[2] = -83.732673645019531,
@@ -9612,7 +9744,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 496,
+			smart_object_index = 500,
 			pos1 = {
 				[1] = 161.76638793945313,
 				[2] = -83.082527160644531,
@@ -9637,7 +9769,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 219,
+			smart_object_index = 218,
 			pos1 = {
 				[1] = 147.61134338378906,
 				[2] = -67.539443969726563,
@@ -9655,7 +9787,7 @@ local smart_objects = {
 				scale = 1.5000178813934326,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 220,
+			smart_object_index = 219,
 			pos1 = {
 				[1] = 147.61134338378906,
 				[2] = -67.539443969726563,
@@ -9680,7 +9812,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 154,
+			smart_object_index = 156,
 			pos1 = {
 				[1] = 180.83999633789063,
 				[2] = -72.339889526367188,
@@ -9703,7 +9835,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 155,
+			smart_object_index = 157,
 			pos1 = {
 				[1] = 181.14141845703125,
 				[2] = -73.033409118652344,
@@ -9729,7 +9861,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 61,
+			smart_object_index = 60,
 			pos1 = {
 				[1] = 183.53721618652344,
 				[2] = -83.000312805175781,
@@ -9747,7 +9879,7 @@ local smart_objects = {
 				scale = 1.3749959468841553,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 62,
+			smart_object_index = 61,
 			pos1 = {
 				[1] = 183.53721618652344,
 				[2] = -83.000312805175781,
@@ -9771,7 +9903,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 63,
+			smart_object_index = 62,
 			pos1 = {
 				[1] = 184.15571594238281,
 				[2] = -82.644546508789063,
@@ -9795,7 +9927,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 64,
+			smart_object_index = 63,
 			pos1 = {
 				[1] = 184.77421569824219,
 				[2] = -82.288780212402344,
@@ -9819,7 +9951,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 65,
+			smart_object_index = 64,
 			pos1 = {
 				[1] = 185.39271545410156,
 				[2] = -81.933006286621094,
@@ -9845,15 +9977,15 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 221,
+			smart_object_index = 220,
 			pos1 = {
 				[1] = 202.17967224121094,
 				[2] = -50.302375793457031,
 				[3] = 45.947395324707031,
 			},
 			pos2 = {
-				[1] = 201.10391235351563,
-				[2] = -48.616374969482422,
+				[1] = 201.10394287109375,
+				[2] = -48.616363525390625,
 				[3] = 40.697990417480469,
 			},
 		},
@@ -9869,7 +10001,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 222,
+			smart_object_index = 221,
 			pos1 = {
 				[1] = 203.02262878417969,
 				[2] = -49.764453887939453,
@@ -9895,7 +10027,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 607,
+			smart_object_index = 611,
 			pos1 = {
 				[1] = 153.14096069335938,
 				[2] = -72.08380126953125,
@@ -9919,7 +10051,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 608,
+			smart_object_index = 612,
 			pos1 = {
 				[1] = 152.67051696777344,
 				[2] = -71.382064819335938,
@@ -9944,7 +10076,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 518,
+			smart_object_index = 522,
 			pos1 = {
 				[1] = 158.58319091796875,
 				[2] = 49.646354675292969,
@@ -9969,7 +10101,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 630,
+			smart_object_index = 619,
 			pos1 = {
 				[1] = 197.38703918457031,
 				[2] = -65.606170654296875,
@@ -9987,7 +10119,7 @@ local smart_objects = {
 				scale = 1.7500076293945313,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 631,
+			smart_object_index = 620,
 			pos1 = {
 				[1] = 197.38703918457031,
 				[2] = -65.606170654296875,
@@ -10013,7 +10145,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 247,
+			smart_object_index = 246,
 			pos1 = {
 				[1] = 157.27803039550781,
 				[2] = -85.180290222167969,
@@ -10037,7 +10169,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 248,
+			smart_object_index = 247,
 			pos1 = {
 				[1] = 158.13591003417969,
 				[2] = -85.280769348144531,
@@ -10062,7 +10194,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 632,
+			smart_object_index = 621,
 			pos1 = {
 				[1] = 158.93095397949219,
 				[2] = -49.13104248046875,
@@ -10085,7 +10217,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 633,
+			smart_object_index = 622,
 			pos1 = {
 				[1] = 159.37760925292969,
 				[2] = -48.906318664550781,
@@ -10108,7 +10240,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 634,
+			smart_object_index = 623,
 			pos1 = {
 				[1] = 159.82426452636719,
 				[2] = -48.68157958984375,
@@ -10121,23 +10253,97 @@ local smart_objects = {
 			},
 		},
 	},
-	["c0938146-93f3-5c07-82e8-90a5b225fbb1"] = {
+	["b95348dc-271f-5979-ac72-a74dfcb5d9ea"] = {
 		[1] = {
 			data = {
-				flat_jump_distance = 3.4999990463256836,
-				scale = 0.8749997615814209,
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.23548889160156,
+					[2] = 52.852115631103516,
+					[3] = 55.319438934326172,
+				},
+				is_on_edge = true,
 			},
-			smart_object_type = "jumps",
-			smart_object_index = 334,
+			smart_object_type = "ledges",
+			smart_object_index = 741,
 			pos1 = {
-				[1] = 170.40711975097656,
-				[2] = -79.165931701660156,
-				[3] = 45.1922607421875,
+				[1] = 166.32232666015625,
+				[2] = 53.259723663330078,
+				[3] = 55.714435577392578,
 			},
 			pos2 = {
-				[1] = 172.5762939453125,
-				[2] = -81.912689208984375,
-				[3] = 43.446846008300781,
+				[1] = 168.14865112304688,
+				[2] = 52.444473266601563,
+				[3] = 51.969329833984375,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.83296203613281,
+					[2] = 51.950408935546875,
+					[3] = 55.317245483398438,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 742,
+			pos1 = {
+				[1] = 165.91981506347656,
+				[2] = 52.358020782470703,
+				[3] = 55.709266662597656,
+			},
+			pos2 = {
+				[1] = 167.74610900878906,
+				[2] = 51.542762756347656,
+				[3] = 51.957958221435547,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.430419921875,
+					[2] = 51.048694610595703,
+					[3] = 55.315055847167969,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 743,
+			pos1 = {
+				[1] = 165.51727294921875,
+				[2] = 51.456310272216797,
+				[3] = 55.704280853271484,
+			},
+			pos2 = {
+				[1] = 167.34356689453125,
+				[2] = 50.64105224609375,
+				[3] = 51.957435607910156,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.02789306640625,
+					[2] = 50.146984100341797,
+					[3] = 55.312862396240234,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 744,
+			pos1 = {
+				[1] = 165.11474609375,
+				[2] = 50.554588317871094,
+				[3] = 55.698760986328125,
+			},
+			pos2 = {
+				[1] = 166.9410400390625,
+				[2] = 49.739341735839844,
+				[3] = 51.958824157714844,
 			},
 		},
 	},
@@ -10153,7 +10359,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 158,
+			smart_object_index = 160,
 			pos1 = {
 				[1] = 177.56893920898438,
 				[2] = -68.351730346679688,
@@ -10176,7 +10382,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 159,
+			smart_object_index = 161,
 			pos1 = {
 				[1] = 178.366455078125,
 				[2] = -67.792228698730469,
@@ -10199,7 +10405,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 160,
+			smart_object_index = 162,
 			pos1 = {
 				[1] = 179.16395568847656,
 				[2] = -67.232719421386719,
@@ -10224,7 +10430,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 718,
+			smart_object_index = 715,
 			pos1 = {
 				[1] = 191.06756591796875,
 				[2] = -66.461402893066406,
@@ -10247,7 +10453,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 719,
+			smart_object_index = 716,
 			pos1 = {
 				[1] = 191.52037048339844,
 				[2] = -67.329170227050781,
@@ -10272,7 +10478,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 161,
+			smart_object_index = 163,
 			pos1 = {
 				[1] = 133.16744995117188,
 				[2] = -99.376556396484375,
@@ -10304,7 +10510,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 162,
+			smart_object_index = 164,
 			pos1 = {
 				[1] = 134.3658447265625,
 				[2] = -98.619873046875,
@@ -10329,7 +10535,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 66,
+			smart_object_index = 65,
 			pos1 = {
 				[1] = 203.40174865722656,
 				[2] = -49.693805694580078,
@@ -10361,7 +10567,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 67,
+			smart_object_index = 66,
 			pos1 = {
 				[1] = 203.55021667480469,
 				[2] = -50.077415466308594,
@@ -10393,7 +10599,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 68,
+			smart_object_index = 67,
 			pos1 = {
 				[1] = 205.37667846679688,
 				[2] = -51.583450317382813,
@@ -10425,7 +10631,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 69,
+			smart_object_index = 68,
 			pos1 = {
 				[1] = 205.0738525390625,
 				[2] = -49.279933929443359,
@@ -10438,116 +10644,125 @@ local smart_objects = {
 			},
 		},
 	},
-	["6cfce761-ae4b-547a-8bd9-ea0712169573"] = {
+	["367a263d-6d3c-599b-9e10-68eb71c405e1"] = {
 		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 175.08305358886719,
-					[2] = -44.690471649169922,
-					[3] = 56.622066497802734,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 174.49577331542969,
-					[2] = -45.008487701416016,
-					[3] = 56.622890472412109,
-				},
-				ledge_position = {
-					[1] = 174.88600158691406,
-					[2] = -44.797157287597656,
-					[3] = 56.812713623046875,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 720,
-			pos1 = {
-				[1] = 175.96238708496094,
-				[2] = -44.21429443359375,
-				[3] = 55.669086456298828,
-			},
-			pos2 = {
-				[1] = 173.61643981933594,
-				[2] = -45.484683990478516,
-				[3] = 55.67034912109375,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 175.53642272949219,
-					[2] = -45.528209686279297,
-					[3] = 56.623134613037109,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 174.96174621582031,
-					[2] = -45.839408874511719,
-					[3] = 56.623931884765625,
-				},
-				ledge_position = {
-					[1] = 175.339599609375,
-					[2] = -45.634769439697266,
-					[3] = 56.813751220703125,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 721,
-			pos1 = {
-				[1] = 176.41575622558594,
-				[2] = -45.052032470703125,
-				[3] = 55.745918273925781,
-			},
-			pos2 = {
-				[1] = 174.08241271972656,
-				[2] = -46.315616607666016,
-				[3] = 55.676780700683594,
-			},
-		},
-		[3] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 174.63819885253906,
-					[2] = -43.289737701416016,
-					[3] = 56.342594146728516,
+					[1] = 148.50079345703125,
+					[2] = -93.139076232910156,
+					[3] = 49.115871429443359,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 722,
+			smart_object_index = 108,
 			pos1 = {
-				[1] = 175.09846496582031,
-				[2] = -44.177532196044922,
-				[3] = 56.3028564453125,
+				[1] = 149.49612426757813,
+				[2] = -93.042350769042969,
+				[3] = 48.118278503417969,
 			},
 			pos2 = {
-				[1] = 174.17793273925781,
-				[2] = -42.401958465576172,
-				[3] = 49.858062744140625,
+				[1] = 147.50547790527344,
+				[2] = -93.235801696777344,
+				[3] = 42.021026611328125,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 148.34033203125,
+					[2] = -91.487800598144531,
+					[3] = 49.67498779296875,
+				},
+				is_on_edge = false,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 109,
+			pos1 = {
+				[1] = 149.33564758300781,
+				[2] = -91.391067504882813,
+				[3] = 48.853839874267578,
+			},
+			pos2 = {
+				[1] = 147.34501647949219,
+				[2] = -91.584526062011719,
+				[3] = 41.608833312988281,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 148.26010131835938,
+					[2] = -90.662162780761719,
+					[3] = 49.954544067382813,
+				},
+				is_on_edge = false,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 110,
+			pos1 = {
+				[1] = 149.25541687011719,
+				[2] = -90.5654296875,
+				[3] = 49.212497711181641,
+			},
+			pos2 = {
+				[1] = 147.26478576660156,
+				[2] = -90.758888244628906,
+				[3] = 41.656604766845703,
 			},
 		},
 		[4] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 176.34231567382813,
-					[2] = -42.406242370605469,
-					[3] = 54.543838500976563,
+					[1] = 148.17987060546875,
+					[2] = -89.836524963378906,
+					[3] = 50.234100341796875,
 				},
-				is_on_edge = true,
+				is_on_edge = false,
+				is_bidirectional = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 723,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 111,
 			pos1 = {
-				[1] = 176.80258178710938,
-				[2] = -43.294040679931641,
-				[3] = 54.659572601318359,
+				[1] = 149.17518615722656,
+				[2] = -89.739799499511719,
+				[3] = 49.513820648193359,
 			},
 			pos2 = {
-				[1] = 175.88204956054688,
-				[2] = -41.51849365234375,
-				[3] = 49.778984069824219,
+				[1] = 147.18455505371094,
+				[2] = -89.933250427246094,
+				[3] = 41.676189422607422,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 148.09962463378906,
+					[2] = -89.010887145996094,
+					[3] = 50.513660430908203,
+				},
+				is_on_edge = false,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 112,
+			pos1 = {
+				[1] = 149.09495544433594,
+				[2] = -88.914154052734375,
+				[3] = 49.713359832763672,
+			},
+			pos2 = {
+				[1] = 147.10430908203125,
+				[2] = -89.107612609863281,
+				[3] = 41.724231719970703,
 			},
 		},
 	},
@@ -10563,7 +10778,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 589,
+			smart_object_index = 604,
 			pos1 = {
 				[1] = 160.64300537109375,
 				[2] = -76.730392456054688,
@@ -10586,7 +10801,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 590,
+			smart_object_index = 605,
 			pos1 = {
 				[1] = 161.20851135253906,
 				[2] = -77.393508911132813,
@@ -10609,7 +10824,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 591,
+			smart_object_index = 606,
 			pos1 = {
 				[1] = 161.77401733398438,
 				[2] = -78.056632995605469,
@@ -10643,7 +10858,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 436,
+			smart_object_index = 431,
 			pos1 = {
 				[1] = 157.69038391113281,
 				[2] = -82.891387939453125,
@@ -10675,7 +10890,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 437,
+			smart_object_index = 432,
 			pos1 = {
 				[1] = 158.31597900390625,
 				[2] = -83.614669799804688,
@@ -10707,7 +10922,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 438,
+			smart_object_index = 433,
 			pos1 = {
 				[1] = 160.84982299804688,
 				[2] = -82.642478942871094,
@@ -10730,7 +10945,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 439,
+			smart_object_index = 434,
 			pos1 = {
 				[1] = 157.0987548828125,
 				[2] = -83.253021240234375,
@@ -10753,7 +10968,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 440,
+			smart_object_index = 435,
 			pos1 = {
 				[1] = 157.72866821289063,
 				[2] = -83.966987609863281,
@@ -10776,7 +10991,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 441,
+			smart_object_index = 436,
 			pos1 = {
 				[1] = 158.35859680175781,
 				[2] = -84.68096923828125,
@@ -10799,7 +11014,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 442,
+			smart_object_index = 437,
 			pos1 = {
 				[1] = 157.0369873046875,
 				[2] = -84.000022888183594,
@@ -10824,7 +11039,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 959,
+			smart_object_index = 964,
 			pos1 = {
 				[1] = 149.44186401367188,
 				[2] = -66.467864990234375,
@@ -10850,7 +11065,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 443,
+			smart_object_index = 438,
 			pos1 = {
 				[1] = 181.84542846679688,
 				[2] = -73.971473693847656,
@@ -10874,7 +11089,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 444,
+			smart_object_index = 439,
 			pos1 = {
 				[1] = 182.66383361816406,
 				[2] = -73.477462768554688,
@@ -10898,7 +11113,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 445,
+			smart_object_index = 440,
 			pos1 = {
 				[1] = 183.48225402832031,
 				[2] = -72.983444213867188,
@@ -10922,7 +11137,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 446,
+			smart_object_index = 441,
 			pos1 = {
 				[1] = 183.63825988769531,
 				[2] = -74.458488464355469,
@@ -10946,7 +11161,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 447,
+			smart_object_index = 442,
 			pos1 = {
 				[1] = 183.19184875488281,
 				[2] = -73.619247436523438,
@@ -10970,7 +11185,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 448,
+			smart_object_index = 443,
 			pos1 = {
 				[1] = 182.74546813964844,
 				[2] = -72.779975891113281,
@@ -11002,7 +11217,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 449,
+			smart_object_index = 444,
 			pos1 = {
 				[1] = 182.06759643554688,
 				[2] = -74.618141174316406,
@@ -11034,7 +11249,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 450,
+			smart_object_index = 445,
 			pos1 = {
 				[1] = 182.88455200195313,
 				[2] = -74.1297607421875,
@@ -11066,7 +11281,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 451,
+			smart_object_index = 446,
 			pos1 = {
 				[1] = 183.70150756835938,
 				[2] = -73.641387939453125,
@@ -11092,7 +11307,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 335,
+			smart_object_index = 331,
 			pos1 = {
 				[1] = 157.41839599609375,
 				[2] = -52.416790008544922,
@@ -11116,7 +11331,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 336,
+			smart_object_index = 332,
 			pos1 = {
 				[1] = 156.57656860351563,
 				[2] = -52.908359527587891,
@@ -11142,7 +11357,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 778,
+			smart_object_index = 788,
 			pos1 = {
 				[1] = 215.77961730957031,
 				[2] = -85.343971252441406,
@@ -11166,7 +11381,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 779,
+			smart_object_index = 789,
 			pos1 = {
 				[1] = 215.12245178222656,
 				[2] = -85.672889709472656,
@@ -11198,7 +11413,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 780,
+			smart_object_index = 790,
 			pos1 = {
 				[1] = 218.19955444335938,
 				[2] = -86.102302551269531,
@@ -11230,7 +11445,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 781,
+			smart_object_index = 791,
 			pos1 = {
 				[1] = 217.83580017089844,
 				[2] = -85.433670043945313,
@@ -11262,7 +11477,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 782,
+			smart_object_index = 792,
 			pos1 = {
 				[1] = 217.435791015625,
 				[2] = -84.783882141113281,
@@ -11294,7 +11509,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 783,
+			smart_object_index = 793,
 			pos1 = {
 				[1] = 217.10830688476563,
 				[2] = -84.096458435058594,
@@ -11328,7 +11543,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 519,
+			smart_object_index = 523,
 			pos1 = {
 				[1] = 123.8809814453125,
 				[2] = -101.27960968017578,
@@ -11360,7 +11575,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 520,
+			smart_object_index = 524,
 			pos1 = {
 				[1] = 123.98106384277344,
 				[2] = -102.22779846191406,
@@ -11383,7 +11598,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 521,
+			smart_object_index = 525,
 			pos1 = {
 				[1] = 123.22590637207031,
 				[2] = -101.90162658691406,
@@ -11408,7 +11623,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 724,
+			smart_object_index = 725,
 			pos1 = {
 				[1] = 191.2342529296875,
 				[2] = -78.245269775390625,
@@ -11431,7 +11646,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 725,
+			smart_object_index = 726,
 			pos1 = {
 				[1] = 190.92291259765625,
 				[2] = -77.704643249511719,
@@ -11454,7 +11669,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 726,
+			smart_object_index = 727,
 			pos1 = {
 				[1] = 190.611572265625,
 				[2] = -77.164024353027344,
@@ -11479,7 +11694,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 223,
+			smart_object_index = 222,
 			pos1 = {
 				[1] = 157.14187622070313,
 				[2] = -83.771202087402344,
@@ -11504,7 +11719,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 296,
+			smart_object_index = 921,
 			pos1 = {
 				[1] = 185.97578430175781,
 				[2] = -63.841915130615234,
@@ -11527,7 +11742,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 297,
+			smart_object_index = 922,
 			pos1 = {
 				[1] = 186.81245422363281,
 				[2] = -63.436130523681641,
@@ -11550,7 +11765,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 298,
+			smart_object_index = 923,
 			pos1 = {
 				[1] = 188.48580932617188,
 				[2] = -62.624530792236328,
@@ -11573,7 +11788,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 299,
+			smart_object_index = 924,
 			pos1 = {
 				[1] = 188.89486694335938,
 				[2] = -64.778770446777344,
@@ -11596,7 +11811,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 300,
+			smart_object_index = 925,
 			pos1 = {
 				[1] = 188.52909851074219,
 				[2] = -63.978172302246094,
@@ -11621,7 +11836,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 301,
+			smart_object_index = 295,
 			pos1 = {
 				[1] = 147.18568420410156,
 				[2] = -59.976345062255859,
@@ -11644,7 +11859,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 302,
+			smart_object_index = 296,
 			pos1 = {
 				[1] = 147.58436584472656,
 				[2] = -60.780818939208984,
@@ -11667,7 +11882,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 303,
+			smart_object_index = 297,
 			pos1 = {
 				[1] = 147.98304748535156,
 				[2] = -61.585292816162109,
@@ -11692,7 +11907,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 609,
+			smart_object_index = 629,
 			pos1 = {
 				[1] = 206.20730590820313,
 				[2] = -60.197669982910156,
@@ -11715,7 +11930,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 610,
+			smart_object_index = 630,
 			pos1 = {
 				[1] = 206.51321411132813,
 				[2] = -60.777320861816406,
@@ -11738,7 +11953,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 611,
+			smart_object_index = 631,
 			pos1 = {
 				[1] = 206.819091796875,
 				[2] = -61.356975555419922,
@@ -11763,7 +11978,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 224,
+			smart_object_index = 223,
 			pos1 = {
 				[1] = 151.8397216796875,
 				[2] = 6.7924003601074219,
@@ -11786,7 +12001,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 225,
+			smart_object_index = 224,
 			pos1 = {
 				[1] = 152.46672058105469,
 				[2] = 7.2467336654663086,
@@ -11812,7 +12027,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 964,
+			smart_object_index = 969,
 			pos1 = {
 				[1] = 218.51866149902344,
 				[2] = -69.403938293457031,
@@ -11825,28 +12040,23 @@ local smart_objects = {
 			},
 		},
 	},
-	["5fae18aa-0e67-57c0-8e6a-24da25f44281"] = {
+	["6712abd1-c16a-549e-b2bd-026b86214267"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 179.25224304199219,
-					[2] = -32.470439910888672,
-					[3] = 45.935539245605469,
-				},
-				is_on_edge = true,
+				flat_jump_distance = 7.0000576972961426,
+				scale = 1.7500144243240356,
 			},
-			smart_object_type = "ledges",
+			smart_object_type = "jumps",
 			smart_object_index = 980,
 			pos1 = {
-				[1] = 179.32968139648438,
-				[2] = -31.473470687866211,
-				[3] = 46.821537017822266,
+				[1] = 139.49600219726563,
+				[2] = -79.076042175292969,
+				[3] = 48.988269805908203,
 			},
 			pos2 = {
-				[1] = 179.17485046386719,
-				[2] = -33.467456817626953,
-				[3] = 44.625175476074219,
+				[1] = 142.87936401367188,
+				[2] = -85.204147338867188,
+				[3] = 48.164180755615234,
 			},
 		},
 	},
@@ -11871,7 +12081,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 797,
+			smart_object_index = 447,
 			pos1 = {
 				[1] = 155.20271301269531,
 				[2] = 18.479759216308594,
@@ -11903,7 +12113,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 798,
+			smart_object_index = 448,
 			pos1 = {
 				[1] = 156.316162109375,
 				[2] = 18.545143127441406,
@@ -11935,7 +12145,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 799,
+			smart_object_index = 449,
 			pos1 = {
 				[1] = 157.11872863769531,
 				[2] = 19.107328414916992,
@@ -11948,77 +12158,74 @@ local smart_objects = {
 			},
 		},
 	},
-	["8f8b768d-0460-5228-9391-578215713917"] = {
+	["747979d2-c6bc-58d2-81b3-1525411ef72d"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 178.37332153320313,
-					[2] = -78.073257446289063,
-					[3] = 49.850807189941406,
+					[1] = 208.38858032226563,
+					[2] = -72.657012939453125,
+					[3] = 51.098812103271484,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 645,
+			smart_object_index = 977,
 			pos1 = {
-				[1] = 179.24201965332031,
-				[2] = -77.577896118164063,
-				[3] = 50.126300811767578,
+				[1] = 207.54142761230469,
+				[2] = -73.188377380371094,
+				[3] = 51.187248229980469,
 			},
 			pos2 = {
-				[1] = 177.50465393066406,
-				[2] = -78.568595886230469,
-				[3] = 43.189643859863281,
+				[1] = 209.23573303222656,
+				[2] = -72.125648498535156,
+				[3] = 46.335407257080078,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 178.77587890625,
-					[2] = -78.779197692871094,
-					[3] = 49.850807189941406,
+					[1] = 207.97683715820313,
+					[2] = -72.000579833984375,
+					[3] = 51.098812103271484,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 646,
+			smart_object_index = 978,
 			pos1 = {
-				[1] = 179.64457702636719,
-				[2] = -78.283821105957031,
-				[3] = 50.174118041992188,
+				[1] = 207.12968444824219,
+				[2] = -72.531944274902344,
+				[3] = 51.1923828125,
 			},
 			pos2 = {
-				[1] = 177.90721130371094,
-				[2] = -79.274528503417969,
-				[3] = 43.321075439453125,
+				[1] = 208.82398986816406,
+				[2] = -71.469215393066406,
+				[3] = 46.325775146484375,
 			},
 		},
 		[3] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 179.17842102050781,
-					[2] = -79.485130310058594,
-					[3] = 49.850807189941406,
+					[1] = 207.56509399414063,
+					[2] = -71.344146728515625,
+					[3] = 51.098812103271484,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 647,
+			smart_object_index = 979,
 			pos1 = {
-				[1] = 180.047119140625,
-				[2] = -78.989761352539063,
-				[3] = 50.153861999511719,
+				[1] = 206.71794128417969,
+				[2] = -71.875511169433594,
+				[3] = 51.1923828125,
 			},
 			pos2 = {
-				[1] = 178.30975341796875,
-				[2] = -79.980476379394531,
-				[3] = 43.362762451171875,
+				[1] = 208.41224670410156,
+				[2] = -70.812782287597656,
+				[3] = 46.291080474853516,
 			},
 		},
 	},
@@ -12035,7 +12242,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 636,
+			smart_object_index = 640,
 			pos1 = {
 				[1] = 194.70877075195313,
 				[2] = -76.796920776367188,
@@ -12059,7 +12266,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 637,
+			smart_object_index = 641,
 			pos1 = {
 				[1] = 195.46650695800781,
 				[2] = -76.2900390625,
@@ -12083,7 +12290,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 638,
+			smart_object_index = 642,
 			pos1 = {
 				[1] = 196.22425842285156,
 				[2] = -75.783149719238281,
@@ -12107,7 +12314,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 639,
+			smart_object_index = 643,
 			pos1 = {
 				[1] = 196.98202514648438,
 				[2] = -75.276260375976563,
@@ -12131,7 +12338,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 640,
+			smart_object_index = 644,
 			pos1 = {
 				[1] = 197.73979187011719,
 				[2] = -74.769386291503906,
@@ -12155,7 +12362,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 641,
+			smart_object_index = 645,
 			pos1 = {
 				[1] = 198.49754333496094,
 				[2] = -74.262496948242188,
@@ -12180,7 +12387,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 114,
+			smart_object_index = 113,
 			pos1 = {
 				[1] = 202.55569458007813,
 				[2] = -65.419189453125,
@@ -12203,7 +12410,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 115,
+			smart_object_index = 114,
 			pos1 = {
 				[1] = 203.10823059082031,
 				[2] = -65.140213012695313,
@@ -12226,7 +12433,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 116,
+			smart_object_index = 115,
 			pos1 = {
 				[1] = 203.66081237792969,
 				[2] = -64.861228942871094,
@@ -12236,77 +12443,6 @@ local smart_objects = {
 				[1] = 202.75942993164063,
 				[2] = -63.075878143310547,
 				[3] = 47.182254791259766,
-			},
-		},
-	},
-	["747979d2-c6bc-58d2-81b3-1525411ef72d"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 208.38858032226563,
-					[2] = -72.657012939453125,
-					[3] = 51.098812103271484,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 973,
-			pos1 = {
-				[1] = 207.54142761230469,
-				[2] = -73.188377380371094,
-				[3] = 51.187248229980469,
-			},
-			pos2 = {
-				[1] = 209.23573303222656,
-				[2] = -72.125648498535156,
-				[3] = 46.335407257080078,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 207.97683715820313,
-					[2] = -72.000579833984375,
-					[3] = 51.098812103271484,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 974,
-			pos1 = {
-				[1] = 207.12968444824219,
-				[2] = -72.531944274902344,
-				[3] = 51.1923828125,
-			},
-			pos2 = {
-				[1] = 208.82398986816406,
-				[2] = -71.469215393066406,
-				[3] = 46.325775146484375,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 207.56509399414063,
-					[2] = -71.344146728515625,
-					[3] = 51.098812103271484,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 975,
-			pos1 = {
-				[1] = 206.71794128417969,
-				[2] = -71.875511169433594,
-				[3] = 51.1923828125,
-			},
-			pos2 = {
-				[1] = 208.41224670410156,
-				[2] = -70.812782287597656,
-				[3] = 46.291080474853516,
 			},
 		},
 	},
@@ -12331,7 +12467,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 972,
+			smart_object_index = 976,
 			pos1 = {
 				[1] = 124.61806488037109,
 				[2] = -105.81149291992188,
@@ -12341,26 +12477,6 @@ local smart_objects = {
 				[1] = 122.21738433837891,
 				[2] = -106.18301391601563,
 				[3] = 43.524532318115234,
-			},
-		},
-	},
-	["c2f3a499-bba6-515f-84eb-55c254ae007c"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 4.4999847412109375,
-				scale = 1.1249961853027344,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 971,
-			pos1 = {
-				[1] = 173.1644287109375,
-				[2] = -18.487604141235352,
-				[3] = 41.487827301025391,
-			},
-			pos2 = {
-				[1] = 171.63667297363281,
-				[2] = -14.254895210266113,
-				[3] = 41.079273223876953,
 			},
 		},
 	},
@@ -12385,7 +12501,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 965,
+			smart_object_index = 970,
 			pos1 = {
 				[1] = 148.21209716796875,
 				[2] = -93.4783935546875,
@@ -12395,136 +12511,6 @@ local smart_objects = {
 				[1] = 146.88131713867188,
 				[2] = -91.672576904296875,
 				[3] = 41.625873565673828,
-			},
-		},
-	},
-	["d7e76d74-28f8-5001-9e0c-ca7463b30b19"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.315673828125,
-					[2] = -57.969459533691406,
-					[3] = 60.353912353515625,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.8477783203125,
-					[2] = -58.108844757080078,
-					[3] = 60.356327056884766,
-				},
-				ledge_position = {
-					[1] = 143.03089904785156,
-					[2] = -58.054344177246094,
-					[3] = 60.545276641845703,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 117,
-			pos1 = {
-				[1] = 144.27400207519531,
-				[2] = -57.683841705322266,
-				[3] = 59.532302856445313,
-			},
-			pos2 = {
-				[1] = 141.88943481445313,
-				[2] = -58.394416809082031,
-				[3] = 59.321094512939453,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.10844421386719,
-					[2] = -57.317783355712891,
-					[3] = 60.352687835693359,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.65264892578125,
-					[2] = -57.453548431396484,
-					[3] = 60.355125427246094,
-				},
-				ledge_position = {
-					[1] = 142.83563232421875,
-					[2] = -57.399089813232422,
-					[3] = 60.5440673828125,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 118,
-			pos1 = {
-				[1] = 144.06678771972656,
-				[2] = -57.03216552734375,
-				[3] = 59.544971466064453,
-			},
-			pos2 = {
-				[1] = 141.69430541992188,
-				[2] = -57.739124298095703,
-				[3] = 59.307662963867188,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 142.90116882324219,
-					[2] = -56.666103363037109,
-					[3] = 60.351497650146484,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.45750427246094,
-					[2] = -56.798244476318359,
-					[3] = 60.353916168212891,
-				},
-				ledge_position = {
-					[1] = 142.64033508300781,
-					[2] = -56.74383544921875,
-					[3] = 60.542854309082031,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 119,
-			pos1 = {
-				[1] = 143.8594970703125,
-				[2] = -56.380496978759766,
-				[3] = 59.553878784179688,
-			},
-			pos2 = {
-				[1] = 141.49916076660156,
-				[2] = -57.083816528320313,
-				[3] = 59.320426940917969,
-			},
-		},
-		[4] = {
-			data = {
-				ledge_position1 = {
-					[1] = 142.65362548828125,
-					[2] = -56.026470184326172,
-					[3] = 60.350414276123047,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.26235961914063,
-					[2] = -56.142951965332031,
-					[3] = 60.352699279785156,
-				},
-				ledge_position = {
-					[1] = 142.44505310058594,
-					[2] = -56.088577270507813,
-					[3] = 60.541641235351563,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 120,
-			pos1 = {
-				[1] = 143.61198425292969,
-				[2] = -55.740840911865234,
-				[3] = 59.587245941162109,
-			},
-			pos2 = {
-				[1] = 141.30401611328125,
-				[2] = -56.428531646728516,
-				[3] = 59.329620361328125,
 			},
 		},
 	},
@@ -12541,7 +12527,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 960,
+			smart_object_index = 965,
 			pos1 = {
 				[1] = 176.83491516113281,
 				[2] = -47.32415771484375,
@@ -12573,7 +12559,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 961,
+			smart_object_index = 966,
 			pos1 = {
 				[1] = 176.77963256835938,
 				[2] = -45.744174957275391,
@@ -12605,7 +12591,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 962,
+			smart_object_index = 967,
 			pos1 = {
 				[1] = 177.2330322265625,
 				[2] = -46.581924438476563,
@@ -12637,7 +12623,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 963,
+			smart_object_index = 968,
 			pos1 = {
 				[1] = 177.68644714355469,
 				[2] = -47.419666290283203,
@@ -12647,6 +12633,232 @@ local smart_objects = {
 				[1] = 175.38426208496094,
 				[2] = -48.666339874267578,
 				[3] = 55.663455963134766,
+			},
+		},
+	},
+	["8f753e79-64f2-5b03-a7b1-2461380ed790"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.18222045898438,
+					[2] = -66.488372802734375,
+					[3] = 43.694683074951172,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 239,
+			pos1 = {
+				[1] = 179.70977783203125,
+				[2] = -67.337898254394531,
+				[3] = 44.265300750732422,
+			},
+			pos2 = {
+				[1] = 178.65472412109375,
+				[2] = -65.638839721679688,
+				[3] = 39.436473846435547,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.97206115722656,
+					[2] = -65.9979248046875,
+					[3] = 43.680015563964844,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 240,
+			pos1 = {
+				[1] = 180.49961853027344,
+				[2] = -66.847465515136719,
+				[3] = 44.260910034179688,
+			},
+			pos2 = {
+				[1] = 179.44454956054688,
+				[2] = -65.148399353027344,
+				[3] = 39.426460266113281,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 180.76193237304688,
+					[2] = -65.507484436035156,
+					[3] = 43.665351867675781,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 241,
+			pos1 = {
+				[1] = 181.28950500488281,
+				[2] = -66.357009887695313,
+				[3] = 44.245639801025391,
+			},
+			pos2 = {
+				[1] = 180.23442077636719,
+				[2] = -64.657936096191406,
+				[3] = 39.508869171142578,
+			},
+		},
+	},
+	["d7e76d74-28f8-5001-9e0c-ca7463b30b19"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 143.315673828125,
+					[2] = -57.969459533691406,
+					[3] = 60.353912353515625,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.8477783203125,
+					[2] = -58.108844757080078,
+					[3] = 60.356327056884766,
+				},
+				ledge_position = {
+					[1] = 143.03089904785156,
+					[2] = -58.054344177246094,
+					[3] = 60.545276641845703,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 116,
+			pos1 = {
+				[1] = 144.27400207519531,
+				[2] = -57.683841705322266,
+				[3] = 59.532302856445313,
+			},
+			pos2 = {
+				[1] = 141.88943481445313,
+				[2] = -58.394416809082031,
+				[3] = 59.321094512939453,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 143.10844421386719,
+					[2] = -57.317783355712891,
+					[3] = 60.352687835693359,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.65264892578125,
+					[2] = -57.453548431396484,
+					[3] = 60.355125427246094,
+				},
+				ledge_position = {
+					[1] = 142.83563232421875,
+					[2] = -57.399089813232422,
+					[3] = 60.5440673828125,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 117,
+			pos1 = {
+				[1] = 144.06678771972656,
+				[2] = -57.03216552734375,
+				[3] = 59.544971466064453,
+			},
+			pos2 = {
+				[1] = 141.69430541992188,
+				[2] = -57.739124298095703,
+				[3] = 59.307662963867188,
+			},
+		},
+		[3] = {
+			data = {
+				ledge_position1 = {
+					[1] = 142.90116882324219,
+					[2] = -56.666103363037109,
+					[3] = 60.351497650146484,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.45750427246094,
+					[2] = -56.798244476318359,
+					[3] = 60.353916168212891,
+				},
+				ledge_position = {
+					[1] = 142.64033508300781,
+					[2] = -56.74383544921875,
+					[3] = 60.542854309082031,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 118,
+			pos1 = {
+				[1] = 143.8594970703125,
+				[2] = -56.380496978759766,
+				[3] = 59.553878784179688,
+			},
+			pos2 = {
+				[1] = 141.49916076660156,
+				[2] = -57.083816528320313,
+				[3] = 59.320426940917969,
+			},
+		},
+		[4] = {
+			data = {
+				ledge_position1 = {
+					[1] = 142.65362548828125,
+					[2] = -56.026470184326172,
+					[3] = 60.350414276123047,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.26235961914063,
+					[2] = -56.142951965332031,
+					[3] = 60.352699279785156,
+				},
+				ledge_position = {
+					[1] = 142.44505310058594,
+					[2] = -56.088577270507813,
+					[3] = 60.541641235351563,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 119,
+			pos1 = {
+				[1] = 143.61198425292969,
+				[2] = -55.740840911865234,
+				[3] = 59.587245941162109,
+			},
+			pos2 = {
+				[1] = 141.30401611328125,
+				[2] = -56.428531646728516,
+				[3] = 59.329620361328125,
+			},
+		},
+	},
+	["5f3d5ada-6a93-5aa5-b53b-84022797ffbe"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 177.13371276855469,
+					[2] = -89.182296752929688,
+					[3] = 46.941638946533203,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 961,
+			pos1 = {
+				[1] = 176.3309326171875,
+				[2] = -89.778564453125,
+				[3] = 46.704689025878906,
+			},
+			pos2 = {
+				[1] = 177.9365234375,
+				[2] = -88.586029052734375,
+				[3] = 43.742687225341797,
 			},
 		},
 	},
@@ -12671,7 +12883,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 452,
+			smart_object_index = 450,
 			pos1 = {
 				[1] = 135.51795959472656,
 				[2] = -103.58811950683594,
@@ -12684,53 +12896,71 @@ local smart_objects = {
 			},
 		},
 	},
-	["44393c7a-6732-52a8-946e-9c4df83b3993"] = {
+	["7290a29a-32ce-4d17-aeb6-204061117f7b"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 184.60406494140625,
-					[2] = -72.930702209472656,
-					[3] = 51.165298461914063,
+					[1] = 124.65536499023438,
+					[2] = -100.27164459228516,
+					[3] = 43.606861114501953,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 777,
+			smart_object_index = 577,
 			pos1 = {
-				[1] = 185.49061584472656,
-				[2] = -72.468101501464844,
-				[3] = 51.137226104736328,
+				[1] = 124.92611694335938,
+				[2] = -101.23432922363281,
+				[3] = 42.983924865722656,
 			},
 			pos2 = {
-				[1] = 183.71749877929688,
-				[2] = -73.393310546875,
-				[3] = 46.477912902832031,
+				[1] = 124.38459777832031,
+				[2] = -99.308998107910156,
+				[3] = 39.681697845458984,
 			},
 		},
 	},
-	["5f3d5ada-6a93-5aa5-b53b-84022797ffbe"] = {
+	["4157a906-3731-5ce9-8dd5-b96b015618d7"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 177.13371276855469,
-					[2] = -89.182296752929688,
-					[3] = 46.941638946533203,
+					[1] = 188.27090454101563,
+					[2] = -70.485908508300781,
+					[3] = 51.350963592529297,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 957,
+			smart_object_index = 839,
 			pos1 = {
-				[1] = 176.3309326171875,
-				[2] = -89.778564453125,
-				[3] = 46.704689025878906,
+				[1] = 187.35203552246094,
+				[2] = -70.880424499511719,
+				[3] = 51.219558715820313,
 			},
 			pos2 = {
-				[1] = 177.9365234375,
-				[2] = -88.586029052734375,
-				[3] = 43.742687225341797,
+				[1] = 189.18978881835938,
+				[2] = -70.091400146484375,
+				[3] = 46.474628448486328,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 3.4999613761901855,
+				scale = 0.87499034404754639,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 840,
+			pos1 = {
+				[1] = 187.35203552246094,
+				[2] = -70.880424499511719,
+				[3] = 51.203666687011719,
+			},
+			pos2 = {
+				[1] = 190.568115234375,
+				[2] = -69.499641418457031,
+				[3] = 50.888668060302734,
 			},
 		},
 	},
@@ -12755,7 +12985,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 122,
+			smart_object_index = 121,
 			pos1 = {
 				[1] = 134.41722106933594,
 				[2] = -98.624755859375,
@@ -12768,150 +12998,102 @@ local smart_objects = {
 			},
 		},
 	},
-	["20d90459-a59d-59fd-ac44-9d342d2f12b1"] = {
+	["b64a4e1e-4714-5731-8c95-5ece04273f5a"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 166.24859619140625,
-					[2] = -46.479598999023438,
-					[3] = 46.527400970458984,
+					[1] = 174.08772277832031,
+					[2] = -91.592605590820313,
+					[3] = 46.935333251953125,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 954,
+			pos1 = {
+				[1] = 174.90170288085938,
+				[2] = -91.01171875,
+				[3] = 46.900310516357422,
+			},
+			pos2 = {
+				[1] = 173.27374267578125,
+				[2] = -92.173492431640625,
+				[3] = 44.345378875732422,
+			},
+		},
+	},
+	["8f8b768d-0460-5228-9391-578215713917"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 178.37332153320313,
+					[2] = -78.073257446289063,
+					[3] = 49.850807189941406,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 165,
+			smart_object_index = 662,
 			pos1 = {
-				[1] = 167.12425231933594,
-				[2] = -45.996669769287109,
-				[3] = 46.507854461669922,
+				[1] = 179.24201965332031,
+				[2] = -77.577896118164063,
+				[3] = 50.126300811767578,
 			},
 			pos2 = {
-				[1] = 165.37295532226563,
-				[2] = -46.962497711181641,
-				[3] = 41.200653076171875,
+				[1] = 177.50465393066406,
+				[2] = -78.568595886230469,
+				[3] = 43.189643859863281,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 166.68218994140625,
-					[2] = -47.265823364257813,
-					[3] = 46.527397155761719,
+					[1] = 178.77587890625,
+					[2] = -78.779197692871094,
+					[3] = 49.850807189941406,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 166,
+			smart_object_index = 663,
 			pos1 = {
-				[1] = 167.55784606933594,
-				[2] = -46.782894134521484,
-				[3] = 46.522125244140625,
+				[1] = 179.64457702636719,
+				[2] = -78.283821105957031,
+				[3] = 50.174118041992188,
 			},
 			pos2 = {
-				[1] = 165.80653381347656,
-				[2] = -47.748733520507813,
-				[3] = 41.104743957519531,
+				[1] = 177.90721130371094,
+				[2] = -79.274528503417969,
+				[3] = 43.321075439453125,
 			},
 		},
 		[3] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 167.11579895019531,
-					[2] = -48.052047729492188,
-					[3] = 46.527397155761719,
+					[1] = 179.17842102050781,
+					[2] = -79.485130310058594,
+					[3] = 49.850807189941406,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 167,
+			smart_object_index = 664,
 			pos1 = {
-				[1] = 167.991455078125,
-				[2] = -47.569118499755859,
-				[3] = 46.538532257080078,
+				[1] = 180.047119140625,
+				[2] = -78.989761352539063,
+				[3] = 50.153861999511719,
 			},
 			pos2 = {
-				[1] = 166.24015808105469,
-				[2] = -48.534946441650391,
-				[3] = 41.052524566650391,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 167.54939270019531,
-					[2] = -48.838272094726563,
-					[3] = 46.527397155761719,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 168,
-			pos1 = {
-				[1] = 168.425048828125,
-				[2] = -48.355342864990234,
-				[3] = 46.550331115722656,
-			},
-			pos2 = {
-				[1] = 166.67375183105469,
-				[2] = -49.321170806884766,
-				[3] = 41.096721649169922,
-			},
-		},
-	},
-	["0b9f1bc5-e4f1-53d3-a636-de9faed28c0c"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.04013061523438,
-					[2] = -69.322067260742188,
-					[3] = 49.173976898193359,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 535,
-			pos1 = {
-				[1] = 156.20950317382813,
-				[2] = -69.87890625,
-				[3] = 49.291206359863281,
-			},
-			pos2 = {
-				[1] = 157.87075805664063,
-				[2] = -68.765228271484375,
-				[3] = 44.283496856689453,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.5697021484375,
-					[2] = -68.620330810546875,
-					[3] = 49.827922821044922,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 536,
-			pos1 = {
-				[1] = 155.73907470703125,
-				[2] = -69.177169799804688,
-				[3] = 49.96917724609375,
-			},
-			pos2 = {
-				[1] = 157.40032958984375,
-				[2] = -68.063491821289063,
-				[3] = 44.272357940673828,
+				[1] = 178.30975341796875,
+				[2] = -79.980476379394531,
+				[3] = 43.362762451171875,
 			},
 		},
 	},
@@ -12928,7 +13110,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 522,
+			smart_object_index = 526,
 			pos1 = {
 				[1] = 147.23890686035156,
 				[2] = -86.539634704589844,
@@ -12951,7 +13133,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 523,
+			smart_object_index = 527,
 			pos1 = {
 				[1] = 147.86911010742188,
 				[2] = -86.137939453125,
@@ -12983,7 +13165,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 524,
+			smart_object_index = 528,
 			pos1 = {
 				[1] = 144.29234313964844,
 				[2] = -86.733726501464844,
@@ -13001,7 +13183,7 @@ local smart_objects = {
 				scale = 1.8750078678131104,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 525,
+			smart_object_index = 529,
 			pos1 = {
 				[1] = 146.15374755859375,
 				[2] = -86.157699584960938,
@@ -13019,7 +13201,7 @@ local smart_objects = {
 				scale = 1.7500145435333252,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 526,
+			smart_object_index = 530,
 			pos1 = {
 				[1] = 146.77841186523438,
 				[2] = -85.756797790527344,
@@ -13037,7 +13219,7 @@ local smart_objects = {
 				scale = 1.62501060962677,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 527,
+			smart_object_index = 531,
 			pos1 = {
 				[1] = 147.403076171875,
 				[2] = -85.355903625488281,
@@ -13050,76 +13232,72 @@ local smart_objects = {
 			},
 		},
 	},
-	["419622bc-e18d-5307-b00b-3470bd292dc2"] = {
+	["c2f3a499-bba6-515f-84eb-55c254ae007c"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 144.38368225097656,
-					[2] = -60.088138580322266,
-					[3] = 54.50640869140625,
-				},
-				is_on_edge = false,
+				flat_jump_distance = 4.4999847412109375,
+				scale = 1.1249961853027344,
 			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 649,
+			smart_object_type = "jumps",
+			smart_object_index = 678,
 			pos1 = {
-				[1] = 144.08586120605469,
-				[2] = -59.133518218994141,
-				[3] = 53.578231811523438,
+				[1] = 173.1644287109375,
+				[2] = -18.487604141235352,
+				[3] = 41.487827301025391,
 			},
 			pos2 = {
-				[1] = 144.68150329589844,
-				[2] = -61.042758941650391,
-				[3] = 49.059551239013672,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 143.44552612304688,
-					[2] = -60.380828857421875,
-					[3] = 54.489265441894531,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 650,
-			pos1 = {
-				[1] = 143.147705078125,
-				[2] = -59.42620849609375,
-				[3] = 53.56103515625,
-			},
-			pos2 = {
-				[1] = 143.74334716796875,
-				[2] = -61.33544921875,
-				[3] = 49.042495727539063,
+				[1] = 171.63667297363281,
+				[2] = -14.254895210266113,
+				[3] = 41.079273223876953,
 			},
 		},
 	},
-	["b64a4e1e-4714-5731-8c95-5ece04273f5a"] = {
+	["bb6cb992-1a42-5d8e-bc14-c500c2be664a"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 174.08772277832031,
-					[2] = -91.592605590820313,
-					[3] = 46.935333251953125,
+					[1] = 148.94837951660156,
+					[2] = -87.003005981445313,
+					[3] = 50.827804565429688,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 951,
+			smart_object_index = 946,
 			pos1 = {
-				[1] = 174.90170288085938,
-				[2] = -91.01171875,
-				[3] = 46.900310516357422,
+				[1] = 149.7847900390625,
+				[2] = -87.551124572753906,
+				[3] = 50.078517913818359,
 			},
 			pos2 = {
-				[1] = 173.27374267578125,
-				[2] = -92.173492431640625,
-				[3] = 44.345378875732422,
+				[1] = 148.11198425292969,
+				[2] = -86.454856872558594,
+				[3] = 46.816665649414063,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 149.90150451660156,
+					[2] = -85.548576354980469,
+					[3] = 51.138744354248047,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 947,
+			pos1 = {
+				[1] = 150.7379150390625,
+				[2] = -86.096687316894531,
+				[3] = 50.656173706054688,
+			},
+			pos2 = {
+				[1] = 149.06510925292969,
+				[2] = -85.000457763671875,
+				[3] = 39.579257965087891,
 			},
 		},
 	},
@@ -13135,7 +13313,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 651,
+			smart_object_index = 650,
 			pos1 = {
 				[1] = 201.25563049316406,
 				[2] = -58.297225952148438,
@@ -13158,7 +13336,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 652,
+			smart_object_index = 651,
 			pos1 = {
 				[1] = 201.90910339355469,
 				[2] = -57.920700073242188,
@@ -13176,7 +13354,7 @@ local smart_objects = {
 				scale = 1.7500165700912476,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 653,
+			smart_object_index = 652,
 			pos1 = {
 				[1] = 202.67782592773438,
 				[2] = -59.830284118652344,
@@ -13199,7 +13377,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 654,
+			smart_object_index = 653,
 			pos1 = {
 				[1] = 201.43989562988281,
 				[2] = -57.626552581787109,
@@ -13224,7 +13402,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 123,
+			smart_object_index = 122,
 			pos1 = {
 				[1] = 207.13752746582031,
 				[2] = -66.705780029296875,
@@ -13247,7 +13425,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 124,
+			smart_object_index = 123,
 			pos1 = {
 				[1] = 206.77458190917969,
 				[2] = -66.021163940429688,
@@ -13270,7 +13448,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 125,
+			smart_object_index = 124,
 			pos1 = {
 				[1] = 206.41162109375,
 				[2] = -65.336532592773438,
@@ -13283,23 +13461,23 @@ local smart_objects = {
 			},
 		},
 	},
-	["839f939c-4a23-54a8-b14e-b16f01f797f9"] = {
+	["b3422774-dd04-55b4-b9fa-db35744e66c5"] = {
 		[1] = {
 			data = {
-				flat_jump_distance = 3.9999799728393555,
-				scale = 0.99999499320983887,
+				flat_jump_distance = 6.0000309944152832,
+				scale = 1.5000077486038208,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 947,
+			smart_object_index = 944,
 			pos1 = {
-				[1] = 208.81236267089844,
-				[2] = -74.042343139648438,
-				[3] = 48.449203491210938,
+				[1] = 128.71806335449219,
+				[2] = -73.455497741699219,
+				[3] = 48.466964721679688,
 			},
 			pos2 = {
-				[1] = 212.41285705566406,
-				[2] = -72.299850463867188,
-				[3] = 46.860710144042969,
+				[1] = 134.45358276367188,
+				[2] = -71.693626403808594,
+				[3] = 48.654720306396484,
 			},
 		},
 	},
@@ -13315,7 +13493,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 304,
+			smart_object_index = 298,
 			pos1 = {
 				[1] = 201.53654479980469,
 				[2] = -50.459686279296875,
@@ -13328,28 +13506,28 @@ local smart_objects = {
 			},
 		},
 	},
-	["ce4d5bd3-6f8a-5093-8df1-c17d8136e29b"] = {
+	["b928dcba-94c6-5f96-a78f-456e0f8a955e"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 161.88807678222656,
-					[2] = -0.62502312660217285,
-					[3] = 48.31610107421875,
+					[1] = 147.92073059082031,
+					[2] = -63.287425994873047,
+					[3] = 44.552303314208984,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 946,
+			smart_object_index = 943,
 			pos1 = {
-				[1] = 160.99368286132813,
-				[2] = -1.0723435878753662,
-				[3] = 48.376739501953125,
+				[1] = 147.74116516113281,
+				[2] = -62.303680419921875,
+				[3] = 44.607212066650391,
 			},
 			pos2 = {
-				[1] = 162.782470703125,
-				[2] = -0.17770311236381531,
-				[3] = 43.34796142578125,
+				[1] = 148.10029602050781,
+				[2] = -64.271171569824219,
+				[3] = 40.1312255859375,
 			},
 		},
 	},
@@ -13365,7 +13543,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 548,
+			smart_object_index = 603,
 			pos1 = {
 				[1] = 174.65333557128906,
 				[2] = -38.438011169433594,
@@ -13378,72 +13556,55 @@ local smart_objects = {
 			},
 		},
 	},
-	["bb6cb992-1a42-5d8e-bc14-c500c2be664a"] = {
+	["90770020-4c98-57e8-bd8e-a8643f4480fd"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 148.94837951660156,
-					[2] = -87.003005981445313,
-					[3] = 50.827804565429688,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 944,
-			pos1 = {
-				[1] = 149.7847900390625,
-				[2] = -87.551124572753906,
-				[3] = 50.078517913818359,
-			},
-			pos2 = {
-				[1] = 148.11198425292969,
-				[2] = -86.454856872558594,
-				[3] = 46.816665649414063,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 149.90150451660156,
-					[2] = -85.548576354980469,
-					[3] = 51.138744354248047,
+					[1] = 165.05224609375,
+					[2] = -73.969558715820313,
+					[3] = 52.050888061523438,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 945,
+			smart_object_index = 940,
 			pos1 = {
-				[1] = 150.7379150390625,
-				[2] = -86.096687316894531,
-				[3] = 50.656173706054688,
+				[1] = 164.67439270019531,
+				[2] = -74.895423889160156,
+				[3] = 52.0423583984375,
 			},
 			pos2 = {
-				[1] = 149.06510925292969,
-				[2] = -85.000457763671875,
-				[3] = 39.579257965087891,
+				[1] = 165.43009948730469,
+				[2] = -73.043693542480469,
+				[3] = 45.203929901123047,
 			},
 		},
 	},
-	["b3422774-dd04-55b4-b9fa-db35744e66c5"] = {
+	["d5f069e3-5495-59d6-9963-2f26e6ede577"] = {
 		[1] = {
 			data = {
-				flat_jump_distance = 6.0000309944152832,
-				scale = 1.5000077486038208,
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 180.3984375,
+					[2] = -31.985118865966797,
+					[3] = 47.231773376464844,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
 			},
-			smart_object_type = "jumps",
-			smart_object_index = 943,
+			smart_object_type = "ledges",
+			smart_object_index = 367,
 			pos1 = {
-				[1] = 128.71806335449219,
-				[2] = -73.455497741699219,
-				[3] = 48.466964721679688,
+				[1] = 179.66424560546875,
+				[2] = -31.306255340576172,
+				[3] = 47.289459228515625,
 			},
 			pos2 = {
-				[1] = 134.45358276367188,
-				[2] = -71.693626403808594,
-				[3] = 48.654720306396484,
+				[1] = 181.13267517089844,
+				[2] = -32.664016723632813,
+				[3] = 40.038883209228516,
 			},
 		},
 	},
@@ -13454,7 +13615,7 @@ local smart_objects = {
 				scale = 0.87500119209289551,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 226,
+			smart_object_index = 225,
 			pos1 = {
 				[1] = 164.37565612792969,
 				[2] = -92.693840026855469,
@@ -13479,7 +13640,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 455,
+			smart_object_index = 453,
 			pos1 = {
 				[1] = 166.74453735351563,
 				[2] = -74.259834289550781,
@@ -13505,7 +13666,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 666,
+			smart_object_index = 817,
 			pos1 = {
 				[1] = 138.78448486328125,
 				[2] = -81.631195068359375,
@@ -13530,7 +13691,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 456,
+			smart_object_index = 454,
 			pos1 = {
 				[1] = 148.78123474121094,
 				[2] = -87.208869934082031,
@@ -13556,7 +13717,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 457,
+			smart_object_index = 455,
 			pos1 = {
 				[1] = 177.95570373535156,
 				[2] = -54.152450561523438,
@@ -13580,7 +13741,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 458,
+			smart_object_index = 456,
 			pos1 = {
 				[1] = 178.30796813964844,
 				[2] = -55.054340362548828,
@@ -13604,7 +13765,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 459,
+			smart_object_index = 457,
 			pos1 = {
 				[1] = 178.6602783203125,
 				[2] = -55.956199645996094,
@@ -13628,7 +13789,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 460,
+			smart_object_index = 458,
 			pos1 = {
 				[1] = 180.06936645507813,
 				[2] = -59.563705444335938,
@@ -13652,7 +13813,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 461,
+			smart_object_index = 459,
 			pos1 = {
 				[1] = 180.42161560058594,
 				[2] = -60.465579986572266,
@@ -13676,7 +13837,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 462,
+			smart_object_index = 460,
 			pos1 = {
 				[1] = 180.77389526367188,
 				[2] = -61.367462158203125,
@@ -13699,7 +13860,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 463,
+			smart_object_index = 461,
 			pos1 = {
 				[1] = 181.12617492675781,
 				[2] = -62.269344329833984,
@@ -13725,7 +13886,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 559,
+			smart_object_index = 556,
 			pos1 = {
 				[1] = 178.15737915039063,
 				[2] = -72.214950561523438,
@@ -13749,7 +13910,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 560,
+			smart_object_index = 557,
 			pos1 = {
 				[1] = 179.00445556640625,
 				[2] = -71.772956848144531,
@@ -13773,7 +13934,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 561,
+			smart_object_index = 558,
 			pos1 = {
 				[1] = 179.85151672363281,
 				[2] = -71.330963134765625,
@@ -13797,7 +13958,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 562,
+			smart_object_index = 559,
 			pos1 = {
 				[1] = 180.69857788085938,
 				[2] = -70.888984680175781,
@@ -13821,7 +13982,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 563,
+			smart_object_index = 560,
 			pos1 = {
 				[1] = 181.54563903808594,
 				[2] = -70.447021484375,
@@ -13845,7 +14006,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 564,
+			smart_object_index = 561,
 			pos1 = {
 				[1] = 182.3927001953125,
 				[2] = -70.00506591796875,
@@ -13869,7 +14030,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 565,
+			smart_object_index = 562,
 			pos1 = {
 				[1] = 183.23976135253906,
 				[2] = -69.563064575195313,
@@ -13893,7 +14054,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 566,
+			smart_object_index = 563,
 			pos1 = {
 				[1] = 184.08683776855469,
 				[2] = -69.121101379394531,
@@ -13917,7 +14078,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 567,
+			smart_object_index = 564,
 			pos1 = {
 				[1] = 184.93389892578125,
 				[2] = -68.679122924804688,
@@ -13941,7 +14102,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 568,
+			smart_object_index = 565,
 			pos1 = {
 				[1] = 185.78094482421875,
 				[2] = -68.23712158203125,
@@ -13965,7 +14126,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 569,
+			smart_object_index = 566,
 			pos1 = {
 				[1] = 186.62802124023438,
 				[2] = -67.795135498046875,
@@ -13989,7 +14150,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 570,
+			smart_object_index = 567,
 			pos1 = {
 				[1] = 188.32215881347656,
 				[2] = -66.911148071289063,
@@ -14014,7 +14175,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 70,
+			smart_object_index = 69,
 			pos1 = {
 				[1] = 173.68440246582031,
 				[2] = -14.72576904296875,
@@ -14037,7 +14198,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 71,
+			smart_object_index = 70,
 			pos1 = {
 				[1] = 172.0146484375,
 				[2] = -16.418754577636719,
@@ -14055,7 +14216,7 @@ local smart_objects = {
 				scale = 1.6249942779541016,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 72,
+			smart_object_index = 71,
 			pos1 = {
 				[1] = 172.0146484375,
 				[2] = -16.418754577636719,
@@ -14078,7 +14239,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 73,
+			smart_object_index = 72,
 			pos1 = {
 				[1] = 172.82583618164063,
 				[2] = -15.886787414550781,
@@ -14096,7 +14257,7 @@ local smart_objects = {
 				scale = 1.7499949932098389,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 74,
+			smart_object_index = 73,
 			pos1 = {
 				[1] = 172.82583618164063,
 				[2] = -15.886787414550781,
@@ -14119,7 +14280,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 75,
+			smart_object_index = 74,
 			pos1 = {
 				[1] = 173.63700866699219,
 				[2] = -15.35479736328125,
@@ -14137,7 +14298,7 @@ local smart_objects = {
 				scale = 1.1249960660934448,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 76,
+			smart_object_index = 75,
 			pos1 = {
 				[1] = 173.63700866699219,
 				[2] = -15.35479736328125,
@@ -14150,29 +14311,23 @@ local smart_objects = {
 			},
 		},
 	},
-	["90770020-4c98-57e8-bd8e-a8643f4480fd"] = {
+	["839f939c-4a23-54a8-b14e-b16f01f797f9"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 165.05224609375,
-					[2] = -73.969558715820313,
-					[3] = 52.050888061523438,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
+				flat_jump_distance = 3.9999799728393555,
+				scale = 0.99999499320983887,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 942,
+			smart_object_type = "jumps",
+			smart_object_index = 935,
 			pos1 = {
-				[1] = 164.67439270019531,
-				[2] = -74.895423889160156,
-				[3] = 52.0423583984375,
+				[1] = 208.81236267089844,
+				[2] = -74.042343139648438,
+				[3] = 48.449203491210938,
 			},
 			pos2 = {
-				[1] = 165.43009948730469,
-				[2] = -73.043693542480469,
-				[3] = 45.203929901123047,
+				[1] = 212.41285705566406,
+				[2] = -72.299850463867188,
+				[3] = 46.860710144042969,
 			},
 		},
 	},
@@ -14188,7 +14343,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 163,
+			smart_object_index = 165,
 			pos1 = {
 				[1] = 198.52516174316406,
 				[2] = -67.848114013671875,
@@ -14211,7 +14366,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 164,
+			smart_object_index = 166,
 			pos1 = {
 				[1] = 199.21043395996094,
 				[2] = -68.576400756835938,
@@ -14221,56 +14376,6 @@ local smart_objects = {
 				[1] = 200.66700744628906,
 				[2] = -67.205856323242188,
 				[3] = 41.597091674804688,
-			},
-		},
-	},
-	["18432e2b-64d5-52ef-843a-660bf221de5f"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.76202392578125,
-					[2] = 25.639919281005859,
-					[3] = 48.302665710449219,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 922,
-			pos1 = {
-				[1] = 166.15505981445313,
-				[2] = 24.84521484375,
-				[3] = 48.30499267578125,
-			},
-			pos2 = {
-				[1] = 167.36900329589844,
-				[2] = 26.434627532958984,
-				[3] = 47.376445770263672,
-			},
-		},
-	},
-	["989eebfe-9f69-5b1a-8b36-a310205db979"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 208.29180908203125,
-					[2] = -61.609695434570313,
-					[3] = 47.884452819824219,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 464,
-			pos1 = {
-				[1] = 207.80583190917969,
-				[2] = -60.735713958740234,
-				[3] = 48.482704162597656,
-			},
-			pos2 = {
-				[1] = 208.77778625488281,
-				[2] = -62.483688354492188,
-				[3] = 45.858024597167969,
 			},
 		},
 	},
@@ -14286,7 +14391,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 821,
+			smart_object_index = 927,
 			pos1 = {
 				[1] = 145.31491088867188,
 				[2] = -65.637825012207031,
@@ -14296,6 +14401,56 @@ local smart_objects = {
 				[1] = 143.51588439941406,
 				[2] = -66.511619567871094,
 				[3] = 40.112350463867188,
+			},
+		},
+	},
+	["989eebfe-9f69-5b1a-8b36-a310205db979"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 208.29180908203125,
+					[2] = -61.609695434570313,
+					[3] = 47.884452819824219,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 462,
+			pos1 = {
+				[1] = 207.80583190917969,
+				[2] = -60.735713958740234,
+				[3] = 48.482704162597656,
+			},
+			pos2 = {
+				[1] = 208.77778625488281,
+				[2] = -62.483688354492188,
+				[3] = 45.858024597167969,
+			},
+		},
+	},
+	["18432e2b-64d5-52ef-843a-660bf221de5f"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.76202392578125,
+					[2] = 25.639919281005859,
+					[3] = 48.302665710449219,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 926,
+			pos1 = {
+				[1] = 166.15505981445313,
+				[2] = 24.84521484375,
+				[3] = 48.30499267578125,
+			},
+			pos2 = {
+				[1] = 167.36900329589844,
+				[2] = 26.434627532958984,
+				[3] = 47.376445770263672,
 			},
 		},
 	},
@@ -14311,7 +14466,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 784,
+			smart_object_index = 959,
 			pos1 = {
 				[1] = 153.83987426757813,
 				[2] = 43.666492462158203,
@@ -14334,7 +14489,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 785,
+			smart_object_index = 960,
 			pos1 = {
 				[1] = 153.79469299316406,
 				[2] = 43.858715057373047,
@@ -14359,7 +14514,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 465,
+			smart_object_index = 463,
 			pos1 = {
 				[1] = 159.45014953613281,
 				[2] = 21.124313354492188,
@@ -14383,7 +14538,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 466,
+			smart_object_index = 464,
 			pos1 = {
 				[1] = 156.36405944824219,
 				[2] = 23.110816955566406,
@@ -14401,7 +14556,7 @@ local smart_objects = {
 				scale = 1.3749954700469971,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 467,
+			smart_object_index = 465,
 			pos1 = {
 				[1] = 156.36405944824219,
 				[2] = 23.110816955566406,
@@ -14425,7 +14580,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 468,
+			smart_object_index = 466,
 			pos1 = {
 				[1] = 155.59254455566406,
 				[2] = 23.607452392578125,
@@ -14443,7 +14598,7 @@ local smart_objects = {
 				scale = 1.2499951124191284,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 469,
+			smart_object_index = 467,
 			pos1 = {
 				[1] = 155.59254455566406,
 				[2] = 23.607452392578125,
@@ -14461,7 +14616,7 @@ local smart_objects = {
 				scale = 1.6250009536743164,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 470,
+			smart_object_index = 468,
 			pos1 = {
 				[1] = 154.82101440429688,
 				[2] = 24.104080200195313,
@@ -14479,7 +14634,7 @@ local smart_objects = {
 				scale = 0.99999290704727173,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 471,
+			smart_object_index = 469,
 			pos1 = {
 				[1] = 154.04949951171875,
 				[2] = 24.600698471069336,
@@ -14497,7 +14652,7 @@ local smart_objects = {
 				scale = 0.99999171495437622,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 472,
+			smart_object_index = 470,
 			pos1 = {
 				[1] = 153.27798461914063,
 				[2] = 25.097318649291992,
@@ -14515,7 +14670,7 @@ local smart_objects = {
 				scale = 0.99999123811721802,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 473,
+			smart_object_index = 471,
 			pos1 = {
 				[1] = 152.5064697265625,
 				[2] = 25.59394645690918,
@@ -14539,7 +14694,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 474,
+			smart_object_index = 472,
 			pos1 = {
 				[1] = 161.14187622070313,
 				[2] = 19.643239974975586,
@@ -14562,7 +14717,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 475,
+			smart_object_index = 473,
 			pos1 = {
 				[1] = 154.28486633300781,
 				[2] = 30.354066848754883,
@@ -14585,7 +14740,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 476,
+			smart_object_index = 474,
 			pos1 = {
 				[1] = 155.09445190429688,
 				[2] = 29.832902908325195,
@@ -14608,7 +14763,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 477,
+			smart_object_index = 475,
 			pos1 = {
 				[1] = 155.90408325195313,
 				[2] = 29.311729431152344,
@@ -14631,7 +14786,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 478,
+			smart_object_index = 476,
 			pos1 = {
 				[1] = 159.14247131347656,
 				[2] = 27.227067947387695,
@@ -14641,385 +14796,6 @@ local smart_objects = {
 				[1] = 158.05992126464844,
 				[2] = 25.545379638671875,
 				[3] = 58.222591400146484,
-			},
-		},
-	},
-	["ed035c0d-0ba5-5c6b-8606-777a7bca3cf8"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 212.73910522460938,
-					[2] = -84.073463439941406,
-					[3] = 56.262916564941406,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 917,
-			pos1 = {
-				[1] = 211.88603210449219,
-				[2] = -84.595268249511719,
-				[3] = 56.792087554931641,
-			},
-			pos2 = {
-				[1] = 213.59223937988281,
-				[2] = -83.551666259765625,
-				[3] = 49.328754425048828,
-			},
-		},
-	},
-	["0f991b47-cd0e-5ed3-8409-239a6a4c5504"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 3.5000014305114746,
-				scale = 0.87500035762786865,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 914,
-			pos1 = {
-				[1] = 212.64572143554688,
-				[2] = -85.825225830078125,
-				[3] = 56.791664123535156,
-			},
-			pos2 = {
-				[1] = 215.982421875,
-				[2] = -84.768608093261719,
-				[3] = 56.419387817382813,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 3.4999992847442627,
-				scale = 0.87499982118606567,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 915,
-			pos1 = {
-				[1] = 212.79666137695313,
-				[2] = -86.301887512207031,
-				[3] = 56.792221069335938,
-			},
-			pos2 = {
-				[1] = 216.13336181640625,
-				[2] = -85.245277404785156,
-				[3] = 56.334625244140625,
-			},
-		},
-		[3] = {
-			data = {
-				flat_jump_distance = 3.4999868869781494,
-				scale = 0.87499672174453735,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 916,
-			pos1 = {
-				[1] = 212.94761657714844,
-				[2] = -86.778564453125,
-				[3] = 56.792442321777344,
-			},
-			pos2 = {
-				[1] = 216.2843017578125,
-				[2] = -85.721946716308594,
-				[3] = 56.249469757080078,
-			},
-		},
-	},
-	["4cc1a2e0-d2bc-55f3-aeb5-be75c79c04a3"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 158,
-					[2] = 21,
-					[3] = 54.727001190185547,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 249,
-			pos1 = {
-				[1] = 157.99998474121094,
-				[2] = 22.000007629394531,
-				[3] = 55.307655334472656,
-			},
-			pos2 = {
-				[1] = 157.99998474121094,
-				[2] = 19.999998092651367,
-				[3] = 52.639678955078125,
-			},
-		},
-	},
-	["45406afc-4b33-5651-9d52-27e871f8378b"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 217.79954528808594,
-					[2] = -87.436820983886719,
-					[3] = 56.265861511230469,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 217.30001831054688,
-					[2] = -87.678092956542969,
-					[3] = 56.266456604003906,
-				},
-				ledge_position = {
-					[1] = 217.53875732421875,
-					[2] = -87.562782287597656,
-					[3] = 56.456398010253906,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 555,
-			pos1 = {
-				[1] = 218.69993591308594,
-				[2] = -87.001670837402344,
-				[3] = 55.274757385253906,
-			},
-			pos2 = {
-				[1] = 216.39967346191406,
-				[2] = -88.11322021484375,
-				[3] = 55.326938629150391,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 217.3538818359375,
-					[2] = -86.596176147460938,
-					[3] = 56.265903472900391,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 216.87513732910156,
-					[2] = -86.827484130859375,
-					[3] = 56.266445159912109,
-				},
-				ledge_position = {
-					[1] = 217.125,
-					[2] = -86.706756591796875,
-					[3] = 56.456398010253906,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 556,
-			pos1 = {
-				[1] = 218.25424194335938,
-				[2] = -86.161026000976563,
-				[3] = 55.361991882324219,
-			},
-			pos2 = {
-				[1] = 215.97479248046875,
-				[2] = -87.262626647949219,
-				[3] = 55.330860137939453,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 216.89591979980469,
-					[2] = -85.76153564453125,
-					[3] = 56.265899658203125,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 216.43820190429688,
-					[2] = -85.982658386230469,
-					[3] = 56.266445159912109,
-				},
-				ledge_position = {
-					[1] = 216.71127319335938,
-					[2] = -85.850723266601563,
-					[3] = 56.456398010253906,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 557,
-			pos1 = {
-				[1] = 217.79627990722656,
-				[2] = -85.326385498046875,
-				[3] = 55.375137329101563,
-			},
-			pos2 = {
-				[1] = 215.53785705566406,
-				[2] = -86.417800903320313,
-				[3] = 55.338344573974609,
-			},
-		},
-		[4] = {
-			data = {
-				ledge_position1 = {
-					[1] = 216.43794250488281,
-					[2] = -84.926872253417969,
-					[3] = 56.265892028808594,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 216.00123596191406,
-					[2] = -85.137847900390625,
-					[3] = 56.266429901123047,
-				},
-				ledge_position = {
-					[1] = 216.29751586914063,
-					[2] = -84.994697570800781,
-					[3] = 56.456398010253906,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 558,
-			pos1 = {
-				[1] = 217.33831787109375,
-				[2] = -84.491737365722656,
-				[3] = 55.355178833007813,
-			},
-			pos2 = {
-				[1] = 215.10089111328125,
-				[2] = -85.572990417480469,
-				[3] = 55.346099853515625,
-			},
-		},
-	},
-	["b80ed6a7-d161-5311-9103-2a592487db42"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 142.41293334960938,
-					[2] = -83.122100830078125,
-					[3] = 42.950004577636719,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 909,
-			pos1 = {
-				[1] = 141.87759399414063,
-				[2] = -82.2774658203125,
-				[3] = 43.053157806396484,
-			},
-			pos2 = {
-				[1] = 142.94827270507813,
-				[2] = -83.96673583984375,
-				[3] = 39.346065521240234,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143,
-					[2] = -82.75,
-					[3] = 42.950000762939453,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 910,
-			pos1 = {
-				[1] = 142.46466064453125,
-				[2] = -81.905364990234375,
-				[3] = 43.074344635009766,
-			},
-			pos2 = {
-				[1] = 143.53533935546875,
-				[2] = -83.594635009765625,
-				[3] = 39.329971313476563,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143.58706665039063,
-					[2] = -82.377899169921875,
-					[3] = 42.950000762939453,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 911,
-			pos1 = {
-				[1] = 143.05172729492188,
-				[2] = -81.53326416015625,
-				[3] = 43.094661712646484,
-			},
-			pos2 = {
-				[1] = 144.12240600585938,
-				[2] = -83.2225341796875,
-				[3] = 39.319782257080078,
-			},
-		},
-	},
-	["7b9c2a7c-848b-59ea-9b7c-c34093b87a11"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 148.582763671875,
-					[2] = 7.1194729804992676,
-					[3] = 48.557353973388672,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 793,
-			pos1 = {
-				[1] = 149.15095520019531,
-				[2] = 7.9423503875732422,
-				[3] = 48.128547668457031,
-			},
-			pos2 = {
-				[1] = 148.01455688476563,
-				[2] = 6.2965850830078125,
-				[3] = 46.515010833740234,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 149.21994018554688,
-					[2] = 6.6795063018798828,
-					[3] = 48.557353973388672,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 794,
-			pos1 = {
-				[1] = 149.78813171386719,
-				[2] = 7.5023727416992188,
-				[3] = 48.147365570068359,
-			},
-			pos2 = {
-				[1] = 148.6517333984375,
-				[2] = 5.8566055297851563,
-				[3] = 46.491203308105469,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 149.85711669921875,
-					[2] = 6.239539623260498,
-					[3] = 48.557353973388672,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 795,
-			pos1 = {
-				[1] = 150.42530822753906,
-				[2] = 7.0624113082885742,
-				[3] = 48.247695922851563,
-			},
-			pos2 = {
-				[1] = 149.28890991210938,
-				[2] = 5.4166336059570313,
-				[3] = 46.458663940429688,
 			},
 		},
 	},
@@ -15044,7 +14820,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 907,
+			smart_object_index = 916,
 			pos1 = {
 				[1] = 151.15753173828125,
 				[2] = 17.950700759887695,
@@ -15076,7 +14852,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 908,
+			smart_object_index = 917,
 			pos1 = {
 				[1] = 151.923095703125,
 				[2] = 18.484653472900391,
@@ -15086,6 +14862,113 @@ local smart_objects = {
 				[1] = 150.57875061035156,
 				[2] = 20.511768341064453,
 				[3] = 55.068885803222656,
+			},
+		},
+	},
+	["ea5c277e-009b-5ed2-8d42-6346cc5f36f4"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 158.21601867675781,
+					[2] = -1.4530929327011108,
+					[3] = 49.144668579101563,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 157.89360046386719,
+					[2] = -0.95140528678894043,
+					[3] = 49.206695556640625,
+				},
+				ledge_position = {
+					[1] = 158.09539794921875,
+					[2] = -1.2653664350509644,
+					[3] = 49.202098846435547,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 914,
+			pos1 = {
+				[1] = 158.75665283203125,
+				[2] = -2.2943394184112549,
+				[3] = 48.426979064941406,
+			},
+			pos2 = {
+				[1] = 157.35296630859375,
+				[2] = -0.11014342308044434,
+				[3] = 44.295623779296875,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 158.9366455078125,
+					[2] = -0.72472751140594482,
+					[3] = 49.202098846435547,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 915,
+			pos1 = {
+				[1] = 159.477294921875,
+				[2] = -1.5659795999526978,
+				[3] = 48.394107818603516,
+			},
+			pos2 = {
+				[1] = 158.39599609375,
+				[2] = 0.11653769016265869,
+				[3] = 44.088794708251953,
+			},
+		},
+	},
+	["4cc1a2e0-d2bc-55f3-aeb5-be75c79c04a3"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 158,
+					[2] = 21,
+					[3] = 54.727001190185547,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 248,
+			pos1 = {
+				[1] = 157.99998474121094,
+				[2] = 22.000007629394531,
+				[3] = 55.307655334472656,
+			},
+			pos2 = {
+				[1] = 157.99998474121094,
+				[2] = 19.999998092651367,
+				[3] = 52.639678955078125,
+			},
+		},
+	},
+	["ce4d5bd3-6f8a-5093-8df1-c17d8136e29b"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.88807678222656,
+					[2] = -0.62502312660217285,
+					[3] = 48.31610107421875,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 913,
+			pos1 = {
+				[1] = 160.99368286132813,
+				[2] = -1.0723435878753662,
+				[3] = 48.376739501953125,
+			},
+			pos2 = {
+				[1] = 162.782470703125,
+				[2] = -0.17770311236381531,
+				[3] = 43.34796142578125,
 			},
 		},
 	},
@@ -15110,7 +14993,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 904,
+			smart_object_index = 910,
 			pos1 = {
 				[1] = 157.20419311523438,
 				[2] = -3.447730541229248,
@@ -15142,7 +15025,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 905,
+			smart_object_index = 911,
 			pos1 = {
 				[1] = 157.60964965820313,
 				[2] = -3.1494059562683105,
@@ -15174,7 +15057,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 906,
+			smart_object_index = 912,
 			pos1 = {
 				[1] = 158.01683044433594,
 				[2] = -2.8528707027435303,
@@ -15187,80 +15070,266 @@ local smart_objects = {
 			},
 		},
 	},
-	["ea5c277e-009b-5ed2-8d42-6346cc5f36f4"] = {
+	["7b9c2a7c-848b-59ea-9b7c-c34093b87a11"] = {
 		[1] = {
 			data = {
-				ledge_position1 = {
-					[1] = 158.21601867675781,
-					[2] = -1.4530929327011108,
-					[3] = 49.144668579101563,
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 148.582763671875,
+					[2] = 7.1194729804992676,
+					[3] = 48.557353973388672,
 				},
 				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 157.89360046386719,
-					[2] = -0.95140528678894043,
-					[3] = 49.206695556640625,
-				},
-				ledge_position = {
-					[1] = 158.09539794921875,
-					[2] = -1.2653664350509644,
-					[3] = 49.202098846435547,
-				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 902,
+			smart_object_index = 801,
 			pos1 = {
-				[1] = 158.75665283203125,
-				[2] = -2.2943394184112549,
-				[3] = 48.426979064941406,
+				[1] = 149.15095520019531,
+				[2] = 7.9423503875732422,
+				[3] = 48.128547668457031,
 			},
 			pos2 = {
-				[1] = 157.35296630859375,
-				[2] = -0.11014342308044434,
-				[3] = 44.295623779296875,
+				[1] = 148.01455688476563,
+				[2] = 6.2965850830078125,
+				[3] = 46.515010833740234,
 			},
 		},
 		[2] = {
 			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 149.21994018554688,
+					[2] = 6.6795063018798828,
+					[3] = 48.557353973388672,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 802,
+			pos1 = {
+				[1] = 149.78813171386719,
+				[2] = 7.5023727416992188,
+				[3] = 48.147365570068359,
+			},
+			pos2 = {
+				[1] = 148.6517333984375,
+				[2] = 5.8566055297851563,
+				[3] = 46.491203308105469,
+			},
+		},
+		[3] = {
+			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 158.9366455078125,
-					[2] = -0.72472751140594482,
-					[3] = 49.202098846435547,
+					[1] = 149.85711669921875,
+					[2] = 6.239539623260498,
+					[3] = 48.557353973388672,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 803,
+			pos1 = {
+				[1] = 150.42530822753906,
+				[2] = 7.0624113082885742,
+				[3] = 48.247695922851563,
+			},
+			pos2 = {
+				[1] = 149.28890991210938,
+				[2] = 5.4166336059570313,
+				[3] = 46.458663940429688,
+			},
+		},
+	},
+	["d9ea0d73-e75b-5ef5-91fb-83d5c610933f"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 189.68994140625,
+					[2] = -69.788681030273438,
+					[3] = 51.373176574707031,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 323,
+			pos1 = {
+				[1] = 190.57650756835938,
+				[2] = -69.326148986816406,
+				[3] = 50.882255554199219,
+			},
+			pos2 = {
+				[1] = 188.80337524414063,
+				[2] = -70.251289367675781,
+				[3] = 46.472087860107422,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 190.14273071289063,
+					[2] = -70.65643310546875,
+					[3] = 51.327919006347656,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 324,
+			pos1 = {
+				[1] = 189.25614929199219,
+				[2] = -71.119049072265625,
+				[3] = 50.953411102294922,
+			},
+			pos2 = {
+				[1] = 191.029296875,
+				[2] = -70.193824768066406,
+				[3] = 50.939949035644531,
+			},
+		},
+	},
+	["b80ed6a7-d161-5311-9103-2a592487db42"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 142.41293334960938,
+					[2] = -83.122100830078125,
+					[3] = 42.950004577636719,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
 			smart_object_index = 903,
 			pos1 = {
-				[1] = 159.477294921875,
-				[2] = -1.5659795999526978,
-				[3] = 48.394107818603516,
+				[1] = 141.87759399414063,
+				[2] = -82.2774658203125,
+				[3] = 43.053157806396484,
 			},
 			pos2 = {
-				[1] = 158.39599609375,
-				[2] = 0.11653769016265869,
-				[3] = 44.088794708251953,
+				[1] = 142.94827270507813,
+				[2] = -83.96673583984375,
+				[3] = 39.346065521240234,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143,
+					[2] = -82.75,
+					[3] = 42.950000762939453,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 904,
+			pos1 = {
+				[1] = 142.46466064453125,
+				[2] = -81.905364990234375,
+				[3] = 43.074344635009766,
+			},
+			pos2 = {
+				[1] = 143.53533935546875,
+				[2] = -83.594635009765625,
+				[3] = 39.329971313476563,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143.58706665039063,
+					[2] = -82.377899169921875,
+					[3] = 42.950000762939453,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 905,
+			pos1 = {
+				[1] = 143.05172729492188,
+				[2] = -81.53326416015625,
+				[3] = 43.094661712646484,
+			},
+			pos2 = {
+				[1] = 144.12240600585938,
+				[2] = -83.2225341796875,
+				[3] = 39.319782257080078,
 			},
 		},
 	},
-	["77e386f2-3566-5bdc-8020-bc1b78c9117f"] = {
+	["a1920f5d-c81d-5413-96a5-4ba6234337c1"] = {
 		[1] = {
 			data = {
-				flat_jump_distance = 3.5000293254852295,
-				scale = 0.87500733137130737,
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 149.69821166992188,
+					[2] = -85.628509521484375,
+					[3] = 42.654277801513672,
+				},
+				is_on_edge = false,
 			},
-			smart_object_type = "jumps",
-			smart_object_index = 121,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 368,
 			pos1 = {
-				[1] = 135.99179077148438,
-				[2] = -78.256095886230469,
-				[3] = 43.408340454101563,
+				[1] = 150.30471801757813,
+				[2] = -86.423583984375,
+				[3] = 41.751350402832031,
 			},
 			pos2 = {
-				[1] = 139.18057250976563,
-				[2] = -76.813224792480469,
-				[3] = 41.729446411132813,
+				[1] = 149.09170532226563,
+				[2] = -84.83343505859375,
+				[3] = 39.569843292236328,
+			},
+		},
+	},
+	["660e979c-d90f-5a2f-80b4-bda4826235d5"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 160.27200317382813,
+					[2] = -52.813217163085938,
+					[3] = 50.047340393066406,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 486,
+			pos1 = {
+				[1] = 161.12550354003906,
+				[2] = -52.292236328125,
+				[3] = 49.801856994628906,
+			},
+			pos2 = {
+				[1] = 159.41838073730469,
+				[2] = -53.334224700927734,
+				[3] = 46.602077484130859,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 160.64059448242188,
+					[2] = -53.417068481445313,
+					[3] = 49.668022155761719,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 487,
+			pos1 = {
+				[1] = 161.49411010742188,
+				[2] = -52.896080017089844,
+				[3] = 49.381008148193359,
+			},
+			pos2 = {
+				[1] = 159.78697204589844,
+				[2] = -53.938083648681641,
+				[3] = 46.582408905029297,
 			},
 		},
 	},
@@ -15276,7 +15345,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 655,
+			smart_object_index = 659,
 			pos1 = {
 				[1] = 191.42092895507813,
 				[2] = -78.521659851074219,
@@ -15299,7 +15368,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 656,
+			smart_object_index = 660,
 			pos1 = {
 				[1] = 190.9212646484375,
 				[2] = -77.685562133789063,
@@ -15322,7 +15391,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 657,
+			smart_object_index = 661,
 			pos1 = {
 				[1] = 190.42161560058594,
 				[2] = -76.849472045898438,
@@ -15342,7 +15411,7 @@ local smart_objects = {
 				scale = 0.87500292062759399,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 305,
+			smart_object_index = 299,
 			pos1 = {
 				[1] = 189.54315185546875,
 				[2] = -71.853248596191406,
@@ -15355,120 +15424,23 @@ local smart_objects = {
 			},
 		},
 	},
-	["da79bad0-129f-5f59-a65e-4e40baac45d6"] = {
+	["75dd5ef5-cfd4-5379-bde3-4eb5f85f5fbb"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 196.46308898925781,
-					[2] = -62.477169036865234,
-					[3] = 45.902252197265625,
-				},
-				is_on_edge = false,
+				flat_jump_distance = 6.4999699592590332,
+				scale = 1.6249924898147583,
 			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 893,
+			smart_object_type = "jumps",
+			smart_object_index = 796,
 			pos1 = {
-				[1] = 196.89456176757813,
-				[2] = -63.379299163818359,
-				[3] = 45.790740966796875,
+				[1] = 161.632568359375,
+				[2] = -27.939010620117188,
+				[3] = 46.108894348144531,
 			},
 			pos2 = {
-				[1] = 196.0316162109375,
-				[2] = -61.575038909912109,
-				[3] = 41.495708465576172,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 195.65216064453125,
-					[2] = -62.865016937255859,
-					[3] = 45.902252197265625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 894,
-			pos1 = {
-				[1] = 196.08363342285156,
-				[2] = -63.767147064208984,
-				[3] = 45.790740966796875,
-			},
-			pos2 = {
-				[1] = 195.22068786621094,
-				[2] = -61.962886810302734,
-				[3] = 41.496570587158203,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 194.84123229980469,
-					[2] = -63.252864837646484,
-					[3] = 45.902252197265625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 895,
-			pos1 = {
-				[1] = 195.272705078125,
-				[2] = -64.154991149902344,
-				[3] = 45.790740966796875,
-			},
-			pos2 = {
-				[1] = 194.40975952148438,
-				[2] = -62.350734710693359,
-				[3] = 41.501480102539063,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 194.03030395507813,
-					[2] = -63.640708923339844,
-					[3] = 45.902252197265625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 896,
-			pos1 = {
-				[1] = 194.46177673339844,
-				[2] = -64.542839050292969,
-				[3] = 45.798694610595703,
-			},
-			pos2 = {
-				[1] = 193.59883117675781,
-				[2] = -62.738578796386719,
-				[3] = 41.529277801513672,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 193.21937561035156,
-					[2] = -64.028556823730469,
-					[3] = 45.902252197265625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 897,
-			pos1 = {
-				[1] = 193.65084838867188,
-				[2] = -64.930686950683594,
-				[3] = 45.864566802978516,
-			},
-			pos2 = {
-				[1] = 192.78790283203125,
-				[2] = -63.126426696777344,
-				[3] = 41.557071685791016,
+				[1] = 167.03883361816406,
+				[2] = -24.330423355102539,
+				[3] = 44.193546295166016,
 			},
 		},
 	},
@@ -15484,7 +15456,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 250,
+			smart_object_index = 249,
 			pos1 = {
 				[1] = 151.31721496582031,
 				[2] = -62.709182739257813,
@@ -15509,7 +15481,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 711,
+			smart_object_index = 723,
 			pos1 = {
 				[1] = 189.97724914550781,
 				[2] = -63.046459197998047,
@@ -15532,7 +15504,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 712,
+			smart_object_index = 724,
 			pos1 = {
 				[1] = 188.48672485351563,
 				[2] = -63.245449066162109,
@@ -15545,28 +15517,59 @@ local smart_objects = {
 			},
 		},
 	},
-	["6ace4339-159f-5833-832f-163d3c4128b9"] = {
+	["0f991b47-cd0e-5ed3-8409-239a6a4c5504"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 148.44242858886719,
-					[2] = -63.374362945556641,
-					[3] = 45.211002349853516,
-				},
-				is_on_edge = true,
+				flat_jump_distance = 3.5000014305114746,
+				scale = 0.87500035762786865,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 379,
+			smart_object_type = "jumps",
+			smart_object_index = 895,
 			pos1 = {
-				[1] = 148.78955078125,
-				[2] = -64.312179565429688,
-				[3] = 45.339469909667969,
+				[1] = 212.64572143554688,
+				[2] = -85.825225830078125,
+				[3] = 56.791664123535156,
 			},
 			pos2 = {
-				[1] = 148.09530639648438,
-				[2] = -62.436542510986328,
-				[3] = 44.671436309814453,
+				[1] = 215.982421875,
+				[2] = -84.768608093261719,
+				[3] = 56.419387817382813,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 3.4999992847442627,
+				scale = 0.87499982118606567,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 896,
+			pos1 = {
+				[1] = 212.79666137695313,
+				[2] = -86.301887512207031,
+				[3] = 56.792221069335938,
+			},
+			pos2 = {
+				[1] = 216.13336181640625,
+				[2] = -85.245277404785156,
+				[3] = 56.334625244140625,
+			},
+		},
+		[3] = {
+			data = {
+				flat_jump_distance = 3.4999868869781494,
+				scale = 0.87499672174453735,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 897,
+			pos1 = {
+				[1] = 212.94761657714844,
+				[2] = -86.778564453125,
+				[3] = 56.792442321777344,
+			},
+			pos2 = {
+				[1] = 216.2843017578125,
+				[2] = -85.721946716308594,
+				[3] = 56.249469757080078,
 			},
 		},
 	},
@@ -15582,7 +15585,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 479,
+			smart_object_index = 477,
 			pos1 = {
 				[1] = 202.95301818847656,
 				[2] = -54.131423950195313,
@@ -15616,7 +15619,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 658,
+			smart_object_index = 665,
 			pos1 = {
 				[1] = 219.23516845703125,
 				[2] = -64.217048645019531,
@@ -15629,6 +15632,31 @@ local smart_objects = {
 			},
 		},
 	},
+	["5fae18aa-0e67-57c0-8e6a-24da25f44281"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.25224304199219,
+					[2] = -32.470439910888672,
+					[3] = 45.935539245605469,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 892,
+			pos1 = {
+				[1] = 179.32968139648438,
+				[2] = -31.473470687866211,
+				[3] = 46.821537017822266,
+			},
+			pos2 = {
+				[1] = 179.17485046386719,
+				[2] = -33.467456817626953,
+				[3] = 44.625175476074219,
+			},
+		},
+	},
 	["6d8fbc78-5ee2-596c-bcc4-5d9c1d5e5442"] = {
 		[1] = {
 			data = {
@@ -15636,7 +15664,7 @@ local smart_objects = {
 				scale = 1.7500165700912476,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 888,
+			smart_object_index = 889,
 			pos1 = {
 				[1] = 162.31875610351563,
 				[2] = -80.58233642578125,
@@ -15654,7 +15682,7 @@ local smart_objects = {
 				scale = 2.0000162124633789,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 889,
+			smart_object_index = 890,
 			pos1 = {
 				[1] = 161.72395324707031,
 				[2] = -79.790077209472656,
@@ -15678,7 +15706,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 890,
+			smart_object_index = 891,
 			pos1 = {
 				[1] = 160.53433227539063,
 				[2] = -78.205520629882813,
@@ -15688,80 +15716,6 @@ local smart_objects = {
 				[1] = 158.93492126464844,
 				[2] = -79.406402587890625,
 				[3] = 43.390663146972656,
-			},
-		},
-	},
-	["d3ec5b61-c219-5b67-be7b-e7fe24bdc75c"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 173.92538452148438,
-					[2] = -27.59382438659668,
-					[3] = 53.415512084960938,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 753,
-			pos1 = {
-				[1] = 174.41383361816406,
-				[2] = -28.466388702392578,
-				[3] = 53.490161895751953,
-			},
-			pos2 = {
-				[1] = 173.43695068359375,
-				[2] = -26.721244812011719,
-				[3] = 43.124156951904297,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 174.72454833984375,
-					[2] = -27.14649772644043,
-					[3] = 53.407695770263672,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 754,
-			pos1 = {
-				[1] = 175.2130126953125,
-				[2] = -28.01905632019043,
-				[3] = 53.460704803466797,
-			},
-			pos2 = {
-				[1] = 174.23611450195313,
-				[2] = -26.273918151855469,
-				[3] = 43.118148803710938,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 175.52371215820313,
-					[2] = -26.69917106628418,
-					[3] = 53.399875640869141,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 755,
-			pos1 = {
-				[1] = 176.01217651367188,
-				[2] = -27.571737289428711,
-				[3] = 53.433525085449219,
-			},
-			pos2 = {
-				[1] = 175.0352783203125,
-				[2] = -25.826560974121094,
-				[3] = 43.129207611083984,
 			},
 		},
 	},
@@ -15777,7 +15731,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 869,
+			smart_object_index = 876,
 			pos1 = {
 				[1] = 175.17221069335938,
 				[2] = -77.312675476074219,
@@ -15787,3834 +15741,6 @@ local smart_objects = {
 				[1] = 176.81558227539063,
 				[2] = -76.172798156738281,
 				[3] = 42.392143249511719,
-			},
-		},
-	},
-	["0baea052-ac9e-59e8-8333-346a500cb119"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 150.12413024902344,
-					[2] = -64.63653564453125,
-					[3] = 41.209060668945313,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 811,
-			pos1 = {
-				[1] = 150.86045837402344,
-				[2] = -65.313163757324219,
-				[3] = 41.299575805664063,
-			},
-			pos2 = {
-				[1] = 149.38780212402344,
-				[2] = -63.959903717041016,
-				[3] = 40.684162139892578,
-			},
-		},
-	},
-	["b95348dc-271f-5979-ac72-a74dfcb5d9ea"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 167.23548889160156,
-					[2] = 52.852115631103516,
-					[3] = 55.319438934326172,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 874,
-			pos1 = {
-				[1] = 166.32232666015625,
-				[2] = 53.259723663330078,
-				[3] = 55.714435577392578,
-			},
-			pos2 = {
-				[1] = 168.14865112304688,
-				[2] = 52.444473266601563,
-				[3] = 51.969329833984375,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.83296203613281,
-					[2] = 51.950408935546875,
-					[3] = 55.317245483398438,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 875,
-			pos1 = {
-				[1] = 165.91981506347656,
-				[2] = 52.358020782470703,
-				[3] = 55.709266662597656,
-			},
-			pos2 = {
-				[1] = 167.74610900878906,
-				[2] = 51.542762756347656,
-				[3] = 51.957958221435547,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.430419921875,
-					[2] = 51.048694610595703,
-					[3] = 55.315055847167969,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 876,
-			pos1 = {
-				[1] = 165.51727294921875,
-				[2] = 51.456310272216797,
-				[3] = 55.704280853271484,
-			},
-			pos2 = {
-				[1] = 167.34356689453125,
-				[2] = 50.64105224609375,
-				[3] = 51.957435607910156,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.02789306640625,
-					[2] = 50.146984100341797,
-					[3] = 55.312862396240234,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 877,
-			pos1 = {
-				[1] = 165.11474609375,
-				[2] = 50.554588317871094,
-				[3] = 55.698760986328125,
-			},
-			pos2 = {
-				[1] = 166.9410400390625,
-				[2] = 49.739341735839844,
-				[3] = 51.958824157714844,
-			},
-		},
-	},
-	["8fec4ab8-31db-55dc-b10b-53be09427b73"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 136.41294860839844,
-					[2] = -102.10182952880859,
-					[3] = 45.932205200195313,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 137.10411071777344,
-					[2] = -101.89389801025391,
-					[3] = 45.935039520263672,
-				},
-				ledge_position = {
-					[1] = 136.91691589355469,
-					[2] = -101.95021057128906,
-					[3] = 46.123729705810547,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 337,
-			pos1 = {
-				[1] = 135.45538330078125,
-				[2] = -102.38999938964844,
-				[3] = 45.142601013183594,
-			},
-			pos2 = {
-				[1] = 138.06167602539063,
-				[2] = -101.60573577880859,
-				[3] = 44.985591888427734,
-			},
-		},
-	},
-	["3056dc13-130c-5cd5-ba0e-315b32ebdca4"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 167.14772033691406,
-					[2] = -46.784915924072266,
-					[3] = 52.863761901855469,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 878,
-			pos1 = {
-				[1] = 166.65054321289063,
-				[2] = -45.917263031005859,
-				[3] = 52.898342132568359,
-			},
-			pos2 = {
-				[1] = 167.6448974609375,
-				[2] = -47.652568817138672,
-				[3] = 46.537525177001953,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 167.93296813964844,
-					[2] = -46.3349609375,
-					[3] = 52.305824279785156,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 879,
-			pos1 = {
-				[1] = 167.435791015625,
-				[2] = -45.467308044433594,
-				[3] = 52.375041961669922,
-			},
-			pos2 = {
-				[1] = 168.43014526367188,
-				[2] = -47.202613830566406,
-				[3] = 46.537704467773438,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 168.71823120117188,
-					[2] = -45.885005950927734,
-					[3] = 51.747886657714844,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 880,
-			pos1 = {
-				[1] = 168.22105407714844,
-				[2] = -45.017353057861328,
-				[3] = 51.853130340576172,
-			},
-			pos2 = {
-				[1] = 169.21540832519531,
-				[2] = -46.752658843994141,
-				[3] = 46.533393859863281,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 169.50347900390625,
-					[2] = -45.435050964355469,
-					[3] = 51.189949035644531,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 881,
-			pos1 = {
-				[1] = 169.00630187988281,
-				[2] = -44.567398071289063,
-				[3] = 51.331733703613281,
-			},
-			pos2 = {
-				[1] = 170.00065612792969,
-				[2] = -46.302703857421875,
-				[3] = 46.531944274902344,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 170.28874206542969,
-					[2] = -44.985095977783203,
-					[3] = 50.632011413574219,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 882,
-			pos1 = {
-				[1] = 169.79156494140625,
-				[2] = -44.117443084716797,
-				[3] = 50.805477142333984,
-			},
-			pos2 = {
-				[1] = 170.78591918945313,
-				[2] = -45.852748870849609,
-				[3] = 46.527370452880859,
-			},
-		},
-	},
-	["c2c145f2-f4cc-511f-a720-621a74427cb2"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 154.41899108886719,
-					[2] = -58.407848358154297,
-					[3] = 45.435791015625,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 178,
-			pos1 = {
-				[1] = 154.54533386230469,
-				[2] = -59.399833679199219,
-				[3] = 46.623546600341797,
-			},
-			pos2 = {
-				[1] = 154.29264831542969,
-				[2] = -57.415863037109375,
-				[3] = 41.979522705078125,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 155.17628479003906,
-					[2] = -58.3114013671875,
-					[3] = 45.409431457519531,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 179,
-			pos1 = {
-				[1] = 155.30262756347656,
-				[2] = -59.303386688232422,
-				[3] = 46.578681945800781,
-			},
-			pos2 = {
-				[1] = 155.04994201660156,
-				[2] = -57.319416046142578,
-				[3] = 41.524898529052734,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 155.93356323242188,
-					[2] = -58.214958190917969,
-					[3] = 45.383064270019531,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 180,
-			pos1 = {
-				[1] = 156.05990600585938,
-				[2] = -59.206943511962891,
-				[3] = 46.566818237304688,
-			},
-			pos2 = {
-				[1] = 155.8072509765625,
-				[2] = -57.22296142578125,
-				[3] = 41.271327972412109,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.69084167480469,
-					[2] = -58.118511199951172,
-					[3] = 45.356700897216797,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 181,
-			pos1 = {
-				[1] = 156.81718444824219,
-				[2] = -59.110496520996094,
-				[3] = 46.555049896240234,
-			},
-			pos2 = {
-				[1] = 156.56452941894531,
-				[2] = -57.126518249511719,
-				[3] = 41.074817657470703,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.5277099609375,
-					[2] = -60.544639587402344,
-					[3] = 48.171188354492188,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 182,
-			pos1 = {
-				[1] = 156.5369873046875,
-				[2] = -60.680339813232422,
-				[3] = 48.25274658203125,
-			},
-			pos2 = {
-				[1] = 158.51846313476563,
-				[2] = -60.408969879150391,
-				[3] = 40.658050537109375,
-			},
-		},
-		[6] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.43669128417969,
-					[2] = -59.880001068115234,
-					[3] = 47.415115356445313,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 183,
-			pos1 = {
-				[1] = 156.44595336914063,
-				[2] = -60.015701293945313,
-				[3] = 47.50726318359375,
-			},
-			pos2 = {
-				[1] = 158.42742919921875,
-				[2] = -59.744319915771484,
-				[3] = 40.608089447021484,
-			},
-		},
-		[7] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.34567260742188,
-					[2] = -59.215358734130859,
-					[3] = 46.659038543701172,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 184,
-			pos1 = {
-				[1] = 156.35494995117188,
-				[2] = -59.351058959960938,
-				[3] = 46.762687683105469,
-			},
-			pos2 = {
-				[1] = 158.33642578125,
-				[2] = -59.079669952392578,
-				[3] = 40.680606842041016,
-			},
-		},
-		[8] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.25465393066406,
-					[2] = -58.550716400146484,
-					[3] = 45.902961730957031,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 185,
-			pos1 = {
-				[1] = 156.26393127441406,
-				[2] = -58.686412811279297,
-				[3] = 46.019969940185547,
-			},
-			pos2 = {
-				[1] = 158.245361328125,
-				[2] = -58.415035247802734,
-				[3] = 40.760173797607422,
-			},
-		},
-		[9] = {
-			data = {
-				ledge_position1 = {
-					[1] = 154.85987854003906,
-					[2] = -61.582561492919922,
-					[3] = 48.628829956054688,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 154.81678771972656,
-					[2] = -61.233695983886719,
-					[3] = 48.631988525390625,
-				},
-				ledge_position = {
-					[1] = 154.83494567871094,
-					[2] = -61.381076812744141,
-					[3] = 48.820537567138672,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 186,
-			pos1 = {
-				[1] = 154.98245239257813,
-				[2] = -62.575000762939453,
-				[3] = 47.877086639404297,
-			},
-			pos2 = {
-				[1] = 154.69419860839844,
-				[2] = -60.241268157958984,
-				[3] = 47.571800231933594,
-			},
-		},
-		[10] = {
-			data = {
-				ledge_position1 = {
-					[1] = 155.6087646484375,
-					[2] = -61.441848754882813,
-					[3] = 48.605392456054688,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 155.57199096679688,
-					[2] = -61.143833160400391,
-					[3] = 48.608493804931641,
-				},
-				ledge_position = {
-					[1] = 155.5897216796875,
-					[2] = -61.287826538085938,
-					[3] = 48.797073364257813,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 187,
-			pos1 = {
-				[1] = 155.73135375976563,
-				[2] = -62.434284210205078,
-				[3] = 47.890998840332031,
-			},
-			pos2 = {
-				[1] = 155.44940185546875,
-				[2] = -60.151409149169922,
-				[3] = 47.540843963623047,
-			},
-		},
-		[11] = {
-			data = {
-				ledge_position1 = {
-					[1] = 156.37356567382813,
-					[2] = -61.429363250732422,
-					[3] = 48.582084655761719,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 156.33589172363281,
-					[2] = -61.12432861328125,
-					[3] = 48.584674835205078,
-				},
-				ledge_position = {
-					[1] = 156.34451293945313,
-					[2] = -61.194572448730469,
-					[3] = 48.773605346679688,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 188,
-			pos1 = {
-				[1] = 156.49613952636719,
-				[2] = -62.421798706054688,
-				[3] = 47.800014495849609,
-			},
-			pos2 = {
-				[1] = 156.21330261230469,
-				[2] = -60.131908416748047,
-				[3] = 47.606845855712891,
-			},
-		},
-		[12] = {
-			data = {
-				ledge_position1 = {
-					[1] = 157.12673950195313,
-					[2] = -61.323020935058594,
-					[3] = 48.558708190917969,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 157.08651733398438,
-					[2] = -60.997291564941406,
-					[3] = 48.561061859130859,
-				},
-				ledge_position = {
-					[1] = 157.09930419921875,
-					[2] = -61.101322174072266,
-					[3] = 48.750141143798828,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 189,
-			pos1 = {
-				[1] = 157.24932861328125,
-				[2] = -62.315452575683594,
-				[3] = 47.787742614746094,
-			},
-			pos2 = {
-				[1] = 156.96392822265625,
-				[2] = -60.004863739013672,
-				[3] = 47.562335968017578,
-			},
-		},
-	},
-	["7516865d-872c-5d87-9236-fc004042743a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 205.14317321777344,
-					[2] = -59.726295471191406,
-					[3] = 51.237937927246094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 614,
-			pos1 = {
-				[1] = 205.5281982421875,
-				[2] = -60.649185180664063,
-				[3] = 49.646427154541016,
-			},
-			pos2 = {
-				[1] = 204.75814819335938,
-				[2] = -58.803363800048828,
-				[3] = 49.263927459716797,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 205.96131896972656,
-					[2] = -59.384971618652344,
-					[3] = 51.237937927246094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 615,
-			pos1 = {
-				[1] = 206.34635925292969,
-				[2] = -60.307868957519531,
-				[3] = 49.485439300537109,
-			},
-			pos2 = {
-				[1] = 205.5762939453125,
-				[2] = -58.462032318115234,
-				[3] = 49.269020080566406,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 206.77944946289063,
-					[2] = -59.043655395507813,
-					[3] = 51.237937927246094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 616,
-			pos1 = {
-				[1] = 207.16447448730469,
-				[2] = -59.966541290283203,
-				[3] = 49.349075317382813,
-			},
-			pos2 = {
-				[1] = 206.39442443847656,
-				[2] = -58.1207275390625,
-				[3] = 49.357330322265625,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 207.59759521484375,
-					[2] = -58.702335357666016,
-					[3] = 51.237937927246094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 617,
-			pos1 = {
-				[1] = 207.98263549804688,
-				[2] = -59.625232696533203,
-				[3] = 49.235607147216797,
-			},
-			pos2 = {
-				[1] = 207.21257019042969,
-				[2] = -57.779407501220703,
-				[3] = 49.365806579589844,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 208.41574096679688,
-					[2] = -58.361015319824219,
-					[3] = 51.237937927246094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 618,
-			pos1 = {
-				[1] = 208.03071594238281,
-				[2] = -57.438083648681641,
-				[3] = 49.322704315185547,
-			},
-			pos2 = {
-				[1] = 208.80078125,
-				[2] = -59.283912658691406,
-				[3] = 49.128555297851563,
-			},
-		},
-		[6] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 209.23387145996094,
-					[2] = -58.019699096679688,
-					[3] = 51.237937927246094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 619,
-			pos1 = {
-				[1] = 208.84884643554688,
-				[2] = -57.096759796142578,
-				[3] = 49.307674407958984,
-			},
-			pos2 = {
-				[1] = 209.61891174316406,
-				[2] = -58.942588806152344,
-				[3] = 49.00445556640625,
-			},
-		},
-	},
-	["11be93a9-a782-5859-9bc5-9df76dce87c3"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 3.4999945163726807,
-				scale = 0.87499862909317017,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 77,
-			pos1 = {
-				[1] = 129.93203735351563,
-				[2] = -70.231109619140625,
-				[3] = 44.378383636474609,
-			},
-			pos2 = {
-				[1] = 133.20852661132813,
-				[2] = -69.00042724609375,
-				[3] = 44.260238647460938,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 3.4999945163726807,
-				scale = 0.87499862909317017,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 78,
-			pos1 = {
-				[1] = 130.24143981933594,
-				[2] = -71.054817199707031,
-				[3] = 44.354801177978516,
-			},
-			pos2 = {
-				[1] = 133.51792907714844,
-				[2] = -69.824134826660156,
-				[3] = 44.236652374267578,
-			},
-		},
-		[3] = {
-			data = {
-				flat_jump_distance = 3.4999945163726807,
-				scale = 0.87499862909317017,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 79,
-			pos1 = {
-				[1] = 130.55082702636719,
-				[2] = -71.878524780273438,
-				[3] = 44.331214904785156,
-			},
-			pos2 = {
-				[1] = 133.82731628417969,
-				[2] = -70.647842407226563,
-				[3] = 44.213069915771484,
-			},
-		},
-	},
-	["097a5fad-cca4-5a50-b163-3ee2639e03c3"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.71096801757813,
-					[2] = 27.974388122558594,
-					[3] = 52.021644592285156,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 865,
-			pos1 = {
-				[1] = 165.89312744140625,
-				[2] = 28.549814224243164,
-				[3] = 52.072269439697266,
-			},
-			pos2 = {
-				[1] = 167.52879333496094,
-				[2] = 27.398960113525391,
-				[3] = 47.833591461181641,
-			},
-		},
-	},
-	["18ef082f-b3d1-5e19-93cb-cc038e145957"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 173.3668212890625,
-					[2] = -6.7052698135375977,
-					[3] = 43.897998809814453,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 828,
-			pos1 = {
-				[1] = 173.09626770019531,
-				[2] = -5.7425765991210938,
-				[3] = 42.916656494140625,
-			},
-			pos2 = {
-				[1] = 173.63734436035156,
-				[2] = -7.6679816246032715,
-				[3] = 40.460212707519531,
-			},
-		},
-	},
-	["def5c051-6b1b-5336-88a2-b1cd5105c8ef"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 178.72090148925781,
-					[2] = -48.565937042236328,
-					[3] = 48.156745910644531,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 306,
-			pos1 = {
-				[1] = 177.80778503417969,
-				[2] = -48.973625183105469,
-				[3] = 48.198944091796875,
-			},
-			pos2 = {
-				[1] = 179.63400268554688,
-				[2] = -48.158229827880859,
-				[3] = 39.593070983886719,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 179.06748962402344,
-					[2] = -49.342174530029297,
-					[3] = 48.139961242675781,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 307,
-			pos1 = {
-				[1] = 178.15437316894531,
-				[2] = -49.749862670898438,
-				[3] = 48.186767578125,
-			},
-			pos2 = {
-				[1] = 179.9805908203125,
-				[2] = -48.934467315673828,
-				[3] = 39.619415283203125,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 179.4140625,
-					[2] = -50.118408203125,
-					[3] = 48.123176574707031,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 308,
-			pos1 = {
-				[1] = 178.50094604492188,
-				[2] = -50.526096343994141,
-				[3] = 48.174388885498047,
-			},
-			pos2 = {
-				[1] = 180.32716369628906,
-				[2] = -49.710704803466797,
-				[3] = 39.718414306640625,
-			},
-		},
-	},
-	["1dbfc46b-8fc9-5f47-9620-3cf6b7d42c36"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 164.26322937011719,
-					[2] = 25.395757675170898,
-					[3] = 60.145046234130859,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 855,
-			pos1 = {
-				[1] = 163.77659606933594,
-				[2] = 24.522163391113281,
-				[3] = 60.257251739501953,
-			},
-			pos2 = {
-				[1] = 164.74983215332031,
-				[2] = 26.269376754760742,
-				[3] = 59.312747955322266,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 3.4999902248382568,
-				scale = 0.87499755620956421,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 856,
-			pos1 = {
-				[1] = 163.77659606933594,
-				[2] = 24.522163391113281,
-				[3] = 60.024360656738281,
-			},
-			pos2 = {
-				[1] = 165.479736328125,
-				[2] = 27.579816818237305,
-				[3] = 59.537906646728516,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 164.76881408691406,
-					[2] = 25.11414909362793,
-					[3] = 60.595146179199219,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 857,
-			pos1 = {
-				[1] = 164.28218078613281,
-				[2] = 24.240547180175781,
-				[3] = 60.638114929199219,
-			},
-			pos2 = {
-				[1] = 165.25541687011719,
-				[2] = 25.987777709960938,
-				[3] = 58.541252136230469,
-			},
-		},
-		[4] = {
-			data = {
-				flat_jump_distance = 6.9999971389770508,
-				scale = 1.7499992847442627,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 858,
-			pos1 = {
-				[1] = 164.28218078613281,
-				[2] = 24.240547180175781,
-				[3] = 60.405136108398438,
-			},
-			pos2 = {
-				[1] = 167.68843078613281,
-				[2] = 30.355890274047852,
-				[3] = 59.799346923828125,
-			},
-		},
-	},
-	["4a7680e3-2bbf-5386-8e03-b5ddbd028ff8"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 189.90361022949219,
-					[2] = -61.603828430175781,
-					[3] = 41.527069091796875,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 727,
-			pos1 = {
-				[1] = 190.3646240234375,
-				[2] = -62.491222381591797,
-				[3] = 41.666999816894531,
-			},
-			pos2 = {
-				[1] = 189.44261169433594,
-				[2] = -60.716434478759766,
-				[3] = 39.578845977783203,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 192.24569702148438,
-					[2] = -60.387092590332031,
-					[3] = 41.445243835449219,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 728,
-			pos1 = {
-				[1] = 192.70671081542969,
-				[2] = -61.274486541748047,
-				[3] = 41.529781341552734,
-			},
-			pos2 = {
-				[1] = 191.78468322753906,
-				[2] = -59.499698638916016,
-				[3] = 39.495628356933594,
-			},
-		},
-	},
-	["75dd5ef5-cfd4-5379-bde3-4eb5f85f5fbb"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 6.4999699592590332,
-				scale = 1.6249924898147583,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 786,
-			pos1 = {
-				[1] = 161.632568359375,
-				[2] = -27.939010620117188,
-				[3] = 46.108894348144531,
-			},
-			pos2 = {
-				[1] = 167.03883361816406,
-				[2] = -24.330423355102539,
-				[3] = 44.193546295166016,
-			},
-		},
-	},
-	["17dfce30-4f8b-5833-a2e6-09a7bcbb3786"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 6.9999532699584961,
-				scale = 1.749988317489624,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 603,
-			pos1 = {
-				[1] = 207.49058532714844,
-				[2] = -56.966659545898438,
-				[3] = 48.665252685546875,
-			},
-			pos2 = {
-				[1] = 203.92872619628906,
-				[2] = -50.940673828125,
-				[3] = 47.344303131103516,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 6.999967098236084,
-				scale = 1.749991774559021,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 604,
-			pos1 = {
-				[1] = 208.3514404296875,
-				[2] = -56.457817077636719,
-				[3] = 48.636516571044922,
-			},
-			pos2 = {
-				[1] = 204.78956604003906,
-				[2] = -50.43182373046875,
-				[3] = 47.321117401123047,
-			},
-		},
-	},
-	["186ee4be-44bd-5f32-98ee-870da3a2fa6b"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.22921752929688,
-					[2] = 23.84538459777832,
-					[3] = 48.301097869873047,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 743,
-			pos1 = {
-				[1] = 165.41011047363281,
-				[2] = 24.418994903564453,
-				[3] = 48.308399200439453,
-			},
-			pos2 = {
-				[1] = 167.04833984375,
-				[2] = 23.271774291992188,
-				[3] = 47.19390869140625,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 166.80281066894531,
-					[2] = 24.664520263671875,
-					[3] = 48.301097869873047,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 744,
-			pos1 = {
-				[1] = 165.98370361328125,
-				[2] = 25.238134384155273,
-				[3] = 48.304286956787109,
-			},
-			pos2 = {
-				[1] = 167.6219482421875,
-				[2] = 24.090911865234375,
-				[3] = 47.210823059082031,
-			},
-		},
-	},
-	["32cfbbd1-7764-5f41-921a-8c517e8abd74"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 159.20883178710938,
-					[2] = -80.674980163574219,
-					[3] = 46.336578369140625,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 802,
-			pos1 = {
-				[1] = 159.8865966796875,
-				[2] = -81.410263061523438,
-				[3] = 46.219398498535156,
-			},
-			pos2 = {
-				[1] = 158.53108215332031,
-				[2] = -79.939682006835938,
-				[3] = 43.050479888916016,
-			},
-		},
-	},
-	["40a8d91c-e7e8-53cb-8145-20db19f8196a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 135.28709411621094,
-					[2] = -68.226806640625,
-					[3] = 44.388008117675781,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 848,
-			pos1 = {
-				[1] = 134.38671875,
-				[2] = -68.661911010742188,
-				[3] = 44.268516540527344,
-			},
-			pos2 = {
-				[1] = 136.18746948242188,
-				[2] = -67.791702270507813,
-				[3] = 40.209796905517578,
-			},
-		},
-	},
-	["d9ea0d73-e75b-5ef5-91fb-83d5c610933f"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 189.68994140625,
-					[2] = -69.788681030273438,
-					[3] = 51.373176574707031,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 835,
-			pos1 = {
-				[1] = 190.57650756835938,
-				[2] = -69.326148986816406,
-				[3] = 50.882255554199219,
-			},
-			pos2 = {
-				[1] = 188.80337524414063,
-				[2] = -70.251289367675781,
-				[3] = 46.472087860107422,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 190.14273071289063,
-					[2] = -70.65643310546875,
-					[3] = 51.327919006347656,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 836,
-			pos1 = {
-				[1] = 189.25614929199219,
-				[2] = -71.119049072265625,
-				[3] = 50.953411102294922,
-			},
-			pos2 = {
-				[1] = 191.029296875,
-				[2] = -70.193824768066406,
-				[3] = 50.939949035644531,
-			},
-		},
-	},
-	["6712abd1-c16a-549e-b2bd-026b86214267"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 7.0000576972961426,
-				scale = 1.7500144243240356,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 830,
-			pos1 = {
-				[1] = 139.49600219726563,
-				[2] = -79.076042175292969,
-				[3] = 48.988269805908203,
-			},
-			pos2 = {
-				[1] = 142.87936401367188,
-				[2] = -85.204147338867188,
-				[3] = 48.164180755615234,
-			},
-		},
-	},
-	["358df40b-9b32-54ca-9bb9-ab5d9b1337aa"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 3.500004768371582,
-				scale = 0.87500119209289551,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 756,
-			pos1 = {
-				[1] = 167.06808471679688,
-				[2] = -86.206214904785156,
-				[3] = 44.41949462890625,
-			},
-			pos2 = {
-				[1] = 164.268798828125,
-				[2] = -88.307174682617188,
-				[3] = 43.165195465087891,
-			},
-		},
-	},
-	["bc54843a-0787-5411-9723-9ec4486fff85"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 156.52839660644531,
-					[2] = 19.918155670166016,
-					[3] = 54.347705841064453,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 155.88552856445313,
-					[2] = 20.903337478637695,
-					[3] = 54.263153076171875,
-				},
-				ledge_position = {
-					[1] = 156.10107421875,
-					[2] = 20.572990417480469,
-					[3] = 53.858547210693359,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 861,
-			pos1 = {
-				[1] = 157.07490539550781,
-				[2] = 19.080692291259766,
-				[3] = 52.583694458007813,
-			},
-			pos2 = {
-				[1] = 155.33903503417969,
-				[2] = 21.740825653076172,
-				[3] = 48.371410369873047,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 155.71160888671875,
-					[2] = 19.343725204467773,
-					[3] = 54.306777954101563,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 155.07136535644531,
-					[2] = 20.324846267700195,
-					[3] = 54.275146484375,
-				},
-				ledge_position = {
-					[1] = 155.26531982421875,
-					[2] = 20.027608871459961,
-					[3] = 53.875991821289063,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 862,
-			pos1 = {
-				[1] = 156.25811767578125,
-				[2] = 18.506267547607422,
-				[3] = 52.597187042236328,
-			},
-			pos2 = {
-				[1] = 154.52487182617188,
-				[2] = 21.162326812744141,
-				[3] = 48.367153167724609,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 154.63067626953125,
-					[2] = 19.174016952514648,
-					[3] = 53.945732116699219,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 154.27033996582031,
-					[2] = 19.7261962890625,
-					[3] = 53.869976043701172,
-				},
-				ledge_position = {
-					[1] = 154.42955017089844,
-					[2] = 19.482227325439453,
-					[3] = 53.893440246582031,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 863,
-			pos1 = {
-				[1] = 155.17716979980469,
-				[2] = 18.336557388305664,
-				[3] = 52.767421722412109,
-			},
-			pos2 = {
-				[1] = 153.72384643554688,
-				[2] = 20.563676834106445,
-				[3] = 48.370838165283203,
-			},
-		},
-	},
-	["b088d4fe-cf43-546b-8b95-549a83db8585"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 159.98175048828125,
-					[2] = -83.126228332519531,
-					[3] = 47.187274932861328,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 159.48085021972656,
-					[2] = -83.5711669921875,
-					[3] = 47.21923828125,
-				},
-				ledge_position = {
-					[1] = 159.81570434570313,
-					[2] = -83.273681640625,
-					[3] = 47.377357482910156,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 918,
-			pos1 = {
-				[1] = 160.72927856445313,
-				[2] = -82.461982727050781,
-				[3] = 46.305561065673828,
-			},
-			pos2 = {
-				[1] = 158.73330688476563,
-				[2] = -84.235366821289063,
-				[3] = 46.164272308349609,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 158.91152954101563,
-					[2] = -82.797821044921875,
-					[3] = 47.167751312255859,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 159.34518432617188,
-					[2] = -82.412544250488281,
-					[3] = 47.167709350585938,
-				},
-				ledge_position = {
-					[1] = 159.18052673339844,
-					[2] = -82.558868408203125,
-					[3] = 47.358127593994141,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 919,
-			pos1 = {
-				[1] = 158.16400146484375,
-				[2] = -83.462028503417969,
-				[3] = 46.286594390869141,
-			},
-			pos2 = {
-				[1] = 160.09272766113281,
-				[2] = -81.748306274414063,
-				[3] = 46.289287567138672,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 159.34121704101563,
-					[2] = -80.557945251464844,
-					[3] = 45.94024658203125,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 920,
-			pos1 = {
-				[1] = 159.9700927734375,
-				[2] = -81.335433959960938,
-				[3] = 46.11480712890625,
-			},
-			pos2 = {
-				[1] = 158.71234130859375,
-				[2] = -79.780441284179688,
-				[3] = 43.178619384765625,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 158.60198974609375,
-					[2] = -81.155853271484375,
-					[3] = 46.850269317626953,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 921,
-			pos1 = {
-				[1] = 159.23086547851563,
-				[2] = -81.933341979980469,
-				[3] = 46.9539794921875,
-			},
-			pos2 = {
-				[1] = 157.97311401367188,
-				[2] = -80.378349304199219,
-				[3] = 42.666194915771484,
-			},
-		},
-	},
-	["ad965252-e78b-51a9-948d-593e072826ac"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 151.99392700195313,
-					[2] = -96.408462524414063,
-					[3] = 47.235504150390625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 788,
-			pos1 = {
-				[1] = 152.61691284179688,
-				[2] = -95.626228332519531,
-				[3] = 46.21484375,
-			},
-			pos2 = {
-				[1] = 151.37092590332031,
-				[2] = -97.190689086914063,
-				[3] = 41.958953857421875,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 151.34774780273438,
-					[2] = -95.893821716308594,
-					[3] = 47.522945404052734,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 789,
-			pos1 = {
-				[1] = 151.97074890136719,
-				[2] = -95.111587524414063,
-				[3] = 46.547393798828125,
-			},
-			pos2 = {
-				[1] = 150.72474670410156,
-				[2] = -96.676048278808594,
-				[3] = 41.959396362304688,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 150.70156860351563,
-					[2] = -95.379180908203125,
-					[3] = 47.810386657714844,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 790,
-			pos1 = {
-				[1] = 151.32456970214844,
-				[2] = -94.596946716308594,
-				[3] = 46.919914245605469,
-			},
-			pos2 = {
-				[1] = 150.07856750488281,
-				[2] = -96.161407470703125,
-				[3] = 41.953189849853516,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 148.76303100585938,
-					[2] = -93.83526611328125,
-					[3] = 48.672714233398438,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 791,
-			pos1 = {
-				[1] = 149.38604736328125,
-				[2] = -93.053031921386719,
-				[3] = 48.150730133056641,
-			},
-			pos2 = {
-				[1] = 148.14002990722656,
-				[2] = -94.61749267578125,
-				[3] = 41.981559753417969,
-			},
-		},
-	},
-	["afe81488-d1e8-533b-95ac-67ceef4691e5"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 142.70425415039063,
-					[2] = -61.585472106933594,
-					[3] = 48.976997375488281,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 373,
-			pos1 = {
-				[1] = 143.68309020996094,
-				[2] = -61.380821228027344,
-				[3] = 49.041286468505859,
-			},
-			pos2 = {
-				[1] = 141.72541809082031,
-				[2] = -61.790130615234375,
-				[3] = 40.270431518554688,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 142.90142822265625,
-					[2] = -62.528491973876953,
-					[3] = 48.977001190185547,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 374,
-			pos1 = {
-				[1] = 143.88026428222656,
-				[2] = -62.323841094970703,
-				[3] = 49.0400390625,
-			},
-			pos2 = {
-				[1] = 141.922607421875,
-				[2] = -62.733150482177734,
-				[3] = 40.251316070556641,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143.09857177734375,
-					[2] = -63.471511840820313,
-					[3] = 48.977001190185547,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 375,
-			pos1 = {
-				[1] = 144.07740783691406,
-				[2] = -63.266860961914063,
-				[3] = 49.038814544677734,
-			},
-			pos2 = {
-				[1] = 142.11973571777344,
-				[2] = -63.676166534423828,
-				[3] = 40.234649658203125,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143.29574584960938,
-					[2] = -64.414527893066406,
-					[3] = 48.977001190185547,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 376,
-			pos1 = {
-				[1] = 144.27458190917969,
-				[2] = -64.209877014160156,
-				[3] = 49.037853240966797,
-			},
-			pos2 = {
-				[1] = 142.31690979003906,
-				[2] = -64.619178771972656,
-				[3] = 40.190727233886719,
-			},
-		},
-	},
-	["7353f22a-b37c-5cb3-a42c-32a91ca53e1a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 214.21243286132813,
-					[2] = -88.213661193847656,
-					[3] = 56.969482421875,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 528,
-			pos1 = {
-				[1] = 213.21379089355469,
-				[2] = -88.265571594238281,
-				[3] = 56.791004180908203,
-			},
-			pos2 = {
-				[1] = 215.21109008789063,
-				[2] = -88.161727905273438,
-				[3] = 54.253261566162109,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 214.1605224609375,
-					[2] = -87.215011596679688,
-					[3] = 56.969482421875,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 529,
-			pos1 = {
-				[1] = 213.161865234375,
-				[2] = -87.266921997070313,
-				[3] = 56.792182922363281,
-			},
-			pos2 = {
-				[1] = 215.1591796875,
-				[2] = -87.163101196289063,
-				[3] = 54.686237335205078,
-			},
-		},
-	},
-	["8395a299-f839-54b4-b9cc-09579be3218e"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.5394287109375,
-					[2] = -85.31842041015625,
-					[3] = 44.567951202392578,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 251,
-			pos1 = {
-				[1] = 158.29031372070313,
-				[2] = -84.657958984375,
-				[3] = 45.579444885253906,
-			},
-			pos2 = {
-				[1] = 156.78852844238281,
-				[2] = -85.978874206542969,
-				[3] = 41.841770172119141,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.90621948242188,
-					[2] = -84.598480224609375,
-					[3] = 44.592617034912109,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 252,
-			pos1 = {
-				[1] = 157.6571044921875,
-				[2] = -83.938026428222656,
-				[3] = 45.62603759765625,
-			},
-			pos2 = {
-				[1] = 156.15531921386719,
-				[2] = -85.258903503417969,
-				[3] = 41.806640625,
-			},
-		},
-	},
-	["99b86157-f65f-5509-8576-7b390a8e062a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 145.458251953125,
-					[2] = -88.760887145996094,
-					[3] = 48.597457885742188,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 817,
-			pos1 = {
-				[1] = 144.97489929199219,
-				[2] = -87.885429382324219,
-				[3] = 48.486827850341797,
-			},
-			pos2 = {
-				[1] = 145.94158935546875,
-				[2] = -89.636322021484375,
-				[3] = 41.686119079589844,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 144.81591796875,
-					[2] = -89.115524291992188,
-					[3] = 47.660881042480469,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 818,
-			pos1 = {
-				[1] = 144.33258056640625,
-				[2] = -88.240058898925781,
-				[3] = 47.861522674560547,
-			},
-			pos2 = {
-				[1] = 145.29925537109375,
-				[2] = -89.990959167480469,
-				[3] = 41.682109832763672,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 144.173583984375,
-					[2] = -89.47015380859375,
-					[3] = 46.72430419921875,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 819,
-			pos1 = {
-				[1] = 143.69024658203125,
-				[2] = -88.594703674316406,
-				[3] = 46.943950653076172,
-			},
-			pos2 = {
-				[1] = 144.65692138671875,
-				[2] = -90.345588684082031,
-				[3] = 41.648345947265625,
-			},
-		},
-		[4] = {
-			data = {
-				flat_jump_distance = 4.5000038146972656,
-				scale = 1.1250009536743164,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 820,
-			pos1 = {
-				[1] = 143.69024658203125,
-				[2] = -88.594703674316406,
-				[3] = 46.838790893554688,
-			},
-			pos2 = {
-				[1] = 145.86521911621094,
-				[2] = -92.534187316894531,
-				[3] = 46.791156768798828,
-			},
-		},
-	},
-	["fb2ce55b-58f2-599e-8158-0ecf7ae2eaf0"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 123.71949005126953,
-					[2] = -106.03386688232422,
-					[3] = 44.579025268554688,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 123.16545867919922,
-					[2] = -106.11942291259766,
-					[3] = 44.582859039306641,
-				},
-				ledge_position = {
-					[1] = 123.30426788330078,
-					[2] = -106.09799957275391,
-					[3] = 44.770858764648438,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 126,
-			pos1 = {
-				[1] = 124.707763671875,
-				[2] = -105.88116455078125,
-				[3] = 43.805011749267578,
-			},
-			pos2 = {
-				[1] = 122.17720031738281,
-				[2] = -106.27208709716797,
-				[3] = 43.456871032714844,
-			},
-		},
-	},
-	["2dc7b2d8-bbf9-5438-bb19-1f7960bec498"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 158.12016296386719,
-					[2] = 46.689052581787109,
-					[3] = 58.842205047607422,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 171,
-			pos1 = {
-				[1] = 157.18832397460938,
-				[2] = 47.051929473876953,
-				[3] = 57.250862121582031,
-			},
-			pos2 = {
-				[1] = 159.05192565917969,
-				[2] = 46.326187133789063,
-				[3] = 57.057159423828125,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 157.76983642578125,
-					[2] = 45.789413452148438,
-					[3] = 58.842205047607422,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 172,
-			pos1 = {
-				[1] = 156.83799743652344,
-				[2] = 46.152290344238281,
-				[3] = 57.250858306884766,
-			},
-			pos2 = {
-				[1] = 158.70159912109375,
-				[2] = 45.426540374755859,
-				[3] = 57.002994537353516,
-			},
-		},
-	},
-	["df35b3ab-cfd9-5b79-91f3-8df190eafec1"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 187.98928833007813,
-					[2] = -76.263130187988281,
-					[3] = 43.668670654296875,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 325,
-			pos1 = {
-				[1] = 187.41921997070313,
-				[2] = -75.441535949707031,
-				[3] = 43.670539855957031,
-			},
-			pos2 = {
-				[1] = 188.55935668945313,
-				[2] = -77.084724426269531,
-				[3] = 40.290084838867188,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 187.47494506835938,
-					[2] = -76.620018005371094,
-					[3] = 43.667057037353516,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 326,
-			pos1 = {
-				[1] = 186.90487670898438,
-				[2] = -75.798423767089844,
-				[3] = 43.628387451171875,
-			},
-			pos2 = {
-				[1] = 188.04501342773438,
-				[2] = -77.441612243652344,
-				[3] = 40.304073333740234,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 186.96060180664063,
-					[2] = -76.976905822753906,
-					[3] = 43.665443420410156,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 327,
-			pos1 = {
-				[1] = 186.39053344726563,
-				[2] = -76.155311584472656,
-				[3] = 43.613262176513672,
-			},
-			pos2 = {
-				[1] = 187.53067016601563,
-				[2] = -77.798500061035156,
-				[3] = 40.316905975341797,
-			},
-		},
-	},
-	["bf3019fd-81ce-53d1-93ad-96c99cd94665"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 216.53622436523438,
-					[2] = -64.945587158203125,
-					[3] = 51.5045166015625,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 883,
-			pos1 = {
-				[1] = 216.95564270019531,
-				[2] = -65.853401184082031,
-				[3] = 51.543170928955078,
-			},
-			pos2 = {
-				[1] = 216.11686706542969,
-				[2] = -64.037788391113281,
-				[3] = 45.720832824707031,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 218.22023010253906,
-					[2] = -64.708473205566406,
-					[3] = 52.789020538330078,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 217.82073974609375,
-					[2] = -64.909812927246094,
-					[3] = 52.791202545166016,
-				},
-				ledge_position = {
-					[1] = 217.99186706542969,
-					[2] = -64.823486328125,
-					[3] = 52.980289459228516,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 884,
-			pos1 = {
-				[1] = 219.11325073242188,
-				[2] = -64.258453369140625,
-				[3] = 51.969215393066406,
-			},
-			pos2 = {
-				[1] = 216.927734375,
-				[2] = -65.359916687011719,
-				[3] = 51.763771057128906,
-			},
-		},
-	},
-	["ad958f83-6227-5fd3-b095-589f79784ba0"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 152.73582458496094,
-					[2] = -70.704475402832031,
-					[3] = 54.600910186767578,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 612,
-			pos1 = {
-				[1] = 153.46334838867188,
-				[2] = -70.018318176269531,
-				[3] = 53.277534484863281,
-			},
-			pos2 = {
-				[1] = 152.00827026367188,
-				[2] = -71.390518188476563,
-				[3] = 50.307903289794922,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 153.37825012207031,
-					[2] = -71.385757446289063,
-					[3] = 54.35894775390625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 613,
-			pos1 = {
-				[1] = 154.10577392578125,
-				[2] = -70.699600219726563,
-				[3] = 53.076263427734375,
-			},
-			pos2 = {
-				[1] = 152.65069580078125,
-				[2] = -72.071800231933594,
-				[3] = 49.572578430175781,
-			},
-		},
-	},
-	["1700a21e-e1a0-598d-9b06-0d4712aefb45"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 179.17596435546875,
-					[2] = -84.744171142578125,
-					[3] = 48.681568145751953,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 729,
-			pos1 = {
-				[1] = 179.70730590820313,
-				[2] = -85.591331481933594,
-				[3] = 49.151992797851563,
-			},
-			pos2 = {
-				[1] = 178.64462280273438,
-				[2] = -83.897010803222656,
-				[3] = 43.508296966552734,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 179.9864501953125,
-					[2] = -84.235832214355469,
-					[3] = 48.168392181396484,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 730,
-			pos1 = {
-				[1] = 180.51779174804688,
-				[2] = -85.082992553710938,
-				[3] = 48.619697570800781,
-			},
-			pos2 = {
-				[1] = 179.45510864257813,
-				[2] = -83.38873291015625,
-				[3] = 43.525932312011719,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 180.79693603515625,
-					[2] = -83.727493286132813,
-					[3] = 47.655216217041016,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 731,
-			pos1 = {
-				[1] = 181.32827758789063,
-				[2] = -84.574653625488281,
-				[3] = 48.085868835449219,
-			},
-			pos2 = {
-				[1] = 180.26559448242188,
-				[2] = -82.880386352539063,
-				[3] = 43.561271667480469,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 181.60740661621094,
-					[2] = -83.219161987304688,
-					[3] = 47.142040252685547,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 732,
-			pos1 = {
-				[1] = 182.13874816894531,
-				[2] = -84.066322326660156,
-				[3] = 47.550918579101563,
-			},
-			pos2 = {
-				[1] = 181.07606506347656,
-				[2] = -82.372001647949219,
-				[3] = 43.585704803466797,
-			},
-		},
-	},
-	["c5b28bb1-9c60-583a-bea6-c5c284f67e3a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 167.90623474121094,
-					[2] = -89.222091674804688,
-					[3] = 44.292308807373047,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 885,
-			pos1 = {
-				[1] = 168.64846801757813,
-				[2] = -88.551948547363281,
-				[3] = 44.381343841552734,
-			},
-			pos2 = {
-				[1] = 167.16400146484375,
-				[2] = -89.892227172851563,
-				[3] = 42.439205169677734,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 167.25299072265625,
-					[2] = -88.49859619140625,
-					[3] = 44.306404113769531,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 886,
-			pos1 = {
-				[1] = 167.99522399902344,
-				[2] = -87.828453063964844,
-				[3] = 44.392055511474609,
-			},
-			pos2 = {
-				[1] = 166.51075744628906,
-				[2] = -89.168716430664063,
-				[3] = 42.379627227783203,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 165.946533203125,
-					[2] = -87.051605224609375,
-					[3] = 44.334587097167969,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 887,
-			pos1 = {
-				[1] = 166.68876647949219,
-				[2] = -86.381462097167969,
-				[3] = 44.410972595214844,
-			},
-			pos2 = {
-				[1] = 165.20429992675781,
-				[2] = -87.721748352050781,
-				[3] = 43.850688934326172,
-			},
-		},
-	},
-	["8a72f229-a362-5b9a-871b-202516504fc2"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.66455078125,
-					[2] = -4.3894233703613281,
-					[3] = 48.287097930908203,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 807,
-			pos1 = {
-				[1] = 157.37577819824219,
-				[2] = -3.6864795684814453,
-				[3] = 48.356410980224609,
-			},
-			pos2 = {
-				[1] = 155.95330810546875,
-				[2] = -5.0923843383789063,
-				[3] = 43.149589538574219,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.01602172851563,
-					[2] = -4.7450470924377441,
-					[3] = 48.287097930908203,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 808,
-			pos1 = {
-				[1] = 157.72726440429688,
-				[2] = -4.0421013832092285,
-				[3] = 48.361301422119141,
-			},
-			pos2 = {
-				[1] = 156.30477905273438,
-				[2] = -5.447998046875,
-				[3] = 43.1429443359375,
-			},
-		},
-	},
-	["994c94a6-7a79-5246-b6f1-7d49b59b430c"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 144.803955078125,
-					[2] = -83.992416381835938,
-					[3] = 48.642681121826172,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 803,
-			pos1 = {
-				[1] = 145.381591796875,
-				[2] = -84.808761596679688,
-				[3] = 48.775047302246094,
-			},
-			pos2 = {
-				[1] = 144.226318359375,
-				[2] = -83.176116943359375,
-				[3] = 39.317581176757813,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 6.5000414848327637,
-				scale = 1.6250103712081909,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 804,
-			pos1 = {
-				[1] = 145.381591796875,
-				[2] = -84.808761596679688,
-				[3] = 48.668128967285156,
-			},
-			pos2 = {
-				[1] = 141.626953125,
-				[2] = -79.502799987792969,
-				[3] = 49.205238342285156,
-			},
-		},
-		[3] = {
-			data = {
-				flat_jump_distance = 5.5000095367431641,
-				scale = 1.375002384185791,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 805,
-			pos1 = {
-				[1] = 145.88340759277344,
-				[2] = -84.453605651855469,
-				[3] = 47.792110443115234,
-			},
-			pos2 = {
-				[1] = 142.7064208984375,
-				[2] = -79.963966369628906,
-				[3] = 48.111988067626953,
-			},
-		},
-		[4] = {
-			data = {
-				flat_jump_distance = 5.000004768371582,
-				scale = 1.2500011920928955,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 806,
-			pos1 = {
-				[1] = 146.38520812988281,
-				[2] = -84.098518371582031,
-				[3] = 46.938724517822266,
-			},
-			pos2 = {
-				[1] = 143.49705505371094,
-				[2] = -80.017021179199219,
-				[3] = 47.063430786132813,
-			},
-		},
-	},
-	["afffcf97-e1b4-5251-b06b-8e5926cb84a0"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 188.14498901367188,
-					[2] = -70.506454467773438,
-					[3] = 50.96807861328125,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 801,
-			pos1 = {
-				[1] = 187.25923156738281,
-				[2] = -70.970596313476563,
-				[3] = 51.218326568603516,
-			},
-			pos2 = {
-				[1] = 189.03074645996094,
-				[2] = -70.042312622070313,
-				[3] = 46.465278625488281,
-			},
-		},
-	},
-	["e97b39b2-d116-5439-8100-36962282b715"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 3.4999556541442871,
-				scale = 0.87498891353607178,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 796,
-			pos1 = {
-				[1] = 173.86605834960938,
-				[2] = -46.499069213867188,
-				[3] = 40.564380645751953,
-			},
-			pos2 = {
-				[1] = 172.08946228027344,
-				[2] = -43.483543395996094,
-				[3] = 40.786163330078125,
-			},
-		},
-	},
-	["cdf9abc4-153d-5d14-8c3c-33ad9890e7fc"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 199.11383056640625,
-					[2] = -68.287887573242188,
-					[3] = 55.227012634277344,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 792,
-			pos1 = {
-				[1] = 199.69221496582031,
-				[2] = -69.1036376953125,
-				[3] = 55.636119842529297,
-			},
-			pos2 = {
-				[1] = 198.53543090820313,
-				[2] = -67.472137451171875,
-				[3] = 45.942737579345703,
-			},
-		},
-	},
-	["f68c4c17-852c-5f6c-98a0-0a62eae66e28"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 155.05442810058594,
-					[2] = -65.005752563476563,
-					[3] = 45.808914184570313,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 497,
-			pos1 = {
-				[1] = 154.92770385742188,
-				[2] = -64.0137939453125,
-				[3] = 46.696136474609375,
-			},
-			pos2 = {
-				[1] = 155.18110656738281,
-				[2] = -65.997695922851563,
-				[3] = 44.222610473632813,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 157.11860656738281,
-					[2] = -61.469036102294922,
-					[3] = 48.435497283935547,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 157.04736328125,
-					[2] = -60.891712188720703,
-					[3] = 48.437847137451172,
-				},
-				ledge_position = {
-					[1] = 157.09349060058594,
-					[2] = -61.266029357910156,
-					[3] = 48.626926422119141,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 498,
-			pos1 = {
-				[1] = 157.24104309082031,
-				[2] = -62.461483001708984,
-				[3] = 47.664043426513672,
-			},
-			pos2 = {
-				[1] = 156.92491149902344,
-				[2] = -59.899272918701172,
-				[3] = 47.439998626708984,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 156.36421203613281,
-					[2] = -61.559951782226563,
-					[3] = 48.471000671386719,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 156.29853820800781,
-					[2] = -61.027736663818359,
-					[3] = 48.473583221435547,
-				},
-				ledge_position = {
-					[1] = 156.33937072753906,
-					[2] = -61.359092712402344,
-					[3] = 48.662517547607422,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 499,
-			pos1 = {
-				[1] = 156.48664855957031,
-				[2] = -62.552398681640625,
-				[3] = 47.690093994140625,
-			},
-			pos2 = {
-				[1] = 156.17607116699219,
-				[2] = -60.035297393798828,
-				[3] = 47.495700836181641,
-			},
-		},
-		[4] = {
-			data = {
-				ledge_position1 = {
-					[1] = 155.59922790527344,
-					[2] = -61.565189361572266,
-					[3] = 48.506420135498047,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 155.53648376464844,
-					[2] = -61.056819915771484,
-					[3] = 48.509532928466797,
-				},
-				ledge_position = {
-					[1] = 155.58523559570313,
-					[2] = -61.452156066894531,
-					[3] = 48.698104858398438,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 500,
-			pos1 = {
-				[1] = 155.72166442871094,
-				[2] = -62.557636260986328,
-				[3] = 47.787498474121094,
-			},
-			pos2 = {
-				[1] = 155.41404724121094,
-				[2] = -60.064376831054688,
-				[3] = 47.439628601074219,
-			},
-		},
-		[5] = {
-			data = {
-				ledge_position1 = {
-					[1] = 154.84967041015625,
-					[2] = -61.695274353027344,
-					[3] = 48.541988372802734,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 154.78359985351563,
-					[2] = -61.159580230712891,
-					[3] = 48.545158386230469,
-				},
-				ledge_position = {
-					[1] = 154.83111572265625,
-					[2] = -61.545219421386719,
-					[3] = 48.733695983886719,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 501,
-			pos1 = {
-				[1] = 154.97210693359375,
-				[2] = -62.687725067138672,
-				[3] = 47.785202026367188,
-			},
-			pos2 = {
-				[1] = 154.66114807128906,
-				[2] = -60.167140960693359,
-				[3] = 47.486122131347656,
-			},
-		},
-		[6] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.62318420410156,
-					[2] = -61.703666687011719,
-					[3] = 48.181480407714844,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 502,
-			pos1 = {
-				[1] = 156.62538146972656,
-				[2] = -61.770565032958984,
-				[3] = 48.336940765380859,
-			},
-			pos2 = {
-				[1] = 158.62094116210938,
-				[2] = -61.636749267578125,
-				[3] = 40.872459411621094,
-			},
-		},
-		[7] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 157.67794799804688,
-					[2] = -62.520294189453125,
-					[3] = 47.490653991699219,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 503,
-			pos1 = {
-				[1] = 156.68016052246094,
-				[2] = -62.587192535400391,
-				[3] = 47.634620666503906,
-			},
-			pos2 = {
-				[1] = 158.67567443847656,
-				[2] = -62.453376770019531,
-				[3] = 40.928981781005859,
-			},
-		},
-	},
-	["6ddb8c83-3d45-5db3-8a10-a09028c39d78"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 134.52436828613281,
-					[2] = -71.047935485839844,
-					[3] = 49.156650543212891,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 227,
-			pos1 = {
-				[1] = 135.00498962402344,
-				[2] = -71.924835205078125,
-				[3] = 49.159824371337891,
-			},
-			pos2 = {
-				[1] = 134.04374694824219,
-				[2] = -70.171005249023438,
-				[3] = 44.226318359375,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 133.87626647949219,
-					[2] = -71.40313720703125,
-					[3] = 48.213996887207031,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 228,
-			pos1 = {
-				[1] = 134.35688781738281,
-				[2] = -72.280067443847656,
-				[3] = 48.277706146240234,
-			},
-			pos2 = {
-				[1] = 133.39564514160156,
-				[2] = -70.526206970214844,
-				[3] = 44.220893859863281,
-			},
-		},
-	},
-	["b928dcba-94c6-5f96-a78f-456e0f8a955e"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 147.92073059082031,
-					[2] = -63.287425994873047,
-					[3] = 44.552303314208984,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 787,
-			pos1 = {
-				[1] = 147.74116516113281,
-				[2] = -62.303680419921875,
-				[3] = 44.607212066650391,
-			},
-			pos2 = {
-				[1] = 148.10029602050781,
-				[2] = -64.271171569824219,
-				[3] = 40.1312255859375,
-			},
-		},
-	},
-	["b05113ed-6009-5e7d-935d-5f33f1af2d9d"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 144.05928039550781,
-					[2] = -60.692722320556641,
-					[3] = 60.360485076904297,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 143.64341735839844,
-					[2] = -60.816543579101563,
-					[3] = 60.363117218017578,
-				},
-				ledge_position = {
-					[1] = 143.82652282714844,
-					[2] = -60.762031555175781,
-					[3] = 60.552055358886719,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 380,
-			pos1 = {
-				[1] = 145.01762390136719,
-				[2] = -60.407100677490234,
-				[3] = 59.615070343017578,
-			},
-			pos2 = {
-				[1] = 142.68507385253906,
-				[2] = -61.102119445800781,
-				[3] = 59.330970764160156,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.54737854003906,
-					[2] = -58.704856872558594,
-					[3] = 60.357067108154297,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 143.0579833984375,
-					[2] = -58.850650787353516,
-					[3] = 60.359470367431641,
-				},
-				ledge_position = {
-					[1] = 143.24067687988281,
-					[2] = -58.7962646484375,
-					[3] = 60.548427581787109,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 381,
-			pos1 = {
-				[1] = 144.50570678710938,
-				[2] = -58.41925048828125,
-				[3] = 59.546333312988281,
-			},
-			pos2 = {
-				[1] = 142.09963989257813,
-				[2] = -59.13623046875,
-				[3] = 59.315967559814453,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143.48785400390625,
-					[2] = -61.376068115234375,
-					[3] = 59.999977111816406,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 382,
-			pos1 = {
-				[1] = 143.21810913085938,
-				[2] = -60.413105010986328,
-				[3] = 60.077430725097656,
-			},
-			pos2 = {
-				[1] = 143.75758361816406,
-				[2] = -62.339004516601563,
-				[3] = 49.037960052490234,
-			},
-		},
-	},
-	["d98a23b8-d040-51fe-b53a-cf27e53257eb"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 184.04937744140625,
-					[2] = -63.62841796875,
-					[3] = 43.565223693847656,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 849,
-			pos1 = {
-				[1] = 184.48579406738281,
-				[2] = -64.528160095214844,
-				[3] = 44.220863342285156,
-			},
-			pos2 = {
-				[1] = 183.61299133300781,
-				[2] = -62.728656768798828,
-				[3] = 39.552219390869141,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 184.88606262207031,
-					[2] = -63.222625732421875,
-					[3] = 43.56585693359375,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 850,
-			pos1 = {
-				[1] = 185.32247924804688,
-				[2] = -64.122367858886719,
-				[3] = 44.216567993164063,
-			},
-			pos2 = {
-				[1] = 184.44967651367188,
-				[2] = -62.322864532470703,
-				[3] = 39.5670166015625,
-			},
-		},
-	},
-	["f32f36a9-7ad0-537f-8def-2be4daa266cc"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 211.53128051757813,
-					[2] = -83.325889587402344,
-					[3] = 56.869701385498047,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 958,
-			pos1 = {
-				[1] = 211.18307495117188,
-				[2] = -84.263313293457031,
-				[3] = 56.868831634521484,
-			},
-			pos2 = {
-				[1] = 211.87954711914063,
-				[2] = -82.388465881347656,
-				[3] = 49.366603851318359,
-			},
-		},
-	},
-	["415c30de-8484-505a-ac5c-644787f9b3a7"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 145.87200927734375,
-					[2] = -55.910102844238281,
-					[3] = 57.688755035400391,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 771,
-			pos1 = {
-				[1] = 144.91488647460938,
-				[2] = -56.199752807617188,
-				[3] = 58.619808197021484,
-			},
-			pos2 = {
-				[1] = 146.82913208007813,
-				[2] = -55.620441436767578,
-				[3] = 53.566497802734375,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 146.07084655761719,
-					[2] = -56.567100524902344,
-					[3] = 57.698768615722656,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 772,
-			pos1 = {
-				[1] = 145.11372375488281,
-				[2] = -56.856761932373047,
-				[3] = 58.635250091552734,
-			},
-			pos2 = {
-				[1] = 147.02796936035156,
-				[2] = -56.277439117431641,
-				[3] = 53.553928375244141,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 146.26966857910156,
-					[2] = -57.224094390869141,
-					[3] = 57.708782196044922,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 773,
-			pos1 = {
-				[1] = 145.31254577636719,
-				[2] = -57.513751983642578,
-				[3] = 58.648319244384766,
-			},
-			pos2 = {
-				[1] = 147.22679138183594,
-				[2] = -56.934432983398438,
-				[3] = 53.554088592529297,
-			},
-		},
-		[4] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.02413940429688,
-					[2] = -56.650741577148438,
-					[3] = 60.246345520019531,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.37211608886719,
-					[2] = -56.845001220703125,
-					[3] = 60.248760223388672,
-				},
-				ledge_position = {
-					[1] = 142.79006958007813,
-					[2] = -56.720512390136719,
-					[3] = 60.437705993652344,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 774,
-			pos1 = {
-				[1] = 143.98248291015625,
-				[2] = -56.365108489990234,
-				[3] = 59.447078704833984,
-			},
-			pos2 = {
-				[1] = 141.41377258300781,
-				[2] = -57.130599975585938,
-				[3] = 59.215164184570313,
-			},
-		},
-		[5] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.21923828125,
-					[2] = -57.305889129638672,
-					[3] = 60.258468627929688,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.57667541503906,
-					[2] = -57.497344970703125,
-					[3] = 60.260883331298828,
-				},
-				ledge_position = {
-					[1] = 142.98532104492188,
-					[2] = -57.3756103515625,
-					[3] = 60.4498291015625,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 775,
-			pos1 = {
-				[1] = 144.17758178710938,
-				[2] = -57.020263671875,
-				[3] = 59.453449249267578,
-			},
-			pos2 = {
-				[1] = 141.61833190917969,
-				[2] = -57.782943725585938,
-				[3] = 59.215801239013672,
-			},
-		},
-		[6] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.41432189941406,
-					[2] = -57.961044311523438,
-					[3] = 60.270587921142578,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 142.78123474121094,
-					[2] = -58.149665832519531,
-					[3] = 60.273002624511719,
-				},
-				ledge_position = {
-					[1] = 143.18057250976563,
-					[2] = -58.030712127685547,
-					[3] = 60.461948394775391,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 776,
-			pos1 = {
-				[1] = 144.37266540527344,
-				[2] = -57.675411224365234,
-				[3] = 59.460010528564453,
-			},
-			pos2 = {
-				[1] = 141.82289123535156,
-				[2] = -58.435260772705078,
-				[3] = 59.238185882568359,
-			},
-		},
-	},
-	["40389af6-bbb4-5cbb-8cee-5d3d0c0a9b0c"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 183.72592163085938,
-					[2] = -75.303176879882813,
-					[3] = 54.929225921630859,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 659,
-			pos1 = {
-				[1] = 183.23304748535156,
-				[2] = -74.433074951171875,
-				[3] = 54.983474731445313,
-			},
-			pos2 = {
-				[1] = 184.21879577636719,
-				[2] = -76.17327880859375,
-				[3] = 46.575634002685547,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 183.05862426757813,
-					[2] = -75.681175231933594,
-					[3] = 54.929229736328125,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 660,
-			pos1 = {
-				[1] = 182.56575012207031,
-				[2] = -74.811073303222656,
-				[3] = 54.983474731445313,
-			},
-			pos2 = {
-				[1] = 183.55149841308594,
-				[2] = -76.551277160644531,
-				[3] = 46.54461669921875,
-			},
-		},
-	},
-	["fca3bd8d-0c34-55d2-9aea-de4458ef8b7c"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 159.83755493164063,
-					[2] = -98.215980529785156,
-					[3] = 53.201343536376953,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 770,
-			pos1 = {
-				[1] = 160.60240173339844,
-				[2] = -97.571762084960938,
-				[3] = 52.533218383789063,
-			},
-			pos2 = {
-				[1] = 159.07273864746094,
-				[2] = -98.860198974609375,
-				[3] = 42.509510040283203,
-			},
-		},
-	},
-	["4157a906-3731-5ce9-8dd5-b96b015618d7"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 188.27090454101563,
-					[2] = -70.485908508300781,
-					[3] = 51.350963592529297,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 768,
-			pos1 = {
-				[1] = 187.35203552246094,
-				[2] = -70.880424499511719,
-				[3] = 51.219558715820313,
-			},
-			pos2 = {
-				[1] = 189.18978881835938,
-				[2] = -70.091400146484375,
-				[3] = 46.474628448486328,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 3.4999613761901855,
-				scale = 0.87499034404754639,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 769,
-			pos1 = {
-				[1] = 187.35203552246094,
-				[2] = -70.880424499511719,
-				[3] = 51.203666687011719,
-			},
-			pos2 = {
-				[1] = 190.568115234375,
-				[2] = -69.499641418457031,
-				[3] = 50.888668060302734,
-			},
-		},
-	},
-	["ad680fb9-e592-5b57-acfe-03ca5731591a"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 154.11215209960938,
-					[2] = -61.875282287597656,
-					[3] = 48.574005126953125,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 154.04010009765625,
-					[2] = -61.291130065917969,
-					[3] = 48.576465606689453,
-				},
-				ledge_position = {
-					[1] = 154.08139038085938,
-					[2] = -61.626354217529297,
-					[3] = 48.765533447265625,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 764,
-			pos1 = {
-				[1] = 154.23466491699219,
-				[2] = -62.867759704589844,
-				[3] = 47.767520904541016,
-			},
-			pos2 = {
-				[1] = 153.91766357421875,
-				[2] = -60.298679351806641,
-				[3] = 47.571121215820313,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 153.3580322265625,
-					[2] = -61.968158721923828,
-					[3] = 48.609588623046875,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 153.29122924804688,
-					[2] = -61.426826477050781,
-					[3] = 48.612197875976563,
-				},
-				ledge_position = {
-					[1] = 153.3272705078125,
-					[2] = -61.719417572021484,
-					[3] = 48.801124572753906,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 765,
-			pos1 = {
-				[1] = 153.48052978515625,
-				[2] = -62.96063232421875,
-				[3] = 47.838348388671875,
-			},
-			pos2 = {
-				[1] = 153.16880798339844,
-				[2] = -60.434375762939453,
-				[3] = 47.641864776611328,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 152.60389709472656,
-					[2] = -62.061027526855469,
-					[3] = 48.645183563232422,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 152.52909851074219,
-					[2] = -61.454959869384766,
-					[3] = 48.648151397705078,
-				},
-				ledge_position = {
-					[1] = 152.57315063476563,
-					[2] = -61.812484741210938,
-					[3] = 48.836715698242188,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 766,
-			pos1 = {
-				[1] = 152.72640991210938,
-				[2] = -63.053508758544922,
-				[3] = 47.860862731933594,
-			},
-			pos2 = {
-				[1] = 152.40666198730469,
-				[2] = -60.462509155273438,
-				[3] = 47.589439392089844,
-			},
-		},
-		[4] = {
-			data = {
-				ledge_position1 = {
-					[1] = 151.8497314453125,
-					[2] = -62.153907775878906,
-					[3] = 48.680770874023438,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 151.77615356445313,
-					[2] = -61.557460784912109,
-					[3] = 48.683761596679688,
-				},
-				ledge_position = {
-					[1] = 151.81903076171875,
-					[2] = -61.905548095703125,
-					[3] = 48.872303009033203,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 767,
-			pos1 = {
-				[1] = 151.97222900390625,
-				[2] = -63.146385192871094,
-				[3] = 47.918846130371094,
-			},
-			pos2 = {
-				[1] = 151.65373229980469,
-				[2] = -60.565013885498047,
-				[3] = 47.607673645019531,
-			},
-		},
-	},
-	["587e85ff-7aff-5a71-a58f-f501ec3c3ef4"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 163.11663818359375,
-					[2] = -85.377815246582031,
-					[3] = 46.465190887451172,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 504,
-			pos1 = {
-				[1] = 162.43888854980469,
-				[2] = -84.642494201660156,
-				[3] = 46.517391204833984,
-			},
-			pos2 = {
-				[1] = 163.79438781738281,
-				[2] = -86.113113403320313,
-				[3] = 43.678531646728516,
-			},
-		},
-	},
-	["9345f9e6-32fc-5039-8059-7a8d7da8cfd2"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 179.57264709472656,
-					[2] = -30.527008056640625,
-					[3] = 47.906707763671875,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 763,
-			pos1 = {
-				[1] = 180.30435180664063,
-				[2] = -29.845417022705078,
-				[3] = 47.987342834472656,
-			},
-			pos2 = {
-				[1] = 178.84098815917969,
-				[2] = -31.20867919921875,
-				[3] = 46.630512237548828,
-			},
-		},
-	},
-	["c8c3a8dd-ffbb-5639-8337-d323cd5bf78a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 189.90701293945313,
-					[2] = -68.125572204589844,
-					[3] = 41.713027954101563,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 761,
-			pos1 = {
-				[1] = 190.78950500488281,
-				[2] = -67.655235290527344,
-				[3] = 41.763729095458984,
-			},
-			pos2 = {
-				[1] = 189.02452087402344,
-				[2] = -68.595909118652344,
-				[3] = 40.409526824951172,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 189.448486328125,
-					[2] = -67.265251159667969,
-					[3] = 41.711505889892578,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 762,
-			pos1 = {
-				[1] = 190.33097839355469,
-				[2] = -66.794914245605469,
-				[3] = 41.761795043945313,
-			},
-			pos2 = {
-				[1] = 188.56599426269531,
-				[2] = -67.735565185546875,
-				[3] = 40.344638824462891,
-			},
-		},
-	},
-	["b37347a4-432c-5233-a991-975da269c84c"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 205.47267150878906,
-					[2] = -50.048469543457031,
-					[3] = 47.269222259521484,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 205.70375061035156,
-					[2] = -50.491252899169922,
-					[3] = 47.269538879394531,
-				},
-				ledge_position = {
-					[1] = 205.6129150390625,
-					[2] = -50.317291259765625,
-					[3] = 47.458904266357422,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 758,
-			pos1 = {
-				[1] = 205.01020812988281,
-				[2] = -49.161834716796875,
-				[3] = 46.332576751708984,
-			},
-			pos2 = {
-				[1] = 206.16629028320313,
-				[2] = -51.377849578857422,
-				[3] = 46.265193939208984,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 204.72715759277344,
-					[2] = -50.476444244384766,
-					[3] = 47.294746398925781,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 204.94210815429688,
-					[2] = -50.888381958007813,
-					[3] = 47.294803619384766,
-				},
-				ledge_position = {
-					[1] = 204.85137939453125,
-					[2] = -50.714576721191406,
-					[3] = 47.484176635742188,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 759,
-			pos1 = {
-				[1] = 204.26470947265625,
-				[2] = -49.589809417724609,
-				[3] = 46.338825225830078,
-			},
-			pos2 = {
-				[1] = 205.40464782714844,
-				[2] = -51.774971008300781,
-				[3] = 46.305355072021484,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 203.97445678710938,
-					[2] = -50.890625,
-					[3] = 47.320224761962891,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 204.18049621582031,
-					[2] = -51.285484313964844,
-					[3] = 47.320079803466797,
-				},
-				ledge_position = {
-					[1] = 204.08985900878906,
-					[2] = -51.111862182617188,
-					[3] = 47.509449005126953,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 760,
-			pos1 = {
-				[1] = 203.51197814941406,
-				[2] = -50.003997802734375,
-				[3] = 46.336936950683594,
-			},
-			pos2 = {
-				[1] = 204.64305114746094,
-				[2] = -52.172069549560547,
-				[3] = 46.348289489746094,
-			},
-		},
-	},
-	["8915cc1a-b0f0-5e34-9d6c-100b120557c8"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 136.91825866699219,
-					[2] = -69.802520751953125,
-					[3] = 48.207412719726563,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 735,
-			pos1 = {
-				[1] = 137.45838928222656,
-				[2] = -70.644149780273438,
-				[3] = 48.282051086425781,
-			},
-			pos2 = {
-				[1] = 136.37814331054688,
-				[2] = -68.960929870605469,
-				[3] = 40.263286590576172,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 137.54292297363281,
-					[2] = -69.401626586914063,
-					[3] = 47.270469665527344,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 736,
-			pos1 = {
-				[1] = 138.08305358886719,
-				[2] = -70.243255615234375,
-				[3] = 47.349342346191406,
-			},
-			pos2 = {
-				[1] = 137.0028076171875,
-				[2] = -68.560035705566406,
-				[3] = 40.268405914306641,
-			},
-		},
-	},
-	["3fa3284a-95a0-5baa-8fe7-1abba5f4407e"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 137.80892944335938,
-					[2] = -79.777565002441406,
-					[3] = 47.031513214111328,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 810,
-			pos1 = {
-				[1] = 138.72319030761719,
-				[2] = -79.372398376464844,
-				[3] = 48.043621063232422,
-			},
-			pos2 = {
-				[1] = 136.8946533203125,
-				[2] = -80.182701110839844,
-				[3] = 39.707221984863281,
-			},
-		},
-	},
-	["1edd97ef-be6c-5b34-a18a-3561d295257b"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 144.75762939453125,
-					[2] = -87.316947937011719,
-					[3] = 48.872032165527344,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 146.16915893554688,
-					[2] = -86.054649353027344,
-					[3] = 48.863563537597656,
-				},
-				ledge_position = {
-					[1] = 145.49440002441406,
-					[2] = -86.658103942871094,
-					[3] = 49.049671173095703,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 750,
-			pos1 = {
-				[1] = 144.01222229003906,
-				[2] = -87.983535766601563,
-				[3] = 47.707069396972656,
-			},
-			pos2 = {
-				[1] = 146.91455078125,
-				[2] = -85.388053894042969,
-				[3] = 47.522575378417969,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 144.22735595703125,
-					[2] = -86.513236999511719,
-					[3] = 48.861110687255859,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 145.5770263671875,
-					[2] = -85.306289672851563,
-					[3] = 48.862346649169922,
-				},
-				ledge_position = {
-					[1] = 144.85942077636719,
-					[2] = -85.94805908203125,
-					[3] = 49.048442840576172,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 751,
-			pos1 = {
-				[1] = 143.48194885253906,
-				[2] = -87.1798095703125,
-				[3] = 47.680377960205078,
-			},
-			pos2 = {
-				[1] = 146.32241821289063,
-				[2] = -84.639678955078125,
-				[3] = 47.567680358886719,
-			},
-		},
-		[3] = {
-			data = {
-				ledge_position1 = {
-					[1] = 143.71273803710938,
-					[2] = -85.695541381835938,
-					[3] = 48.859901428222656,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 144.92411804199219,
-					[2] = -84.612174987792969,
-					[3] = 49.02801513671875,
-				},
-				ledge_position = {
-					[1] = 144.22444152832031,
-					[2] = -85.238006591796875,
-					[3] = 49.047210693359375,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 752,
-			pos1 = {
-				[1] = 142.96733093261719,
-				[2] = -86.362129211425781,
-				[3] = 47.681915283203125,
-			},
-			pos2 = {
-				[1] = 145.66950988769531,
-				[2] = -83.945564270019531,
-				[3] = 47.695960998535156,
-			},
-		},
-	},
-	["6ef4fba6-e9b2-5bb3-83c7-efb240778652"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 142.3232421875,
-					[2] = -95.452194213867188,
-					[3] = 46.720001220703125,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 229,
-			pos1 = {
-				[1] = 143.20567321777344,
-				[2] = -94.98187255859375,
-				[3] = 46.790252685546875,
-			},
-			pos2 = {
-				[1] = 141.44075012207031,
-				[2] = -95.922508239746094,
-				[3] = 39.86773681640625,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 142.6806640625,
-					[2] = -96.122848510742188,
-					[3] = 46.720001220703125,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 230,
-			pos1 = {
-				[1] = 143.5631103515625,
-				[2] = -95.652534484863281,
-				[3] = 46.767959594726563,
-			},
-			pos2 = {
-				[1] = 141.79817199707031,
-				[2] = -96.593162536621094,
-				[3] = 39.791248321533203,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143.0380859375,
-					[2] = -96.79351806640625,
-					[3] = 46.720001220703125,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 231,
-			pos1 = {
-				[1] = 143.9205322265625,
-				[2] = -96.323196411132813,
-				[3] = 46.772357940673828,
-			},
-			pos2 = {
-				[1] = 142.15559387207031,
-				[2] = -97.263832092285156,
-				[3] = 39.704723358154297,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 143.3955078125,
-					[2] = -97.46417236328125,
-					[3] = 46.720001220703125,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 232,
-			pos1 = {
-				[1] = 144.2779541015625,
-				[2] = -96.993865966796875,
-				[3] = 46.781383514404297,
-			},
-			pos2 = {
-				[1] = 142.51301574707031,
-				[2] = -97.934486389160156,
-				[3] = 39.699066162109375,
 			},
 		},
 	},
@@ -19630,7 +15756,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 713,
+			smart_object_index = 712,
 			pos1 = {
 				[1] = 122.15131378173828,
 				[2] = -102.11416625976563,
@@ -19662,7 +15788,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 714,
+			smart_object_index = 713,
 			pos1 = {
 				[1] = 123.91394805908203,
 				[2] = -102.32169342041016,
@@ -19694,7 +15820,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 715,
+			smart_object_index = 714,
 			pos1 = {
 				[1] = 123.78627014160156,
 				[2] = -101.37777709960938,
@@ -19704,319 +15830,6 @@ local smart_objects = {
 				[1] = 121.44986724853516,
 				[2] = -101.73876953125,
 				[3] = 43.539421081542969,
-			},
-		},
-	},
-	["e1284f43-2ff3-5c57-8d57-922e77e2aceb"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 177.80215454101563,
-					[2] = -15.629426956176758,
-					[3] = 43.883319854736328,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 665,
-			pos1 = {
-				[1] = 178.33792114257813,
-				[2] = -16.473798751831055,
-				[3] = 42.933147430419922,
-			},
-			pos2 = {
-				[1] = 177.26637268066406,
-				[2] = -14.785065650939941,
-				[3] = 40.353729248046875,
-			},
-		},
-	},
-	["bd138500-cb26-5335-8dc7-8e442a5443cc"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 123.14093017578125,
-					[2] = -99.293678283691406,
-					[3] = 42.546825408935547,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 661,
-			pos1 = {
-				[1] = 123.25382232666016,
-				[2] = -100.28730010986328,
-				[3] = 43.116722106933594,
-			},
-			pos2 = {
-				[1] = 123.02806091308594,
-				[2] = -98.300071716308594,
-				[3] = 39.754905700683594,
-			},
-		},
-	},
-	["eaee2c43-e5c8-5c11-a62e-52020d75e594"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 203.263427734375,
-					[2] = -66.517387390136719,
-					[3] = 55.86199951171875,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 127,
-			pos1 = {
-				[1] = 202.39453125,
-				[2] = -67.012420654296875,
-				[3] = 55.542522430419922,
-			},
-			pos2 = {
-				[1] = 204.13230895996094,
-				[2] = -66.022415161132813,
-				[3] = 50.911907196044922,
-			},
-		},
-	},
-	["1ef94ff5-e79a-54b5-b88e-4d2ecef594c1"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 199.32962036132813,
-					[2] = -62.170742034912109,
-					[3] = 45.796951293945313,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 739,
-			pos1 = {
-				[1] = 199.80123901367188,
-				[2] = -63.052543640136719,
-				[3] = 45.865962982177734,
-			},
-			pos2 = {
-				[1] = 198.85800170898438,
-				[2] = -61.2889404296875,
-				[3] = 41.434413909912109,
-			},
-		},
-	},
-	["0e0c1ca3-a94a-48f2-be6d-47704324ebce"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 159.35536193847656,
-					[2] = -52.520233154296875,
-					[3] = 50.388980865478516,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 80,
-			pos1 = {
-				[1] = 160.2088623046875,
-				[2] = -51.999252319335938,
-				[3] = 50.212947845458984,
-			},
-			pos2 = {
-				[1] = 158.50181579589844,
-				[2] = -53.041229248046875,
-				[3] = 40.861385345458984,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 159.72393798828125,
-					[2] = -53.12408447265625,
-					[3] = 50.009666442871094,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 81,
-			pos1 = {
-				[1] = 160.57743835449219,
-				[2] = -52.603099822998047,
-				[3] = 49.794109344482422,
-			},
-			pos2 = {
-				[1] = 158.87037658691406,
-				[2] = -53.645095825195313,
-				[3] = 40.81805419921875,
-			},
-		},
-	},
-	["2e83c296-65ff-517a-ba58-ec341b80f811"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 5.000007152557373,
-				scale = 1.2500017881393433,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 82,
-			pos1 = {
-				[1] = 142.75204467773438,
-				[2] = -81.891426086425781,
-				[3] = 43.058444976806641,
-			},
-			pos2 = {
-				[1] = 145.50437927246094,
-				[2] = -86.065719604492188,
-				[3] = 42.753509521484375,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 142.6751708984375,
-					[2] = -83.139923095703125,
-					[3] = 42.831756591796875,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 83,
-			pos1 = {
-				[1] = 142.12471008300781,
-				[2] = -82.305061340332031,
-				[3] = 43.041019439697266,
-			},
-			pos2 = {
-				[1] = 143.22563171386719,
-				[2] = -83.974784851074219,
-				[3] = 39.32952880859375,
-			},
-		},
-		[3] = {
-			data = {
-				flat_jump_distance = 5.000007152557373,
-				scale = 1.2500017881393433,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 84,
-			pos1 = {
-				[1] = 142.12471008300781,
-				[2] = -82.305061340332031,
-				[3] = 43.032707214355469,
-			},
-			pos2 = {
-				[1] = 144.87704467773438,
-				[2] = -86.479354858398438,
-				[3] = 42.746707916259766,
-			},
-		},
-		[4] = {
-			data = {
-				flat_jump_distance = 5.000007152557373,
-				scale = 1.2500017881393433,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 85,
-			pos1 = {
-				[1] = 141.49737548828125,
-				[2] = -82.718696594238281,
-				[3] = 43.006969451904297,
-			},
-			pos2 = {
-				[1] = 144.24971008300781,
-				[2] = -86.892990112304688,
-				[3] = 42.739902496337891,
-			},
-		},
-		[5] = {
-			data = {
-				flat_jump_distance = 8.0000152587890625,
-				scale = 2.0000038146972656,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 86,
-			pos1 = {
-				[1] = 140.87004089355469,
-				[2] = -83.13232421875,
-				[3] = 42.981235504150391,
-			},
-			pos2 = {
-				[1] = 145.2738037109375,
-				[2] = -89.811180114746094,
-				[3] = 41.685413360595703,
-			},
-		},
-	},
-	["bb733249-e535-5e29-a0db-e4ea7aecc432"] = {
-		[1] = {
-			data = {
-				ledge_position1 = {
-					[1] = 182.65754699707031,
-					[2] = -71.202568054199219,
-					[3] = 43.558719635009766,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 182.34898376464844,
-					[2] = -71.386138916015625,
-					[3] = 43.573844909667969,
-				},
-				ledge_position = {
-					[1] = 182.50494384765625,
-					[2] = -71.293365478515625,
-					[3] = 43.689319610595703,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 870,
-			pos1 = {
-				[1] = 183.5169677734375,
-				[2] = -70.691307067871094,
-				[3] = 40.268344879150391,
-			},
-			pos2 = {
-				[1] = 181.48954772949219,
-				[2] = -71.89739990234375,
-				[3] = 40.202396392822266,
-			},
-		},
-		[2] = {
-			data = {
-				ledge_position1 = {
-					[1] = 182.22311401367188,
-					[2] = -70.390815734863281,
-					[3] = 43.571773529052734,
-				},
-				is_on_edge = false,
-				ledge_position2 = {
-					[1] = 181.91435241699219,
-					[2] = -70.574493408203125,
-					[3] = 43.577468872070313,
-				},
-				ledge_position = {
-					[1] = 182.03469848632813,
-					[2] = -70.502891540527344,
-					[3] = 43.704380035400391,
-				},
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 871,
-			pos1 = {
-				[1] = 183.08253479003906,
-				[2] = -69.879554748535156,
-				[3] = 40.356945037841797,
-			},
-			pos2 = {
-				[1] = 181.05491638183594,
-				[2] = -71.085739135742188,
-				[3] = 40.248268127441406,
 			},
 		},
 	},
@@ -20262,316 +16075,3985 @@ local smart_objects = {
 			},
 		},
 	},
-	["a1920f5d-c81d-5413-96a5-4ba6234337c1"] = {
+	["8fec4ab8-31db-55dc-b10b-53be09427b73"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 136.41294860839844,
+					[2] = -102.10182952880859,
+					[3] = 45.932205200195313,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 137.10411071777344,
+					[2] = -101.89389801025391,
+					[3] = 45.935039520263672,
+				},
+				ledge_position = {
+					[1] = 136.91691589355469,
+					[2] = -101.95021057128906,
+					[3] = 46.123729705810547,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 333,
+			pos1 = {
+				[1] = 135.45538330078125,
+				[2] = -102.38999938964844,
+				[3] = 45.142601013183594,
+			},
+			pos2 = {
+				[1] = 138.06167602539063,
+				[2] = -101.60573577880859,
+				[3] = 44.985591888427734,
+			},
+		},
+	},
+	["3056dc13-130c-5cd5-ba0e-315b32ebdca4"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.14772033691406,
+					[2] = -46.784915924072266,
+					[3] = 52.863761901855469,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 879,
+			pos1 = {
+				[1] = 166.65054321289063,
+				[2] = -45.917263031005859,
+				[3] = 52.898342132568359,
+			},
+			pos2 = {
+				[1] = 167.6448974609375,
+				[2] = -47.652568817138672,
+				[3] = 46.537525177001953,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.93296813964844,
+					[2] = -46.3349609375,
+					[3] = 52.305824279785156,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 880,
+			pos1 = {
+				[1] = 167.435791015625,
+				[2] = -45.467308044433594,
+				[3] = 52.375041961669922,
+			},
+			pos2 = {
+				[1] = 168.43014526367188,
+				[2] = -47.202613830566406,
+				[3] = 46.537704467773438,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 168.71823120117188,
+					[2] = -45.885005950927734,
+					[3] = 51.747886657714844,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 881,
+			pos1 = {
+				[1] = 168.22105407714844,
+				[2] = -45.017353057861328,
+				[3] = 51.853130340576172,
+			},
+			pos2 = {
+				[1] = 169.21540832519531,
+				[2] = -46.752658843994141,
+				[3] = 46.533393859863281,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 169.50347900390625,
+					[2] = -45.435050964355469,
+					[3] = 51.189949035644531,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 882,
+			pos1 = {
+				[1] = 169.00630187988281,
+				[2] = -44.567398071289063,
+				[3] = 51.331733703613281,
+			},
+			pos2 = {
+				[1] = 170.00065612792969,
+				[2] = -46.302703857421875,
+				[3] = 46.531944274902344,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 170.28874206542969,
+					[2] = -44.985095977783203,
+					[3] = 50.632011413574219,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 883,
+			pos1 = {
+				[1] = 169.79156494140625,
+				[2] = -44.117443084716797,
+				[3] = 50.805477142333984,
+			},
+			pos2 = {
+				[1] = 170.78591918945313,
+				[2] = -45.852748870849609,
+				[3] = 46.527370452880859,
+			},
+		},
+	},
+	["097a5fad-cca4-5a50-b163-3ee2639e03c3"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.71096801757813,
+					[2] = 27.974388122558594,
+					[3] = 52.021644592285156,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 871,
+			pos1 = {
+				[1] = 165.89312744140625,
+				[2] = 28.549814224243164,
+				[3] = 52.072269439697266,
+			},
+			pos2 = {
+				[1] = 167.52879333496094,
+				[2] = 27.398960113525391,
+				[3] = 47.833591461181641,
+			},
+		},
+	},
+	["7516865d-872c-5d87-9236-fc004042743a"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 149.69821166992188,
-					[2] = -85.628509521484375,
-					[3] = 42.654277801513672,
+					[1] = 205.14317321777344,
+					[2] = -59.726295471191406,
+					[3] = 51.237937927246094,
 				},
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
+			smart_object_index = 632,
+			pos1 = {
+				[1] = 205.5281982421875,
+				[2] = -60.649185180664063,
+				[3] = 49.646427154541016,
+			},
+			pos2 = {
+				[1] = 204.75814819335938,
+				[2] = -58.803363800048828,
+				[3] = 49.263927459716797,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 205.96131896972656,
+					[2] = -59.384971618652344,
+					[3] = 51.237937927246094,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 633,
+			pos1 = {
+				[1] = 206.34635925292969,
+				[2] = -60.307868957519531,
+				[3] = 49.485439300537109,
+			},
+			pos2 = {
+				[1] = 205.5762939453125,
+				[2] = -58.462032318115234,
+				[3] = 49.269020080566406,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 206.77944946289063,
+					[2] = -59.043655395507813,
+					[3] = 51.237937927246094,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 634,
+			pos1 = {
+				[1] = 207.16447448730469,
+				[2] = -59.966541290283203,
+				[3] = 49.349075317382813,
+			},
+			pos2 = {
+				[1] = 206.39442443847656,
+				[2] = -58.1207275390625,
+				[3] = 49.357330322265625,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 207.59759521484375,
+					[2] = -58.702335357666016,
+					[3] = 51.237937927246094,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 635,
+			pos1 = {
+				[1] = 207.98263549804688,
+				[2] = -59.625232696533203,
+				[3] = 49.235607147216797,
+			},
+			pos2 = {
+				[1] = 207.21257019042969,
+				[2] = -57.779407501220703,
+				[3] = 49.365806579589844,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 208.41574096679688,
+					[2] = -58.361015319824219,
+					[3] = 51.237937927246094,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 636,
+			pos1 = {
+				[1] = 208.03071594238281,
+				[2] = -57.438083648681641,
+				[3] = 49.322704315185547,
+			},
+			pos2 = {
+				[1] = 208.80078125,
+				[2] = -59.283912658691406,
+				[3] = 49.128555297851563,
+			},
+		},
+		[6] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 209.23387145996094,
+					[2] = -58.019699096679688,
+					[3] = 51.237937927246094,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 637,
+			pos1 = {
+				[1] = 208.84884643554688,
+				[2] = -57.096759796142578,
+				[3] = 49.307674407958984,
+			},
+			pos2 = {
+				[1] = 209.61891174316406,
+				[2] = -58.942588806152344,
+				[3] = 49.00445556640625,
+			},
+		},
+	},
+	["11be93a9-a782-5859-9bc5-9df76dce87c3"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 3.4999945163726807,
+				scale = 0.87499862909317017,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 76,
+			pos1 = {
+				[1] = 129.93203735351563,
+				[2] = -70.231109619140625,
+				[3] = 44.378383636474609,
+			},
+			pos2 = {
+				[1] = 133.20852661132813,
+				[2] = -69.00042724609375,
+				[3] = 44.260238647460938,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 3.4999945163726807,
+				scale = 0.87499862909317017,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 77,
+			pos1 = {
+				[1] = 130.24143981933594,
+				[2] = -71.054817199707031,
+				[3] = 44.354801177978516,
+			},
+			pos2 = {
+				[1] = 133.51792907714844,
+				[2] = -69.824134826660156,
+				[3] = 44.236652374267578,
+			},
+		},
+		[3] = {
+			data = {
+				flat_jump_distance = 3.4999945163726807,
+				scale = 0.87499862909317017,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 78,
+			pos1 = {
+				[1] = 130.55082702636719,
+				[2] = -71.878524780273438,
+				[3] = 44.331214904785156,
+			},
+			pos2 = {
+				[1] = 133.82731628417969,
+				[2] = -70.647842407226563,
+				[3] = 44.213069915771484,
+			},
+		},
+	},
+	["186ee4be-44bd-5f32-98ee-870da3a2fa6b"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.22921752929688,
+					[2] = 23.84538459777832,
+					[3] = 48.301097869873047,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 845,
+			pos1 = {
+				[1] = 165.41011047363281,
+				[2] = 24.418994903564453,
+				[3] = 48.308399200439453,
+			},
+			pos2 = {
+				[1] = 167.04833984375,
+				[2] = 23.271774291992188,
+				[3] = 47.19390869140625,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.80281066894531,
+					[2] = 24.664520263671875,
+					[3] = 48.301097869873047,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 846,
+			pos1 = {
+				[1] = 165.98370361328125,
+				[2] = 25.238134384155273,
+				[3] = 48.304286956787109,
+			},
+			pos2 = {
+				[1] = 167.6219482421875,
+				[2] = 24.090911865234375,
+				[3] = 47.210823059082031,
+			},
+		},
+	},
+	["b37347a4-432c-5233-a991-975da269c84c"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 205.47267150878906,
+					[2] = -50.048469543457031,
+					[3] = 47.269222259521484,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 205.70375061035156,
+					[2] = -50.491252899169922,
+					[3] = 47.269538879394531,
+				},
+				ledge_position = {
+					[1] = 205.6129150390625,
+					[2] = -50.317291259765625,
+					[3] = 47.458904266357422,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 864,
+			pos1 = {
+				[1] = 205.01020812988281,
+				[2] = -49.161834716796875,
+				[3] = 46.332576751708984,
+			},
+			pos2 = {
+				[1] = 206.16629028320313,
+				[2] = -51.377849578857422,
+				[3] = 46.265193939208984,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 204.72715759277344,
+					[2] = -50.476444244384766,
+					[3] = 47.294746398925781,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 204.94210815429688,
+					[2] = -50.888381958007813,
+					[3] = 47.294803619384766,
+				},
+				ledge_position = {
+					[1] = 204.85137939453125,
+					[2] = -50.714576721191406,
+					[3] = 47.484176635742188,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 865,
+			pos1 = {
+				[1] = 204.26470947265625,
+				[2] = -49.589809417724609,
+				[3] = 46.338825225830078,
+			},
+			pos2 = {
+				[1] = 205.40464782714844,
+				[2] = -51.774971008300781,
+				[3] = 46.305355072021484,
+			},
+		},
+		[3] = {
+			data = {
+				ledge_position1 = {
+					[1] = 203.97445678710938,
+					[2] = -50.890625,
+					[3] = 47.320224761962891,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 204.18049621582031,
+					[2] = -51.285484313964844,
+					[3] = 47.320079803466797,
+				},
+				ledge_position = {
+					[1] = 204.08985900878906,
+					[2] = -51.111862182617188,
+					[3] = 47.509449005126953,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 866,
+			pos1 = {
+				[1] = 203.51197814941406,
+				[2] = -50.003997802734375,
+				[3] = 46.336936950683594,
+			},
+			pos2 = {
+				[1] = 204.64305114746094,
+				[2] = -52.172069549560547,
+				[3] = 46.348289489746094,
+			},
+		},
+	},
+	["def5c051-6b1b-5336-88a2-b1cd5105c8ef"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 178.72090148925781,
+					[2] = -48.565937042236328,
+					[3] = 48.156745910644531,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 300,
+			pos1 = {
+				[1] = 177.80778503417969,
+				[2] = -48.973625183105469,
+				[3] = 48.198944091796875,
+			},
+			pos2 = {
+				[1] = 179.63400268554688,
+				[2] = -48.158229827880859,
+				[3] = 39.593070983886719,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.06748962402344,
+					[2] = -49.342174530029297,
+					[3] = 48.139961242675781,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 301,
+			pos1 = {
+				[1] = 178.15437316894531,
+				[2] = -49.749862670898438,
+				[3] = 48.186767578125,
+			},
+			pos2 = {
+				[1] = 179.9805908203125,
+				[2] = -48.934467315673828,
+				[3] = 39.619415283203125,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.4140625,
+					[2] = -50.118408203125,
+					[3] = 48.123176574707031,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 302,
+			pos1 = {
+				[1] = 178.50094604492188,
+				[2] = -50.526096343994141,
+				[3] = 48.174388885498047,
+			},
+			pos2 = {
+				[1] = 180.32716369628906,
+				[2] = -49.710704803466797,
+				[3] = 39.718414306640625,
+			},
+		},
+	},
+	["530e54b4-5725-542f-b951-e8dacdad346b"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 189.4232177734375,
+					[2] = -72.387138366699219,
+					[3] = 43.844757080078125,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 861,
+			pos1 = {
+				[1] = 189.92379760742188,
+				[2] = -73.252830505371094,
+				[3] = 43.805400848388672,
+			},
+			pos2 = {
+				[1] = 188.92263793945313,
+				[2] = -71.521446228027344,
+				[3] = 40.109432220458984,
+			},
+		},
+	},
+	["4a7680e3-2bbf-5386-8e03-b5ddbd028ff8"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 189.90361022949219,
+					[2] = -61.603828430175781,
+					[3] = 41.527069091796875,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 729,
+			pos1 = {
+				[1] = 190.3646240234375,
+				[2] = -62.491222381591797,
+				[3] = 41.666999816894531,
+			},
+			pos2 = {
+				[1] = 189.44261169433594,
+				[2] = -60.716434478759766,
+				[3] = 39.578845977783203,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 192.24569702148438,
+					[2] = -60.387092590332031,
+					[3] = 41.445243835449219,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 730,
+			pos1 = {
+				[1] = 192.70671081542969,
+				[2] = -61.274486541748047,
+				[3] = 41.529781341552734,
+			},
+			pos2 = {
+				[1] = 191.78468322753906,
+				[2] = -59.499698638916016,
+				[3] = 39.495628356933594,
+			},
+		},
+	},
+	["1dbfc46b-8fc9-5f47-9620-3cf6b7d42c36"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 164.26322937011719,
+					[2] = 25.395757675170898,
+					[3] = 60.145046234130859,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 857,
+			pos1 = {
+				[1] = 163.77659606933594,
+				[2] = 24.522163391113281,
+				[3] = 60.257251739501953,
+			},
+			pos2 = {
+				[1] = 164.74983215332031,
+				[2] = 26.269376754760742,
+				[3] = 59.312747955322266,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 3.4999902248382568,
+				scale = 0.87499755620956421,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 858,
+			pos1 = {
+				[1] = 163.77659606933594,
+				[2] = 24.522163391113281,
+				[3] = 60.024360656738281,
+			},
+			pos2 = {
+				[1] = 165.479736328125,
+				[2] = 27.579816818237305,
+				[3] = 59.537906646728516,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 164.76881408691406,
+					[2] = 25.11414909362793,
+					[3] = 60.595146179199219,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 859,
+			pos1 = {
+				[1] = 164.28218078613281,
+				[2] = 24.240547180175781,
+				[3] = 60.638114929199219,
+			},
+			pos2 = {
+				[1] = 165.25541687011719,
+				[2] = 25.987777709960938,
+				[3] = 58.541252136230469,
+			},
+		},
+		[4] = {
+			data = {
+				flat_jump_distance = 6.9999971389770508,
+				scale = 1.7499992847442627,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 860,
+			pos1 = {
+				[1] = 164.28218078613281,
+				[2] = 24.240547180175781,
+				[3] = 60.405136108398438,
+			},
+			pos2 = {
+				[1] = 167.68843078613281,
+				[2] = 30.355890274047852,
+				[3] = 59.799346923828125,
+			},
+		},
+	},
+	["17dfce30-4f8b-5833-a2e6-09a7bcbb3786"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 6.9999532699584961,
+				scale = 1.749988317489624,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 638,
+			pos1 = {
+				[1] = 207.49058532714844,
+				[2] = -56.966659545898438,
+				[3] = 48.665252685546875,
+			},
+			pos2 = {
+				[1] = 203.92872619628906,
+				[2] = -50.940673828125,
+				[3] = 47.344303131103516,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 6.999967098236084,
+				scale = 1.749991774559021,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 639,
+			pos1 = {
+				[1] = 208.3514404296875,
+				[2] = -56.457817077636719,
+				[3] = 48.636516571044922,
+			},
+			pos2 = {
+				[1] = 204.78956604003906,
+				[2] = -50.43182373046875,
+				[3] = 47.321117401123047,
+			},
+		},
+	},
+	["20d90459-a59d-59fd-ac44-9d342d2f12b1"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.24859619140625,
+					[2] = -46.479598999023438,
+					[3] = 46.527400970458984,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 167,
+			pos1 = {
+				[1] = 167.12425231933594,
+				[2] = -45.996669769287109,
+				[3] = 46.507854461669922,
+			},
+			pos2 = {
+				[1] = 165.37295532226563,
+				[2] = -46.962497711181641,
+				[3] = 41.200653076171875,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 166.68218994140625,
+					[2] = -47.265823364257813,
+					[3] = 46.527397155761719,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 168,
+			pos1 = {
+				[1] = 167.55784606933594,
+				[2] = -46.782894134521484,
+				[3] = 46.522125244140625,
+			},
+			pos2 = {
+				[1] = 165.80653381347656,
+				[2] = -47.748733520507813,
+				[3] = 41.104743957519531,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.11579895019531,
+					[2] = -48.052047729492188,
+					[3] = 46.527397155761719,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 169,
+			pos1 = {
+				[1] = 167.991455078125,
+				[2] = -47.569118499755859,
+				[3] = 46.538532257080078,
+			},
+			pos2 = {
+				[1] = 166.24015808105469,
+				[2] = -48.534946441650391,
+				[3] = 41.052524566650391,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.54939270019531,
+					[2] = -48.838272094726563,
+					[3] = 46.527397155761719,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 170,
+			pos1 = {
+				[1] = 168.425048828125,
+				[2] = -48.355342864990234,
+				[3] = 46.550331115722656,
+			},
+			pos2 = {
+				[1] = 166.67375183105469,
+				[2] = -49.321170806884766,
+				[3] = 41.096721649169922,
+			},
+		},
+	},
+	["32cfbbd1-7764-5f41-921a-8c517e8abd74"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 159.20883178710938,
+					[2] = -80.674980163574219,
+					[3] = 46.336578369140625,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 807,
+			pos1 = {
+				[1] = 159.8865966796875,
+				[2] = -81.410263061523438,
+				[3] = 46.219398498535156,
+			},
+			pos2 = {
+				[1] = 158.53108215332031,
+				[2] = -79.939682006835938,
+				[3] = 43.050479888916016,
+			},
+		},
+	},
+	["ed035c0d-0ba5-5c6b-8606-777a7bca3cf8"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 212.73910522460938,
+					[2] = -84.073463439941406,
+					[3] = 56.262916564941406,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 852,
+			pos1 = {
+				[1] = 211.88603210449219,
+				[2] = -84.595268249511719,
+				[3] = 56.792087554931641,
+			},
+			pos2 = {
+				[1] = 213.59223937988281,
+				[2] = -83.551666259765625,
+				[3] = 49.328754425048828,
+			},
+		},
+	},
+	["40a8d91c-e7e8-53cb-8145-20db19f8196a"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 135.28709411621094,
+					[2] = -68.226806640625,
+					[3] = 44.388008117675781,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 851,
+			pos1 = {
+				[1] = 134.38671875,
+				[2] = -68.661911010742188,
+				[3] = 44.268516540527344,
+			},
+			pos2 = {
+				[1] = 136.18746948242188,
+				[2] = -67.791702270507813,
+				[3] = 40.209796905517578,
+			},
+		},
+	},
+	["2e505b72-0671-5546-bdb0-9bb15bcc3efb"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 217.901123046875,
+					[2] = -74.135856628417969,
+					[3] = 48.783126831054688,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 849,
+			pos1 = {
+				[1] = 218.36219787597656,
+				[2] = -75.023239135742188,
+				[3] = 48.986995697021484,
+			},
+			pos2 = {
+				[1] = 217.44010925292969,
+				[2] = -73.248466491699219,
+				[3] = 45.941493988037109,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 218.62420654296875,
+					[2] = -73.760215759277344,
+					[3] = 48.757865905761719,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 850,
+			pos1 = {
+				[1] = 219.08528137207031,
+				[2] = -74.647590637207031,
+				[3] = 48.964591979980469,
+			},
+			pos2 = {
+				[1] = 218.16319274902344,
+				[2] = -72.872825622558594,
+				[3] = 45.917160034179688,
+			},
+		},
+	},
+	["358df40b-9b32-54ca-9bb9-ab5d9b1337aa"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 3.500004768371582,
+				scale = 0.87500119209289551,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 755,
+			pos1 = {
+				[1] = 167.06808471679688,
+				[2] = -86.206214904785156,
+				[3] = 44.41949462890625,
+			},
+			pos2 = {
+				[1] = 164.268798828125,
+				[2] = -88.307174682617188,
+				[3] = 43.165195465087891,
+			},
+		},
+	},
+	["bc54843a-0787-5411-9723-9ec4486fff85"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 156.52839660644531,
+					[2] = 19.918155670166016,
+					[3] = 54.347705841064453,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 155.88552856445313,
+					[2] = 20.903337478637695,
+					[3] = 54.263153076171875,
+				},
+				ledge_position = {
+					[1] = 156.10107421875,
+					[2] = 20.572990417480469,
+					[3] = 53.858547210693359,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 867,
+			pos1 = {
+				[1] = 157.07490539550781,
+				[2] = 19.080692291259766,
+				[3] = 52.583694458007813,
+			},
+			pos2 = {
+				[1] = 155.33903503417969,
+				[2] = 21.740825653076172,
+				[3] = 48.371410369873047,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 155.71160888671875,
+					[2] = 19.343725204467773,
+					[3] = 54.306777954101563,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 155.07136535644531,
+					[2] = 20.324846267700195,
+					[3] = 54.275146484375,
+				},
+				ledge_position = {
+					[1] = 155.26531982421875,
+					[2] = 20.027608871459961,
+					[3] = 53.875991821289063,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 868,
+			pos1 = {
+				[1] = 156.25811767578125,
+				[2] = 18.506267547607422,
+				[3] = 52.597187042236328,
+			},
+			pos2 = {
+				[1] = 154.52487182617188,
+				[2] = 21.162326812744141,
+				[3] = 48.367153167724609,
+			},
+		},
+		[3] = {
+			data = {
+				ledge_position1 = {
+					[1] = 154.63067626953125,
+					[2] = 19.174016952514648,
+					[3] = 53.945732116699219,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 154.27033996582031,
+					[2] = 19.7261962890625,
+					[3] = 53.869976043701172,
+				},
+				ledge_position = {
+					[1] = 154.42955017089844,
+					[2] = 19.482227325439453,
+					[3] = 53.893440246582031,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 869,
+			pos1 = {
+				[1] = 155.17716979980469,
+				[2] = 18.336557388305664,
+				[3] = 52.767421722412109,
+			},
+			pos2 = {
+				[1] = 153.72384643554688,
+				[2] = 20.563676834106445,
+				[3] = 48.370838165283203,
+			},
+		},
+	},
+	["b088d4fe-cf43-546b-8b95-549a83db8585"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 159.98175048828125,
+					[2] = -83.126228332519531,
+					[3] = 47.187274932861328,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 159.48085021972656,
+					[2] = -83.5711669921875,
+					[3] = 47.21923828125,
+				},
+				ledge_position = {
+					[1] = 159.81570434570313,
+					[2] = -83.273681640625,
+					[3] = 47.377357482910156,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 818,
+			pos1 = {
+				[1] = 160.72927856445313,
+				[2] = -82.461982727050781,
+				[3] = 46.305561065673828,
+			},
+			pos2 = {
+				[1] = 158.73330688476563,
+				[2] = -84.235366821289063,
+				[3] = 46.164272308349609,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 158.91152954101563,
+					[2] = -82.797821044921875,
+					[3] = 47.167751312255859,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 159.34518432617188,
+					[2] = -82.412544250488281,
+					[3] = 47.167709350585938,
+				},
+				ledge_position = {
+					[1] = 159.18052673339844,
+					[2] = -82.558868408203125,
+					[3] = 47.358127593994141,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 819,
+			pos1 = {
+				[1] = 158.16400146484375,
+				[2] = -83.462028503417969,
+				[3] = 46.286594390869141,
+			},
+			pos2 = {
+				[1] = 160.09272766113281,
+				[2] = -81.748306274414063,
+				[3] = 46.289287567138672,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 159.34121704101563,
+					[2] = -80.557945251464844,
+					[3] = 45.94024658203125,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 820,
+			pos1 = {
+				[1] = 159.9700927734375,
+				[2] = -81.335433959960938,
+				[3] = 46.11480712890625,
+			},
+			pos2 = {
+				[1] = 158.71234130859375,
+				[2] = -79.780441284179688,
+				[3] = 43.178619384765625,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 158.60198974609375,
+					[2] = -81.155853271484375,
+					[3] = 46.850269317626953,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 821,
+			pos1 = {
+				[1] = 159.23086547851563,
+				[2] = -81.933341979980469,
+				[3] = 46.9539794921875,
+			},
+			pos2 = {
+				[1] = 157.97311401367188,
+				[2] = -80.378349304199219,
+				[3] = 42.666194915771484,
+			},
+		},
+	},
+	["ad965252-e78b-51a9-948d-593e072826ac"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 151.99392700195313,
+					[2] = -96.408462524414063,
+					[3] = 47.235504150390625,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 955,
+			pos1 = {
+				[1] = 152.61691284179688,
+				[2] = -95.626228332519531,
+				[3] = 46.21484375,
+			},
+			pos2 = {
+				[1] = 151.37092590332031,
+				[2] = -97.190689086914063,
+				[3] = 41.958953857421875,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 151.34774780273438,
+					[2] = -95.893821716308594,
+					[3] = 47.522945404052734,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 956,
+			pos1 = {
+				[1] = 151.97074890136719,
+				[2] = -95.111587524414063,
+				[3] = 46.547393798828125,
+			},
+			pos2 = {
+				[1] = 150.72474670410156,
+				[2] = -96.676048278808594,
+				[3] = 41.959396362304688,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 150.70156860351563,
+					[2] = -95.379180908203125,
+					[3] = 47.810386657714844,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 957,
+			pos1 = {
+				[1] = 151.32456970214844,
+				[2] = -94.596946716308594,
+				[3] = 46.919914245605469,
+			},
+			pos2 = {
+				[1] = 150.07856750488281,
+				[2] = -96.161407470703125,
+				[3] = 41.953189849853516,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 148.76303100585938,
+					[2] = -93.83526611328125,
+					[3] = 48.672714233398438,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 958,
+			pos1 = {
+				[1] = 149.38604736328125,
+				[2] = -93.053031921386719,
+				[3] = 48.150730133056641,
+			},
+			pos2 = {
+				[1] = 148.14002990722656,
+				[2] = -94.61749267578125,
+				[3] = 41.981559753417969,
+			},
+		},
+	},
+	["afe81488-d1e8-533b-95ac-67ceef4691e5"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 142.70425415039063,
+					[2] = -61.585472106933594,
+					[3] = 48.976997375488281,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 369,
+			pos1 = {
+				[1] = 143.68309020996094,
+				[2] = -61.380821228027344,
+				[3] = 49.041286468505859,
+			},
+			pos2 = {
+				[1] = 141.72541809082031,
+				[2] = -61.790130615234375,
+				[3] = 40.270431518554688,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 142.90142822265625,
+					[2] = -62.528491973876953,
+					[3] = 48.977001190185547,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 370,
+			pos1 = {
+				[1] = 143.88026428222656,
+				[2] = -62.323841094970703,
+				[3] = 49.0400390625,
+			},
+			pos2 = {
+				[1] = 141.922607421875,
+				[2] = -62.733150482177734,
+				[3] = 40.251316070556641,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143.09857177734375,
+					[2] = -63.471511840820313,
+					[3] = 48.977001190185547,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 371,
+			pos1 = {
+				[1] = 144.07740783691406,
+				[2] = -63.266860961914063,
+				[3] = 49.038814544677734,
+			},
+			pos2 = {
+				[1] = 142.11973571777344,
+				[2] = -63.676166534423828,
+				[3] = 40.234649658203125,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143.29574584960938,
+					[2] = -64.414527893066406,
+					[3] = 48.977001190185547,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
 			smart_object_index = 372,
 			pos1 = {
-				[1] = 150.30471801757813,
-				[2] = -86.423583984375,
-				[3] = 41.751350402832031,
+				[1] = 144.27458190917969,
+				[2] = -64.209877014160156,
+				[3] = 49.037853240966797,
 			},
 			pos2 = {
-				[1] = 149.09170532226563,
-				[2] = -84.83343505859375,
-				[3] = 39.569843292236328,
+				[1] = 142.31690979003906,
+				[2] = -64.619178771972656,
+				[3] = 40.190727233886719,
 			},
 		},
 	},
-	["4efb84a2-3a70-5956-ae5c-67d124428a17"] = {
+	["7353f22a-b37c-5cb3-a42c-32a91ca53e1a"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = true,
+				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 165.80734252929688,
-					[2] = -25.970867156982422,
-					[3] = 44.866165161132813,
+					[1] = 214.21243286132813,
+					[2] = -88.213661193847656,
+					[3] = 56.969482421875,
 				},
-				is_on_edge = false,
+				is_on_edge = true,
 			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 156,
+			smart_object_type = "ledges",
+			smart_object_index = 532,
 			pos1 = {
-				[1] = 166.32527160644531,
-				[2] = -26.826288223266602,
-				[3] = 44.254222869873047,
+				[1] = 213.21379089355469,
+				[2] = -88.265571594238281,
+				[3] = 56.791004180908203,
 			},
 			pos2 = {
-				[1] = 165.28941345214844,
-				[2] = -25.115447998046875,
-				[3] = 43.2138671875,
+				[1] = 215.21109008789063,
+				[2] = -88.161727905273438,
+				[3] = 54.253261566162109,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 165.13681030273438,
-					[2] = -26.376865386962891,
-					[3] = 44.833110809326172,
+					[1] = 214.1605224609375,
+					[2] = -87.215011596679688,
+					[3] = 56.969482421875,
 				},
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 157,
+			smart_object_index = 533,
 			pos1 = {
-				[1] = 165.65473937988281,
-				[2] = -27.23228645324707,
-				[3] = 44.233783721923828,
+				[1] = 213.161865234375,
+				[2] = -87.266921997070313,
+				[3] = 56.792182922363281,
 			},
 			pos2 = {
-				[1] = 164.61888122558594,
-				[2] = -25.521453857421875,
-				[3] = 43.215126037597656,
+				[1] = 215.1591796875,
+				[2] = -87.163101196289063,
+				[3] = 54.686237335205078,
 			},
 		},
 	},
-	["775918d6-ea13-505f-8de2-2df6e64db47b"] = {
+	["8395a299-f839-54b4-b9cc-09579be3218e"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 197.70350646972656,
-					[2] = -56.160831451416016,
-					[3] = 40.80767822265625,
+					[1] = 157.5394287109375,
+					[2] = -85.31842041015625,
+					[3] = 44.567951202392578,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 253,
+			smart_object_index = 250,
 			pos1 = {
-				[1] = 198.16447448730469,
-				[2] = -57.048194885253906,
-				[3] = 41.389011383056641,
+				[1] = 158.29031372070313,
+				[2] = -84.657958984375,
+				[3] = 45.579444885253906,
 			},
 			pos2 = {
-				[1] = 197.24249267578125,
-				[2] = -55.2734375,
-				[3] = 40.887569427490234,
-			},
-		},
-	},
-	["57d82885-ca2d-55a7-a151-951b32a97761"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 155.1346435546875,
-					[2] = -67.404609680175781,
-					[3] = 53.258998870849609,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 642,
-			pos1 = {
-				[1] = 154.65853881835938,
-				[2] = -66.525222778320313,
-				[3] = 53.346500396728516,
-			},
-			pos2 = {
-				[1] = 155.61074829101563,
-				[2] = -68.28399658203125,
-				[3] = 50.620025634765625,
+				[1] = 156.78852844238281,
+				[2] = -85.978874206542969,
+				[3] = 41.841770172119141,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 155.8154296875,
-					[2] = -67.036026000976563,
-					[3] = 53.259002685546875,
+					[1] = 156.90621948242188,
+					[2] = -84.598480224609375,
+					[3] = 44.592617034912109,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 251,
+			pos1 = {
+				[1] = 157.6571044921875,
+				[2] = -83.938026428222656,
+				[3] = 45.62603759765625,
+			},
+			pos2 = {
+				[1] = 156.15531921386719,
+				[2] = -85.258903503417969,
+				[3] = 41.806640625,
+			},
+		},
+	},
+	["fca3bd8d-0c34-55d2-9aea-de4458ef8b7c"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 159.83755493164063,
+					[2] = -98.215980529785156,
+					[3] = 53.201343536376953,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 643,
+			smart_object_index = 838,
 			pos1 = {
-				[1] = 155.33932495117188,
-				[2] = -66.156639099121094,
-				[3] = 53.384490966796875,
+				[1] = 160.60240173339844,
+				[2] = -97.571762084960938,
+				[3] = 52.533218383789063,
 			},
 			pos2 = {
-				[1] = 156.29153442382813,
-				[2] = -67.915412902832031,
-				[3] = 44.248035430908203,
+				[1] = 159.07273864746094,
+				[2] = -98.860198974609375,
+				[3] = 42.509510040283203,
 			},
 		},
-		[3] = {
+	},
+	["fb2ce55b-58f2-599e-8158-0ecf7ae2eaf0"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 123.71949005126953,
+					[2] = -106.03386688232422,
+					[3] = 44.579025268554688,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 123.16545867919922,
+					[2] = -106.11942291259766,
+					[3] = 44.582859039306641,
+				},
+				ledge_position = {
+					[1] = 123.30426788330078,
+					[2] = -106.09799957275391,
+					[3] = 44.770858764648438,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 125,
+			pos1 = {
+				[1] = 124.707763671875,
+				[2] = -105.88116455078125,
+				[3] = 43.805011749267578,
+			},
+			pos2 = {
+				[1] = 122.17720031738281,
+				[2] = -106.27208709716797,
+				[3] = 43.456871032714844,
+			},
+		},
+	},
+	["18ef082f-b3d1-5e19-93cb-cc038e145957"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 173.3668212890625,
+					[2] = -6.7052698135375977,
+					[3] = 43.897998809814453,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 836,
+			pos1 = {
+				[1] = 173.09626770019531,
+				[2] = -5.7425765991210938,
+				[3] = 42.916656494140625,
+			},
+			pos2 = {
+				[1] = 173.63734436035156,
+				[2] = -7.6679816246032715,
+				[3] = 40.460212707519531,
+			},
+		},
+	},
+	["99b86157-f65f-5509-8576-7b390a8e062a"] = {
+		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 156.4962158203125,
-					[2] = -66.667434692382813,
-					[3] = 53.259002685546875,
+					[1] = 145.458251953125,
+					[2] = -88.760887145996094,
+					[3] = 48.597457885742188,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 644,
+			smart_object_index = 832,
 			pos1 = {
-				[1] = 156.02011108398438,
-				[2] = -65.788047790527344,
-				[3] = 53.396823883056641,
+				[1] = 144.97489929199219,
+				[2] = -87.885429382324219,
+				[3] = 48.486827850341797,
 			},
 			pos2 = {
-				[1] = 156.97232055664063,
-				[2] = -67.546821594238281,
-				[3] = 44.262554168701172,
-			},
-		},
-	},
-	["b1bfb222-e647-5584-98a3-2824f6c3c223"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 188.99520874023438,
-					[2] = -77.252456665039063,
-					[3] = 43.868019104003906,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 338,
-			pos1 = {
-				[1] = 189.86178588867188,
-				[2] = -76.753402709960938,
-				[3] = 43.913017272949219,
-			},
-			pos2 = {
-				[1] = 188.12863159179688,
-				[2] = -77.751510620117188,
-				[3] = 40.316474914550781,
+				[1] = 145.94158935546875,
+				[2] = -89.636322021484375,
+				[3] = 41.686119079589844,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 188.68385314941406,
-					[2] = -76.711830139160156,
-					[3] = 43.829135894775391,
+					[1] = 144.81591796875,
+					[2] = -89.115524291992188,
+					[3] = 47.660881042480469,
 				},
 				is_on_edge = true,
+				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 339,
+			smart_object_index = 833,
 			pos1 = {
-				[1] = 189.55043029785156,
-				[2] = -76.212776184082031,
-				[3] = 43.871158599853516,
+				[1] = 144.33258056640625,
+				[2] = -88.240058898925781,
+				[3] = 47.861522674560547,
 			},
 			pos2 = {
-				[1] = 187.81727600097656,
-				[2] = -77.210884094238281,
-				[3] = 40.294467926025391,
+				[1] = 145.29925537109375,
+				[2] = -89.990959167480469,
+				[3] = 41.682109832763672,
 			},
 		},
 		[3] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 188.37251281738281,
-					[2] = -76.17120361328125,
-					[3] = 43.790252685546875,
+					[1] = 144.173583984375,
+					[2] = -89.47015380859375,
+					[3] = 46.72430419921875,
 				},
 				is_on_edge = true,
+				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 340,
+			smart_object_index = 834,
 			pos1 = {
-				[1] = 189.23908996582031,
-				[2] = -75.672149658203125,
-				[3] = 43.8406982421875,
+				[1] = 143.69024658203125,
+				[2] = -88.594703674316406,
+				[3] = 46.943950653076172,
 			},
 			pos2 = {
-				[1] = 187.50593566894531,
-				[2] = -76.670257568359375,
-				[3] = 40.272407531738281,
+				[1] = 144.65692138671875,
+				[2] = -90.345588684082031,
+				[3] = 41.648345947265625,
+			},
+		},
+		[4] = {
+			data = {
+				flat_jump_distance = 4.5000038146972656,
+				scale = 1.1250009536743164,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 835,
+			pos1 = {
+				[1] = 143.69024658203125,
+				[2] = -88.594703674316406,
+				[3] = 46.838790893554688,
+			},
+			pos2 = {
+				[1] = 145.86521911621094,
+				[2] = -92.534187316894531,
+				[3] = 46.791156768798828,
 			},
 		},
 	},
-	["5e3a16e5-7cdf-5281-af35-12c492a2c660"] = {
+	["bf3019fd-81ce-53d1-93ad-96c99cd94665"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 173.97117614746094,
-					[2] = -40.897087097167969,
-					[3] = 41.811298370361328,
+					[1] = 216.53622436523438,
+					[2] = -64.945587158203125,
+					[3] = 51.5045166015625,
 				},
 				is_on_edge = true,
+				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 662,
+			smart_object_index = 884,
 			pos1 = {
-				[1] = 173.51536560058594,
-				[2] = -40.007011413574219,
-				[3] = 41.786125183105469,
+				[1] = 216.95564270019531,
+				[2] = -65.853401184082031,
+				[3] = 51.543170928955078,
 			},
 			pos2 = {
-				[1] = 174.42698669433594,
-				[2] = -41.787166595458984,
-				[3] = 40.683254241943359,
+				[1] = 216.11686706542969,
+				[2] = -64.037788391113281,
+				[3] = 45.720832824707031,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 174.6387939453125,
-					[2] = -40.555202484130859,
-					[3] = 41.801486968994141,
+				ledge_position1 = {
+					[1] = 218.22023010253906,
+					[2] = -64.708473205566406,
+					[3] = 52.789020538330078,
 				},
-				is_on_edge = true,
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 217.82073974609375,
+					[2] = -64.909812927246094,
+					[3] = 52.791202545166016,
+				},
+				ledge_position = {
+					[1] = 217.99186706542969,
+					[2] = -64.823486328125,
+					[3] = 52.980289459228516,
+				},
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 663,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 885,
 			pos1 = {
-				[1] = 174.1829833984375,
-				[2] = -39.665126800537109,
-				[3] = 41.776363372802734,
+				[1] = 219.11325073242188,
+				[2] = -64.258453369140625,
+				[3] = 51.969215393066406,
 			},
 			pos2 = {
-				[1] = 175.0946044921875,
-				[2] = -41.445293426513672,
-				[3] = 40.633563995361328,
+				[1] = 216.927734375,
+				[2] = -65.359916687011719,
+				[3] = 51.763771057128906,
 			},
 		},
-		[3] = {
+	},
+	["ad958f83-6227-5fd3-b095-589f79784ba0"] = {
+		[1] = {
 			data = {
 				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 175.30641174316406,
-					[2] = -40.213314056396484,
-					[3] = 41.791675567626953,
+					[1] = 152.73582458496094,
+					[2] = -70.704475402832031,
+					[3] = 54.600910186767578,
 				},
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 664,
+			smart_object_index = 580,
 			pos1 = {
-				[1] = 174.85060119628906,
-				[2] = -39.323238372802734,
-				[3] = 41.766281127929688,
+				[1] = 153.46334838867188,
+				[2] = -70.018318176269531,
+				[3] = 53.277534484863281,
 			},
 			pos2 = {
-				[1] = 175.76223754882813,
-				[2] = -41.103397369384766,
-				[3] = 40.586765289306641,
+				[1] = 152.00827026367188,
+				[2] = -71.390518188476563,
+				[3] = 50.307903289794922,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 153.37825012207031,
+					[2] = -71.385757446289063,
+					[3] = 54.35894775390625,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 581,
+			pos1 = {
+				[1] = 154.10577392578125,
+				[2] = -70.699600219726563,
+				[3] = 53.076263427734375,
+			},
+			pos2 = {
+				[1] = 152.65069580078125,
+				[2] = -72.071800231933594,
+				[3] = 49.572578430175781,
+			},
+		},
+	},
+	["1700a21e-e1a0-598d-9b06-0d4712aefb45"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.17596435546875,
+					[2] = -84.744171142578125,
+					[3] = 48.681568145751953,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 731,
+			pos1 = {
+				[1] = 179.70730590820313,
+				[2] = -85.591331481933594,
+				[3] = 49.151992797851563,
+			},
+			pos2 = {
+				[1] = 178.64462280273438,
+				[2] = -83.897010803222656,
+				[3] = 43.508296966552734,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.9864501953125,
+					[2] = -84.235832214355469,
+					[3] = 48.168392181396484,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 732,
+			pos1 = {
+				[1] = 180.51779174804688,
+				[2] = -85.082992553710938,
+				[3] = 48.619697570800781,
+			},
+			pos2 = {
+				[1] = 179.45510864257813,
+				[2] = -83.38873291015625,
+				[3] = 43.525932312011719,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 180.79693603515625,
+					[2] = -83.727493286132813,
+					[3] = 47.655216217041016,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 733,
+			pos1 = {
+				[1] = 181.32827758789063,
+				[2] = -84.574653625488281,
+				[3] = 48.085868835449219,
+			},
+			pos2 = {
+				[1] = 180.26559448242188,
+				[2] = -82.880386352539063,
+				[3] = 43.561271667480469,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 181.60740661621094,
+					[2] = -83.219161987304688,
+					[3] = 47.142040252685547,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 734,
+			pos1 = {
+				[1] = 182.13874816894531,
+				[2] = -84.066322326660156,
+				[3] = 47.550918579101563,
+			},
+			pos2 = {
+				[1] = 181.07606506347656,
+				[2] = -82.372001647949219,
+				[3] = 43.585704803466797,
+			},
+		},
+	},
+	["c5b28bb1-9c60-583a-bea6-c5c284f67e3a"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.90623474121094,
+					[2] = -89.222091674804688,
+					[3] = 44.292308807373047,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 886,
+			pos1 = {
+				[1] = 168.64846801757813,
+				[2] = -88.551948547363281,
+				[3] = 44.381343841552734,
+			},
+			pos2 = {
+				[1] = 167.16400146484375,
+				[2] = -89.892227172851563,
+				[3] = 42.439205169677734,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 167.25299072265625,
+					[2] = -88.49859619140625,
+					[3] = 44.306404113769531,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 887,
+			pos1 = {
+				[1] = 167.99522399902344,
+				[2] = -87.828453063964844,
+				[3] = 44.392055511474609,
+			},
+			pos2 = {
+				[1] = 166.51075744628906,
+				[2] = -89.168716430664063,
+				[3] = 42.379627227783203,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 165.946533203125,
+					[2] = -87.051605224609375,
+					[3] = 44.334587097167969,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 888,
+			pos1 = {
+				[1] = 166.68876647949219,
+				[2] = -86.381462097167969,
+				[3] = 44.410972595214844,
+			},
+			pos2 = {
+				[1] = 165.20429992675781,
+				[2] = -87.721748352050781,
+				[3] = 43.850688934326172,
+			},
+		},
+	},
+	["8a72f229-a362-5b9a-871b-202516504fc2"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.66455078125,
+					[2] = -4.3894233703613281,
+					[3] = 48.287097930908203,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 812,
+			pos1 = {
+				[1] = 157.37577819824219,
+				[2] = -3.6864795684814453,
+				[3] = 48.356410980224609,
+			},
+			pos2 = {
+				[1] = 155.95330810546875,
+				[2] = -5.0923843383789063,
+				[3] = 43.149589538574219,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.01602172851563,
+					[2] = -4.7450470924377441,
+					[3] = 48.287097930908203,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 813,
+			pos1 = {
+				[1] = 157.72726440429688,
+				[2] = -4.0421013832092285,
+				[3] = 48.361301422119141,
+			},
+			pos2 = {
+				[1] = 156.30477905273438,
+				[2] = -5.447998046875,
+				[3] = 43.1429443359375,
+			},
+		},
+	},
+	["994c94a6-7a79-5246-b6f1-7d49b59b430c"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 144.803955078125,
+					[2] = -83.992416381835938,
+					[3] = 48.642681121826172,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 808,
+			pos1 = {
+				[1] = 145.381591796875,
+				[2] = -84.808761596679688,
+				[3] = 48.775047302246094,
+			},
+			pos2 = {
+				[1] = 144.226318359375,
+				[2] = -83.176116943359375,
+				[3] = 39.317581176757813,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 6.5000414848327637,
+				scale = 1.6250103712081909,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 809,
+			pos1 = {
+				[1] = 145.381591796875,
+				[2] = -84.808761596679688,
+				[3] = 48.668128967285156,
+			},
+			pos2 = {
+				[1] = 141.626953125,
+				[2] = -79.502799987792969,
+				[3] = 49.205238342285156,
+			},
+		},
+		[3] = {
+			data = {
+				flat_jump_distance = 5.5000095367431641,
+				scale = 1.375002384185791,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 810,
+			pos1 = {
+				[1] = 145.88340759277344,
+				[2] = -84.453605651855469,
+				[3] = 47.792110443115234,
+			},
+			pos2 = {
+				[1] = 142.7064208984375,
+				[2] = -79.963966369628906,
+				[3] = 48.111988067626953,
+			},
+		},
+		[4] = {
+			data = {
+				flat_jump_distance = 5.000004768371582,
+				scale = 1.2500011920928955,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 811,
+			pos1 = {
+				[1] = 146.38520812988281,
+				[2] = -84.098518371582031,
+				[3] = 46.938724517822266,
+			},
+			pos2 = {
+				[1] = 143.49705505371094,
+				[2] = -80.017021179199219,
+				[3] = 47.063430786132813,
+			},
+		},
+	},
+	["afffcf97-e1b4-5251-b06b-8e5926cb84a0"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 188.14498901367188,
+					[2] = -70.506454467773438,
+					[3] = 50.96807861328125,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 806,
+			pos1 = {
+				[1] = 187.25923156738281,
+				[2] = -70.970596313476563,
+				[3] = 51.218326568603516,
+			},
+			pos2 = {
+				[1] = 189.03074645996094,
+				[2] = -70.042312622070313,
+				[3] = 46.465278625488281,
+			},
+		},
+	},
+	["e97b39b2-d116-5439-8100-36962282b715"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 3.4999556541442871,
+				scale = 0.87498891353607178,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 805,
+			pos1 = {
+				[1] = 173.86605834960938,
+				[2] = -46.499069213867188,
+				[3] = 40.564380645751953,
+			},
+			pos2 = {
+				[1] = 172.08946228027344,
+				[2] = -43.483543395996094,
+				[3] = 40.786163330078125,
+			},
+		},
+	},
+	["cdf9abc4-153d-5d14-8c3c-33ad9890e7fc"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 199.11383056640625,
+					[2] = -68.287887573242188,
+					[3] = 55.227012634277344,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 794,
+			pos1 = {
+				[1] = 199.69221496582031,
+				[2] = -69.1036376953125,
+				[3] = 55.636119842529297,
+			},
+			pos2 = {
+				[1] = 198.53543090820313,
+				[2] = -67.472137451171875,
+				[3] = 45.942737579345703,
+			},
+		},
+	},
+	["f68c4c17-852c-5f6c-98a0-0a62eae66e28"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.05442810058594,
+					[2] = -65.005752563476563,
+					[3] = 45.808914184570313,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 501,
+			pos1 = {
+				[1] = 154.92770385742188,
+				[2] = -64.0137939453125,
+				[3] = 46.696136474609375,
+			},
+			pos2 = {
+				[1] = 155.18110656738281,
+				[2] = -65.997695922851563,
+				[3] = 44.222610473632813,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 157.11860656738281,
+					[2] = -61.469036102294922,
+					[3] = 48.435497283935547,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 157.04736328125,
+					[2] = -60.891712188720703,
+					[3] = 48.437847137451172,
+				},
+				ledge_position = {
+					[1] = 157.09349060058594,
+					[2] = -61.266029357910156,
+					[3] = 48.626926422119141,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 502,
+			pos1 = {
+				[1] = 157.24104309082031,
+				[2] = -62.461483001708984,
+				[3] = 47.664043426513672,
+			},
+			pos2 = {
+				[1] = 156.92491149902344,
+				[2] = -59.899272918701172,
+				[3] = 47.439998626708984,
+			},
+		},
+		[3] = {
+			data = {
+				ledge_position1 = {
+					[1] = 156.36421203613281,
+					[2] = -61.559951782226563,
+					[3] = 48.471000671386719,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 156.29853820800781,
+					[2] = -61.027736663818359,
+					[3] = 48.473583221435547,
+				},
+				ledge_position = {
+					[1] = 156.33937072753906,
+					[2] = -61.359092712402344,
+					[3] = 48.662517547607422,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 503,
+			pos1 = {
+				[1] = 156.48664855957031,
+				[2] = -62.552398681640625,
+				[3] = 47.690093994140625,
+			},
+			pos2 = {
+				[1] = 156.17607116699219,
+				[2] = -60.035297393798828,
+				[3] = 47.495700836181641,
+			},
+		},
+		[4] = {
+			data = {
+				ledge_position1 = {
+					[1] = 155.59922790527344,
+					[2] = -61.565189361572266,
+					[3] = 48.506420135498047,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 155.53648376464844,
+					[2] = -61.056819915771484,
+					[3] = 48.509532928466797,
+				},
+				ledge_position = {
+					[1] = 155.58523559570313,
+					[2] = -61.452156066894531,
+					[3] = 48.698104858398438,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 504,
+			pos1 = {
+				[1] = 155.72166442871094,
+				[2] = -62.557636260986328,
+				[3] = 47.787498474121094,
+			},
+			pos2 = {
+				[1] = 155.41404724121094,
+				[2] = -60.064376831054688,
+				[3] = 47.439628601074219,
+			},
+		},
+		[5] = {
+			data = {
+				ledge_position1 = {
+					[1] = 154.84967041015625,
+					[2] = -61.695274353027344,
+					[3] = 48.541988372802734,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 154.78359985351563,
+					[2] = -61.159580230712891,
+					[3] = 48.545158386230469,
+				},
+				ledge_position = {
+					[1] = 154.83111572265625,
+					[2] = -61.545219421386719,
+					[3] = 48.733695983886719,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 505,
+			pos1 = {
+				[1] = 154.97210693359375,
+				[2] = -62.687725067138672,
+				[3] = 47.785202026367188,
+			},
+			pos2 = {
+				[1] = 154.66114807128906,
+				[2] = -60.167140960693359,
+				[3] = 47.486122131347656,
+			},
+		},
+		[6] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.62318420410156,
+					[2] = -61.703666687011719,
+					[3] = 48.181480407714844,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 506,
+			pos1 = {
+				[1] = 156.62538146972656,
+				[2] = -61.770565032958984,
+				[3] = 48.336940765380859,
+			},
+			pos2 = {
+				[1] = 158.62094116210938,
+				[2] = -61.636749267578125,
+				[3] = 40.872459411621094,
+			},
+		},
+		[7] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.67794799804688,
+					[2] = -62.520294189453125,
+					[3] = 47.490653991699219,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 507,
+			pos1 = {
+				[1] = 156.68016052246094,
+				[2] = -62.587192535400391,
+				[3] = 47.634620666503906,
+			},
+			pos2 = {
+				[1] = 158.67567443847656,
+				[2] = -62.453376770019531,
+				[3] = 40.928981781005859,
+			},
+		},
+	},
+	["6ace4339-159f-5833-832f-163d3c4128b9"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 148.44242858886719,
+					[2] = -63.374362945556641,
+					[3] = 45.211002349853516,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 375,
+			pos1 = {
+				[1] = 148.78955078125,
+				[2] = -64.312179565429688,
+				[3] = 45.339469909667969,
+			},
+			pos2 = {
+				[1] = 148.09530639648438,
+				[2] = -62.436542510986328,
+				[3] = 44.671436309814453,
+			},
+		},
+	},
+	["0baea052-ac9e-59e8-8333-346a500cb119"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 150.12413024902344,
+					[2] = -64.63653564453125,
+					[3] = 41.209060668945313,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 797,
+			pos1 = {
+				[1] = 150.86045837402344,
+				[2] = -65.313163757324219,
+				[3] = 41.299575805664063,
+			},
+			pos2 = {
+				[1] = 149.38780212402344,
+				[2] = -63.959903717041016,
+				[3] = 40.684162139892578,
+			},
+		},
+	},
+	["b05113ed-6009-5e7d-935d-5f33f1af2d9d"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 144.05928039550781,
+					[2] = -60.692722320556641,
+					[3] = 60.360485076904297,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 143.64341735839844,
+					[2] = -60.816543579101563,
+					[3] = 60.363117218017578,
+				},
+				ledge_position = {
+					[1] = 143.82652282714844,
+					[2] = -60.762031555175781,
+					[3] = 60.552055358886719,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 376,
+			pos1 = {
+				[1] = 145.01762390136719,
+				[2] = -60.407100677490234,
+				[3] = 59.615070343017578,
+			},
+			pos2 = {
+				[1] = 142.68507385253906,
+				[2] = -61.102119445800781,
+				[3] = 59.330970764160156,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 143.54737854003906,
+					[2] = -58.704856872558594,
+					[3] = 60.357067108154297,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 143.0579833984375,
+					[2] = -58.850650787353516,
+					[3] = 60.359470367431641,
+				},
+				ledge_position = {
+					[1] = 143.24067687988281,
+					[2] = -58.7962646484375,
+					[3] = 60.548427581787109,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 377,
+			pos1 = {
+				[1] = 144.50570678710938,
+				[2] = -58.41925048828125,
+				[3] = 59.546333312988281,
+			},
+			pos2 = {
+				[1] = 142.09963989257813,
+				[2] = -59.13623046875,
+				[3] = 59.315967559814453,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143.48785400390625,
+					[2] = -61.376068115234375,
+					[3] = 59.999977111816406,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 378,
+			pos1 = {
+				[1] = 143.21810913085938,
+				[2] = -60.413105010986328,
+				[3] = 60.077430725097656,
+			},
+			pos2 = {
+				[1] = 143.75758361816406,
+				[2] = -62.339004516601563,
+				[3] = 49.037960052490234,
+			},
+		},
+	},
+	["d98a23b8-d040-51fe-b53a-cf27e53257eb"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 184.04937744140625,
+					[2] = -63.62841796875,
+					[3] = 43.565223693847656,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 898,
+			pos1 = {
+				[1] = 184.48579406738281,
+				[2] = -64.528160095214844,
+				[3] = 44.220863342285156,
+			},
+			pos2 = {
+				[1] = 183.61299133300781,
+				[2] = -62.728656768798828,
+				[3] = 39.552219390869141,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 184.88606262207031,
+					[2] = -63.222625732421875,
+					[3] = 43.56585693359375,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 899,
+			pos1 = {
+				[1] = 185.32247924804688,
+				[2] = -64.122367858886719,
+				[3] = 44.216567993164063,
+			},
+			pos2 = {
+				[1] = 184.44967651367188,
+				[2] = -62.322864532470703,
+				[3] = 39.5670166015625,
+			},
+		},
+	},
+	["f32f36a9-7ad0-537f-8def-2be4daa266cc"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 211.53128051757813,
+					[2] = -83.325889587402344,
+					[3] = 56.869701385498047,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 798,
+			pos1 = {
+				[1] = 211.18307495117188,
+				[2] = -84.263313293457031,
+				[3] = 56.868831634521484,
+			},
+			pos2 = {
+				[1] = 211.87954711914063,
+				[2] = -82.388465881347656,
+				[3] = 49.366603851318359,
+			},
+		},
+	},
+	["415c30de-8484-505a-ac5c-644787f9b3a7"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 145.87200927734375,
+					[2] = -55.910102844238281,
+					[3] = 57.688755035400391,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 781,
+			pos1 = {
+				[1] = 144.91488647460938,
+				[2] = -56.199752807617188,
+				[3] = 58.619808197021484,
+			},
+			pos2 = {
+				[1] = 146.82913208007813,
+				[2] = -55.620441436767578,
+				[3] = 53.566497802734375,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 146.07084655761719,
+					[2] = -56.567100524902344,
+					[3] = 57.698768615722656,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 782,
+			pos1 = {
+				[1] = 145.11372375488281,
+				[2] = -56.856761932373047,
+				[3] = 58.635250091552734,
+			},
+			pos2 = {
+				[1] = 147.02796936035156,
+				[2] = -56.277439117431641,
+				[3] = 53.553928375244141,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 146.26966857910156,
+					[2] = -57.224094390869141,
+					[3] = 57.708782196044922,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 783,
+			pos1 = {
+				[1] = 145.31254577636719,
+				[2] = -57.513751983642578,
+				[3] = 58.648319244384766,
+			},
+			pos2 = {
+				[1] = 147.22679138183594,
+				[2] = -56.934432983398438,
+				[3] = 53.554088592529297,
+			},
+		},
+		[4] = {
+			data = {
+				ledge_position1 = {
+					[1] = 143.02413940429688,
+					[2] = -56.650741577148438,
+					[3] = 60.246345520019531,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.37211608886719,
+					[2] = -56.845001220703125,
+					[3] = 60.248760223388672,
+				},
+				ledge_position = {
+					[1] = 142.79006958007813,
+					[2] = -56.720512390136719,
+					[3] = 60.437705993652344,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 784,
+			pos1 = {
+				[1] = 143.98248291015625,
+				[2] = -56.365108489990234,
+				[3] = 59.447078704833984,
+			},
+			pos2 = {
+				[1] = 141.41377258300781,
+				[2] = -57.130599975585938,
+				[3] = 59.215164184570313,
+			},
+		},
+		[5] = {
+			data = {
+				ledge_position1 = {
+					[1] = 143.21923828125,
+					[2] = -57.305889129638672,
+					[3] = 60.258468627929688,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.57667541503906,
+					[2] = -57.497344970703125,
+					[3] = 60.260883331298828,
+				},
+				ledge_position = {
+					[1] = 142.98532104492188,
+					[2] = -57.3756103515625,
+					[3] = 60.4498291015625,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 785,
+			pos1 = {
+				[1] = 144.17758178710938,
+				[2] = -57.020263671875,
+				[3] = 59.453449249267578,
+			},
+			pos2 = {
+				[1] = 141.61833190917969,
+				[2] = -57.782943725585938,
+				[3] = 59.215801239013672,
+			},
+		},
+		[6] = {
+			data = {
+				ledge_position1 = {
+					[1] = 143.41432189941406,
+					[2] = -57.961044311523438,
+					[3] = 60.270587921142578,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 142.78123474121094,
+					[2] = -58.149665832519531,
+					[3] = 60.273002624511719,
+				},
+				ledge_position = {
+					[1] = 143.18057250976563,
+					[2] = -58.030712127685547,
+					[3] = 60.461948394775391,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 786,
+			pos1 = {
+				[1] = 144.37266540527344,
+				[2] = -57.675411224365234,
+				[3] = 59.460010528564453,
+			},
+			pos2 = {
+				[1] = 141.82289123535156,
+				[2] = -58.435260772705078,
+				[3] = 59.238185882568359,
+			},
+		},
+	},
+	["40389af6-bbb4-5cbb-8cee-5d3d0c0a9b0c"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 183.72592163085938,
+					[2] = -75.303176879882813,
+					[3] = 54.929225921630859,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 589,
+			pos1 = {
+				[1] = 183.23304748535156,
+				[2] = -74.433074951171875,
+				[3] = 54.983474731445313,
+			},
+			pos2 = {
+				[1] = 184.21879577636719,
+				[2] = -76.17327880859375,
+				[3] = 46.575634002685547,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 183.05862426757813,
+					[2] = -75.681175231933594,
+					[3] = 54.929229736328125,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 590,
+			pos1 = {
+				[1] = 182.56575012207031,
+				[2] = -74.811073303222656,
+				[3] = 54.983474731445313,
+			},
+			pos2 = {
+				[1] = 183.55149841308594,
+				[2] = -76.551277160644531,
+				[3] = 46.54461669921875,
+			},
+		},
+	},
+	["44393c7a-6732-52a8-946e-9c4df83b3993"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 184.60406494140625,
+					[2] = -72.930702209472656,
+					[3] = 51.165298461914063,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 780,
+			pos1 = {
+				[1] = 185.49061584472656,
+				[2] = -72.468101501464844,
+				[3] = 51.137226104736328,
+			},
+			pos2 = {
+				[1] = 183.71749877929688,
+				[2] = -73.393310546875,
+				[3] = 46.477912902832031,
+			},
+		},
+	},
+	["9345f9e6-32fc-5039-8059-7a8d7da8cfd2"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 179.57264709472656,
+					[2] = -30.527008056640625,
+					[3] = 47.906707763671875,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 779,
+			pos1 = {
+				[1] = 180.30435180664063,
+				[2] = -29.845417022705078,
+				[3] = 47.987342834472656,
+			},
+			pos2 = {
+				[1] = 178.84098815917969,
+				[2] = -31.20867919921875,
+				[3] = 46.630512237548828,
+			},
+		},
+	},
+	["cc050996-30ef-531e-b106-c932bf0f96f4"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 159.89082336425781,
+					[2] = -98.292266845703125,
+					[3] = 52.942852020263672,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 769,
+			pos1 = {
+				[1] = 160.65567016601563,
+				[2] = -97.648048400878906,
+				[3] = 52.538909912109375,
+			},
+			pos2 = {
+				[1] = 159.12600708007813,
+				[2] = -98.936485290527344,
+				[3] = 42.514850616455078,
+			},
+		},
+	},
+	["bd138500-cb26-5335-8dc7-8e442a5443cc"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 123.14093017578125,
+					[2] = -99.293678283691406,
+					[3] = 42.546825408935547,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 672,
+			pos1 = {
+				[1] = 123.25382232666016,
+				[2] = -100.28730010986328,
+				[3] = 43.116722106933594,
+			},
+			pos2 = {
+				[1] = 123.02806091308594,
+				[2] = -98.300071716308594,
+				[3] = 39.754905700683594,
+			},
+		},
+	},
+	["ad680fb9-e592-5b57-acfe-03ca5731591a"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 154.11215209960938,
+					[2] = -61.875282287597656,
+					[3] = 48.574005126953125,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 154.04010009765625,
+					[2] = -61.291130065917969,
+					[3] = 48.576465606689453,
+				},
+				ledge_position = {
+					[1] = 154.08139038085938,
+					[2] = -61.626354217529297,
+					[3] = 48.765533447265625,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 765,
+			pos1 = {
+				[1] = 154.23466491699219,
+				[2] = -62.867759704589844,
+				[3] = 47.767520904541016,
+			},
+			pos2 = {
+				[1] = 153.91766357421875,
+				[2] = -60.298679351806641,
+				[3] = 47.571121215820313,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 153.3580322265625,
+					[2] = -61.968158721923828,
+					[3] = 48.609588623046875,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 153.29122924804688,
+					[2] = -61.426826477050781,
+					[3] = 48.612197875976563,
+				},
+				ledge_position = {
+					[1] = 153.3272705078125,
+					[2] = -61.719417572021484,
+					[3] = 48.801124572753906,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 766,
+			pos1 = {
+				[1] = 153.48052978515625,
+				[2] = -62.96063232421875,
+				[3] = 47.838348388671875,
+			},
+			pos2 = {
+				[1] = 153.16880798339844,
+				[2] = -60.434375762939453,
+				[3] = 47.641864776611328,
+			},
+		},
+		[3] = {
+			data = {
+				ledge_position1 = {
+					[1] = 152.60389709472656,
+					[2] = -62.061027526855469,
+					[3] = 48.645183563232422,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 152.52909851074219,
+					[2] = -61.454959869384766,
+					[3] = 48.648151397705078,
+				},
+				ledge_position = {
+					[1] = 152.57315063476563,
+					[2] = -61.812484741210938,
+					[3] = 48.836715698242188,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 767,
+			pos1 = {
+				[1] = 152.72640991210938,
+				[2] = -63.053508758544922,
+				[3] = 47.860862731933594,
+			},
+			pos2 = {
+				[1] = 152.40666198730469,
+				[2] = -60.462509155273438,
+				[3] = 47.589439392089844,
+			},
+		},
+		[4] = {
+			data = {
+				ledge_position1 = {
+					[1] = 151.8497314453125,
+					[2] = -62.153907775878906,
+					[3] = 48.680770874023438,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 151.77615356445313,
+					[2] = -61.557460784912109,
+					[3] = 48.683761596679688,
+				},
+				ledge_position = {
+					[1] = 151.81903076171875,
+					[2] = -61.905548095703125,
+					[3] = 48.872303009033203,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 768,
+			pos1 = {
+				[1] = 151.97222900390625,
+				[2] = -63.146385192871094,
+				[3] = 47.918846130371094,
+			},
+			pos2 = {
+				[1] = 151.65373229980469,
+				[2] = -60.565013885498047,
+				[3] = 47.607673645019531,
+			},
+		},
+	},
+	["c8c3a8dd-ffbb-5639-8337-d323cd5bf78a"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 189.90701293945313,
+					[2] = -68.125572204589844,
+					[3] = 41.713027954101563,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 763,
+			pos1 = {
+				[1] = 190.78950500488281,
+				[2] = -67.655235290527344,
+				[3] = 41.763729095458984,
+			},
+			pos2 = {
+				[1] = 189.02452087402344,
+				[2] = -68.595909118652344,
+				[3] = 40.409526824951172,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 189.448486328125,
+					[2] = -67.265251159667969,
+					[3] = 41.711505889892578,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 764,
+			pos1 = {
+				[1] = 190.33097839355469,
+				[2] = -66.794914245605469,
+				[3] = 41.761795043945313,
+			},
+			pos2 = {
+				[1] = 188.56599426269531,
+				[2] = -67.735565185546875,
+				[3] = 40.344638824462891,
+			},
+		},
+	},
+	["c0938146-93f3-5c07-82e8-90a5b225fbb1"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 3.4999990463256836,
+				scale = 0.8749997615814209,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 330,
+			pos1 = {
+				[1] = 170.40711975097656,
+				[2] = -79.165931701660156,
+				[3] = 45.1922607421875,
+			},
+			pos2 = {
+				[1] = 172.5762939453125,
+				[2] = -81.912689208984375,
+				[3] = 43.446846008300781,
+			},
+		},
+	},
+	["8915cc1a-b0f0-5e34-9d6c-100b120557c8"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 136.91825866699219,
+					[2] = -69.802520751953125,
+					[3] = 48.207412719726563,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 735,
+			pos1 = {
+				[1] = 137.45838928222656,
+				[2] = -70.644149780273438,
+				[3] = 48.282051086425781,
+			},
+			pos2 = {
+				[1] = 136.37814331054688,
+				[2] = -68.960929870605469,
+				[3] = 40.263286590576172,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 137.54292297363281,
+					[2] = -69.401626586914063,
+					[3] = 47.270469665527344,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 736,
+			pos1 = {
+				[1] = 138.08305358886719,
+				[2] = -70.243255615234375,
+				[3] = 47.349342346191406,
+			},
+			pos2 = {
+				[1] = 137.0028076171875,
+				[2] = -68.560035705566406,
+				[3] = 40.268405914306641,
+			},
+		},
+	},
+	["3fa3284a-95a0-5baa-8fe7-1abba5f4407e"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 137.80892944335938,
+					[2] = -79.777565002441406,
+					[3] = 47.031513214111328,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 814,
+			pos1 = {
+				[1] = 138.72319030761719,
+				[2] = -79.372398376464844,
+				[3] = 48.043621063232422,
+			},
+			pos2 = {
+				[1] = 136.8946533203125,
+				[2] = -80.182701110839844,
+				[3] = 39.707221984863281,
+			},
+		},
+	},
+	["1b94b41e-621d-5d2e-afa1-5914c3fed199"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 3.4999542236328125,
+				scale = 0.87498855590820313,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 688,
+			pos1 = {
+				[1] = 207,
+				[2] = -68.000045776367188,
+				[3] = 50.536388397216797,
+			},
+			pos2 = {
+				[1] = 207,
+				[2] = -71.5,
+				[3] = 51.19207763671875,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 3.4999542236328125,
+				scale = 0.87498855590820313,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 689,
+			pos1 = {
+				[1] = 206.00001525878906,
+				[2] = -68.000045776367188,
+				[3] = 50.536388397216797,
+			},
+			pos2 = {
+				[1] = 206,
+				[2] = -71.5,
+				[3] = 51.19207763671875,
+			},
+		},
+	},
+	["6ef4fba6-e9b2-5bb3-83c7-efb240778652"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 142.3232421875,
+					[2] = -95.452194213867188,
+					[3] = 46.720001220703125,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 228,
+			pos1 = {
+				[1] = 143.20567321777344,
+				[2] = -94.98187255859375,
+				[3] = 46.790252685546875,
+			},
+			pos2 = {
+				[1] = 141.44075012207031,
+				[2] = -95.922508239746094,
+				[3] = 39.86773681640625,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 142.6806640625,
+					[2] = -96.122848510742188,
+					[3] = 46.720001220703125,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 229,
+			pos1 = {
+				[1] = 143.5631103515625,
+				[2] = -95.652534484863281,
+				[3] = 46.767959594726563,
+			},
+			pos2 = {
+				[1] = 141.79817199707031,
+				[2] = -96.593162536621094,
+				[3] = 39.791248321533203,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143.0380859375,
+					[2] = -96.79351806640625,
+					[3] = 46.720001220703125,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 230,
+			pos1 = {
+				[1] = 143.9205322265625,
+				[2] = -96.323196411132813,
+				[3] = 46.772357940673828,
+			},
+			pos2 = {
+				[1] = 142.15559387207031,
+				[2] = -97.263832092285156,
+				[3] = 39.704723358154297,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 143.3955078125,
+					[2] = -97.46417236328125,
+					[3] = 46.720001220703125,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 231,
+			pos1 = {
+				[1] = 144.2779541015625,
+				[2] = -96.993865966796875,
+				[3] = 46.781383514404297,
+			},
+			pos2 = {
+				[1] = 142.51301574707031,
+				[2] = -97.934486389160156,
+				[3] = 39.699066162109375,
+			},
+		},
+	},
+	["c2c145f2-f4cc-511f-a720-621a74427cb2"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 154.41899108886719,
+					[2] = -58.407848358154297,
+					[3] = 45.435791015625,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 179,
+			pos1 = {
+				[1] = 154.54533386230469,
+				[2] = -59.399833679199219,
+				[3] = 46.623546600341797,
+			},
+			pos2 = {
+				[1] = 154.29264831542969,
+				[2] = -57.415863037109375,
+				[3] = 41.979522705078125,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.17628479003906,
+					[2] = -58.3114013671875,
+					[3] = 45.409431457519531,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 180,
+			pos1 = {
+				[1] = 155.30262756347656,
+				[2] = -59.303386688232422,
+				[3] = 46.578681945800781,
+			},
+			pos2 = {
+				[1] = 155.04994201660156,
+				[2] = -57.319416046142578,
+				[3] = 41.524898529052734,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.93356323242188,
+					[2] = -58.214958190917969,
+					[3] = 45.383064270019531,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 181,
+			pos1 = {
+				[1] = 156.05990600585938,
+				[2] = -59.206943511962891,
+				[3] = 46.566818237304688,
+			},
+			pos2 = {
+				[1] = 155.8072509765625,
+				[2] = -57.22296142578125,
+				[3] = 41.271327972412109,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.69084167480469,
+					[2] = -58.118511199951172,
+					[3] = 45.356700897216797,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 182,
+			pos1 = {
+				[1] = 156.81718444824219,
+				[2] = -59.110496520996094,
+				[3] = 46.555049896240234,
+			},
+			pos2 = {
+				[1] = 156.56452941894531,
+				[2] = -57.126518249511719,
+				[3] = 41.074817657470703,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.5277099609375,
+					[2] = -60.544639587402344,
+					[3] = 48.171188354492188,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 183,
+			pos1 = {
+				[1] = 156.5369873046875,
+				[2] = -60.680339813232422,
+				[3] = 48.25274658203125,
+			},
+			pos2 = {
+				[1] = 158.51846313476563,
+				[2] = -60.408969879150391,
+				[3] = 40.658050537109375,
+			},
+		},
+		[6] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.43669128417969,
+					[2] = -59.880001068115234,
+					[3] = 47.415115356445313,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 184,
+			pos1 = {
+				[1] = 156.44595336914063,
+				[2] = -60.015701293945313,
+				[3] = 47.50726318359375,
+			},
+			pos2 = {
+				[1] = 158.42742919921875,
+				[2] = -59.744319915771484,
+				[3] = 40.608089447021484,
+			},
+		},
+		[7] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.34567260742188,
+					[2] = -59.215358734130859,
+					[3] = 46.659038543701172,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 185,
+			pos1 = {
+				[1] = 156.35494995117188,
+				[2] = -59.351058959960938,
+				[3] = 46.762687683105469,
+			},
+			pos2 = {
+				[1] = 158.33642578125,
+				[2] = -59.079669952392578,
+				[3] = 40.680606842041016,
+			},
+		},
+		[8] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.25465393066406,
+					[2] = -58.550716400146484,
+					[3] = 45.902961730957031,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 186,
+			pos1 = {
+				[1] = 156.26393127441406,
+				[2] = -58.686412811279297,
+				[3] = 46.019969940185547,
+			},
+			pos2 = {
+				[1] = 158.245361328125,
+				[2] = -58.415035247802734,
+				[3] = 40.760173797607422,
+			},
+		},
+		[9] = {
+			data = {
+				ledge_position1 = {
+					[1] = 154.85987854003906,
+					[2] = -61.582561492919922,
+					[3] = 48.628829956054688,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 154.81678771972656,
+					[2] = -61.233695983886719,
+					[3] = 48.631988525390625,
+				},
+				ledge_position = {
+					[1] = 154.83494567871094,
+					[2] = -61.381076812744141,
+					[3] = 48.820537567138672,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 187,
+			pos1 = {
+				[1] = 154.98245239257813,
+				[2] = -62.575000762939453,
+				[3] = 47.877086639404297,
+			},
+			pos2 = {
+				[1] = 154.69419860839844,
+				[2] = -60.241268157958984,
+				[3] = 47.571800231933594,
+			},
+		},
+		[10] = {
+			data = {
+				ledge_position1 = {
+					[1] = 155.6087646484375,
+					[2] = -61.441848754882813,
+					[3] = 48.605392456054688,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 155.57199096679688,
+					[2] = -61.143833160400391,
+					[3] = 48.608493804931641,
+				},
+				ledge_position = {
+					[1] = 155.5897216796875,
+					[2] = -61.287826538085938,
+					[3] = 48.797073364257813,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 188,
+			pos1 = {
+				[1] = 155.73135375976563,
+				[2] = -62.434284210205078,
+				[3] = 47.890998840332031,
+			},
+			pos2 = {
+				[1] = 155.44940185546875,
+				[2] = -60.151409149169922,
+				[3] = 47.540843963623047,
+			},
+		},
+		[11] = {
+			data = {
+				ledge_position1 = {
+					[1] = 156.37356567382813,
+					[2] = -61.429363250732422,
+					[3] = 48.582084655761719,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 156.33589172363281,
+					[2] = -61.12432861328125,
+					[3] = 48.584674835205078,
+				},
+				ledge_position = {
+					[1] = 156.34451293945313,
+					[2] = -61.194572448730469,
+					[3] = 48.773605346679688,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 189,
+			pos1 = {
+				[1] = 156.49613952636719,
+				[2] = -62.421798706054688,
+				[3] = 47.800014495849609,
+			},
+			pos2 = {
+				[1] = 156.21330261230469,
+				[2] = -60.131908416748047,
+				[3] = 47.606845855712891,
+			},
+		},
+		[12] = {
+			data = {
+				ledge_position1 = {
+					[1] = 157.12673950195313,
+					[2] = -61.323020935058594,
+					[3] = 48.558708190917969,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 157.08651733398438,
+					[2] = -60.997291564941406,
+					[3] = 48.561061859130859,
+				},
+				ledge_position = {
+					[1] = 157.09930419921875,
+					[2] = -61.101322174072266,
+					[3] = 48.750141143798828,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 190,
+			pos1 = {
+				[1] = 157.24932861328125,
+				[2] = -62.315452575683594,
+				[3] = 47.787742614746094,
+			},
+			pos2 = {
+				[1] = 156.96392822265625,
+				[2] = -60.004863739013672,
+				[3] = 47.562335968017578,
+			},
+		},
+	},
+	["e1284f43-2ff3-5c57-8d57-922e77e2aceb"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 177.80215454101563,
+					[2] = -15.629426956176758,
+					[3] = 43.883319854736328,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 900,
+			pos1 = {
+				[1] = 178.33792114257813,
+				[2] = -16.473798751831055,
+				[3] = 42.933147430419922,
+			},
+			pos2 = {
+				[1] = 177.26637268066406,
+				[2] = -14.785065650939941,
+				[3] = 40.353729248046875,
+			},
+		},
+	},
+	["d3ec5b61-c219-5b67-be7b-e7fe24bdc75c"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 173.92538452148438,
+					[2] = -27.59382438659668,
+					[3] = 53.415512084960938,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 153,
+			pos1 = {
+				[1] = 174.41383361816406,
+				[2] = -28.466388702392578,
+				[3] = 53.490161895751953,
+			},
+			pos2 = {
+				[1] = 173.43695068359375,
+				[2] = -26.721244812011719,
+				[3] = 43.124156951904297,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 174.72454833984375,
+					[2] = -27.14649772644043,
+					[3] = 53.407695770263672,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 154,
+			pos1 = {
+				[1] = 175.2130126953125,
+				[2] = -28.01905632019043,
+				[3] = 53.460704803466797,
+			},
+			pos2 = {
+				[1] = 174.23611450195313,
+				[2] = -26.273918151855469,
+				[3] = 43.118148803710938,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 175.52371215820313,
+					[2] = -26.69917106628418,
+					[3] = 53.399875640869141,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 155,
+			pos1 = {
+				[1] = 176.01217651367188,
+				[2] = -27.571737289428711,
+				[3] = 53.433525085449219,
+			},
+			pos2 = {
+				[1] = 175.0352783203125,
+				[2] = -25.826560974121094,
+				[3] = 43.129207611083984,
+			},
+		},
+	},
+	["eaee2c43-e5c8-5c11-a62e-52020d75e594"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 203.263427734375,
+					[2] = -66.517387390136719,
+					[3] = 55.86199951171875,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 126,
+			pos1 = {
+				[1] = 202.39453125,
+				[2] = -67.012420654296875,
+				[3] = 55.542522430419922,
+			},
+			pos2 = {
+				[1] = 204.13230895996094,
+				[2] = -66.022415161132813,
+				[3] = 50.911907196044922,
+			},
+		},
+	},
+	["1ef94ff5-e79a-54b5-b88e-4d2ecef594c1"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 199.32962036132813,
+					[2] = -62.170742034912109,
+					[3] = 45.796951293945313,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 740,
+			pos1 = {
+				[1] = 199.80123901367188,
+				[2] = -63.052543640136719,
+				[3] = 45.865962982177734,
+			},
+			pos2 = {
+				[1] = 198.85800170898438,
+				[2] = -61.2889404296875,
+				[3] = 41.434413909912109,
+			},
+		},
+	},
+	["42005a90-3962-587d-9c7d-b665bc2d9cb8"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 207.02166748046875,
+					[2] = -73.637100219726563,
+					[3] = 56.25067138671875,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 746,
+			pos1 = {
+				[1] = 207.53793334960938,
+				[2] = -74.49346923828125,
+				[3] = 56.271247863769531,
+			},
+			pos2 = {
+				[1] = 206.50537109375,
+				[2] = -72.780685424804688,
+				[3] = 51.190036773681641,
+			},
+		},
+	},
+	["2e83c296-65ff-517a-ba58-ec341b80f811"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 5.000007152557373,
+				scale = 1.2500017881393433,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 81,
+			pos1 = {
+				[1] = 142.75204467773438,
+				[2] = -81.891426086425781,
+				[3] = 43.058444976806641,
+			},
+			pos2 = {
+				[1] = 145.50437927246094,
+				[2] = -86.065719604492188,
+				[3] = 42.753509521484375,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 142.6751708984375,
+					[2] = -83.139923095703125,
+					[3] = 42.831756591796875,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 82,
+			pos1 = {
+				[1] = 142.12471008300781,
+				[2] = -82.305061340332031,
+				[3] = 43.041019439697266,
+			},
+			pos2 = {
+				[1] = 143.22563171386719,
+				[2] = -83.974784851074219,
+				[3] = 39.32952880859375,
+			},
+		},
+		[3] = {
+			data = {
+				flat_jump_distance = 5.000007152557373,
+				scale = 1.2500017881393433,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 83,
+			pos1 = {
+				[1] = 142.12471008300781,
+				[2] = -82.305061340332031,
+				[3] = 43.032707214355469,
+			},
+			pos2 = {
+				[1] = 144.87704467773438,
+				[2] = -86.479354858398438,
+				[3] = 42.746707916259766,
+			},
+		},
+		[4] = {
+			data = {
+				flat_jump_distance = 5.000007152557373,
+				scale = 1.2500017881393433,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 84,
+			pos1 = {
+				[1] = 141.49737548828125,
+				[2] = -82.718696594238281,
+				[3] = 43.006969451904297,
+			},
+			pos2 = {
+				[1] = 144.24971008300781,
+				[2] = -86.892990112304688,
+				[3] = 42.739902496337891,
+			},
+		},
+		[5] = {
+			data = {
+				flat_jump_distance = 8.0000152587890625,
+				scale = 2.0000038146972656,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 85,
+			pos1 = {
+				[1] = 140.87004089355469,
+				[2] = -83.13232421875,
+				[3] = 42.981235504150391,
+			},
+			pos2 = {
+				[1] = 145.2738037109375,
+				[2] = -89.811180114746094,
+				[3] = 41.685413360595703,
+			},
+		},
+	},
+	["bb733249-e535-5e29-a0db-e4ea7aecc432"] = {
+		[1] = {
+			data = {
+				ledge_position1 = {
+					[1] = 182.65754699707031,
+					[2] = -71.202568054199219,
+					[3] = 43.558719635009766,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 182.34898376464844,
+					[2] = -71.386138916015625,
+					[3] = 43.573844909667969,
+				},
+				ledge_position = {
+					[1] = 182.50494384765625,
+					[2] = -71.293365478515625,
+					[3] = 43.689319610595703,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 673,
+			pos1 = {
+				[1] = 183.5169677734375,
+				[2] = -70.691307067871094,
+				[3] = 40.268344879150391,
+			},
+			pos2 = {
+				[1] = 181.48954772949219,
+				[2] = -71.89739990234375,
+				[3] = 40.202396392822266,
+			},
+		},
+		[2] = {
+			data = {
+				ledge_position1 = {
+					[1] = 182.22311401367188,
+					[2] = -70.390815734863281,
+					[3] = 43.571773529052734,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 181.91435241699219,
+					[2] = -70.574493408203125,
+					[3] = 43.577468872070313,
+				},
+				ledge_position = {
+					[1] = 182.03469848632813,
+					[2] = -70.502891540527344,
+					[3] = 43.704380035400391,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 674,
+			pos1 = {
+				[1] = 183.08253479003906,
+				[2] = -69.879554748535156,
+				[3] = 40.356945037841797,
+			},
+			pos2 = {
+				[1] = 181.05491638183594,
+				[2] = -71.085739135742188,
+				[3] = 40.248268127441406,
 			},
 		},
 	},
@@ -20587,7 +20069,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 587,
+			smart_object_index = 598,
 			pos1 = {
 				[1] = 131.69903564453125,
 				[2] = -61.701061248779297,
@@ -20610,7 +20092,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 588,
+			smart_object_index = 599,
 			pos1 = {
 				[1] = 131.82388305664063,
 				[2] = -62.185222625732422,
@@ -20636,7 +20118,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 243,
+			smart_object_index = 242,
 			pos1 = {
 				[1] = 154.77818298339844,
 				[2] = -84.78717041015625,
@@ -20646,6 +20128,829 @@ local smart_objects = {
 				[1] = 154.3004150390625,
 				[2] = -82.8450927734375,
 				[3] = 41.886249542236328,
+			},
+		},
+	},
+	["ec112df6-289b-54d3-b16e-e3824b633e9b"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.2254638671875,
+					[2] = 32.030319213867188,
+					[3] = 56.907066345214844,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 405,
+			pos1 = {
+				[1] = 155.41629028320313,
+				[2] = 32.617881774902344,
+				[3] = 57.268810272216797,
+			},
+			pos2 = {
+				[1] = 157.03465270996094,
+				[2] = 31.442798614501953,
+				[3] = 55.842643737792969,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.79693603515625,
+					[2] = 32.817405700683594,
+					[3] = 56.898368835449219,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 406,
+			pos1 = {
+				[1] = 155.98776245117188,
+				[2] = 33.40496826171875,
+				[3] = 57.245780944824219,
+			},
+			pos2 = {
+				[1] = 157.60612487792969,
+				[2] = 32.229896545410156,
+				[3] = 55.183452606201172,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 160.79718017578125,
+					[2] = 38.326995849609375,
+					[3] = 56.837482452392578,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 407,
+			pos1 = {
+				[1] = 159.98800659179688,
+				[2] = 38.914566040039063,
+				[3] = 57.177982330322266,
+			},
+			pos2 = {
+				[1] = 161.60636901855469,
+				[2] = 37.739459991455078,
+				[3] = 52.106399536132813,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.94010925292969,
+					[2] = 39.901161193847656,
+					[3] = 56.820087432861328,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 408,
+			pos1 = {
+				[1] = 161.13092041015625,
+				[2] = 40.488723754882813,
+				[3] = 57.149101257324219,
+			},
+			pos2 = {
+				[1] = 162.74931335449219,
+				[2] = 39.313636779785156,
+				[3] = 52.002189636230469,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 162.51156616210938,
+					[2] = 40.688243865966797,
+					[3] = 56.811389923095703,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 409,
+			pos1 = {
+				[1] = 161.70237731933594,
+				[2] = 41.275810241699219,
+				[3] = 57.138580322265625,
+			},
+			pos2 = {
+				[1] = 163.32078552246094,
+				[2] = 40.100727081298828,
+				[3] = 52.202465057373047,
+			},
+		},
+		[6] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.81785583496094,
+					[2] = 45.901206970214844,
+					[3] = 57.856460571289063,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 410,
+			pos1 = {
+				[1] = 155.34138488769531,
+				[2] = 45.021980285644531,
+				[3] = 58.39337158203125,
+			},
+			pos2 = {
+				[1] = 156.2943115234375,
+				[2] = 46.780403137207031,
+				[3] = 57.250858306884766,
+			},
+		},
+		[7] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.53857421875,
+					[2] = 45.510623931884766,
+					[3] = 58.471054077148438,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 411,
+			pos1 = {
+				[1] = 156.06211853027344,
+				[2] = 44.631401062011719,
+				[3] = 58.500560760498047,
+			},
+			pos2 = {
+				[1] = 157.01502990722656,
+				[2] = 46.389820098876953,
+				[3] = 57.250858306884766,
+			},
+		},
+		[8] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 162.40827941894531,
+					[2] = 41.396736145019531,
+					[3] = 57.130252838134766,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 412,
+			pos1 = {
+				[1] = 161.80052185058594,
+				[2] = 40.602668762207031,
+				[3] = 56.860301971435547,
+			},
+			pos2 = {
+				[1] = 163.01611328125,
+				[2] = 42.190834045410156,
+				[3] = 52.202960968017578,
+			},
+		},
+		[9] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 161.34275817871094,
+					[2] = 42.212226867675781,
+					[3] = 57.9979248046875,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 413,
+			pos1 = {
+				[1] = 160.73500061035156,
+				[2] = 41.41815185546875,
+				[3] = 57.80694580078125,
+			},
+			pos2 = {
+				[1] = 161.95045471191406,
+				[2] = 43.00634765625,
+				[3] = 55.660331726074219,
+			},
+		},
+		[10] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 160.80998229980469,
+					[2] = 42.619972229003906,
+					[3] = 58.4317626953125,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 414,
+			pos1 = {
+				[1] = 160.20223999023438,
+				[2] = 41.825893402099609,
+				[3] = 58.385128021240234,
+			},
+			pos2 = {
+				[1] = 161.41769409179688,
+				[2] = 43.414093017578125,
+				[3] = 55.912040710449219,
+			},
+		},
+		[11] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 155.49900817871094,
+					[2] = 31.876274108886719,
+					[3] = 57.254974365234375,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 415,
+			pos1 = {
+				[1] = 154.99787902832031,
+				[2] = 31.010900497436523,
+				[3] = 57.059139251708984,
+			},
+			pos2 = {
+				[1] = 156.00015258789063,
+				[2] = 32.741687774658203,
+				[3] = 57.018955230712891,
+			},
+		},
+		[12] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 158.08001708984375,
+					[2] = 43.259933471679688,
+					[3] = 61.371978759765625,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 416,
+			pos1 = {
+				[1] = 158.89602661132813,
+				[2] = 42.681877136230469,
+				[3] = 59.941246032714844,
+			},
+			pos2 = {
+				[1] = 157.26406860351563,
+				[2] = 43.838054656982422,
+				[3] = 59.938507080078125,
+			},
+		},
+		[13] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 157.51123046875,
+					[2] = 42.457096099853516,
+					[3] = 61.388294219970703,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 417,
+			pos1 = {
+				[1] = 158.32723999023438,
+				[2] = 41.879043579101563,
+				[3] = 59.974048614501953,
+			},
+			pos2 = {
+				[1] = 156.69528198242188,
+				[2] = 43.035213470458984,
+				[3] = 59.958168029785156,
+			},
+		},
+		[14] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 155.80491638183594,
+					[2] = 40.048595428466797,
+					[3] = 61.437240600585938,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 418,
+			pos1 = {
+				[1] = 156.62092590332031,
+				[2] = 39.470542907714844,
+				[3] = 60.045886993408203,
+			},
+			pos2 = {
+				[1] = 154.98896789550781,
+				[2] = 40.626705169677734,
+				[3] = 59.970199584960938,
+			},
+		},
+		[15] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 155.23614501953125,
+					[2] = 39.245761871337891,
+					[3] = 61.453559875488281,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 419,
+			pos1 = {
+				[1] = 156.05215454101563,
+				[2] = 38.667705535888672,
+				[3] = 60.049728393554688,
+			},
+			pos2 = {
+				[1] = 154.42019653320313,
+				[2] = 39.823879241943359,
+				[3] = 59.965213775634766,
+			},
+		},
+		[16] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 154.66737365722656,
+					[2] = 38.442928314208984,
+					[3] = 61.469871520996094,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 420,
+			pos1 = {
+				[1] = 155.48338317871094,
+				[2] = 37.864871978759766,
+				[3] = 60.056243896484375,
+			},
+			pos2 = {
+				[1] = 153.85142517089844,
+				[2] = 39.021045684814453,
+				[3] = 59.9556884765625,
+			},
+		},
+		[17] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 154.09860229492188,
+					[2] = 37.640090942382813,
+					[3] = 61.486190795898438,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 421,
+			pos1 = {
+				[1] = 154.91461181640625,
+				[2] = 37.062030792236328,
+				[3] = 60.03668212890625,
+			},
+			pos2 = {
+				[1] = 153.28265380859375,
+				[2] = 38.218208312988281,
+				[3] = 59.973358154296875,
+			},
+		},
+		[18] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 153.52981567382813,
+					[2] = 36.837257385253906,
+					[3] = 61.502506256103516,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 422,
+			pos1 = {
+				[1] = 154.3458251953125,
+				[2] = 36.259208679199219,
+				[3] = 60.063961029052734,
+			},
+			pos2 = {
+				[1] = 152.7138671875,
+				[2] = 37.415370941162109,
+				[3] = 59.982818603515625,
+			},
+		},
+		[19] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 152.96104431152344,
+					[2] = 36.034423828125,
+					[3] = 61.518821716308594,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 423,
+			pos1 = {
+				[1] = 153.77705383300781,
+				[2] = 35.456367492675781,
+				[3] = 60.072620391845703,
+			},
+			pos2 = {
+				[1] = 152.14509582519531,
+				[2] = 36.612541198730469,
+				[3] = 59.975120544433594,
+			},
+		},
+		[20] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 152.39227294921875,
+					[2] = 35.231590270996094,
+					[3] = 61.535140991210938,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 424,
+			pos1 = {
+				[1] = 153.20828247070313,
+				[2] = 34.653530120849609,
+				[3] = 60.070796966552734,
+			},
+			pos2 = {
+				[1] = 151.57632446289063,
+				[2] = 35.809703826904297,
+				[3] = 59.973972320556641,
+			},
+		},
+		[21] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 151.823486328125,
+					[2] = 34.428756713867188,
+					[3] = 61.55145263671875,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 425,
+			pos1 = {
+				[1] = 152.63949584960938,
+				[2] = 33.850700378417969,
+				[3] = 60.033382415771484,
+			},
+			pos2 = {
+				[1] = 151.00753784179688,
+				[2] = 35.006866455078125,
+				[3] = 60.009719848632813,
+			},
+		},
+	},
+	["775918d6-ea13-505f-8de2-2df6e64db47b"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 197.70350646972656,
+					[2] = -56.160831451416016,
+					[3] = 40.80767822265625,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 252,
+			pos1 = {
+				[1] = 198.16447448730469,
+				[2] = -57.048194885253906,
+				[3] = 41.389011383056641,
+			},
+			pos2 = {
+				[1] = 197.24249267578125,
+				[2] = -55.2734375,
+				[3] = 40.887569427490234,
+			},
+		},
+	},
+	["57d82885-ca2d-55a7-a151-951b32a97761"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.1346435546875,
+					[2] = -67.404609680175781,
+					[3] = 53.258998870849609,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 666,
+			pos1 = {
+				[1] = 154.65853881835938,
+				[2] = -66.525222778320313,
+				[3] = 53.346500396728516,
+			},
+			pos2 = {
+				[1] = 155.61074829101563,
+				[2] = -68.28399658203125,
+				[3] = 50.620025634765625,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.8154296875,
+					[2] = -67.036026000976563,
+					[3] = 53.259002685546875,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 667,
+			pos1 = {
+				[1] = 155.33932495117188,
+				[2] = -66.156639099121094,
+				[3] = 53.384490966796875,
+			},
+			pos2 = {
+				[1] = 156.29153442382813,
+				[2] = -67.915412902832031,
+				[3] = 44.248035430908203,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.4962158203125,
+					[2] = -66.667434692382813,
+					[3] = 53.259002685546875,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 668,
+			pos1 = {
+				[1] = 156.02011108398438,
+				[2] = -65.788047790527344,
+				[3] = 53.396823883056641,
+			},
+			pos2 = {
+				[1] = 156.97232055664063,
+				[2] = -67.546821594238281,
+				[3] = 44.262554168701172,
+			},
+		},
+	},
+	["b1bfb222-e647-5584-98a3-2824f6c3c223"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 188.99520874023438,
+					[2] = -77.252456665039063,
+					[3] = 43.868019104003906,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 334,
+			pos1 = {
+				[1] = 189.86178588867188,
+				[2] = -76.753402709960938,
+				[3] = 43.913017272949219,
+			},
+			pos2 = {
+				[1] = 188.12863159179688,
+				[2] = -77.751510620117188,
+				[3] = 40.316474914550781,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 188.68385314941406,
+					[2] = -76.711830139160156,
+					[3] = 43.829135894775391,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 335,
+			pos1 = {
+				[1] = 189.55043029785156,
+				[2] = -76.212776184082031,
+				[3] = 43.871158599853516,
+			},
+			pos2 = {
+				[1] = 187.81727600097656,
+				[2] = -77.210884094238281,
+				[3] = 40.294467926025391,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 188.37251281738281,
+					[2] = -76.17120361328125,
+					[3] = 43.790252685546875,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 336,
+			pos1 = {
+				[1] = 189.23908996582031,
+				[2] = -75.672149658203125,
+				[3] = 43.8406982421875,
+			},
+			pos2 = {
+				[1] = 187.50593566894531,
+				[2] = -76.670257568359375,
+				[3] = 40.272407531738281,
+			},
+		},
+	},
+	["5e3a16e5-7cdf-5281-af35-12c492a2c660"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 173.97117614746094,
+					[2] = -40.897087097167969,
+					[3] = 41.811298370361328,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 675,
+			pos1 = {
+				[1] = 173.51536560058594,
+				[2] = -40.007011413574219,
+				[3] = 41.786125183105469,
+			},
+			pos2 = {
+				[1] = 174.42698669433594,
+				[2] = -41.787166595458984,
+				[3] = 40.683254241943359,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 174.6387939453125,
+					[2] = -40.555202484130859,
+					[3] = 41.801486968994141,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 676,
+			pos1 = {
+				[1] = 174.1829833984375,
+				[2] = -39.665126800537109,
+				[3] = 41.776363372802734,
+			},
+			pos2 = {
+				[1] = 175.0946044921875,
+				[2] = -41.445293426513672,
+				[3] = 40.633563995361328,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 175.30641174316406,
+					[2] = -40.213314056396484,
+					[3] = 41.791675567626953,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 677,
+			pos1 = {
+				[1] = 174.85060119628906,
+				[2] = -39.323238372802734,
+				[3] = 41.766281127929688,
+			},
+			pos2 = {
+				[1] = 175.76223754882813,
+				[2] = -41.103397369384766,
+				[3] = 40.586765289306641,
+			},
+		},
+	},
+	["6ddb8c83-3d45-5db3-8a10-a09028c39d78"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 134.52436828613281,
+					[2] = -71.047935485839844,
+					[3] = 49.156650543212891,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 226,
+			pos1 = {
+				[1] = 135.00498962402344,
+				[2] = -71.924835205078125,
+				[3] = 49.159824371337891,
+			},
+			pos2 = {
+				[1] = 134.04374694824219,
+				[2] = -70.171005249023438,
+				[3] = 44.226318359375,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 133.87626647949219,
+					[2] = -71.40313720703125,
+					[3] = 48.213996887207031,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 227,
+			pos1 = {
+				[1] = 134.35688781738281,
+				[2] = -72.280067443847656,
+				[3] = 48.277706146240234,
+			},
+			pos2 = {
+				[1] = 133.39564514160156,
+				[2] = -70.526206970214844,
+				[3] = 44.220893859863281,
+			},
+		},
+	},
+	["0e0c1ca3-a94a-48f2-be6d-47704324ebce"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 159.35536193847656,
+					[2] = -52.520233154296875,
+					[3] = 50.388980865478516,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 79,
+			pos1 = {
+				[1] = 160.2088623046875,
+				[2] = -51.999252319335938,
+				[3] = 50.212947845458984,
+			},
+			pos2 = {
+				[1] = 158.50181579589844,
+				[2] = -53.041229248046875,
+				[3] = 40.861385345458984,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 159.72393798828125,
+					[2] = -53.12408447265625,
+					[3] = 50.009666442871094,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 80,
+			pos1 = {
+				[1] = 160.57743835449219,
+				[2] = -52.603099822998047,
+				[3] = 49.794109344482422,
+			},
+			pos2 = {
+				[1] = 158.87037658691406,
+				[2] = -53.645095825195313,
+				[3] = 40.81805419921875,
 			},
 		},
 	},
@@ -20661,7 +20966,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 620,
+			smart_object_index = 624,
 			pos1 = {
 				[1] = 204.84861755371094,
 				[2] = -64.612922668457031,
@@ -20684,7 +20989,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 621,
+			smart_object_index = 625,
 			pos1 = {
 				[1] = 205.30032348632813,
 				[2] = -65.429145812988281,
@@ -20707,7 +21012,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 622,
+			smart_object_index = 626,
 			pos1 = {
 				[1] = 205.75201416015625,
 				[2] = -66.245361328125,
@@ -20733,7 +21038,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 309,
+			smart_object_index = 303,
 			pos1 = {
 				[1] = 199.81655883789063,
 				[2] = -69.783065795898438,
@@ -20757,7 +21062,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 310,
+			smart_object_index = 304,
 			pos1 = {
 				[1] = 200.56343078613281,
 				[2] = -69.338188171386719,
@@ -20781,7 +21086,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 311,
+			smart_object_index = 305,
 			pos1 = {
 				[1] = 201.31031799316406,
 				[2] = -68.893310546875,
@@ -20806,7 +21111,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 599,
+			smart_object_index = 613,
 			pos1 = {
 				[1] = 221.66276550292969,
 				[2] = -67.939224243164063,
@@ -20829,7 +21134,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 600,
+			smart_object_index = 614,
 			pos1 = {
 				[1] = 222.30203247070313,
 				[2] = -67.775154113769531,
@@ -20855,7 +21160,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 740,
+			smart_object_index = 737,
 			pos1 = {
 				[1] = 194.94943237304688,
 				[2] = -72.23846435546875,
@@ -20879,7 +21184,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 741,
+			smart_object_index = 738,
 			pos1 = {
 				[1] = 194.24418640136719,
 				[2] = -72.613487243652344,
@@ -20897,7 +21202,7 @@ local smart_objects = {
 				scale = 1.62501060962677,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 742,
+			smart_object_index = 739,
 			pos1 = {
 				[1] = 194.9307861328125,
 				[2] = -71.620895385742188,
@@ -20917,7 +21222,7 @@ local smart_objects = {
 				scale = 1.3750045299530029,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 58,
+			smart_object_index = 57,
 			pos1 = {
 				[1] = 143.15728759765625,
 				[2] = -87.793487548828125,
@@ -20930,51 +21235,51 @@ local smart_objects = {
 			},
 		},
 	},
-	["956a7986-235a-58d2-bc1f-1fcec9c10040"] = {
+	["4efb84a2-3a70-5956-ae5c-67d124428a17"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 218.72445678710938,
-					[2] = -71.079193115234375,
-					[3] = 49.915611267089844,
+					[1] = 165.80734252929688,
+					[2] = -25.970867156982422,
+					[3] = 44.866165161132813,
 				},
-				is_on_edge = true,
+				is_on_edge = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 100,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 158,
 			pos1 = {
-				[1] = 219.61158752441406,
-				[2] = -70.617713928222656,
-				[3] = 50.606128692626953,
+				[1] = 166.32527160644531,
+				[2] = -26.826288223266602,
+				[3] = 44.254222869873047,
 			},
 			pos2 = {
-				[1] = 217.83729553222656,
-				[2] = -71.540687561035156,
-				[3] = 45.900611877441406,
+				[1] = 165.28941345214844,
+				[2] = -25.115447998046875,
+				[3] = 43.2138671875,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 219.18594360351563,
-					[2] = -71.966339111328125,
-					[3] = 49.915611267089844,
+					[1] = 165.13681030273438,
+					[2] = -26.376865386962891,
+					[3] = 44.833110809326172,
 				},
-				is_on_edge = true,
+				is_on_edge = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 101,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 159,
 			pos1 = {
-				[1] = 220.07308959960938,
-				[2] = -71.504867553710938,
-				[3] = 50.61175537109375,
+				[1] = 165.65473937988281,
+				[2] = -27.23228645324707,
+				[3] = 44.233783721923828,
 			},
 			pos2 = {
-				[1] = 218.29879760742188,
-				[2] = -72.427833557128906,
-				[3] = 45.9053955078125,
+				[1] = 164.61888122558594,
+				[2] = -25.521453857421875,
+				[3] = 43.215126037597656,
 			},
 		},
 	},
@@ -20991,7 +21296,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 173,
+			smart_object_index = 175,
 			pos1 = {
 				[1] = 170.92955017089844,
 				[2] = -83.14276123046875,
@@ -21015,7 +21320,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 174,
+			smart_object_index = 176,
 			pos1 = {
 				[1] = 170.27508544921875,
 				[2] = -82.409721374511719,
@@ -21040,7 +21345,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 341,
+			smart_object_index = 337,
 			pos1 = {
 				[1] = 164.66232299804688,
 				[2] = 49.620414733886719,
@@ -21063,7 +21368,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 342,
+			smart_object_index = 338,
 			pos1 = {
 				[1] = 164.25979614257813,
 				[2] = 48.718708038330078,
@@ -21086,7 +21391,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 343,
+			smart_object_index = 339,
 			pos1 = {
 				[1] = 163.85725402832031,
 				[2] = 47.816989898681641,
@@ -21109,7 +21414,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 344,
+			smart_object_index = 340,
 			pos1 = {
 				[1] = 163.45472717285156,
 				[2] = 46.915283203125,
@@ -21134,7 +21439,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 233,
+			smart_object_index = 232,
 			pos1 = {
 				[1] = 154.667724609375,
 				[2] = -70.339492797851563,
@@ -21147,247 +21452,101 @@ local smart_objects = {
 			},
 		},
 	},
-	["7290a29a-32ce-4d17-aeb6-204061117f7b"] = {
+	["1edd97ef-be6c-5b34-a18a-3561d295257b"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 124.65536499023438,
-					[2] = -100.27164459228516,
-					[3] = 43.606861114501953,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 582,
-			pos1 = {
-				[1] = 124.92611694335938,
-				[2] = -101.23432922363281,
-				[3] = 42.983924865722656,
-			},
-			pos2 = {
-				[1] = 124.38459777832031,
-				[2] = -99.308998107910156,
-				[3] = 39.681697845458984,
-			},
-		},
-	},
-	["cc050996-30ef-531e-b106-c932bf0f96f4"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 159.89082336425781,
-					[2] = -98.292266845703125,
-					[3] = 52.942852020263672,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 175,
-			pos1 = {
-				[1] = 160.65567016601563,
-				[2] = -97.648048400878906,
-				[3] = 52.538909912109375,
-			},
-			pos2 = {
-				[1] = 159.12600708007813,
-				[2] = -98.936485290527344,
-				[3] = 42.514850616455078,
-			},
-		},
-	},
-	["ea703158-fd42-4422-9d84-1d901bbe1c5b"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 154.37640380859375,
-					[2] = 46.125160217285156,
-					[3] = 58.869361877441406,
+				ledge_position1 = {
+					[1] = 144.75762939453125,
+					[2] = -87.316947937011719,
+					[3] = 48.872032165527344,
 				},
 				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 146.16915893554688,
+					[2] = -86.054649353027344,
+					[3] = 48.863563537597656,
+				},
+				ledge_position = {
+					[1] = 145.49440002441406,
+					[2] = -86.658103942871094,
+					[3] = 49.049671173095703,
+				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 550,
+			smart_object_index = 752,
 			pos1 = {
-				[1] = 153.94316101074219,
-				[2] = 45.223846435546875,
-				[3] = 58.393085479736328,
+				[1] = 144.01222229003906,
+				[2] = -87.983535766601563,
+				[3] = 47.707069396972656,
 			},
 			pos2 = {
-				[1] = 154.80964660644531,
-				[2] = 47.026439666748047,
-				[3] = 57.250858306884766,
+				[1] = 146.91455078125,
+				[2] = -85.388053894042969,
+				[3] = 47.522575378417969,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 153.54051208496094,
-					[2] = 46.526962280273438,
-					[3] = 58.869361877441406,
+				ledge_position1 = {
+					[1] = 144.22735595703125,
+					[2] = -86.513236999511719,
+					[3] = 48.861110687255859,
 				},
 				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 145.5770263671875,
+					[2] = -85.306289672851563,
+					[3] = 48.862346649169922,
+				},
+				ledge_position = {
+					[1] = 144.85942077636719,
+					[2] = -85.94805908203125,
+					[3] = 49.048442840576172,
+				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 551,
+			smart_object_index = 753,
 			pos1 = {
-				[1] = 153.10726928710938,
-				[2] = 45.625656127929688,
-				[3] = 58.393089294433594,
+				[1] = 143.48194885253906,
+				[2] = -87.1798095703125,
+				[3] = 47.680377960205078,
 			},
 			pos2 = {
-				[1] = 153.9737548828125,
-				[2] = 47.428241729736328,
-				[3] = 57.250858306884766,
+				[1] = 146.32241821289063,
+				[2] = -84.639678955078125,
+				[3] = 47.567680358886719,
 			},
 		},
 		[3] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 152.70463562011719,
-					[2] = 46.928756713867188,
-					[3] = 58.869361877441406,
+				ledge_position1 = {
+					[1] = 143.71273803710938,
+					[2] = -85.695541381835938,
+					[3] = 48.859901428222656,
 				},
 				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 552,
-			pos1 = {
-				[1] = 152.27139282226563,
-				[2] = 46.027450561523438,
-				[3] = 58.393085479736328,
-			},
-			pos2 = {
-				[1] = 153.13787841796875,
-				[2] = 47.830036163330078,
-				[3] = 57.250862121582031,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 151.86874389648438,
-					[2] = 47.330558776855469,
-					[3] = 58.869361877441406,
+				ledge_position2 = {
+					[1] = 144.92411804199219,
+					[2] = -84.612174987792969,
+					[3] = 49.02801513671875,
 				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 553,
-			pos1 = {
-				[1] = 151.43550109863281,
-				[2] = 46.429252624511719,
-				[3] = 58.393085479736328,
-			},
-			pos2 = {
-				[1] = 152.30198669433594,
-				[2] = 48.231838226318359,
-				[3] = 57.250862121582031,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 151.03286743164063,
-					[2] = 47.732353210449219,
-					[3] = 58.869361877441406,
+					[1] = 144.22444152832031,
+					[2] = -85.238006591796875,
+					[3] = 49.047210693359375,
 				},
-				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 554,
+			smart_object_index = 754,
 			pos1 = {
-				[1] = 150.599609375,
-				[2] = 46.831039428710938,
-				[3] = 58.393089294433594,
+				[1] = 142.96733093261719,
+				[2] = -86.362129211425781,
+				[3] = 47.681915283203125,
 			},
 			pos2 = {
-				[1] = 151.46611022949219,
-				[2] = 48.633632659912109,
-				[3] = 57.250862121582031,
-			},
-		},
-	},
-	["1b94b41e-621d-5d2e-afa1-5914c3fed199"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 3.4999542236328125,
-				scale = 0.87498855590820313,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 677,
-			pos1 = {
-				[1] = 207,
-				[2] = -68.000045776367188,
-				[3] = 50.536388397216797,
-			},
-			pos2 = {
-				[1] = 207,
-				[2] = -71.5,
-				[3] = 51.19207763671875,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 3.4999542236328125,
-				scale = 0.87498855590820313,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 678,
-			pos1 = {
-				[1] = 206.00001525878906,
-				[2] = -68.000045776367188,
-				[3] = 50.536388397216797,
-			},
-			pos2 = {
-				[1] = 206,
-				[2] = -71.5,
-				[3] = 51.19207763671875,
-			},
-		},
-	},
-	["a36c2e7b-535c-5ca2-8ec2-4feb9f0a3a3b"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 7,
-				scale = 1.75,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 891,
-			pos1 = {
-				[1] = 160,
-				[2] = -24.5,
-				[3] = 45.252601623535156,
-			},
-			pos2 = {
-				[1] = 167,
-				[2] = -24.5,
-				[3] = 44.201290130615234,
-			},
-		},
-		[2] = {
-			data = {
-				flat_jump_distance = 7,
-				scale = 1.75,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 892,
-			pos1 = {
-				[1] = 160,
-				[2] = -25.5,
-				[3] = 45.724048614501953,
-			},
-			pos2 = {
-				[1] = 167,
-				[2] = -25.5,
-				[3] = 44.249351501464844,
+				[1] = 145.66950988769531,
+				[2] = -83.945564270019531,
+				[3] = 47.695960998535156,
 			},
 		},
 	},
@@ -21413,7 +21572,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 169,
+			smart_object_index = 171,
 			pos1 = {
 				[1] = 155.12745666503906,
 				[2] = -69.613121032714844,
@@ -21446,7 +21605,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 170,
+			smart_object_index = 172,
 			pos1 = {
 				[1] = 154.37226867675781,
 				[2] = -70.138694763183594,
@@ -21456,6 +21615,232 @@ local smart_objects = {
 				[1] = 152.80509948730469,
 				[2] = -67.882156372070313,
 				[3] = 44.768848419189453,
+			},
+		},
+	},
+	["ea703158-fd42-4422-9d84-1d901bbe1c5b"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 154.37640380859375,
+					[2] = 46.125160217285156,
+					[3] = 58.869361877441406,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 551,
+			pos1 = {
+				[1] = 153.94316101074219,
+				[2] = 45.223846435546875,
+				[3] = 58.393085479736328,
+			},
+			pos2 = {
+				[1] = 154.80964660644531,
+				[2] = 47.026439666748047,
+				[3] = 57.250858306884766,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 153.54051208496094,
+					[2] = 46.526962280273438,
+					[3] = 58.869361877441406,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 552,
+			pos1 = {
+				[1] = 153.10726928710938,
+				[2] = 45.625656127929688,
+				[3] = 58.393089294433594,
+			},
+			pos2 = {
+				[1] = 153.9737548828125,
+				[2] = 47.428241729736328,
+				[3] = 57.250858306884766,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 152.70463562011719,
+					[2] = 46.928756713867188,
+					[3] = 58.869361877441406,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 553,
+			pos1 = {
+				[1] = 152.27139282226563,
+				[2] = 46.027450561523438,
+				[3] = 58.393085479736328,
+			},
+			pos2 = {
+				[1] = 153.13787841796875,
+				[2] = 47.830036163330078,
+				[3] = 57.250862121582031,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 151.86874389648438,
+					[2] = 47.330558776855469,
+					[3] = 58.869361877441406,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 554,
+			pos1 = {
+				[1] = 151.43550109863281,
+				[2] = 46.429252624511719,
+				[3] = 58.393085479736328,
+			},
+			pos2 = {
+				[1] = 152.30198669433594,
+				[2] = 48.231838226318359,
+				[3] = 57.250862121582031,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 151.03286743164063,
+					[2] = 47.732353210449219,
+					[3] = 58.869361877441406,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 555,
+			pos1 = {
+				[1] = 150.599609375,
+				[2] = 46.831039428710938,
+				[3] = 58.393089294433594,
+			},
+			pos2 = {
+				[1] = 151.46611022949219,
+				[2] = 48.633632659912109,
+				[3] = 57.250862121582031,
+			},
+		},
+	},
+	["df35b3ab-cfd9-5b79-91f3-8df190eafec1"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 187.98928833007813,
+					[2] = -76.263130187988281,
+					[3] = 43.668670654296875,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 319,
+			pos1 = {
+				[1] = 187.41921997070313,
+				[2] = -75.441535949707031,
+				[3] = 43.670539855957031,
+			},
+			pos2 = {
+				[1] = 188.55935668945313,
+				[2] = -77.084724426269531,
+				[3] = 40.290084838867188,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 187.47494506835938,
+					[2] = -76.620018005371094,
+					[3] = 43.667057037353516,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 320,
+			pos1 = {
+				[1] = 186.90487670898438,
+				[2] = -75.798423767089844,
+				[3] = 43.628387451171875,
+			},
+			pos2 = {
+				[1] = 188.04501342773438,
+				[2] = -77.441612243652344,
+				[3] = 40.304073333740234,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 186.96060180664063,
+					[2] = -76.976905822753906,
+					[3] = 43.665443420410156,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 321,
+			pos1 = {
+				[1] = 186.39053344726563,
+				[2] = -76.155311584472656,
+				[3] = 43.613262176513672,
+			},
+			pos2 = {
+				[1] = 187.53067016601563,
+				[2] = -77.798500061035156,
+				[3] = 40.316905975341797,
+			},
+		},
+	},
+	["a36c2e7b-535c-5ca2-8ec2-4feb9f0a3a3b"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 7,
+				scale = 1.75,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 901,
+			pos1 = {
+				[1] = 160,
+				[2] = -24.5,
+				[3] = 45.252601623535156,
+			},
+			pos2 = {
+				[1] = 167,
+				[2] = -24.5,
+				[3] = 44.201290130615234,
+			},
+		},
+		[2] = {
+			data = {
+				flat_jump_distance = 7,
+				scale = 1.75,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 902,
+			pos1 = {
+				[1] = 160,
+				[2] = -25.5,
+				[3] = 45.724048614501953,
+			},
+			pos2 = {
+				[1] = 167,
+				[2] = -25.5,
+				[3] = 44.249351501464844,
 			},
 		},
 	},
@@ -21471,7 +21856,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 254,
+			smart_object_index = 253,
 			pos1 = {
 				[1] = 159.10116577148438,
 				[2] = -49.282512664794922,
@@ -21494,7 +21879,7 @@ local smart_objects = {
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 255,
+			smart_object_index = 254,
 			pos1 = {
 				[1] = 159.55204772949219,
 				[2] = -50.050010681152344,
@@ -21517,7 +21902,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 256,
+			smart_object_index = 255,
 			pos1 = {
 				[1] = 160.00289916992188,
 				[2] = -50.817481994628906,
@@ -21527,6 +21912,56 @@ local smart_objects = {
 				[1] = 158.27848815917969,
 				[2] = -51.830516815185547,
 				[3] = 46.611129760742188,
+			},
+		},
+	},
+	["60c2531a-66b5-5216-91bd-6b3cff3fb7e0"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 155.40582275390625,
+					[2] = -71.225257873535156,
+					[3] = 48.692169189453125,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 127,
+			pos1 = {
+				[1] = 154.83697509765625,
+				[2] = -70.402816772460938,
+				[3] = 49.616004943847656,
+			},
+			pos2 = {
+				[1] = 155.97467041015625,
+				[2] = -72.047698974609375,
+				[3] = 44.278347015380859,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.20645141601563,
+					[2] = -70.671485900878906,
+					[3] = 48.673885345458984,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 128,
+			pos1 = {
+				[1] = 155.63760375976563,
+				[2] = -69.849044799804688,
+				[3] = 49.585723876953125,
+			},
+			pos2 = {
+				[1] = 156.77529907226563,
+				[2] = -71.493927001953125,
+				[3] = 44.289318084716797,
 			},
 		},
 	},
@@ -21543,7 +21978,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 572,
+			smart_object_index = 607,
 			pos1 = {
 				[1] = 161.3170166015625,
 				[2] = -51.208896636962891,
@@ -21567,7 +22002,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 573,
+			smart_object_index = 608,
 			pos1 = {
 				[1] = 161.65290832519531,
 				[2] = -51.829887390136719,
@@ -21591,7 +22026,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 574,
+			smart_object_index = 609,
 			pos1 = {
 				[1] = 161.98881530761719,
 				[2] = -52.450897216796875,
@@ -21625,7 +22060,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 505,
+			smart_object_index = 509,
 			pos1 = {
 				[1] = 159.50981140136719,
 				[2] = -84.867988586425781,
@@ -21657,7 +22092,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 506,
+			smart_object_index = 510,
 			pos1 = {
 				[1] = 160.0946044921875,
 				[2] = -85.627609252929688,
@@ -21689,7 +22124,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 507,
+			smart_object_index = 511,
 			pos1 = {
 				[1] = 162.79415893554688,
 				[2] = -84.508026123046875,
@@ -21702,29 +22137,51 @@ local smart_objects = {
 			},
 		},
 	},
-	["d5f069e3-5495-59d6-9963-2f26e6ede577"] = {
+	["2dc7b2d8-bbf9-5438-bb19-1f7960bec498"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 180.3984375,
-					[2] = -31.985118865966797,
-					[3] = 47.231773376464844,
+					[1] = 158.12016296386719,
+					[2] = 46.689052581787109,
+					[3] = 58.842205047607422,
 				},
-				is_on_edge = true,
-				is_bidirectional = false,
+				is_on_edge = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 371,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 173,
 			pos1 = {
-				[1] = 179.66424560546875,
-				[2] = -31.306255340576172,
-				[3] = 47.289459228515625,
+				[1] = 157.18832397460938,
+				[2] = 47.051929473876953,
+				[3] = 57.250862121582031,
 			},
 			pos2 = {
-				[1] = 181.13267517089844,
-				[2] = -32.664016723632813,
-				[3] = 40.038883209228516,
+				[1] = 159.05192565917969,
+				[2] = 46.326187133789063,
+				[3] = 57.057159423828125,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 157.76983642578125,
+					[2] = 45.789413452148438,
+					[3] = 58.842205047607422,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 174,
+			pos1 = {
+				[1] = 156.83799743652344,
+				[2] = 46.152290344238281,
+				[3] = 57.250858306884766,
+			},
+			pos2 = {
+				[1] = 158.70159912109375,
+				[2] = 45.426540374755859,
+				[3] = 57.002994537353516,
 			},
 		},
 	},
@@ -21741,7 +22198,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 898,
+			smart_object_index = 906,
 			pos1 = {
 				[1] = 170.27520751953125,
 				[2] = -82.019485473632813,
@@ -21765,7 +22222,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 899,
+			smart_object_index = 907,
 			pos1 = {
 				[1] = 170.970947265625,
 				[2] = -82.702255249023438,
@@ -21783,7 +22240,7 @@ local smart_objects = {
 				scale = 1.5000061988830566,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 900,
+			smart_object_index = 908,
 			pos1 = {
 				[1] = 169.04043579101563,
 				[2] = -81.217613220214844,
@@ -21801,7 +22258,7 @@ local smart_objects = {
 				scale = 1.7500085830688477,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 901,
+			smart_object_index = 909,
 			pos1 = {
 				[1] = 169.59625244140625,
 				[2] = -80.645401000976563,
@@ -21814,51 +22271,51 @@ local smart_objects = {
 			},
 		},
 	},
-	["fe5b74b8-6b1d-52c3-b9fd-5be0e2996621"] = {
+	["30542271-4506-56fa-8d49-ba4799d73803"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 189.22357177734375,
-					[2] = -62.068344116210938,
-					[3] = 41.053367614746094,
+					[1] = 154.76216125488281,
+					[2] = 16.820777893066406,
+					[3] = 52.468154907226563,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 401,
+			smart_object_index = 478,
 			pos1 = {
-				[1] = 189.68458557128906,
-				[2] = -62.955738067626953,
-				[3] = 41.718757629394531,
+				[1] = 153.930419921875,
+				[2] = 16.265636444091797,
+				[3] = 53.019615173339844,
 			},
 			pos2 = {
-				[1] = 188.7625732421875,
-				[2] = -61.180961608886719,
-				[3] = 39.552940368652344,
+				[1] = 155.59388732910156,
+				[2] = 17.375959396362305,
+				[3] = 52.447048187255859,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 189.87843322753906,
-					[2] = -61.728137969970703,
-					[3] = 41.030490875244141,
+					[1] = 155.69648742675781,
+					[2] = 15.421034812927246,
+					[3] = 51.934078216552734,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 402,
+			smart_object_index = 479,
 			pos1 = {
-				[1] = 190.33944702148438,
-				[2] = -62.615531921386719,
-				[3] = 41.671695709228516,
+				[1] = 156.52821350097656,
+				[2] = 15.976215362548828,
+				[3] = 51.921585083007813,
 			},
 			pos2 = {
-				[1] = 189.41746520996094,
-				[2] = -60.840751647949219,
-				[3] = 39.578769683837891,
+				[1] = 154.86474609375,
+				[2] = 14.865837097167969,
+				[3] = 48.408073425292969,
 			},
 		},
 	},
@@ -21875,7 +22332,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 257,
+			smart_object_index = 256,
 			pos1 = {
 				[1] = 140.18861389160156,
 				[2] = -74.506126403808594,
@@ -21899,7 +22356,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 258,
+			smart_object_index = 257,
 			pos1 = {
 				[1] = 140.60816955566406,
 				[2] = -75.322021484375,
@@ -21923,7 +22380,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 259,
+			smart_object_index = 258,
 			pos1 = {
 				[1] = 141.02774047851563,
 				[2] = -76.137931823730469,
@@ -21947,7 +22404,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 260,
+			smart_object_index = 259,
 			pos1 = {
 				[1] = 141.44732666015625,
 				[2] = -76.953834533691406,
@@ -21971,7 +22428,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 261,
+			smart_object_index = 260,
 			pos1 = {
 				[1] = 141.86689758300781,
 				[2] = -77.769737243652344,
@@ -21996,7 +22453,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 814,
+			smart_object_index = 822,
 			pos1 = {
 				[1] = 201.75508117675781,
 				[2] = -63.879158020019531,
@@ -22019,7 +22476,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 815,
+			smart_object_index = 823,
 			pos1 = {
 				[1] = 202.20254516601563,
 				[2] = -63.656013488769531,
@@ -22042,7 +22499,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 816,
+			smart_object_index = 824,
 			pos1 = {
 				[1] = 202.64997863769531,
 				[2] = -63.432853698730469,
@@ -22055,170 +22512,175 @@ local smart_objects = {
 			},
 		},
 	},
-	["8f753e79-64f2-5b03-a7b1-2461380ed790"] = {
+	["587e85ff-7aff-5a71-a58f-f501ec3c3ef4"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 179.18222045898438,
-					[2] = -66.488372802734375,
-					[3] = 43.694683074951172,
+					[1] = 163.11663818359375,
+					[2] = -85.377815246582031,
+					[3] = 46.465190887451172,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 240,
+			smart_object_index = 508,
 			pos1 = {
-				[1] = 179.70977783203125,
-				[2] = -67.337898254394531,
-				[3] = 44.265300750732422,
+				[1] = 162.43888854980469,
+				[2] = -84.642494201660156,
+				[3] = 46.517391204833984,
 			},
 			pos2 = {
-				[1] = 178.65472412109375,
-				[2] = -65.638839721679688,
-				[3] = 39.436473846435547,
+				[1] = 163.79438781738281,
+				[2] = -86.113113403320313,
+				[3] = 43.678531646728516,
+			},
+		},
+	},
+	["0a17e2fc-d6ed-5f58-8146-1dace2af031f"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 213.74078369140625,
+					[2] = -76.424339294433594,
+					[3] = 54.769596099853516,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 534,
+			pos1 = {
+				[1] = 212.89187622070313,
+				[2] = -76.952873229980469,
+				[3] = 55.227931976318359,
+			},
+			pos2 = {
+				[1] = 214.58975219726563,
+				[2] = -75.895759582519531,
+				[3] = 49.214237213134766,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 179.97206115722656,
-					[2] = -65.9979248046875,
-					[3] = 43.680015563964844,
+					[1] = 214.246337890625,
+					[2] = -77.236312866210938,
+					[3] = 54.776432037353516,
 				},
 				is_on_edge = true,
+				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 241,
+			smart_object_index = 535,
 			pos1 = {
-				[1] = 180.49961853027344,
-				[2] = -66.847465515136719,
-				[3] = 44.260910034179688,
+				[1] = 213.3974609375,
+				[2] = -77.764839172363281,
+				[3] = 55.210395812988281,
 			},
 			pos2 = {
-				[1] = 179.44454956054688,
-				[2] = -65.148399353027344,
-				[3] = 39.426460266113281,
+				[1] = 215.09530639648438,
+				[2] = -76.707740783691406,
+				[3] = 49.168113708496094,
 			},
 		},
 		[3] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 180.76193237304688,
-					[2] = -65.507484436035156,
-					[3] = 43.665351867675781,
+					[1] = 212.23796081542969,
+					[2] = -80.111404418945313,
+					[3] = 56.086257934570313,
 				},
 				is_on_edge = true,
+				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 242,
+			smart_object_index = 536,
 			pos1 = {
-				[1] = 181.28950500488281,
-				[2] = -66.357009887695313,
-				[3] = 44.245639801025391,
+				[1] = 211.72988891601563,
+				[2] = -79.250007629394531,
+				[3] = 56.109024047851563,
 			},
 			pos2 = {
-				[1] = 180.23442077636719,
-				[2] = -64.657936096191406,
-				[3] = 39.508869171142578,
+				[1] = 212.74606323242188,
+				[2] = -80.97271728515625,
+				[3] = 49.318546295166016,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 213.02047729492188,
+					[2] = -79.649848937988281,
+					[3] = 55.720260620117188,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 537,
+			pos1 = {
+				[1] = 212.512451171875,
+				[2] = -78.788490295410156,
+				[3] = 55.724479675292969,
+			},
+			pos2 = {
+				[1] = 213.52857971191406,
+				[2] = -80.511184692382813,
+				[3] = 49.301651000976563,
+			},
+		},
+		[5] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 213.802978515625,
+					[2] = -79.188308715820313,
+					[3] = 55.354270935058594,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 538,
+			pos1 = {
+				[1] = 213.29495239257813,
+				[2] = -78.326942443847656,
+				[3] = 55.40576171875,
+			},
+			pos2 = {
+				[1] = 214.31108093261719,
+				[2] = -80.049652099609375,
+				[3] = 49.274734497070313,
 			},
 		},
 	},
-	["30542271-4506-56fa-8d49-ba4799d73803"] = {
+	["fc4e3c0e-892d-5f44-a2e8-6100107db80a"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 154.76216125488281,
-					[2] = 16.820777893066406,
-					[3] = 52.468154907226563,
+					[1] = 178.29815673828125,
+					[2] = -37.575912475585938,
+					[3] = 44.634998321533203,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 480,
+			smart_object_index = 601,
 			pos1 = {
-				[1] = 153.930419921875,
-				[2] = 16.265636444091797,
-				[3] = 53.019615173339844,
+				[1] = 178.29817199707031,
+				[2] = -36.575916290283203,
+				[3] = 44.732547760009766,
 			},
 			pos2 = {
-				[1] = 155.59388732910156,
-				[2] = 17.375959396362305,
-				[3] = 52.447048187255859,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 155.69648742675781,
-					[2] = 15.421034812927246,
-					[3] = 51.934078216552734,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 481,
-			pos1 = {
-				[1] = 156.52821350097656,
-				[2] = 15.976215362548828,
-				[3] = 51.921585083007813,
-			},
-			pos2 = {
-				[1] = 154.86474609375,
-				[2] = 14.865837097167969,
-				[3] = 48.408073425292969,
-			},
-		},
-	},
-	["fcb06fe0-5087-5f95-b3a2-6f875fea6cc9"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 203.93629455566406,
-					[2] = -64.537895202636719,
-					[3] = 51.162498474121094,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 544,
-			pos1 = {
-				[1] = 203.04039001464844,
-				[2] = -64.982192993164063,
-				[3] = 51.297393798828125,
-			},
-			pos2 = {
-				[1] = 204.83218383789063,
-				[2] = -64.093704223632813,
-				[3] = 47.679557800292969,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 204.15841674804688,
-					[2] = -64.985847473144531,
-					[3] = 51.162498474121094,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 545,
-			pos1 = {
-				[1] = 203.26252746582031,
-				[2] = -65.430145263671875,
-				[3] = 51.300247192382813,
-			},
-			pos2 = {
-				[1] = 205.0543212890625,
-				[2] = -64.541656494140625,
-				[3] = 47.690696716308594,
+				[1] = 178.29815673828125,
+				[2] = -38.575920104980469,
+				[3] = 40.363983154296875,
 			},
 		},
 	},
@@ -22235,7 +22697,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 384,
+			smart_object_index = 379,
 			pos1 = {
 				[1] = 143.23361206054688,
 				[2] = -94.402427673339844,
@@ -22259,7 +22721,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 385,
+			smart_object_index = 380,
 			pos1 = {
 				[1] = 144.02803039550781,
 				[2] = -94.107704162597656,
@@ -22283,7 +22745,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 386,
+			smart_object_index = 381,
 			pos1 = {
 				[1] = 144.82241821289063,
 				[2] = -93.81298828125,
@@ -22301,7 +22763,7 @@ local smart_objects = {
 				scale = 1.7499926090240479,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 387,
+			smart_object_index = 382,
 			pos1 = {
 				[1] = 144.82241821289063,
 				[2] = -93.81298828125,
@@ -22314,29 +22776,51 @@ local smart_objects = {
 			},
 		},
 	},
-	["42005a90-3962-587d-9c7d-b665bc2d9cb8"] = {
+	["fcb06fe0-5087-5f95-b3a2-6f875fea6cc9"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 207.02166748046875,
-					[2] = -73.637100219726563,
-					[3] = 56.25067138671875,
+					[1] = 203.93629455566406,
+					[2] = -64.537895202636719,
+					[3] = 51.162498474121094,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 383,
+			smart_object_index = 541,
 			pos1 = {
-				[1] = 207.53793334960938,
-				[2] = -74.49346923828125,
-				[3] = 56.271247863769531,
+				[1] = 203.04039001464844,
+				[2] = -64.982192993164063,
+				[3] = 51.297393798828125,
 			},
 			pos2 = {
-				[1] = 206.50537109375,
-				[2] = -72.780685424804688,
-				[3] = 51.190036773681641,
+				[1] = 204.83218383789063,
+				[2] = -64.093704223632813,
+				[3] = 47.679557800292969,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 204.15841674804688,
+					[2] = -64.985847473144531,
+					[3] = 51.162498474121094,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 542,
+			pos1 = {
+				[1] = 203.26252746582031,
+				[2] = -65.430145263671875,
+				[3] = 51.300247192382813,
+			},
+			pos2 = {
+				[1] = 205.0543212890625,
+				[2] = -64.541656494140625,
+				[3] = 47.690696716308594,
 			},
 		},
 	},
@@ -22361,7 +22845,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 812,
+			smart_object_index = 962,
 			pos1 = {
 				[1] = 162.48486328125,
 				[2] = -84.49530029296875,
@@ -22393,7 +22877,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 813,
+			smart_object_index = 963,
 			pos1 = {
 				[1] = 159.44325256347656,
 				[2] = -84.639480590820313,
@@ -22406,708 +22890,122 @@ local smart_objects = {
 			},
 		},
 	},
-	["0a17e2fc-d6ed-5f58-8146-1dace2af031f"] = {
+	["200e2074-a49a-4b32-a67f-df02e5095dcb"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 213.74078369140625,
-					[2] = -76.424339294433594,
-					[3] = 54.769596099853516,
+					[1] = 182.991943359375,
+					[2] = -83.201461791992188,
+					[3] = 50.619529724121094,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 530,
+			smart_object_index = 572,
 			pos1 = {
-				[1] = 212.89187622070313,
-				[2] = -76.952873229980469,
-				[3] = 55.227931976318359,
+				[1] = 183.86062622070313,
+				[2] = -82.706123352050781,
+				[3] = 50.709526062011719,
 			},
 			pos2 = {
-				[1] = 214.58975219726563,
-				[2] = -75.895759582519531,
-				[3] = 49.214237213134766,
+				[1] = 182.12324523925781,
+				[2] = -83.696807861328125,
+				[3] = 47.441055297851563,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 214.246337890625,
-					[2] = -77.236312866210938,
-					[3] = 54.776432037353516,
+					[1] = 183.3516845703125,
+					[2] = -83.83233642578125,
+					[3] = 50.619533538818359,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 531,
+			smart_object_index = 573,
 			pos1 = {
-				[1] = 213.3974609375,
-				[2] = -77.764839172363281,
-				[3] = 55.210395812988281,
+				[1] = 184.22035217285156,
+				[2] = -83.336997985839844,
+				[3] = 50.748481750488281,
 			},
 			pos2 = {
-				[1] = 215.09530639648438,
-				[2] = -76.707740783691406,
-				[3] = 49.168113708496094,
+				[1] = 182.48298645019531,
+				[2] = -84.327682495117188,
+				[3] = 47.474021911621094,
 			},
 		},
 		[3] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 212.23796081542969,
-					[2] = -80.111404418945313,
-					[3] = 56.086257934570313,
+					[1] = 183.71142578125,
+					[2] = -84.46319580078125,
+					[3] = 50.619533538818359,
 				},
 				is_on_edge = true,
-				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 532,
+			smart_object_index = 574,
 			pos1 = {
-				[1] = 211.72988891601563,
-				[2] = -79.250007629394531,
-				[3] = 56.109024047851563,
+				[1] = 184.58009338378906,
+				[2] = -83.967857360839844,
+				[3] = 50.785110473632813,
 			},
 			pos2 = {
-				[1] = 212.74606323242188,
-				[2] = -80.97271728515625,
-				[3] = 49.318546295166016,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 213.02047729492188,
-					[2] = -79.649848937988281,
-					[3] = 55.720260620117188,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 533,
-			pos1 = {
-				[1] = 212.512451171875,
-				[2] = -78.788490295410156,
-				[3] = 55.724479675292969,
-			},
-			pos2 = {
-				[1] = 213.52857971191406,
-				[2] = -80.511184692382813,
-				[3] = 49.301651000976563,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 213.802978515625,
-					[2] = -79.188308715820313,
-					[3] = 55.354270935058594,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 534,
-			pos1 = {
-				[1] = 213.29495239257813,
-				[2] = -78.326942443847656,
-				[3] = 55.40576171875,
-			},
-			pos2 = {
-				[1] = 214.31108093261719,
-				[2] = -80.049652099609375,
-				[3] = 49.274734497070313,
+				[1] = 182.84272766113281,
+				[2] = -84.958541870117188,
+				[3] = 47.507911682128906,
 			},
 		},
 	},
-	["60c2531a-66b5-5216-91bd-6b3cff3fb7e0"] = {
+	["318dc505-ddac-4553-9e6a-d10b923a7703"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
+				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 155.40582275390625,
-					[2] = -71.225257873535156,
-					[3] = 48.692169189453125,
+					[1] = 173.78016662597656,
+					[2] = -88.022209167480469,
+					[3] = 52.260765075683594,
 				},
-				is_on_edge = true,
-				is_bidirectional = false,
+				is_on_edge = false,
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 128,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 575,
 			pos1 = {
-				[1] = 154.83697509765625,
-				[2] = -70.402816772460938,
-				[3] = 49.616004943847656,
+				[1] = 173.13957214355469,
+				[2] = -87.25433349609375,
+				[3] = 51.490440368652344,
 			},
 			pos2 = {
-				[1] = 155.97467041015625,
-				[2] = -72.047698974609375,
-				[3] = 44.278347015380859,
+				[1] = 174.42076110839844,
+				[2] = -88.790084838867188,
+				[3] = 51.303199768066406,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.20645141601563,
-					[2] = -70.671485900878906,
-					[3] = 48.673885345458984,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 129,
-			pos1 = {
-				[1] = 155.63760375976563,
-				[2] = -69.849044799804688,
-				[3] = 49.585723876953125,
-			},
-			pos2 = {
-				[1] = 156.77529907226563,
-				[2] = -71.493927001953125,
-				[3] = 44.289318084716797,
-			},
-		},
-	},
-	["ec112df6-289b-54d3-b16e-e3824b633e9b"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.2254638671875,
-					[2] = 32.030319213867188,
-					[3] = 56.907066345214844,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 410,
-			pos1 = {
-				[1] = 155.41629028320313,
-				[2] = 32.617881774902344,
-				[3] = 57.268810272216797,
-			},
-			pos2 = {
-				[1] = 157.03465270996094,
-				[2] = 31.442798614501953,
-				[3] = 55.842643737792969,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.79693603515625,
-					[2] = 32.817405700683594,
-					[3] = 56.898368835449219,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 411,
-			pos1 = {
-				[1] = 155.98776245117188,
-				[2] = 33.40496826171875,
-				[3] = 57.245780944824219,
-			},
-			pos2 = {
-				[1] = 157.60612487792969,
-				[2] = 32.229896545410156,
-				[3] = 55.183452606201172,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 160.79718017578125,
-					[2] = 38.326995849609375,
-					[3] = 56.837482452392578,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 412,
-			pos1 = {
-				[1] = 159.98800659179688,
-				[2] = 38.914566040039063,
-				[3] = 57.177982330322266,
-			},
-			pos2 = {
-				[1] = 161.60636901855469,
-				[2] = 37.739459991455078,
-				[3] = 52.106399536132813,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 161.94010925292969,
-					[2] = 39.901161193847656,
-					[3] = 56.820087432861328,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 413,
-			pos1 = {
-				[1] = 161.13092041015625,
-				[2] = 40.488723754882813,
-				[3] = 57.149101257324219,
-			},
-			pos2 = {
-				[1] = 162.74931335449219,
-				[2] = 39.313636779785156,
-				[3] = 52.002189636230469,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 162.51156616210938,
-					[2] = 40.688243865966797,
-					[3] = 56.811389923095703,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 414,
-			pos1 = {
-				[1] = 161.70237731933594,
-				[2] = 41.275810241699219,
-				[3] = 57.138580322265625,
-			},
-			pos2 = {
-				[1] = 163.32078552246094,
-				[2] = 40.100727081298828,
-				[3] = 52.202465057373047,
-			},
-		},
-		[6] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 155.81785583496094,
-					[2] = 45.901206970214844,
-					[3] = 57.856460571289063,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 415,
-			pos1 = {
-				[1] = 155.34138488769531,
-				[2] = 45.021980285644531,
-				[3] = 58.39337158203125,
-			},
-			pos2 = {
-				[1] = 156.2943115234375,
-				[2] = 46.780403137207031,
-				[3] = 57.250858306884766,
-			},
-		},
-		[7] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 156.53857421875,
-					[2] = 45.510623931884766,
-					[3] = 58.471054077148438,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 416,
-			pos1 = {
-				[1] = 156.06211853027344,
-				[2] = 44.631401062011719,
-				[3] = 58.500560760498047,
-			},
-			pos2 = {
-				[1] = 157.01502990722656,
-				[2] = 46.389820098876953,
-				[3] = 57.250858306884766,
-			},
-		},
-		[8] = {
-			data = {
 				is_on_small_fence = true,
 				ledge_position = {
-					[1] = 162.40827941894531,
-					[2] = 41.396736145019531,
-					[3] = 57.130252838134766,
+					[1] = 173.24627685546875,
+					[2] = -88.467597961425781,
+					[3] = 52.262706756591797,
 				},
 				is_on_edge = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 417,
+			smart_object_index = 576,
 			pos1 = {
-				[1] = 161.80052185058594,
-				[2] = 40.602668762207031,
-				[3] = 56.860301971435547,
+				[1] = 172.60568237304688,
+				[2] = -87.699722290039063,
+				[3] = 51.533287048339844,
 			},
 			pos2 = {
-				[1] = 163.01611328125,
-				[2] = 42.190834045410156,
-				[3] = 52.202960968017578,
-			},
-		},
-		[9] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 161.34275817871094,
-					[2] = 42.212226867675781,
-					[3] = 57.9979248046875,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 418,
-			pos1 = {
-				[1] = 160.73500061035156,
-				[2] = 41.41815185546875,
-				[3] = 57.80694580078125,
-			},
-			pos2 = {
-				[1] = 161.95045471191406,
-				[2] = 43.00634765625,
-				[3] = 55.660331726074219,
-			},
-		},
-		[10] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 160.80998229980469,
-					[2] = 42.619972229003906,
-					[3] = 58.4317626953125,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 419,
-			pos1 = {
-				[1] = 160.20223999023438,
-				[2] = 41.825893402099609,
-				[3] = 58.385128021240234,
-			},
-			pos2 = {
-				[1] = 161.41769409179688,
-				[2] = 43.414093017578125,
-				[3] = 55.912040710449219,
-			},
-		},
-		[11] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 155.49900817871094,
-					[2] = 31.876274108886719,
-					[3] = 57.254974365234375,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 420,
-			pos1 = {
-				[1] = 154.99787902832031,
-				[2] = 31.010900497436523,
-				[3] = 57.059139251708984,
-			},
-			pos2 = {
-				[1] = 156.00015258789063,
-				[2] = 32.741687774658203,
-				[3] = 57.018955230712891,
-			},
-		},
-		[12] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 158.08001708984375,
-					[2] = 43.259933471679688,
-					[3] = 61.371978759765625,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 421,
-			pos1 = {
-				[1] = 158.89602661132813,
-				[2] = 42.681877136230469,
-				[3] = 59.941246032714844,
-			},
-			pos2 = {
-				[1] = 157.26406860351563,
-				[2] = 43.838054656982422,
-				[3] = 59.938507080078125,
-			},
-		},
-		[13] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 157.51123046875,
-					[2] = 42.457096099853516,
-					[3] = 61.388294219970703,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 422,
-			pos1 = {
-				[1] = 158.32723999023438,
-				[2] = 41.879043579101563,
-				[3] = 59.974048614501953,
-			},
-			pos2 = {
-				[1] = 156.69528198242188,
-				[2] = 43.035213470458984,
-				[3] = 59.958168029785156,
-			},
-		},
-		[14] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 155.80491638183594,
-					[2] = 40.048595428466797,
-					[3] = 61.437240600585938,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 423,
-			pos1 = {
-				[1] = 156.62092590332031,
-				[2] = 39.470542907714844,
-				[3] = 60.045886993408203,
-			},
-			pos2 = {
-				[1] = 154.98896789550781,
-				[2] = 40.626705169677734,
-				[3] = 59.970199584960938,
-			},
-		},
-		[15] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 155.23614501953125,
-					[2] = 39.245761871337891,
-					[3] = 61.453559875488281,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 424,
-			pos1 = {
-				[1] = 156.05215454101563,
-				[2] = 38.667705535888672,
-				[3] = 60.049728393554688,
-			},
-			pos2 = {
-				[1] = 154.42019653320313,
-				[2] = 39.823879241943359,
-				[3] = 59.965213775634766,
-			},
-		},
-		[16] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 154.66737365722656,
-					[2] = 38.442928314208984,
-					[3] = 61.469871520996094,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 425,
-			pos1 = {
-				[1] = 155.48338317871094,
-				[2] = 37.864871978759766,
-				[3] = 60.056243896484375,
-			},
-			pos2 = {
-				[1] = 153.85142517089844,
-				[2] = 39.021045684814453,
-				[3] = 59.9556884765625,
-			},
-		},
-		[17] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 154.09860229492188,
-					[2] = 37.640090942382813,
-					[3] = 61.486190795898438,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 426,
-			pos1 = {
-				[1] = 154.91461181640625,
-				[2] = 37.062030792236328,
-				[3] = 60.03668212890625,
-			},
-			pos2 = {
-				[1] = 153.28265380859375,
-				[2] = 38.218208312988281,
-				[3] = 59.973358154296875,
-			},
-		},
-		[18] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 153.52981567382813,
-					[2] = 36.837257385253906,
-					[3] = 61.502506256103516,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 427,
-			pos1 = {
-				[1] = 154.3458251953125,
-				[2] = 36.259208679199219,
-				[3] = 60.063961029052734,
-			},
-			pos2 = {
-				[1] = 152.7138671875,
-				[2] = 37.415370941162109,
-				[3] = 59.982818603515625,
-			},
-		},
-		[19] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 152.96104431152344,
-					[2] = 36.034423828125,
-					[3] = 61.518821716308594,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 428,
-			pos1 = {
-				[1] = 153.77705383300781,
-				[2] = 35.456367492675781,
-				[3] = 60.072620391845703,
-			},
-			pos2 = {
-				[1] = 152.14509582519531,
-				[2] = 36.612541198730469,
-				[3] = 59.975120544433594,
-			},
-		},
-		[20] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 152.39227294921875,
-					[2] = 35.231590270996094,
-					[3] = 61.535140991210938,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 429,
-			pos1 = {
-				[1] = 153.20828247070313,
-				[2] = 34.653530120849609,
-				[3] = 60.070796966552734,
-			},
-			pos2 = {
-				[1] = 151.57632446289063,
-				[2] = 35.809703826904297,
-				[3] = 59.973972320556641,
-			},
-		},
-		[21] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 151.823486328125,
-					[2] = 34.428756713867188,
-					[3] = 61.55145263671875,
-				},
-				is_on_edge = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 430,
-			pos1 = {
-				[1] = 152.63949584960938,
-				[2] = 33.850700378417969,
-				[3] = 60.033382415771484,
-			},
-			pos2 = {
-				[1] = 151.00753784179688,
-				[2] = 35.006866455078125,
-				[3] = 60.009719848632813,
-			},
-		},
-	},
-	["443e692c-27c3-543e-bae7-736b009d854c"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 160.91326904296875,
-					[2] = 21.034795761108398,
-					[3] = 59.805953979492188,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 912,
-			pos1 = {
-				[1] = 161.52561950683594,
-				[2] = 21.825387954711914,
-				[3] = 59.763454437255859,
-			},
-			pos2 = {
-				[1] = 160.30088806152344,
-				[2] = 20.244228363037109,
-				[3] = 55.214641571044922,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 161.47775268554688,
-					[2] = 20.597555160522461,
-					[3] = 60.235279083251953,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 913,
-			pos1 = {
-				[1] = 162.09011840820313,
-				[2] = 21.388143539428711,
-				[3] = 60.250530242919922,
-			},
-			pos2 = {
-				[1] = 160.8653564453125,
-				[2] = 19.806989669799805,
-				[3] = 55.18353271484375,
+				[1] = 173.88687133789063,
+				[2] = -89.2354736328125,
+				[3] = 51.338092803955078,
 			},
 		},
 	},
@@ -23123,7 +23021,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 377,
+			smart_object_index = 373,
 			pos1 = {
 				[1] = 182.89241027832031,
 				[2] = -89.533073425292969,
@@ -23146,7 +23044,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 378,
+			smart_object_index = 374,
 			pos1 = {
 				[1] = 182.04473876953125,
 				[2] = -90.025581359863281,
@@ -23159,28 +23057,198 @@ local smart_objects = {
 			},
 		},
 	},
-	["fc4e3c0e-892d-5f44-a2e8-6100107db80a"] = {
+	["443e692c-27c3-543e-bae7-736b009d854c"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 178.29815673828125,
-					[2] = -37.575912475585938,
-					[3] = 44.634998321533203,
+					[1] = 160.91326904296875,
+					[2] = 21.034795761108398,
+					[3] = 59.805953979492188,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 571,
+			smart_object_index = 918,
 			pos1 = {
-				[1] = 178.29817199707031,
-				[2] = -36.575916290283203,
-				[3] = 44.732547760009766,
+				[1] = 161.52561950683594,
+				[2] = 21.825387954711914,
+				[3] = 59.763454437255859,
 			},
 			pos2 = {
-				[1] = 178.29815673828125,
-				[2] = -38.575920104980469,
-				[3] = 40.363983154296875,
+				[1] = 160.30088806152344,
+				[2] = 20.244228363037109,
+				[3] = 55.214641571044922,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.47775268554688,
+					[2] = 20.597555160522461,
+					[3] = 60.235279083251953,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 919,
+			pos1 = {
+				[1] = 162.09011840820313,
+				[2] = 21.388143539428711,
+				[3] = 60.250530242919922,
+			},
+			pos2 = {
+				[1] = 160.8653564453125,
+				[2] = 19.806989669799805,
+				[3] = 55.18353271484375,
+			},
+		},
+	},
+	["ff4073eb-bab3-5d55-b404-79e063443bf1"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.44261169433594,
+					[2] = -91.675186157226563,
+					[3] = 58.103801727294922,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 582,
+			pos1 = {
+				[1] = 160.44612121582031,
+				[2] = -91.591712951660156,
+				[3] = 58.187282562255859,
+			},
+			pos2 = {
+				[1] = 162.43911743164063,
+				[2] = -91.758651733398438,
+				[3] = 52.060371398925781,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.50735473632813,
+					[2] = -90.902252197265625,
+					[3] = 58.064773559570313,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 583,
+			pos1 = {
+				[1] = 160.5108642578125,
+				[2] = -90.81878662109375,
+				[3] = 58.149204254150391,
+			},
+			pos2 = {
+				[1] = 162.50386047363281,
+				[2] = -90.9857177734375,
+				[3] = 51.948562622070313,
+			},
+		},
+		[3] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.57208251953125,
+					[2] = -90.12933349609375,
+					[3] = 58.025749206542969,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 584,
+			pos1 = {
+				[1] = 160.57560729980469,
+				[2] = -90.045867919921875,
+				[3] = 58.110923767089844,
+			},
+			pos2 = {
+				[1] = 162.56858825683594,
+				[2] = -90.212799072265625,
+				[3] = 51.873794555664063,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 161.63682556152344,
+					[2] = -89.356399536132813,
+					[3] = 57.986721038818359,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 585,
+			pos1 = {
+				[1] = 160.64035034179688,
+				[2] = -89.272918701171875,
+				[3] = 58.074100494384766,
+			},
+			pos2 = {
+				[1] = 162.63333129882813,
+				[2] = -89.439865112304688,
+				[3] = 51.798076629638672,
+			},
+		},
+	},
+	["0b9f1bc5-e4f1-53d3-a636-de9faed28c0c"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 157.04013061523438,
+					[2] = -69.322067260742188,
+					[3] = 49.173976898193359,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 539,
+			pos1 = {
+				[1] = 156.20950317382813,
+				[2] = -69.87890625,
+				[3] = 49.291206359863281,
+			},
+			pos2 = {
+				[1] = 157.87075805664063,
+				[2] = -68.765228271484375,
+				[3] = 44.283496856689453,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 156.5697021484375,
+					[2] = -68.620330810546875,
+					[3] = 49.827922821044922,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 540,
+			pos1 = {
+				[1] = 155.73907470703125,
+				[2] = -69.177169799804688,
+				[3] = 49.96917724609375,
+			},
+			pos2 = {
+				[1] = 157.40032958984375,
+				[2] = -68.063491821289063,
+				[3] = 44.272357940673828,
 			},
 		},
 	},
@@ -23197,7 +23265,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 575,
+			smart_object_index = 591,
 			pos1 = {
 				[1] = 177.55021667480469,
 				[2] = -53.270240783691406,
@@ -23221,7 +23289,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 576,
+			smart_object_index = 592,
 			pos1 = {
 				[1] = 177.90248107910156,
 				[2] = -54.172119140625,
@@ -23245,7 +23313,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 577,
+			smart_object_index = 593,
 			pos1 = {
 				[1] = 180.368408203125,
 				[2] = -60.485240936279297,
@@ -23269,7 +23337,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 578,
+			smart_object_index = 594,
 			pos1 = {
 				[1] = 180.72067260742188,
 				[2] = -61.387123107910156,
@@ -23293,7 +23361,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 579,
+			smart_object_index = 595,
 			pos1 = {
 				[1] = 181.07295227050781,
 				[2] = -62.289005279541016,
@@ -23316,7 +23384,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 580,
+			smart_object_index = 596,
 			pos1 = {
 				[1] = 181.42521667480469,
 				[2] = -63.190868377685547,
@@ -23339,7 +23407,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 581,
+			smart_object_index = 597,
 			pos1 = {
 				[1] = 181.77751159667969,
 				[2] = -64.092750549316406,
@@ -23364,7 +23432,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 312,
+			smart_object_index = 306,
 			pos1 = {
 				[1] = 161.85646057128906,
 				[2] = 2.8338918685913086,
@@ -23387,7 +23455,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 313,
+			smart_object_index = 307,
 			pos1 = {
 				[1] = 162.22200012207031,
 				[2] = 3.4534006118774414,
@@ -23410,7 +23478,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 314,
+			smart_object_index = 308,
 			pos1 = {
 				[1] = 162.58755493164063,
 				[2] = 4.0729002952575684,
@@ -23433,7 +23501,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 315,
+			smart_object_index = 309,
 			pos1 = {
 				[1] = 162.95309448242188,
 				[2] = 4.6924095153808594,
@@ -23443,124 +23511,6 @@ local smart_objects = {
 				[1] = 164.67558288574219,
 				[2] = 3.676025390625,
 				[3] = 43.131591796875,
-			},
-		},
-	},
-	["ff4073eb-bab3-5d55-b404-79e063443bf1"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 161.44261169433594,
-					[2] = -91.675186157226563,
-					[3] = 58.103801727294922,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 595,
-			pos1 = {
-				[1] = 160.44612121582031,
-				[2] = -91.591712951660156,
-				[3] = 58.187282562255859,
-			},
-			pos2 = {
-				[1] = 162.43911743164063,
-				[2] = -91.758651733398438,
-				[3] = 52.060371398925781,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 161.50735473632813,
-					[2] = -90.902252197265625,
-					[3] = 58.064773559570313,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 596,
-			pos1 = {
-				[1] = 160.5108642578125,
-				[2] = -90.81878662109375,
-				[3] = 58.149204254150391,
-			},
-			pos2 = {
-				[1] = 162.50386047363281,
-				[2] = -90.9857177734375,
-				[3] = 51.948562622070313,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 161.57208251953125,
-					[2] = -90.12933349609375,
-					[3] = 58.025749206542969,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 597,
-			pos1 = {
-				[1] = 160.57560729980469,
-				[2] = -90.045867919921875,
-				[3] = 58.110923767089844,
-			},
-			pos2 = {
-				[1] = 162.56858825683594,
-				[2] = -90.212799072265625,
-				[3] = 51.873794555664063,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 161.63682556152344,
-					[2] = -89.356399536132813,
-					[3] = 57.986721038818359,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 598,
-			pos1 = {
-				[1] = 160.64035034179688,
-				[2] = -89.272918701171875,
-				[3] = 58.074100494384766,
-			},
-			pos2 = {
-				[1] = 162.63333129882813,
-				[2] = -89.439865112304688,
-				[3] = 51.798076629638672,
-			},
-		},
-	},
-	["34d94b7f-b5c7-5d5f-9576-d694aca62a06"] = {
-		[1] = {
-			data = {
-				flat_jump_distance = 6.9999842643737793,
-				scale = 1.7499960660934448,
-			},
-			smart_object_type = "jumps",
-			smart_object_index = 956,
-			pos1 = {
-				[1] = 171.22526550292969,
-				[2] = -61.324432373046875,
-				[3] = 38.588798522949219,
-			},
-			pos2 = {
-				[1] = 175.69406127929688,
-				[2] = -66.712348937988281,
-				[3] = 39.394252777099609,
 			},
 		},
 	},
@@ -23577,7 +23527,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 602,
+			smart_object_index = 600,
 			pos1 = {
 				[1] = 164.98561096191406,
 				[2] = -74.463157653808594,
@@ -23587,6 +23537,74 @@ local smart_objects = {
 				[1] = 166.83702087402344,
 				[2] = -75.219642639160156,
 				[3] = 46.418418884277344,
+			},
+		},
+	},
+	["34d94b7f-b5c7-5d5f-9576-d694aca62a06"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 6.9999842643737793,
+				scale = 1.7499960660934448,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 936,
+			pos1 = {
+				[1] = 171.22526550292969,
+				[2] = -61.324432373046875,
+				[3] = 38.588798522949219,
+			},
+			pos2 = {
+				[1] = 175.69406127929688,
+				[2] = -66.712348937988281,
+				[3] = 39.394252777099609,
+			},
+		},
+	},
+	["956a7986-235a-58d2-bc1f-1fcec9c10040"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 218.72445678710938,
+					[2] = -71.079193115234375,
+					[3] = 49.915611267089844,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 99,
+			pos1 = {
+				[1] = 219.61158752441406,
+				[2] = -70.617713928222656,
+				[3] = 50.606128692626953,
+			},
+			pos2 = {
+				[1] = 217.83729553222656,
+				[2] = -71.540687561035156,
+				[3] = 45.900611877441406,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 219.18594360351563,
+					[2] = -71.966339111328125,
+					[3] = 49.915611267089844,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 100,
+			pos1 = {
+				[1] = 220.07308959960938,
+				[2] = -71.504867553710938,
+				[3] = 50.61175537109375,
+			},
+			pos2 = {
+				[1] = 218.29879760742188,
+				[2] = -72.427833557128906,
+				[3] = 45.9053955078125,
 			},
 		},
 	},
@@ -23602,7 +23620,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 388,
+			smart_object_index = 383,
 			pos1 = {
 				[1] = 159.49989318847656,
 				[2] = -84.946762084960938,
@@ -23628,7 +23646,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 537,
+			smart_object_index = 568,
 			pos1 = {
 				[1] = 185.88632202148438,
 				[2] = -79.441925048828125,
@@ -23653,7 +23671,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 952,
+			smart_object_index = 950,
 			pos1 = {
 				[1] = 208.26960754394531,
 				[2] = -71.874015808105469,
@@ -23671,7 +23689,7 @@ local smart_objects = {
 				scale = 0.87500828504562378,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 953,
+			smart_object_index = 951,
 			pos1 = {
 				[1] = 208.26960754394531,
 				[2] = -71.874015808105469,
@@ -23694,7 +23712,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 954,
+			smart_object_index = 952,
 			pos1 = {
 				[1] = 207.95889282226563,
 				[2] = -71.216987609863281,
@@ -23712,7 +23730,7 @@ local smart_objects = {
 				scale = 0.87500226497650146,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 955,
+			smart_object_index = 953,
 			pos1 = {
 				[1] = 207.95889282226563,
 				[2] = -71.216987609863281,
@@ -23738,7 +23756,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 976,
+			smart_object_index = 480,
 			pos1 = {
 				[1] = 176.23114013671875,
 				[2] = -45.320835113525391,
@@ -23762,7 +23780,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 977,
+			smart_object_index = 481,
 			pos1 = {
 				[1] = 176.65739440917969,
 				[2] = -46.108413696289063,
@@ -23786,7 +23804,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 978,
+			smart_object_index = 482,
 			pos1 = {
 				[1] = 177.08369445800781,
 				[2] = -46.895977020263672,
@@ -23809,7 +23827,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 979,
+			smart_object_index = 483,
 			pos1 = {
 				[1] = 177.50999450683594,
 				[2] = -47.683544158935547,
@@ -23822,219 +23840,51 @@ local smart_objects = {
 			},
 		},
 	},
-	["21d253f9-3005-5fdc-930b-31860c1ff6c2"] = {
+	["fe5b74b8-6b1d-52c3-b9fd-5be0e2996621"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 179.84544372558594,
-					[2] = -76.994316101074219,
-					[3] = 61.308464050292969,
-				},
-				is_on_edge = true,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 648,
-			pos1 = {
-				[1] = 180.6651611328125,
-				[2] = -76.421493530273438,
-				[3] = 61.205665588378906,
-			},
-			pos2 = {
-				[1] = 179.0257568359375,
-				[2] = -77.567108154296875,
-				[3] = 50.027641296386719,
-			},
-		},
-	},
-	["6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 131.15937805175781,
-					[2] = -64.658416748046875,
-					[3] = 46.988906860351563,
+					[1] = 189.22357177734375,
+					[2] = -62.068344116210938,
+					[3] = 41.053367614746094,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 345,
+			smart_object_index = 396,
 			pos1 = {
-				[1] = 132.14653015136719,
-				[2] = -64.498725891113281,
-				[3] = 46.265323638916016,
+				[1] = 189.68458557128906,
+				[2] = -62.955738067626953,
+				[3] = 41.718757629394531,
 			},
 			pos2 = {
-				[1] = 130.17221069335938,
-				[2] = -64.818138122558594,
-				[3] = 44.521438598632813,
+				[1] = 188.7625732421875,
+				[2] = -61.180961608886719,
+				[3] = 39.552940368652344,
 			},
 		},
 		[2] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 131.295166015625,
-					[2] = -65.497749328613281,
-					[3] = 46.988906860351563,
+					[1] = 189.87843322753906,
+					[2] = -61.728137969970703,
+					[3] = 41.030490875244141,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 346,
+			smart_object_index = 397,
 			pos1 = {
-				[1] = 132.28233337402344,
-				[2] = -65.338050842285156,
-				[3] = 46.289989471435547,
+				[1] = 190.33944702148438,
+				[2] = -62.615531921386719,
+				[3] = 41.671695709228516,
 			},
 			pos2 = {
-				[1] = 130.30799865722656,
-				[2] = -65.657470703125,
-				[3] = 44.498218536376953,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 131.43096923828125,
-					[2] = -66.337074279785156,
-					[3] = 46.988906860351563,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 347,
-			pos1 = {
-				[1] = 132.41812133789063,
-				[2] = -66.177375793457031,
-				[3] = 46.314338684082031,
-			},
-			pos2 = {
-				[1] = 130.44380187988281,
-				[2] = -66.496795654296875,
-				[3] = 44.475189208984375,
-			},
-		},
-		[4] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 131.5667724609375,
-					[2] = -67.176406860351563,
-					[3] = 46.988906860351563,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 348,
-			pos1 = {
-				[1] = 132.55393981933594,
-				[2] = -67.016700744628906,
-				[3] = 46.367546081542969,
-			},
-			pos2 = {
-				[1] = 130.57960510253906,
-				[2] = -67.336128234863281,
-				[3] = 44.4527587890625,
-			},
-		},
-	},
-	["200e2074-a49a-4b32-a67f-df02e5095dcb"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 182.991943359375,
-					[2] = -83.201461791992188,
-					[3] = 50.619529724121094,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 541,
-			pos1 = {
-				[1] = 183.86062622070313,
-				[2] = -82.706123352050781,
-				[3] = 50.709526062011719,
-			},
-			pos2 = {
-				[1] = 182.12324523925781,
-				[2] = -83.696807861328125,
-				[3] = 47.441055297851563,
-			},
-		},
-		[2] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 183.3516845703125,
-					[2] = -83.83233642578125,
-					[3] = 50.619533538818359,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 542,
-			pos1 = {
-				[1] = 184.22035217285156,
-				[2] = -83.336997985839844,
-				[3] = 50.748481750488281,
-			},
-			pos2 = {
-				[1] = 182.48298645019531,
-				[2] = -84.327682495117188,
-				[3] = 47.474021911621094,
-			},
-		},
-		[3] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 183.71142578125,
-					[2] = -84.46319580078125,
-					[3] = 50.619533538818359,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 543,
-			pos1 = {
-				[1] = 184.58009338378906,
-				[2] = -83.967857360839844,
-				[3] = 50.785110473632813,
-			},
-			pos2 = {
-				[1] = 182.84272766113281,
-				[2] = -84.958541870117188,
-				[3] = 47.507911682128906,
-			},
-		},
-	},
-	["a05a5d61-76fa-5e23-a9b5-1b98a2a8ca8a"] = {
-		[1] = {
-			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 200.42454528808594,
-					[2] = -49.512123107910156,
-					[3] = 44.731307983398438,
-				},
-				is_on_edge = true,
-			},
-			smart_object_type = "ledges",
-			smart_object_index = 508,
-			pos1 = {
-				[1] = 201.16122436523438,
-				[2] = -50.188388824462891,
-				[3] = 45.338802337646484,
-			},
-			pos2 = {
-				[1] = 199.68789672851563,
-				[2] = -48.835861206054688,
-				[3] = 40.852092742919922,
+				[1] = 189.41746520996094,
+				[2] = -60.840751647949219,
+				[3] = 39.578769683837891,
 			},
 		},
 	},
@@ -24050,7 +23900,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 453,
+			smart_object_index = 451,
 			pos1 = {
 				[1] = 155.06239318847656,
 				[2] = 32.390094757080078,
@@ -24073,7 +23923,7 @@ local smart_objects = {
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 454,
+			smart_object_index = 452,
 			pos1 = {
 				[1] = 155.63966369628906,
 				[2] = 33.206642150878906,
@@ -24083,6 +23933,99 @@ local smart_objects = {
 				[1] = 157.27273559570313,
 				[2] = 32.052104949951172,
 				[3] = 55.409042358398438,
+			},
+		},
+	},
+	["419622bc-e18d-5307-b00b-3470bd292dc2"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 144.38368225097656,
+					[2] = -60.088138580322266,
+					[3] = 54.50640869140625,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 648,
+			pos1 = {
+				[1] = 144.08586120605469,
+				[2] = -59.133518218994141,
+				[3] = 53.578231811523438,
+			},
+			pos2 = {
+				[1] = 144.68150329589844,
+				[2] = -61.042758941650391,
+				[3] = 49.059551239013672,
+			},
+		},
+		[2] = {
+			data = {
+				is_on_small_fence = true,
+				ledge_position = {
+					[1] = 143.44552612304688,
+					[2] = -60.380828857421875,
+					[3] = 54.489265441894531,
+				},
+				is_on_edge = false,
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 649,
+			pos1 = {
+				[1] = 143.147705078125,
+				[2] = -59.42620849609375,
+				[3] = 53.56103515625,
+			},
+			pos2 = {
+				[1] = 143.74334716796875,
+				[2] = -61.33544921875,
+				[3] = 49.042495727539063,
+			},
+		},
+	},
+	["a05a5d61-76fa-5e23-a9b5-1b98a2a8ca8a"] = {
+		[1] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 200.42454528808594,
+					[2] = -49.512123107910156,
+					[3] = 44.731307983398438,
+				},
+				is_on_edge = true,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 512,
+			pos1 = {
+				[1] = 201.16122436523438,
+				[2] = -50.188388824462891,
+				[3] = 45.338802337646484,
+			},
+			pos2 = {
+				[1] = 199.68783569335938,
+				[2] = -48.835872650146484,
+				[3] = 40.852092742919922,
+			},
+		},
+	},
+	["77e386f2-3566-5bdc-8020-bc1b78c9117f"] = {
+		[1] = {
+			data = {
+				flat_jump_distance = 3.5000293254852295,
+				scale = 0.87500733137130737,
+			},
+			smart_object_type = "jumps",
+			smart_object_index = 120,
+			pos1 = {
+				[1] = 135.99179077148438,
+				[2] = -78.256095886230469,
+				[3] = 43.408340454101563,
+			},
+			pos2 = {
+				[1] = 139.18057250976563,
+				[2] = -76.813224792480469,
+				[3] = 41.729446411132813,
 			},
 		},
 	},
@@ -24099,7 +24042,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 389,
+			smart_object_index = 384,
 			pos1 = {
 				[1] = 176.28861999511719,
 				[2] = -41.337905883789063,
@@ -24123,7 +24066,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 390,
+			smart_object_index = 385,
 			pos1 = {
 				[1] = 176.74516296386719,
 				[2] = -42.129295349121094,
@@ -24149,7 +24092,7 @@ local smart_objects = {
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 176,
+			smart_object_index = 177,
 			pos1 = {
 				[1] = 144.35037231445313,
 				[2] = -60.123237609863281,
@@ -24181,7 +24124,7 @@ local smart_objects = {
 				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 177,
+			smart_object_index = 178,
 			pos1 = {
 				[1] = 144.59620666503906,
 				[2] = -58.413364410400391,
@@ -24194,51 +24137,116 @@ local smart_objects = {
 			},
 		},
 	},
-	["2e505b72-0671-5546-bdb0-9bb15bcc3efb"] = {
+	["6cfce761-ae4b-547a-8bd9-ea0712169573"] = {
 		[1] = {
 			data = {
-				is_on_small_fence = false,
-				ledge_position = {
-					[1] = 217.901123046875,
-					[2] = -74.135856628417969,
-					[3] = 48.783126831054688,
+				ledge_position1 = {
+					[1] = 175.08305358886719,
+					[2] = -44.690471649169922,
+					[3] = 56.622066497802734,
 				},
-				is_on_edge = true,
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 174.49577331542969,
+					[2] = -45.008487701416016,
+					[3] = 56.622890472412109,
+				},
+				ledge_position = {
+					[1] = 174.88600158691406,
+					[2] = -44.797157287597656,
+					[3] = 56.812713623046875,
+				},
 			},
-			smart_object_type = "ledges",
-			smart_object_index = 708,
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 719,
 			pos1 = {
-				[1] = 218.36219787597656,
-				[2] = -75.023239135742188,
-				[3] = 48.986995697021484,
+				[1] = 175.96238708496094,
+				[2] = -44.21429443359375,
+				[3] = 55.669086456298828,
 			},
 			pos2 = {
-				[1] = 217.44010925292969,
-				[2] = -73.248466491699219,
-				[3] = 45.941493988037109,
+				[1] = 173.61643981933594,
+				[2] = -45.484683990478516,
+				[3] = 55.67034912109375,
 			},
 		},
 		[2] = {
 			data = {
+				ledge_position1 = {
+					[1] = 175.53642272949219,
+					[2] = -45.528209686279297,
+					[3] = 56.623134613037109,
+				},
+				is_on_edge = false,
+				ledge_position2 = {
+					[1] = 174.96174621582031,
+					[2] = -45.839408874511719,
+					[3] = 56.623931884765625,
+				},
+				ledge_position = {
+					[1] = 175.339599609375,
+					[2] = -45.634769439697266,
+					[3] = 56.813751220703125,
+				},
+			},
+			smart_object_type = "ledges_with_fence",
+			smart_object_index = 720,
+			pos1 = {
+				[1] = 176.41575622558594,
+				[2] = -45.052032470703125,
+				[3] = 55.745918273925781,
+			},
+			pos2 = {
+				[1] = 174.08241271972656,
+				[2] = -46.315616607666016,
+				[3] = 55.676780700683594,
+			},
+		},
+		[3] = {
+			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 218.62420654296875,
-					[2] = -73.760215759277344,
-					[3] = 48.757865905761719,
+					[1] = 174.63819885253906,
+					[2] = -43.289737701416016,
+					[3] = 56.342594146728516,
+				},
+				is_on_edge = true,
+				is_bidirectional = false,
+			},
+			smart_object_type = "ledges",
+			smart_object_index = 721,
+			pos1 = {
+				[1] = 175.09846496582031,
+				[2] = -44.177532196044922,
+				[3] = 56.3028564453125,
+			},
+			pos2 = {
+				[1] = 174.17793273925781,
+				[2] = -42.401958465576172,
+				[3] = 49.858062744140625,
+			},
+		},
+		[4] = {
+			data = {
+				is_on_small_fence = false,
+				ledge_position = {
+					[1] = 176.34231567382813,
+					[2] = -42.406242370605469,
+					[3] = 54.543838500976563,
 				},
 				is_on_edge = true,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 709,
+			smart_object_index = 722,
 			pos1 = {
-				[1] = 219.08528137207031,
-				[2] = -74.647590637207031,
-				[3] = 48.964591979980469,
+				[1] = 176.80258178710938,
+				[2] = -43.294040679931641,
+				[3] = 54.659572601318359,
 			},
 			pos2 = {
-				[1] = 218.16319274902344,
-				[2] = -72.872825622558594,
-				[3] = 45.917160034179688,
+				[1] = 175.88204956054688,
+				[2] = -41.51849365234375,
+				[3] = 49.778984069824219,
 			},
 		},
 	},
@@ -24249,7 +24257,7 @@ local smart_objects = {
 				scale = 0.87500476837158203,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 391,
+			smart_object_index = 386,
 			pos1 = {
 				[1] = 202.50006103515625,
 				[2] = -57.499996185302734,
@@ -24267,7 +24275,7 @@ local smart_objects = {
 				scale = 0.87500667572021484,
 			},
 			smart_object_type = "jumps",
-			smart_object_index = 392,
+			smart_object_index = 387,
 			pos1 = {
 				[1] = 203.50007629394531,
 				[2] = -57.500003814697266,
@@ -24280,125 +24288,117 @@ local smart_objects = {
 			},
 		},
 	},
-	["367a263d-6d3c-599b-9e10-68eb71c405e1"] = {
+	["535cb7ac-c4e6-5eca-b8d4-fce0ed4e9859"] = {
 		[1] = {
 			data = {
 				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 148.50665283203125,
-					[2] = -93.145645141601563,
-					[3] = 49.136951446533203,
+					[1] = 181.77957153320313,
+					[2] = -30.647380828857422,
+					[3] = 47.332828521728516,
 				},
 				is_on_edge = true,
 				is_bidirectional = false,
 			},
 			smart_object_type = "ledges",
-			smart_object_index = 109,
+			smart_object_index = 679,
 			pos1 = {
-				[1] = 149.50196838378906,
-				[2] = -93.048912048339844,
-				[3] = 48.113807678222656,
+				[1] = 181.07774353027344,
+				[2] = -29.93510627746582,
+				[3] = 47.410274505615234,
 			},
 			pos2 = {
-				[1] = 147.51133728027344,
-				[2] = -93.24237060546875,
-				[3] = 42.020816802978516,
+				[1] = 182.48149108886719,
+				[2] = -31.359685897827148,
+				[3] = 39.791824340820313,
 			},
 		},
 		[2] = {
 			data = {
-				is_on_small_fence = true,
+				is_on_small_fence = false,
 				ledge_position = {
-					[1] = 148.34617614746094,
-					[2] = -91.494369506835938,
-					[3] = 49.696067810058594,
+					[1] = 182.166015625,
+					[2] = -30.266597747802734,
+					[3] = 46.596828460693359,
 				},
-				is_on_edge = false,
+				is_on_edge = true,
 				is_bidirectional = false,
 			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 110,
+			smart_object_type = "ledges",
+			smart_object_index = 680,
 			pos1 = {
-				[1] = 149.34150695800781,
-				[2] = -91.397651672363281,
-				[3] = 48.849609375,
+				[1] = 181.46418762207031,
+				[2] = -29.554317474365234,
+				[3] = 46.719200134277344,
 			},
 			pos2 = {
-				[1] = 147.35086059570313,
-				[2] = -91.591094970703125,
-				[3] = 41.607639312744141,
+				[1] = 182.867919921875,
+				[2] = -30.978902816772461,
+				[3] = 39.758506774902344,
 			},
 		},
 		[3] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 148.26594543457031,
-					[2] = -90.668731689453125,
-					[3] = 49.975624084472656,
+				ledge_position1 = {
+					[1] = 179.76228332519531,
+					[2] = -30.708227157592773,
+					[3] = 47.911705017089844,
 				},
 				is_on_edge = false,
-				is_bidirectional = false,
+				ledge_position2 = {
+					[1] = 180.53437805175781,
+					[2] = -29.935335159301758,
+					[3] = 47.841300964355469,
+				},
+				ledge_position = {
+					[1] = 180.44691467285156,
+					[2] = -30.022861480712891,
+					[3] = 48.027645111083984,
+				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 111,
+			smart_object_index = 681,
 			pos1 = {
-				[1] = 149.26127624511719,
-				[2] = -90.572013854980469,
-				[3] = 49.208988189697266,
+				[1] = 179.05558776855469,
+				[2] = -31.415735244750977,
+				[3] = 46.625785827636719,
 			},
 			pos2 = {
-				[1] = 147.2706298828125,
-				[2] = -90.765457153320313,
-				[3] = 41.656440734863281,
+				[1] = 181.24114990234375,
+				[2] = -29.22789192199707,
+				[3] = 46.626274108886719,
 			},
 		},
 		[4] = {
 			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 148.18569946289063,
-					[2] = -89.843093872070313,
-					[3] = 50.255184173583984,
+				ledge_position1 = {
+					[1] = 181.13557434082031,
+					[2] = -30.579057693481445,
+					[3] = 47.830284118652344,
 				},
 				is_on_edge = false,
-				is_bidirectional = false,
-			},
-			smart_object_type = "ledges_with_fence",
-			smart_object_index = 112,
-			pos1 = {
-				[1] = 149.18101501464844,
-				[2] = -89.746368408203125,
-				[3] = 49.510658264160156,
-			},
-			pos2 = {
-				[1] = 147.19038391113281,
-				[2] = -89.9398193359375,
-				[3] = 41.676025390625,
-			},
-		},
-		[5] = {
-			data = {
-				is_on_small_fence = true,
-				ledge_position = {
-					[1] = 148.10546875,
-					[2] = -89.0174560546875,
-					[3] = 50.534736633300781,
+				ledge_position2 = {
+					[1] = 180.38876342773438,
+					[2] = -31.32664680480957,
+					[3] = 47.910537719726563,
 				},
-				is_on_edge = false,
-				is_bidirectional = false,
+				ledge_position = {
+					[1] = 181.06965637207031,
+					[2] = -30.64494514465332,
+					[3] = 48.017112731933594,
+				},
 			},
 			smart_object_type = "ledges_with_fence",
-			smart_object_index = 113,
+			smart_object_index = 682,
 			pos1 = {
-				[1] = 149.10079956054688,
-				[2] = -88.920730590820313,
-				[3] = 49.712444305419922,
+				[1] = 181.84231567382813,
+				[2] = -29.871606826782227,
+				[3] = 46.6771240234375,
 			},
 			pos2 = {
-				[1] = 147.11015319824219,
-				[2] = -89.114181518554688,
-				[3] = 41.723644256591797,
+				[1] = 179.68208312988281,
+				[2] = -32.034175872802734,
+				[3] = 46.602790832519531,
 			},
 		},
 	},
