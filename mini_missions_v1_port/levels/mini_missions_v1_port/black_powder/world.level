@@ -58260,19 +58260,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 160.425156
-				Y = -56.575394
-				Z = 49.599262
+				X = 215.335709
+				Y = -81.290459
+				Z = 51.485443
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.859134
-				X = 0.102776
-				Y = -0.059564
-				Z = 0.497774
+				W = -0.768631
+				X = 0.070978
+				Y = 0.058439
+				Z = -0.63305
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.4437
+			TranslationSpeed = 0.2958
 		}
 	}
 	Triggers = [
@@ -114108,7 +114108,7 @@ editor_metadata = {
 				frag_grenade_t1 = true
 				frag_grenade_t2 = true
 				healing_draught = true
-				percentage_through_level = 0.993829
+				percentage_through_level = 0.961873
 				smoke_grenade_t1 = true
 				triggered_spawn_id = "gameplay_pickups"
 			}
@@ -140734,7 +140734,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 191.189148
+				distance_through_level = 190.299637
 			}
 			StoryOverridePoses = {
 			}
@@ -140775,7 +140775,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 354.503326
+				distance_through_level = 292.053162
 			}
 			StoryOverridePoses = {
 			}
@@ -140816,7 +140816,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 287.763885
+				distance_through_level = 238.985916
 			}
 			StoryOverridePoses = {
 			}
@@ -140857,7 +140857,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 157.020096
+				distance_through_level = 156.130569
 			}
 			StoryOverridePoses = {
 			}
@@ -212848,7 +212848,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.911773
+				percentage_through_level = 0.909224
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -212892,7 +212892,7 @@ editor_metadata = {
 			ScriptData = {
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.999991
+				percentage_through_level = 0.961873
 			}
 			StoryOverridePoses = {
 			}
@@ -212943,7 +212943,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 1.003163
+				percentage_through_level = 0.986162
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -212995,7 +212995,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.615778
+				percentage_through_level = 0.720487
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -213039,7 +213039,7 @@ editor_metadata = {
 			ScriptData = {
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.843145
 			}
 			StoryOverridePoses = {
 			}
@@ -213089,7 +213089,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.989713
+				percentage_through_level = 0.991903
 				smoke_grenade_t1 = true
 				triggered_spawn_id = "gameplay_pickups"
 			}
@@ -219395,7 +219395,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 158.013138
+				distance_through_level = 157.123627
 			}
 			StoryOverridePoses = {
 			}
@@ -219436,7 +219436,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 353.454224
+				distance_through_level = 292.053162
 			}
 			StoryOverridePoses = {
 			}
@@ -219477,7 +219477,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 285.448395
+				distance_through_level = 230.583603
 			}
 			StoryOverridePoses = {
 			}
@@ -219518,7 +219518,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 144.673401
+				distance_through_level = 143.848511
 			}
 			StoryOverridePoses = {
 			}
@@ -219889,7 +219889,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.908113
+				percentage_through_level = 0.905447
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -219941,7 +219941,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.932204
+				percentage_through_level = 0.91428
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -220065,7 +220065,7 @@ editor_metadata = {
 			ScriptData = {
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.995038
+				percentage_through_level = 0.961873
 			}
 			StoryOverridePoses = {
 			}
@@ -220116,7 +220116,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 1.003842
+				percentage_through_level = 0.98121
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -220320,7 +220320,7 @@ editor_metadata = {
 			ScriptData = {
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.837462
 			}
 			StoryOverridePoses = {
 			}
@@ -220371,7 +220371,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.886795
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -220423,7 +220423,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.872084
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -220466,7 +220466,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
-				percentage_through_level = 0.213491
+				percentage_through_level = 0.250809
 			}
 			StoryOverridePoses = {
 			}
@@ -220708,7 +220708,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
-				percentage_through_level = 0.213571
+				percentage_through_level = 0.250904
 			}
 			StoryOverridePoses = {
 			}
@@ -220750,7 +220750,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
-				percentage_through_level = 0.809863
+				percentage_through_level = 0.796144
 			}
 			StoryOverridePoses = {
 			}
@@ -220792,7 +220792,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
-				percentage_through_level = 0.813116
+				percentage_through_level = 0.797905
 			}
 			StoryOverridePoses = {
 			}
@@ -220834,7 +220834,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
-				percentage_through_level = 0.808696
+				percentage_through_level = 0.795539
 			}
 			StoryOverridePoses = {
 			}
@@ -220876,7 +220876,7 @@ editor_metadata = {
 			}
 			ScriptData = {
 				all_ammo = false
-				percentage_through_level = 0.808696
+				percentage_through_level = 0.793833
 			}
 			StoryOverridePoses = {
 			}
@@ -250111,7 +250111,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.405583
+				percentage_through_level = 0.473763
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250164,7 +250164,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.969687
+				percentage_through_level = 0.955341
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250217,7 +250217,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.868822
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250270,7 +250270,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.993829
+				percentage_through_level = 0.985439
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250323,7 +250323,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.397869
+				percentage_through_level = 0.462953
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250376,7 +250376,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.405583
+				percentage_through_level = 0.473763
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250427,7 +250427,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.806738
+				percentage_through_level = 0.793043
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250480,7 +250480,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.785577
+				percentage_through_level = 0.742727
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250524,7 +250524,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.800238
+				percentage_through_level = 0.75924
 			}
 			StoryOverridePoses = {
 			}
@@ -250567,7 +250567,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.800238
+				percentage_through_level = 0.758629
 			}
 			StoryOverridePoses = {
 			}
@@ -250610,7 +250610,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.405583
+				percentage_through_level = 0.473763
 			}
 			StoryOverridePoses = {
 			}
@@ -250653,7 +250653,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.405583
+				percentage_through_level = 0.473763
 			}
 			StoryOverridePoses = {
 			}
@@ -250696,7 +250696,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.906009
+				percentage_through_level = 0.893417
 			}
 			StoryOverridePoses = {
 			}
@@ -250739,7 +250739,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.906009
+				percentage_through_level = 0.893417
 			}
 			StoryOverridePoses = {
 			}
@@ -250782,7 +250782,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.042999
+				percentage_through_level = 0.050515
 			}
 			StoryOverridePoses = {
 			}
@@ -250825,7 +250825,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.041961
+				percentage_through_level = 0.049296
 			}
 			StoryOverridePoses = {
 			}
@@ -250877,7 +250877,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.970772
+				percentage_through_level = 0.956436
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -250921,7 +250921,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.296507
+				percentage_through_level = 0.348336
 			}
 			StoryOverridePoses = {
 			}
@@ -250964,7 +250964,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.297523
+				percentage_through_level = 0.34953
 			}
 			StoryOverridePoses = {
 			}
@@ -251007,7 +251007,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.949978
+				percentage_through_level = 0.589005
 			}
 			StoryOverridePoses = {
 			}
@@ -251050,7 +251050,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.948522
+				percentage_through_level = 0.589005
 			}
 			StoryOverridePoses = {
 			}
@@ -251093,7 +251093,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.993829
+				percentage_through_level = 0.988638
 			}
 			StoryOverridePoses = {
 			}
@@ -251136,7 +251136,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.994633
+				percentage_through_level = 0.989544
 			}
 			StoryOverridePoses = {
 			}
@@ -251179,7 +251179,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.954526
+				percentage_through_level = 0.916357
 			}
 			StoryOverridePoses = {
 			}
@@ -251222,7 +251222,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.955855
+				percentage_through_level = 0.917995
 			}
 			StoryOverridePoses = {
 			}
@@ -251265,7 +251265,7 @@ editor_metadata = {
 			ScriptData = {
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.409011
+				percentage_through_level = 0.477577
 			}
 			StoryOverridePoses = {
 			}
@@ -251310,7 +251310,7 @@ editor_metadata = {
 				all_ammo_small = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.411694
+				percentage_through_level = 0.480729
 			}
 			StoryOverridePoses = {
 			}
@@ -251355,7 +251355,7 @@ editor_metadata = {
 				all_ammo_small = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.409011
+				percentage_through_level = 0.477577
 			}
 			StoryOverridePoses = {
 			}
@@ -251398,7 +251398,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.837462
 			}
 			StoryOverridePoses = {
 			}
@@ -251441,7 +251441,7 @@ editor_metadata = {
 			ScriptData = {
 				all_ammo = false
 				all_ammo_small = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.837462
 			}
 			StoryOverridePoses = {
 			}
@@ -251485,7 +251485,7 @@ editor_metadata = {
 				all_ammo_small = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.994177
+				percentage_through_level = 0.961873
 			}
 			StoryOverridePoses = {
 			}
@@ -251537,7 +251537,7 @@ editor_metadata = {
 				healing_draught = true
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 1.002356
+				percentage_through_level = 0.983894
 				smoke_grenade_t1 = true
 			}
 			StoryOverridePoses = {
@@ -251590,7 +251590,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 0.906009
+				percentage_through_level = 0.910842
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -251645,7 +251645,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 0.906009
+				percentage_through_level = 0.908795
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -251692,7 +251692,7 @@ editor_metadata = {
 				all_ammo = false
 				damage_boost_potion = false
 				healing_draught = false
-				percentage_through_level = 0.906009
+				percentage_through_level = 0.900782
 			}
 			StoryOverridePoses = {
 			}
@@ -253152,22 +253152,23 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 210.151092529297
-				Y = -80.6652450561523
-				Z = 50.2322616577148
+				X = 210.21405
+				Y = -80.77356
+				Z = 50.1908
 			}
 			Rot = {
-				W = -0.96554696559906
+				W = -0.965547
 				X = 0
 				Y = 0
-				Z = -0.260228991508484
+				Z = -0.260229
 			}
 			Scl = {
-				X = 2.00841593742371
+				X = 2.008416
 				Y = 1
 				Z = 1
 			}
 			ScriptData = {
+				smart_object_id = "7b322977-2b27-53bd-98c2-69bf13513a3b"
 			}
 			StoryOverridePoses = {
 			}
@@ -253811,7 +253812,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 354.503326
+				distance_through_level = 292.053162
 			}
 			StoryOverridePoses = {
 			}
@@ -253852,7 +253853,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 144.673401
+				distance_through_level = 143.848511
 			}
 			StoryOverridePoses = {
 			}
@@ -253893,7 +253894,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 144.673401
+				distance_through_level = 143.848511
 			}
 			StoryOverridePoses = {
 			}
@@ -253934,7 +253935,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 191.94249
+				distance_through_level = 191.052963
 			}
 			StoryOverridePoses = {
 			}
@@ -253975,7 +253976,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 190.162521
+				distance_through_level = 189.272995
 			}
 			StoryOverridePoses = {
 			}
@@ -254016,7 +254017,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 286.299744
+				distance_through_level = 236.89386
 			}
 			StoryOverridePoses = {
 			}
@@ -254057,7 +254058,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 262.932678
+				distance_through_level = 252.908661
 			}
 			StoryOverridePoses = {
 			}
@@ -254098,7 +254099,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 262.932678
+				distance_through_level = 253.042633
 			}
 			StoryOverridePoses = {
 			}
@@ -254139,7 +254140,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 262.25705
+				distance_through_level = 253.852783
 			}
 			StoryOverridePoses = {
 			}
@@ -254180,7 +254181,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 237.764236
+				distance_through_level = 236.502441
 			}
 			StoryOverridePoses = {
 			}
@@ -254221,7 +254222,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 237.263947
+				distance_through_level = 236.123016
 			}
 			StoryOverridePoses = {
 			}
@@ -254262,7 +254263,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 323.177612
+				distance_through_level = 275.616669
 			}
 			StoryOverridePoses = {
 			}
@@ -254303,7 +254304,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				distance_through_level = 323.177612
+				distance_through_level = 275.820984
 			}
 			StoryOverridePoses = {
 			}
@@ -256130,7 +256131,7 @@ editor_metadata = {
 				Z = 1
 			}
 			ScriptData = {
-				percentage_through_level = 0.236037
+				percentage_through_level = 0.277297
 			}
 			StoryOverridePoses = {
 			}
@@ -258449,7 +258450,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 0.26259
+				percentage_through_level = 0.30849
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -258502,7 +258503,7 @@ editor_metadata = {
 				frag_grenade_t2 = false
 				guaranteed_spawn = true
 				healing_draught = false
-				percentage_through_level = 0.261147
+				percentage_through_level = 0.306795
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -258908,7 +258909,7 @@ editor_metadata = {
 			ScriptData = {
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.837462
 			}
 			StoryOverridePoses = {
 			}
@@ -270767,7 +270768,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.019858
+				percentage_through_level = 0.023329
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -270820,7 +270821,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.019373
+				percentage_through_level = 0.022759
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -270873,7 +270874,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
-				percentage_through_level = 0.020317
+				percentage_through_level = 0.023869
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -270926,7 +270927,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.020777
+				percentage_through_level = 0.024409
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				triggered_spawn_id = "starting_gear_boon_02"
@@ -270978,7 +270979,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.021445
+				percentage_through_level = 0.025194
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271031,7 +271032,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.021443
+				percentage_through_level = 0.025191
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				triggered_spawn_id = "starting_gear_boon_02"
@@ -271083,7 +271084,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.022811
+				percentage_through_level = 0.026798
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271136,7 +271137,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.023403
+				percentage_through_level = 0.027494
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271189,7 +271190,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.022162
+				percentage_through_level = 0.026036
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				triggered_spawn_id = "starting_gear_boon_02"
@@ -271241,7 +271242,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.023138
+				percentage_through_level = 0.027182
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271294,7 +271295,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.024046
+				percentage_through_level = 0.028249
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271347,7 +271348,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
-				percentage_through_level = 0.024214
+				percentage_through_level = 0.028447
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271400,7 +271401,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
-				percentage_through_level = 0.021973
+				percentage_through_level = 0.025814
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271453,7 +271454,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.02431
+				percentage_through_level = 0.02856
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				triggered_spawn_id = "starting_gear_boon_02"
@@ -271505,7 +271506,7 @@ editor_metadata = {
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
 				healing_draught = false
-				percentage_through_level = 0.025282
+				percentage_through_level = 0.029702
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -271558,7 +271559,7 @@ editor_metadata = {
 				first_aid_kit = false
 				frag_grenade_t1 = false
 				frag_grenade_t2 = false
-				percentage_through_level = 0.02431
+				percentage_through_level = 0.02856
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -272810,7 +272811,7 @@ editor_metadata = {
 				healing_draught = false
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.035445
+				percentage_through_level = 0.041641
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -272865,7 +272866,7 @@ editor_metadata = {
 				healing_draught = false
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.063827
+				percentage_through_level = 0.074984
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -272920,7 +272921,7 @@ editor_metadata = {
 				healing_draught = false
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.74352
+				percentage_through_level = 0.818804
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -272975,7 +272976,7 @@ editor_metadata = {
 				healing_draught = false
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.811232
+				percentage_through_level = 0.804178
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -273030,7 +273031,7 @@ editor_metadata = {
 				healing_draught = false
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.716478
+				percentage_through_level = 0.837462
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -273085,7 +273086,7 @@ editor_metadata = {
 				healing_draught = false
 				lorebook_page = true
 				painting_scrap = true
-				percentage_through_level = 0.405583
+				percentage_through_level = 0.473763
 				smoke_grenade_t1 = false
 				smoke_grenade_t2 = false
 				speed_boost_potion = false
@@ -381141,7 +381142,7 @@ units = [
 			frag_grenade_t1 = true
 			frag_grenade_t2 = true
 			healing_draught = true
-			percentage_through_level = 0.993829
+			percentage_through_level = 0.961873
 			smoke_grenade_t1 = true
 			triggered_spawn_id = "gameplay_pickups"
 		}
@@ -401177,7 +401178,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 191.189148
+			distance_through_level = 190.299637
 		}
 		id = "1e947721-1beb-5981-8326-8b63d4337dea"
 		lights = {
@@ -401208,7 +401209,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 354.503326
+			distance_through_level = 292.053162
 		}
 		id = "80e8652b-7513-506b-a3b8-18691eb51663"
 		lights = {
@@ -401239,7 +401240,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 287.763885
+			distance_through_level = 238.985916
 		}
 		id = "639d055b-e7d1-5958-b9ed-a463550f7dcb"
 		lights = {
@@ -401270,7 +401271,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 157.020096
+			distance_through_level = 156.130569
 		}
 		id = "81a2f84e-b184-5f1a-a1c3-470520aa904f"
 		lights = {
@@ -456466,7 +456467,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.911773
+			percentage_through_level = 0.909224
 			smoke_grenade_t1 = true
 		}
 		id = "b88068f1-e47a-504e-9504-4c73dffd2b3d"
@@ -456500,7 +456501,7 @@ units = [
 		data = {
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.999991
+			percentage_through_level = 0.961873
 		}
 		id = "77c28a4f-4a81-59a1-a04e-2f6efa7e63e5"
 		lights = {
@@ -456541,7 +456542,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 1.003163
+			percentage_through_level = 0.986162
 			smoke_grenade_t1 = true
 		}
 		id = "8d197d2b-b148-5ae5-bfd0-5a59632a4be0"
@@ -456583,7 +456584,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.615778
+			percentage_through_level = 0.720487
 			smoke_grenade_t1 = true
 		}
 		id = "6bbd83e2-dc7c-5ba5-b05a-010e5028e56e"
@@ -456617,7 +456618,7 @@ units = [
 		data = {
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.843145
 		}
 		id = "493829c9-e91b-5e24-bc26-854466158b5b"
 		lights = {
@@ -456657,7 +456658,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.989713
+			percentage_through_level = 0.991903
 			smoke_grenade_t1 = true
 			triggered_spawn_id = "gameplay_pickups"
 		}
@@ -461408,7 +461409,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 158.013138
+			distance_through_level = 157.123627
 		}
 		id = "754e26ea-eb48-5279-935e-03f290c584ae"
 		lights = {
@@ -461439,7 +461440,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 353.454224
+			distance_through_level = 292.053162
 		}
 		id = "cb196a3b-3d2b-5b93-aaac-d1dbe1b9d05e"
 		lights = {
@@ -461470,7 +461471,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 285.448395
+			distance_through_level = 230.583603
 		}
 		id = "d0f7d6ef-7ac8-5c4e-9777-05f2336b58dc"
 		lights = {
@@ -461501,7 +461502,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 144.673401
+			distance_through_level = 143.848511
 		}
 		id = "644fdc94-609f-5359-a749-ef0539f4de07"
 		lights = {
@@ -461782,7 +461783,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.908113
+			percentage_through_level = 0.905447
 			smoke_grenade_t1 = true
 		}
 		id = "1afabc43-0312-5a0a-bb5e-f004cf24a53a"
@@ -461824,7 +461825,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.932204
+			percentage_through_level = 0.91428
 			smoke_grenade_t1 = true
 		}
 		id = "1988a4f6-249c-5604-885e-60879d912c80"
@@ -461918,7 +461919,7 @@ units = [
 		data = {
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.995038
+			percentage_through_level = 0.961873
 		}
 		id = "9baff23e-fa37-5b46-ba9d-31f39b567f8d"
 		lights = {
@@ -461959,7 +461960,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 1.003842
+			percentage_through_level = 0.98121
 			smoke_grenade_t1 = true
 		}
 		id = "2b9e4810-e36d-5c21-8693-3961b9741568"
@@ -462113,7 +462114,7 @@ units = [
 		data = {
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.837462
 		}
 		id = "8873db30-5bd1-583f-9747-5dde08c20906"
 		lights = {
@@ -462154,7 +462155,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.886795
 			smoke_grenade_t1 = true
 		}
 		id = "45640d97-d843-562c-887e-4579515aff95"
@@ -462196,7 +462197,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.872084
 			smoke_grenade_t1 = true
 		}
 		id = "b299cace-cfc8-5f45-8eae-d5e76c791e8c"
@@ -462229,7 +462230,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
-			percentage_through_level = 0.213491
+			percentage_through_level = 0.250809
 		}
 		id = "a9504e81-88a1-591d-8823-a47d8d05373f"
 		lights = {
@@ -462411,7 +462412,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
-			percentage_through_level = 0.213571
+			percentage_through_level = 0.250904
 		}
 		id = "086661f3-523c-565a-8dda-b5195839339e"
 		lights = {
@@ -462443,7 +462444,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
-			percentage_through_level = 0.809863
+			percentage_through_level = 0.796144
 		}
 		id = "863022c1-0c29-53c1-933d-2ecf655c9c43"
 		lights = {
@@ -462475,7 +462476,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
-			percentage_through_level = 0.813116
+			percentage_through_level = 0.797905
 		}
 		id = "b5bb6fbe-3fcf-5456-908f-01ed3ccfe14c"
 		lights = {
@@ -462507,7 +462508,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
-			percentage_through_level = 0.808696
+			percentage_through_level = 0.795539
 		}
 		id = "5a341b9c-9426-5605-8101-ddd07490c321"
 		lights = {
@@ -462539,7 +462540,7 @@ units = [
 		}
 		data = {
 			all_ammo = false
-			percentage_through_level = 0.808696
+			percentage_through_level = 0.793833
 		}
 		id = "1341ca6f-3bc1-5380-89e3-3abf601f02dc"
 		lights = {
@@ -484897,7 +484898,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.405583
+			percentage_through_level = 0.473763
 			smoke_grenade_t1 = true
 		}
 		id = "a6472037-51cb-54d5-8cc2-536128be34ee"
@@ -484940,7 +484941,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.969687
+			percentage_through_level = 0.955341
 			smoke_grenade_t1 = true
 		}
 		id = "01e20503-4526-530b-ad9e-7ec009af13e4"
@@ -484983,7 +484984,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.868822
 			smoke_grenade_t1 = true
 		}
 		id = "861fe1fd-699e-52d6-b26e-e65a2de89d10"
@@ -485026,7 +485027,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.993829
+			percentage_through_level = 0.985439
 			smoke_grenade_t1 = true
 		}
 		id = "6835d46c-1e7b-507a-a0b7-a10bdfc8ed62"
@@ -485069,7 +485070,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.397869
+			percentage_through_level = 0.462953
 			smoke_grenade_t1 = true
 		}
 		id = "5b55d1bf-95fb-5bac-aa43-222bf1af2c81"
@@ -485112,7 +485113,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.405583
+			percentage_through_level = 0.473763
 			smoke_grenade_t1 = true
 		}
 		id = "d211f01c-6689-541c-b293-70cc6edbdd50"
@@ -485153,7 +485154,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.806738
+			percentage_through_level = 0.793043
 			smoke_grenade_t1 = true
 		}
 		id = "88be53ee-7e3e-585a-8c22-7d51c145b86c"
@@ -485196,7 +485197,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.785577
+			percentage_through_level = 0.742727
 			smoke_grenade_t1 = true
 		}
 		id = "e852623f-b74b-5bc0-bad2-ae5aef10c70e"
@@ -485230,7 +485231,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.800238
+			percentage_through_level = 0.75924
 		}
 		id = "69a1199b-7139-5dd5-95b4-ceca34796be2"
 		lights = {
@@ -485263,7 +485264,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.800238
+			percentage_through_level = 0.758629
 		}
 		id = "2635f366-cfcd-522c-ba2f-8b15cca8ae63"
 		lights = {
@@ -485296,7 +485297,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.405583
+			percentage_through_level = 0.473763
 		}
 		id = "d8cc0472-3123-5ce3-a665-760949047994"
 		lights = {
@@ -485329,7 +485330,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.405583
+			percentage_through_level = 0.473763
 		}
 		id = "fadcc184-8b73-5f02-bedf-03795d1c3d0e"
 		lights = {
@@ -485362,7 +485363,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.906009
+			percentage_through_level = 0.893417
 		}
 		id = "f00a3fb4-aaca-5b62-814f-e9ef07384bc1"
 		lights = {
@@ -485395,7 +485396,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.906009
+			percentage_through_level = 0.893417
 		}
 		id = "99d2759b-8e01-5839-a8d6-ec2c511ef586"
 		lights = {
@@ -485428,7 +485429,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.042999
+			percentage_through_level = 0.050515
 		}
 		id = "b8fe5c21-c5e5-52ad-b231-4b5dd25391f5"
 		lights = {
@@ -485461,7 +485462,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.041961
+			percentage_through_level = 0.049296
 		}
 		id = "566ffc6e-14d9-5a33-b6c6-6654cbb39c96"
 		lights = {
@@ -485503,7 +485504,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.970772
+			percentage_through_level = 0.956436
 			smoke_grenade_t1 = true
 		}
 		id = "6e18a16d-2097-5a6e-b8ce-1b6e9de06dfe"
@@ -485537,7 +485538,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.296507
+			percentage_through_level = 0.348336
 		}
 		id = "a7b15d0e-89f5-5984-be57-1190e9c88c83"
 		lights = {
@@ -485570,7 +485571,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.297523
+			percentage_through_level = 0.34953
 		}
 		id = "792c51b8-3a77-54b3-b980-279def8dee1b"
 		lights = {
@@ -485603,7 +485604,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.949978
+			percentage_through_level = 0.589005
 		}
 		id = "8ab029be-230d-5196-9807-cae429a9587d"
 		lights = {
@@ -485636,7 +485637,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.948522
+			percentage_through_level = 0.589005
 		}
 		id = "b58cb330-f804-5b64-8fdd-a9550e5dfda0"
 		lights = {
@@ -485669,7 +485670,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.993829
+			percentage_through_level = 0.988638
 		}
 		id = "679d3bbf-9a67-5d24-8d21-b856ae5b501a"
 		lights = {
@@ -485702,7 +485703,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.994633
+			percentage_through_level = 0.989544
 		}
 		id = "1dd0c388-9112-5c3e-bb29-00705b43ec5a"
 		lights = {
@@ -485735,7 +485736,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.954526
+			percentage_through_level = 0.916357
 		}
 		id = "9f4d5f9e-42ff-51ff-8d13-2b9126ccb03d"
 		lights = {
@@ -485768,7 +485769,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.955855
+			percentage_through_level = 0.917995
 		}
 		id = "9c5c8b88-9c5f-5bea-8516-fe83fd582556"
 		lights = {
@@ -485801,7 +485802,7 @@ units = [
 		data = {
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.409011
+			percentage_through_level = 0.477577
 		}
 		id = "0a0a1bec-c3ec-52e8-8fc0-0bf1e4e0cfbd"
 		lights = {
@@ -485836,7 +485837,7 @@ units = [
 			all_ammo_small = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.411694
+			percentage_through_level = 0.480729
 		}
 		id = "8918e25b-9a40-58f1-bd04-4c4be8aede51"
 		lights = {
@@ -485871,7 +485872,7 @@ units = [
 			all_ammo_small = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.409011
+			percentage_through_level = 0.477577
 		}
 		id = "2deacaf5-c612-59d4-bb31-33f1e6eec801"
 		lights = {
@@ -485904,7 +485905,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.837462
 		}
 		id = "50607e14-9390-5b7a-bc3a-d68bdac67c28"
 		lights = {
@@ -485937,7 +485938,7 @@ units = [
 		data = {
 			all_ammo = false
 			all_ammo_small = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.837462
 		}
 		id = "e7481a52-5aba-5de2-ac4f-a30671c4e1b6"
 		lights = {
@@ -485971,7 +485972,7 @@ units = [
 			all_ammo_small = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.994177
+			percentage_through_level = 0.961873
 		}
 		id = "50434dea-3c71-53f2-93b3-5673f94f5074"
 		lights = {
@@ -486013,7 +486014,7 @@ units = [
 			healing_draught = true
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 1.002356
+			percentage_through_level = 0.983894
 			smoke_grenade_t1 = true
 		}
 		id = "57240c2f-3575-5d8f-a3e0-6426687ec065"
@@ -486056,7 +486057,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 0.906009
+			percentage_through_level = 0.910842
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -486101,7 +486102,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 0.906009
+			percentage_through_level = 0.908795
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -486138,7 +486139,7 @@ units = [
 			all_ammo = false
 			damage_boost_potion = false
 			healing_draught = false
-			percentage_through_level = 0.906009
+			percentage_through_level = 0.900782
 		}
 		id = "111ac213-dff3-5a91-aaad-6e117f6b1cf5"
 		lights = {
@@ -487284,6 +487285,7 @@ units = [
 		cameras = {
 		}
 		data = {
+			smart_object_id = "7b322977-2b27-53bd-98c2-69bf13513a3b"
 		}
 		id = "7b322977-2b27-53bd-98c2-69bf13513a3b"
 		lights = {
@@ -487293,18 +487295,18 @@ units = [
 		}
 		name = "climb_unit_edge_198"
 		pos = [
-			210.151092529297
-			-80.6652450561523
-			50.2322616577148
+			210.21405
+			-80.77356
+			50.1908
 		]
 		rot = [
 			0
 			0
-			-0.260228991508484
-			-0.96554696559906
+			-0.260229
+			-0.965547
 		]
 		scl = [
-			2.00841593742371
+			2.008416
 			1
 			1
 		]
@@ -487822,7 +487824,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 354.503326
+			distance_through_level = 292.053162
 		}
 		id = "94628a39-b89b-5689-981f-4ec2c9593a07"
 		lights = {
@@ -487853,7 +487855,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 144.673401
+			distance_through_level = 143.848511
 		}
 		id = "866c99eb-dad2-5bf0-8a78-549314c5a98a"
 		lights = {
@@ -487884,7 +487886,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 144.673401
+			distance_through_level = 143.848511
 		}
 		id = "09761888-b3a5-510e-90fb-bf26a5c5745d"
 		lights = {
@@ -487915,7 +487917,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 191.94249
+			distance_through_level = 191.052963
 		}
 		id = "1f7fd7a1-2a28-5cc8-867f-5fb6607b0af8"
 		lights = {
@@ -487946,7 +487948,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 190.162521
+			distance_through_level = 189.272995
 		}
 		id = "643d1e78-099c-54fe-8999-081308afeccc"
 		lights = {
@@ -487977,7 +487979,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 286.299744
+			distance_through_level = 236.89386
 		}
 		id = "fbc0ac87-35d9-5fbd-a291-9135e66da57c"
 		lights = {
@@ -488008,7 +488010,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 262.932678
+			distance_through_level = 252.908661
 		}
 		id = "7b5c3d2f-7c12-5b30-b059-929e2ceb995f"
 		lights = {
@@ -488039,7 +488041,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 262.932678
+			distance_through_level = 253.042633
 		}
 		id = "ea0dda25-cb6b-5f10-988d-3460f6c8d5cd"
 		lights = {
@@ -488070,7 +488072,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 262.25705
+			distance_through_level = 253.852783
 		}
 		id = "c648b23b-d57a-5b73-8d7a-915d1c3a642b"
 		lights = {
@@ -488101,7 +488103,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 237.764236
+			distance_through_level = 236.502441
 		}
 		id = "81cf6f49-d51a-59be-9b7b-40e95bbe4e62"
 		lights = {
@@ -488132,7 +488134,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 237.263947
+			distance_through_level = 236.123016
 		}
 		id = "cd8bc831-673b-5417-82d5-2e5258215a9f"
 		lights = {
@@ -488163,7 +488165,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 323.177612
+			distance_through_level = 275.616669
 		}
 		id = "42ea984d-ace1-5972-93ac-884e208837a8"
 		lights = {
@@ -488194,7 +488196,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			distance_through_level = 323.177612
+			distance_through_level = 275.820984
 		}
 		id = "df06aefb-24d0-5f25-b238-3808d110f15e"
 		lights = {
@@ -489806,7 +489808,7 @@ units = [
 		cameras = {
 		}
 		data = {
-			percentage_through_level = 0.236037
+			percentage_through_level = 0.277297
 		}
 		id = "0c2555bf-4a39-509f-a6bd-629d5fbec892"
 		lights = {
@@ -491800,7 +491802,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 0.26259
+			percentage_through_level = 0.30849
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -491843,7 +491845,7 @@ units = [
 			frag_grenade_t2 = false
 			guaranteed_spawn = true
 			healing_draught = false
-			percentage_through_level = 0.261147
+			percentage_through_level = 0.306795
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -492149,7 +492151,7 @@ units = [
 		data = {
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.837462
 		}
 		id = "605a6c39-498c-533e-91a9-251eb783e2aa"
 		lights = {
@@ -501312,7 +501314,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.019858
+			percentage_through_level = 0.023329
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501355,7 +501357,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.019373
+			percentage_through_level = 0.022759
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501398,7 +501400,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
-			percentage_through_level = 0.020317
+			percentage_through_level = 0.023869
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501441,7 +501443,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.020777
+			percentage_through_level = 0.024409
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			triggered_spawn_id = "starting_gear_boon_02"
@@ -501483,7 +501485,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.021445
+			percentage_through_level = 0.025194
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501526,7 +501528,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.021443
+			percentage_through_level = 0.025191
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			triggered_spawn_id = "starting_gear_boon_02"
@@ -501568,7 +501570,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.022811
+			percentage_through_level = 0.026798
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501611,7 +501613,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.023403
+			percentage_through_level = 0.027494
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501654,7 +501656,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.022162
+			percentage_through_level = 0.026036
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			triggered_spawn_id = "starting_gear_boon_02"
@@ -501696,7 +501698,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.023138
+			percentage_through_level = 0.027182
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501739,7 +501741,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.024046
+			percentage_through_level = 0.028249
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501782,7 +501784,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
-			percentage_through_level = 0.024214
+			percentage_through_level = 0.028447
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501825,7 +501827,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
-			percentage_through_level = 0.021973
+			percentage_through_level = 0.025814
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501868,7 +501870,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.02431
+			percentage_through_level = 0.02856
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			triggered_spawn_id = "starting_gear_boon_02"
@@ -501910,7 +501912,7 @@ units = [
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
 			healing_draught = false
-			percentage_through_level = 0.025282
+			percentage_through_level = 0.029702
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -501953,7 +501955,7 @@ units = [
 			first_aid_kit = false
 			frag_grenade_t1 = false
 			frag_grenade_t2 = false
-			percentage_through_level = 0.02431
+			percentage_through_level = 0.02856
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -502920,7 +502922,7 @@ units = [
 			healing_draught = false
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.035445
+			percentage_through_level = 0.041641
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -502965,7 +502967,7 @@ units = [
 			healing_draught = false
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.063827
+			percentage_through_level = 0.074984
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -503010,7 +503012,7 @@ units = [
 			healing_draught = false
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.74352
+			percentage_through_level = 0.818804
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -503055,7 +503057,7 @@ units = [
 			healing_draught = false
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.811232
+			percentage_through_level = 0.804178
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -503100,7 +503102,7 @@ units = [
 			healing_draught = false
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.716478
+			percentage_through_level = 0.837462
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
@@ -503145,7 +503147,7 @@ units = [
 			healing_draught = false
 			lorebook_page = true
 			painting_scrap = true
-			percentage_through_level = 0.405583
+			percentage_through_level = 0.473763
 			smoke_grenade_t1 = false
 			smoke_grenade_t2 = false
 			speed_boost_potion = false
