@@ -442,25 +442,6 @@ return function (settings)
 		end
 	end
 
-	-- Returns a scenario that sends a horde with the player at each of the level's spawners, as an event does without a
-	-- spawner id: from hidden spawners 10 to 35 m away. Its enemies of the breed have to come right up to the player.
-	function tests.horde_at_each_spawner(composition_type, breed_name)
-		return function (t)
-			for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
-				local place = stand_at_spawner(t, spawner)
-
-				t.wait(1)
-				t.on_main_thread(function ()
-					local conflict = Managers.state.conflict
-
-					conflict.horde_spawner:execute_event_horde(Managers.time:time("game"), nil, conflict.default_enemy_side_id,
-						composition_type)
-				end)
-				tests.enemies_come_close(t, breed_name, place)
-			end
-		end
-	end
-
 	-- Adds the scenario for the ambushes to the list
 	function tests.add_ambush_scenario(scenarios)
 		scenarios[#scenarios + 1] = {
