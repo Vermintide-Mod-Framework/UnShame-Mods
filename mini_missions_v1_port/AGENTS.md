@@ -1106,6 +1106,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
     draws nothing (2026-12-30). The boat's own is off in its unit file, and its flow turns it on only in the game, not in
     the editor. So the generator can't see the deck, which had nav mesh in Vermintide 1. It is Vermintide 1's 32 hulls.
     It has to be moved with the boat.
+  - `generic_scaffold_construction_01_beam_collision` x9 is a copy of Vermintide 2's `generic_scaffold_construction_01`,
+    as the user asked (2027-01-02). Players collide with its beams. The game's has one box over the whole frame for them,
+    which blocks the gaps too.
   - Railings and planks collide by their convex hulls: `unit_b67ba3a1` x77, `unit_a80adaf2` x14 and `unit_69c01c9a` x3.
   - The backdrop outside the play area doesn't collide: `unit_32765571`, `unit_9f2af424` and `unit_8f7458f3` x2.
   - The river (`unit_492f025b`, 475 by 383 m at 0) is Vermintide 2's water. It has the harbour water's parent, but its

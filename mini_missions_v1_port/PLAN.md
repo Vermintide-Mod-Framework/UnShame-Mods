@@ -80,6 +80,8 @@ changed there since.
   path. The user added `climb_unit_edge_040` and `climb_unit_edge_043` next to it (2027-01-02).
 - [ ] For the user in the game: the new main event, with rat and Chaos waves taking turns until the eighth barrel is on
   the boat.
+- [ ] For the user in the editor: generate the nav mesh again, now that the nine scaffold frames don't block their gaps.
+  Then, in the game: players fit between the beams and don't get stuck on them.
 - [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the
   game: no shielded stormvermin with the first barrels, but a pack each time new ones spawn, also when they replace lost
   ones. Every two barrels placed bring a Rat Ogre and two disablers.

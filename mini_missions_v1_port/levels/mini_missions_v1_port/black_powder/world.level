@@ -80736,7 +80736,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_3"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -80762,7 +80762,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -83019,7 +83019,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_vt1_602"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -83045,7 +83045,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -90624,7 +90624,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_4"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -90650,7 +90650,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -96647,7 +96647,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_vt1_953"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -96673,7 +96673,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -96687,7 +96687,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_6"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -96713,7 +96713,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -103598,7 +103598,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_vt1_1127"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -103624,7 +103624,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -104248,7 +104248,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_9"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -104274,7 +104274,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -141159,7 +141159,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_10"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -141185,7 +141185,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -272161,7 +272161,7 @@ editor_metadata = {
 			Name = "generic_scaffold_construction_01_vt1_5160"
 			OverridePoses = {
 			}
-			Path = "units/architecture/generic/generic_scaffold_construction_01"
+			Path = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 			Pivot = {
 				X = 0
 				Y = 0
@@ -272188,7 +272188,7 @@ editor_metadata = {
 			}
 			StoryOverridePoses = {
 			}
-			Type = "units/architecture/generic/generic_scaffold_construction_01"
+			Type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 		}
 		{
 			Cameras = {
@@ -356106,7 +356106,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -357819,7 +357819,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -363534,7 +363534,7 @@ units = [
 			1
 			1
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -368057,7 +368057,7 @@ units = [
 			0.772468984127045
 			0.772468984127045
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -368087,7 +368087,7 @@ units = [
 			0.772468984127045
 			0.772468984127045
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -373278,7 +373278,7 @@ units = [
 			0.977902948856354
 			0.977902948856354
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -373768,7 +373768,7 @@ units = [
 			1.168097
 			1.292561
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -401539,7 +401539,7 @@ units = [
 			0.772468984127045
 			0.772468984127045
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
@@ -502469,7 +502469,7 @@ units = [
 			1.16809701919556
 			1.16809701919556
 		]
-		type = "units/architecture/generic/generic_scaffold_construction_01"
+		type = "levels/mini_missions_v1_port/black_powder/units/generic_scaffold_construction_01_beam_collision"
 	}
 	{
 		cameras = {
