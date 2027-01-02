@@ -62,6 +62,8 @@ changed there since.
 - [ ] For the user in the game: the specials keep coming during the event, and the ledges connected on 2026-12-30 work.
 - [ ] For the user in the game: using a career skill drops the sack. Try a skill without a weapon and a leap (Slayer or
   Battle Wizard). The Outcast Engineer, Necromancer and Sister of the Thorn can't use theirs with a sack.
+- [ ] Run `/test wheat_and_chaff:ambush`. Then, for the user in the game: taking a sack from its spawner brings berzerkers or
+  plague monks, and picking up a dropped one brings nothing.
 
 ## Black Powder
 
@@ -74,6 +76,8 @@ changed there since.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
   one with a kill doesn't.
 - [ ] For the user in the game: using a career skill drops the barrel, and specials come during the whole event.
+- [ ] Run `/test black_powder:ambush`. Then, for the user in the game: taking a barrel from its spawner brings berzerkers or
+  plague monks, and picking up a dropped one brings nothing.
 
 ## Man the Ramparts
 

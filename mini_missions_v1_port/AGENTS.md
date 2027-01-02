@@ -1024,6 +1024,12 @@ them Onslaught's, and the changes from those are below. The level has no random 
     it later or without a skill.
   - The Outcast Engineer's, Necromancer's and Sister of the Thorn's skills ask `can_wield`, which a sack's
     `block_wielding` makes false. So they can't use them with a sack, and the user wants that kept (2026-12-30).
+- Taking a sack from its spawner brings `chaos_berzerkers_small` or `plague_monks_small`, at random with even odds, as
+  the user asked (2027-01-02). It isn't Vermintide 1's. Each pickup picks anew. Picking up a dropped sack brings nothing.
+  - The mod starts the terror events `pickup_berzerkers` and `pickup_plague_monks` itself, so the level's flow has
+    nothing for it.
+  - They name no spawners. The game sends these enemies from hidden spawners 10 to 35 m from the players, or else from
+    one within 40 m.
 - There are three locations with their names.
 - Pickups: healing 12, 9, 7 and 7, 5 ammo, 4 potions and 6 grenades. The surface is `stone`.
 - The Content is set up for test runs as for Waterfront.
@@ -1034,7 +1040,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
   and a seventh, with stand-ins for the last delivery, the win and the achievement's count, so nothing is won or saved.
   Drops by clients and the throws into the coach aren't covered.
-- Every check of the suite passed on 2026-12-30, after the user moved `spawner_invis_directional_vt1_3403`, `_3389` and
+- `tests/carried_items.lua` also takes a sack at each spawner, and checks that an ambush's enemies come and that the
+  dropped sack brings none. It hasn't run in the game yet.
+- Every other check of the suite passed on 2026-12-30, after the user moved `spawner_invis_directional_vt1_3403`, `_3389` and
   `spawner_invis_wall_climb_20_vt1_3418`.
 
 ## Black Powder
@@ -1149,13 +1157,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Using any career skill drops the barrel the player carries, as with Wheat and Chaff's sacks and as the user asked
   (2026-12-30). When a player is made to drop a keg (`explosive_barrel_objective`), the game spawns an ordinary
   `explosive_barrel`, also when they're downed. The boat takes both, and both count as the spawner's barrel.
+- Taking a barrel from its spawner brings berzerkers or plague monks, as with Wheat and Chaff's sacks (2027-01-02).
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
   spawned Rat Ogre. `tests/wins.lua` has the stand-ins for a win and a mission's end, which it shares with
   `tests/sacks.lua`.
   - It has Wheat and Chaff's spawner checks. Stormvermin are checked from the hidden spawners and from those the flow can
     give `bridge_event_a`.
-  - It has the same career skill checks, with barrels.
+  - It has the same checks of career skills and ambushes, with barrels.
   - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
     level then has to start `bridge_escape` and turn on the boat's end area.
   - Vermintide 1's flow turns the end area on with the boat's `enable_level_end` event, which does nothing in Vermintide

@@ -191,6 +191,54 @@ mod:hook_safe("GameModeManager", "ai_killed", function (self, killed_unit, kille
 	end
 end)
 
+-- In Wheat and Chaff and Black Powder, taking a sack or a barrel from its spawner brings berzerkers or plague
+-- monks, at random. Picking up a dropped one doesn't.
+
+local LEVELS_WITH_AMBUSHES = {
+	[levels.wheat_and_chaff.key] = true,
+	[levels.black_powder.key] = true,
+}
+
+-- The terror events that an ambush is picked from. Both levels have them.
+local AMBUSHES = { "pickup_berzerkers", "pickup_plague_monks" }
+
+local function start_ambush()
+	Managers.state.conflict:start_terror_event(AMBUSHES[math.random(#AMBUSHES)])
+end
+
+-- The sacks and barrels that their spawners made. A dropped one is a new unit, so it isn't one of these.
+local items_from_spawners = setmetatable({}, { __mode = "k" })
+
+-- A dropped item goes back to its spawner's slot, which is marked as transformed while the item is carried. So an item
+-- added to a slot without the mark was made by the spawner. Only the host has the spawners.
+mod:hook(LimitedItemTrackSystem, "on_add_extension", function (func, self, world, unit, extension_name, extension_init_data)
+	local spawner = self.is_server and extension_name == "LimitedItemExtension" and
+		self.spawners[extension_init_data.spawner_unit]
+	local made_by_spawner = spawner and not spawner:is_transformed(extension_init_data.id or 0)
+
+	local extension = func(self, world, unit, extension_name, extension_init_data)
+
+	if made_by_spawner then
+		items_from_spawners[unit] = true
+	end
+
+	return extension
+end)
+
+-- The game marks an item that a player picks up, and then removes it
+mod:hook(LimitedItemTrackSystem, "on_remove_extension", function (func, self, unit, extension_name)
+	local taken_from_spawner = extension_name == "LimitedItemExtension" and items_from_spawners[unit] and
+		self.marked_items[unit] ~= nil
+
+	items_from_spawners[unit] = nil
+
+	func(self, unit, extension_name)
+
+	if taken_from_spawner and LEVELS_WITH_AMBUSHES[Managers.state.game_mode:level_key()] then
+		start_ambush()
+	end
+end)
+
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "enter" then
 		a_patrol_went_for_a_player = false

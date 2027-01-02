@@ -1613,6 +1613,19 @@ local terror_events = {
 			flow_event_name = "farm_event_ended"
 		}
 	},
+	-- The mod starts one of these when a player takes a sack from its spawner. They come from spawners near the players.
+	pickup_berzerkers = {
+		{
+			"event_horde",
+			composition_type = "chaos_berzerkers_small"
+		}
+	},
+	pickup_plague_monks = {
+		{
+			"event_horde",
+			composition_type = "plague_monks_small"
+		}
+	},
 }
 
 local weighted_random_terror_events = {

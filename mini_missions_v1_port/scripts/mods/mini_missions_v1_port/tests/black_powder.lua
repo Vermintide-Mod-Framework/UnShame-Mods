@@ -130,6 +130,7 @@ return function (test_runner, level)
 		},
 	}
 
+	barrels.add_ambush_scenario(scenarios)
 	barrels.add_skill_scenarios(scenarios)
 
 	-- The boat stays full, so this is the last one

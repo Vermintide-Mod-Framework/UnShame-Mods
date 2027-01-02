@@ -1,5 +1,5 @@
--- Tests for Wheat and Chaff's sacks: career skills drop a carried sack, and Special Delivery counts six deliveries
--- without a drop. wheat_and_chaff.lua adds them to its suite.
+-- Tests for Wheat and Chaff's sacks: taking one brings enemies, career skills drop a carried sack, and Special Delivery
+-- counts six deliveries without a drop. wheat_and_chaff.lua adds them to its suite.
 
 local mod = get_mod("mini_missions_v1_port")
 local wins = mod:dofile("scripts/mods/mini_missions_v1_port/tests/wins")
@@ -12,6 +12,7 @@ local sacks = carried_items({
 })
 
 local tests = {
+	add_ambush_scenario = sacks.add_ambush_scenario,
 	add_skill_scenarios = sacks.add_skill_scenarios,
 }
 

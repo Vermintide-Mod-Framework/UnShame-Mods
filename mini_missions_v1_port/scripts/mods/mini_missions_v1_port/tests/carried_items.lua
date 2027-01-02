@@ -1,10 +1,17 @@
 -- Tests for the items players carry in both hands, Wheat and Chaff's sacks and Black Powder's barrels: career skills drop
--- the carried item. The levels' suites share them.
+-- the carried item, and taking one from its spawner brings enemies. The levels' suites share them.
 
 -- How long the player's new unit may take to appear after their career changes
 local RESPAWN_TIMEOUT = 30 -- seconds
 -- How long picking up, letting go of or removing an item may take
 local ITEM_TIMEOUT = 5 -- seconds
+-- The terror events that taking an item from its spawner starts, and the enemies each one brings
+local AMBUSH_BREEDS = {
+	pickup_berzerkers = "chaos_berzerker",
+	pickup_plague_monks = "skaven_plague_monk",
+}
+-- How long an ambush may take to come. Its horde starts after 4 s.
+local AMBUSH_TIMEOUT = 20 -- seconds
 -- How long the player waits with an item in their hands before doing something with it
 local WIELD_TIME = 1 -- seconds
 
@@ -98,14 +105,11 @@ return function (settings)
 	end
 
 	-- Gives the player an item from one of the level's spawners, by the game's own pickup. The spawner makes an item if it
-	-- has none. Returns the spawner, or nil if the player didn't get the item.
-	function tests.pick_up(t)
-		if settings.always_new and not t.expect(remove_items(t), "a %s in the level wasn't removed", settings.name) then
-			return
-		end
-
+	-- has none. With from_spawner, the item is that spawner's. Returns the spawner, or nil if the player didn't get the
+	-- item.
+	local function pick_up_item(t, from_spawner)
 		local spawner = t.on_main_thread(function ()
-			for _, item_spawner in ipairs(item_spawners()) do
+			for _, item_spawner in ipairs(from_spawner and { from_spawner } or item_spawners()) do
 				if item_spawner.items[1] ~= true then
 					if not item_spawner.items[1] then
 						item_spawner:spawn_item()
@@ -135,6 +139,21 @@ return function (settings)
 		t.wait(WIELD_TIME)
 
 		return spawner
+	end
+
+	-- Like pick_up_item, but the item is always a new one
+	local function take_new_item(t, from_spawner)
+		if t.expect(remove_items(t), "a %s in the level wasn't removed", settings.name) then
+			return pick_up_item(t, from_spawner)
+		end
+	end
+
+	function tests.pick_up(t)
+		if settings.always_new then
+			return take_new_item(t)
+		end
+
+		return pick_up_item(t)
 	end
 
 	-- Waits until the player no longer has the item and it's back in the level
@@ -242,6 +261,115 @@ return function (settings)
 
 			t.expect(t.on_main_thread(tests.has_item), "%s dropped the %s for a cancelled skill", career_name, settings.name)
 		end
+	end
+
+	-- Makes the player drop the item at their feet. Returns whether it's back in the level.
+	local function drop_item(t, spawner)
+		t.on_main_thread(function ()
+			inventory_of_player():check_and_drop_pickups("career_ability")
+		end)
+
+		return t.expect(tests.is_let_go(t, spawner), "the player didn't drop the %s", settings.name)
+	end
+
+	-- Records the ambushes that start from now on, in order. The test runner turns terror events and hordes off. The
+	-- ambushes get through, and the level's other events stay off.
+	local function record_ambushes(t)
+		local started = {}
+		local conflict = Managers.state.conflict
+		local hordes_disabled = script_data.ai_horde_spawning_disabled
+		local start_event = TerrorEventMixer.start_event
+
+		conflict.start_terror_event = function (self, event_name, ...)
+			if AMBUSH_BREEDS[event_name] then
+				started[#started + 1] = event_name
+			end
+
+			return ConflictDirector.start_terror_event(self, event_name, ...)
+		end
+
+		script_data.ai_horde_spawning_disabled = false
+
+		TerrorEventMixer.start_event = function (event_name, ...)
+			local events_disabled = script_data.ai_terror_events_disabled
+
+			script_data.ai_terror_events_disabled = events_disabled and not AMBUSH_BREEDS[event_name]
+
+			local result = start_event(event_name, ...)
+
+			script_data.ai_terror_events_disabled = events_disabled
+
+			return result
+		end
+
+		t.after(function ()
+			conflict.start_terror_event = nil
+			TerrorEventMixer.start_event = start_event
+			script_data.ai_horde_spawning_disabled = hordes_disabled
+		end)
+
+		return started
+	end
+
+	-- Checks at each of the level's spawners that taking an item brings the ambush's enemies, and that taking the same
+	-- item again after a drop starts no ambush
+	local function ambush_at_each_spawner(t)
+		tests.drop_afterwards(t)
+
+		local started = record_ambushes(t)
+		local conflict = Managers.state.conflict
+
+		for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
+			local place = t.on_main_thread(function ()
+				conflict:destroy_all_units()
+
+				local position = Unit.world_position(spawner.unit, 0)
+
+				get_mod("dev_tools").test_runner.move_player(t.unit(), position + Vector3(0, 0, 0.5))
+
+				return string.format("(%.0f, %.0f, %.0f)", Vector3.x(position), Vector3.y(position), Vector3.z(position))
+			end)
+
+			t.wait(1)
+
+			local ambushes_before = #started
+
+			if not take_new_item(t, spawner) then
+				return
+			end
+
+			local breed_name = AMBUSH_BREEDS[started[#started]]
+
+			if t.expect(#started == ambushes_before + 1, "taking the %s at %s started %d ambushes", settings.name, place,
+				#started - ambushes_before) then
+				local enemies_came = t.wait_until(function ()
+					return (conflict:count_units_by_breed(breed_name) or 0) > 0
+				end, AMBUSH_TIMEOUT, breed_name .. " at " .. place)
+
+				t.expect(enemies_came, "no %s came to the %s at %s", breed_name, settings.name, place)
+				t.on_main_thread(function ()
+					conflict:destroy_all_units()
+				end)
+			end
+
+			if not (drop_item(t, spawner) and pick_up_item(t, spawner)) then
+				return
+			end
+
+			t.expect(#started <= ambushes_before + 1, "taking the dropped %s at %s started an ambush", settings.name, place)
+
+			if not drop_item(t, spawner) then
+				return
+			end
+		end
+	end
+
+	-- Adds the scenario for the ambushes to the list
+	function tests.add_ambush_scenario(scenarios)
+		scenarios[#scenarios + 1] = {
+			name = "taking a " .. settings.name .. " from its spawner brings an ambush, not again after a drop",
+			run = ambush_at_each_spawner,
+		}
 	end
 
 	-- Adds a scenario for each career's skill, and one for a cancelled skill, to the list

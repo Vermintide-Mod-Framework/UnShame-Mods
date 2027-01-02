@@ -2244,6 +2244,19 @@ local terror_events = {
 			duration = 20
 		}
 	},
+	-- The mod starts one of these when a player takes a barrel from its spawner. They come from spawners near the players.
+	pickup_berzerkers = {
+		{
+			"event_horde",
+			composition_type = "chaos_berzerkers_small"
+		}
+	},
+	pickup_plague_monks = {
+		{
+			"event_horde",
+			composition_type = "plague_monks_small"
+		}
+	},
 }
 
 -- The chunk the flow picks an event from, as in Vermintide 1's terror_event_blueprints.lua.
