@@ -156,25 +156,14 @@ local NAVMESH_SEARCH_HEIGHT = 2 -- m
 -- The terror events that barrel_pickup picks from, and their enemies
 local BARREL_EVENTS = { barrel_berzerkers = true, barrel_plague_monks = true }
 local BARREL_EVENT_BREEDS = { "chaos_berzerker", "skaven_plague_monk" }
--- An enemy came close once it's this near the player, which is about where it attacks from. It then stays for a moment.
+-- An enemy came close once it's this near the player, which is about where it attacks from
 local CLOSE_DISTANCE = 3 -- m
-local TIME_NEXT_TO_PLAYER = 2 -- seconds
+-- How long the enemies keep fighting the player once all of them have come close
+local FIGHT_TIME = 3 -- seconds
 -- How long all of a pickup's enemies may take to come close
 local CLOSE_TIMEOUT = 60 -- seconds
 -- All of a pickup's enemies are out once none has come out for this long
 local LAST_SPAWN_WAIT = 5 -- seconds
--- How long the test watches that a thrown barrel brings no enemies. A pickup's horde starts after 4 s.
-local NO_ENEMIES_WAIT = 10 -- seconds
-
-local function barrel_event_enemies()
-	local count = 0
-
-	for _, breed_name in ipairs(BARREL_EVENT_BREEDS) do
-		count = count + (Managers.state.conflict:count_units_by_breed(breed_name) or 0)
-	end
-
-	return count
-end
 
 -- Describes what the player's interaction ray hits, as the game casts it (GenericUnitInteractorExtension.update), and
 -- what the game offers to interact with, for the log of a spot where the barrel isn't offered.
@@ -268,47 +257,50 @@ local function pick_up(t, taken)
 	return done
 end
 
--- The test runner turns terror events and hordes off. This lets hordes back on, and of the terror events only the barrel
--- events, so the level's other events don't bring berzerkers too.
-local function let_barrel_events_through(t)
+-- The test runner turns terror events and hordes off. This lets hordes back on, and holds the barrel events back: it
+-- returns the list of those the level starts from now on, and a function that starts one of them for real.
+local function hold_barrel_events(t)
+	local held = {}
 	local horde_spawning_disabled = script_data.ai_horde_spawning_disabled
 	local start_event = TerrorEventMixer.start_event
 
 	script_data.ai_horde_spawning_disabled = false
 
 	TerrorEventMixer.start_event = function (event_name, ...)
-		if not BARREL_EVENTS[event_name] then
-			return start_event(event_name, ...)
+		if BARREL_EVENTS[event_name] then
+			held[#held + 1] = event_name
+		else
+			start_event(event_name, ...)
 		end
-
-		local terror_events_disabled = script_data.ai_terror_events_disabled
-
-		script_data.ai_terror_events_disabled = false
-
-		local result = start_event(event_name, ...)
-
-		script_data.ai_terror_events_disabled = terror_events_disabled
-
-		return result
 	end
 
 	t.after(function ()
 		TerrorEventMixer.start_event = start_event
 		script_data.ai_horde_spawning_disabled = horde_spawning_disabled
 	end)
+
+	return held, function (event_name)
+		local terror_events_disabled = script_data.ai_terror_events_disabled
+
+		script_data.ai_terror_events_disabled = false
+
+		start_event(event_name)
+
+		script_data.ai_terror_events_disabled = terror_events_disabled
+	end
 end
 
 local function position_text(position)
 	return string.format("(%.1f, %.1f, %.1f)", Vector3.x(position), Vector3.y(position), Vector3.z(position))
 end
 
--- Waits until each of the pickup's enemies has come right up to the player. Each one is taken away a little after that,
--- as if the player killed it. For each one that doesn't come, it logs where it came out, where it is and what it's
--- doing.
+-- Waits until each of the pickup's enemies has come right up to the player. They all stay until the last one has come, and
+-- are taken away after that. For each one that doesn't come, it logs where it came out, where it is and what it's doing.
 local function enemies_come_close(t, place)
 	local conflict = Managers.state.conflict
 	local enemies = {}
 	local last_spawn = 0
+	local last_close = 0
 
 	t.wait_until(function ()
 		local now = Managers.time:time("game")
@@ -330,15 +322,13 @@ local function enemies_come_close(t, place)
 				local distance = Vector3.distance(position, player_position)
 				local blackboard = BLACKBOARDS[unit]
 
-				waiting = true
-
-				if distance < CLOSE_DISTANCE then
-					enemy.close_since = enemy.close_since or now
+				if distance < CLOSE_DISTANCE and not enemy.close then
+					enemy.close = true
+					last_close = now
 				end
 
-				if enemy.close_since and now - enemy.close_since > TIME_NEXT_TO_PLAYER then
-					conflict:destroy_unit(unit, blackboard, "test")
-				else
+				if not enemy.close then
+					waiting = true
 					enemy.last_seen = string.format("%.1f m away at %s, %s, %s", distance, position_text(position),
 						blackboard.active_node and blackboard.active_node.name or "doing nothing",
 						blackboard.no_path_found and "no path" or "has a path")
@@ -346,7 +336,8 @@ local function enemies_come_close(t, place)
 			end
 		end
 
-		return next(enemies) and not waiting and now - last_spawn > LAST_SPAWN_WAIT
+		return next(enemies) and not waiting and now - last_spawn > LAST_SPAWN_WAIT and
+			now - last_close > FIGHT_TIME
 	end, CLOSE_TIMEOUT, "the enemies at " .. place)
 
 	local close, total = 0, 0
@@ -354,7 +345,7 @@ local function enemies_come_close(t, place)
 	for unit, enemy in pairs(enemies) do
 		total = total + 1
 
-		if enemy.close_since then
+		if enemy.close then
 			close = close + 1
 		else
 			t.expect(false, "the %s from %s didn't come close at %s: %s, last seen %s", enemy.breed_name, enemy.from, place,
@@ -387,8 +378,9 @@ local function throw(t, barrel)
 	return t.expect(landed, "the thrown barrel isn't back in its spawner's slot")
 end
 
--- The character takes each barrel from its spawner, throws it down and picks it up again. The first pickup starts
--- barrel_pickup, whose berzerkers or plague monks have to come right up to the player. The second one starts nothing.
+-- The character takes each barrel from its spawner, throws it down, and picks it up and throws it again. Only the first
+-- pickup may start barrel_pickup, whose berzerkers or plague monks then have to come right up to the player. They are held
+-- back until the barrel is thrown, since a carried barrel explodes soon after an enemy hits the player.
 local function barrels_bring_enemies_once(runner)
 	return function (t)
 		-- The barrels come out once a player reaches a gate, and its volume sends gate_investigated. It is sent while
@@ -405,22 +397,8 @@ local function barrels_bring_enemies_once(runner)
 
 		-- The other barrels come out too
 		t.wait(1)
-		let_barrel_events_through(t)
 
-		local barrel_events = 0
-		local start_random_event = TerrorEventMixer.start_random_event
-
-		TerrorEventMixer.start_random_event = function (event_chunk_name, ...)
-			if event_chunk_name == "barrel_pickup" then
-				barrel_events = barrel_events + 1
-			end
-
-			return start_random_event(event_chunk_name, ...)
-		end
-
-		t.after(function ()
-			TerrorEventMixer.start_random_event = start_random_event
-		end)
+		local held_events, start_held_event = hold_barrel_events(t)
 
 		for _, entry in ipairs(t.on_main_thread(barrels_in_spawners)) do
 			local function barrel()
@@ -437,38 +415,27 @@ local function barrels_bring_enemies_once(runner)
 				return position_text(Unit.world_position(entry.spawner.unit, 0))
 			end)
 
-			barrel_events = 0
+			local events_before = #held_events
 
-			if t.expect(stand_by(t, runner, barrel), "the player can't reach the barrel at %s", place) then
-				if not t.expect(pick_up(t, taken), "the player didn't pick up the barrel at %s", place) then
+			for _, which in ipairs({ "barrel", "thrown barrel" }) do
+				if not t.expect(stand_by(t, runner, barrel), "the player can't reach the %s at %s", which, place) then
+					break
+				end
+
+				if not t.expect(pick_up(t, taken), "the player didn't pick up the %s at %s", which, place) or
+					not throw(t, barrel) then
 					return
 				end
 
-				if t.expect(barrel_events == 1, "the first pickup at %s started barrel_pickup %d times", place, barrel_events) then
-					enemies_come_close(t, place)
-				end
+				t.expect(#held_events == events_before + 1, "after picking up the %s at %s, %d barrel events had started, not 1",
+					which, place, #held_events - events_before)
+			end
 
-				if not throw(t, barrel) then
-					return
-				end
-
-				if t.expect(stand_by(t, runner, barrel), "the player can't reach the thrown barrel at %s", place) then
-					if not t.expect(pick_up(t, taken), "the player didn't pick up the thrown barrel at %s", place) then
-						return
-					end
-
-					t.wait(NO_ENEMIES_WAIT)
-
-					local enemies = t.on_main_thread(barrel_event_enemies)
-
-					t.expect(barrel_events <= 1, "picking up the thrown barrel at %s started barrel_pickup again", place)
-					t.expect(enemies == 0, "%d berzerkers or plague monks came after picking up the thrown barrel at %s", enemies,
-						place)
-
-					if not throw(t, barrel) then
-						return
-					end
-				end
+			if #held_events > events_before then
+				t.on_main_thread(function ()
+					start_held_event(held_events[#held_events])
+				end)
+				enemies_come_close(t, place)
 			end
 		end
 	end

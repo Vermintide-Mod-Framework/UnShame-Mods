@@ -10,9 +10,10 @@ local AMBUSH_BREEDS = {
 	pickup_berzerkers = "chaos_berzerker",
 	pickup_plague_monks = "skaven_plague_monk",
 }
--- An enemy came close once it's this near the player, which is about where it attacks from. It then stays for a moment.
+-- An enemy came close once it's this near the player, which is about where it attacks from
 local CLOSE_DISTANCE = 3 -- m
-local TIME_NEXT_TO_PLAYER = 2 -- seconds
+-- How long the enemies keep fighting the player once all of them have come close
+local FIGHT_TIME = 3 -- seconds
 -- How long all of an ambush's enemies may take to come close
 local CLOSE_TIMEOUT = 60 -- seconds
 -- All of an ambush's enemies are out once none has come out for this long
@@ -334,13 +335,14 @@ return function (settings)
 		end)
 	end
 
-	-- Waits until each of an event's enemies of the breed has come right up to the player. Each one is taken away a little after that,
-	-- as if the player killed it. For each one that doesn't come, it logs where it came out, where it is and what it's
-	-- doing.
+	-- Waits until each of an event's enemies of the breed has come right up to the player. They all stay until the last one
+	-- has come, and are taken away after that. For each one that doesn't come, it logs where it came out, where it is and
+	-- what it's doing.
 	function tests.enemies_come_close(t, breed_name, place, close_distance)
 		local conflict = Managers.state.conflict
 		local enemies = {}
 		local last_spawn = 0
+		local last_close = 0
 
 		t.wait_until(function ()
 			local now = Managers.time:time("game")
@@ -360,15 +362,13 @@ return function (settings)
 					local distance = Vector3.distance(position, player_position)
 					local blackboard = BLACKBOARDS[unit]
 
-					waiting = true
-
-					if distance < (close_distance or CLOSE_DISTANCE) then
-						enemy.close_since = enemy.close_since or now
+					if distance < (close_distance or CLOSE_DISTANCE) and not enemy.close then
+						enemy.close = true
+						last_close = now
 					end
 
-					if enemy.close_since and now - enemy.close_since > TIME_NEXT_TO_PLAYER then
-						conflict:destroy_unit(unit, blackboard, "test")
-					else
+					if not enemy.close then
+						waiting = true
 						enemy.last_seen = string.format("%.1f m away at %s, %s, %s", distance, position_text(position),
 							blackboard.active_node and blackboard.active_node.name or "doing nothing",
 							blackboard.no_path_found and "no path" or "has a path")
@@ -376,7 +376,8 @@ return function (settings)
 				end
 			end
 
-			return next(enemies) and not waiting and now - last_spawn > LAST_SPAWN_WAIT
+			return next(enemies) and not waiting and now - last_spawn > LAST_SPAWN_WAIT and
+				now - last_close > FIGHT_TIME
 		end, CLOSE_TIMEOUT, "the enemies at " .. place)
 
 		local close, total = 0, 0
@@ -384,7 +385,7 @@ return function (settings)
 		for unit, enemy in pairs(enemies) do
 			total = total + 1
 
-			if enemy.close_since then
+			if enemy.close then
 				close = close + 1
 			else
 				t.expect(false, "the %s from %s didn't come close at %s: %s, last seen %s", enemy.breed_name, enemy.from, place,
@@ -399,8 +400,9 @@ return function (settings)
 		end)
 	end
 
-	-- Checks at each of the level's spawners that taking an item brings enemies right up to the player, and that taking
-	-- the same item again after a drop starts no ambush
+	-- Checks at each of the level's spawners that taking an item starts an ambush, that taking the same item again after a
+	-- drop starts none, and that the ambush's enemies come right up to the player. The drop comes first, since a carried
+	-- barrel explodes soon after an enemy hits the player.
 	local function ambush_at_each_spawner(t)
 		tests.drop_afterwards(t)
 
@@ -413,25 +415,29 @@ return function (settings)
 
 			local ambushes_before = #started
 
-			if not take_new_item(t, spawner) then
+			if not (take_new_item(t, spawner) and drop_item(t, spawner)) then
 				return
 			end
 
-			local breed_name = AMBUSH_BREEDS[started[#started]]
-
-			if t.expect(#started == ambushes_before + 1, "taking the %s at %s started %d ambushes", settings.name, place,
-				#started - ambushes_before) then
-				tests.enemies_come_close(t, breed_name, place)
-			end
-
-			if not (drop_item(t, spawner) and pick_up_item(t, spawner)) then
+			-- Without this, pick_up_item would make a new item, which brings an ambush of its own
+			if not t.expect(t.on_main_thread(function ()
+				return lies_in_level(spawner.items[1])
+			end), "the dropped %s at %s is gone", settings.name, place) then
 				return
 			end
 
-			t.expect(#started <= ambushes_before + 1, "taking the dropped %s at %s started an ambush", settings.name, place)
-
-			if not drop_item(t, spawner) then
+			if not (pick_up_item(t, spawner) and drop_item(t, spawner)) then
 				return
+			end
+
+			-- No item is left to explode in the fight
+			t.expect(remove_items(t), "the %s at %s wasn't removed", settings.name, place)
+
+			t.expect(#started == ambushes_before + 1, "taking the %s at %s twice started %d ambushes instead of 1",
+				settings.name, place, #started - ambushes_before)
+
+			if #started > ambushes_before then
+				tests.enemies_come_close(t, AMBUSH_BREEDS[started[#started]], place)
 			end
 		end
 	end
