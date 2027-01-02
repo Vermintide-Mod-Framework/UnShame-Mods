@@ -1040,8 +1040,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
   and a seventh, with stand-ins for the last delivery, the win and the achievement's count, so nothing is won or saved.
   Drops by clients and the throws into the coach aren't covered.
-- `tests/carried_items.lua` also takes a sack at each spawner. Every enemy of the ambush has to come within 3 m of the
-  player, and the dropped sack has to bring none. This hasn't run in the game yet.
+- `tests/carried_items.lua` also takes a sack at each spawner. The dropped sack has to bring no second ambush, and then
+  every enemy of the first one has to come within 3 m of the player.
+  - The drop comes before the enemies do. A hit on a player who carries a barrel lights it, and it explodes 4 s later.
 - Every other check of the suite passed on 2026-12-30, after the user moved `spawner_invis_directional_vt1_3403`, `_3389` and
   `spawner_invis_wall_climb_20_vt1_3418`.
 
@@ -1165,7 +1166,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - Every two barrels placed bring a Rat Ogre and two disablers, as the user asked (2027-01-02): `two_barrels_placed`.
   That's four times, the last with the eighth barrel, as the escape starts.
   - Each disabler is a Packmaster, a Gutter Runner or a Leech (`chaos_corruptor_sorcerer`), at random.
-  - The event's own wait for its two Rat Ogres counts these too. It goes on after 120 s anyway.
+  - The event's own wait for its two Rat Ogres doesn't count these, as the user asked (2027-01-02). It counts its own
+    with `spawn_counter_category`.
   - Killing one of these Rat Ogres fails High As A Kite, as any does.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
   spawned Rat Ogre. `tests/wins.lua` has the stand-ins for a win and a mission's end, which it shares with

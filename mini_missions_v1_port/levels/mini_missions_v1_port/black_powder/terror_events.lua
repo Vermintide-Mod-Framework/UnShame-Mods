@@ -173,17 +173,19 @@ local terror_events = {
 			"delay",
 			duration = 15
 		},
-		-- Onslaught's second Rat Ogre
+		-- Onslaught's second Rat Ogre. The event counts its own two, so it doesn't wait for those of two_barrels_placed.
 		{
 			"spawn",
-			breed_name = "skaven_rat_ogre"
+			breed_name = "skaven_rat_ogre",
+			spawn_counter_category = "rat_ogres"
 		},
 		{
 			"spawn",
 			{
 				1
 			},
-			breed_name = "skaven_rat_ogre"
+			breed_name = "skaven_rat_ogre",
+			spawn_counter_category = "rat_ogres"
 		},
 		{
 			"delay",
@@ -203,10 +205,10 @@ local terror_events = {
 			composition_type = "event_extra_spice_small"
 		},
 		{
-			"continue_when",
+			"continue_when_spawned_count",
 			duration = 120,
-			condition = function (t)
-				return count_event_breed("skaven_rat_ogre") < 1
+			condition = function (counter)
+				return counter.rat_ogres < 1
 			end
 		},
 		{
