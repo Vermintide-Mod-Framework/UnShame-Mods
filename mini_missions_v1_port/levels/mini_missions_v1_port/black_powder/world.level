@@ -274590,6 +274590,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "318dc505-ddac-4553-9e6a-d10b923a7703"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -274629,6 +274631,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "c397f997-f205-42ab-bc9b-cdd0f700b380"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -274667,6 +274671,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
