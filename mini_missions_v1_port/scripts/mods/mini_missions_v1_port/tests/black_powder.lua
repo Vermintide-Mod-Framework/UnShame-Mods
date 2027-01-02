@@ -97,9 +97,10 @@ local BOAT_TIMEOUT = 10 -- seconds
 -- The trigger on the boat that the barrels are thrown into
 local BOAT_TRIGGER = "c_socket_01"
 
--- The terror events the level's flow starts for new barrels and for every two barrels placed
+-- The terror events the level's flow starts for new barrels, for every two barrels placed, and to stop the waves
 local NEW_BARRELS_EVENT = "new_barrels_stormvermin"
 local PLACED_BARRELS_EVENT = "two_barrels_placed"
+local STOP_EVENT = "bridge_event_stop"
 local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner", "chaos_corruptor_sorcerer" }
 -- How near a Rat Ogre counts as close. It's bigger than the others, and attacks from further away.
 local RAT_OGRE_DISTANCE = 5 -- m
@@ -107,7 +108,8 @@ local RAT_OGRE_DISTANCE = 5 -- m
 local SPAWN_TIMEOUT = 15 -- seconds
 
 -- Fills the boat with the eight barrels, on which the level's flow starts the escape. Checks that the flow starts the
--- Rat Ogre's event for every two barrels, and the stormvermin's for the new barrels after the second, fourth and sixth.
+-- Rat Ogre's event for every two barrels, the stormvermin's for the new barrels after the second, fourth and sixth, and
+-- stops the waves once.
 -- The test runner keeps terror events off, so no enemies come.
 local function deliver_the_barrels(t)
 	local started = {}
@@ -135,6 +137,8 @@ local function deliver_the_barrels(t)
 		started[PLACED_BARRELS_EVENT] or 0)
 	t.expect(started[NEW_BARRELS_EVENT] == 3, "the new barrels started %s %d times instead of 3", NEW_BARRELS_EVENT,
 		started[NEW_BARRELS_EVENT] or 0)
+	t.expect(started[STOP_EVENT] == 1, "eight barrels started %s %d times instead of once", STOP_EVENT,
+		started[STOP_EVENT] or 0)
 
 	return escape_started
 end
@@ -228,6 +232,10 @@ return function (test_runner, level)
 	}
 
 	barrels.add_ambush_scenario(scenarios)
+	scenarios[#scenarios + 1] = {
+		name = "a chaos wave reaches the player at each barrel spawner",
+		run = barrels.horde_at_each_spawner("event_chaos_extra_spice_small", "chaos_marauder"),
+	}
 	scenarios[#scenarios + 1] = {
 		name = "barrel events bring shielded stormvermin, a Rat Ogre and two disablers",
 		run = barrel_events_bring_enemies,

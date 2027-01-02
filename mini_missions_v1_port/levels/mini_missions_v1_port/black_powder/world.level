@@ -3244,6 +3244,15 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "GreaterOrEqual"
+				FromNode = "ff54396a-4bba-5035-abf6-0f15b89ac6bb"
+				Id = "bc795cd4-e32c-47ac-aa5f-ebc9fb4c115d"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "0b103b73-42cb-4daa-8532-54dd34483426"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "85472739-8b34-50f6-ac45-3bc4f85cbdac"
 				Id = "f12ea4a4-cd32-59e3-a6b0-5f1f71019c84"
@@ -14408,6 +14417,64 @@ editor_metadata = {
 				NodeLocation = {
 					X = 0
 					Y = 26600
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "bridge_event_stop"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "0b103b73-42cb-4daa-8532-54dd34483426"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 2100
+					Y = 7680
 				}
 				OutEvents = [
 					"Out"
@@ -284971,6 +285038,11 @@ flow = {
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
+					{
+						event = 0
+						id = "0b103b73-42cb-4daa-8532-54dd34483426:0"
+						node = "0b103b73-42cb-4daa-8532-54dd34483426"
+					}
 				]
 			}
 			type = "compare_node"
@@ -288013,6 +288085,50 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				event_type = "bridge_event_horde_a"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "0b103b73-42cb-4daa-8532-54dd34483426"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "bridge_event_stop"
 				new_seed = null
 				origin_unit = null
 				seed = null

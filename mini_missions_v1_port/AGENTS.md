@@ -1152,8 +1152,20 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The water splashes are the docks' splashes.
   - The two music cues are `play_calm_city_docks`.
   - The two town dawn emitters (a 2D event on an emitter) and the interior-exterior crossfade emitter are cleared.
-- The terror events are Vermintide 1's `bridge_event_horde_a` with Onslaught's extra Rat Ogre (two in a row),
-  `generic_specials_fun_a` and `_b`, and the chunk `generic_special_fun`. Its hordes are Well Watch's and Vermintide 2's.
+- The terror events keep Vermintide 1's `generic_specials_fun_a` and `_b`, the chunk `generic_special_fun`, and the name
+  `bridge_event_horde_a`, which the flow starts. Onslaught's extra Rat Ogre comes with the event's own.
+- The main event's waves aren't Vermintide 1's. The user wanted it on par with Well Watch and Waterfront, and agreed on
+  the sequence (2027-01-02). Vermintide 1's was 84 small waves, mostly of 9 to 11 clan rats on Legend.
+  - Rat waves and Chaos waves take turns, 43 to 50 enemies each on Legend. Some bring Chaos warriors, berzerkers or
+    plague monks. There is no squad of shielded stormvermin, since the new barrels bring those.
+  - The next wave comes once most of the last one is dead, or after 30 s.
+  - The two Rat Ogres come once, after the third wave. Then the waves repeat through `bridge_event_repeat`, which starts
+    itself again.
+  - The flow starts `bridge_event_stop` with the eighth barrel, from the same node as `two_barrels_placed`.
+  - Rats come from the spawners the flow gives `bridge_event_a`. Everything else has no spawner id, so the game sends it
+    from hidden spawners 10 to 35 m from the players. With none there, the wave wouldn't come. Each barrel spawner has
+    at least 6, and the boat has 3.
+  - A specials burst comes at the first and the last break of each run.
 - Specials come during the whole event, as in Wheat and Chaff and as the user asked (2026-12-30). The event turns off
   only the pacing's hordes, with `control_hordes` before each wave. It had Vermintide 1's `control_pacing`, which in
   Vermintide 2 also stops the specials.
