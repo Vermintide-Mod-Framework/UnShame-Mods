@@ -690,9 +690,6 @@ changes from those are below.
   ferry trip.
 - The monster event doesn't send `docks_end_event_done`. Since the hordes don't stop, that would start a second horde
   loop next to the first.
-- A terror event must not start itself with a `start_event` step. When a level loads, the game looks through each of
-  its terror events for the breeds to load, following `start_event` steps (`ConflictUtils.add_breeds_from_event`). It
-  only skips a step that starts the event it began from, so an event that starts itself overflows the stack.
 - The waves between the areas go on through the ferry trip, every 10 to 30 s, on top of the ferry's. The dock where the
   players wait is inside `volume_trigger_extra_spice_event_02`, which stops them only when every player is out of it.
 
@@ -1160,7 +1157,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
     plague monks. There is no squad of shielded stormvermin, since the new barrels bring those.
   - The next wave comes once most of the last one is dead, or after 30 s.
   - The two Rat Ogres come once, after the third wave. Then the waves repeat through `bridge_event_repeat`, which starts
-    itself again.
+    itself again with a `run_func` step.
   - The flow starts `bridge_event_stop` with the eighth barrel, from the same node as `two_barrels_placed`.
   - Rats come from the spawners the flow gives `bridge_event_a`. Everything else has no spawner id, so the game sends it
     from hidden spawners 10 to 35 m from the players. With none there, the wave wouldn't come. Each barrel spawner has

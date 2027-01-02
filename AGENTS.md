@@ -22,6 +22,14 @@
   some saved data, like the selected mission, so a legacy window can get what only the current UI could pick. Custom
   Missions' level picture size fix in the legacy settings windows is one such guard.
 
+## Terror events
+
+- A terror event never starts itself again with a `start_event` step, and no chain of `start_event` steps leads back to an
+  event in it. Before a level loads, the game follows these steps to find the enemies it needs
+  (`ConflictUtils.add_breeds_from_event`). It doesn't notice a loop, and crashes with a stack overflow.
+- To repeat an event, end it with a `run_func` step that calls `Managers.state.conflict:start_terror_event`. The game
+  doesn't follow those, so the enemies of an event started that way have to be in one that it does see.
+
 ## Checking Lua
 
 - After editing Lua, compile it with the game's own Lua, `sdk/engine/win64/dev/lua51.dll` in the Vermintide 2 Modding

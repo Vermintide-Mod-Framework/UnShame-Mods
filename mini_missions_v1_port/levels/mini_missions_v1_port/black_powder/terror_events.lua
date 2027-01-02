@@ -125,6 +125,12 @@ local function add_rat_ogres(event)
 	})
 end
 
+-- This isn't a start_event step. Before the level loads, the game follows those to find the event's enemies, and would
+-- never get to the end of an event that starts itself.
+local function start_repeat()
+	Managers.state.conflict:start_terror_event("bridge_event_repeat")
+end
+
 -- One run through the waves. Only the first has the Rat Ogres. Each run ends by starting bridge_event_repeat.
 local function add_all_waves(event, with_rat_ogres)
 	add_horde_sound(event)
@@ -157,7 +163,7 @@ local function add_all_waves(event, with_rat_ogres)
 	add_specials(event)
 	add_break(event)
 
-	add(event, { { "start_event", start_event_name = "bridge_event_repeat" } })
+	add(event, { { "run_func", func = start_repeat } })
 end
 
 local bridge_event = {
