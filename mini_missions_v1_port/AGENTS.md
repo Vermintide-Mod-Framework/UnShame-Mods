@@ -1164,7 +1164,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   Activate, since the random pick of a group also picks used ones and picks again.
 - Every two barrels placed bring a Rat Ogre and two disablers, as the user asked (2027-01-02): `two_barrels_placed`.
   That's four times, the last with the eighth barrel, as the escape starts.
-  - Each disabler is a Packmaster or a Gutter Runner at random, as in the game's `terror_events_bell.lua`.
+  - Each disabler is a Packmaster, a Gutter Runner or a Leech (`chaos_corruptor_sorcerer`), at random.
   - The event's own wait for its two Rat Ogres counts these too. It goes on after 120 s anyway.
   - Killing one of these Rat Ogres fails High As A Kite, as any does.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a

@@ -2262,14 +2262,16 @@ local terror_events = {
 			"spawn_special",
 			breed_name = {
 				"skaven_pack_master",
-				"skaven_gutter_runner"
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
 			}
 		},
 		{
 			"spawn_special",
 			breed_name = {
 				"skaven_pack_master",
-				"skaven_gutter_runner"
+				"skaven_gutter_runner",
+				"chaos_corruptor_sorcerer"
 			}
 		}
 	},

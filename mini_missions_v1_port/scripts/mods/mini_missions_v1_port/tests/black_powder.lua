@@ -100,7 +100,7 @@ local BOAT_TRIGGER = "c_socket_01"
 -- The terror events the level's flow starts for new barrels and for every two barrels placed
 local NEW_BARRELS_EVENT = "new_barrels_stormvermin"
 local PLACED_BARRELS_EVENT = "two_barrels_placed"
-local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner" }
+local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner", "chaos_corruptor_sorcerer" }
 -- How near a Rat Ogre counts as close. It's bigger than the others, and attacks from further away.
 local RAT_OGRE_DISTANCE = 5 -- m
 -- How long the Rat Ogre and the disablers may take to spawn
