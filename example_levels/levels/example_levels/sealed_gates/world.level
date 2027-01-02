@@ -778,8 +778,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "195c6c1a-dd1a-432e-8818-1c500d892d78"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000093"
 				Priority = 0
 				ToItem = "Disable"
@@ -787,8 +787,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "87d43378-5a46-422f-9063-bb7c2d6f5dae"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000094"
 				Priority = 0
 				ToItem = "Disable"
@@ -796,8 +796,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "ed4945b7-f136-4dbf-953d-7c8025726dc1"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000095"
 				Priority = 0
 				ToItem = "Disable"
@@ -805,8 +805,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000096"
 				Priority = 0
 				ToItem = "Disable"
@@ -814,8 +814,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "eb1dbc19-7663-4908-b090-67a2103ef55b"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000097"
 				Priority = 0
 				ToItem = "Disable"
@@ -823,8 +823,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000098"
 				Priority = 0
 				ToItem = "Disable"
@@ -1336,8 +1336,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "195c6c1a-dd1a-432e-8818-1c500d892d78"
+				FromItem = "Out"
+				FromNode = "70e10000-0000-4000-8000-000000000119"
 				Id = "70e20000-0000-4000-8000-000000000158"
 				Priority = 0
 				ToItem = "In"
@@ -1354,17 +1354,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "87d43378-5a46-422f-9063-bb7c2d6f5dae"
-				Id = "70e20000-0000-4000-8000-000000000160"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "70e10000-0000-4000-8000-000000000101"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "70e10000-0000-4000-8000-000000000101"
+				FromNode = "70e10000-0000-4000-8000-000000000100"
 				Id = "70e20000-0000-4000-8000-000000000161"
 				Priority = 0
 				ToItem = "Enable"
@@ -1372,17 +1363,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "ed4945b7-f136-4dbf-953d-7c8025726dc1"
-				Id = "70e20000-0000-4000-8000-000000000162"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "70e10000-0000-4000-8000-000000000102"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "70e10000-0000-4000-8000-000000000102"
+				FromNode = "70e10000-0000-4000-8000-000000000100"
 				Id = "70e20000-0000-4000-8000-000000000163"
 				Priority = 0
 				ToItem = "Enable"
@@ -1390,17 +1372,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97"
-				Id = "70e20000-0000-4000-8000-000000000164"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "70e10000-0000-4000-8000-000000000103"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "70e10000-0000-4000-8000-000000000103"
+				FromNode = "70e10000-0000-4000-8000-000000000100"
 				Id = "70e20000-0000-4000-8000-000000000165"
 				Priority = 0
 				ToItem = "Enable"
@@ -1408,17 +1381,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "eb1dbc19-7663-4908-b090-67a2103ef55b"
-				Id = "70e20000-0000-4000-8000-000000000166"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "70e10000-0000-4000-8000-000000000104"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "70e10000-0000-4000-8000-000000000104"
+				FromNode = "70e10000-0000-4000-8000-000000000100"
 				Id = "70e20000-0000-4000-8000-000000000167"
 				Priority = 0
 				ToItem = "Enable"
@@ -1426,17 +1390,8 @@ editor_metadata = {
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Touched"
-				FromNode = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2"
-				Id = "70e20000-0000-4000-8000-000000000168"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "70e10000-0000-4000-8000-000000000105"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
-				FromNode = "70e10000-0000-4000-8000-000000000105"
+				FromNode = "70e10000-0000-4000-8000-000000000100"
 				Id = "70e20000-0000-4000-8000-000000000169"
 				Priority = 0
 				ToItem = "Enable"
@@ -5568,86 +5523,6 @@ editor_metadata = {
 				}
 				NodeLocation = {
 					X = 2960
-					Y = 460
-				}
-				Out = {
-				}
-				Time = {
-					Value = 60
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Delay"
-				Id = "70e10000-0000-4000-8000-000000000101"
-				In = {
-				}
-				NodeLocation = {
-					X = 2980
-					Y = 580
-				}
-				Out = {
-				}
-				Time = {
-					Value = 60
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Delay"
-				Id = "70e10000-0000-4000-8000-000000000102"
-				In = {
-				}
-				NodeLocation = {
-					X = 2420
-					Y = 460
-				}
-				Out = {
-				}
-				Time = {
-					Value = 60
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Delay"
-				Id = "70e10000-0000-4000-8000-000000000103"
-				In = {
-				}
-				NodeLocation = {
-					X = 2680
-					Y = 580
-				}
-				Out = {
-				}
-				Time = {
-					Value = 60
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Delay"
-				Id = "70e10000-0000-4000-8000-000000000104"
-				In = {
-				}
-				NodeLocation = {
-					X = 2420
-					Y = 580
-				}
-				Out = {
-				}
-				Time = {
-					Value = 60
-				}
-				Width = 160
-			}
-			{
-				Class = "Stingray.Flow.Delay"
-				Id = "70e10000-0000-4000-8000-000000000105"
-				In = {
-				}
-				NodeLocation = {
-					X = 2680
 					Y = 460
 				}
 				Out = {
@@ -142100,6 +141975,41 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000041:0"
 						node = "70e10000-0000-4000-8000-000000000041"
 					}
+					{
+						event = 1
+						id = "195c6c1a-dd1a-432e-8818-1c500d892d78:1"
+						node = "195c6c1a-dd1a-432e-8818-1c500d892d78"
+					}
+					{
+						event = 1
+						id = "87d43378-5a46-422f-9063-bb7c2d6f5dae:1"
+						node = "87d43378-5a46-422f-9063-bb7c2d6f5dae"
+					}
+					{
+						event = 1
+						id = "ed4945b7-f136-4dbf-953d-7c8025726dc1:1"
+						node = "ed4945b7-f136-4dbf-953d-7c8025726dc1"
+					}
+					{
+						event = 1
+						id = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97:1"
+						node = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97"
+					}
+					{
+						event = 1
+						id = "eb1dbc19-7663-4908-b090-67a2103ef55b:1"
+						node = "eb1dbc19-7663-4908-b090-67a2103ef55b"
+					}
+					{
+						event = 1
+						id = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2:1"
+						node = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2"
+					}
+					{
+						event = 0
+						id = "70e10000-0000-4000-8000-000000000100:0"
+						node = "70e10000-0000-4000-8000-000000000100"
+					}
 				]
 			}
 			type = "relay"
@@ -144001,16 +143911,6 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000119:0"
 						node = "70e10000-0000-4000-8000-000000000119"
 					}
-					{
-						event = 1
-						id = "ed4945b7-f136-4dbf-953d-7c8025726dc1:1"
-						node = "ed4945b7-f136-4dbf-953d-7c8025726dc1"
-					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000102:0"
-						node = "70e10000-0000-4000-8000-000000000102"
-					}
 				]
 			}
 			type = "trigger"
@@ -144053,16 +143953,6 @@ flow = {
 						event = 0
 						id = "70e10000-0000-4000-8000-000000000119:0"
 						node = "70e10000-0000-4000-8000-000000000119"
-					}
-					{
-						event = 1
-						id = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2:1"
-						node = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2"
-					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000105:0"
-						node = "70e10000-0000-4000-8000-000000000105"
 					}
 				]
 			}
@@ -144107,16 +143997,6 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000119:0"
 						node = "70e10000-0000-4000-8000-000000000119"
 					}
-					{
-						event = 1
-						id = "eb1dbc19-7663-4908-b090-67a2103ef55b:1"
-						node = "eb1dbc19-7663-4908-b090-67a2103ef55b"
-					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000104:0"
-						node = "70e10000-0000-4000-8000-000000000104"
-					}
 				]
 			}
 			type = "trigger"
@@ -144159,16 +144039,6 @@ flow = {
 						event = 0
 						id = "70e10000-0000-4000-8000-000000000119:0"
 						node = "70e10000-0000-4000-8000-000000000119"
-					}
-					{
-						event = 1
-						id = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97:1"
-						node = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97"
-					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000103:0"
-						node = "70e10000-0000-4000-8000-000000000103"
 					}
 				]
 			}
@@ -144213,16 +144083,6 @@ flow = {
 						id = "70e10000-0000-4000-8000-000000000119:0"
 						node = "70e10000-0000-4000-8000-000000000119"
 					}
-					{
-						event = 1
-						id = "195c6c1a-dd1a-432e-8818-1c500d892d78:1"
-						node = "195c6c1a-dd1a-432e-8818-1c500d892d78"
-					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000100:0"
-						node = "70e10000-0000-4000-8000-000000000100"
-					}
 				]
 			}
 			type = "trigger"
@@ -144265,16 +144125,6 @@ flow = {
 						event = 0
 						id = "70e10000-0000-4000-8000-000000000119:0"
 						node = "70e10000-0000-4000-8000-000000000119"
-					}
-					{
-						event = 1
-						id = "87d43378-5a46-422f-9063-bb7c2d6f5dae:1"
-						node = "87d43378-5a46-422f-9063-bb7c2d6f5dae"
-					}
-					{
-						event = 0
-						id = "70e10000-0000-4000-8000-000000000101:0"
-						node = "70e10000-0000-4000-8000-000000000101"
 					}
 				]
 			}
@@ -146116,106 +145966,26 @@ flow = {
 						id = "195c6c1a-dd1a-432e-8818-1c500d892d78:0"
 						node = "195c6c1a-dd1a-432e-8818-1c500d892d78"
 					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 60
-			}
-		}
-		{
-			id = "70e10000-0000-4000-8000-000000000101"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
 					{
 						event = 0
 						id = "87d43378-5a46-422f-9063-bb7c2d6f5dae:0"
 						node = "87d43378-5a46-422f-9063-bb7c2d6f5dae"
 					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 60
-			}
-		}
-		{
-			id = "70e10000-0000-4000-8000-000000000102"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
 					{
 						event = 0
 						id = "ed4945b7-f136-4dbf-953d-7c8025726dc1:0"
 						node = "ed4945b7-f136-4dbf-953d-7c8025726dc1"
 					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 60
-			}
-		}
-		{
-			id = "70e10000-0000-4000-8000-000000000103"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
 					{
 						event = 0
 						id = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97:0"
 						node = "916239ea-4f8a-475e-b9d0-81c9dcf3ae97"
 					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 60
-			}
-		}
-		{
-			id = "70e10000-0000-4000-8000-000000000104"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
 					{
 						event = 0
 						id = "eb1dbc19-7663-4908-b090-67a2103ef55b:0"
 						node = "eb1dbc19-7663-4908-b090-67a2103ef55b"
 					}
-				]
-			}
-			type = "delay"
-			variable_values = {
-				time = 60
-			}
-		}
-		{
-			id = "70e10000-0000-4000-8000-000000000105"
-			in_variables = {
-				time = {
-					type = "float"
-				}
-			}
-			out_events = {
-				out = [
 					{
 						event = 0
 						id = "cc5346a0-9bcb-4b32-ab5b-0a71899f64f2:0"

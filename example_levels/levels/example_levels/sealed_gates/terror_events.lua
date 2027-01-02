@@ -203,6 +203,7 @@ return {
 			},
 		},
 		-- Starts when a player enters one of the ambush triggers. Sends a big spice wave from spawners near the players.
+		-- Then the flow turns all the ambush triggers off for 60 s.
 		ambush = {
 			{
 				"event_horde",
