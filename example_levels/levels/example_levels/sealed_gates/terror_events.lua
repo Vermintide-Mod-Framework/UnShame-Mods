@@ -331,10 +331,10 @@ return {
 				composition_type = "chaos_berzerkers_small",
 			},
 		},
-		barrel_fanatics = {
+		barrel_plague_monks = {
 			{
 				"event_horde",
-				composition_type = "event_small_fanatics",
+				composition_type = "plague_monks_small",
 			},
 		},
 		-- Sends extra Chaos elites when the portal takes too long. The flow starts this 240 s after the bar starts, and
@@ -452,11 +452,11 @@ return {
 		},
 	},
 	weighted_random_terror_events = {
-		-- Picks berzerkers or fanatics with even odds
+		-- Picks berzerkers or plague monks with even odds
 		barrel_pickup = {
 			"barrel_berzerkers",
 			1,
-			"barrel_fanatics",
+			"barrel_plague_monks",
 			1,
 		},
 	},

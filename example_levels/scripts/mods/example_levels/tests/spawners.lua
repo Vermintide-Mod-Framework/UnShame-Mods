@@ -152,8 +152,8 @@ local PICKUP_DISTANCES = { 1.2, 0.8, 1.6 } -- m
 -- How far above and below a spot the navmesh is looked for
 local NAVMESH_SEARCH_HEIGHT = 2 -- m
 -- The terror events that barrel_pickup picks from, and their enemies
-local BARREL_EVENTS = { barrel_berzerkers = true, barrel_fanatics = true }
-local BARREL_EVENT_BREEDS = { "chaos_berzerker", "chaos_fanatic" }
+local BARREL_EVENTS = { barrel_berzerkers = true, barrel_plague_monks = true }
+local BARREL_EVENT_BREEDS = { "chaos_berzerker", "skaven_plague_monk" }
 -- How long the test waits for the enemies of a barrel pickup to come, and watches that none come after the second
 local ENEMY_WAIT = 30 -- seconds
 
@@ -260,7 +260,7 @@ local function pick_up(t, taken)
 end
 
 -- The character takes a barrel from its spawner, throws it down and picks it up again. The first pickup starts
--- barrel_pickup, which brings berzerkers or fanatics. The second one starts nothing.
+-- barrel_pickup, which brings berzerkers or plague monks. The second one starts nothing.
 local function barrel_brings_enemies_once(runner)
 	return function (t)
 		-- The barrels come out once a player reaches a gate, and its volume sends gate_investigated. It is sent while
@@ -347,9 +347,9 @@ local function barrel_brings_enemies_once(runner)
 
 		local enemies_came = t.wait_until(function ()
 			return barrel_event_enemies() > enemies_before
-		end, ENEMY_WAIT, "berzerkers or fanatics")
+		end, ENEMY_WAIT, "berzerkers or plague monks")
 
-		t.expect(enemies_came, "no berzerkers or fanatics came after the first pickup")
+		t.expect(enemies_came, "no berzerkers or plague monks came after the first pickup")
 
 		-- The carried barrel can only be thrown. It lands as a new barrel in the same slot of its spawner.
 		t.look(-30, 0)
@@ -390,9 +390,9 @@ local function barrel_brings_enemies_once(runner)
 
 		t.expect(barrel_events == 1, "picking up the thrown barrel started barrel_pickup again")
 		t.expect(enemies_after_second <= enemies_after_first,
-			"%d more berzerkers or fanatics came after picking up the thrown barrel",
+			"%d more berzerkers or plague monks came after picking up the thrown barrel",
 			enemies_after_second - enemies_after_first)
-		t.log("%d berzerkers or fanatics came after the first pickup, %d after the second",
+		t.log("%d berzerkers or plague monks came after the first pickup, %d after the second",
 			enemies_after_first - enemies_before, math.max(enemies_after_second - enemies_after_first, 0))
 	end
 end
@@ -414,7 +414,7 @@ return function (runner, level_key)
 				run = enemies_survive_spawning("chaos_warrior", hidden_spawner),
 			},
 			{
-				name = "a barrel from its spawner brings berzerkers or fanatics, not again after a drop",
+				name = "a barrel from its spawner brings berzerkers or plague monks, not again after a drop",
 				run = barrel_brings_enemies_once(runner),
 			},
 		},
