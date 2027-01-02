@@ -75,7 +75,7 @@ changed there since.
   ends.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
   one with a kill doesn't.
-- [ ] For the user in the game: using a career skill drops the barrel, and specials come during the whole event.
+- [ ] For the user in the game: specials come during the whole event.
 - [ ] Run `/test black_powder:ambush`. Enemies from `spawner_invis_directional_7` (128.6 -66.1 44.6) stood still without a
   path. The user added `climb_unit_edge_040` and `climb_unit_edge_043` next to it (2027-01-02).
 - [ ] For the user in the game: the new main event, with rat and Chaos waves taking turns until the eighth barrel is on

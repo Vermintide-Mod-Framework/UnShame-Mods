@@ -1,5 +1,5 @@
--- Tests for the items players carry in both hands, Wheat and Chaff's sacks and Black Powder's barrels: career skills drop
--- the carried item, and taking one from its spawner brings enemies. The levels' suites share them.
+-- Tests for the items players carry in both hands, Wheat and Chaff's sacks and Black Powder's barrels. Taking one from its
+-- spawner brings enemies, which both levels' suites check. Career skills drop a sack, which only Wheat and Chaff's does.
 
 -- How long the player's new unit may take to appear after their career changes
 local RESPAWN_TIMEOUT = 30 -- seconds

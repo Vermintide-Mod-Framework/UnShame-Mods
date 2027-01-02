@@ -1034,8 +1034,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
 - The Content is set up for test runs as for Waterfront.
 - `tests/wheat_and_chaff.lua` is the `wheat_and_chaff` suite, run with `/test wheat_and_chaff`. It has Waterfront's
   spawner checks. It also checks stormvermin from the hidden spawners and the ones the terror events name.
-- The suite's sack checks are in `tests/sacks.lua`, and the ones for career skills in `tests/carried_items.lua`, which
-  Black Powder's suite shares. They respawn the player as each career, pick up a sack the game's
+- The suite's sack checks are in `tests/sacks.lua`, and the ones for career skills in `tests/carried_items.lua`.
+  They respawn the player as each career, pick up a sack the game's
   way and press the skill's key. Careers the player doesn't own are skipped. Special Delivery is checked with six throws
   and a seventh, with stand-ins for the last delivery, the win and the achievement's count, so nothing is won or saved.
   Drops by clients and the throws into the coach aren't covered.
@@ -1163,12 +1163,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
     from hidden spawners 10 to 35 m from the players. With none there, the wave wouldn't come. Each barrel spawner has
     at least 6, and the boat has 3.
   - A specials burst comes at the first and the last break of each run.
+  - The horn sounds before the first wave after each break. It's `enemy_horde_chaos_stinger` when that is a Chaos wave.
 - Specials come during the whole event, as in Wheat and Chaff and as the user asked (2026-12-30). The event turns off
   only the pacing's hordes, with `control_hordes` before each wave. It had Vermintide 1's `control_pacing`, which in
   Vermintide 2 also stops the specials.
-- Using any career skill drops the barrel the player carries, as with Wheat and Chaff's sacks and as the user asked
-  (2026-12-30). When a player is made to drop a keg (`explosive_barrel_objective`), the game spawns an ordinary
-  `explosive_barrel`, also when they're downed. The boat takes both, and both count as the spawner's barrel.
+- The mod doesn't make career skills drop the barrel, as the user asked (2027-01-02). Only Wheat and Chaff's sacks have
+  that. The game itself still drops it for the skills that bring out a weapon.
+- When a player is made to drop a keg (`explosive_barrel_objective`), the game spawns an ordinary `explosive_barrel`, also
+  when they're downed. The boat takes both, and both count as the spawner's barrel.
 - Taking a barrel from its spawner brings berzerkers or plague monks, as with Wheat and Chaff's sacks (2027-01-02).
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
 - Each two new barrels bring `storm_vermin_shields_small`, as the user asked (2027-01-02): `new_barrels_stormvermin`.
@@ -1185,7 +1187,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `tests/sacks.lua`.
   - It has Wheat and Chaff's spawner checks. Stormvermin are checked from the hidden spawners and from those the flow can
     give `bridge_event_a`.
-  - It has the same checks of career skills and ambushes, with barrels.
+  - It has the same checks of ambushes, with barrels.
   - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
     level then has to start `bridge_escape` and turn on the boat's end area. It also counts how often the flow starts
     the two barrel events.

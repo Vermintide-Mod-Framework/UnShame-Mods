@@ -259,26 +259,9 @@ mod:hook_safe("GameModeManager", "complete_level", function (self)
 	end
 end)
 
--- In Wheat and Chaff and Black Powder, a player who uses their career skill drops the sack or barrel they carry. The game
--- already does this for the skills that bring out a weapon of their own. The Outcast Engineer, the Necromancer and the
--- Sister of the Thorn can't use their skill while they carry one.
-
--- What a skill makes the player drop in each level. The game drops a powder keg as an ordinary explosive barrel, so
--- Black Powder has both.
-local ITEMS_SKILLS_DROP = {
-	[levels.wheat_and_chaff.key] = { "grain_sack" },
-	[levels.black_powder.key] = { "explosive_barrel_objective", "explosive_barrel" },
-}
-
-local function carries_an_item_skills_drop(inventory_extension)
-	for _, item_name in ipairs(ITEMS_SKILLS_DROP[Managers.state.game_mode:level_key()] or {}) do
-		if inventory_extension:has_inventory_item("slot_level_event", item_name) then
-			return true
-		end
-	end
-
-	return false
-end
+-- In Wheat and Chaff, a player who uses their career skill drops the sack they carry. The game already does this for the
+-- skills that bring out a weapon of their own. The Outcast Engineer, the Necromancer and the Sister of the Thorn can't use
+-- their skill while they carry one.
 
 -- The skills without a weapon. Each plays its voice line once it's really used, not when it's aimed or cancelled.
 local SKILLS_WITHOUT_A_WEAPON = {
@@ -301,7 +284,8 @@ for _, class_name in ipairs(SKILLS_WITHOUT_A_WEAPON) do
 		-- The Huntsman's skill names the field without the underscore
 		local inventory_extension = ScriptUnit.extension(self._owner_unit or self.owner_unit, "inventory_system")
 
-		if carries_an_item_skills_drop(inventory_extension) then
+		if Managers.state.game_mode:level_key() == levels.wheat_and_chaff.key and
+			inventory_extension:has_inventory_item("slot_level_event", "grain_sack") then
 			inventory_extension:check_and_drop_pickups("career_ability")
 		end
 	end)

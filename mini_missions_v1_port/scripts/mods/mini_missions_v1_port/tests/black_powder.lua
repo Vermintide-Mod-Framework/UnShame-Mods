@@ -232,7 +232,6 @@ return function (test_runner, level)
 		name = "barrel events bring shielded stormvermin, a Rat Ogre and two disablers",
 		run = barrel_events_bring_enemies,
 	}
-	barrels.add_skill_scenarios(scenarios)
 
 	-- The boat stays full, so this is the last one
 	scenarios[#scenarios + 1] = {
