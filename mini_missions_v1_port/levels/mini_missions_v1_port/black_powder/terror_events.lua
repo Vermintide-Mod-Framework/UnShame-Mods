@@ -98,8 +98,12 @@ local function add_break(event)
 	})
 end
 
-local function add_horde_sound(event)
-	add(event, { { "play_stinger", stinger_name = "enemy_horde_stinger" } })
+-- The horn before a rat wave, and the one before a Chaos wave
+local RAT_HORN = "enemy_horde_stinger"
+local CHAOS_HORN = "enemy_horde_chaos_stinger"
+
+local function add_horn(event, horn)
+	add(event, { { "play_stinger", stinger_name = horn } })
 end
 
 -- On the flow event specials, the flow starts one of the two specials bursts
@@ -133,7 +137,7 @@ end
 
 -- One run through the waves. Only the first has the Rat Ogres. Each run ends by starting bridge_event_repeat.
 local function add_all_waves(event, with_rat_ogres)
-	add_horde_sound(event)
+	add_horn(event, RAT_HORN)
 	add_wave(event, "clan_rats")
 	add_wave(event, "marauders")
 	add_wave(event, "slaves", "chaos_warriors_small")
@@ -144,19 +148,19 @@ local function add_all_waves(event, with_rat_ogres)
 		add_rat_ogres(event)
 	end
 
-	add_horde_sound(event)
+	add_horn(event, CHAOS_HORN)
 	add_wave(event, "fanatics")
 	add_wave(event, "clan_rats")
 	add_wave(event, "marauders", "plague_monks_small")
 	add_break(event)
 
-	add_horde_sound(event)
+	add_horn(event, RAT_HORN)
 	add_wave(event, "slaves", "chaos_berzerkers_small")
 	add_wave(event, "fanatics")
 	add_wave(event, "clan_rats", "chaos_warriors_small")
 	add_break(event)
 
-	add_horde_sound(event)
+	add_horn(event, CHAOS_HORN)
 	add_wave(event, "marauders", "plague_monks_small")
 	add_wave(event, "slaves", "chaos_berzerkers_small")
 	add_wave(event, "fanatics")
