@@ -58274,7 +58274,7 @@ editor_metadata = {
 	Transients = {
 		Camera = {
 			FarRange = 1000
-			InterestPointDistance = 3.292931
+			InterestPointDistance = 1.675016
 			OrthographicPlane = {
 				W = 1
 				X = 0
@@ -58283,19 +58283,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 185.066528
-				Y = -62.141663
-				Z = 52.425365
+				X = 138.436066
+				Y = -62.745525
+				Z = 46.579453
 			}
 			ProjectionType = 1
 			Rot = {
-				W = 0.420052
-				X = -0.123322
-				Y = -0.253238
-				Z = 0.862681
+				W = -0.593475
+				X = 0.093682
+				Y = 0.124617
+				Z = -0.789609
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.4437
+			TranslationSpeed = 0.2958
 		}
 	}
 	Triggers = [
@@ -274574,6 +274574,84 @@ editor_metadata = {
 			StoryOverridePoses = {
 			}
 			Type = "units/whitebox/whitebox_cube_1x1_invis"
+		}
+		{
+			Cameras = {
+			}
+			Id = "6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_040"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 131.363068
+				Y = -65.917412
+				Z = 46.988907
+			}
+			Rot = {
+				W = -0.761485
+				X = 0
+				Y = 0
+				Z = 0.648183
+			}
+			Scl = {
+				X = 2.62561
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "4f8ae241-d08c-48e9-9a9b-982c8faee9a6"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_043"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 134.579834
+				Y = -65.176056
+				Z = 43.978813
+			}
+			Rot = {
+				W = -0.763749
+				X = 0.011
+				Y = -0.017813
+				Z = 0.645174
+			}
+			Scl = {
+				X = 2.742035
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "4f8ae241-d08c-48e9-9a9b-982c8faee9a6"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 	]
 	Volumes = [
@@ -504222,6 +504300,68 @@ units = [
 			0.1
 		]
 		type = "units/whitebox/whitebox_cube_1x1_invis"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"
+		}
+		id = "6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_040"
+		pos = [
+			131.363068
+			-65.917412
+			46.988907
+		]
+		rot = [
+			0
+			0
+			0.648183
+			-0.761485
+		]
+		scl = [
+			2.62561
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "4f8ae241-d08c-48e9-9a9b-982c8faee9a6"
+		}
+		id = "4f8ae241-d08c-48e9-9a9b-982c8faee9a6"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_043"
+		pos = [
+			134.579834
+			-65.176056
+			43.978813
+		]
+		rot = [
+			0.011
+			-0.017813
+			0.645174
+			-0.763749
+		]
+		scl = [
+			2.742035
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
 	}
 	{
 		cameras = {

@@ -200,6 +200,8 @@ Steps for one level:
   Powder 25, Wheat and Chaff 17, Waterfront 20 and Man the Ramparts 22.
 - One in each of Well Watch, Black Powder and Wheat and Chaff is `mover_blocker_inverted`, which keeps players inside
   it. In two of them it is the volume named `mover_blocker`.
+  - They don't stop enemies that walk or climb, and the generated nav mesh goes through them. An enemy that is staggered
+    or falls does collide with them (`filter_ai_mover`).
 - Nav tag volumes and damage volumes come from each level's `world_nav_tag_volumes.lua` in Vermintide 1's bundles. They
   are the `NO_SPAWN` volumes, where enemies don't spawn, and the nav layers the flow turns on and off. Those are
   Waterfront's 20 to 28, and layer 20 in Well Watch and Man the Ramparts. The kill and death volumes become

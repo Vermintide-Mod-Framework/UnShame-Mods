@@ -76,9 +76,8 @@ changed there since.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
   one with a kill doesn't.
 - [ ] For the user in the game: using a career skill drops the barrel, and specials come during the whole event.
-- [ ] For the user in the editor: enemies from `spawner_invis_directional_7` (128.6 -66.1 44.6) stand still on their
-  scaffold, and the game removes them. No climb connection is within 9 m of it. `climb_unit_edge_130` and
-  `climb_unit_edge_124` are the nearest hand-placed ledges, and have none. Connect one, or move the spawner.
+- [ ] Run `/test black_powder:ambush`. Enemies from `spawner_invis_directional_7` (128.6 -66.1 44.6) stood still without a
+  path. The user added `climb_unit_edge_040` and `climb_unit_edge_043` next to it (2027-01-02).
 - [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the
   game: each two new barrels bring shielded stormvermin, and every two barrels placed bring a Rat Ogre and two disablers.
 - [ ] Run `/test black_powder:ambush`. Then, for the user in the game: taking a barrel from its spawner brings berzerkers or
