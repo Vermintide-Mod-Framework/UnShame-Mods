@@ -21,6 +21,7 @@ local CONFIG = {
 
 local INFANTRY = {
 	"skaven_clan_rat",
+	"skaven_clan_rat_with_shield",
 	"skaven_slave",
 	"chaos_marauder",
 	"chaos_marauder_with_shield",
@@ -31,6 +32,7 @@ local ELITES = { "skaven_storm_vermin_commander", "chaos_raider" }
 -- The hordes each wave is made of. All are the game's.
 local WAVES = {
 	clan_rats = { "event_extra_spice_small", "event_extra_spice_small", "event_extra_spice_large" },
+	shielded_clan_rats = { "event_medium_shield", "event_extra_spice_small" },
 	slaves = { "event_large" },
 	marauders = {
 		"event_chaos_extra_spice_small",
@@ -40,6 +42,9 @@ local WAVES = {
 	},
 	fanatics = { "event_large_chaos", "event_chaos_extra_spice_medium" },
 }
+
+-- The waves that come from the spawners the flow gives the event's id
+local RAT_WAVES = { clan_rats = true, shielded_clan_rats = true, slaves = true }
 
 local function count_breeds(breed_names)
 	local count = 0
@@ -68,13 +73,11 @@ local function add_wave(event, wave, squad)
 	add(event, { { "control_hordes", enable = false } })
 
 	for _, composition_type in ipairs(WAVES[wave]) do
-		local is_rats = wave == "clan_rats" or wave == "slaves"
-
 		add(event, {
 			{
 				"event_horde",
 				composition_type = composition_type,
-				spawner_id = is_rats and "bridge_event_a" or nil,
+				spawner_id = RAT_WAVES[wave] and "bridge_event_a" or nil,
 				limit_spawners = wave == "clan_rats" and 4 or nil,
 			},
 		})
@@ -140,7 +143,7 @@ local function add_all_waves(event, with_rat_ogres)
 	add_horn(event, RAT_HORN)
 	add_wave(event, "clan_rats")
 	add_wave(event, "marauders")
-	add_wave(event, "slaves", "chaos_warriors_small")
+	add_wave(event, "shielded_clan_rats")
 	add_specials(event)
 	add_break(event)
 
@@ -162,7 +165,7 @@ local function add_all_waves(event, with_rat_ogres)
 
 	add_horn(event, CHAOS_HORN)
 	add_wave(event, "marauders", "plague_monks_small")
-	add_wave(event, "slaves", "chaos_berzerkers_small")
+	add_wave(event, "shielded_clan_rats")
 	add_wave(event, "fanatics")
 	add_specials(event)
 	add_break(event)

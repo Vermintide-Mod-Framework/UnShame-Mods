@@ -1157,8 +1157,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `bridge_event_horde_a`, which the flow starts. Onslaught's extra Rat Ogre comes with the event's own.
 - The main event's waves aren't Vermintide 1's. The user wanted it on par with Well Watch and Waterfront, and agreed on
   the sequence (2027-01-02). Vermintide 1's was 84 small waves, mostly of 9 to 11 clan rats on Legend.
-  - Rat waves and Chaos waves take turns, 43 to 50 enemies each on Legend. Some bring Chaos warriors, berzerkers or
+  - Rat waves and Chaos waves take turns, 41 to 50 enemies each on Legend. Some bring Chaos warriors, berzerkers or
     plague monks. There is no squad of shielded stormvermin, since the new barrels bring those.
+  - The third and the eleventh wave are shielded clan rats without a squad, as the user wanted them instead of some of
+    the larger enemies (2027-01-02). They were slaves with Chaos warriors and slaves with berzerkers.
   - The next wave comes once most of the last one is dead, or after 30 s.
   - The two Rat Ogres come once, after the third wave. Then the waves repeat through `bridge_event_repeat`, which starts
     itself again with a `run_func` step.

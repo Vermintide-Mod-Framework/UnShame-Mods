@@ -77,16 +77,7 @@ changed there since.
 - [ ] Run `/test black_powder:ambush`. Enemies from `spawner_invis_directional_7` (128.6 -66.1 44.6) stood still without a
   path. The user added `climb_unit_edge_040` and `climb_unit_edge_043` next to it (2027-01-02).
 - [ ] For the user in the game: the new main event, with rat and Chaos waves taking turns until the eighth barrel is on
-  the boat.
-- [ ] Shielded clan rats in the main event, in place of two of its six elite squads. Waits for the user's OK.
-  - The third wave is slaves and Chaos warriors now, and the eleventh is slaves and berzerkers. Both become a wave of
-    shielded clan rats without a squad: `event_medium_shield` and `event_extra_spice_small`. On Legend, that's 18 to 20
-    slaves, 15 to 19 clan rats and 8 or 9 shielded clan rats.
-  - The other ten waves, the Rat Ogres and the specials stay. So do the squads of the sixth, seventh, ninth and tenth
-    wave: plague monks, berzerkers, Chaos warriors and plague monks.
-  - They come from the `bridge_event_a` spawners like the other rats. They're the same unit as clan rats, so they have the
-    same animations.
-  - Add `skaven_clan_rat_with_shield` to the infantry the event counts before it sends the next wave.
+  the boat. The third and the eleventh wave have shielded clan rats.
 - [ ] For the user in the editor: generate the nav mesh again, now that the nine scaffold frames don't block their gaps.
   Then, in the game: players fit between the beams and don't get stuck on them.
 - [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the
