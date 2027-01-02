@@ -218,8 +218,7 @@ local terror_events = {
 			stop_event_name = "bridge_event_repeat"
 		}
 	},
-	-- The flow starts this once the boat has 2, 4 and 6 barrels, as two new ones appear. They come from spawners near the
-	-- players.
+	-- The mod starts this each time new barrels spawn, apart from the first ones. They come from spawners near the players.
 	new_barrels_stormvermin = {
 		{
 			"event_horde",

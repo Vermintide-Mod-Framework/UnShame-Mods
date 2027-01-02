@@ -97,7 +97,7 @@ local BOAT_TIMEOUT = 10 -- seconds
 -- The trigger on the boat that the barrels are thrown into
 local BOAT_TRIGGER = "c_socket_01"
 
--- The terror events the level's flow starts for new barrels and for every two barrels placed
+-- The terror events for new barrels, which the mod starts, and for every two barrels placed, which the flow starts
 local NEW_BARRELS_EVENT = "new_barrels_stormvermin"
 local PLACED_BARRELS_EVENT = "two_barrels_placed"
 local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner", "chaos_corruptor_sorcerer" }
@@ -107,8 +107,7 @@ local RAT_OGRE_DISTANCE = 5 -- m
 local SPAWN_TIMEOUT = 15 -- seconds
 
 -- Fills the boat with the eight barrels, on which the level's flow starts the escape. Checks that the flow starts the
--- Rat Ogre's event for every two barrels, and the stormvermin's for the new barrels after the second, fourth and sixth.
--- The test runner keeps terror events off, so no enemies come.
+-- Rat Ogre's event for every two barrels. The test runner keeps terror events off, so no enemies come.
 local function deliver_the_barrels(t)
 	local started = {}
 	local conflict = Managers.state.conflict
@@ -133,8 +132,6 @@ local function deliver_the_barrels(t)
 
 	t.expect(started[PLACED_BARRELS_EVENT] == 4, "eight barrels started %s %d times instead of 4", PLACED_BARRELS_EVENT,
 		started[PLACED_BARRELS_EVENT] or 0)
-	t.expect(started[NEW_BARRELS_EVENT] == 3, "the new barrels started %s %d times instead of 3", NEW_BARRELS_EVENT,
-		started[NEW_BARRELS_EVENT] or 0)
 
 	return escape_started
 end

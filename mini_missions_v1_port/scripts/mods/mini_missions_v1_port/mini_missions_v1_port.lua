@@ -239,11 +239,28 @@ mod:hook(LimitedItemTrackSystem, "on_remove_extension", function (func, self, un
 	end
 end)
 
+-- In Black Powder, each time new barrels spawn, a pack of shielded stormvermin comes. Only the first barrels of the level
+-- bring none. Barrels that replace lost ones are new barrels too. Only the host spawns barrels.
+local barrels_have_spawned = false
+
+mod:hook_safe(LimitedItemTrackSystem, "spawn_batch", function ()
+	if Managers.state.game_mode:level_key() ~= levels.black_powder.key then
+		return
+	end
+
+	if barrels_have_spawned then
+		Managers.state.conflict:start_terror_event("new_barrels_stormvermin")
+	end
+
+	barrels_have_spawned = true
+end)
+
 mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "enter" then
 		a_patrol_went_for_a_player = false
 		sacks_let_go = 0
 		a_rat_ogre_died = false
+		barrels_have_spawned = false
 	end
 end
 

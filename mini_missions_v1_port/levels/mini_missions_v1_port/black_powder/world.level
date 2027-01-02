@@ -4,33 +4,6 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Equal"
-				FromNode = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
-				Id = "91070c8b-46f6-4217-8f61-e7680cde124a"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Equal"
-				FromNode = "c462545e-9f17-5063-b50a-8ea733b53a2b"
-				Id = "b66550b8-e22d-406a-91b9-821d7fe2b39c"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Equal"
-				FromNode = "a79ee942-cc05-5f3a-a08e-8429ac9cbfee"
-				Id = "54cda1ae-2982-416d-8b12-6c3b3829271e"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "d2fde62e-031b-52d8-86a0-b61787d47bef"
 				Id = "efe12917-db31-58ff-8df5-0133814eca0a"
@@ -14466,64 +14439,6 @@ editor_metadata = {
 				NodeLocation = {
 					X = 2100
 					Y = 7680
-				}
-				OutEvents = [
-					"Out"
-				]
-				Resources = [
-				]
-				ReturnValues = [
-					{
-						Name = "NewSeed"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.OutVariableFloat"
-						}
-					}
-				]
-				Width = 240
-			}
-			{
-				Arguments = [
-					{
-						Name = "EventType"
-						Type = "string"
-						Variable = {
-							Class = "Stingray.Flow.InVariableString"
-							Value = "new_barrels_stormvermin"
-						}
-					}
-					{
-						Name = "OriginUnit"
-						Type = "unit"
-						Variable = {
-							Class = "Stingray.Flow.InVariableUnit"
-							UseMyUnit = false
-						}
-					}
-					{
-						Name = "Seed"
-						Type = "float"
-						Variable = {
-							Class = "Stingray.Flow.InVariableFloat"
-						}
-					}
-				]
-				Class = "Stingray.Flow.CustomScriptNode"
-				CustomCategory = "AI"
-				EnumArguments = [
-				]
-				FlowNodesResource = "global"
-				FlowNodesResourceKey = "flow_nodes_resource"
-				Id = "b687d5ad-765f-471f-9208-a88698e83125"
-				InEvents = [
-					"In"
-				]
-				IsQuery = false
-				Name = "Force Terror Event"
-				NodeLocation = {
-					X = 2940
-					Y = 19940
 				}
 				OutEvents = [
 					"Out"
@@ -278385,11 +278300,6 @@ flow = {
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
-					}
 				]
 			}
 			type = "compare_node"
@@ -282429,11 +282339,6 @@ flow = {
 						event = 0
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
-					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}
@@ -286495,11 +286400,6 @@ flow = {
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
-					}
 				]
 			}
 			type = "compare_node"
@@ -288159,50 +288059,6 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				event_type = "bridge_event_stop"
-				new_seed = null
-				origin_unit = null
-				seed = null
-			}
-			variables = [
-				{
-					name = "event_type"
-					type = "string"
-				}
-				{
-					name = "origin_unit"
-					type = "unit"
-				}
-				{
-					name = "seed"
-					type = "float"
-				}
-			]
-		}
-		{
-			flow_nodes_resource = "global"
-			id = "b687d5ad-765f-471f-9208-a88698e83125"
-			in_variables = {
-				event_type = {
-					type = "string"
-				}
-				origin_unit = {
-					type = "unit"
-				}
-				seed = {
-					type = "float"
-				}
-			}
-			name = "Force Terror Event"
-			query = false
-			return_values = [
-				{
-					name = "new_seed"
-					type = "float"
-				}
-			]
-			type = "custom_script_node"
-			variable_values = {
-				event_type = "new_barrels_stormvermin"
 				new_seed = null
 				origin_unit = null
 				seed = null
