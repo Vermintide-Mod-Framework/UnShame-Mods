@@ -1171,8 +1171,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
   special comes while the threat of the enemies in the fight is over 40 to 60 below Cataclysm, and a dead special's
   cooldown doesn't start either. A wave is over that for most of its time: 40 clan rats are 60. The user noticed it with
   Black Powder's bigger waves, and wanted the same for Waterfront.
-  - The mod lifts it on the host when the level starts. A director of the level's own would break games between versions:
-    the host sends the director's name, and a client without that director crashes.
+  - The mod lifts it when the level starts.
+  - Players in one game need the same version of a level, so a change to a level doesn't have to work with its older
+    versions (the user, 2027-01-02). The game tells the players' games which of a level's units it means by their number
+    in the level, and editing the level changes those.
   - The pacing still stops specials for its break of 50 to 70 s after the players had a hard time.
 - The mod doesn't make career skills drop the barrel, as the user asked (2027-01-02). Only Wheat and Chaff's sacks have
   that. The game itself still drops it for the skills that bring out a weapon.

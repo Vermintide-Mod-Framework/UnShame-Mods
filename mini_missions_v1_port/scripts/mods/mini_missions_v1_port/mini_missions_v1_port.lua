@@ -292,8 +292,7 @@ for _, class_name in ipairs(SKILLS_WITHOUT_A_WEAPON) do
 end
 
 -- Below Cataclysm, the game sends no specials while too many enemies are fighting the players. The waves of these levels'
--- events are over that limit most of the time, so the levels don't have it. Only the host spawns specials. A conflict
--- director of the levels' own can't do this: the host sends its name, and older versions of this mod don't have it.
+-- events are over that limit most of the time, so the levels don't have it.
 local LEVELS_WITH_SPECIALS_IN_BIG_FIGHTS = {
 	[levels.waterfront.key] = true,
 	[levels.black_powder.key] = true,
