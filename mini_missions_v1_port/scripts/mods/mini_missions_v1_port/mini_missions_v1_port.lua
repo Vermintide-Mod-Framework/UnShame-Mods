@@ -291,6 +291,20 @@ for _, class_name in ipairs(SKILLS_WITHOUT_A_WEAPON) do
 	end)
 end
 
+-- Below Cataclysm, the game sends no specials while too many enemies are fighting the players. The waves of these levels'
+-- events are over that limit most of the time, so the levels don't have it. Only the host spawns specials. A conflict
+-- director of the levels' own can't do this: the host sends its name, and older versions of this mod don't have it.
+local LEVELS_WITH_SPECIALS_IN_BIG_FIGHTS = {
+	[levels.waterfront.key] = true,
+	[levels.black_powder.key] = true,
+}
+
+mod:hook_safe("ConflictDirector", "init", function (self, world, level_key)
+	if LEVELS_WITH_SPECIALS_IN_BIG_FIGHTS[level_key] then
+		self.delay_specials_threat_value = math.huge
+	end
+end)
+
 -- When Waterfront's shipyard or warehouse caves in, the level's flow registers kill volumes over it. The game's kill
 -- volumes kill a player who walks in, but not a bot, and a downed player already lying inside isn't seen walking in.
 -- So when one of these volumes is registered, the host kills every hero inside it, bots and downed players too.
