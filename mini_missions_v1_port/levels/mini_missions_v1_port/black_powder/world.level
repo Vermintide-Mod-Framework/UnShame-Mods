@@ -58260,19 +58260,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 163.307465
-				Y = -75.849091
-				Z = 56.61105
+				X = 198.463913
+				Y = -44.066975
+				Z = 44.268776
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.946004
-				X = 0.06311
-				Y = 0.02115
-				Z = -0.317247
+				W = -0.615314
+				X = 0.085828
+				Y = -0.108274
+				Z = 0.776079
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2958
+			TranslationSpeed = 0.4437
 		}
 	}
 	Triggers = [
@@ -273035,6 +273035,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "200e2074-a49a-4b32-a67f-df02e5095dcb"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -273073,6 +273075,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "6007ef8f-c53a-42db-8767-018f8df85100"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -273113,6 +273117,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "408b4089-282c-40ff-887c-3786d4599842"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -273151,6 +273157,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "c7cc4fd8-0ae2-4531-a855-8b4466c0c6f7"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -273191,6 +273199,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "ce6cdeb6-2502-4136-9456-f3bc62f9abaf"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -273229,6 +273239,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "827d85ff-627e-5dda-9abc-df10e9783e57"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
