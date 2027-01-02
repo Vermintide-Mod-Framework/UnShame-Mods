@@ -218,8 +218,8 @@ local terror_events = {
 			stop_event_name = "bridge_event_repeat"
 		}
 	},
-	-- The flow starts this each time the level puts out two new barrels: as the event starts, and once the boat has 2, 4
-	-- and 6. They come from spawners near the players.
+	-- The flow starts this once the boat has 2, 4 and 6 barrels, as two new ones appear. They come from spawners near the
+	-- players.
 	new_barrels_stormvermin = {
 		{
 			"event_horde",

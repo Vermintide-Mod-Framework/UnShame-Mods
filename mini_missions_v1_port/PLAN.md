@@ -81,7 +81,8 @@ changed there since.
 - [ ] For the user in the game: the new main event, with rat and Chaos waves taking turns until the eighth barrel is on
   the boat.
 - [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the
-  game: no shielded stormvermin as the event starts, but with each later two new barrels, and every two barrels placed bring a Rat Ogre and two disablers.
+  game: no shielded stormvermin as the event starts, but some with each later two new barrels. Every two barrels placed
+  bring a Rat Ogre and two disablers.
 - [ ] Run `/test black_powder:ambush`. Then, for the user in the game: taking a barrel from its spawner brings berzerkers or
   plague monks, and picking up a dropped one brings nothing.
 
