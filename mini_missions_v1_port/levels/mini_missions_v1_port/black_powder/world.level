@@ -274679,6 +274679,8 @@ editor_metadata = {
 			ScriptData = {
 				smart_object_id = "6d0c17d3-5f1e-4ac8-a3e3-d8d565450c85"
 			}
+			StoryOverridePoses = {
+			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
 		{
@@ -274717,6 +274719,8 @@ editor_metadata = {
 			}
 			ScriptData = {
 				smart_object_id = "4f8ae241-d08c-48e9-9a9b-982c8faee9a6"
+			}
+			StoryOverridePoses = {
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
