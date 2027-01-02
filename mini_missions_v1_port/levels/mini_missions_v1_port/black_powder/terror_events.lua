@@ -40,6 +40,7 @@ local WAVES = {
 		"event_chaos_extra_spice_medium",
 		"event_chaos_extra_spice_medium",
 	},
+	marauders_small = { "event_chaos_extra_spice_small", "event_chaos_extra_spice_medium" },
 	fanatics = { "event_large_chaos", "event_chaos_extra_spice_medium" },
 }
 
@@ -138,16 +139,17 @@ local function start_repeat()
 	Managers.state.conflict:start_terror_event("bridge_event_repeat")
 end
 
--- One run through the waves. Only the first has the Rat Ogres. Each run ends by starting bridge_event_repeat.
-local function add_all_waves(event, with_rat_ogres)
+-- One run through the waves. Only the first has the Rat Ogres. Its first marauders wave is smaller, since the players are
+-- still fighting the enemies that were around when the event started. Each run ends by starting bridge_event_repeat.
+local function add_all_waves(event, is_first_run)
 	add_horn(event, RAT_HORN)
 	add_wave(event, "clan_rats")
-	add_wave(event, "marauders")
+	add_wave(event, is_first_run and "marauders_small" or "marauders")
 	add_wave(event, "shielded_clan_rats")
 	add_specials(event)
 	add_break(event)
 
-	if with_rat_ogres then
+	if is_first_run then
 		add_rat_ogres(event)
 	end
 

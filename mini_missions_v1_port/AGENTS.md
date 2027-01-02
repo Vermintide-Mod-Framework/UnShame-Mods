@@ -1159,6 +1159,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   the sequence (2027-01-02). Vermintide 1's was 84 small waves, mostly of 9 to 11 clan rats on Legend.
   - Rat waves and Chaos waves take turns, 41 to 50 enemies each on Legend. Some bring Chaos warriors, berzerkers or
     plague monks. There is no squad of shielded stormvermin, since the new barrels bring those.
+  - The second wave is half a marauders wave in the first run, as the user asked (2027-01-02). The players are still
+    fighting the level's other enemies then.
   - The third and the eleventh wave are shielded clan rats without a squad, as the user wanted them instead of some of
     the larger enemies (2027-01-02). They were slaves with Chaos warriors and slaves with berzerkers.
   - The next wave comes once most of the last one is dead, or after 30 s.
