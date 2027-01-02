@@ -97,18 +97,20 @@ local BOAT_TIMEOUT = 10 -- seconds
 -- The trigger on the boat that the barrels are thrown into
 local BOAT_TRIGGER = "c_socket_01"
 
--- The terror events for new barrels, which the mod starts, and for every two barrels placed but
--- the last two, which the flow starts
+-- The terror events for new barrels, which the mod starts, and for two, four and six placed barrels, which the flow
+-- starts
 local NEW_BARRELS_EVENT = "new_barrels_stormvermin"
-local PLACED_BARRELS_EVENT = "two_barrels_placed"
+local PLACED_BARRELS_EVENTS = { "two_barrels_placed", "four_barrels_placed", "six_barrels_placed" }
+-- It brings a Rat Ogre and three disablers
+local SIX_BARRELS_EVENT = "six_barrels_placed"
 local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner", "chaos_corruptor_sorcerer" }
 -- How near a Rat Ogre counts as close. It's bigger than the others, and attacks from further away.
 local RAT_OGRE_DISTANCE = 5 -- m
 -- How long the Rat Ogre and the disablers may take to spawn
 local SPAWN_TIMEOUT = 15 -- seconds
 
--- Fills the boat with the eight barrels, on which the level's flow starts the escape. Checks that the flow starts the
--- Rat Ogre's event for every two barrels but the last two. The test runner keeps terror events off, so no enemies come.
+-- Fills the boat with the eight barrels, on which the level's flow starts the escape. Checks that the flow starts each
+-- of the placed barrels' events once. The test runner keeps terror events off, so no enemies come.
 local function deliver_the_barrels(t)
 	local started = {}
 	local conflict = Managers.state.conflict
@@ -131,8 +133,10 @@ local function deliver_the_barrels(t)
 		count = 8,
 	}) and endings.expect_mission_starts(t, "bridge_escape")
 
-	t.expect(started[PLACED_BARRELS_EVENT] == 3, "eight barrels started %s %d times instead of 3", PLACED_BARRELS_EVENT,
-		started[PLACED_BARRELS_EVENT] or 0)
+	for _, event_name in ipairs(PLACED_BARRELS_EVENTS) do
+		t.expect(started[event_name] == 1, "eight barrels started %s %d times instead of once", event_name,
+			started[event_name] or 0)
+	end
 
 	return escape_started
 end
@@ -148,9 +152,9 @@ local function count_disablers()
 end
 
 -- Starts both events with the player by the boat. The stormvermin and the Rat Ogre have to come up to the player, and
--- two disablers have to spawn. The disablers are then taken away, so they don't drag the player off.
+-- three disablers have to spawn. The disablers are then taken away, so they don't drag the player off.
 local function barrel_events_bring_enemies(t)
-	barrels.let_events_through(t, { [NEW_BARRELS_EVENT] = true, [PLACED_BARRELS_EVENT] = true })
+	barrels.let_events_through(t, { [NEW_BARRELS_EVENT] = true, [SIX_BARRELS_EVENT] = true })
 
 	local conflict = Managers.state.conflict
 	local boat = endings.find_unit(t, BOAT_UNIT)
@@ -178,7 +182,7 @@ local function barrel_events_bring_enemies(t)
 	barrels.enemies_come_close(t, "skaven_storm_vermin_with_shield", "the boat")
 
 	t.on_main_thread(function ()
-		conflict:start_terror_event(PLACED_BARRELS_EVENT)
+		conflict:start_terror_event(SIX_BARRELS_EVENT)
 	end)
 
 	local most_disablers = 0
@@ -186,9 +190,9 @@ local function barrel_events_bring_enemies(t)
 	t.wait_until(function ()
 		most_disablers = math.max(most_disablers, count_disablers())
 
-		return most_disablers >= 2
-	end, SPAWN_TIMEOUT, "the two disablers")
-	t.expect(most_disablers == 2, "%d disablers spawned instead of 2", most_disablers)
+		return most_disablers >= 3
+	end, SPAWN_TIMEOUT, "the three disablers")
+	t.expect(most_disablers == 3, "%d disablers spawned instead of 3", most_disablers)
 	t.on_main_thread(function ()
 		for _, breed_name in ipairs(DISABLERS) do
 			for _, unit in ipairs(table.keys(conflict:spawned_units_by_breed(breed_name))) do
@@ -227,7 +231,7 @@ return function (test_runner, level)
 
 	barrels.add_ambush_scenario(scenarios)
 	scenarios[#scenarios + 1] = {
-		name = "barrel events bring shielded stormvermin, a Rat Ogre and two disablers",
+		name = "barrel events bring shielded stormvermin, a Rat Ogre and three disablers",
 		run = barrel_events_bring_enemies,
 	}
 

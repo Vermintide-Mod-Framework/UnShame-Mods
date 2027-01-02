@@ -1192,8 +1192,11 @@ them Onslaught's, and the changes from those are below. The level has no random 
     when all the barrels of a group are gone but not all were placed, such as after they explode. So there's no fixed
     number of packs.
   - The mod starts it from `LimitedItemTrackSystem.spawn_batch`, as the flow has no event for replaced barrels.
-- Every two barrels placed bring a Rat Ogre and two disablers, as the user asked (2027-01-02): `two_barrels_placed`.
-  The last two bring nothing, as the user asked (2027-01-02), so that's three times.
+- Placed barrels bring more enemies, as the user asked (2027-01-02). The flow starts an event for each step:
+  - The second barrel brings two disablers: `two_barrels_placed`.
+  - The fourth brings a Rat Ogre and two disablers: `four_barrels_placed`.
+  - The sixth brings a Rat Ogre and three disablers: `six_barrels_placed`.
+  - The eighth brings nothing.
   - Each disabler is a Packmaster, a Gutter Runner or a Leech (`chaos_corruptor_sorcerer`), at random.
   - The event's own wait for its two Rat Ogres doesn't count these, as the user asked (2027-01-02). It counts its own
     with `spawn_counter_category`.
@@ -1205,10 +1208,10 @@ them Onslaught's, and the changes from those are below. The level has no random 
     give `bridge_event_a`.
   - It has the same checks of ambushes, with barrels.
   - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
-    level then has to start `bridge_escape` and turn on the boat's end area. It also counts how often the flow starts
-    `two_barrels_placed`.
-  - With the player by the boat, the stormvermin and the Rat Ogre have to come up to the player, and two disablers have
-    to spawn. This and the count haven't run in the game yet.
+    level then has to start `bridge_escape` and turn on the boat's end area. The flow also has to start each of
+    the placed barrels' events once.
+  - With the player by the boat, the stormvermin and the Rat Ogre have to come up to the player, and three disablers
+    have to spawn. This and the count haven't run in the game yet.
   - Vermintide 1's flow turns the end area on with the boat's `enable_level_end` event, which does nothing in Vermintide
     2's boat. So the level's flow has an "End of Level Area" node on the boat, with the values of Waterfront's.
   - Every other check passed on 2026-12-30, after the user moved `spawner_invis_directional_12` and `_16` onto the nav mesh.

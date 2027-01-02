@@ -3186,7 +3186,7 @@ editor_metadata = {
 				Id = "78087c6b-a703-439d-a248-6396de66c996"
 				Priority = 0
 				ToItem = "In"
-				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+				ToNode = "34d06a90-3464-48b8-b465-c1f574c0991c"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -3195,7 +3195,7 @@ editor_metadata = {
 				Id = "ddf0063e-8826-45ba-af25-c9fab166f060"
 				Priority = 0
 				ToItem = "In"
-				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+				ToNode = "71a57478-8dae-44f4-bd1b-8142fac25310"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -14488,6 +14488,122 @@ editor_metadata = {
 				NodeLocation = {
 					X = 2100
 					Y = 7440
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "six_barrels_placed"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "71a57478-8dae-44f4-bd1b-8142fac25310"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 2100
+					Y = 6960
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "four_barrels_placed"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "34d06a90-3464-48b8-b465-c1f574c0991c"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 2100
+					Y = 7200
 				}
 				OutEvents = [
 					"Out"
@@ -276862,8 +276978,8 @@ flow = {
 					}
 					{
 						event = 0
-						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
-						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+						id = "34d06a90-3464-48b8-b465-c1f574c0991c:0"
+						node = "34d06a90-3464-48b8-b465-c1f574c0991c"
 					}
 				]
 			}
@@ -280902,8 +281018,8 @@ flow = {
 					}
 					{
 						event = 0
-						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
-						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+						id = "71a57478-8dae-44f4-bd1b-8142fac25310:0"
+						node = "71a57478-8dae-44f4-bd1b-8142fac25310"
 					}
 				]
 			}
@@ -286663,6 +286779,94 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				event_type = "two_barrels_placed"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "71a57478-8dae-44f4-bd1b-8142fac25310"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "six_barrels_placed"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "34d06a90-3464-48b8-b465-c1f574c0991c"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "four_barrels_placed"
 				new_seed = null
 				origin_unit = null
 				seed = null
