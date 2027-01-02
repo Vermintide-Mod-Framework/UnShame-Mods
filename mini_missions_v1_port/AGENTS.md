@@ -1159,6 +1159,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
   `explosive_barrel`, also when they're downed. The boat takes both, and both count as the spawner's barrel.
 - Taking a barrel from its spawner brings berzerkers or plague monks, as with Wheat and Chaff's sacks (2027-01-02).
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
+- Each two new barrels bring `storm_vermin_shields_small`, as the user asked (2027-01-02): `new_barrels_stormvermin`.
+  That's four times, as the event starts and once the boat has 2, 4 and 6. The flow starts it with each group's
+  Activate, since the random pick of a group also picks used ones and picks again.
+- Every two barrels placed bring a Rat Ogre and two disablers, as the user asked (2027-01-02): `two_barrels_placed`.
+  That's four times, the last with the eighth barrel, as the escape starts.
+  - Each disabler is a Packmaster or a Gutter Runner at random, as in the game's `terror_events_bell.lua`.
+  - The event's own wait for its two Rat Ogres counts these too. It goes on after 120 s anyway.
+  - Killing one of these Rat Ogres fails High As A Kite, as any does.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
   spawned Rat Ogre. `tests/wins.lua` has the stand-ins for a win and a mission's end, which it shares with
   `tests/sacks.lua`.
@@ -1166,10 +1174,13 @@ them Onslaught's, and the changes from those are below. The level has no random 
     give `bridge_event_a`.
   - It has the same checks of career skills and ambushes, with barrels.
   - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
-    level then has to start `bridge_escape` and turn on the boat's end area.
+    level then has to start `bridge_escape` and turn on the boat's end area. It also counts how often the flow starts
+    the two barrel events.
+  - With the player by the boat, the stormvermin and the Rat Ogre have to come up to the player, and two disablers have
+    to spawn. This and the count haven't run in the game yet.
   - Vermintide 1's flow turns the end area on with the boat's `enable_level_end` event, which does nothing in Vermintide
     2's boat. So the level's flow has an "End of Level Area" node on the boat, with the values of Waterfront's.
-  - Every check passed on 2026-12-30, after the user moved `spawner_invis_directional_12` and `_16` onto the nav mesh.
+  - Every other check passed on 2026-12-30, after the user moved `spawner_invis_directional_12` and `_16` onto the nav mesh.
 - The missions are "Black Powder Kegs Collected" (8), the hidden `black_powder_dont_kill_rat_ogre`, and Vermintide 2's
   `bridge_reach_bridge` and `bridge_escape`.
 - There are two locations with their names.
@@ -1488,7 +1499,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 - These are Vermintide 1's "High As A Kite (Nightmare)" and "(Cataclysm)", named for Champion, Legend and Cataclysm here
   (2026-12-30). Its description is "Complete Black Powder without killing the Rat Ogre." (from its Steam achievements).
-  The event has two here, so it says "a Rat Ogre".
+  The event has several here, so it says "a Rat Ogre".
 - Vermintide 1 counted one when the game was won on its difficulty or higher and the hidden
   `black_powder_dont_kill_rat_ogre` mission's counter was 0. Any Rat Ogre's death raised the counter, whatever killed it
   (`death_reactions.lua`).

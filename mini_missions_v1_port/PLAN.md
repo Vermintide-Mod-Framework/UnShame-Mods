@@ -76,6 +76,8 @@ changed there since.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
   one with a kill doesn't.
 - [ ] For the user in the game: using a career skill drops the barrel, and specials come during the whole event.
+- [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the game: each two new barrels bring shielded stormvermin,
+  and every two barrels placed bring a Rat Ogre and two disablers.
 - [ ] Run `/test black_powder:ambush`. Then, for the user in the game: taking a barrel from its spawner brings berzerkers or
   plague monks, and picking up a dropped one brings nothing.
 

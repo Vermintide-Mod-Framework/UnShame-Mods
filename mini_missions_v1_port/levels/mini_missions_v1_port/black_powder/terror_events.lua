@@ -2244,6 +2244,35 @@ local terror_events = {
 			duration = 20
 		}
 	},
+	-- The flow starts this each time the level puts out two new barrels: as the event starts, and once the boat has 2, 4
+	-- and 6. They come from spawners near the players.
+	new_barrels_stormvermin = {
+		{
+			"event_horde",
+			composition_type = "storm_vermin_shields_small"
+		}
+	},
+	-- The flow starts this each time the boat has two more barrels. Each disabler is picked at random.
+	two_barrels_placed = {
+		{
+			"spawn",
+			breed_name = "skaven_rat_ogre"
+		},
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner"
+			}
+		},
+		{
+			"spawn_special",
+			breed_name = {
+				"skaven_pack_master",
+				"skaven_gutter_runner"
+			}
+		}
+	},
 	-- The mod starts one of these when a player takes a barrel from its spawner. They come from spawners near the players.
 	pickup_berzerkers = {
 		{

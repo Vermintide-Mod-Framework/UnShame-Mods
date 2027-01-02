@@ -281,16 +281,17 @@ return function (settings)
 		return t.expect(tests.is_let_go(t, spawner), "the player didn't drop the %s", settings.name)
 	end
 
-	-- Records the ambushes that start from now on, in order. The test runner turns terror events and hordes off. The
-	-- ambushes get through, and the level's other events stay off.
-	local function record_ambushes(t)
+	-- The test runner turns terror events and hordes off. This lets hordes and the terror events that are keys of the
+	-- table through, and the level's other events stay off. Returns the list of those events that start from now on, in
+	-- order.
+	function tests.let_events_through(t, event_names)
 		local started = {}
 		local conflict = Managers.state.conflict
 		local hordes_disabled = script_data.ai_horde_spawning_disabled
 		local start_event = TerrorEventMixer.start_event
 
 		conflict.start_terror_event = function (self, event_name, ...)
-			if AMBUSH_BREEDS[event_name] then
+			if event_names[event_name] then
 				started[#started + 1] = event_name
 			end
 
@@ -302,7 +303,7 @@ return function (settings)
 		TerrorEventMixer.start_event = function (event_name, ...)
 			local events_disabled = script_data.ai_terror_events_disabled
 
-			script_data.ai_terror_events_disabled = events_disabled and not AMBUSH_BREEDS[event_name]
+			script_data.ai_terror_events_disabled = events_disabled and not event_names[event_name]
 
 			local result = start_event(event_name, ...)
 
@@ -333,10 +334,10 @@ return function (settings)
 		end)
 	end
 
-	-- Waits until each of the ambush's enemies has come right up to the player. Each one is taken away a little after that,
+	-- Waits until each of an event's enemies of the breed has come right up to the player. Each one is taken away a little after that,
 	-- as if the player killed it. For each one that doesn't come, it logs where it came out, where it is and what it's
 	-- doing.
-	local function enemies_come_close(t, breed_name, place)
+	function tests.enemies_come_close(t, breed_name, place, close_distance)
 		local conflict = Managers.state.conflict
 		local enemies = {}
 		local last_spawn = 0
@@ -361,7 +362,7 @@ return function (settings)
 
 					waiting = true
 
-					if distance < CLOSE_DISTANCE then
+					if distance < (close_distance or CLOSE_DISTANCE) then
 						enemy.close_since = enemy.close_since or now
 					end
 
@@ -403,7 +404,7 @@ return function (settings)
 	local function ambush_at_each_spawner(t)
 		tests.drop_afterwards(t)
 
-		local started = record_ambushes(t)
+		local started = tests.let_events_through(t, AMBUSH_BREEDS)
 
 		for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
 			local place = stand_at_spawner(t, spawner)
@@ -420,7 +421,7 @@ return function (settings)
 
 			if t.expect(#started == ambushes_before + 1, "taking the %s at %s started %d ambushes", settings.name, place,
 				#started - ambushes_before) then
-				enemies_come_close(t, breed_name, place)
+				tests.enemies_come_close(t, breed_name, place)
 			end
 
 			if not (drop_item(t, spawner) and pick_up_item(t, spawner)) then

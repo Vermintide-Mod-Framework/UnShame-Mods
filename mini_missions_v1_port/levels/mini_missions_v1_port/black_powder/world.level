@@ -3173,6 +3173,78 @@ editor_metadata = {
 			{
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
+				FromNode = "003cd85c-29cf-5306-87e7-8b888384a91c"
+				Id = "341bf1ba-f1db-4fd7-8bec-122a68643387"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e21ca7c9-2741-51f6-a348-3e4d2e4e6028"
+				Id = "46cf22b8-dba7-4d4d-980b-2e944251c1ce"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "6cc5508c-2426-5a6b-b50f-e14d3ce42825"
+				Id = "14c1c116-e9ee-4f90-9f1a-43733a36abe4"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
+				FromNode = "e4400694-d6e5-561c-a7f4-c8e076a4c5b1"
+				Id = "3085befa-1e10-4d5b-accb-751493470ace"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
+				Id = "22e0e84e-8e09-4146-81e9-5a54b0029fb7"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+				Id = "78087c6b-a703-439d-a248-6396de66c996"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "a79ee942-cc05-5f3a-a08e-8429ac9cbfee"
+				Id = "ddf0063e-8826-45ba-af25-c9fab166f060"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "GreaterOrEqual"
+				FromNode = "ff54396a-4bba-5035-abf6-0f15b89ac6bb"
+				Id = "e53eb5a4-d326-4ecf-9606-0dacbb85124e"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Out"
 				FromNode = "85472739-8b34-50f6-ac45-3bc4f85cbdac"
 				Id = "f12ea4a4-cd32-59e3-a6b0-5f1f71019c84"
 				Priority = 0
@@ -14336,6 +14408,122 @@ editor_metadata = {
 				NodeLocation = {
 					X = 0
 					Y = 26600
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "new_barrels_stormvermin"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "b687d5ad-765f-471f-9208-a88698e83125"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 2940
+					Y = 19940
+				}
+				OutEvents = [
+					"Out"
+				]
+				Resources = [
+				]
+				ReturnValues = [
+					{
+						Name = "NewSeed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.OutVariableFloat"
+						}
+					}
+				]
+				Width = 240
+			}
+			{
+				Arguments = [
+					{
+						Name = "EventType"
+						Type = "string"
+						Variable = {
+							Class = "Stingray.Flow.InVariableString"
+							Value = "two_barrels_placed"
+						}
+					}
+					{
+						Name = "OriginUnit"
+						Type = "unit"
+						Variable = {
+							Class = "Stingray.Flow.InVariableUnit"
+							UseMyUnit = false
+						}
+					}
+					{
+						Name = "Seed"
+						Type = "float"
+						Variable = {
+							Class = "Stingray.Flow.InVariableFloat"
+						}
+					}
+				]
+				Class = "Stingray.Flow.CustomScriptNode"
+				CustomCategory = "AI"
+				EnumArguments = [
+				]
+				FlowNodesResource = "global"
+				FlowNodesResourceKey = "flow_nodes_resource"
+				Id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+				InEvents = [
+					"In"
+				]
+				IsQuery = false
+				Name = "Force Terror Event"
+				NodeLocation = {
+					X = 2100
+					Y = 7440
 				}
 				OutEvents = [
 					"Out"
@@ -278012,6 +278200,11 @@ flow = {
 						id = "2139da37-0e52-527a-8223-7f4232bcb0f6:0"
 						node = "2139da37-0e52-527a-8223-7f4232bcb0f6"
 					}
+					{
+						event = 0
+						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
+						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+					}
 				]
 			}
 			type = "compare_node"
@@ -278685,6 +278878,11 @@ flow = {
 						event = 0
 						id = "a67637d1-1fd2-5cfe-9009-4ab21ecc5535:0"
 						node = "a67637d1-1fd2-5cfe-9009-4ab21ecc5535"
+					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}
@@ -280945,6 +281143,11 @@ flow = {
 						id = "1c4ef82d-6242-5e55-9157-f373bf7013e9:0"
 						node = "1c4ef82d-6242-5e55-9157-f373bf7013e9"
 					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
+					}
 				]
 			}
 			type = "delay"
@@ -282047,6 +282250,11 @@ flow = {
 						id = "7589381d-2903-566f-880c-33b5eeb9f60e:0"
 						node = "7589381d-2903-566f-880c-33b5eeb9f60e"
 					}
+					{
+						event = 0
+						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
+						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+					}
 				]
 			}
 			type = "compare_node"
@@ -282602,6 +282810,11 @@ flow = {
 						event = 1
 						id = "7e43f2f1-59da-5db3-a286-0025e62247eb:1"
 						node = "7e43f2f1-59da-5db3-a286-0025e62247eb"
+					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}
@@ -284675,6 +284888,11 @@ flow = {
 						id = "5ace07b8-8b47-5aba-9cb3-b658051ccbf8:0"
 						node = "5ace07b8-8b47-5aba-9cb3-b658051ccbf8"
 					}
+					{
+						event = 0
+						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
+						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+					}
 				]
 			}
 			type = "compare_node"
@@ -284951,6 +285169,11 @@ flow = {
 						event = 1
 						id = "b43e630b-2565-57c8-822d-244d0cb15c1c:1"
 						node = "b43e630b-2565-57c8-822d-244d0cb15c1c"
+					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}
@@ -286091,6 +286314,11 @@ flow = {
 						event = 0
 						id = "1efbfabe-c13a-523a-9a1e-626a2de108a1:0"
 						node = "1efbfabe-c13a-523a-9a1e-626a2de108a1"
+					}
+					{
+						event = 0
+						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
+						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
 				]
 			}
@@ -287707,6 +287935,94 @@ flow = {
 			type = "custom_script_node"
 			variable_values = {
 				event_type = "bridge_event_horde_a"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "b687d5ad-765f-471f-9208-a88698e83125"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "new_barrels_stormvermin"
+				new_seed = null
+				origin_unit = null
+				seed = null
+			}
+			variables = [
+				{
+					name = "event_type"
+					type = "string"
+				}
+				{
+					name = "origin_unit"
+					type = "unit"
+				}
+				{
+					name = "seed"
+					type = "float"
+				}
+			]
+		}
+		{
+			flow_nodes_resource = "global"
+			id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+			in_variables = {
+				event_type = {
+					type = "string"
+				}
+				origin_unit = {
+					type = "unit"
+				}
+				seed = {
+					type = "float"
+				}
+			}
+			name = "Force Terror Event"
+			query = false
+			return_values = [
+				{
+					name = "new_seed"
+					type = "float"
+				}
+			]
+			type = "custom_script_node"
+			variable_values = {
+				event_type = "two_barrels_placed"
 				new_seed = null
 				origin_unit = null
 				seed = null

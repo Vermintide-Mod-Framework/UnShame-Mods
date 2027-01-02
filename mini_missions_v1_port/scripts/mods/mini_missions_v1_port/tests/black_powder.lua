@@ -94,15 +94,112 @@ local BOAT_UNIT = "units/props/ferry_lady_boat/prop_ferry_lady_boat"
 -- How long the boat's end area may take to turn on. The level's flow waits 5 s after the eighth barrel.
 local BOAT_TIMEOUT = 10 -- seconds
 
--- Fills the boat with the eight barrels, on which the level's flow starts the escape
+-- The trigger on the boat that the barrels are thrown into
+local BOAT_TRIGGER = "c_socket_01"
+
+-- The terror events the level's flow starts for new barrels and for every two barrels placed
+local NEW_BARRELS_EVENT = "new_barrels_stormvermin"
+local PLACED_BARRELS_EVENT = "two_barrels_placed"
+local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner" }
+-- How near a Rat Ogre counts as close. It's bigger than the others, and attacks from further away.
+local RAT_OGRE_DISTANCE = 5 -- m
+-- How long the Rat Ogre and the disablers may take to spawn
+local SPAWN_TIMEOUT = 15 -- seconds
+
+-- Fills the boat with the eight barrels, on which the level's flow starts the escape. Checks that the flow starts the
+-- Rat Ogre's event for every two barrels, and the stormvermin's for the new barrels after the second, fourth and sixth.
+-- The test runner keeps terror events off, so no enemies come.
 local function deliver_the_barrels(t)
-	return endings.fill_sockets(t, endings.find_unit(t, BOAT_UNIT), {
+	local started = {}
+	local conflict = Managers.state.conflict
+
+	conflict.start_terror_event = function (self, event_name, ...)
+		started[event_name] = (started[event_name] or 0) + 1
+
+		return ConflictDirector.start_terror_event(self, event_name, ...)
+	end
+
+	t.after(function ()
+		conflict.start_terror_event = nil
+	end)
+
+	local escape_started = endings.fill_sockets(t, endings.find_unit(t, BOAT_UNIT), {
 		spawner_template = "explosive_barrel_spawner",
-		actor = "c_socket_01",
+		actor = BOAT_TRIGGER,
 		-- The trigger is 1.4 m high, from the actor's position up
 		height = 0.5,
 		count = 8,
 	}) and endings.expect_mission_starts(t, "bridge_escape")
+
+	t.expect(started[PLACED_BARRELS_EVENT] == 4, "eight barrels started %s %d times instead of 4", PLACED_BARRELS_EVENT,
+		started[PLACED_BARRELS_EVENT] or 0)
+	t.expect(started[NEW_BARRELS_EVENT] == 3, "the new barrels started %s %d times instead of 3", NEW_BARRELS_EVENT,
+		started[NEW_BARRELS_EVENT] or 0)
+
+	return escape_started
+end
+
+local function count_disablers()
+	local count = 0
+
+	for _, breed_name in ipairs(DISABLERS) do
+		count = count + (Managers.state.conflict:count_units_by_breed(breed_name) or 0)
+	end
+
+	return count
+end
+
+-- Starts both events with the player by the boat. The stormvermin and the Rat Ogre have to come up to the player, and
+-- two disablers have to spawn. The disablers are then taken away, so they don't drag the player off.
+local function barrel_events_bring_enemies(t)
+	barrels.let_events_through(t, { [NEW_BARRELS_EVENT] = true, [PLACED_BARRELS_EVENT] = true })
+
+	local conflict = Managers.state.conflict
+	local boat = endings.find_unit(t, BOAT_UNIT)
+	local place = t.on_main_thread(function ()
+		local nav_world = Managers.state.entity:system("ai_system"):nav_world()
+		local position = ConflictUtils.get_spawn_pos_on_circle(nav_world, Actor.position(Unit.actor(boat, BOAT_TRIGGER)), 4, 4,
+			30)
+
+		if position then
+			conflict:destroy_all_units()
+			get_mod("dev_tools").test_runner.move_player(t.unit(), position)
+		end
+
+		return position ~= nil
+	end)
+
+	if not t.expect(place, "there is no navmesh by the boat") then
+		return
+	end
+
+	t.wait(1)
+	t.on_main_thread(function ()
+		conflict:start_terror_event(NEW_BARRELS_EVENT)
+	end)
+	barrels.enemies_come_close(t, "skaven_storm_vermin_with_shield", "the boat")
+
+	t.on_main_thread(function ()
+		conflict:start_terror_event(PLACED_BARRELS_EVENT)
+	end)
+
+	local most_disablers = 0
+
+	t.wait_until(function ()
+		most_disablers = math.max(most_disablers, count_disablers())
+
+		return most_disablers >= 2
+	end, SPAWN_TIMEOUT, "the two disablers")
+	t.expect(most_disablers == 2, "%d disablers spawned instead of 2", most_disablers)
+	t.on_main_thread(function ()
+		for _, breed_name in ipairs(DISABLERS) do
+			for _, unit in ipairs(table.keys(conflict:spawned_units_by_breed(breed_name))) do
+				conflict:destroy_unit(unit, BLACKBOARDS[unit], "test")
+			end
+		end
+	end)
+
+	barrels.enemies_come_close(t, "skaven_rat_ogre", "the boat", RAT_OGRE_DISTANCE)
 end
 
 -- Adds the suite to the Developer Tools runner. level is Black Powder as mod.levels has it.
@@ -131,6 +228,10 @@ return function (test_runner, level)
 	}
 
 	barrels.add_ambush_scenario(scenarios)
+	scenarios[#scenarios + 1] = {
+		name = "barrel events bring shielded stormvermin, a Rat Ogre and two disablers",
+		run = barrel_events_bring_enemies,
+	}
 	barrels.add_skill_scenarios(scenarios)
 
 	-- The boat stays full, so this is the last one
