@@ -67,10 +67,8 @@ changed there since.
 
 ## Black Powder
 
-- [ ] For the user in the game: Olesya stands on the boat, moves with it, waves, and speaks with subtitles when the
-  players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
-- [ ] For the user in the editor: 44 hand-placed ledges had no connections in the save of 2026-12-30. Some have their
-  ground more than 12 m below, which is too far for the generator. Fix or delete them.
+- [ ] For the user in the game: Olesya stands on the captain's deck, moves with the boat, waves, and speaks with
+  subtitles when the players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the game: a test run of the whole mission. All 8 barrels come, the boat takes them, and the level
   ends.
 - [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and

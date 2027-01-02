@@ -1126,11 +1126,12 @@ them Onslaught's, and the changes from those are below. The level has no random 
   (`trigger_vt1_11`) and `bridge_intro` (`trigger_vt1_2`). The player who touches the trigger speaks now.
 - Olesya stands on the boat as a unit of the level, `chr_npc_ferry_lady_1` (2026-12-30). Nothing in the flow of
   Vermintide 2's boat runs the step that spawns her, so the boat's two lines had no speaker.
-  - The flow links her to the boat's `a_ferry_pos_006` when the level loads, so she moves with it.
+  - The flow links her to the boat's `a_ferry_pos_01`, on the captain's deck, when the level loads, so she moves with it
+    (2027-01-02). The link decides where she stands in the game, not her position in the level. To move her, change the
+    node.
   - The level's flow has her say `nfl_objective_getaway_bridge_orders` and `nfl_objective_getaway_bridge_done` and wave,
     in place of the boat's `trigger_dialog` and `trigger_dialog_02`. A hero has the ending line half the time, as in
     Vermintide 1.
-  - She has to be moved with the boat.
 - The event without a name (`c65b061c`) is only a second way to the ending. Placing the 8 barrels doesn't need it.
 - The four barrel groups (`crescendo1` to `4`, pool 2) also use the group subroutine's "Disable Pool", which becomes
   Deactivate. The random pick of the next group is a node Vermintide 2's numbers don't have, made a Randomize.
