@@ -1,5 +1,5 @@
--- Tests the spawners on Sealed Gates: the game doesn't kill enemies coming out of them, and a barrel taken from its
--- spawner brings enemies only the first time. Run it with /test sealed_gates.
+-- Tests the spawners on Sealed Gates: the game doesn't kill enemies coming out of them, a barrel taken from its spawner
+-- brings enemies only the first time, and those enemies reach the player. Run it with /test sealed_gates.
 
 -- BTSpawningAction.run looks this far above and below an enemy for the navmesh when the enemy finishes spawning
 local ON_NAVMESH_DISTANCE = 0.5 -- m
@@ -156,6 +156,12 @@ local BARREL_EVENTS = { barrel_berzerkers = true, barrel_plague_monks = true }
 local BARREL_EVENT_BREEDS = { "chaos_berzerker", "skaven_plague_monk" }
 -- How long the test waits for the enemies of a barrel pickup to come, and watches that none come after the second
 local ENEMY_WAIT = 30 -- seconds
+-- How near the player an enemy has to get, and how long a barrel event's enemies may take. Enemies stop some way off to
+-- attack, and others crowd them.
+local REACH_DISTANCE = 7 -- m
+local REACH_TIMEOUT = 60 -- seconds
+-- A barrel event is complete once none of its enemies has come out for this long
+local LAST_SPAWN_WAIT = 5 -- seconds
 
 local function barrel_event_enemies()
 	local count = 0
@@ -259,6 +265,36 @@ local function pick_up(t, taken)
 	return done
 end
 
+-- The test runner turns terror events and hordes off. This lets hordes back on, and of the terror events only the barrel
+-- events, so the level's other events don't bring berzerkers too.
+local function let_barrel_events_through(t)
+	local horde_spawning_disabled = script_data.ai_horde_spawning_disabled
+	local start_event = TerrorEventMixer.start_event
+
+	script_data.ai_horde_spawning_disabled = false
+
+	TerrorEventMixer.start_event = function (event_name, ...)
+		if not BARREL_EVENTS[event_name] then
+			return start_event(event_name, ...)
+		end
+
+		local terror_events_disabled = script_data.ai_terror_events_disabled
+
+		script_data.ai_terror_events_disabled = false
+
+		local result = start_event(event_name, ...)
+
+		script_data.ai_terror_events_disabled = terror_events_disabled
+
+		return result
+	end
+
+	t.after(function ()
+		TerrorEventMixer.start_event = start_event
+		script_data.ai_horde_spawning_disabled = horde_spawning_disabled
+	end)
+end
+
 -- The character takes a barrel from its spawner, throws it down and picks it up again. The first pickup starts
 -- barrel_pickup, which brings berzerkers or plague monks. The second one starts nothing.
 local function barrel_brings_enemies_once(runner)
@@ -281,15 +317,10 @@ local function barrel_brings_enemies_once(runner)
 			return
 		end
 
-		-- The test runner turns terror events and hordes off. Hordes are let back on, and of the terror events only the
-		-- barrel events, so the level's other events don't bring berzerkers too.
-		local horde_spawning_disabled = script_data.ai_horde_spawning_disabled
-
-		script_data.ai_horde_spawning_disabled = false
+		let_barrel_events_through(t)
 
 		local barrel_events = 0
 		local start_random_event = TerrorEventMixer.start_random_event
-		local start_event = TerrorEventMixer.start_event
 
 		TerrorEventMixer.start_random_event = function (event_chunk_name, ...)
 			if event_chunk_name == "barrel_pickup" then
@@ -299,26 +330,8 @@ local function barrel_brings_enemies_once(runner)
 			return start_random_event(event_chunk_name, ...)
 		end
 
-		TerrorEventMixer.start_event = function (event_name, ...)
-			if not BARREL_EVENTS[event_name] then
-				return start_event(event_name, ...)
-			end
-
-			local terror_events_disabled = script_data.ai_terror_events_disabled
-
-			script_data.ai_terror_events_disabled = false
-
-			local result = start_event(event_name, ...)
-
-			script_data.ai_terror_events_disabled = terror_events_disabled
-
-			return result
-		end
-
 		t.after(function ()
 			TerrorEventMixer.start_random_event = start_random_event
-			TerrorEventMixer.start_event = start_event
-			script_data.ai_horde_spawning_disabled = horde_spawning_disabled
 		end)
 
 		local function taken()
@@ -397,6 +410,111 @@ local function barrel_brings_enemies_once(runner)
 	end
 end
 
+local function position_text(position)
+	return string.format("(%.1f, %.1f, %.1f)", Vector3.x(position), Vector3.y(position), Vector3.z(position))
+end
+
+-- Starts both barrel events at each barrel spawner. Every enemy has to get near the player in time, and is taken away
+-- when it does. For each one that doesn't, it logs where it came out, where it is and what it's doing.
+local function barrel_enemies_reach_player(runner)
+	return function (t)
+		let_barrel_events_through(t)
+
+		local conflict = Managers.state.conflict
+		local spawners = t.on_main_thread(function ()
+			local list = {}
+
+			for spawner in pairs(Managers.state.entity:system("limited_item_track_system").spawners) do
+				list[#list + 1] = spawner
+			end
+
+			return list
+		end)
+
+		t.expect(#spawners > 0, "no barrel spawners")
+
+		for _, spawner in ipairs(spawners) do
+			local enemies = {}
+			local came = {}
+			local last_spawn = 0
+			local place = t.on_main_thread(function ()
+				conflict:destroy_all_units()
+
+				local position = Unit.world_position(spawner, 0)
+
+				runner.move_player(t.unit(), position + Vector3(0, 0, 0.5))
+
+				return position_text(position)
+			end)
+
+			t.wait(1)
+			t.on_main_thread(function ()
+				for event_name in pairs(BARREL_EVENTS) do
+					conflict:start_terror_event(event_name)
+				end
+			end)
+
+			t.wait_until(function ()
+				local now = Managers.time:time("game")
+				local player_position = Unit.local_position(t.unit(), 0)
+				local waiting = false
+
+				for _, breed_name in ipairs(BARREL_EVENT_BREEDS) do
+					for unit in pairs(conflict:spawned_units_by_breed(breed_name)) do
+						if not enemies[unit] then
+							enemies[unit] = { breed_name = breed_name, from = position_text(Unit.local_position(unit, 0)) }
+							came[breed_name] = true
+							last_spawn = now
+						end
+					end
+
+					waiting = waiting or not came[breed_name]
+				end
+
+				for unit, enemy in pairs(enemies) do
+					if not enemy.reached and HEALTH_ALIVE[unit] then
+						local position = Unit.local_position(unit, 0)
+						local distance = Vector3.distance(position, player_position)
+						local blackboard = BLACKBOARDS[unit]
+
+						if distance < REACH_DISTANCE then
+							enemy.reached = true
+
+							conflict:destroy_unit(unit, blackboard, "test")
+						else
+							enemy.last_seen = string.format("%.1f m away at %s, %s, %s", distance, position_text(position),
+								blackboard.active_node and blackboard.active_node.name or "doing nothing",
+								blackboard.no_path_found and "no path" or "has a path")
+							waiting = true
+						end
+					end
+				end
+
+				return not waiting and now - last_spawn > LAST_SPAWN_WAIT
+			end, REACH_TIMEOUT, "the barrel events' enemies at " .. place)
+
+			for _, breed_name in ipairs(BARREL_EVENT_BREEDS) do
+				t.expect(came[breed_name], "no %s came to the barrel at %s", breed_name, place)
+			end
+
+			local reached, total = 0, 0
+
+			for unit, enemy in pairs(enemies) do
+				total = total + 1
+
+				if enemy.reached then
+					reached = reached + 1
+				else
+					t.expect(false, "the %s from %s didn't reach the player at %s: %s, last seen %s", enemy.breed_name, enemy.from,
+						place, HEALTH_ALIVE[unit] and "alive" or "gone", enemy.last_seen or "where it came out")
+				end
+			end
+
+			t.log("%d of %d enemies reached the player at %s", reached, total, place)
+		end
+	end
+end
+
 -- Adds the suite to the Developer Tools test runner. level_key is the level's key in LevelSettings.
 return function (runner, level_key)
 	runner.add_suite({
@@ -416,6 +534,10 @@ return function (runner, level_key)
 			{
 				name = "a barrel from its spawner brings berzerkers or plague monks, not again after a drop",
 				run = barrel_brings_enemies_once(runner),
+			},
+			{
+				name = "the barrel berzerkers and plague monks reach the player",
+				run = barrel_enemies_reach_player(runner),
 			},
 		},
 	})
