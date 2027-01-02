@@ -201,7 +201,7 @@ local texts = {
 		en = "High As A Kite (Cataclysm)",
 	},
 	achievement_vt1_high_as_a_kite_description = {
-		en = "Complete Black Powder without killing a Rat Ogre.",
+		en = "Complete Black Powder without killing a monster.",
 	},
 	-- Man the Ramparts' name, and Lohner's briefing as its description
 	level_man_the_ramparts = {

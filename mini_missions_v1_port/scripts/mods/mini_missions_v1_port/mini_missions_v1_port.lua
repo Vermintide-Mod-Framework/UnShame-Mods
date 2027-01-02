@@ -180,14 +180,15 @@ mod:hook_safe("MissionSystem", "end_mission", function (self, mission_name)
 	end
 end)
 
--- Black Powder's High As A Kite is Vermintide 1's, for winning without killing a Rat Ogre.
+-- Black Powder's High As A Kite is Vermintide 1's. There it was for winning without killing a Rat Ogre. Here any monster
+-- counts, as placed barrels bring a Chaos Spawn and a Minotaur too.
 
--- Whether a Rat Ogre has died in this level. As in Vermintide 1, it doesn't matter what killed it.
-local a_rat_ogre_died = false
+-- Whether a monster has died in this level. As in Vermintide 1, it doesn't matter what killed it.
+local a_monster_died = false
 
 mod:hook_safe("GameModeManager", "ai_killed", function (self, killed_unit, killer_unit, death_data)
-	if death_data.breed.name == "skaven_rat_ogre" then
-		a_rat_ogre_died = true
+	if death_data.breed.boss then
+		a_monster_died = true
 	end
 end)
 
@@ -259,19 +260,19 @@ mod.on_game_state_changed = function (status, state_name)
 	if state_name == "StateIngame" and status == "enter" then
 		a_patrol_went_for_a_player = false
 		sacks_let_go = 0
-		a_rat_ogre_died = false
+		a_monster_died = false
 		barrels_have_spawned = false
 	end
 end
 
--- When the players win, the host counts None the Wiser if no patrol went for a player, and High As A Kite if no Rat Ogre
+-- When the players win, the host counts None the Wiser if no patrol went for a player, and High As A Kite if no monster
 -- died. Either could still fail until then.
 mod:hook_safe("GameModeManager", "complete_level", function (self)
 	local level_key = self:level_key()
 
 	if level_key == levels.waterfront.key and not a_patrol_went_for_a_player then
 		increment_difficulty_achievements(levels.waterfront, "none_the_wiser")
-	elseif level_key == levels.black_powder.key and not a_rat_ogre_died then
+	elseif level_key == levels.black_powder.key and not a_monster_died then
 		increment_difficulty_achievements(levels.black_powder, "high_as_a_kite")
 	end
 end)

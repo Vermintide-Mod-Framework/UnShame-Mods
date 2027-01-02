@@ -117,7 +117,7 @@ end
 
 local function add_rat_ogres(event)
 	add(event, {
-		-- Onslaught's second Rat Ogre. The event counts its own two, so it doesn't wait for those the placed barrels bring.
+		-- Onslaught's second Rat Ogre. The event waits for these two, but not for the monsters the placed barrels bring.
 		{ "spawn", breed_name = "skaven_rat_ogre", spawn_counter_category = "rat_ogres" },
 		{ "spawn", { 1 }, breed_name = "skaven_rat_ogre", spawn_counter_category = "rat_ogres" },
 		{ "disable_kick" },
@@ -252,7 +252,7 @@ local terror_events = {
 	four_barrels_placed = {
 		{
 			"spawn",
-			breed_name = "skaven_rat_ogre"
+			breed_name = "chaos_spawn"
 		},
 		{
 			"spawn_special",
@@ -274,7 +274,7 @@ local terror_events = {
 	six_barrels_placed = {
 		{
 			"spawn",
-			breed_name = "skaven_rat_ogre"
+			breed_name = "beastmen_minotaur"
 		},
 		{
 			"spawn_special",

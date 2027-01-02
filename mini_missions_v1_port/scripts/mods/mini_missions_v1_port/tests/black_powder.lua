@@ -57,8 +57,8 @@ local function kill_a_rat_ogre(t)
 	return t.expect(died, "the Rat Ogre didn't die")
 end
 
--- Checks that a win counts High As A Kite while no Rat Ogre has been killed, and doesn't after one has. The suites run on
--- Legend, so a win counts for Champion and Legend.
+-- Checks that a win counts High As A Kite while no monster has been killed, and doesn't after a Rat Ogre has. The suites
+-- run on Legend, so a win counts for Champion and Legend.
 local function high_as_a_kite(level)
 	return function (t)
 		-- The record starts over, as when the level starts
@@ -69,7 +69,7 @@ local function high_as_a_kite(level)
 		local ids = wins.achievements_of_a_win(t, level)
 
 		t.expect(ids == "high_as_a_kite_champion, high_as_a_kite_legend",
-			"without a killed Rat Ogre a win on Legend counted: %s", ids == "" and "nothing" or ids)
+			"without a killed monster a win on Legend counted: %s", ids == "" and "nothing" or ids)
 
 		if not kill_a_rat_ogre(t) then
 			return
@@ -101,12 +101,12 @@ local BOAT_TRIGGER = "c_socket_01"
 -- starts
 local NEW_BARRELS_EVENT = "new_barrels_stormvermin"
 local PLACED_BARRELS_EVENTS = { "two_barrels_placed", "four_barrels_placed", "six_barrels_placed" }
--- It brings a Rat Ogre and three disablers
+-- It brings a Minotaur and three disablers
 local SIX_BARRELS_EVENT = "six_barrels_placed"
 local DISABLERS = { "skaven_pack_master", "skaven_gutter_runner", "chaos_corruptor_sorcerer" }
--- How near a Rat Ogre counts as close. It's bigger than the others, and attacks from further away.
-local RAT_OGRE_DISTANCE = 5 -- m
--- How long the Rat Ogre and the disablers may take to spawn
+-- How near a Minotaur counts as close. It's bigger than the others, and attacks from further away.
+local MINOTAUR_DISTANCE = 5 -- m
+-- How long the Minotaur and the disablers may take to spawn
 local SPAWN_TIMEOUT = 15 -- seconds
 
 -- Fills the boat with the eight barrels, on which the level's flow starts the escape. Checks that the flow starts each
@@ -151,7 +151,7 @@ local function count_disablers()
 	return count
 end
 
--- Starts both events with the player by the boat. The stormvermin and the Rat Ogre have to come up to the player, and
+-- Starts both events with the player by the boat. The stormvermin and the Minotaur have to come up to the player, and
 -- three disablers have to spawn. The disablers are then taken away, so they don't drag the player off.
 local function barrel_events_bring_enemies(t)
 	barrels.let_events_through(t, { [NEW_BARRELS_EVENT] = true, [SIX_BARRELS_EVENT] = true })
@@ -201,7 +201,7 @@ local function barrel_events_bring_enemies(t)
 		end
 	end)
 
-	barrels.enemies_come_close(t, "skaven_rat_ogre", "the boat", RAT_OGRE_DISTANCE)
+	barrels.enemies_come_close(t, "beastmen_minotaur", "the boat", MINOTAUR_DISTANCE)
 end
 
 -- Adds the suite to the Developer Tools runner. level is Black Powder as mod.levels has it.
@@ -224,14 +224,14 @@ return function (test_runner, level)
 			run = spawner_tests.enemies_survive_spawning("chaos_warrior", is_hidden),
 		},
 		{
-			name = "High As A Kite counts a win without a killed Rat Ogre",
+			name = "High As A Kite counts a win without a killed monster",
 			run = high_as_a_kite(level),
 		},
 	}
 
 	barrels.add_ambush_scenario(scenarios)
 	scenarios[#scenarios + 1] = {
-		name = "barrel events bring shielded stormvermin, a Rat Ogre and three disablers",
+		name = "barrel events bring shielded stormvermin, a Minotaur and three disablers",
 		run = barrel_events_bring_enemies,
 	}
 

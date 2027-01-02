@@ -1198,13 +1198,14 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The mod starts it from `LimitedItemTrackSystem.spawn_batch`, as the flow has no event for replaced barrels.
 - Placed barrels bring more enemies, as the user asked (2027-01-02). The flow starts an event for each step:
   - The second barrel brings two disablers: `two_barrels_placed`.
-  - The fourth brings a Rat Ogre and two disablers: `four_barrels_placed`.
-  - The sixth brings a Rat Ogre and three disablers: `six_barrels_placed`.
+  - The fourth brings a Chaos Spawn and two disablers: `four_barrels_placed`.
+  - The sixth brings a Minotaur and three disablers: `six_barrels_placed`.
   - The eighth brings nothing.
+  - The user chose the monsters and their order for the difficulty curve, after the event's own Rat Ogres (2027-01-02).
   - Each disabler is a Packmaster, a Gutter Runner or a Leech (`chaos_corruptor_sorcerer`), at random.
   - The event's own wait for its two Rat Ogres doesn't count these, as the user asked (2027-01-02). It counts its own
     with `spawn_counter_category`.
-  - Killing one of these Rat Ogres fails High As A Kite, as any does.
+  - Killing either monster fails High As A Kite, as killing a Rat Ogre does.
 - `tests/black_powder.lua` is the `black_powder` suite, run with `/test black_powder`. It checks High As A Kite with a
   spawned Rat Ogre. `tests/wins.lua` has the stand-ins for a win and a mission's end, which it shares with
   `tests/sacks.lua`.
@@ -1214,7 +1215,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The ending is checked by moving eight barrels from the level's spawners into the boat's trigger, `c_socket_01`. The
     level then has to start `bridge_escape` and turn on the boat's end area. The flow also has to start each of
     the placed barrels' events once.
-  - With the player by the boat, the stormvermin and the Rat Ogre have to come up to the player, and three disablers
+  - With the player by the boat, the stormvermin and the Minotaur have to come up to the player, and three disablers
     have to spawn. This and the count haven't run in the game yet.
   - Vermintide 1's flow turns the end area on with the boat's `enable_level_end` event, which does nothing in Vermintide
     2's boat. So the level's flow has an "End of Level Area" node on the boat, with the values of Waterfront's.
@@ -1537,12 +1538,13 @@ them Onslaught's, and the changes from those are below. The level has no random 
 
 - These are Vermintide 1's "High As A Kite (Nightmare)" and "(Cataclysm)", named for Champion, Legend and Cataclysm here
   (2026-12-30). Its description is "Complete Black Powder without killing the Rat Ogre." (from its Steam achievements).
-  The event has several here, so it says "a Rat Ogre".
+  Here any monster counts, as the user chose (2027-01-02), since placed barrels bring a Chaos Spawn and a Minotaur. So
+  it says "a monster".
 - Vermintide 1 counted one when the game was won on its difficulty or higher and the hidden
   `black_powder_dont_kill_rat_ogre` mission's counter was 0. Any Rat Ogre's death raised the counter, whatever killed it
   (`death_reactions.lua`).
-- The mod notes a Rat Ogre's death in `GameModeManager.ai_killed`, which the game calls for every enemy that dies, and
-  the host checks it on the win. The note is cleared when a level starts.
+- The mod notes a monster's death in `GameModeManager.ai_killed`, which the game calls for every enemy that dies, and
+  the host checks it on the win. Monsters are the breeds with `boss`. The note is cleared when a level starts.
 
 ## Briefings
 

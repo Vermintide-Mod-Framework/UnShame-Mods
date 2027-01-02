@@ -71,7 +71,7 @@ changed there since.
   subtitles when the players reach the boat. The line at the end comes half the time, since a hero has it otherwise.
 - [ ] For the user in the game: a test run of the whole mission. All 8 barrels come, the boat takes them, and the level
   ends.
-- [ ] For the user in the game: a win on Champion without killing a Rat Ogre completes High As A Kite (Champion), and
+- [ ] For the user in the game: a win on Champion without killing a monster completes High As A Kite (Champion), and
   one with a kill doesn't.
 - [ ] For the user in the game: specials come during the whole event.
 - [ ] Run `/test black_powder:ambush`. Enemies from `spawner_invis_directional_7` (128.6 -66.1 44.6) stood still without a
@@ -82,8 +82,8 @@ changed there since.
   Then, in the game: players fit between the beams and don't get stuck on them.
 - [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the
   game: no shielded stormvermin with the first barrels, but a pack each time new ones spawn, also when they replace lost
-  ones. The second barrel placed brings two disablers, the fourth a Rat Ogre and two, the sixth a Rat Ogre and three, and
-  the eighth nothing.
+  ones. The second barrel placed brings two disablers, the fourth a Chaos Spawn and two, the sixth a Minotaur and three,
+  and the eighth nothing.
 - [ ] Run `/test black_powder:ambush`. Then, for the user in the game: taking a barrel from its spawner brings berzerkers or
   plague monks, and picking up a dropped one brings nothing.
 
