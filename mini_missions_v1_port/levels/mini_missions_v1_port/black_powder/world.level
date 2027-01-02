@@ -54899,6 +54899,7 @@ editor_metadata = {
 			"f79cb6d6-be3d-5982-92cf-e857048a9f4f"
 			"93f432b8-afe1-5b2a-9878-b2f0721ebe1b"
 			"587283a6-7e7c-5a9c-92b9-b1ad7387df20"
+			"f014ccab-2344-56fb-8487-7ebf6e0c0fbc"
 		]
 		LastHiddenObjects = [
 			[
@@ -54999,6 +55000,9 @@ editor_metadata = {
 				"3c621c09-808e-53a2-8f83-5a0f6fa00a45"
 				"587283a6-7e7c-5a9c-92b9-b1ad7387df20"
 				"a88f686b-ccd6-5e8b-bee7-a0b9bce38bb1"
+			]
+			[
+				"f014ccab-2344-56fb-8487-7ebf6e0c0fbc"
 			]
 		]
 		ShadingEnvironment = "levels/mini_missions_v1_port/black_powder/environment/black_powder"
@@ -58350,19 +58354,19 @@ editor_metadata = {
 			}
 			OrthographicZoom = 10
 			Pos = {
-				X = 138.436066
-				Y = -62.745525
-				Z = 46.579453
+				X = 160.425156
+				Y = -56.575394
+				Z = 49.599262
 			}
 			ProjectionType = 1
 			Rot = {
-				W = -0.593475
-				X = 0.093682
-				Y = 0.124617
-				Z = -0.789609
+				W = -0.859134
+				X = 0.102776
+				Y = -0.059564
+				Z = 0.497774
 			}
 			RotationSpeed = 0.003
-			TranslationSpeed = 0.2958
+			TranslationSpeed = 0.4437
 		}
 	}
 	Triggers = [
@@ -80682,46 +80686,6 @@ editor_metadata = {
 				X = 0
 				Y = 0
 				Z = -0.34799599647522
-			}
-			Scl = {
-				X = 1
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/architecture/generic/generic_scaffold_construction_02"
-		}
-		{
-			Cameras = {
-			}
-			Id = "8f0f7873-f7a9-55d7-9b46-73b68c0cfe68"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "generic_scaffold_construction_02_7"
-			OverridePoses = {
-			}
-			Path = "units/architecture/generic/generic_scaffold_construction_02"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 148.370880126953
-				Y = -55.6858215332031
-				Z = 33.5506973266602
-			}
-			Rot = {
-				W = -0.999977946281433
-				X = 0
-				Y = 0
-				Z = -0.00660800002515316
 			}
 			Scl = {
 				X = 1
@@ -104385,20 +104349,20 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 198.570571899414
-				Y = -86.6117935180664
-				Z = 56.0838394165039
+				X = 198.570572
+				Y = -86.611794
+				Z = 56.857197
 			}
 			Rot = {
 				W = 0
-				X = -0.239436015486717
-				Y = 0.970911979675293
+				X = -0.239436
+				Y = 0.970912
 				Z = 0
 			}
 			Scl = {
-				X = 1.16809701919556
-				Y = 1.16809701919556
-				Z = 1.16809701919556
+				X = 1.168097
+				Y = 1.168097
+				Z = 1.292561
 			}
 			ScriptData = {
 			}
@@ -109317,20 +109281,20 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 174.237854003906
-				Y = -89.4533767700195
-				Z = 51.1466674804688
+				X = 174.237854
+				Y = -89.453377
+				Z = 51.146667
 			}
 			Rot = {
-				W = -0.299833059310913
-				X = 0.00876100081950426
-				Y = 0.037016998976469
-				Z = 0.953232944011688
+				W = -0.299833
+				X = 0.008761
+				Y = 0.037017
+				Z = 0.953233
 			}
 			Scl = {
-				X = 1.07081604003906
-				Y = 1.07081604003906
-				Z = 1.07081604003906
+				X = 1.174269
+				Y = 1.070816
+				Z = 1.070816
 			}
 			ScriptData = {
 				smart_object_id = "45a7bf7f-57dd-560c-98e1-fa7e52c89e1a"
@@ -109398,19 +109362,19 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 169.486206054688
-				Y = -88.1475219726563
-				Z = 51.5064125061035
+				X = 169.486206
+				Y = -88.147522
+				Z = 51.506413
 			}
 			Rot = {
-				W = -0.935359954833984
-				X = -0.00163200008682907
-				Y = 0.00171099998988211
-				Z = -0.353690028190613
+				W = -0.93536
+				X = -0.001632
+				Y = 0.001711
+				Z = -0.35369
 			}
 			Scl = {
 				X = 1
-				Y = 1
+				Y = 1.09654
 				Z = 1
 			}
 			ScriptData = {
@@ -111811,20 +111775,20 @@ editor_metadata = {
 				Z = 0
 			}
 			Pos = {
-				X = 165.109756469727
-				Y = -75.7680740356445
-				Z = 42.9257354736328
+				X = 165.109756
+				Y = -75.768074
+				Z = 42.925735
 			}
 			Rot = {
-				W = 0.201481014490128
-				X = 0.911355972290039
-				Y = -0.336796015501022
-				Z = -0.124111004173756
+				W = 0.201481
+				X = 0.911356
+				Y = -0.336796
+				Z = -0.124111
 			}
 			Scl = {
-				X = 1.28780698776245
-				Y = 1.28780698776245
-				Z = 1.28780698776245
+				X = 1.763007
+				Y = 1.287807
+				Z = 1.287807
 			}
 			ScriptData = {
 			}
@@ -274241,47 +274205,6 @@ editor_metadata = {
 		{
 			Cameras = {
 			}
-			Id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
-			Layer = "Default"
-			Lights = {
-			}
-			MaterialSlots = {
-			}
-			Name = "climb_unit_edge_009"
-			OverridePoses = {
-			}
-			Path = "units/navigation/climb_units/climb_unit_edge"
-			Pivot = {
-				X = 0
-				Y = 0
-				Z = 0
-			}
-			Pos = {
-				X = 182.777176
-				Y = -68.676483
-				Z = 51.062557
-			}
-			Rot = {
-				W = -0.971229
-				X = 0
-				Y = 0
-				Z = -0.238149
-			}
-			Scl = {
-				X = 6.232637
-				Y = 1
-				Z = 1
-			}
-			ScriptData = {
-				smart_object_id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
-			}
-			StoryOverridePoses = {
-			}
-			Type = "units/navigation/climb_units/climb_unit_edge"
-		}
-		{
-			Cameras = {
-			}
 			Id = "8db9118b-c9e4-4d54-b80f-ee4e7bf4a78a"
 			Layer = "Default"
 			Lights = {
@@ -274721,6 +274644,123 @@ editor_metadata = {
 				smart_object_id = "4f8ae241-d08c-48e9-9a9b-982c8faee9a6"
 			}
 			StoryOverridePoses = {
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "318dc505-ddac-4553-9e6a-d10b923a7703"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_044"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 173.513229
+				Y = -88.244904
+				Z = 52.261738
+			}
+			Rot = {
+				W = -0.340678
+				X = 0.000316
+				Y = 0.003222
+				Z = 0.940174
+			}
+			Scl = {
+				X = 0.847644
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "318dc505-ddac-4553-9e6a-d10b923a7703"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "c397f997-f205-42ab-bc9b-cdd0f700b380"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_047"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 164.053909
+				Y = -94.264542
+				Z = 52.008392
+			}
+			Rot = {
+				W = -0.340678
+				X = 0.000316
+				Y = 0.003222
+				Z = 0.940174
+			}
+			Scl = {
+				X = 1.753247
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "c397f997-f205-42ab-bc9b-cdd0f700b380"
+			}
+			Type = "units/navigation/climb_units/climb_unit_edge"
+		}
+		{
+			Cameras = {
+			}
+			Id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
+			Layer = "Default"
+			Lights = {
+			}
+			MaterialSlots = {
+			}
+			Name = "climb_unit_edge_009"
+			OverridePoses = {
+			}
+			Path = "units/navigation/climb_units/climb_unit_edge"
+			Pivot = {
+				X = 0
+				Y = 0
+				Z = 0
+			}
+			Pos = {
+				X = 182.777176
+				Y = -68.676483
+				Z = 51.062557
+			}
+			Rot = {
+				W = -0.971229
+				X = 0
+				Y = 0
+				Z = -0.238149
+			}
+			Scl = {
+				X = 6.232637
+				Y = 1
+				Z = 1
+			}
+			ScriptData = {
+				smart_object_id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
 			}
 			Type = "units/navigation/climb_units/climb_unit_edge"
 		}
@@ -327367,20 +327407,20 @@ scatter = [
 			}
 			"45a7bf7f-57dd-560c-98e1-fa7e52c89e1a" = {
 				pos = [
-					174.237854003906
-					-89.4533767700195
-					51.1466674804688
+					174.237854
+					-89.453377
+					51.146667
 				]
 				rot = [
-					0.00876100081950426
-					0.037016998976469
-					0.953232944011688
-					-0.299833059310913
+					0.008761
+					0.037017
+					0.953233
+					-0.299833
 				]
 				scl = [
-					1.07081604003906
-					1.07081604003906
-					1.07081604003906
+					1.174269
+					1.070816
+					1.070816
 				]
 				units = [
 					{
@@ -328302,20 +328342,20 @@ scatter = [
 			}
 			"45a7bf7f-57dd-560c-98e1-fa7e52c89e1a" = {
 				pos = [
-					174.237854003906
-					-89.4533767700195
-					51.1466674804688
+					174.237854
+					-89.453377
+					51.146667
 				]
 				rot = [
-					0.00876100081950426
-					0.037016998976469
-					0.953232944011688
-					-0.299833059310913
+					0.008761
+					0.037017
+					0.953233
+					-0.299833
 				]
 				scl = [
-					1.07081604003906
-					1.07081604003906
-					1.07081604003906
+					1.174269
+					1.070816
+					1.070816
 				]
 				units = [
 					{
@@ -331073,20 +331113,20 @@ scatter = [
 			}
 			"45a7bf7f-57dd-560c-98e1-fa7e52c89e1a" = {
 				pos = [
-					174.237854003906
-					-89.4533767700195
-					51.1466674804688
+					174.237854
+					-89.453377
+					51.146667
 				]
 				rot = [
-					0.00876100081950426
-					0.037016998976469
-					0.953232944011688
-					-0.299833059310913
+					0.008761
+					0.037017
+					0.953233
+					-0.299833
 				]
 				scl = [
-					1.07081604003906
-					1.07081604003906
-					1.07081604003906
+					1.174269
+					1.070816
+					1.070816
 				]
 				units = [
 					{
@@ -332487,20 +332527,20 @@ scatter = [
 			}
 			"45a7bf7f-57dd-560c-98e1-fa7e52c89e1a" = {
 				pos = [
-					174.237854003906
-					-89.4533767700195
-					51.1466674804688
+					174.237854
+					-89.453377
+					51.146667
 				]
 				rot = [
-					0.00876100081950426
-					0.037016998976469
-					0.953232944011688
-					-0.299833059310913
+					0.008761
+					0.037017
+					0.953233
+					-0.299833
 				]
 				scl = [
-					1.07081604003906
-					1.07081604003906
-					1.07081604003906
+					1.174269
+					1.070816
+					1.070816
 				]
 				units = [
 					{
@@ -356105,36 +356145,6 @@ units = [
 		}
 		data = {
 		}
-		id = "8f0f7873-f7a9-55d7-9b46-73b68c0cfe68"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "generic_scaffold_construction_02_7"
-		pos = [
-			148.370880126953
-			-55.6858215332031
-			33.5506973266602
-		]
-		rot = [
-			0
-			0
-			-0.00660800002515316
-			-0.999977946281433
-		]
-		scl = [
-			1
-			1
-			1
-		]
-		type = "units/architecture/generic/generic_scaffold_construction_02"
-	}
-	{
-		cameras = {
-		}
-		data = {
-		}
 		id = "17bcc19d-f676-542b-b896-0dcc9af4f152"
 		lights = {
 		}
@@ -373895,20 +373905,20 @@ units = [
 		}
 		name = "generic_scaffold_construction_01_9"
 		pos = [
-			198.570571899414
-			-86.6117935180664
-			56.0838394165039
+			198.570572
+			-86.611794
+			56.857197
 		]
 		rot = [
-			-0.239436015486717
-			0.970911979675293
+			-0.239436
+			0.970912
 			0
 			0
 		]
 		scl = [
-			1.16809701919556
-			1.16809701919556
-			1.16809701919556
+			1.168097
+			1.168097
+			1.292561
 		]
 		type = "units/architecture/generic/generic_scaffold_construction_01"
 	}
@@ -377608,20 +377618,20 @@ units = [
 		}
 		name = "docks_wood_scaffold_01_walkable_vt1_1265"
 		pos = [
-			174.237854003906
-			-89.4533767700195
-			51.1466674804688
+			174.237854
+			-89.453377
+			51.146667
 		]
 		rot = [
-			0.00876100081950426
-			0.037016998976469
-			0.953232944011688
-			-0.299833059310913
+			0.008761
+			0.037017
+			0.953233
+			-0.299833
 		]
 		scl = [
-			1.07081604003906
-			1.07081604003906
-			1.07081604003906
+			1.174269
+			1.070816
+			1.070816
 		]
 		type = "units/architecture/docks/docks_wood_scaffold_01_walkable"
 	}
@@ -377668,19 +377678,19 @@ units = [
 		}
 		name = "docks_wood_scaffold_01_walkable_vt1_1267"
 		pos = [
-			169.486206054688
-			-88.1475219726563
-			51.5064125061035
+			169.486206
+			-88.147522
+			51.506413
 		]
 		rot = [
-			-0.00163200008682907
-			0.00171099998988211
-			-0.353690028190613
-			-0.935359954833984
+			-0.001632
+			0.001711
+			-0.35369
+			-0.93536
 		]
 		scl = [
 			1
-			1
+			1.09654
 			1
 		]
 		type = "units/architecture/docks/docks_wood_scaffold_01_walkable"
@@ -379481,20 +379491,20 @@ units = [
 		}
 		name = "docks_wood_scaffold_plank_01_walkable_vt1_1327"
 		pos = [
-			165.109756469727
-			-75.7680740356445
-			42.9257354736328
+			165.109756
+			-75.768074
+			42.925735
 		]
 		rot = [
-			0.911355972290039
-			-0.336796015501022
-			-0.124111004173756
-			0.201481014490128
+			0.911356
+			-0.336796
+			-0.124111
+			0.201481
 		]
 		scl = [
-			1.28780698776245
-			1.28780698776245
-			1.28780698776245
+			1.763007
+			1.287807
+			1.287807
 		]
 		type = "units/architecture/docks/docks_wood_scaffold_plank_01_walkable"
 	}
@@ -504121,37 +504131,6 @@ units = [
 		cameras = {
 		}
 		data = {
-			smart_object_id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
-		}
-		id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
-		lights = {
-		}
-		material = ""
-		materials = {
-		}
-		name = "climb_unit_edge_009"
-		pos = [
-			182.777176
-			-68.676483
-			51.062557
-		]
-		rot = [
-			0
-			0
-			-0.238149
-			-0.971229
-		]
-		scl = [
-			6.232637
-			1
-			1
-		]
-		type = "units/navigation/climb_units/climb_unit_edge"
-	}
-	{
-		cameras = {
-		}
-		data = {
 			smart_object_id = "8db9118b-c9e4-4d54-b80f-ee4e7bf4a78a"
 		}
 		id = "8db9118b-c9e4-4d54-b80f-ee4e7bf4a78a"
@@ -504478,6 +504457,99 @@ units = [
 		]
 		scl = [
 			2.742035
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "318dc505-ddac-4553-9e6a-d10b923a7703"
+		}
+		id = "318dc505-ddac-4553-9e6a-d10b923a7703"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_044"
+		pos = [
+			173.513229
+			-88.244904
+			52.261738
+		]
+		rot = [
+			0.000316
+			0.003222
+			0.940174
+			-0.340678
+		]
+		scl = [
+			0.847644
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "c397f997-f205-42ab-bc9b-cdd0f700b380"
+		}
+		id = "c397f997-f205-42ab-bc9b-cdd0f700b380"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_047"
+		pos = [
+			164.053909
+			-94.264542
+			52.008392
+		]
+		rot = [
+			0.000316
+			0.003222
+			0.940174
+			-0.340678
+		]
+		scl = [
+			1.753247
+			1
+			1
+		]
+		type = "units/navigation/climb_units/climb_unit_edge"
+	}
+	{
+		cameras = {
+		}
+		data = {
+			smart_object_id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
+		}
+		id = "308b9956-40d3-4a2f-9906-9da8c81c49bb"
+		lights = {
+		}
+		material = ""
+		materials = {
+		}
+		name = "climb_unit_edge_009"
+		pos = [
+			182.777176
+			-68.676483
+			51.062557
+		]
+		rot = [
+			0
+			0
+			-0.238149
+			-0.971229
+		]
+		scl = [
+			6.232637
 			1
 			1
 		]
