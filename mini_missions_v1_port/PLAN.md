@@ -82,7 +82,7 @@ changed there since.
   Then, in the game: players fit between the beams and don't get stuck on them.
 - [ ] Run `/test black_powder:barrel_events` and `/test black_powder:boat`. Then, for the user in the
   game: no shielded stormvermin with the first barrels, but a pack each time new ones spawn, also when they replace lost
-  ones. Every two barrels placed bring a Rat Ogre and two disablers.
+  ones. Every two barrels placed bring a Rat Ogre and two disablers, but the last two bring nothing.
 - [ ] Run `/test black_powder:ambush`. Then, for the user in the game: taking a barrel from its spawner brings berzerkers or
   plague monks, and picking up a dropped one brings nothing.
 

@@ -225,7 +225,8 @@ local terror_events = {
 			composition_type = "storm_vermin_shields_small"
 		}
 	},
-	-- The flow starts this each time the boat has two more barrels. Each disabler is picked at random.
+	-- The flow starts this each time the boat has two more barrels, but not for the last two. Each disabler is picked at
+	-- random.
 	two_barrels_placed = {
 		{
 			"spawn",

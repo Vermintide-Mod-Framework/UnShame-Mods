@@ -3201,15 +3201,6 @@ editor_metadata = {
 				Class = "Stingray.Flow.EventConnection"
 				FromItem = "GreaterOrEqual"
 				FromNode = "ff54396a-4bba-5035-abf6-0f15b89ac6bb"
-				Id = "e53eb5a4-d326-4ecf-9606-0dacbb85124e"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "GreaterOrEqual"
-				FromNode = "ff54396a-4bba-5035-abf6-0f15b89ac6bb"
 				Id = "bc795cd4-e32c-47ac-aa5f-ebc9fb4c115d"
 				Priority = 0
 				ToItem = "In"
@@ -283541,11 +283532,6 @@ flow = {
 						event = 0
 						id = "5ace07b8-8b47-5aba-9cb3-b658051ccbf8:0"
 						node = "5ace07b8-8b47-5aba-9cb3-b658051ccbf8"
-					}
-					{
-						event = 0
-						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
-						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
 					{
 						event = 0

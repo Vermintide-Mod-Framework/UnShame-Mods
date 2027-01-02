@@ -1162,7 +1162,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
   - The next wave comes once most of the last one is dead, or after 30 s.
   - The two Rat Ogres come once, after the third wave. Then the waves repeat through `bridge_event_repeat`, which starts
     itself again with a `run_func` step.
-  - The flow starts `bridge_event_stop` with the eighth barrel, from the same node as `two_barrels_placed`.
+  - The flow starts `bridge_event_stop` with the eighth barrel.
   - Rats come from the spawners the flow gives `bridge_event_a`. Everything else has no spawner id, so the game sends it
     from hidden spawners 10 to 35 m from the players. With none there, the wave wouldn't come. Each barrel spawner has
     at least 6, and the boat has 3.
@@ -1193,7 +1193,7 @@ them Onslaught's, and the changes from those are below. The level has no random 
     number of packs.
   - The mod starts it from `LimitedItemTrackSystem.spawn_batch`, as the flow has no event for replaced barrels.
 - Every two barrels placed bring a Rat Ogre and two disablers, as the user asked (2027-01-02): `two_barrels_placed`.
-  That's four times, the last with the eighth barrel, as the escape starts.
+  The last two bring nothing, as the user asked (2027-01-02), so that's three times.
   - Each disabler is a Packmaster, a Gutter Runner or a Leech (`chaos_corruptor_sorcerer`), at random.
   - The event's own wait for its two Rat Ogres doesn't count these, as the user asked (2027-01-02). It counts its own
     with `spawn_counter_category`.
