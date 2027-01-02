@@ -12,6 +12,12 @@ local AMBUSH_BREEDS = {
 }
 -- How long an ambush may take to come. Its horde starts after 4 s.
 local AMBUSH_TIMEOUT = 20 -- seconds
+-- How near the player an enemy has to get, and how long an ambush's enemies may take. Enemies stop some way off to attack,
+-- and others crowd them.
+local REACH_DISTANCE = 7 -- m
+local REACH_TIMEOUT = 60 -- seconds
+-- An ambush is complete once none of its enemies has come out for this long
+local LAST_SPAWN_WAIT = 5 -- seconds
 -- How long the player waits with an item in their hands before doing something with it
 local WIELD_TIME = 1 -- seconds
 
@@ -45,6 +51,10 @@ local CAREERS_BLOCKED_BY_ITEMS = {
 
 local function inventory_of_player()
 	return ScriptUnit.extension(Managers.player:local_player().player_unit, "inventory_system")
+end
+
+local function position_text(position)
+	return string.format("(%.1f, %.1f, %.1f)", Vector3.x(position), Vector3.y(position), Vector3.z(position))
 end
 
 -- Returns the tests for one kind of item. settings has:
@@ -311,6 +321,19 @@ return function (settings)
 		return started
 	end
 
+	-- Removes all enemies and puts the player at the item's spawner. Returns where that is, for the log.
+	local function stand_at_spawner(t, spawner)
+		return t.on_main_thread(function ()
+			Managers.state.conflict:destroy_all_units()
+
+			local position = Unit.world_position(spawner.unit, 0)
+
+			get_mod("dev_tools").test_runner.move_player(t.unit(), position + Vector3(0, 0, 0.5))
+
+			return position_text(position)
+		end)
+	end
+
 	-- Checks at each of the level's spawners that taking an item brings the ambush's enemies, and that taking the same
 	-- item again after a drop starts no ambush
 	local function ambush_at_each_spawner(t)
@@ -320,15 +343,7 @@ return function (settings)
 		local conflict = Managers.state.conflict
 
 		for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
-			local place = t.on_main_thread(function ()
-				conflict:destroy_all_units()
-
-				local position = Unit.world_position(spawner.unit, 0)
-
-				get_mod("dev_tools").test_runner.move_player(t.unit(), position + Vector3(0, 0, 0.5))
-
-				return string.format("(%.0f, %.0f, %.0f)", Vector3.x(position), Vector3.y(position), Vector3.z(position))
-			end)
+			local place = stand_at_spawner(t, spawner)
 
 			t.wait(1)
 
@@ -364,11 +379,95 @@ return function (settings)
 		end
 	end
 
-	-- Adds the scenario for the ambushes to the list
-	function tests.add_ambush_scenario(scenarios)
+	-- Starts both ambushes at each of the level's spawners. Every enemy has to get near the player in time, and is taken
+	-- away when it does. For each one that doesn't, it logs where it came out, where it is and what it's doing.
+	local function ambushes_reach_player(t)
+		record_ambushes(t)
+
+		local conflict = Managers.state.conflict
+
+		for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
+			local place = stand_at_spawner(t, spawner)
+			local enemies = {}
+			local came = {}
+			local last_spawn = 0
+
+			t.wait(1)
+			t.on_main_thread(function ()
+				for event_name in pairs(AMBUSH_BREEDS) do
+					conflict:start_terror_event(event_name)
+				end
+			end)
+
+			t.wait_until(function ()
+				local now = Managers.time:time("game")
+				local player_position = Unit.local_position(t.unit(), 0)
+				local waiting = false
+
+				for _, breed_name in pairs(AMBUSH_BREEDS) do
+					for unit in pairs(conflict:spawned_units_by_breed(breed_name)) do
+						if not enemies[unit] then
+							enemies[unit] = { breed_name = breed_name, from = position_text(Unit.local_position(unit, 0)) }
+							came[breed_name] = true
+							last_spawn = now
+						end
+					end
+
+					waiting = waiting or not came[breed_name]
+				end
+
+				for unit, enemy in pairs(enemies) do
+					if not enemy.reached and HEALTH_ALIVE[unit] then
+						local position = Unit.local_position(unit, 0)
+						local distance = Vector3.distance(position, player_position)
+						local blackboard = BLACKBOARDS[unit]
+
+						if distance < REACH_DISTANCE then
+							enemy.reached = true
+
+							conflict:destroy_unit(unit, blackboard, "test")
+						else
+							enemy.last_seen = string.format("%.1f m away at %s, %s, %s", distance, position_text(position),
+								blackboard.active_node and blackboard.active_node.name or "doing nothing",
+								blackboard.no_path_found and "no path" or "has a path")
+							waiting = true
+						end
+					end
+				end
+
+				return not waiting and now - last_spawn > LAST_SPAWN_WAIT
+			end, REACH_TIMEOUT, "the ambushes' enemies at " .. place)
+
+			for _, breed_name in pairs(AMBUSH_BREEDS) do
+				t.expect(came[breed_name], "no %s came to the %s at %s", breed_name, settings.name, place)
+			end
+
+			local reached, total = 0, 0
+
+			for unit, enemy in pairs(enemies) do
+				total = total + 1
+
+				if enemy.reached then
+					reached = reached + 1
+				else
+					t.expect(false, "the %s from %s didn't reach the player at %s: %s, last seen %s", enemy.breed_name, enemy.from,
+						place, HEALTH_ALIVE[unit] and "alive" or "gone", enemy.last_seen or "where it came out")
+				end
+			end
+
+			t.log("%d of %d enemies reached the player at %s", reached, total, place)
+		end
+	end
+
+	-- Adds the scenarios for the ambushes to the list
+	function tests.add_ambush_scenarios(scenarios)
 		scenarios[#scenarios + 1] = {
 			name = "taking a " .. settings.name .. " from its spawner brings an ambush, not again after a drop",
 			run = ambush_at_each_spawner,
+		}
+		scenarios[#scenarios + 1] = {
+			name = settings.name .. " ambushes of berzerkers and plague monks reach the player",
+			run = ambushes_reach_player,
 		}
 	end
 

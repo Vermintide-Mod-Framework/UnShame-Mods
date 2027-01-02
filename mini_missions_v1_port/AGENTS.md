@@ -1041,7 +1041,8 @@ them Onslaught's, and the changes from those are below. The level has no random 
   and a seventh, with stand-ins for the last delivery, the win and the achievement's count, so nothing is won or saved.
   Drops by clients and the throws into the coach aren't covered.
 - `tests/carried_items.lua` also takes a sack at each spawner, and checks that an ambush's enemies come and that the
-  dropped sack brings none. It hasn't run in the game yet.
+  dropped sack brings none. Then it starts both ambushes at each spawner, and every enemy has to reach the player. These
+  checks haven't run in the game yet.
 - Every other check of the suite passed on 2026-12-30, after the user moved `spawner_invis_directional_vt1_3403`, `_3389` and
   `spawner_invis_wall_climb_20_vt1_3418`.
 

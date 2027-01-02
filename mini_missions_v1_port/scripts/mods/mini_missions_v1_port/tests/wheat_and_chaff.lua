@@ -50,7 +50,7 @@ return function (test_runner, level)
 		},
 	}
 
-	sack_tests.add_ambush_scenario(scenarios)
+	sack_tests.add_ambush_scenarios(scenarios)
 	sack_tests.add_skill_scenarios(scenarios)
 
 	-- The coach stays full, so this is the last one
