@@ -10,13 +10,12 @@ local AMBUSH_BREEDS = {
 	pickup_berzerkers = "chaos_berzerker",
 	pickup_plague_monks = "skaven_plague_monk",
 }
--- How long an ambush may take to come. Its horde starts after 4 s.
-local AMBUSH_TIMEOUT = 20 -- seconds
--- How near the player an enemy has to get, and how long an ambush's enemies may take. Enemies stop some way off to attack,
--- and others crowd them.
-local REACH_DISTANCE = 7 -- m
-local REACH_TIMEOUT = 60 -- seconds
--- An ambush is complete once none of its enemies has come out for this long
+-- An enemy came close once it's this near the player, which is about where it attacks from. It then stays for a moment.
+local CLOSE_DISTANCE = 3 -- m
+local TIME_NEXT_TO_PLAYER = 2 -- seconds
+-- How long all of an ambush's enemies may take to come close
+local CLOSE_TIMEOUT = 60 -- seconds
+-- All of an ambush's enemies are out once none has come out for this long
 local LAST_SPAWN_WAIT = 5 -- seconds
 -- How long the player waits with an item in their hands before doing something with it
 local WIELD_TIME = 1 -- seconds
@@ -334,13 +333,77 @@ return function (settings)
 		end)
 	end
 
-	-- Checks at each of the level's spawners that taking an item brings the ambush's enemies, and that taking the same
-	-- item again after a drop starts no ambush
+	-- Waits until each of the ambush's enemies has come right up to the player. Each one is taken away a little after that,
+	-- as if the player killed it. For each one that doesn't come, it logs where it came out, where it is and what it's
+	-- doing.
+	local function enemies_come_close(t, breed_name, place)
+		local conflict = Managers.state.conflict
+		local enemies = {}
+		local last_spawn = 0
+
+		t.wait_until(function ()
+			local now = Managers.time:time("game")
+			local player_position = Unit.local_position(t.unit(), 0)
+			local waiting = false
+
+			for unit in pairs(conflict:spawned_units_by_breed(breed_name)) do
+				if not enemies[unit] then
+					enemies[unit] = { breed_name = breed_name, from = position_text(Unit.local_position(unit, 0)) }
+					last_spawn = now
+				end
+			end
+
+			for unit, enemy in pairs(enemies) do
+				if HEALTH_ALIVE[unit] then
+					local position = Unit.local_position(unit, 0)
+					local distance = Vector3.distance(position, player_position)
+					local blackboard = BLACKBOARDS[unit]
+
+					waiting = true
+
+					if distance < CLOSE_DISTANCE then
+						enemy.close_since = enemy.close_since or now
+					end
+
+					if enemy.close_since and now - enemy.close_since > TIME_NEXT_TO_PLAYER then
+						conflict:destroy_unit(unit, blackboard, "test")
+					else
+						enemy.last_seen = string.format("%.1f m away at %s, %s, %s", distance, position_text(position),
+							blackboard.active_node and blackboard.active_node.name or "doing nothing",
+							blackboard.no_path_found and "no path" or "has a path")
+					end
+				end
+			end
+
+			return next(enemies) and not waiting and now - last_spawn > LAST_SPAWN_WAIT
+		end, CLOSE_TIMEOUT, "the enemies at " .. place)
+
+		local close, total = 0, 0
+
+		for unit, enemy in pairs(enemies) do
+			total = total + 1
+
+			if enemy.close_since then
+				close = close + 1
+			else
+				t.expect(false, "the %s from %s didn't come close at %s: %s, last seen %s", enemy.breed_name, enemy.from, place,
+					HEALTH_ALIVE[unit] and "alive" or "gone", enemy.last_seen or "where it came out")
+			end
+		end
+
+		t.expect(total > 0, "no %s came at %s", breed_name, place)
+		t.log("%d of %d enemies came close at %s", close, total, place)
+		t.on_main_thread(function ()
+			conflict:destroy_all_units()
+		end)
+	end
+
+	-- Checks at each of the level's spawners that taking an item brings enemies right up to the player, and that taking
+	-- the same item again after a drop starts no ambush
 	local function ambush_at_each_spawner(t)
 		tests.drop_afterwards(t)
 
 		local started = record_ambushes(t)
-		local conflict = Managers.state.conflict
 
 		for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
 			local place = stand_at_spawner(t, spawner)
@@ -357,14 +420,7 @@ return function (settings)
 
 			if t.expect(#started == ambushes_before + 1, "taking the %s at %s started %d ambushes", settings.name, place,
 				#started - ambushes_before) then
-				local enemies_came = t.wait_until(function ()
-					return (conflict:count_units_by_breed(breed_name) or 0) > 0
-				end, AMBUSH_TIMEOUT, breed_name .. " at " .. place)
-
-				t.expect(enemies_came, "no %s came to the %s at %s", breed_name, settings.name, place)
-				t.on_main_thread(function ()
-					conflict:destroy_all_units()
-				end)
+				enemies_come_close(t, breed_name, place)
 			end
 
 			if not (drop_item(t, spawner) and pick_up_item(t, spawner)) then
@@ -379,95 +435,11 @@ return function (settings)
 		end
 	end
 
-	-- Starts both ambushes at each of the level's spawners. Every enemy has to get near the player in time, and is taken
-	-- away when it does. For each one that doesn't, it logs where it came out, where it is and what it's doing.
-	local function ambushes_reach_player(t)
-		record_ambushes(t)
-
-		local conflict = Managers.state.conflict
-
-		for _, spawner in ipairs(t.on_main_thread(item_spawners)) do
-			local place = stand_at_spawner(t, spawner)
-			local enemies = {}
-			local came = {}
-			local last_spawn = 0
-
-			t.wait(1)
-			t.on_main_thread(function ()
-				for event_name in pairs(AMBUSH_BREEDS) do
-					conflict:start_terror_event(event_name)
-				end
-			end)
-
-			t.wait_until(function ()
-				local now = Managers.time:time("game")
-				local player_position = Unit.local_position(t.unit(), 0)
-				local waiting = false
-
-				for _, breed_name in pairs(AMBUSH_BREEDS) do
-					for unit in pairs(conflict:spawned_units_by_breed(breed_name)) do
-						if not enemies[unit] then
-							enemies[unit] = { breed_name = breed_name, from = position_text(Unit.local_position(unit, 0)) }
-							came[breed_name] = true
-							last_spawn = now
-						end
-					end
-
-					waiting = waiting or not came[breed_name]
-				end
-
-				for unit, enemy in pairs(enemies) do
-					if not enemy.reached and HEALTH_ALIVE[unit] then
-						local position = Unit.local_position(unit, 0)
-						local distance = Vector3.distance(position, player_position)
-						local blackboard = BLACKBOARDS[unit]
-
-						if distance < REACH_DISTANCE then
-							enemy.reached = true
-
-							conflict:destroy_unit(unit, blackboard, "test")
-						else
-							enemy.last_seen = string.format("%.1f m away at %s, %s, %s", distance, position_text(position),
-								blackboard.active_node and blackboard.active_node.name or "doing nothing",
-								blackboard.no_path_found and "no path" or "has a path")
-							waiting = true
-						end
-					end
-				end
-
-				return not waiting and now - last_spawn > LAST_SPAWN_WAIT
-			end, REACH_TIMEOUT, "the ambushes' enemies at " .. place)
-
-			for _, breed_name in pairs(AMBUSH_BREEDS) do
-				t.expect(came[breed_name], "no %s came to the %s at %s", breed_name, settings.name, place)
-			end
-
-			local reached, total = 0, 0
-
-			for unit, enemy in pairs(enemies) do
-				total = total + 1
-
-				if enemy.reached then
-					reached = reached + 1
-				else
-					t.expect(false, "the %s from %s didn't reach the player at %s: %s, last seen %s", enemy.breed_name, enemy.from,
-						place, HEALTH_ALIVE[unit] and "alive" or "gone", enemy.last_seen or "where it came out")
-				end
-			end
-
-			t.log("%d of %d enemies reached the player at %s", reached, total, place)
-		end
-	end
-
-	-- Adds the scenarios for the ambushes to the list
-	function tests.add_ambush_scenarios(scenarios)
+	-- Adds the scenario for the ambushes to the list
+	function tests.add_ambush_scenario(scenarios)
 		scenarios[#scenarios + 1] = {
-			name = "taking a " .. settings.name .. " from its spawner brings an ambush, not again after a drop",
+			name = "taking a " .. settings.name .. " from its spawner brings an ambush up to the player, not again after a drop",
 			run = ambush_at_each_spawner,
-		}
-		scenarios[#scenarios + 1] = {
-			name = settings.name .. " ambushes of berzerkers and plague monks reach the player",
-			run = ambushes_reach_player,
 		}
 	end
 

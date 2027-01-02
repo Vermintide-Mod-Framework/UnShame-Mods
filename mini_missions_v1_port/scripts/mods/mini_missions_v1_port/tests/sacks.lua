@@ -12,7 +12,7 @@ local sacks = carried_items({
 })
 
 local tests = {
-	add_ambush_scenarios = sacks.add_ambush_scenarios,
+	add_ambush_scenario = sacks.add_ambush_scenario,
 	add_skill_scenarios = sacks.add_skill_scenarios,
 }
 
