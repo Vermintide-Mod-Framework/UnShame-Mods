@@ -4,6 +4,33 @@ editor_metadata = {
 		Connections = [
 			{
 				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "ac2d1f56-b841-5d2e-bb2d-e6520c7212ad"
+				Id = "91070c8b-46f6-4217-8f61-e7680cde124a"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "c462545e-9f17-5063-b50a-8ea733b53a2b"
+				Id = "b66550b8-e22d-406a-91b9-821d7fe2b39c"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
+				FromItem = "Equal"
+				FromNode = "a79ee942-cc05-5f3a-a08e-8429ac9cbfee"
+				Id = "54cda1ae-2982-416d-8b12-6c3b3829271e"
+				Priority = 0
+				ToItem = "In"
+				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
+			}
+			{
+				Class = "Stingray.Flow.EventConnection"
 				FromItem = "Out"
 				FromNode = "d2fde62e-031b-52d8-86a0-b61787d47bef"
 				Id = "efe12917-db31-58ff-8df5-0133814eca0a"
@@ -3169,42 +3196,6 @@ editor_metadata = {
 				Priority = 0
 				ToItem = "In"
 				ToNode = "837ba19d-ce06-50a7-989f-afdfae5ee1f0"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "003cd85c-29cf-5306-87e7-8b888384a91c"
-				Id = "341bf1ba-f1db-4fd7-8bec-122a68643387"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "e21ca7c9-2741-51f6-a348-3e4d2e4e6028"
-				Id = "46cf22b8-dba7-4d4d-980b-2e944251c1ce"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "6cc5508c-2426-5a6b-b50f-e14d3ce42825"
-				Id = "14c1c116-e9ee-4f90-9f1a-43733a36abe4"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
-			}
-			{
-				Class = "Stingray.Flow.EventConnection"
-				FromItem = "Out"
-				FromNode = "e4400694-d6e5-561c-a7f4-c8e076a4c5b1"
-				Id = "3085befa-1e10-4d5b-accb-751493470ace"
-				Priority = 0
-				ToItem = "In"
-				ToNode = "b687d5ad-765f-471f-9208-a88698e83125"
 			}
 			{
 				Class = "Stingray.Flow.EventConnection"
@@ -278394,6 +278385,11 @@ flow = {
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
+					}
 				]
 			}
 			type = "compare_node"
@@ -279067,11 +279063,6 @@ flow = {
 						event = 0
 						id = "a67637d1-1fd2-5cfe-9009-4ab21ecc5535:0"
 						node = "a67637d1-1fd2-5cfe-9009-4ab21ecc5535"
-					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}
@@ -281332,11 +281323,6 @@ flow = {
 						id = "1c4ef82d-6242-5e55-9157-f373bf7013e9:0"
 						node = "1c4ef82d-6242-5e55-9157-f373bf7013e9"
 					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
-					}
 				]
 			}
 			type = "delay"
@@ -282444,6 +282430,11 @@ flow = {
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
 					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
+					}
 				]
 			}
 			type = "compare_node"
@@ -282999,11 +282990,6 @@ flow = {
 						event = 1
 						id = "7e43f2f1-59da-5db3-a286-0025e62247eb:1"
 						node = "7e43f2f1-59da-5db3-a286-0025e62247eb"
-					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}
@@ -285364,11 +285350,6 @@ flow = {
 						id = "b43e630b-2565-57c8-822d-244d0cb15c1c:1"
 						node = "b43e630b-2565-57c8-822d-244d0cb15c1c"
 					}
-					{
-						event = 0
-						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
-						node = "b687d5ad-765f-471f-9208-a88698e83125"
-					}
 				]
 			}
 			type = "delay"
@@ -286513,6 +286494,11 @@ flow = {
 						event = 0
 						id = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe:0"
 						node = "bbb9a3ad-c3b7-4e33-9d90-5a3a11c6cffe"
+					}
+					{
+						event = 0
+						id = "b687d5ad-765f-471f-9208-a88698e83125:0"
+						node = "b687d5ad-765f-471f-9208-a88698e83125"
 					}
 				]
 			}

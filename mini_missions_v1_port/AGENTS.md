@@ -1182,9 +1182,9 @@ them Onslaught's, and the changes from those are below. The level has no random 
   when they're downed. The boat takes both, and both count as the spawner's barrel.
 - Taking a barrel from its spawner brings berzerkers or plague monks, as with Wheat and Chaff's sacks (2027-01-02).
 - `generic_specials_fun_a` and `_b` are `spawn_special` steps, as Well Watch's.
-- Each two new barrels bring `storm_vermin_shields_small`, as the user asked (2027-01-02): `new_barrels_stormvermin`.
-  That's four times, as the event starts and once the boat has 2, 4 and 6. The flow starts it with each group's
-  Activate, since the random pick of a group also picks used ones and picks again.
+- New barrels bring `storm_vermin_shields_small`, as the user asked (2027-01-02): `new_barrels_stormvermin`. The first
+  two barrels, as the event starts, don't. The flow starts it once the boat has 2, 4 and 6, from the same nodes as
+  `two_barrels_placed`, as the next barrels appear then.
 - Every two barrels placed bring a Rat Ogre and two disablers, as the user asked (2027-01-02): `two_barrels_placed`.
   That's four times, the last with the eighth barrel, as the escape starts.
   - Each disabler is a Packmaster, a Gutter Runner or a Leech (`chaos_corruptor_sorcerer`), at random.
