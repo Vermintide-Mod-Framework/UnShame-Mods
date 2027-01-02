@@ -16,7 +16,7 @@ local CONFIG = {
 	spawn_time = 10, -- how long a wave gets to come out before the event counts who is left
 	wave_wait = 20, -- the longest wait for a wave after that
 	break_time = { 15, 20 },
-	rat_ogre_wait = 120, -- the longest wait for the two Rat Ogres
+	rat_ogre_wait = 60, -- the longest wait for the two Rat Ogres
 }
 
 local INFANTRY = {
